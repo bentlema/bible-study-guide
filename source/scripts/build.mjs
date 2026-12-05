@@ -7,6 +7,7 @@ import {fileURLToPath} from 'node:url';
 import {marked} from 'marked';
 import {loadArtwork,artFigure,loadBookAudit,loadBookChapters,buildBookVolume} from './expansion.mjs';
 import {EDITION,EDITION_DATE,KJV_SHA256,EXPANDED_BOOKS,EDITORIAL_NOTES,SUPPLEMENTAL_VOLUMES} from './edition-config.mjs';
+import {selectEditionFragments} from './edition-fragments.mjs';
 const ROOT=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'../..');
 const SRC=path.join(ROOT,'source'), AS=path.join(ROOT,'assets');
 marked.setOptions({gfm:true,breaks:false});
@@ -113,8 +114,9 @@ const booksHTML=files.map(f=>{
  renderedBooks.set(b,section);return section;
 }).join('\n');
 const dataDir=path.join(SRC,'data');
+const editionFragments=kind=>selectEditionFragments(fs.readdirSync(dataDir),kind,BOOKS.map(slug),EXPANDED_BOOKS.map(config=>config.slug));
 let entries=[];
-for(const f of fs.readdirSync(dataDir).filter(f=>/^prophecy-.*\.json$/.test(f)&&f!=='prophecy-register.json')){
+for(const f of editionFragments('prophecy')){
  const a=JSON.parse(fs.readFileSync(path.join(dataDir,f),'utf8'));if(!Array.isArray(a))throw Error('Register segment must be an array '+f);entries.push(...a);
 }
 const auditPassages=[...audits.entries()].flatMap(([book,chapters])=>chapters.flatMap(c=>(c.passages||[]).map(p=>({...p,book}))));
@@ -134,7 +136,7 @@ fs.writeFileSync(path.join(dataDir,'books.json'),JSON.stringify(bookData,null,2)
 const plan=BOOKS.map((b,i)=>({number:i+1,book:b,chapters:counts[i],overview_complete:bookData.some(x=>x.name===b),expanded_commentary:expansions.has(b)?`All ${counts[i]} chapter studies complete`:'Pending',all_chapters_audited:audits.get(b)?.length===counts[i],teacher_passage_review:expansionConfig.get(b)?.teacher_passage_review||'Selected official sources checked; full teacher-series comparison pending',exhaustive_prophecy_inventory:false,next_action:expansionConfig.get(b)?.next_action||(expansions.has(b)?'Continue independent passage review and full teacher-series comparison.':'Audit every chapter; expand prophecy commentary and check relevant Breaker/Missler teaching.')}));
 fs.writeFileSync(path.join(dataDir,'reading-plan.json'),JSON.stringify(plan,null,2));
 fs.writeFileSync(path.join(AS,'guide-data.js'),'window.GUIDE_DATA='+JSON.stringify({books:bookData,entries,plan})+';\n');
-let sources=[];for(const f of fs.readdirSync(dataDir).filter(f=>/^research-.*\.json$/.test(f))){const a=JSON.parse(fs.readFileSync(path.join(dataDir,f),'utf8'));if(Array.isArray(a))sources.push(...a);}
+let sources=[];for(const f of editionFragments('research')){const a=JSON.parse(fs.readFileSync(path.join(dataDir,f),'utf8'));if(Array.isArray(a))sources.push(...a);}
 const seen=new Set();sources=sources.filter(s=>{if(!s.url||seen.has(s.url))return false;seen.add(s.url);return true;});
 fs.writeFileSync(path.join(dataDir,'sources.json'),JSON.stringify(sources,null,2));
 const preface=fs.readFileSync(path.join(SRC,'chapters/00-preface.md'),'utf8');wordCount+=preface.split(/\s+/).length;

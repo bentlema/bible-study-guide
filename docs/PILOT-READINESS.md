@@ -10,7 +10,8 @@ Read [AGENTS.md](../AGENTS.md), [WORKFLOW.md](WORKFLOW.md),
 [PROJECT-CONTEXT.md](PROJECT-CONTEXT.md), [STATUS.md](STATUS.md),
 [the editorial plan](../source/PROJECT-PLAN.md) and the assigned book handoff.
 This document defines the shared preparation and acceptance requirements;
-book handoffs record their exact scope, ownership and later evidence.
+book handoffs record their exact scope, ownership and later evidence. The concrete
+validator schema is documented in [PILOT-VALIDATION.md](PILOT-VALIDATION.md).
 
 ## First bounded scope
 
@@ -31,15 +32,17 @@ audit, accurately scoped research records, register proposals and a visual
 plan. Actual paintings, independent review, full teacher comparison and an
 integrated release are separate milestones. Keep their status explicit.
 
-## Next coordinator milestone — before drafting
+## Tooling checkpoint and next coordinator action
 
-1. Implement meaningful checks for an explicitly selected book and chapter
-   range in coordinator-owned scripts. Use the existing Scripture resolver and
-   canonical data; preserve the KJV bytes and existing edition behavior.
-2. Verify those checks with representative valid and invalid pilot fixtures,
-   record their limits and publish the coherent tooling checkpoint. Do not
-   change `edition-config.json` to register incomplete books or reduce their
-   canonical chapter counts.
+1. **Implemented and verified:** `source/scripts/validate-pilot.mjs` checks an
+   explicit book/range using the existing resolver and immutable canonical data.
+   [PILOT-VALIDATION.md](PILOT-VALIDATION.md) supplies exact commands, fields and
+   result limits; [tooling evidence](qa/pilot-tooling-2026-12-04.json) records the
+   success/failure checks and preservation results.
+2. **Edition boundary verified:** unregistered canonical book/range research
+   and prophecy fragments stay out of normal assembly. Existing output is
+   byte-identical; `edition-config.json`, canonical chapter counts and historical
+   reports remain unchanged. A pilot PASS never completes a book or release.
 3. Inspect the latest reviewed `main` descendant and record the actual shared
    starting SHA. Establish and publish the three pilot branches, create
    separate worktrees, and assign one actual worker to each reserved role.
@@ -50,9 +53,11 @@ integrated release are separate milestones. Keep their status explicit.
 The current `validate.mjs --source` run checks the configured expanded books,
 which are Genesis, Exodus and Leviticus. A pass does **not** check unregistered
 Numbers, Deuteronomy or Joshua chapter drafts, their audits or their new art.
-The new checks must identify the exact range and files checked, fail on missing
-or malformed assigned material, and distinguish a draft checkpoint from a
-complete book or release. No range-checking command is claimed to exist yet.
+The dedicated pilot command identifies the exact range and checked input hashes,
+fails on missing or malformed assigned material, and distinguishes a draft
+checkpoint from a complete book or release. On a newly established pilot branch
+with no drafts it must fail for missing files; passing synthetic fixtures do not
+constitute manuscript or editorial progress.
 
 At minimum, verify canonical chapter bounds, expected filenames/titles, one
 audit per assigned chapter, every verse exactly once in each reading map and

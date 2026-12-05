@@ -53,9 +53,13 @@ The full-edition validator checks only configured expanded books. A source-mode
 PASS does not validate new Numbers, Deuteronomy or Joshua pilot files. Before
 claiming a partial chapter checkpoint, use explicit range checks on those
 manuscripts, reading maps, audits, references and planned/produced assets, with
-the checked paths and limitations recorded. The next coordinator milestone
-supplies that support; do not lower canonical book counts or register partial
-books to make them pass. See [PILOT-READINESS.md](PILOT-READINESS.md).
+the checked paths and limitations recorded. Use `node source/scripts/validate-pilot.mjs --book BOOK --chapters START-END`
+for those drafts. Reports default to stdout; an explicit report directory must
+stay outside the checkout. Do not lower canonical book counts or register partial
+books to make them pass. See [PILOT-VALIDATION.md](PILOT-VALIDATION.md) for the
+exact fragment contract and [PILOT-READINESS.md](PILOT-READINESS.md) for launch
+and subsequent milestone requirements. Normal assembly excludes unregistered
+canonical book/range research and prophecy fragments.
 
 Install the recorded lockfiles as described in [BUILD-DEPENDENCIES.md](BUILD-DEPENDENCIES.md). The normal HTML build consumes existing artwork/diagrams/fonts; regenerate them only for an intentional visual change. Use `check_offline.mjs` for the recorded desktop/mobile interaction checks.
 
@@ -71,7 +75,7 @@ Use [RELEASE-PACKAGING.md](RELEASE-PACKAGING.md) for the payload boundary and pr
 
 For the current coordinator task:
 
-> Continue Bible Study Guide in bentlema/bible-study-guide. PR #1 merged at 2d580dc1f0c2f819d7e196d1d40e283d6363155e; subsequent coordinator documentation is on main. Inspect live branch/PR state and preserve newer work; the recorded SHA is a historical integration reference, never a reset instruction. Read AGENTS.md, docs/PROJECT-CONTEXT.md, docs/STATUS.md, docs/WORKFLOW.md, source/PROJECT-PLAN.md, docs/handoffs/00-coordination.md, docs/BUILD-VALIDATION.md, docs/BASELINE-PROVENANCE.md, docs/PILOT-READINESS.md and the three pilot handoffs. Resume the next bounded coordinator milestone: supply explicit partial-range validation and establish isolated pilot branches/worktrees with actual ownership and start SHAs. Use repository records, retain the frozen archive and update handoffs at verified checkpoints. Commit/push coherent milestones and always provide the next-chat prompt with the latest published checkpoint.
+> Continue Bible Study Guide in bentlema/bible-study-guide. PR #1 merged at 2d580dc1f0c2f819d7e196d1d40e283d6363155e; subsequent coordinator documentation is on main. Inspect live branch/PR state and preserve newer work; the recorded SHA is a historical integration reference, never a reset instruction. Read AGENTS.md, docs/PROJECT-CONTEXT.md, docs/STATUS.md, docs/WORKFLOW.md, source/PROJECT-PLAN.md, docs/handoffs/00-coordination.md, docs/BUILD-VALIDATION.md, docs/BASELINE-PROVENANCE.md, docs/PILOT-READINESS.md and the three pilot handoffs. Resume the next bounded coordinator milestone: publish/resume the verified pilot tooling, then establish isolated pilot branches/worktrees with actual ownership and start SHAs. Use repository records, retain the frozen archive and update handoffs at verified checkpoints. Commit/push coherent milestones and always provide the next-chat prompt with the latest published checkpoint.
 
 For an assigned book:
 
