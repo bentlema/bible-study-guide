@@ -87,12 +87,27 @@
       ],
       "additional_verses_read": 147,
       "limitations": [
-        "Author reading and initial audit; independent editorial review remains pending.",
+        "This record preserves author reading and initial audit. The separate review-numbers-01-04.json records the subsequent independent review; neither author nor independent reading is a teacher comparison.",
         "No external Hebrew textual witnesses, lexical sources, archaeology or demographic studies were reviewed.",
         "Numerical and age-threshold difficulties are preserved and qualified; no unreviewed teacher explanation is attributed."
       ]
     },
-    "used_for": "Complete assigned-verse reading and maps, exposition, initial passage classification, direct arithmetic checks, cross-reference comparisons, and Scripture-grounded visual plans. Short quotations retain the supplied KJV wording."
+    "used_for": "Complete assigned-verse reading and maps, exposition, initial passage classification, direct arithmetic checks, cross-reference comparisons, and Scripture-grounded visual plans. Short quotations retain the supplied KJV wording.",
+    "independent_review": {
+      "reviewer": "/root/numbers_review",
+      "reviewed": "2026-12-04",
+      "timezone": "America/Boise",
+      "review_record": "source/data/review-numbers-01-04.json",
+      "reviewed_source_commit": "2517f233748c87eeb9a2ca908419875eb5d269bb",
+      "scope": "Reread all 188 assigned verses and all 32 author-recorded ancillary ranges; additionally read Genesis 49, Numbers 8 and Numbers 10 in full, and Exodus 40:17. The full Genesis 49 context was read before publication to cover the chapter-wide citation in Numbers 2. Exact nonoverlapping reading ranges are in the review record. Original author counts and locators above remain historical author evidence.",
+      "additional_scope_beyond_author_record": [
+        "Genesis 49:1-33",
+        "Exodus 40:17",
+        "Numbers 8:1-26",
+        "Numbers 10:1-36"
+      ],
+      "limitations": "Local primary Scripture and project records only; no teacher, external textual witness or private research reviewed. See deferred findings."
+    }
   },
   {
     "id": "NUM-01-04-OVERVIEW",
