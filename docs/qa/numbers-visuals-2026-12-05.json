@@ -1,0 +1,3050 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-05",
+  "timezone": "America/Boise",
+  "milestone": "Numbers 1–4 visual production and independent visual review",
+  "status": "complete-with-preservation-gap",
+  "coordinator": "/root",
+  "starting_commits": {
+    "main": "f2c4372310c55b9e70b870ef9e7ba611345456b7",
+    "book/04-numbers": "5b49a18f680658a2082c7ce98318732f427e5160",
+    "book/05-deuteronomy": "811a67ea0af78399434df9b20944bf410816e4c7",
+    "book/06-joshua": "ac5e0f417804639c94a287b6aad365c18f0657b8"
+  },
+  "ownership": {
+    "book_paths": [
+      "assets/paintings/numbers-01.jpg",
+      "assets/paintings/numbers-02.jpg",
+      "assets/paintings/numbers-03.jpg",
+      "assets/paintings/numbers-04.jpg",
+      "assets/numbers-camp-and-departure-order.svg",
+      "assets/numbers-levitical-service-and-counts.svg",
+      "source/data/artwork-plan-numbers-01-04.json",
+      "source/data/visuals-numbers-01-04.json",
+      "source/data/artwork-validation-numbers-01-04.json",
+      "docs/handoffs/04-numbers.md"
+    ],
+    "coordinator_paths": [
+      "docs/PROJECT-CONTEXT.md",
+      "docs/STATUS.md",
+      "docs/WORKFLOW.md",
+      "source/PROJECT-PLAN.md",
+      "docs/handoffs/00-coordination.md",
+      "docs/handoffs/04-numbers.md",
+      "docs/PILOT-TEACHER-COMPARISON.md",
+      "docs/BUILD-VALIDATION.md",
+      "docs/PILOT-READINESS.md",
+      "docs/PILOT-REVIEW.md",
+      "docs/ASSET-INVENTORY.md",
+      "docs/qa/numbers-visuals-2026-12-05.json",
+      "source/scripts/generate-numbers-01-04-visuals.mjs"
+    ],
+    "diagram_delegate": "/root/diagram_producer",
+    "independent_visual_reviewer": "/root/visual_reviewer",
+    "independent_evidence_reviewer": "/root/preservation_audit",
+    "acceptance_contract": [
+      "Four planned watercolor JPEGs actually inspected by independent named reviewer; exact hashes, master PNG identities, generation prompts and tool provenance",
+      "Two deterministic SVGs rendered and actually visually inspected for Scripture, labels, arithmetic, geometry limitations, clipping and readability",
+      "Preserve all six deferred historical findings and historical review/comparison/manuscript bytes",
+      "Keep raw masters private with incremental bundle inventory and actual save and exact-version restore evidence; second independent copy pending unless authorized destination exists",
+      "Explicit Numbers 1–4 validator after changed inputs; keep generic pending labels; no offline chapter-edition rendering claim",
+      "Allowed-path diff, publication parent/tree/ref verification, six-field handoffs and coordinator status; stop before other-book visual production or edition work"
+    ]
+  },
+  "ownership_chronology": {
+    "original_declaration": "The actual coordinator and book handoff ownership/acceptance entries were made before delegated production; the active coordinator declaration is retained in the coordinator handoff.",
+    "diagram_delegate_confirmation": "/root/diagram_producer separately confirmed that its initial task and its read of the Numbers handoff explicitly assigned the generator to /root before the first apply_patch adding that file.",
+    "later_serialization": "The private contract JSON is a later serialized checkpoint of that assignment; filesystem mtime and its recorded_at field are not independent proof of the original tool order.",
+    "separate_review_sha256": "325a6628a8ff777af2ba27fa048275963c0a0d8bc96077e2cbbe71f104eef51b",
+    "separate_review": {
+      "schema_version": 1,
+      "reviewer": "/root/preservation_audit",
+      "review_date": "2026-12-05",
+      "scope": "Separate ownership chronology qualification; does not modify frozen bundle or completed 39-check report.",
+      "source_of_original_sequence": "Producer/coordinator /root explicitly confirmed the active coordinator handoff declaration and book handoff ownership/acceptance entry were the original preproduction declarations. The scratch contract was serialized later for archival evidence.",
+      "independent_observation": "The earlier generator review read the active coordinator declaration and verified explicit generator ownership/delegation. The contract and final handoffs retain actual owners, start commits, ten owned book paths and acceptance boundaries. This reviewer does not infer the precise unseen earlier edit/tool order from file timestamps.",
+      "timing": {
+        "contract_declared_recorded_at": "2026-12-05T12:41:22.684169+00:00",
+        "contract_current_filesystem_mtime": "2026-12-05T12:51:10.619364+00:00",
+        "earliest_recorded_image_call_start": "2026-12-05T12:42:36.625Z",
+        "preflight_current_filesystem_mtime": "2026-12-05T12:42:18.279552+00:00",
+        "qualification": "The scratch contract is a later serialized checkpoint of the assignment; its declared recorded_at timestamp is not treated as independent proof of file-creation chronology. The final coordinator record must distinguish the actual earlier handoff declaration/tool sequence from this later contract serialization. This evidence review confirms exact scope, ownership attribution and acceptance criteria, without claiming to reconstruct unseen earlier tool operations from filesystem timestamps."
+      },
+      "result": "Preserve the producer-observed original declaration separately from later JSON serialization; do not describe the scratch JSON file as contemporaneously created proof.",
+      "completed_evidence_report_sha256": "bb41b8f2fd2a3669d48d366b3282e060df7e3d3a3c765fa4042135aaf7383b46",
+      "frozen_bundle_unchanged": true
+    }
+  },
+  "capabilities": {
+    "github": "Live connector reads and Git-data writes succeeded; ordinary Git fetch/read succeeded. HTTPS git push failed because credentials were unavailable; no credential or permission bypass occurred.",
+    "execution": {
+      "node": "v24.22.3",
+      "python": "3.12.16",
+      "Pillow": "13.0.0"
+    },
+    "image_generation": {
+      "tool": "image_gen.imagegen",
+      "actual_new_calls": 4,
+      "actual_edit_calls": 4,
+      "underlying_model_or_consumption": "Not reported; none inferred."
+    },
+    "research": "Web research and vidIQ tools were available. No newly supplied missing teacher evidence required access; no new source search/retrieval or vidIQ call occurred.",
+    "rendering": {
+      "used": "Inkscape 1.4 (e7c3feb100, 2024-10-09)",
+      "actual_scope": "Two standalone SVG-to-PNG renders and actual visual inspection",
+      "chromium": "Installed wrapper/configuration could not launch an actual browser executable; no browser render claimed.",
+      "offline_chapter_edition": false
+    },
+    "private_storage": "An actual retained save and exact backing-file/version restore succeeded; no independent second destination was available.",
+    "macbook_or_prior_worker_assumed": false
+  },
+  "book_publication": {
+    "date": "2026-12-05",
+    "branch": "book/04-numbers",
+    "published_commit": "26bc82b0fc09135e85557f21bd5e6f650559f686",
+    "parent": "5b49a18f680658a2082c7ce98318732f427e5160",
+    "tree": "913610fa14183e66a822145c485e0cfe9dbcb590",
+    "local_reviewed_commit": "9389a67f9127d66fc0630c142ebed39d5cf46c86",
+    "local_reviewed_tree": "913610fa14183e66a822145c485e0cfe9dbcb590",
+    "remote_ref_verified": true,
+    "remote_commit_parent_tree_verified": true,
+    "all_remote_blob_identities_matched": true,
+    "publication_method": "GitHub Git-data API; Git HTTPS push lacked credentials",
+    "force": false,
+    "expected_head_lease": "5b49a18f680658a2082c7ce98318732f427e5160",
+    "reviewed_paths": [
+      {
+        "path": "assets/numbers-camp-and-departure-order.svg",
+        "bytes": 19400,
+        "sha256": "9272b3dd7e5496ee3609a2a42dc497ddbc9ff7a3d6749183a6ae0d77db0348bf",
+        "git_blob": "2e56aaf41e9b57e32a138e1c2eee5064175e8f56"
+      },
+      {
+        "path": "assets/numbers-levitical-service-and-counts.svg",
+        "bytes": 20627,
+        "sha256": "758b5fc28e78d2ff1e023a9a0343f6bf20b02a2cd21f17c60656840b6e0ee71b",
+        "git_blob": "11344b34e1e8b4cf4b6c548d790cda7e5ee7ff56"
+      },
+      {
+        "path": "assets/paintings/numbers-01.jpg",
+        "bytes": 1016652,
+        "sha256": "4d913b11e64f99bd5505f747d75f36781b0baabd503f01cb0017471afad6b43e",
+        "git_blob": "38da4e549753f51764c95d4f644330511e8cda47"
+      },
+      {
+        "path": "assets/paintings/numbers-02.jpg",
+        "bytes": 1142034,
+        "sha256": "03f719ef8da617ec9b1f72299f7d520f252f6125fe1808b4c8deb42611196cc2",
+        "git_blob": "496d907c7bc2421f689067dfc45550dab3a05be0"
+      },
+      {
+        "path": "assets/paintings/numbers-03.jpg",
+        "bytes": 943029,
+        "sha256": "61d7ef60140d4eb04eed68c299ae58a16ed03dc697ba95f998ba27e76ebcd7d0",
+        "git_blob": "c022dbf1217e38aa1207ab97c8374e43d51de66a"
+      },
+      {
+        "path": "assets/paintings/numbers-04.jpg",
+        "bytes": 995214,
+        "sha256": "ba8d6ba1372069800b60074cd39fa82e14c9dcd38f15d9de03e1c77dd9218d06",
+        "git_blob": "5ccbe37b23d098201f84b81c89ea3ef101a0dc85"
+      },
+      {
+        "path": "docs/handoffs/04-numbers.md",
+        "bytes": 34123,
+        "sha256": "8bc7c2a1d93daf185f32ecd6483a2e0429a70911eb0a91b1438ac0881c93ddb8",
+        "git_blob": "cc22ba840066ede1bfaae1e1400d891f6a497090"
+      },
+      {
+        "path": "source/data/artwork-plan-numbers-01-04.json",
+        "bytes": 21907,
+        "sha256": "502394f61809312b71996afdea9e60e83ed8361b43fcfa3a2eaf35cc6bfd8620",
+        "git_blob": "196935d62be78a8f7f2bd564aa8425a192393d4b"
+      },
+      {
+        "path": "source/data/artwork-validation-numbers-01-04.json",
+        "bytes": 27546,
+        "sha256": "5eb1b164f6ae7ca7292e5fcda0eaff52dfc9f09825cdf0126f881ed668ecab58",
+        "git_blob": "e5c2d4535e4ca685598f7204eb4ae4c37be0e784"
+      },
+      {
+        "path": "source/data/visuals-numbers-01-04.json",
+        "bytes": 11073,
+        "sha256": "2277900cbe45d29c5ff18d3aa3d467a24fae7eea96b8c81214285edee5f61089",
+        "git_blob": "6fa267694c354d0dfc57fd6b27c377b19c637e09"
+      }
+    ]
+  },
+  "book_publication_review": {
+    "report_sha256": "62454648d4c8a22de5884675b66721a1970831e8b0e02af5c980bd5eaa1edae6",
+    "report": {
+      "schema_version": 1,
+      "reviewer": "/root/preservation_audit",
+      "review_date": "2026-12-05",
+      "reviewed_utc": "2026-12-05T13:08:41.109705+00:00",
+      "status": "PASS",
+      "scope": "Independent live Numbers remote/ref/commit/parent/tree/blob verification and preservation of every older worktree registration, available head/status, preexisting changed-file hash, other remote ref and historical tag. Repository operations were read-only; no source files or refs changed by this review.",
+      "publication": {
+        "branch": "book/04-numbers",
+        "commit": "26bc82b0fc09135e85557f21bd5e6f650559f686",
+        "parent": "5b49a18f680658a2082c7ce98318732f427e5160",
+        "tree": "913610fa14183e66a822145c485e0cfe9dbcb590",
+        "local_reviewed_commit": "9389a67f9127d66fc0630c142ebed39d5cf46c86",
+        "local_reviewed_tree": "913610fa14183e66a822145c485e0cfe9dbcb590"
+      },
+      "checks": [
+        {
+          "check": "Live published Numbers ref equals accepted checkpoint",
+          "result": "PASS",
+          "evidence": {
+            "branch": "book/04-numbers",
+            "actual_commit": "26bc82b0fc09135e85557f21bd5e6f650559f686"
+          }
+        },
+        {
+          "check": "Actual commit object has exact expected identity, parent and tree",
+          "result": "PASS",
+          "evidence": {
+            "commit": "26bc82b0fc09135e85557f21bd5e6f650559f686",
+            "parents": [
+              "5b49a18f680658a2082c7ce98318732f427e5160"
+            ],
+            "tree": "913610fa14183e66a822145c485e0cfe9dbcb590"
+          }
+        },
+        {
+          "check": "Published sibling retains exact reviewed parent and tree",
+          "result": "PASS",
+          "evidence": {
+            "local_reviewed_commit": "9389a67f9127d66fc0630c142ebed39d5cf46c86",
+            "local_parent": "5b49a18f680658a2082c7ce98318732f427e5160",
+            "local_tree": "913610fa14183e66a822145c485e0cfe9dbcb590",
+            "published_commit_distinct": true
+          }
+        },
+        {
+          "check": "Original local reviewed commit remains retained on its branch",
+          "result": "PASS",
+          "evidence": {
+            "branch": "visual/numbers-01-04",
+            "head": "9389a67f9127d66fc0630c142ebed39d5cf46c86"
+          }
+        },
+        {
+          "check": "All ten published blobs match exact independently accepted bytes",
+          "result": "PASS",
+          "evidence": [
+            {
+              "path": "assets/numbers-camp-and-departure-order.svg",
+              "git_blob": "2e56aaf41e9b57e32a138e1c2eee5064175e8f56",
+              "bytes": 19400,
+              "sha256": "9272b3dd7e5496ee3609a2a42dc497ddbc9ff7a3d6749183a6ae0d77db0348bf",
+              "accepted_input_matches": true,
+              "worktree_matches": true,
+              "publication_receipt_matches": true
+            },
+            {
+              "path": "assets/numbers-levitical-service-and-counts.svg",
+              "git_blob": "11344b34e1e8b4cf4b6c548d790cda7e5ee7ff56",
+              "bytes": 20627,
+              "sha256": "758b5fc28e78d2ff1e023a9a0343f6bf20b02a2cd21f17c60656840b6e0ee71b",
+              "accepted_input_matches": true,
+              "worktree_matches": true,
+              "publication_receipt_matches": true
+            },
+            {
+              "path": "assets/paintings/numbers-01.jpg",
+              "git_blob": "38da4e549753f51764c95d4f644330511e8cda47",
+              "bytes": 1016652,
+              "sha256": "4d913b11e64f99bd5505f747d75f36781b0baabd503f01cb0017471afad6b43e",
+              "accepted_input_matches": true,
+              "worktree_matches": true,
+              "publication_receipt_matches": true
+            },
+            {
+              "path": "assets/paintings/numbers-02.jpg",
+              "git_blob": "496d907c7bc2421f689067dfc45550dab3a05be0",
+              "bytes": 1142034,
+              "sha256": "03f719ef8da617ec9b1f72299f7d520f252f6125fe1808b4c8deb42611196cc2",
+              "accepted_input_matches": true,
+              "worktree_matches": true,
+              "publication_receipt_matches": true
+            },
+            {
+              "path": "assets/paintings/numbers-03.jpg",
+              "git_blob": "c022dbf1217e38aa1207ab97c8374e43d51de66a",
+              "bytes": 943029,
+              "sha256": "61d7ef60140d4eb04eed68c299ae58a16ed03dc697ba95f998ba27e76ebcd7d0",
+              "accepted_input_matches": true,
+              "worktree_matches": true,
+              "publication_receipt_matches": true
+            },
+            {
+              "path": "assets/paintings/numbers-04.jpg",
+              "git_blob": "5ccbe37b23d098201f84b81c89ea3ef101a0dc85",
+              "bytes": 995214,
+              "sha256": "ba8d6ba1372069800b60074cd39fa82e14c9dcd38f15d9de03e1c77dd9218d06",
+              "accepted_input_matches": true,
+              "worktree_matches": true,
+              "publication_receipt_matches": true
+            },
+            {
+              "path": "docs/handoffs/04-numbers.md",
+              "git_blob": "cc22ba840066ede1bfaae1e1400d891f6a497090",
+              "bytes": 34123,
+              "sha256": "8bc7c2a1d93daf185f32ecd6483a2e0429a70911eb0a91b1438ac0881c93ddb8",
+              "accepted_input_matches": true,
+              "worktree_matches": true,
+              "publication_receipt_matches": true
+            },
+            {
+              "path": "source/data/artwork-plan-numbers-01-04.json",
+              "git_blob": "196935d62be78a8f7f2bd564aa8425a192393d4b",
+              "bytes": 21907,
+              "sha256": "502394f61809312b71996afdea9e60e83ed8361b43fcfa3a2eaf35cc6bfd8620",
+              "accepted_input_matches": true,
+              "worktree_matches": true,
+              "publication_receipt_matches": true
+            },
+            {
+              "path": "source/data/artwork-validation-numbers-01-04.json",
+              "git_blob": "e5c2d4535e4ca685598f7204eb4ae4c37be0e784",
+              "bytes": 27546,
+              "sha256": "5eb1b164f6ae7ca7292e5fcda0eaff52dfc9f09825cdf0126f881ed668ecab58",
+              "accepted_input_matches": true,
+              "worktree_matches": true,
+              "publication_receipt_matches": true
+            },
+            {
+              "path": "source/data/visuals-numbers-01-04.json",
+              "git_blob": "6fa267694c354d0dfc57fd6b27c377b19c637e09",
+              "bytes": 11073,
+              "sha256": "2277900cbe45d29c5ff18d3aa3d467a24fae7eea96b8c81214285edee5f61089",
+              "accepted_input_matches": true,
+              "worktree_matches": true,
+              "publication_receipt_matches": true
+            }
+          ]
+        },
+        {
+          "check": "Published commit changes only the ten owned paths",
+          "result": "PASS",
+          "evidence": {
+            "changed_paths": [
+              "assets/numbers-camp-and-departure-order.svg",
+              "assets/numbers-levitical-service-and-counts.svg",
+              "assets/paintings/numbers-01.jpg",
+              "assets/paintings/numbers-02.jpg",
+              "assets/paintings/numbers-03.jpg",
+              "assets/paintings/numbers-04.jpg",
+              "docs/handoffs/04-numbers.md",
+              "source/data/artwork-plan-numbers-01-04.json",
+              "source/data/artwork-validation-numbers-01-04.json",
+              "source/data/visuals-numbers-01-04.json"
+            ]
+          }
+        },
+        {
+          "check": "Published Numbers worktree is clean on its new nonreset branch",
+          "result": "PASS",
+          "evidence": {
+            "head": "26bc82b0fc09135e85557f21bd5e6f650559f686",
+            "branch": "published/numbers-visuals-01-04",
+            "clean": true
+          }
+        },
+        {
+          "check": "Main and every other prior remote ref/tag remain unchanged",
+          "result": "PASS",
+          "evidence": {
+            "refs_checked": 10,
+            "actual_main": "f2c4372310c55b9e70b870ef9e7ba611345456b7",
+            "expected_main": "f2c4372310c55b9e70b870ef9e7ba611345456b7",
+            "mismatched_refs": []
+          }
+        },
+        {
+          "check": "All 20 older worktree registrations retain exact original metadata",
+          "result": "PASS",
+          "evidence": {
+            "old_registrations": 20,
+            "available": 8,
+            "unavailable": 12,
+            "registrations": [
+              {
+                "baseline_registration": 1,
+                "branch_ref": "refs/heads/main",
+                "prior_head": "b4778c0d1ba9b0c906697cc5321ade9ace6b03b9",
+                "available_at_baseline": true,
+                "available_now": true,
+                "registration_unchanged": true,
+                "head_unchanged": true,
+                "status_unchanged": true
+              },
+              {
+                "baseline_registration": 2,
+                "branch_ref": "refs/heads/coordinator/joshua-source-comparison-01-04-published",
+                "prior_head": "f2c4372310c55b9e70b870ef9e7ba611345456b7",
+                "available_at_baseline": true,
+                "available_now": true,
+                "registration_unchanged": true,
+                "head_unchanged": true,
+                "status_unchanged": true
+              },
+              {
+                "baseline_registration": 3,
+                "branch_ref": "refs/heads/compare/joshua-01-04-published",
+                "prior_head": "ac5e0f417804639c94a287b6aad365c18f0657b8",
+                "available_at_baseline": true,
+                "available_now": true,
+                "registration_unchanged": true,
+                "head_unchanged": true,
+                "status_unchanged": true
+              },
+              {
+                "baseline_registration": 4,
+                "branch_ref": "refs/heads/coordinator/pilot-drafts-01-04",
+                "prior_head": "d2636bdcbcf59dac36cfda5d04237b04597222a3",
+                "available_at_baseline": false,
+                "available_now": false,
+                "registration_unchanged": true
+              },
+              {
+                "baseline_registration": 5,
+                "branch_ref": "refs/heads/coordinator/pilot-readiness",
+                "prior_head": "e7c5b84e2037416499ed69f1bdb4ae1b79306f14",
+                "available_at_baseline": false,
+                "available_now": false,
+                "registration_unchanged": true
+              },
+              {
+                "baseline_registration": 6,
+                "branch_ref": "refs/heads/coordinator/pilot-launch",
+                "prior_head": "0cd4a4a0c87776d43e801f1b930f8cdcd976744b",
+                "available_at_baseline": false,
+                "available_now": false,
+                "registration_unchanged": true
+              },
+              {
+                "baseline_registration": 7,
+                "branch_ref": "refs/heads/book/04-numbers",
+                "prior_head": "2517f233748c87eeb9a2ca908419875eb5d269bb",
+                "available_at_baseline": false,
+                "available_now": false,
+                "registration_unchanged": true
+              },
+              {
+                "baseline_registration": 8,
+                "branch_ref": "refs/heads/book/05-deuteronomy",
+                "prior_head": "ea8c3065a2d0a72ff936414ea97db2086a57c382",
+                "available_at_baseline": false,
+                "available_now": false,
+                "registration_unchanged": true
+              },
+              {
+                "baseline_registration": 9,
+                "branch_ref": "refs/heads/book/06-joshua",
+                "prior_head": "5cc7db974e84d3ef628826316a72977967e1aba5",
+                "available_at_baseline": false,
+                "available_now": false,
+                "registration_unchanged": true
+              },
+              {
+                "baseline_registration": 10,
+                "branch_ref": "refs/heads/coordinator/pilot-tests",
+                "prior_head": "5f2e9b614933b79e4d602ed181cd057e5f0d2a94",
+                "available_at_baseline": false,
+                "available_now": false,
+                "registration_unchanged": true
+              },
+              {
+                "baseline_registration": 11,
+                "branch_ref": "refs/heads/coordinator/pilot-validator",
+                "prior_head": "6d0da0412100337b46cd1d7928b235d53ae0185e",
+                "available_at_baseline": false,
+                "available_now": false,
+                "registration_unchanged": true
+              },
+              {
+                "baseline_registration": 12,
+                "branch_ref": "refs/heads/docs/pilot-readiness",
+                "prior_head": "2d580dc1f0c2f819d7e196d1d40e283d6363155e",
+                "available_at_baseline": true,
+                "available_now": true,
+                "registration_unchanged": true,
+                "head_unchanged": true,
+                "status_unchanged": true
+              },
+              {
+                "baseline_registration": 13,
+                "branch_ref": "refs/heads/coordinator/numbers-source-comparison-01-04",
+                "prior_head": "b4aea31f8b90bc9ee70f10c4f3ac1292aa37f108",
+                "available_at_baseline": true,
+                "available_now": true,
+                "registration_unchanged": true,
+                "head_unchanged": true,
+                "status_unchanged": true
+              },
+              {
+                "baseline_registration": 14,
+                "branch_ref": "refs/heads/compare/numbers-01-04",
+                "prior_head": "5b49a18f680658a2082c7ce98318732f427e5160",
+                "available_at_baseline": true,
+                "available_now": true,
+                "registration_unchanged": true,
+                "head_unchanged": true,
+                "status_unchanged": true
+              },
+              {
+                "baseline_registration": 15,
+                "branch_ref": "refs/heads/coordinator/deuteronomy-source-comparison-01-04",
+                "prior_head": "91dc996f2460d11348bf7cadc4a9c29cfffcf5fa",
+                "available_at_baseline": true,
+                "available_now": true,
+                "registration_unchanged": true,
+                "head_unchanged": true,
+                "status_unchanged": true
+              },
+              {
+                "baseline_registration": 16,
+                "branch_ref": "refs/heads/compare/deuteronomy-01-04",
+                "prior_head": "811a67ea0af78399434df9b20944bf410816e4c7",
+                "available_at_baseline": true,
+                "available_now": true,
+                "registration_unchanged": true,
+                "head_unchanged": true,
+                "status_unchanged": true
+              },
+              {
+                "baseline_registration": 17,
+                "branch_ref": "refs/heads/coordinator/pilot-review-01-04",
+                "prior_head": "c25d53e085a1cb465805452925093fce971c1dd3",
+                "available_at_baseline": false,
+                "available_now": false,
+                "registration_unchanged": true
+              },
+              {
+                "baseline_registration": 18,
+                "branch_ref": "refs/heads/review/deuteronomy-01-04",
+                "prior_head": "c7b2d8335dc837dfba27bc617a2217b57e1feb24",
+                "available_at_baseline": false,
+                "available_now": false,
+                "registration_unchanged": true
+              },
+              {
+                "baseline_registration": 19,
+                "branch_ref": "refs/heads/review/joshua-01-04",
+                "prior_head": "c1fb0bbf03ac0bc816afce50332bc98be47ef970",
+                "available_at_baseline": false,
+                "available_now": false,
+                "registration_unchanged": true
+              },
+              {
+                "baseline_registration": 20,
+                "branch_ref": "refs/heads/review/numbers-01-04",
+                "prior_head": "7a2c94b1e6a283eee390b2faea5bc377c37c6baf",
+                "available_at_baseline": false,
+                "available_now": false,
+                "registration_unchanged": true
+              }
+            ]
+          }
+        },
+        {
+          "check": "All eight available older worktree heads and statuses are unchanged",
+          "result": "PASS",
+          "evidence": {
+            "available_old_worktrees": 8,
+            "comparison": "Actual current HEAD and raw porcelain status equal baseline for every available older worktree."
+          }
+        },
+        {
+          "check": "All four preexisting changed-file bytes and hashes remain unchanged",
+          "result": "PASS",
+          "evidence": [
+            {
+              "branch_ref": "refs/heads/docs/pilot-readiness",
+              "path": "docs/PILOT-READINESS.md",
+              "bytes": 11077,
+              "sha256": "9172c4789100c7d8ae61e5efb732fc4b01200d72be47266378f5bb61245314a7",
+              "matches_baseline": true
+            },
+            {
+              "branch_ref": "refs/heads/docs/pilot-readiness",
+              "path": "docs/handoffs/04-numbers.md",
+              "bytes": 8277,
+              "sha256": "96c96aaf58f960cfcb1f4890f483ec45717d78e052dee504d950cbff6dbe2503",
+              "matches_baseline": true
+            },
+            {
+              "branch_ref": "refs/heads/docs/pilot-readiness",
+              "path": "docs/handoffs/05-deuteronomy.md",
+              "bytes": 8440,
+              "sha256": "972e9e2a6e6d56b1bd733b4016cd11aa58bc08868ec3ebbfeee11fca431f07ff",
+              "matches_baseline": true
+            },
+            {
+              "branch_ref": "refs/heads/docs/pilot-readiness",
+              "path": "docs/handoffs/06-joshua.md",
+              "bytes": 8333,
+              "sha256": "ac5edd3ef74bc3aeb6bff99f7478ec764955707f92af9df393d657cf2651806b",
+              "matches_baseline": true
+            }
+          ]
+        },
+        {
+          "check": "Exactly two new worktrees were added without removing old registrations",
+          "result": "PASS",
+          "evidence": {
+            "total_registrations": 22,
+            "old_preserved": 20,
+            "new_additions": 2,
+            "total_available": 10,
+            "total_unavailable": 12
+          }
+        },
+        {
+          "check": "All preexisting local branches and historical tags retain their baseline targets",
+          "result": "PASS",
+          "evidence": {
+            "preexisting_head_or_tag_refs_checked": 25,
+            "mismatches": []
+          }
+        }
+      ],
+      "check_count": 13,
+      "passed": 13,
+      "failed": 0,
+      "findings": [],
+      "limitations": [
+        "Coordinator worktree is still preparing its next checkpoint; this report does not approve draft coordinator documents or claim main is already advanced.",
+        "No browser, edition, source, visual-inspection or preservation-bundle test repeated. Existing independent visual/evidence acceptance applies to identical published bytes.",
+        "Absolute historical workspace paths are intentionally omitted from this public-safe report; exact mapping is retained in the private baseline."
+      ]
+    }
+  },
+  "independent_visual_review": {
+    "reviewer": "/root/visual_reviewer",
+    "record_on_book_branch": "source/data/artwork-validation-numbers-01-04.json",
+    "public_record_sha256": "5eb1b164f6ae7ca7292e5fcda0eaff52dfc9f09825cdf0126f881ed668ecab58",
+    "original_independent_report_sha256": "e3c9fa60dc7824913f2c768d8039679b4edbe22e6fb7d12de4545ddeb418c51f",
+    "scope": "Independent actual visual inspection of all four final reader JPEGs and both full-size rendered SVG PNGs against the actual Numbers plans, complete four manuscripts and immutable Scripture. Corrected paintings were freshly viewed; unchanged accepted assets and rendered identities were hash-verified. Four concrete painting findings were resolved before acceptance. This is separate from structural validation and from historical editorial/source reviews.",
+    "scripture_read": [
+      "Numbers 1:1-54",
+      "Numbers 2:1-34",
+      "Numbers 3:1-51",
+      "Numbers 4:1-49",
+      "Numbers 7:1-9",
+      "Numbers 8:23-26",
+      "Numbers 10:11-36",
+      "Exodus 28:15-21",
+      "Exodus 25:10-15"
+    ],
+    "scripture_read_counts": {
+      "assigned": 188,
+      "supporting": 52,
+      "total_unique": 240
+    },
+    "painting_count": 4,
+    "rendered_svg_count": 2,
+    "findings": [
+      {
+        "finding_id": "NUM-VIS-001",
+        "severity": "minor",
+        "path": "assets/paintings/numbers-03.jpg",
+        "issue": "Initial Aaron breastpiece visibly used three rows of three stones.",
+        "reference": "Exodus 28:17-21",
+        "status": "resolved",
+        "resolution": "NUM-VIS-001 resolved after the corrected JPEG was freshly inspected: nine-stone panel corrected to four rows of three; silver-transfer and community scene retained."
+      },
+      {
+        "finding_id": "NUM-VIS-002",
+        "severity": "major",
+        "path": "assets/paintings/numbers-04.jpg",
+        "issue": "Initial gold fringe conflicted with wholly blue outer cloth; extra obscured body and unclear stave geometry obscured a coherent carrying moment. The load also appeared disproportionately large.",
+        "reference": "Numbers 4:5-20; Numbers 7:9; Exodus 25:10-15",
+        "status": "resolved",
+        "resolution": "First edit removed fringe, extra under-load body and oversized-box ambiguity, made the blue wrapping and two continuous staves clear. A subsequent separate hand finding was not concealed."
+      },
+      {
+        "finding_id": "NUM-VIS-003",
+        "severity": "minor",
+        "path": "assets/paintings/numbers-04.jpg",
+        "issue": "First corrected version still showed an extra hand at the far-right bearer, confirmed by a diagnostic crop.",
+        "reference": "Visual anatomical coherence of Numbers 4 transport scene",
+        "status": "resolved",
+        "resolution": "Second targeted edit leaves one connected raised support on the rear stave and one lowered arm/hand; final full-frame image was freshly viewed and accepted."
+      },
+      {
+        "finding_id": "NUM-VIS-004",
+        "severity": "minor",
+        "path": "assets/paintings/numbers-01.jpg",
+        "issue": "Closer diagnostic inspection resolved earlier uncertainty: initial oblique breastpiece had only three visible rows.",
+        "reference": "Exodus 28:17-21",
+        "status": "resolved",
+        "resolution": "NUM-VIS-004 resolved after the actual corrected JPEG was inspected: three-row breastpiece changed to four discernible rows while preserving partial occlusion and the census scene. No remaining visual acceptance defect observed within the stated limits."
+      }
+    ],
+    "remaining_acceptance_defects": [],
+    "limits": [
+      "Gemstone mineral/color identification, portrait likenesses, dress archaeology, exact ark dimensions and measured camp reconstruction are not certified. Numbers01 third breastpiece column remains partly occluded.",
+      "No source-series, audio/video or new teacher comparison occurred; historical teacher claims were read as prior evidence only.",
+      "Two SVGs were rendered by the producer using Inkscape and actual matching outputs inspected. No browser asset render, HTML/PDF chapter-edition render, complete-book integration or release acceptance is claimed.",
+      "PNG selected-master bytes and dimensions were checked locally; durable-copy and retained-version restore verification are coordinator responsibilities and are not inferred from local master files.",
+      "No separate human theological approval is claimed; reviewer is a separately named independent agent.",
+      "Acceptance applies only to the exact six asset hashes recorded here. Later asset changes require review of the changed scope."
+    ]
+  },
+  "generator_review": {
+    "report_sha256": "25a0ff8eb7ef9776037a799ec662011481bd3b3b40cc92f9033d15aeb6d3108d",
+    "report": {
+      "reviewer": "/root/preservation_audit",
+      "review_date": "2026-12-05",
+      "reviewed_utc": "2026-12-05T12:51:43.020351+00:00",
+      "scope": "Targeted coordinator-owned deterministic generator and production-evidence review; read-only for repository content. Two fresh isolated output runs were used for deterministic and output-boundary verification. No browser, offline chapter-edition, visual-render acceptance, teacher review or release tests performed.",
+      "status": "PASS",
+      "generator_path": "source/scripts/generate-numbers-01-04-visuals.mjs",
+      "generator_sha256": "c56472b2a986cf04f82b5515d62f8ed51111fcfd3dd7af7d3193ddf21304d8f9",
+      "production_evidence_sha256": "3161fc4dd59a11207bce2a15fb988eafcbde52ccaaeaec8993e0880bb6287ee1",
+      "checks": [
+        {
+          "check": "Current generator matches producer receipt",
+          "result": "PASS",
+          "evidence": {
+            "sha256": "c56472b2a986cf04f82b5515d62f8ed51111fcfd3dd7af7d3193ddf21304d8f9"
+          }
+        },
+        {
+          "check": "Only local Node built-ins imported",
+          "result": "PASS",
+          "evidence": {
+            "imports": [
+              "node:fs",
+              "node:path",
+              "node:crypto"
+            ]
+          }
+        },
+        {
+          "check": "No runtime network or process execution facility",
+          "result": "PASS",
+          "evidence": {
+            "method": "Full script inspection plus targeted forbidden-facility scan; generator constructs literal SVG strings and uses filesystem output only."
+          }
+        },
+        {
+          "check": "Help and invalid invocations do not write output",
+          "result": "PASS",
+          "evidence": {
+            "help_exit": 0,
+            "invalid_exits": [
+              2,
+              2,
+              2
+            ],
+            "files_created": 0
+          }
+        },
+        {
+          "check": "Explicit absolute and relative output directories resolve correctly",
+          "result": "PASS",
+          "evidence": {
+            "executions": 2,
+            "absolute_output_matches": true,
+            "relative_output_matches": true
+          }
+        },
+        {
+          "check": "Only the two assigned SVG filenames are written",
+          "result": "PASS",
+          "evidence": {
+            "generated_filenames": [
+              "numbers-camp-and-departure-order.svg",
+              "numbers-levitical-service-and-counts.svg"
+            ]
+          }
+        },
+        {
+          "check": "Unrelated output-directory content is preserved",
+          "result": "PASS",
+          "evidence": {
+            "sentinel_sha256": "55d3614cad9fae0f23a157421a65ac12f08e4b559143e7f9fc4ba09175f9b675"
+          }
+        },
+        {
+          "check": "Two isolated runs reproduce exact candidate SVG bytes",
+          "result": "PASS",
+          "evidence": [
+            {
+              "filename": "numbers-camp-and-departure-order.svg",
+              "bytes": 19400,
+              "sha256": "9272b3dd7e5496ee3609a2a42dc497ddbc9ff7a3d6749183a6ae0d77db0348bf",
+              "two_runs_byte_identical": true,
+              "matches_published_candidate": true,
+              "matches_producer_receipt": true,
+              "matches_own_receipt": true
+            },
+            {
+              "filename": "numbers-levitical-service-and-counts.svg",
+              "bytes": 20627,
+              "sha256": "758b5fc28e78d2ff1e023a9a0343f6bf20b02a2cd21f17c60656840b6e0ee71b",
+              "two_runs_byte_identical": true,
+              "matches_published_candidate": true,
+              "matches_producer_receipt": true,
+              "matches_own_receipt": true
+            }
+          ]
+        },
+        {
+          "check": "Actual byte hashes and sizes match both receipt sets",
+          "result": "PASS",
+          "evidence": {
+            "producer_receipt_sha256": "3161fc4dd59a11207bce2a15fb988eafcbde52ccaaeaec8993e0880bb6287ee1"
+          }
+        },
+        {
+          "check": "SVGs are valid XML with expected dimensions, text counts and accessible descriptions",
+          "result": "PASS",
+          "evidence": [
+            {
+              "filename": "numbers-camp-and-departure-order.svg",
+              "text_elements": 77,
+              "expected_text_elements": 77,
+              "dimensions": [
+                1560,
+                2280
+              ],
+              "expected_dimensions": [
+                1560,
+                2280
+              ],
+              "has_accessible_title_desc": true
+            },
+            {
+              "filename": "numbers-levitical-service-and-counts.svg",
+              "text_elements": 98,
+              "expected_text_elements": 98,
+              "dimensions": [
+                1560,
+                2245
+              ],
+              "expected_dimensions": [
+                1560,
+                2245
+              ],
+              "has_accessible_title_desc": true
+            }
+          ]
+        },
+        {
+          "check": "SVGs reference no external resources and contain no executable SVG content",
+          "result": "PASS",
+          "evidence": {
+            "resource_or_execution_entries": [],
+            "font_behavior": "DejaVu Sans, Arial, sans-serif is a local/system fallback list; no webfont or URL is embedded."
+          }
+        },
+        {
+          "check": "Camp labels and side assignments agree with actual plan/manuscript",
+          "result": "PASS",
+          "evidence": {
+            "reviewed_input_paths": [
+              "source/data/visuals-numbers-01-04.json",
+              "source/numbers-chapters/02.md",
+              "source/numbers-chapters/03.md"
+            ],
+            "manual_source_inspection": "Read four outer cards and four inner cards in generator, exact directions/tribes/totals and detached equal dimensions; source plan/manuscript passages agree."
+          }
+        },
+        {
+          "check": "Departure columns and separate ark notice preserve unresolved relationship",
+          "result": "PASS",
+          "evidence": {
+            "manual_source_inspection": "Broad order is five separate cards; Numbers 10 has six cards with Gershon/Merari before Reuben and Kohath after Reuben; the ark-leading callout has no connecting arrow. No measured outer footprint or census-proportional area is asserted."
+          }
+        },
+        {
+          "check": "Census figures and service counts preserve actual plan/manuscript qualifications",
+          "result": "PASS",
+          "evidence": {
+            "reviewed_input_paths": [
+              "source/data/visuals-numbers-01-04.json",
+              "source/numbers-chapters/01.md",
+              "source/numbers-chapters/03.md",
+              "source/numbers-chapters/04.md"
+            ],
+            "manual_source_inspection": "Family totals, stated total, redemption calculation, demographic caveat, 30–50 versus 25 and post-fifty qualification are explicit; priest/Levite duties and Eleazar/Ithamar oversight remain distinct."
+          }
+        },
+        {
+          "check": "Existing shared scripts and edition configuration are unchanged",
+          "result": "PASS",
+          "evidence": {
+            "tracked_diff_paths_at_review": [
+              "docs/handoffs/00-coordination.md"
+            ],
+            "new_generator_only": "source/scripts/generate-numbers-01-04-visuals.mjs"
+          }
+        },
+        {
+          "check": "Coordinator explicitly owned generator before delegation",
+          "result": "PASS",
+          "evidence": {
+            "record": "docs/handoffs/00-coordination.md active Numbers visual assignment"
+          }
+        },
+        {
+          "check": "Review left generator bytes unchanged",
+          "result": "PASS",
+          "evidence": {
+            "sha256": "c56472b2a986cf04f82b5515d62f8ed51111fcfd3dd7af7d3193ddf21304d8f9"
+          }
+        }
+      ],
+      "check_count": 17,
+      "passed": 17,
+      "findings": [],
+      "limits": [
+        "Actual SVG layout/Scripture visual acceptance belongs to separately named visual reviewer; this review confirms generation and source-label contracts, not that every rendered glyph is correct.",
+        "Explicit output directory is caller-selected; the two fixed SVG filenames are intentionally overwritten when rerun there. Existing unrelated files are retained.",
+        "No new or old private bundle was retrieved or created by this review."
+      ]
+    }
+  },
+  "independent_evidence_review": {
+    "report_sha256": "bb41b8f2fd2a3669d48d366b3282e060df7e3d3a3c765fa4042135aaf7383b46",
+    "report": {
+      "schema_version": 1,
+      "reviewer": "/root/preservation_audit",
+      "review_date": "2026-12-05",
+      "reviewed_utc": "2026-12-05T13:04:27.751292+00:00",
+      "status": "PASS-with-explicit-independent-copy-gap",
+      "scope": "Independent read-only prepublication evidence/full-diff/preservation review of the exact ten-path Numbers visual candidate. Actual visual acceptance belongs to /root/visual_reviewer; this review verifies its evidence and asset hashes, full public changes, production chains, retained-version restoration, unchanged historical inputs and final explicit-pilot report applicability. No new source/theological pass, image inspection, browser, offline chapter-edition, full-edition or release test claimed.",
+      "content_start_commit": "5b49a18f680658a2082c7ce98318732f427e5160",
+      "coordinator_start_commit": "f2c4372310c55b9e70b870ef9e7ba611345456b7",
+      "checks": [
+        {
+          "check": "Exact allowed-path boundary",
+          "result": "PASS",
+          "evidence": {
+            "changed_paths": [
+              "assets/numbers-camp-and-departure-order.svg",
+              "assets/numbers-levitical-service-and-counts.svg",
+              "assets/paintings/numbers-01.jpg",
+              "assets/paintings/numbers-02.jpg",
+              "assets/paintings/numbers-03.jpg",
+              "assets/paintings/numbers-04.jpg",
+              "docs/handoffs/04-numbers.md",
+              "source/data/artwork-plan-numbers-01-04.json",
+              "source/data/artwork-validation-numbers-01-04.json",
+              "source/data/visuals-numbers-01-04.json"
+            ],
+            "allowed_count": 10,
+            "unexpected": [],
+            "missing": []
+          }
+        },
+        {
+          "check": "Diff has no whitespace errors",
+          "result": "PASS",
+          "evidence": {
+            "scope": "All tracked changes against content start; untracked JSON/SVG text separately read."
+          }
+        },
+        {
+          "check": "All unowned baseline files retain exact bytes and executable mode",
+          "result": "PASS",
+          "evidence": {
+            "files_compared": 640,
+            "changed_bytes": [],
+            "changed_modes": []
+          }
+        },
+        {
+          "check": "Historical manuscripts, independent review, comparison and KJV preserved",
+          "result": "PASS",
+          "evidence": {
+            "identities": [
+              {
+                "path": "source/numbers-chapters/01.md",
+                "bytes": 11632,
+                "sha256": "b4a4af921ccdca9b81c9eb2435c2d739606863e5c0dc5c175e4c055b37313457"
+              },
+              {
+                "path": "source/numbers-chapters/02.md",
+                "bytes": 12476,
+                "sha256": "63e7a6c0fa4d7bad0666ef5e8192ebf25d73ef4a18bad92f7c70dcd2ca3d6731"
+              },
+              {
+                "path": "source/numbers-chapters/03.md",
+                "bytes": 13146,
+                "sha256": "633c64e2e1381d9e3dc23d007ba3712512231318fad5747f5de8336ec389a4db"
+              },
+              {
+                "path": "source/numbers-chapters/04.md",
+                "bytes": 12998,
+                "sha256": "5b414801b74a305f0f2d5d6dd620c46aa9e90c67e8913014f199ddc46b76060a"
+              },
+              {
+                "path": "source/data/review-numbers-01-04.json",
+                "bytes": 25865,
+                "sha256": "2289482e1f2b1a4e2bf92a9a8b0c489302e3295d6a46575d1f0232ba0569debc"
+              },
+              {
+                "path": "source/data/comparison-numbers-01-04.json",
+                "bytes": 63605,
+                "sha256": "e8d05a5a3ea07093bd8b1caef8d7ed75568b470f811d5e92dc79bf6255668086"
+              },
+              {
+                "path": "source/data/TEXT-PCE.txt",
+                "bytes": 4492936,
+                "sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5"
+              }
+            ]
+          }
+        },
+        {
+          "check": "Prior handoff preserved byte-for-byte beneath new six-field handoff",
+          "result": "PASS",
+          "evidence": {
+            "prior_handoff_bytes": 17428,
+            "prior_handoff_sha256": "c47a3def7f8c382ff3463e55b629a1d2487acad33aa591b7f44fc5f7d4dbf88e",
+            "current_handoff_sha256": "8bc7c2a1d93daf185f32ecd6483a2e0429a70911eb0a91b1438ac0881c93ddb8"
+          }
+        },
+        {
+          "check": "Partial-edition isolation and canonical IDs retained",
+          "result": "PASS",
+          "evidence": {
+            "edition_configuration_unchanged": true,
+            "canonical_ids": [
+              "P0674",
+              "P0687",
+              "P0688"
+            ],
+            "aggregate_and_shared_output_integrity": "Covered by complete unowned baseline-byte comparison."
+          }
+        },
+        {
+          "check": "Original artistic prompts, limits, captions, source IDs and diagram design retained",
+          "result": "PASS",
+          "evidence": {
+            "artworks": 4,
+            "diagrams": 2,
+            "changed_existing_metadata_fields": [
+              "artwork status",
+              "artwork production_scope",
+              "diagram status"
+            ]
+          }
+        },
+        {
+          "check": "Separate reviewer identity and exact independent-report hash",
+          "result": "PASS",
+          "evidence": {
+            "reviewer": "/root/visual_reviewer",
+            "producer": "/root",
+            "diagram_producer": "/root/diagram_producer",
+            "report_sha256": "e3c9fa60dc7824913f2c768d8039679b4edbe22e6fb7d12de4545ddeb418c51f"
+          }
+        },
+        {
+          "check": "Public acceptance retains every independently recorded review value",
+          "result": "PASS",
+          "evidence": {
+            "scope": "All independent top-level, artwork, diagram, finding, limitation and supporting-evidence values; coordinator additions remain separate."
+          }
+        },
+        {
+          "check": "Four real visual findings and illustrative limits remain explicit",
+          "result": "PASS",
+          "evidence": {
+            "findings": [
+              {
+                "id": "NUM-VIS-001",
+                "severity": "minor",
+                "status": "resolved"
+              },
+              {
+                "id": "NUM-VIS-002",
+                "severity": "major",
+                "status": "resolved"
+              },
+              {
+                "id": "NUM-VIS-003",
+                "severity": "minor",
+                "status": "resolved"
+              },
+              {
+                "id": "NUM-VIS-004",
+                "severity": "minor",
+                "status": "resolved"
+              }
+            ],
+            "scope": "Rely on named reviewer actual image inspection at matching hashes; this evidence review does not claim another visual inspection."
+          }
+        },
+        {
+          "check": "All six historical source dispositions and concrete next actions retained exactly",
+          "result": "PASS",
+          "evidence": {
+            "finding_ids": [
+              "NUM-REV-006",
+              "NUM-REV-007",
+              "NUM-REV-008",
+              "NUM-REV-009",
+              "NUM-REV-010",
+              "NUM-REV-011"
+            ],
+            "major_unresolved": "NUM-REV-006"
+          }
+        },
+        {
+          "check": "Reader/master identity and direct JPEG encoding: numbers-01",
+          "result": "PASS",
+          "evidence": {
+            "id": "numbers-01",
+            "reader_sha256": "4d913b11e64f99bd5505f747d75f36781b0baabd503f01cb0017471afad6b43e",
+            "reader_bytes": 1016652,
+            "dimensions": [
+              1672,
+              941
+            ],
+            "master_sha256": "200bf084a1fd9a8da6e208fe354aa49fef8bdb33b11727c16779321d7f5882b1",
+            "master_bytes": 3322184,
+            "jpeg_encoding_reproduced_exactly": true
+          }
+        },
+        {
+          "check": "Reader/master identity and direct JPEG encoding: numbers-02",
+          "result": "PASS",
+          "evidence": {
+            "id": "numbers-02",
+            "reader_sha256": "03f719ef8da617ec9b1f72299f7d520f252f6125fe1808b4c8deb42611196cc2",
+            "reader_bytes": 1142034,
+            "dimensions": [
+              1672,
+              941
+            ],
+            "master_sha256": "871621fa057f418c5045a1bc453f11c87351c04f09ec579ab490068c075d4cd6",
+            "master_bytes": 3731048,
+            "jpeg_encoding_reproduced_exactly": true
+          }
+        },
+        {
+          "check": "Reader/master identity and direct JPEG encoding: numbers-03",
+          "result": "PASS",
+          "evidence": {
+            "id": "numbers-03",
+            "reader_sha256": "61d7ef60140d4eb04eed68c299ae58a16ed03dc697ba95f998ba27e76ebcd7d0",
+            "reader_bytes": 943029,
+            "dimensions": [
+              1672,
+              941
+            ],
+            "master_sha256": "7f2a407a8c3e5a3185d3d53fba829565354ffeaaebbb3c9181098aeefd06cddd",
+            "master_bytes": 3147262,
+            "jpeg_encoding_reproduced_exactly": true
+          }
+        },
+        {
+          "check": "Reader/master identity and direct JPEG encoding: numbers-04",
+          "result": "PASS",
+          "evidence": {
+            "id": "numbers-04",
+            "reader_sha256": "ba8d6ba1372069800b60074cd39fa82e14c9dcd38f15d9de03e1c77dd9218d06",
+            "reader_bytes": 995214,
+            "dimensions": [
+              1671,
+              941
+            ],
+            "master_sha256": "d9b57f5e2eb598a2e24db609b7d2765a95ba494a4f4e639b728382f9b57229c0",
+            "master_bytes": 3126490,
+            "jpeg_encoding_reproduced_exactly": true
+          }
+        },
+        {
+          "check": "SVG/render/independent-review identity: numbers-camp-and-departure-order.svg",
+          "result": "PASS",
+          "evidence": {
+            "asset_sha256": "9272b3dd7e5496ee3609a2a42dc497ddbc9ff7a3d6749183a6ae0d77db0348bf",
+            "render_sha256": "47956635f6de1ed32f2d5efd578775408432d4e92d9edaab9a6fe4a94a7f75a3",
+            "dimensions": [
+              1560,
+              2280
+            ],
+            "source_label_contract": "Previously reviewed independently in generator-review.json; generator/output hashes remain identical."
+          }
+        },
+        {
+          "check": "SVG/render/independent-review identity: numbers-levitical-service-and-counts.svg",
+          "result": "PASS",
+          "evidence": {
+            "asset_sha256": "758b5fc28e78d2ff1e023a9a0343f6bf20b02a2cd21f17c60656840b6e0ee71b",
+            "render_sha256": "83ad316424de5d668317488aedcb8231edc941a1a4d557bfcc7e88e8d400f53f",
+            "dimensions": [
+              1560,
+              2245
+            ],
+            "source_label_contract": "Previously reviewed independently in generator-review.json; generator/output hashes remain identical."
+          }
+        },
+        {
+          "check": "Previous generator review remains applicable",
+          "result": "PASS",
+          "evidence": {
+            "generator_sha256": "c56472b2a986cf04f82b5515d62f8ed51111fcfd3dd7af7d3193ddf21304d8f9",
+            "prior_checks": 17
+          }
+        },
+        {
+          "check": "Fresh explicit pilot result matches actual bounded scope",
+          "result": "PASS",
+          "evidence": {
+            "report_sha256": "84d6ba3b65a3bad95a64e82297e12e9d832aaa443451c6b7ec67afc3ff9bf378",
+            "verses": 188,
+            "references": 534,
+            "issues": 0,
+            "validation_mode": "pilot-draft",
+            "report_location": "Outside repository; not a full-edition check."
+          }
+        },
+        {
+          "check": "All 21 pilot input hashes and byte sizes still match",
+          "result": "PASS",
+          "evidence": [
+            {
+              "path": "assets/kjv-data.js",
+              "sha256": "bb35796b232a41e23c8e323092873a45889063383ce5d44ebc70a34d4b20e26d",
+              "matches": true
+            },
+            {
+              "path": "assets/numbers-camp-and-departure-order.svg",
+              "sha256": "9272b3dd7e5496ee3609a2a42dc497ddbc9ff7a3d6749183a6ae0d77db0348bf",
+              "matches": true
+            },
+            {
+              "path": "assets/numbers-levitical-service-and-counts.svg",
+              "sha256": "758b5fc28e78d2ff1e023a9a0343f6bf20b02a2cd21f17c60656840b6e0ee71b",
+              "matches": true
+            },
+            {
+              "path": "assets/paintings/numbers-01.jpg",
+              "sha256": "4d913b11e64f99bd5505f747d75f36781b0baabd503f01cb0017471afad6b43e",
+              "matches": true
+            },
+            {
+              "path": "assets/paintings/numbers-02.jpg",
+              "sha256": "03f719ef8da617ec9b1f72299f7d520f252f6125fe1808b4c8deb42611196cc2",
+              "matches": true
+            },
+            {
+              "path": "assets/paintings/numbers-03.jpg",
+              "sha256": "61d7ef60140d4eb04eed68c299ae58a16ed03dc697ba95f998ba27e76ebcd7d0",
+              "matches": true
+            },
+            {
+              "path": "assets/paintings/numbers-04.jpg",
+              "sha256": "ba8d6ba1372069800b60074cd39fa82e14c9dcd38f15d9de03e1c77dd9218d06",
+              "matches": true
+            },
+            {
+              "path": "source/data/artwork-plan-numbers-01-04.json",
+              "sha256": "502394f61809312b71996afdea9e60e83ed8361b43fcfa3a2eaf35cc6bfd8620",
+              "matches": true
+            },
+            {
+              "path": "source/data/artwork-plan.json",
+              "sha256": "8687f3670baa028c4d5020f2a1ba8153bd6ec785e0e05000d0d58a344f850267",
+              "matches": true
+            },
+            {
+              "path": "source/data/artwork-validation-numbers-01-04.json",
+              "sha256": "5eb1b164f6ae7ca7292e5fcda0eaff52dfc9f09825cdf0126f881ed668ecab58",
+              "matches": true
+            },
+            {
+              "path": "source/data/numbers-audit-01-04.json",
+              "sha256": "71954de82b9e6e09017b643ded838f0340bf1dd95211008185ca52e545fa30bc",
+              "matches": true
+            },
+            {
+              "path": "source/data/prophecy-numbers-01-04.json",
+              "sha256": "3de1231d64d17e78170a18f70db288e9ed022de2832f26b451b4ac3d04cdf7f4",
+              "matches": true
+            },
+            {
+              "path": "source/data/prophecy-register.json",
+              "sha256": "8957f1ad1c238a739ace157d789e3fb7c3d1f96beb53439584f3f0b8c80695c6",
+              "matches": true
+            },
+            {
+              "path": "source/data/research-numbers-01-04.json",
+              "sha256": "832e3d305ed02e982f67b83c78bf0bcec7d6642af29bdfb32adc83a77b74c46a",
+              "matches": true
+            },
+            {
+              "path": "source/data/TEXT-PCE.txt",
+              "sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5",
+              "matches": true
+            },
+            {
+              "path": "source/data/visuals-numbers-01-04.json",
+              "sha256": "2277900cbe45d29c5ff18d3aa3d467a24fae7eea96b8c81214285edee5f61089",
+              "matches": true
+            },
+            {
+              "path": "source/numbers-chapters/01.md",
+              "sha256": "b4a4af921ccdca9b81c9eb2435c2d739606863e5c0dc5c175e4c055b37313457",
+              "matches": true
+            },
+            {
+              "path": "source/numbers-chapters/02.md",
+              "sha256": "63e7a6c0fa4d7bad0666ef5e8192ebf25d73ef4a18bad92f7c70dcd2ca3d6731",
+              "matches": true
+            },
+            {
+              "path": "source/numbers-chapters/03.md",
+              "sha256": "633c64e2e1381d9e3dc23d007ba3712512231318fad5747f5de8336ec389a4db",
+              "matches": true
+            },
+            {
+              "path": "source/numbers-chapters/04.md",
+              "sha256": "5b414801b74a305f0f2d5d6dd620c46aa9e90c67e8913014f199ddc46b76060a",
+              "matches": true
+            },
+            {
+              "path": "validator:assets/app.js",
+              "sha256": "d1272a6f1bf2013af78d3c5514268b4c5cac4285f84e3f878beb4ae9e731068c",
+              "matches": true
+            }
+          ]
+        },
+        {
+          "check": "Three validator implementation identities remain unchanged",
+          "result": "PASS",
+          "evidence": [
+            {
+              "path": "source/scripts/validate-pilot.mjs",
+              "sha256": "7570968a9635ed95c0386bcca1116672a3a670a9329fc4019c3267b072928c62",
+              "matches_content_start": true,
+              "matches_current_main": true
+            },
+            {
+              "path": "source/scripts/scripture.mjs",
+              "sha256": "d090114eecbec53138aaa3924ea74702c20856df59f349ff10689c2d0e6cf6b9",
+              "matches_content_start": true,
+              "matches_current_main": true
+            },
+            {
+              "path": "assets/app.js",
+              "sha256": "d1272a6f1bf2013af78d3c5514268b4c5cac4285f84e3f878beb4ae9e731068c",
+              "matches_content_start": true,
+              "matches_current_main": true
+            }
+          ]
+        },
+        {
+          "check": "Generic pending labels remain unchanged and are explained separately",
+          "result": "PASS",
+          "evidence": {
+            "pending": [
+              "teacher_comparison",
+              "independent_editorial_review",
+              "chapter_edition_rendering",
+              "private_asset_backup_restore",
+              "artwork_generation_review"
+            ],
+            "separate_acceptance": "Actual final image review, preservation scope and fuller editorial/edition gaps are distinguished."
+          }
+        },
+        {
+          "check": "Actual archive identity matches public preservation record",
+          "result": "PASS",
+          "evidence": {
+            "archive": "Bible-Study-Guide-Numbers-01-04-private-visuals-2026-12-05.zip",
+            "bytes": 34376963,
+            "sha256": "9daadfbc871da67908cd960d5e19ff46a08b6dd88ed26f6c90a5fdde937fb274"
+          }
+        },
+        {
+          "check": "Archive structure, CRC and exact membership are valid",
+          "result": "PASS",
+          "evidence": {
+            "members": 38,
+            "payload_entries": 35,
+            "safe_regular_unique_paths": true,
+            "crc": "PASS"
+          }
+        },
+        {
+          "check": "All 35 inventoried payloads verify to 35,032,781 bytes",
+          "result": "PASS",
+          "evidence": {
+            "payload_files": 35,
+            "payload_bytes": 35032781,
+            "mismatches": []
+          }
+        },
+        {
+          "check": "All 37 checksum-list entries match archive bytes",
+          "result": "PASS",
+          "evidence": {
+            "entries": 37,
+            "manifest_and_readme_included": true
+          }
+        },
+        {
+          "check": "All 38 extracted retained-version members match exact archive bytes",
+          "result": "PASS",
+          "evidence": {
+            "extracted_members": 38,
+            "comparison": "Actual extracted bytes compared to each ZIP member."
+          }
+        },
+        {
+          "check": "Original relative paths and generation/QA provenance accompany every payload",
+          "result": "PASS",
+          "evidence": {
+            "inventoried_payloads": 35,
+            "scope": "Original generation filenames retained for all eight PNG outputs; source-relative QA and prior reader paths retained."
+          }
+        },
+        {
+          "check": "Restored ZIP is byte-identical to original archive",
+          "result": "PASS",
+          "evidence": {
+            "bytes": 34376963,
+            "sha256": "9daadfbc871da67908cd960d5e19ff46a08b6dd88ed26f6c90a5fdde937fb274"
+          }
+        },
+        {
+          "check": "Actual retained save succeeded with matching filename, size and metadata",
+          "result": "PASS",
+          "evidence": {
+            "save_status": "succeeded",
+            "save_operation": "create_library_file",
+            "bytes": 34376963,
+            "xattrs_verified": true,
+            "private_identifiers": "Inspected but omitted from public review evidence."
+          }
+        },
+        {
+          "check": "Restore receipt selects the exact saved backing file and version zero",
+          "result": "PASS",
+          "evidence": {
+            "same_backing_file": true,
+            "same_retained_identity": true,
+            "same_version": 0,
+            "restored_bytes_verified": true
+          }
+        },
+        {
+          "check": "Eight original generated PNGs are retained as four masters and four superseded variants",
+          "result": "PASS",
+          "evidence": {
+            "master_count": 4,
+            "superseded_png_count": 4,
+            "unique_generated_png_hashes": 8
+          }
+        },
+        {
+          "check": "Every generation/edit receipt, prompt hash, original output and edit input chain matches",
+          "result": "PASS",
+          "evidence": [
+            {
+              "id": "numbers-01",
+              "revision": 0,
+              "mode": "built-in generation",
+              "png_sha256": "21413708cd46c88d3e1ac3c523aa378602cb13350ea99e1c30e002f69da755fc",
+              "prompt_sha256": "db5c0a00f8cb2dfbe0e123f2cd1ca3739bcc792b15475dc1190c5c840a1b0d73",
+              "preserved_relative_path": "variants/numbers-01-initial.png",
+              "original_tool_output_exists_and_matches": true,
+              "input_identity_matches": true,
+              "matches": true
+            },
+            {
+              "id": "numbers-02",
+              "revision": 0,
+              "mode": "built-in generation",
+              "png_sha256": "871621fa057f418c5045a1bc453f11c87351c04f09ec579ab490068c075d4cd6",
+              "prompt_sha256": "fa81e8b6a5208e51bde1c8524c2b43331322ea56fb078fbfe42bed540637541b",
+              "preserved_relative_path": "masters/numbers-02.png",
+              "original_tool_output_exists_and_matches": true,
+              "input_identity_matches": true,
+              "matches": true
+            },
+            {
+              "id": "numbers-03",
+              "revision": 0,
+              "mode": "built-in generation",
+              "png_sha256": "3a24665bfb1e71bf92457480e574e8d76e1e259c1ec7fd3df44ab22b2852fc89",
+              "prompt_sha256": "6da307442f4953c01a235e7e417a4dda6034c74eac45587dbb51a2c1f6e4c029",
+              "preserved_relative_path": "variants/numbers-03-initial.png",
+              "original_tool_output_exists_and_matches": true,
+              "input_identity_matches": true,
+              "matches": true
+            },
+            {
+              "id": "numbers-04",
+              "revision": 0,
+              "mode": "built-in generation",
+              "png_sha256": "3348ca77f342d2dadc3763dea89d836763e50ab026b060669b4d0145ede871ea",
+              "prompt_sha256": "9f7db9b52be0ec07eef945f6716482a6f0ccfb9c7aef0888249e9f2e4bed7f20",
+              "preserved_relative_path": "variants/numbers-04-initial.png",
+              "original_tool_output_exists_and_matches": true,
+              "input_identity_matches": true,
+              "matches": true
+            },
+            {
+              "id": "numbers-03",
+              "revision": 1,
+              "mode": "built-in edit",
+              "png_sha256": "7f2a407a8c3e5a3185d3d53fba829565354ffeaaebbb3c9181098aeefd06cddd",
+              "prompt_sha256": "c16dbdcd9ea6e76101df4298b8ebb1ff8b2904e00f1bcbf9b8e4c19cf1331ef6",
+              "preserved_relative_path": "masters/numbers-03.png",
+              "original_tool_output_exists_and_matches": true,
+              "input_identity_matches": true,
+              "matches": true
+            },
+            {
+              "id": "numbers-04",
+              "revision": 1,
+              "mode": "built-in edit",
+              "png_sha256": "6e52e286bd129ebe78a4a78b619beb6fb6cf8051d6ff8396f43dd80fee791beb",
+              "prompt_sha256": "f17423584d0255296e0a4efb00b91c54366a065385ea2d2572a9b078148e3236",
+              "preserved_relative_path": "variants/numbers-04-revision-1.png",
+              "original_tool_output_exists_and_matches": true,
+              "input_identity_matches": true,
+              "matches": true
+            },
+            {
+              "id": "numbers-01",
+              "revision": 1,
+              "mode": "built-in edit",
+              "png_sha256": "200bf084a1fd9a8da6e208fe354aa49fef8bdb33b11727c16779321d7f5882b1",
+              "prompt_sha256": "1c7ff9bbddc87e58c4f40b344183577652536a3aa35386a85522ed37fd735642",
+              "preserved_relative_path": "masters/numbers-01.png",
+              "original_tool_output_exists_and_matches": true,
+              "input_identity_matches": true,
+              "matches": true
+            },
+            {
+              "id": "numbers-04",
+              "revision": 2,
+              "mode": "built-in edit",
+              "png_sha256": "d9b57f5e2eb598a2e24db609b7d2765a95ba494a4f4e639b728382f9b57229c0",
+              "prompt_sha256": "5d8b90ac497ca311fdfe9c7533ef9f65a6598833d515acc237208f34e1ff6306",
+              "preserved_relative_path": "masters/numbers-04.png",
+              "original_tool_output_exists_and_matches": true,
+              "input_identity_matches": true,
+              "matches": true
+            }
+          ]
+        },
+        {
+          "check": "Actual tool-call totals are reported without invented cost or model claims",
+          "result": "PASS",
+          "evidence": {
+            "image_generations": 4,
+            "image_edits": 4,
+            "total": 8,
+            "vidiq_calls": 0,
+            "model_or_consumption_inferred": false
+          }
+        },
+        {
+          "check": "Archived review, producer and diagnostic evidence match actual originals",
+          "result": "PASS",
+          "evidence": {
+            "independent_report_sha256": "e3c9fa60dc7824913f2c768d8039679b4edbe22e6fb7d12de4545ddeb418c51f",
+            "supporting_evidence_files": 5
+          }
+        },
+        {
+          "check": "Public additions contain no private retention IDs, absolute storage paths or access tokens",
+          "result": "PASS",
+          "evidence": {
+            "matched_sensitive_pattern_categories": [],
+            "permitted_provenance": "Non-sensitive bundle IDs, original generated basenames, relative bundle paths, hashes and agent identities are intentional."
+          }
+        },
+        {
+          "check": "Private bundle remains incremental and preserves explicit independent-copy gaps",
+          "result": "PASS",
+          "evidence": {
+            "independent_durable_copies": 1,
+            "required": 2,
+            "fully_preserved": false,
+            "historical_source_bundles": "No retrieval/modification in this task is evidenced; each existing one-copy gap remains explicitly pending. No independent second destination was identified."
+          }
+        },
+        {
+          "check": "Handoff defines exact completed scope, next bounded assignment and stopping point",
+          "result": "PASS",
+          "evidence": {
+            "current_scope": "Numbers 1–4 visuals only",
+            "next_scope": "Deuteronomy 1–4 visuals; separately bounded and not begun",
+            "source_followup_priority": "Newly supplied authorized missing evidence, Numbers then Deuteronomy then Joshua."
+          }
+        },
+        {
+          "check": "All reviewed candidate bytes remained stable during evidence review",
+          "result": "PASS",
+          "evidence": {
+            "candidate_paths": 10
+          }
+        }
+      ],
+      "check_count": 39,
+      "passed": 39,
+      "failed": 0,
+      "findings": [],
+      "candidate_files": [
+        {
+          "path": "assets/numbers-camp-and-departure-order.svg",
+          "bytes": 19400,
+          "sha256": "9272b3dd7e5496ee3609a2a42dc497ddbc9ff7a3d6749183a6ae0d77db0348bf"
+        },
+        {
+          "path": "assets/numbers-levitical-service-and-counts.svg",
+          "bytes": 20627,
+          "sha256": "758b5fc28e78d2ff1e023a9a0343f6bf20b02a2cd21f17c60656840b6e0ee71b"
+        },
+        {
+          "path": "assets/paintings/numbers-01.jpg",
+          "bytes": 1016652,
+          "sha256": "4d913b11e64f99bd5505f747d75f36781b0baabd503f01cb0017471afad6b43e"
+        },
+        {
+          "path": "assets/paintings/numbers-02.jpg",
+          "bytes": 1142034,
+          "sha256": "03f719ef8da617ec9b1f72299f7d520f252f6125fe1808b4c8deb42611196cc2"
+        },
+        {
+          "path": "assets/paintings/numbers-03.jpg",
+          "bytes": 943029,
+          "sha256": "61d7ef60140d4eb04eed68c299ae58a16ed03dc697ba95f998ba27e76ebcd7d0"
+        },
+        {
+          "path": "assets/paintings/numbers-04.jpg",
+          "bytes": 995214,
+          "sha256": "ba8d6ba1372069800b60074cd39fa82e14c9dcd38f15d9de03e1c77dd9218d06"
+        },
+        {
+          "path": "docs/handoffs/04-numbers.md",
+          "bytes": 34123,
+          "sha256": "8bc7c2a1d93daf185f32ecd6483a2e0429a70911eb0a91b1438ac0881c93ddb8"
+        },
+        {
+          "path": "source/data/artwork-plan-numbers-01-04.json",
+          "bytes": 21907,
+          "sha256": "502394f61809312b71996afdea9e60e83ed8361b43fcfa3a2eaf35cc6bfd8620"
+        },
+        {
+          "path": "source/data/artwork-validation-numbers-01-04.json",
+          "bytes": 27546,
+          "sha256": "5eb1b164f6ae7ca7292e5fcda0eaff52dfc9f09825cdf0126f881ed668ecab58"
+        },
+        {
+          "path": "source/data/visuals-numbers-01-04.json",
+          "bytes": 11073,
+          "sha256": "2277900cbe45d29c5ff18d3aa3d467a24fae7eea96b8c81214285edee5f61089"
+        }
+      ],
+      "preservation": {
+        "archive": "Bible-Study-Guide-Numbers-01-04-private-visuals-2026-12-05.zip",
+        "bytes": 34376963,
+        "sha256": "9daadfbc871da67908cd960d5e19ff46a08b6dd88ed26f6c90a5fdde937fb274",
+        "zip_members": 38,
+        "payload_files": 35,
+        "payload_bytes": 35032781,
+        "checksum_entries": 37,
+        "crc": "PASS",
+        "membership": "PASS",
+        "payload_hashes": "PASS",
+        "checksum_list": "PASS",
+        "bundle_id": "BSG-NUM-01-04-VISUALS-2026-12-05",
+        "date": "2026-12-05",
+        "restore_completed_at_utc": "2026-12-05T13:00:41.437649+00:00",
+        "exact_retained_backing_file_and_version": true,
+        "version": 0,
+        "extracted_members_verified": 38,
+        "durable_private_copies": 1,
+        "required_independent_durable_copies": 2,
+        "second_independent_copy": "pending; no authorized independent destination available",
+        "fully_preserved": false,
+        "local_and_restored_copies_are_transient": true,
+        "historical_source_bundles_retrieved_or_modified": false
+      },
+      "limits": [
+        "Only one independent durable private visual copy is established; the second copy remains pending. The three older source bundles each retain their separate second-copy gap.",
+        "Coordinator draft placeholders were outside this review. Actual remote publication parent/tree/ref verification remains a later check.",
+        "No asset bytes or repository files were modified. JPEG encoding verification used memory only."
+      ]
+    }
+  },
+  "explicit_validation": {
+    "command": "node source/scripts/validate-pilot.mjs --book Numbers --chapters 1-4 --report-dir <outside-repository>/pilot-final",
+    "exit_code": 0,
+    "raw_report_sha256": "84d6ba3b65a3bad95a64e82297e12e9d832aaa443451c6b7ec67afc3ff9bf378",
+    "normalization": "Only input_root is normalized in this public copy. The original raw report hash identifies the actual run; generic pending labels are unchanged.",
+    "report": {
+      "validation_mode": "pilot-draft",
+      "status": "PASS",
+      "book": "Numbers",
+      "input_root": "<isolated Numbers worktree>",
+      "chapters": {
+        "start": 1,
+        "end": 4
+      },
+      "expected_verses": 188,
+      "reading_map_verses": 188,
+      "reviewed_verses": 188,
+      "complete_book": false,
+      "release_ready": false,
+      "reference_strings_checked": 534,
+      "kjv_sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5",
+      "files_checked": [
+        {
+          "path": "assets/kjv-data.js",
+          "bytes": 4409101,
+          "sha256": "bb35796b232a41e23c8e323092873a45889063383ce5d44ebc70a34d4b20e26d"
+        },
+        {
+          "path": "assets/numbers-camp-and-departure-order.svg",
+          "bytes": 19400,
+          "sha256": "9272b3dd7e5496ee3609a2a42dc497ddbc9ff7a3d6749183a6ae0d77db0348bf"
+        },
+        {
+          "path": "assets/numbers-levitical-service-and-counts.svg",
+          "bytes": 20627,
+          "sha256": "758b5fc28e78d2ff1e023a9a0343f6bf20b02a2cd21f17c60656840b6e0ee71b"
+        },
+        {
+          "path": "assets/paintings/numbers-01.jpg",
+          "bytes": 1016652,
+          "sha256": "4d913b11e64f99bd5505f747d75f36781b0baabd503f01cb0017471afad6b43e"
+        },
+        {
+          "path": "assets/paintings/numbers-02.jpg",
+          "bytes": 1142034,
+          "sha256": "03f719ef8da617ec9b1f72299f7d520f252f6125fe1808b4c8deb42611196cc2"
+        },
+        {
+          "path": "assets/paintings/numbers-03.jpg",
+          "bytes": 943029,
+          "sha256": "61d7ef60140d4eb04eed68c299ae58a16ed03dc697ba95f998ba27e76ebcd7d0"
+        },
+        {
+          "path": "assets/paintings/numbers-04.jpg",
+          "bytes": 995214,
+          "sha256": "ba8d6ba1372069800b60074cd39fa82e14c9dcd38f15d9de03e1c77dd9218d06"
+        },
+        {
+          "path": "source/data/artwork-plan-numbers-01-04.json",
+          "bytes": 21907,
+          "sha256": "502394f61809312b71996afdea9e60e83ed8361b43fcfa3a2eaf35cc6bfd8620"
+        },
+        {
+          "path": "source/data/artwork-plan.json",
+          "bytes": 239558,
+          "sha256": "8687f3670baa028c4d5020f2a1ba8153bd6ec785e0e05000d0d58a344f850267"
+        },
+        {
+          "path": "source/data/artwork-validation-numbers-01-04.json",
+          "bytes": 27546,
+          "sha256": "5eb1b164f6ae7ca7292e5fcda0eaff52dfc9f09825cdf0126f881ed668ecab58"
+        },
+        {
+          "path": "source/data/numbers-audit-01-04.json",
+          "bytes": 30185,
+          "sha256": "71954de82b9e6e09017b643ded838f0340bf1dd95211008185ca52e545fa30bc"
+        },
+        {
+          "path": "source/data/prophecy-numbers-01-04.json",
+          "bytes": 6742,
+          "sha256": "3de1231d64d17e78170a18f70db288e9ed022de2832f26b451b4ac3d04cdf7f4"
+        },
+        {
+          "path": "source/data/prophecy-register.json",
+          "bytes": 723860,
+          "sha256": "8957f1ad1c238a739ace157d789e3fb7c3d1f96beb53439584f3f0b8c80695c6"
+        },
+        {
+          "path": "source/data/research-numbers-01-04.json",
+          "bytes": 10869,
+          "sha256": "832e3d305ed02e982f67b83c78bf0bcec7d6642af29bdfb32adc83a77b74c46a"
+        },
+        {
+          "path": "source/data/TEXT-PCE.txt",
+          "bytes": 4492936,
+          "sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5"
+        },
+        {
+          "path": "source/data/visuals-numbers-01-04.json",
+          "bytes": 11073,
+          "sha256": "2277900cbe45d29c5ff18d3aa3d467a24fae7eea96b8c81214285edee5f61089"
+        },
+        {
+          "path": "source/numbers-chapters/01.md",
+          "bytes": 11632,
+          "sha256": "b4a4af921ccdca9b81c9eb2435c2d739606863e5c0dc5c175e4c055b37313457"
+        },
+        {
+          "path": "source/numbers-chapters/02.md",
+          "bytes": 12476,
+          "sha256": "63e7a6c0fa4d7bad0666ef5e8192ebf25d73ef4a18bad92f7c70dcd2ca3d6731"
+        },
+        {
+          "path": "source/numbers-chapters/03.md",
+          "bytes": 13146,
+          "sha256": "633c64e2e1381d9e3dc23d007ba3712512231318fad5747f5de8336ec389a4db"
+        },
+        {
+          "path": "source/numbers-chapters/04.md",
+          "bytes": 12998,
+          "sha256": "5b414801b74a305f0f2d5d6dd620c46aa9e90c67e8913014f199ddc46b76060a"
+        },
+        {
+          "path": "validator:assets/app.js",
+          "bytes": 7180,
+          "sha256": "d1272a6f1bf2013af78d3c5514268b4c5cac4285f84e3f878beb4ae9e731068c"
+        }
+      ],
+      "pending": [
+        "teacher_comparison",
+        "independent_editorial_review",
+        "chapter_edition_rendering",
+        "private_asset_backup_restore",
+        "artwork_generation_review"
+      ],
+      "scope": "Structural validation of only the selected manuscript, initial audit, source records, register proposals and visual plans. An initial author audit is not independent editorial review. Source metadata cannot prove a source was read or that an attribution is accurate. Reference scanning covers fully named citations and their numeric continuations; ambiguous shorthand still needs human review. Asset metadata does not certify visual accuracy, backup copies or restoration. No edition, release or completed book is asserted.",
+      "issues": [],
+      "errors": [],
+      "assigned_chapters": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "valid_reading_maps": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "valid_audits": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "draft_fragments": {
+        "audit": "source/data/numbers-audit-01-04.json",
+        "research": "source/data/research-numbers-01-04.json",
+        "prophecy": "source/data/prophecy-numbers-01-04.json",
+        "art": "source/data/artwork-plan-numbers-01-04.json",
+        "visuals": "source/data/visuals-numbers-01-04.json",
+        "review": "source/data/artwork-validation-numbers-01-04.json"
+      },
+      "artwork_status_counts": {
+        "planned": 0,
+        "generated": 0,
+        "reviewed": 4
+      }
+    },
+    "reuse_basis": "All 21 inputs and three validator implementation identities were independently rechecked after validation and match. Publishing an identical tree does not change their applicability."
+  },
+  "historical_preservation": {
+    "book_unowned_files_byte_and_mode_identical": 640,
+    "manuscripts": "All four entire manuscripts unchanged",
+    "historical_review_and_comparison": "Entire files unchanged",
+    "historical_total_review": {
+      "assigned_verses": 432,
+      "resolved": 13,
+      "deferred": 10,
+      "blocking": 0
+    },
+    "numbers_deferred_dispositions": [
+      {
+        "finding_id": "NUM-REV-006",
+        "prior_severity": "major",
+        "status": "deferred",
+        "conclusion": "7,500 + 8,600 + 6,200 = 22,300; verse 39 gives 22,000. The text does not identify 300 excluded firstborn Levites. Preserve the discrepancy and the clear 22,273 − 22,000 = 273; 273 × 5 = 1,365 redemption arithmetic.",
+        "next_action": "When authorized Session 2 or handbook treatment of Numbers 3 is available, capture the exact explanation for the 300-person difference and test whether its firstborn-Levite exclusion is stated or inferred. The proposed category must not be treated as an explicitly recorded count.",
+        "visual_effect": "No source-supported reconciliation is added by this visual milestone; historical comparison/review bytes are preserved."
+      },
+      {
+        "finding_id": "NUM-REV-007",
+        "prior_severity": "minor",
+        "status": "deferred",
+        "conclusion": "The womb-opening firstborn definition and one-month minimum are explicit; no demographic model is supplied. The existing manuscript correctly declines to assert a household multiplier or post-exodus-only births.",
+        "next_action": "Review a specifically identified treatment of Numbers 3:40–43, recording its assumed maternal-firstborn population, birth window, survival and census eligibility. Seek any needed demographic evidence before adopting a multiplier or births-since-exodus restriction.",
+        "visual_effect": "No source-supported reconciliation is added by this visual milestone; historical comparison/review bytes are preserved."
+      },
+      {
+        "finding_id": "NUM-REV-008",
+        "prior_severity": "minor",
+        "status": "deferred",
+        "conclusion": "Deuel appears in Numbers 1:14 and 10:20; Reuel in 2:14. The shared Eliasaph/Gad context is explicit, but a reason for the difference remains unestablished.",
+        "next_action": "Review a precise explanation at Numbers 1:14/2:14 and compare Numbers 10:20. If it depends on spelling or textual witnesses, verify those witnesses separately; preserve both KJV readings.",
+        "visual_effect": "No source-supported reconciliation is added by this visual milestone; historical comparison/review bytes are preserved."
+      },
+      {
+        "finding_id": "NUM-REV-009",
+        "prior_severity": "minor",
+        "status": "deferred",
+        "conclusion": "Numbers 4 uses thirty-to-fifty; Numbers 8 gives twenty-five entry and post-fifty assistance. A five-year apprenticeship remains an inference, not an explicit rule in these texts.",
+        "next_action": "Review a specific source treatment of Numbers 4’s age limits beside Numbers 8:23–26. Record whether an apprenticeship or different task assignment is an inferred harmonization and what evidence supports it.",
+        "visual_effect": "No source-supported reconciliation is added by this visual milestone; historical comparison/review bytes are preserved."
+      },
+      {
+        "finding_id": "NUM-REV-010",
+        "prior_severity": "minor",
+        "status": "deferred",
+        "conclusion": "The two 603,550 statements are explicit; Exodus records silver accounting and Numbers a dated military registration. Their precise administrative relationship remains unstated.",
+        "next_action": "Review Session 1 or authorized notes on Numbers 1 with Exodus 30:11–16/38:25–28. Identify the evidence for separate counting, reused registration or another mechanism; do not invent a new collection or dated administrative process.",
+        "visual_effect": "No source-supported reconciliation is added by this visual milestone; historical comparison/review bytes are preserved."
+      },
+      {
+        "finding_id": "NUM-REV-011",
+        "prior_severity": "minor",
+        "status": "deferred",
+        "conclusion": "General departure ranks and the ark-leading notice are both retained. No unique reconstructed procession, second ark or measured distance is established by the reviewed material.",
+        "next_action": "Review a specific treatment of Numbers 2:17 and 10:17–21,33–36 as context for this pilot. Preserve both notices and distinguish a sequence proposal from an explicit location/distance or a second-ark claim.",
+        "visual_effect": "No source-supported reconciliation is added by this visual milestone; historical comparison/review bytes are preserved."
+      }
+    ],
+    "major_unresolved": "NUM-REV-006",
+    "unchanged_canonical_ids": [
+      "P0674",
+      "P0687",
+      "P0688"
+    ],
+    "immutable_kjv_sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5",
+    "partial_books_remain_unregistered": true,
+    "historical_qa_records_rewritten": false
+  },
+  "private_preservation": {
+    "new_visual_bundle": {
+      "archive": "Bible-Study-Guide-Numbers-01-04-private-visuals-2026-12-05.zip",
+      "bytes": 34376963,
+      "sha256": "9daadfbc871da67908cd960d5e19ff46a08b6dd88ed26f6c90a5fdde937fb274",
+      "zip_members": 38,
+      "payload_files": 35,
+      "payload_bytes": 35032781,
+      "checksum_entries": 37,
+      "crc": "PASS",
+      "membership": "PASS",
+      "payload_hashes": "PASS",
+      "checksum_list": "PASS",
+      "bundle_id": "BSG-NUM-01-04-VISUALS-2026-12-05",
+      "date": "2026-12-05",
+      "restore_completed_at_utc": "2026-12-05T13:00:41.437649+00:00",
+      "exact_retained_backing_file_and_version": true,
+      "version": 0,
+      "extracted_members_verified": 38,
+      "durable_private_copies": 1,
+      "required_independent_durable_copies": 2,
+      "second_independent_copy": "pending; no authorized independent destination available",
+      "fully_preserved": false,
+      "local_and_restored_copies_are_transient": true,
+      "historical_source_bundles_retrieved_or_modified": false,
+      "associated_published_book_commit": "26bc82b0fc09135e85557f21bd5e6f650559f686"
+    },
+    "earlier_bundles": [
+      {
+        "bundle_id": "BSG-NUM-01-04-SOURCES-2026-12-04",
+        "archive": "Bible-Study-Guide-Numbers-01-04-private-sources-2026-12-04.zip",
+        "bytes": 229048,
+        "sha256": "ef61d8613bc533b0af965241a5efe023aef90e3d15cb2128a02e0e9a6809825d",
+        "zip_members": 37,
+        "payload_files": 34,
+        "associated_source_commit": "5b49a18f680658a2082c7ce98318732f427e5160",
+        "durable_private_copies": 1,
+        "required_independent_durable_copies": 2,
+        "fully_preserved": false,
+        "exact_retained_version_restored": true,
+        "second_copy": "pending",
+        "scope": "Carried forward from published source-checkpoint evidence; not retrieved or modified in this visual milestone."
+      },
+      {
+        "bundle_id": "BSG-DEU-01-04-SOURCES-2026-12-05",
+        "archive": "Bible-Study-Guide-Deuteronomy-01-04-private-sources-2026-12-05.zip",
+        "bytes": 249361,
+        "sha256": "7cb5a0f9ddea30deecaff990ac7dd3851ff602dca2ea5f27b163c179d7547bce",
+        "zip_members": 43,
+        "payload_files": 40,
+        "payload_bytes": 778635,
+        "checksum_entries": 42,
+        "associated_source_commit": "811a67ea0af78399434df9b20944bf410816e4c7",
+        "durable_private_copies": 1,
+        "required_independent_durable_copies": 2,
+        "fully_preserved": false,
+        "exact_retained_version_restored": true,
+        "second_copy": "pending",
+        "scope": "Carried forward from published source-checkpoint evidence; not retrieved or modified in this visual milestone."
+      },
+      {
+        "bundle_id": "BSG-JOS-01-04-SOURCES-2026-12-05",
+        "archive": "Bible-Study-Guide-Joshua-01-04-private-sources-2026-12-05.zip",
+        "bytes": 541470,
+        "sha256": "00f9e300b0e344696482fc8bded8b3b7f736fda6023bdfd54908cdf6c0fb82d8",
+        "zip_members": 52,
+        "payload_files": 49,
+        "payload_bytes": 2196655,
+        "checksum_entries": 51,
+        "associated_source_commit": "ac5e0f417804639c94a287b6aad365c18f0657b8",
+        "durable_private_copies": 1,
+        "required_independent_durable_copies": 2,
+        "fully_preserved": false,
+        "exact_retained_version_restored": true,
+        "second_copy": "pending",
+        "scope": "Carried forward from published source-checkpoint evidence; not retrieved or modified in this visual milestone."
+      }
+    ],
+    "copies_policy": "Two independently durable copies are required per bundle. Public Git, worktrees, caches and temporary restores are not second private backups.",
+    "raw_private_material_published": false
+  },
+  "unchanged_frozen_rebuild": {
+    "filename": "Bible-Study-Guide-1.3.0-rebuild-2026-12-04.zip",
+    "sha256": "279b4829b4152bf74f20f9888222ae44b87b1e2f3d4498a8cfd4e3493097728d",
+    "archive_source": "9de1d979154857b741279bcd55511ee9fa8fd272"
+  },
+  "next_action": {
+    "assignment": "Deuteronomy 1–4 visual production and independent visual review",
+    "contract": "docs/PILOT-TEACHER-COMPARISON.md#next-separately-bounded-assignment-deuteronomy-14-visuals",
+    "status": "Not begun",
+    "source_followup_priority": "Newly supplied authorized missing evidence: Numbers, then Deuteronomy, then Joshua.",
+    "stop_boundary": "Stop after the separately bounded visual checkpoint; no Joshua production, chapter 5+, offline pilot editions, complete-book integration or release."
+  },
+  "coordinator_publication": {
+    "starting_parent": "f2c4372310c55b9e70b870ef9e7ba611345456b7",
+    "target": "main",
+    "self_reference_limit": "This record cannot embed the commit that will contain it. Actual main ref, parent and reviewed-tree verification are performed after publication and supplied in the completion/continuation record."
+  },
+  "scope_exclusions": [
+    "No Deuteronomy or Joshua visual production",
+    "No new teacher content comparison or repeated failed searches",
+    "No chapter 5 or later work",
+    "No offline chapter-edition rendering",
+    "No complete-book integration or release",
+    "No second independent backup claimed"
+  ],
+  "main_numbers_handoff_snapshot": {
+    "exact_book_handoff_prefix_bytes": 34123,
+    "exact_book_handoff_sha256": "8bc7c2a1d93daf185f32ecd6483a2e0429a70911eb0a91b1438ac0881c93ddb8",
+    "coordinator_appendix": "Current verified publication confirmation plus exact retained prior coordinator-only source-publication note. This main snapshot is intentionally longer than the book handoff."
+  },
+  "coordinator_review": {
+    "reviewer": "/root/visual_reviewer",
+    "report_sha256": "8d93e6bc45abb313018c47b8bb619bd7ce322842480a87d370bdc6adc7115a3a",
+    "report": {
+      "schema_version": 1,
+      "reviewer": "/root/visual_reviewer",
+      "review_date": "2026-12-05",
+      "timezone": "America/Boise",
+      "reviewed_utc": "2026-12-05T13:16:23.335451+00:00",
+      "status": "PASS-with-explicit-independent-copy-gaps",
+      "scope": "Independent read-only full coordinator-candidate review at the listed thirteen exact file identities, before this review receipt is inserted into QA. Confirmed actual published Numbers evidence, handoff continuity, preserved history, next Deuteronomy contract against actual branch plans, links and privacy. This is a coordinator-document/evidence review; prior image inspection and validation were not repeated.",
+      "starting_commit": "f2c4372310c55b9e70b870ef9e7ba611345456b7",
+      "book_publication": {
+        "commit": "26bc82b0fc09135e85557f21bd5e6f650559f686",
+        "parent": "5b49a18f680658a2082c7ce98318732f427e5160",
+        "tree": "913610fa14183e66a822145c485e0cfe9dbcb590"
+      },
+      "check_count": 39,
+      "passed": 39,
+      "failed": 0,
+      "checks": [
+        {
+          "check": "Coordinator candidate starts at the inspected published main",
+          "result": "PASS",
+          "evidence": {
+            "commit": "f2c4372310c55b9e70b870ef9e7ba611345456b7",
+            "target": "main",
+            "review_is_prepublication": true
+          }
+        },
+        {
+          "check": "Exact thirteen-path ownership boundary including both new files",
+          "result": "PASS",
+          "evidence": {
+            "declared_paths": [
+              "docs/PROJECT-CONTEXT.md",
+              "docs/STATUS.md",
+              "docs/WORKFLOW.md",
+              "source/PROJECT-PLAN.md",
+              "docs/handoffs/00-coordination.md",
+              "docs/handoffs/04-numbers.md",
+              "docs/PILOT-TEACHER-COMPARISON.md",
+              "docs/BUILD-VALIDATION.md",
+              "docs/PILOT-READINESS.md",
+              "docs/PILOT-REVIEW.md",
+              "docs/ASSET-INVENTORY.md",
+              "docs/qa/numbers-visuals-2026-12-05.json",
+              "source/scripts/generate-numbers-01-04-visuals.mjs"
+            ],
+            "tracked_modified": 11,
+            "new_files": 2,
+            "unexpected_paths": []
+          }
+        },
+        {
+          "check": "Full candidate diff and new files read",
+          "result": "PASS",
+          "evidence": {
+            "tracked_modified_files": 11,
+            "new_files_read": [
+              "docs/qa/numbers-visuals-2026-12-05.json",
+              "source/scripts/generate-numbers-01-04-visuals.mjs"
+            ],
+            "method": "Read all changed passages, complete new generator, complete QA sections and embedded reports; compare the exact evidence and actual published book source."
+          }
+        },
+        {
+          "check": "Changed tracked text has no whitespace errors",
+          "result": "PASS",
+          "evidence": {
+            "git_diff_check_exit": 0
+          }
+        },
+        {
+          "check": "Generator ownership and chronology are accurately qualified",
+          "result": "PASS",
+          "evidence": {
+            "coordinator_owned_before_delegation": "source/scripts/generate-numbers-01-04-visuals.mjs",
+            "retained_original_declaration": "docs/handoffs/00-coordination.md",
+            "qualification": "Later contract serialization is not claimed as independent proof of creation chronology; producer confirmation and separate chronology review are separately attributed."
+          }
+        },
+        {
+          "check": "Separate ownership chronology evidence copied exactly",
+          "result": "PASS",
+          "evidence": {
+            "report_sha256": "325a6628a8ff777af2ba27fa048275963c0a0d8bc96077e2cbbe71f104eef51b"
+          }
+        },
+        {
+          "check": "Embedded generator review equals original evidence",
+          "result": "PASS",
+          "evidence": {
+            "report_sha256": "25a0ff8eb7ef9776037a799ec662011481bd3b3b40cc92f9033d15aeb6d3108d",
+            "checks": 17,
+            "failures": 0,
+            "new_execution_claimed": false
+          }
+        },
+        {
+          "check": "Embedded independent evidence review equals original evidence",
+          "result": "PASS",
+          "evidence": {
+            "report_sha256": "bb41b8f2fd2a3669d48d366b3282e060df7e3d3a3c765fa4042135aaf7383b46",
+            "checks": 39,
+            "failures": 0,
+            "new_execution_claimed": false
+          }
+        },
+        {
+          "check": "Embedded book publication review equals original evidence",
+          "result": "PASS",
+          "evidence": {
+            "report_sha256": "62454648d4c8a22de5884675b66721a1970831e8b0e02af5c980bd5eaa1edae6",
+            "checks": 13,
+            "failures": 0,
+            "new_execution_claimed": false
+          }
+        },
+        {
+          "check": "Current generator retains the exact separately reviewed implementation",
+          "result": "PASS",
+          "evidence": {
+            "path": "source/scripts/generate-numbers-01-04-visuals.mjs",
+            "sha256": "c56472b2a986cf04f82b5515d62f8ed51111fcfd3dd7af7d3193ddf21304d8f9",
+            "observed_contract": "Requires explicit output directory; two fixed SVG filenames; local Node built-ins only; no edition registration or network/process facility. Existing 17-check execution evidence reused."
+          }
+        },
+        {
+          "check": "Numbers publication identity agrees with fetched commit object and accepted receipt",
+          "result": "PASS",
+          "evidence": {
+            "commit": "26bc82b0fc09135e85557f21bd5e6f650559f686",
+            "parent": "5b49a18f680658a2082c7ce98318732f427e5160",
+            "tree": "913610fa14183e66a822145c485e0cfe9dbcb590",
+            "remote_scope": "The separate 13-check actual live publication review is reused; no fresh network verification was performed by this coordinator review."
+          }
+        },
+        {
+          "check": "All ten published Numbers paths match current book bytes and recorded identities",
+          "result": "PASS",
+          "evidence": {
+            "paths_checked": 10,
+            "compared": "Exact Git object bytes, SHA-256, byte sizes and blob IDs; current published Numbers worktree bytes also match. No image inspection repeated."
+          }
+        },
+        {
+          "check": "Main Numbers snapshot preserves exact full published handoff prefix",
+          "result": "PASS",
+          "evidence": {
+            "prefix_bytes": 34123,
+            "prefix_sha256": "8bc7c2a1d93daf185f32ecd6483a2e0429a70911eb0a91b1438ac0881c93ddb8",
+            "appendix": "Current actual publication confirmation plus exact prior coordinator-only source-checkpoint note; deliberate longer main snapshot."
+          }
+        },
+        {
+          "check": "Prior Numbers source handoff and prior main-only publication note remain exact",
+          "result": "PASS",
+          "evidence": {
+            "prior_book_bytes": 17428,
+            "prior_book_sha256": "c47a3def7f8c382ff3463e55b629a1d2487acad33aa591b7f44fc5f7d4dbf88e",
+            "historical_source_publication_note_retained": true
+          }
+        },
+        {
+          "check": "Full historical coordinator handoff is preserved",
+          "result": "PASS",
+          "evidence": {
+            "historical_bytes": 61542,
+            "historical_sha256": "9f85a45dbd9b882dbf041a5f018df7d31720090f484dea5f24ce586c99ae3cf4",
+            "boundary": "Current six-field handoff and original ownership declaration are clearly separated from historical future-tense instructions."
+          }
+        },
+        {
+          "check": "Both current handoffs include all six required fields",
+          "result": "PASS",
+          "evidence": {
+            "paths": [
+              "docs/handoffs/00-coordination.md",
+              "docs/handoffs/04-numbers.md"
+            ],
+            "fields": [
+              "Starting version",
+              "Completed work",
+              "Outstanding work",
+              "Editorial decisions",
+              "Source records",
+              "Next action"
+            ],
+            "observed": "Actual owners/start/owned paths; completed production and evidence; unresolved findings/preservation; editorial limits; actual sources; concrete next action and stop are present."
+          }
+        },
+        {
+          "check": "Current coordination documents consistently stop Numbers and assign Deuteronomy next",
+          "result": "PASS",
+          "evidence": {
+            "current_assignment": "Numbers 1–4 visual milestone complete; stop after coordinator publication verification",
+            "next_assignment": "Deuteronomy 1–4 visual production and independent visual review",
+            "next_status": "Not begun",
+            "historical_scope": "Old Numbers assignment and source checkpoint future-tense statements are retained and explicitly identified as historical."
+          }
+        },
+        {
+          "check": "Visual acceptance summary retains actual independent findings and limits",
+          "result": "PASS",
+          "evidence": {
+            "independent_report_sha256": "e3c9fa60dc7824913f2c768d8039679b4edbe22e6fb7d12de4545ddeb418c51f",
+            "paintings": 4,
+            "rendered_diagrams": 2,
+            "resolved_visual_findings": 4,
+            "assigned_verses_read": 188,
+            "supporting_verses_read": 52,
+            "unchanged_history": "Four later visual findings remain distinct from thirteen historical resolved findings. No additional image review was performed for this coordinator audit."
+          }
+        },
+        {
+          "check": "Published pilot report is exact original with only input_root normalization",
+          "result": "PASS",
+          "evidence": {
+            "raw_report_sha256": "84d6ba3b65a3bad95a64e82297e12e9d832aaa443451c6b7ec67afc3ff9bf378",
+            "expected_mapped_audited_verses": 188,
+            "reference_strings": 534,
+            "issues": 0,
+            "exit_code": 0,
+            "validator_rerun": false
+          }
+        },
+        {
+          "check": "All twenty-one validation input identities still match actual published bytes",
+          "result": "PASS",
+          "evidence": {
+            "checked_inputs": 21,
+            "method": "Byte-size and SHA-256 comparisons only, establishing reuse applicability without rerunning validation."
+          }
+        },
+        {
+          "check": "All three validator implementation identities remain unchanged",
+          "result": "PASS",
+          "evidence": {
+            "identities": [
+              {
+                "path": "source/scripts/validate-pilot.mjs",
+                "sha256": "7570968a9635ed95c0386bcca1116672a3a670a9329fc4019c3267b072928c62"
+              },
+              {
+                "path": "source/scripts/scripture.mjs",
+                "sha256": "d090114eecbec53138aaa3924ea74702c20856df59f349ff10689c2d0e6cf6b9"
+              },
+              {
+                "path": "assets/app.js",
+                "sha256": "d1272a6f1bf2013af78d3c5514268b4c5cac4285f84e3f878beb4ae9e731068c"
+              }
+            ]
+          }
+        },
+        {
+          "check": "Generic validator pending labels and incompleteness flags remain unchanged",
+          "result": "PASS",
+          "evidence": {
+            "pending": [
+              "teacher_comparison",
+              "independent_editorial_review",
+              "chapter_edition_rendering",
+              "private_asset_backup_restore",
+              "artwork_generation_review"
+            ],
+            "complete_book": false,
+            "release_ready": false,
+            "interpretation": "Separate actual visual/source/editorial acceptance is explained; standalone Inkscape rendering is never represented as offline chapter-edition rendering."
+          }
+        },
+        {
+          "check": "All six Numbers deferred dispositions retain exact conclusions and concrete next actions",
+          "result": "PASS",
+          "evidence": {
+            "ids": [
+              "NUM-REV-006",
+              "NUM-REV-007",
+              "NUM-REV-008",
+              "NUM-REV-009",
+              "NUM-REV-010",
+              "NUM-REV-011"
+            ],
+            "major_unresolved": "NUM-REV-006",
+            "source": "Exact later visual dispositions from the accepted book record; historical review and selected-source comparison bytes remain unchanged."
+          }
+        },
+        {
+          "check": "Historical review totals and other book snapshots remain unchanged",
+          "result": "PASS",
+          "evidence": {
+            "assigned_verses": 432,
+            "resolved": 13,
+            "deferred": 10,
+            "blocking": 0,
+            "historical_QA_files_unchanged": 17,
+            "other_main_handoff_snapshots": [
+              "docs/handoffs/05-deuteronomy.md",
+              "docs/handoffs/06-joshua.md"
+            ],
+            "supporting_review": "coordinator-links-review.json"
+          }
+        },
+        {
+          "check": "All main baseline files outside ownership remain unchanged",
+          "result": "PASS",
+          "evidence": {
+            "unowned_baseline_files": 628,
+            "completed_assets_and_fonts": 294,
+            "outlines_and_completed_chapters": 183,
+            "aggregate_and_edition_records": 8,
+            "registered_root_outputs": 8,
+            "source": "Independent full Git-blob comparison by /root/visual_reviewer/coordinator_links; report read and exact candidate identities checked."
+          }
+        },
+        {
+          "check": "Edition isolation, canonical IDs and immutable KJV are preserved",
+          "result": "PASS",
+          "evidence": {
+            "canonical_ids": [
+              "P0674",
+              "P0687",
+              "P0688"
+            ],
+            "immutable_kjv_sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5",
+            "partial_book_registration": false,
+            "generated_shared_output_changes": false,
+            "basis": "Unchanged main edition/aggregate/output blobs and accepted isolated book scope."
+          }
+        },
+        {
+          "check": "New private visual preservation metadata equals actual retained-version evidence",
+          "result": "PASS",
+          "evidence": {
+            "bundle_id": "BSG-NUM-01-04-VISUALS-2026-12-05",
+            "archive": "Bible-Study-Guide-Numbers-01-04-private-visuals-2026-12-05.zip",
+            "bytes": 34376963,
+            "sha256": "9daadfbc871da67908cd960d5e19ff46a08b6dd88ed26f6c90a5fdde937fb274",
+            "zip_members": 38,
+            "payload_files": 35,
+            "payload_bytes": 35032781,
+            "checksum_entries": 37,
+            "extracted_members_verified": 38,
+            "durable_copies": 1,
+            "required_independent_copies": 2,
+            "fully_preserved": false,
+            "new_restore_in_this_review": false
+          }
+        },
+        {
+          "check": "All three prior source-bundle identities are carried forward without new access claims",
+          "result": "PASS",
+          "evidence": {
+            "bundles": [
+              {
+                "bundle_id": "BSG-NUM-01-04-SOURCES-2026-12-04",
+                "archive": "Bible-Study-Guide-Numbers-01-04-private-sources-2026-12-04.zip",
+                "bytes": 229048,
+                "sha256": "ef61d8613bc533b0af965241a5efe023aef90e3d15cb2128a02e0e9a6809825d",
+                "durable_copies": 1,
+                "fully_preserved": false
+              },
+              {
+                "bundle_id": "BSG-DEU-01-04-SOURCES-2026-12-05",
+                "archive": "Bible-Study-Guide-Deuteronomy-01-04-private-sources-2026-12-05.zip",
+                "bytes": 249361,
+                "sha256": "7cb5a0f9ddea30deecaff990ac7dd3851ff602dca2ea5f27b163c179d7547bce",
+                "durable_copies": 1,
+                "fully_preserved": false
+              },
+              {
+                "bundle_id": "BSG-JOS-01-04-SOURCES-2026-12-05",
+                "archive": "Bible-Study-Guide-Joshua-01-04-private-sources-2026-12-05.zip",
+                "bytes": 541470,
+                "sha256": "00f9e300b0e344696482fc8bded8b3b7f736fda6023bdfd54908cdf6c0fb82d8",
+                "durable_copies": 1,
+                "fully_preserved": false
+              }
+            ],
+            "scope": "Match unchanged published source evidence; none retrieved or modified by this visual milestone or review."
+          }
+        },
+        {
+          "check": "All four independent-copy gaps remain explicit and concrete",
+          "result": "PASS",
+          "evidence": {
+            "bundle_count": 4,
+            "each_requires_second_independent_durable_copy": true,
+            "no_available_authorized_independent_destination_claimed": true,
+            "excluded_backups": [
+              "public Git",
+              "worktrees",
+              "caches",
+              "temporary restores"
+            ],
+            "next_action": "When an authorized independent destination is available, copy and exact-version restore-verify the published original bundle bytes; do not retrieve unchanged earlier bundles just for temporary duplication."
+          }
+        },
+        {
+          "check": "Next Deuteronomy painting contract agrees with all four actual plans",
+          "result": "PASS",
+          "evidence": {
+            "book_reference": "811a67ea0af78399434df9b20944bf410816e4c7",
+            "paintings": [
+              "deuteronomy-01",
+              "deuteronomy-02",
+              "deuteronomy-03",
+              "deuteronomy-04"
+            ],
+            "observed_matches": "Same watercolor/engraved-pen style, about 16:9, no lettering or modern objects; Moab assembly; restrained commanded movement without invented treaty/battle/trade; Pisgah command visualization with execution qualification; descendant teaching without bodily divine form or worship image. Original masters and actual independent final inspection required."
+          }
+        },
+        {
+          "check": "Next single Deuteronomy diagram contract preserves actual sequence and qualifications",
+          "result": "PASS",
+          "evidence": {
+            "path": "assets/deuteronomy-01-04-covenant-journey.svg",
+            "diagram_count": 1,
+            "observed_matches": "Textual sequence, not map; eleven-day Horeb–Kadesh, thirty-eight-year Kadesh–Zered and forty-year wider scope remain distinct; Seir/Moab before Zered and Ammon beyond it; Sihon/Og and eastern duties; separate prospective conditional warning/seeking/return/mercy/oath panel; no dates, invented route or automatic historical correspondence."
+          }
+        },
+        {
+          "check": "Next contract preserves both Deuteronomy findings and canonical source-followup priority",
+          "result": "PASS",
+          "evidence": {
+            "findings": [
+              "DEU-REV-005",
+              "DEU-REV-006"
+            ],
+            "severity": "minor",
+            "status": "deferred",
+            "observed": "Supplies versus passage remains possible/plausible and unproved; Deuteronomy 4:19 distribution nuance unresolved with worship prohibition explicit; actual source-specific next actions preserved. Newly supplied authorized missing evidence takes Numbers, then Deuteronomy, then Joshua priority; unchanged failed routes are not repeated."
+          }
+        },
+        {
+          "check": "Next contract records ownership, review, validation, preservation and stopping gates",
+          "result": "PASS",
+          "evidence": {
+            "prospective_book_paths": 9,
+            "shared_generator": "Explicit coordinator ownership required before addition",
+            "review": "Four actual final JPEGs and one actual SVG render inspected by separately named reviewer; exact hashes and real findings required",
+            "validation_command": "node source/scripts/validate-pilot.mjs --book Deuteronomy --chapters 1-4 --report-dir <outside-repository>",
+            "private_bundle": "Separate incremental bundle; original PNGs and provenance; two independent durable copies needed for full preservation",
+            "stop": "Deuteronomy visual milestone only; no Joshua, chapter 5+, offline editions, integration or release; live starting state and actual successor recorded before edits."
+          }
+        },
+        {
+          "check": "Worktree and ref preservation claims are bounded to actual separate publication evidence",
+          "result": "PASS",
+          "evidence": {
+            "preserved_older_registrations": 20,
+            "older_available": 8,
+            "older_unavailable": 12,
+            "new_worktrees": 2,
+            "total_registrations": 22,
+            "preexisting_changed_files": 4,
+            "basis": "Unchanged embedded 13-check publication/preservation review; exact older metadata and other refs were verified there, not re-described as a new broad state check here."
+          }
+        },
+        {
+          "check": "Frozen rebuild identity and validation reuse remain correctly bounded",
+          "result": "PASS",
+          "evidence": {
+            "filename": "Bible-Study-Guide-1.3.0-rebuild-2026-12-04.zip",
+            "sha256": "279b4829b4152bf74f20f9888222ae44b87b1e2f3d4498a8cfd4e3493097728d",
+            "archive_source": "9de1d979154857b741279bcd55511ee9fa8fd272"
+          }
+        },
+        {
+          "check": "All local links and explicit anchors resolve in the complete candidate",
+          "result": "PASS",
+          "evidence": {
+            "supporting_reviewer": "/root/visual_reviewer/coordinator_links",
+            "local_link_occurrences": 182,
+            "new_local_link_occurrences": 27,
+            "explicit_anchor_occurrences": 15,
+            "new_anchor_occurrences": 10,
+            "broken_links": 0,
+            "uncertain_anchors": 0,
+            "scope": "Local Markdown target/heading checks; no external URL availability claim."
+          }
+        },
+        {
+          "check": "New public content has no observed private access material",
+          "result": "PASS",
+          "evidence": {
+            "supporting_reviewer": "/root/visual_reviewer/coordinator_links",
+            "new_private_path_or_retention_id_or_credential_matches": 0,
+            "raw_teacher_or_source_payloads": 0,
+            "historical_path_statements": "Four preexisting workspace-path statements remain byte-identical in historical handoff content; their values are not repeated in this report.",
+            "observed_public_metadata": "Agent roles, public repository paths, bundle filenames/IDs and hashes, normalized review receipts and copy gaps."
+          }
+        },
+        {
+          "check": "Coordinator publication remains future verification rather than self-certified completion",
+          "result": "PASS",
+          "evidence": {
+            "target": "main",
+            "starting_parent": "f2c4372310c55b9e70b870ef9e7ba611345456b7",
+            "record": "coordinator_publication.self_reference_limit",
+            "next_required": "After embedding this receipt and the narrow metadata check, verify actual published main ref, parent and tree; provide actual latest checkpoints in the continuation prompt.",
+            "no_deuteronomy_production_begun": true
+          }
+        },
+        {
+          "check": "All thirteen reviewed coordinator candidate identities remain stable",
+          "result": "PASS",
+          "evidence": {
+            "candidate_paths": 13,
+            "matches_supporting_review_identities": true,
+            "QA_identity_is_before_receipt_insertion": true
+          }
+        }
+      ],
+      "findings": [],
+      "candidate_files": [
+        {
+          "path": "docs/ASSET-INVENTORY.md",
+          "bytes": 7570,
+          "sha256": "92f866bebf03b882473ad344851cd8f962e9264569befb7911f239c309efbf7d"
+        },
+        {
+          "path": "docs/BUILD-VALIDATION.md",
+          "bytes": 47854,
+          "sha256": "7d2b118746ba5402daf60e268d6a36f5ab6fc842dd197dbdf4df3325a2bcfde5"
+        },
+        {
+          "path": "docs/PILOT-READINESS.md",
+          "bytes": 15259,
+          "sha256": "8718c8f9f609402e8f0d2774218b248a6d1f6fae55f60b67ca1a55202363f7c3"
+        },
+        {
+          "path": "docs/PILOT-REVIEW.md",
+          "bytes": 8975,
+          "sha256": "e57738c8e34d34d1d258bc7b0a45e64ab93b9d0efd11532333a60617bfa5643d"
+        },
+        {
+          "path": "docs/PILOT-TEACHER-COMPARISON.md",
+          "bytes": 50877,
+          "sha256": "afdc79749bf14a3e1eb28c0f8d868341c7826201f12be80437e9ad4768506248"
+        },
+        {
+          "path": "docs/PROJECT-CONTEXT.md",
+          "bytes": 31128,
+          "sha256": "2306bf70e6cce15f29c0ff53834e05f42db8664f598170b93b660016d67e95d1"
+        },
+        {
+          "path": "docs/STATUS.md",
+          "bytes": 31770,
+          "sha256": "9a78555f5846f78e38535d6dddee4cf266a0eb83a7a5e204ba4c63807ce2a1ab"
+        },
+        {
+          "path": "docs/WORKFLOW.md",
+          "bytes": 14882,
+          "sha256": "9b08eba7eadd45b3cfff74c22379f9692fcade52167d28acd516c6e58844c25c"
+        },
+        {
+          "path": "docs/handoffs/00-coordination.md",
+          "bytes": 74645,
+          "sha256": "8e59805c91750e304f939c4da511bb32e9aa3e45f0e646934c2b32e3af0141a6"
+        },
+        {
+          "path": "docs/handoffs/04-numbers.md",
+          "bytes": 36228,
+          "sha256": "4e6099309110b4f9673acf252058fe7aad9f9f747b01b110e2fc123eb18d61cb"
+        },
+        {
+          "path": "docs/qa/numbers-visuals-2026-12-05.json",
+          "bytes": 91806,
+          "sha256": "91eb63a8c0132005f873438aaae199eea4a8db15c9c665331999302c73491930"
+        },
+        {
+          "path": "source/PROJECT-PLAN.md",
+          "bytes": 8840,
+          "sha256": "081c0f41412f59f832a856f5055322847849544165f3d2a76da93053f07eb5bd"
+        },
+        {
+          "path": "source/scripts/generate-numbers-01-04-visuals.mjs",
+          "bytes": 16182,
+          "sha256": "c56472b2a986cf04f82b5515d62f8ed51111fcfd3dd7af7d3193ddf21304d8f9"
+        }
+      ],
+      "next_assignment_inputs": {
+        "book_ref": "811a67ea0af78399434df9b20944bf410816e4c7",
+        "files": [
+          {
+            "path": "source/data/artwork-plan-deuteronomy-01-04.json",
+            "bytes": 10408,
+            "sha256": "4eb2133849a234eba14a3eddfb239ceafc163bb628142ad86e594c4cac0e9323"
+          },
+          {
+            "path": "source/data/visuals-deuteronomy-01-04.json",
+            "bytes": 2440,
+            "sha256": "5181f172441d76cd528c2dc79a57ab7fd39728475f579d9c93ae06cde6c6ecc5"
+          },
+          {
+            "path": "source/data/comparison-deuteronomy-01-04.json",
+            "bytes": 94767,
+            "sha256": "42c57e7beca0d1248eeba6695a5a106d6fbd30699f1004eb15fc6d514e8df142"
+          },
+          {
+            "path": "source/data/review-deuteronomy-01-04.json",
+            "bytes": 26315,
+            "sha256": "68e6475af4ac162586dc63eb1da88f88b64d5fa92a4e5b65b806857b1b13e11d"
+          }
+        ]
+      },
+      "supporting_link_privacy_review": {
+        "reviewer": "/root/visual_reviewer/coordinator_links",
+        "report": "coordinator-links-review.json",
+        "bytes": 13710,
+        "sha256": "317226cda25ec1443418b3d324891a631d896caea9c8acdcf2f850cb3fdf6f1b",
+        "checks": 17,
+        "findings": 0,
+        "scope": "Full 13-path local-link/anchor/privacy and unowned-main-blob audit; read and incorporated by parent reviewer."
+      },
+      "limitations": [
+        "Acceptance applies to the thirteen exact pre-insertion candidate identities listed here. The root coordinator will add this unchanged review receipt to QA and mechanically verify that metadata-only difference separately. This report does not certify that later insertion.",
+        "Main has not yet been published by this review. Actual final main ref/parent/tree and final preservation of live state remain publication checks; the Numbers publication review is already complete and is reused at its exact original hash.",
+        "No actual image inspection, SVG rendering, generator execution, pilot validator, offline chapter-edition build, broader edition test, new teacher access, private bundle retrieval or retained-copy restoration was repeated. Reuse is supported by exact relevant input/implementation/evidence identities.",
+        "All four private bundles have one retained saved/restored durable copy and require a second independent durable copy. fully_preserved remains false for each; no new independent destination is inferred.",
+        "Local links and anchors were checked; external web URL availability was not retested. Privacy review describes observed added content and is not a guarantee against every possible secret encoding.",
+        "The future Deuteronomy assignment was reviewed against its actual plans and deferred source records; no Deuteronomy production, manuscript correction or new theological review occurred."
+      ]
+    },
+    "supporting_link_privacy_report_sha256": "317226cda25ec1443418b3d324891a631d896caea9c8acdcf2f850cb3fdf6f1b",
+    "supporting_link_privacy_report": {
+      "schema_version": 1,
+      "date": "2026-12-05",
+      "timezone": "America/Boise",
+      "reviewer": "/root/visual_reviewer/coordinator_links",
+      "parent_reviewer": "/root/visual_reviewer",
+      "status": "PASS",
+      "starting_commit": "f2c4372310c55b9e70b870ef9e7ba611345456b7",
+      "scope": "Read-only supporting audit of the complete coordinator candidate: local Markdown links and anchors, privacy of new/changed content, exact owned-path boundaries and preservation of all other main-baseline files.",
+      "checks_count": 17,
+      "checks": [
+        {
+          "id": "LINKS-01",
+          "check": "Candidate HEAD is the declared starting main",
+          "status": "PASS",
+          "evidence": "f2c4372310c55b9e70b870ef9e7ba611345456b7"
+        },
+        {
+          "id": "LINKS-02",
+          "check": "Complete changed-path set matches the 13-path ownership contract",
+          "status": "PASS",
+          "evidence": {
+            "declared": 13,
+            "actual": 13,
+            "tracked_modified": 11,
+            "new_untracked": 2
+          }
+        },
+        {
+          "id": "LINKS-03",
+          "check": "Both untracked additions included in full-text review",
+          "status": "PASS",
+          "evidence": [
+            "docs/qa/numbers-visuals-2026-12-05.json",
+            "source/scripts/generate-numbers-01-04-visuals.mjs"
+          ]
+        },
+        {
+          "id": "LINKS-04",
+          "check": "Full contents of all changed/new files were parsed",
+          "status": "PASS",
+          "evidence": {
+            "files": 13,
+            "bytes": 436016,
+            "method": "Read complete current bytes, baseline bytes for modified files, Markdown target/heading parser, privacy patterns, and recursive JSON string traversal; manually inspected changed passages and the complete new generator."
+          }
+        },
+        {
+          "id": "LINKS-05",
+          "check": "Every baseline tracked file outside owned paths is unchanged",
+          "status": "PASS",
+          "evidence": {
+            "baseline_files": 639,
+            "outside_scope_files": 628,
+            "comparison": "SHA-1 of the complete current Git blob bytes compared with each baseline tree blob ID.",
+            "differences": []
+          }
+        },
+        {
+          "id": "LINKS-06",
+          "check": "Historical QA records unchanged",
+          "status": "PASS",
+          "evidence": {
+            "files": 17,
+            "all_unchanged": true,
+            "paths": null
+          }
+        },
+        {
+          "id": "LINKS-07",
+          "check": "All completed asset/font files unchanged",
+          "status": "PASS",
+          "evidence": {
+            "files": 294,
+            "all_unchanged": true,
+            "paths": null
+          }
+        },
+        {
+          "id": "LINKS-08",
+          "check": "Edition configuration and selected aggregate registers unchanged",
+          "status": "PASS",
+          "evidence": {
+            "files": 8,
+            "all_unchanged": true,
+            "paths": [
+              "source/data/edition-config.json",
+              "source/data/prophecy-register.json",
+              "source/data/prophecy-register.csv",
+              "source/data/artwork-plan.json",
+              "source/data/artwork-validation.json",
+              "source/data/chapter-coverage.json",
+              "source/data/chapter-coverage.csv",
+              "source/data/books.json"
+            ]
+          }
+        },
+        {
+          "id": "LINKS-09",
+          "check": "Deuteronomy and Joshua main handoff snapshots unchanged",
+          "status": "PASS",
+          "evidence": {
+            "files": 2,
+            "all_unchanged": true,
+            "paths": [
+              "docs/handoffs/05-deuteronomy.md",
+              "docs/handoffs/06-joshua.md"
+            ]
+          }
+        },
+        {
+          "id": "LINKS-10",
+          "check": "Book outlines and completed chapter manuscript files on main unchanged",
+          "status": "PASS",
+          "evidence": {
+            "files": 183,
+            "all_unchanged": true,
+            "paths": null
+          }
+        },
+        {
+          "id": "LINKS-11",
+          "check": "Registered root HTML/manifest outputs unchanged",
+          "status": "PASS",
+          "evidence": {
+            "files": 8,
+            "all_unchanged": true,
+            "paths": [
+              "Exodus-Study.html",
+              "Genesis-Study.html",
+              "KJV-Prophecy-Passages.html",
+              "Leviticus-Study.html",
+              "Leviticus-Visual-Atlas.html",
+              "README.html",
+              "index.html",
+              "manifest.json"
+            ]
+          }
+        },
+        {
+          "id": "LINKS-12",
+          "check": "Immutable KJV retains exact expected SHA-256",
+          "status": "PASS",
+          "evidence": {
+            "path": "source/data/TEXT-PCE.txt",
+            "sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5"
+          }
+        },
+        {
+          "id": "LINKS-13",
+          "check": "All parsed local Markdown link targets exist",
+          "status": "PASS",
+          "evidence": {
+            "occurrences": 182,
+            "new_occurrences": 27,
+            "broken": []
+          }
+        },
+        {
+          "id": "LINKS-14",
+          "check": "All explicit internal anchors resolve to target headings",
+          "status": "PASS",
+          "evidence": {
+            "occurrences": 15,
+            "new_occurrences": 10,
+            "method": "GitHub-style heading normalization, duplicate suffix handling and explicit id/name anchors; changed continuation and checkpoint headings manually confirmed.",
+            "uncertain_anchors": []
+          }
+        },
+        {
+          "id": "LINKS-15",
+          "check": "No new private path, Library ID, signed/private transfer URL, or credential signature",
+          "status": "PASS",
+          "evidence": {
+            "new_matches": 0,
+            "historical_absolute_workspace_path_lines": 4,
+            "historical_protocol_only_mentions": 1,
+            "disposition": "The four prior workspace-path statements are unchanged historical coordinator handoff content; exact values are intentionally omitted here. The protocol-only mention does not identify a private file."
+          }
+        },
+        {
+          "id": "LINKS-16",
+          "check": "New QA object contains public-safe review metadata instead of raw source or private access records",
+          "status": "PASS",
+          "evidence": {
+            "recursive_string_values_inspected": 843,
+            "http_url_strings": 0,
+            "strings_over_1000_characters": 0,
+            "observations": "Asset/bundle filenames and hashes, repository-relative identities, named agent roles, actual review receipts, aggregate preservation results and explicit gaps are present. Private retention and backing-file identifiers are omitted. No copied teacher transcript, caption payload, source HTML, image byte data or secret was observed."
+          }
+        },
+        {
+          "id": "LINKS-17",
+          "check": "New generator has no hardcoded private destination or credential",
+          "status": "PASS",
+          "evidence": {
+            "path": "source/scripts/generate-numbers-01-04-visuals.mjs",
+            "observations": "Uses an explicit caller-provided output directory and two fixed SVG basenames. The only URL literal is the standard SVG XML namespace. No private source content, storage identifier, transfer URL or credential appears."
+          }
+        }
+      ],
+      "findings": [],
+      "input_identities": [
+        {
+          "path": "docs/ASSET-INVENTORY.md",
+          "bytes": 7570,
+          "sha256": "92f866bebf03b882473ad344851cd8f962e9264569befb7911f239c309efbf7d",
+          "baseline_exists": true
+        },
+        {
+          "path": "docs/BUILD-VALIDATION.md",
+          "bytes": 47854,
+          "sha256": "7d2b118746ba5402daf60e268d6a36f5ab6fc842dd197dbdf4df3325a2bcfde5",
+          "baseline_exists": true
+        },
+        {
+          "path": "docs/PILOT-READINESS.md",
+          "bytes": 15259,
+          "sha256": "8718c8f9f609402e8f0d2774218b248a6d1f6fae55f60b67ca1a55202363f7c3",
+          "baseline_exists": true
+        },
+        {
+          "path": "docs/PILOT-REVIEW.md",
+          "bytes": 8975,
+          "sha256": "e57738c8e34d34d1d258bc7b0a45e64ab93b9d0efd11532333a60617bfa5643d",
+          "baseline_exists": true
+        },
+        {
+          "path": "docs/PILOT-TEACHER-COMPARISON.md",
+          "bytes": 50877,
+          "sha256": "afdc79749bf14a3e1eb28c0f8d868341c7826201f12be80437e9ad4768506248",
+          "baseline_exists": true
+        },
+        {
+          "path": "docs/PROJECT-CONTEXT.md",
+          "bytes": 31128,
+          "sha256": "2306bf70e6cce15f29c0ff53834e05f42db8664f598170b93b660016d67e95d1",
+          "baseline_exists": true
+        },
+        {
+          "path": "docs/STATUS.md",
+          "bytes": 31770,
+          "sha256": "9a78555f5846f78e38535d6dddee4cf266a0eb83a7a5e204ba4c63807ce2a1ab",
+          "baseline_exists": true
+        },
+        {
+          "path": "docs/WORKFLOW.md",
+          "bytes": 14882,
+          "sha256": "9b08eba7eadd45b3cfff74c22379f9692fcade52167d28acd516c6e58844c25c",
+          "baseline_exists": true
+        },
+        {
+          "path": "docs/handoffs/00-coordination.md",
+          "bytes": 74645,
+          "sha256": "8e59805c91750e304f939c4da511bb32e9aa3e45f0e646934c2b32e3af0141a6",
+          "baseline_exists": true
+        },
+        {
+          "path": "docs/handoffs/04-numbers.md",
+          "bytes": 36228,
+          "sha256": "4e6099309110b4f9673acf252058fe7aad9f9f747b01b110e2fc123eb18d61cb",
+          "baseline_exists": true
+        },
+        {
+          "path": "docs/qa/numbers-visuals-2026-12-05.json",
+          "bytes": 91806,
+          "sha256": "91eb63a8c0132005f873438aaae199eea4a8db15c9c665331999302c73491930",
+          "baseline_exists": false
+        },
+        {
+          "path": "source/PROJECT-PLAN.md",
+          "bytes": 8840,
+          "sha256": "081c0f41412f59f832a856f5055322847849544165f3d2a76da93053f07eb5bd",
+          "baseline_exists": true
+        },
+        {
+          "path": "source/scripts/generate-numbers-01-04-visuals.mjs",
+          "bytes": 16182,
+          "sha256": "c56472b2a986cf04f82b5515d62f8ed51111fcfd3dd7af7d3193ddf21304d8f9",
+          "baseline_exists": false
+        }
+      ],
+      "anchor_checks": [
+        {
+          "source": "docs/BUILD-VALIDATION.md",
+          "target": "PILOT-TEACHER-COMPARISON.md#next-separately-bounded-assignment-deuteronomy-14-visuals",
+          "new_occurrence": true,
+          "status": "PASS"
+        },
+        {
+          "source": "docs/PILOT-READINESS.md",
+          "target": "PILOT-TEACHER-COMPARISON.md#next-separately-bounded-assignment-deuteronomy-14-visuals",
+          "new_occurrence": true,
+          "status": "PASS"
+        },
+        {
+          "source": "docs/PILOT-TEACHER-COMPARISON.md",
+          "target": "PILOT-TEACHER-COMPARISON.md#next-separately-bounded-assignment-deuteronomy-14-visuals",
+          "new_occurrence": true,
+          "status": "PASS"
+        },
+        {
+          "source": "docs/PILOT-TEACHER-COMPARISON.md",
+          "target": "PILOT-TEACHER-COMPARISON.md#next-separately-bounded-assignment-numbers-14-visuals",
+          "new_occurrence": false,
+          "status": "PASS"
+        },
+        {
+          "source": "docs/PROJECT-CONTEXT.md",
+          "target": "PILOT-TEACHER-COMPARISON.md#next-separately-bounded-assignment-numbers-14-visuals",
+          "new_occurrence": false,
+          "status": "PASS"
+        },
+        {
+          "source": "docs/PROJECT-CONTEXT.md",
+          "target": "PILOT-TEACHER-COMPARISON.md#next-separately-bounded-assignment-deuteronomy-14-visuals",
+          "new_occurrence": true,
+          "status": "PASS"
+        },
+        {
+          "source": "docs/STATUS.md",
+          "target": "PILOT-TEACHER-COMPARISON.md#next-separately-bounded-assignment-numbers-14-visuals",
+          "new_occurrence": false,
+          "status": "PASS"
+        },
+        {
+          "source": "docs/STATUS.md",
+          "target": "PILOT-TEACHER-COMPARISON.md#next-separately-bounded-assignment-deuteronomy-14-visuals",
+          "new_occurrence": true,
+          "status": "PASS"
+        },
+        {
+          "source": "docs/WORKFLOW.md",
+          "target": "PILOT-TEACHER-COMPARISON.md#next-separately-bounded-assignment-deuteronomy-14-visuals",
+          "new_occurrence": true,
+          "status": "PASS"
+        },
+        {
+          "source": "docs/handoffs/00-coordination.md",
+          "target": "../BUILD-VALIDATION.md#checkpoint-14--numbers-14-visual-production-and-independent-review-2026-12-05",
+          "new_occurrence": true,
+          "status": "PASS"
+        },
+        {
+          "source": "docs/handoffs/00-coordination.md",
+          "target": "../ASSET-INVENTORY.md#incremental-pilot-bundles--2026-12-05",
+          "new_occurrence": true,
+          "status": "PASS"
+        },
+        {
+          "source": "docs/handoffs/00-coordination.md",
+          "target": "../PILOT-TEACHER-COMPARISON.md#next-separately-bounded-assignment-deuteronomy-14-visuals",
+          "new_occurrence": true,
+          "status": "PASS"
+        },
+        {
+          "source": "docs/handoffs/00-coordination.md",
+          "target": "../PILOT-TEACHER-COMPARISON.md#next-separately-bounded-assignment-numbers-14-visuals",
+          "new_occurrence": false,
+          "status": "PASS"
+        },
+        {
+          "source": "docs/handoffs/00-coordination.md",
+          "target": "../PILOT-TEACHER-COMPARISON.md#next-separately-bounded-assignment-numbers-14-visuals",
+          "new_occurrence": false,
+          "status": "PASS"
+        },
+        {
+          "source": "source/PROJECT-PLAN.md",
+          "target": "../docs/PILOT-TEACHER-COMPARISON.md#next-separately-bounded-assignment-deuteronomy-14-visuals",
+          "new_occurrence": true,
+          "status": "PASS"
+        }
+      ],
+      "limitations": [
+        "This review identifies the candidate bytes listed above before the future insertion of its parent review receipt into QA. A final metadata-only insertion requires its own mechanical check.",
+        "Local Markdown targets and explicit heading anchors were checked without a browser or remote HTTP request; no external-URL availability claim is made.",
+        "The baseline comparison covers every tracked file present on coordinator main. Isolated pilot chapter bodies and new Numbers book assets remain on their book branches; this child did not repeat their earlier review or compare remote branch refs.",
+        "No image inspection, SVG rendering, pilot validator, offline edition build, private bundle retrieval or save/restore was repeated.",
+        "Privacy review combined complete-text pattern scans, baseline comparison, recursive QA parsing and direct reading of changed passages and generator. It is an audit of observed content rather than a guarantee about every possible secret encoding."
+      ]
+    },
+    "insertion_scope": "This receipt is the sole addition after the independent candidate review. Its exact reports and unchanged preexisting QA values are checked mechanically before publication; the listed candidate QA hash identifies the pre-insertion version."
+  }
+}

@@ -1,3 +1,96 @@
+# Numbers 1–4 — visual production and independent visual review
+
+Current owner/successor: `/root` for Numbers production and coordination; `/root/diagram_producer` produced the deterministic diagrams; `/root/visual_reviewer` independently inspected all six final assets; `/root/preservation_audit` reviewed generator implementation and preservation evidence. The former source-comparison owner is historical, not an assumed active worker.
+
+Read current shared instructions from live main. Read actual Numbers manuscript/data from live `book/04-numbers`. Older shared documents on this branch do not override current main.
+
+## 1. Starting version
+
+- Reference edition: 1.3.0; this is a separate unintegrated Numbers 1–4 visual checkpoint.
+- Live content-starting commit: `5b49a18f680658a2082c7ce98318732f427e5160`; coordinator starting commit: `f2c4372310c55b9e70b870ef9e7ba611345456b7`. Both were inspected live before edits; no checkpoint was used to reset newer work.
+- New isolated local branches: `visual/numbers-01-04` and `coordinator/numbers-visuals-01-04`. Publication targets: `book/04-numbers` and `main`, respectively. Initial remote inspection found no open PRs and the four supplied main/book refs unchanged. All 20 prior worktree registrations were preserved; two new registrations were added.
+- Exact owned book paths: four `assets/paintings/numbers-01.jpg` through `numbers-04.jpg`; `assets/numbers-camp-and-departure-order.svg`; `assets/numbers-levitical-service-and-counts.svg`; `source/data/artwork-plan-numbers-01-04.json`; `source/data/visuals-numbers-01-04.json`; `source/data/artwork-validation-numbers-01-04.json`; this handoff. No manuscript, audit, research, historical review, comparison, overview or canonical aggregate is edited.
+- The coordinator explicitly owned `source/scripts/generate-numbers-01-04-visuals.mjs` before its delegated implementation. It belongs on main; book-specific SVGs and fragments remain on the isolated book branch.
+- Acceptance was recorded before production: actual named independent review of four final JPEGs and two rendered SVGs against Scripture/plans; exact asset/master identities; generation provenance and real findings/resolutions; preserved six deferred questions and historical bytes; actual private save/restore with copy gaps; explicit changed-input validation and allowed-path/remote publication checks.
+
+## 2. Completed work
+
+| Deliverable | Actual completed scope | Evidence |
+|---|---|---|
+| Four opening paintings | Names gathered at Sinai; camp around the tabernacle; firstborn claim/redemption silver; prepared covered burdens. Four original generation calls plus four corrective edit calls, all using the built-in image tool. | Artwork plan and new artwork-validation record; exact final JPEG and selected-master SHA-256 values. |
+| Camp/departure diagram | Exact outer tribes/totals and inner Levitical sides; separate Numbers 2 and Numbers 10 summaries; disconnected Numbers 10:33–36 ark-leading notice. | `assets/numbers-camp-and-departure-order.svg`; reviewed fragment. |
+| Counts/service diagram | Census eligibility and totals; visible 22,300/22,000 distinction; redemption arithmetic; working-service counts; duties, oversight and age qualifications. | `assets/numbers-levitical-service-and-counts.svg`; reviewed fragment. |
+| Independent visual review | `/root/visual_reviewer` actually inspected all final JPEGs and the matching full-size Inkscape renders; read 188 assigned plus 52 supporting KJV verses. Four real painting findings resolved; no remaining visual acceptance defect within recorded limits. | `source/data/artwork-validation-numbers-01-04.json`; independent report SHA-256 `e3c9fa60dc7824913f2c768d8039679b4edbe22e6fb7d12de4545ddeb418c51f`. |
+| Deterministic implementation review | Two byte-identical SVG reproductions, valid XML, no external resources; separate 17-check implementation review passed. Three producer-observed layout defects were corrected before independent inspection. | Generator on main; production and review receipts in the private visual bundle/coordinator QA. |
+| Explicit pilot validation | PASS; 188 expected/mapped/audited verses; 534 reference strings; 21 checked input identities; zero issues; four artwork entries reviewed. | Fresh report SHA-256 `84d6ba3b65a3bad95a64e82297e12e9d832aaa443451c6b7ec67afc3ff9bf378`. |
+| Private preservation | One retained private copy saved and its exact backing file/version restored; all archive/payload/metadata checks passed. Second independent copy remains pending. | Bundle identity and restore scope below. |
+
+Resolved visual findings: Numbers 3's nine-stone breastpiece corrected to four rows of three; Numbers 4's gold fringe/extra body/unclear load and staves corrected; a remaining extra hand corrected in a second edit; Numbers 1's breastpiece corrected to four discernible rows. Its third column remains partly obscured, so twelve individually visible stones are not certified. The source of each finding and actual final inspection are separately recorded; receipt/plan status was not substituted for review.
+
+All four manuscript files, historical independent-review and source-comparison records, KJV, audit/research/proposal files and canonical assets remain byte-identical to the content baseline. Historical source notes still describe their own pending-art stage; this new evidence and handoff record the later visual acceptance without rewriting that history. The Numbers selected teacher comparison remains two reviewed content sources, seven access-only entries and five comparisons, with no new teacher access in this visual milestone.
+
+## 3. Outstanding work
+
+All six Numbers findings remain **deferred**; major **NUM-REV-006 remains unresolved**. The figures, names and source-specific next actions are preserved from the actual comparison record:
+
+| Finding | Preserved conclusion | Concrete next action when authorized evidence is available |
+|---|---|---|
+| `NUM-REV-006` (major) | 7,500 + 8,600 + 6,200 = 22,300; verse 39 gives 22,000. The text does not identify 300 excluded firstborn Levites. Preserve the discrepancy and the clear 22,273 − 22,000 = 273; 273 × 5 = 1,365 redemption arithmetic. | When authorized Session 2 or handbook treatment of Numbers 3 is available, capture the exact explanation for the 300-person difference and test whether its firstborn-Levite exclusion is stated or inferred. The proposed category must not be treated as an explicitly recorded count. |
+| `NUM-REV-007` (minor) | The womb-opening firstborn definition and one-month minimum are explicit; no demographic model is supplied. The existing manuscript correctly declines to assert a household multiplier or post-exodus-only births. | Review a specifically identified treatment of Numbers 3:40–43, recording its assumed maternal-firstborn population, birth window, survival and census eligibility. Seek any needed demographic evidence before adopting a multiplier or births-since-exodus restriction. |
+| `NUM-REV-008` (minor) | Deuel appears in Numbers 1:14 and 10:20; Reuel in 2:14. The shared Eliasaph/Gad context is explicit, but a reason for the difference remains unestablished. | Review a precise explanation at Numbers 1:14/2:14 and compare Numbers 10:20. If it depends on spelling or textual witnesses, verify those witnesses separately; preserve both KJV readings. |
+| `NUM-REV-009` (minor) | Numbers 4 uses thirty-to-fifty; Numbers 8 gives twenty-five entry and post-fifty assistance. A five-year apprenticeship remains an inference, not an explicit rule in these texts. | Review a specific source treatment of Numbers 4’s age limits beside Numbers 8:23–26. Record whether an apprenticeship or different task assignment is an inferred harmonization and what evidence supports it. |
+| `NUM-REV-010` (minor) | The two 603,550 statements are explicit; Exodus records silver accounting and Numbers a dated military registration. Their precise administrative relationship remains unstated. | Review Session 1 or authorized notes on Numbers 1 with Exodus 30:11–16/38:25–28. Identify the evidence for separate counting, reused registration or another mechanism; do not invent a new collection or dated administrative process. |
+| `NUM-REV-011` (minor) | General departure ranks and the ark-leading notice are both retained. No unique reconstructed procession, second ark or measured distance is established by the reviewed material. | Review a specific treatment of Numbers 2:17 and 10:17–21,33–36 as context for this pilot. Preserve both notices and distinguish a sequence proposal from an explicit location/distance or a second-ark claim. |
+
+Missler Numbers Sessions 1–2 instructional media and handbook contents remain unaccessed. No new evidence was supplied and no unchanged failed route was retried. All three earlier source bundles still have one retained, exact-version-restored copy with a second independent copy pending. The new visual bundle has the same independent-copy gap; **fully_preserved is false** for each. No independent durable destination was configured or assumed.
+
+Offline Numbers chapter-edition HTML/PDF rendering, complete-book integration, later chapters and releases remain unperformed. Partial books stay outside `edition-config.json`, canonical aggregate registers and common generated output. Existing 183 integrated opening paintings, canonical IDs P0674/P0687/P0688, finished manuscripts/assets/fonts and historical archives/tags remain unchanged.
+
+## 4. Editorial decisions
+
+- Preserve the actual artistic plans and global watercolor/engraved-pen style. Painting 1 evokes census preparation, not a complete counted population or readable records. Painting 2 uses plain standards and a four-sided relationship without an asserted measured/cross-shaped outline.
+- Redemption silver is represented as irregular pieces beside weighing equipment, not a stated number of minted coins, human sacrifice or purchase of salvation. Exact silver forms and material culture remain illustrative.
+- Painting 4 depicts one completed-covering moment, plain blue outer cloth, two staves and coherent shoulder bearers under priestly direction. No exposed holy object, direct bearer contact, unfinished covering or wheels is shown. Exact dimensions/unseen construction are not certified.
+- The diagrams carry exact figures and relationships, with equal neutral camp boxes and explicit no-scale language. General ranks and the ark-leading notice remain separate; no second ark or unique complete procession is invented. The family subtotal is not silently reconciled; apprenticeship remains inference.
+- A separate actual visual review establishes visual acceptance. The validator's generic pending labels are unchanged and do not overturn separately documented editorial/source/visual milestones. Inkscape rendering is asset review, not offline chapter-edition rendering.
+
+## 5. Source records
+
+| Source actually consulted | Actual scope and limitation |
+|---|---|
+| Immutable KJV PCE | All Numbers 1–4; review context Numbers 7:1–9; 8:23–26; 10:11–36; Exodus 28:15–21 and 25:10–15. Independent reviewer read 240 unique verses. Corpus SHA-256 `ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5`, Windows-1252, unchanged. |
+| Actual Numbers manuscripts/plans and prior review/comparison | Read from the live book baseline; original prompts/limits retained. Prior teacher evidence informed boundaries but was not reacquired or newly reviewed as media. |
+| Existing artwork | Existing Numbers overview and Leviticus opening artwork inspected for project style continuity; no existing painting regenerated. |
+| Generation and actual image review | Eight real image-tool calls; exact original PNG identities, prompts, input identities, selected and superseded outputs in the incremental private bundle. No model ID, fee, credit usage or balance was reported/inferred. |
+| Deterministic diagrams | Original project SVG generator with cited KJV summaries and explicit limitations; actual Inkscape PNGs inspected. Chromium executable was unavailable despite an installed wrapper; no Chromium rendering claim. |
+
+Actual vidIQ calls in this visual milestone: **zero**. Historical source usage is unchanged and remains in its own records. No audio/video, additional teaching article, source-image, complete chapter/session/series comparison or new source-based reconciliation occurred.
+
+## 6. Next action
+
+After this coherent visual checkpoint is published and its actual remote ref/parent/tree verified, record the actual identity on current main, then **stop**. The next separately bounded assignment recorded by the coordinator is **Deuteronomy 1–4 visual production and independent visual review**, using its actual live-branch four painting plans and single covenant-journey diagram. Do not begin that production in this milestone.
+
+Newly supplied authorized missing teacher evidence takes canonical priority for a specifically bounded follow-up: Numbers, then Deuteronomy, then Joshua. Retain all findings and do not repeat unchanged failed searches without a new route. When a separate authorized independent private destination is available, copy and restore-verify the exact unchanged bytes of each earlier source bundle and this visual bundle.
+
+Next session must inspect live main/open PRs/branches/worktrees/recent commits/local changes; preserve newer work; read current shared instructions from main and actual book data from the live book branch; record real successor/start/exact ownership and acceptance before edits. Never assume a MacBook, former filesystem, private cache or active worker. After every completed milestone automatically provide a ready-to-paste next-chat continuation prompt with actual published checkpoints and the next recorded action.
+
+## Verification and preservation checkpoint
+
+- Command actually executed: `node source/scripts/validate-pilot.mjs --book Numbers --chapters 1-4 --report-dir <outside-repository>/pilot-final`; exit 0, PASS, 188 verses, 534 reference strings, 21 input identities, zero issues. `complete_book: false`, `release_ready: false`.
+- Unchanged generic pending labels: `teacher_comparison, independent_editorial_review, chapter_edition_rendering, private_asset_backup_restore, artwork_generation_review`. Historical editorial/source review and this actual visual acceptance are separately documented; fuller source comparison, independent backup copy and chapter-edition rendering remain incomplete.
+- Asset review is confined to four final JPEGs and two rendered SVGs. Full-edition/browser/PDF/archive checks were not repeated because their implementation/registered inputs and outputs are unchanged.
+- New private bundle: **BSG-NUM-01-04-VISUALS-2026-12-05**, `Bible-Study-Guide-Numbers-01-04-private-visuals-2026-12-05.zip`, **34,376,963 bytes**, SHA-256 **`9daadfbc871da67908cd960d5e19ff46a08b6dd88ed26f6c90a5fdde937fb274`**. Preserves four selected and four superseded original PNGs, four prior JPEG candidates, exact eight-call provenance, independent review/diagnostic evidence and diagram renders.
+- One retained copy was actually saved; its exact backing file/version was restored to a separate directory and extracted. ZIP SHA/CRC, **38 members**, **35 payload files / 35,032,781 bytes**, **37 checksum entries**, and all 38 extracted members passed verification. Temporary original/restore copies are not independent backups. Required copies: two; actual independent durable copies: one; **fully_preserved: false**.
+- Earlier private source bundles remain unchanged and were not retrieved: Numbers `ef61d8613bc533b0af965241a5efe023aef90e3d15cb2128a02e0e9a6809825d`; Deuteronomy `7cb5a0f9ddea30deecaff990ac7dd3851ff602dca2ea5f27b163c179d7547bce`; Joshua `00f9e300b0e344696482fc8bded8b3b7f736fda6023bdfd54908cdf6c0fb82d8`. Each still needs its second independent copy.
+- The actual published book commit/parent/tree and coordinator acceptance are recorded after publication in [current main visual evidence](https://github.com/bentlema/bible-study-guide/blob/main/docs/qa/numbers-visuals-2026-12-05.json). This handoff does not embed its own unknowable commit hash.
+- Frozen rebuild unchanged: `Bible-Study-Guide-1.3.0-rebuild-2026-12-04.zip`, SHA-256 `279b4829b4152bf74f20f9888222ae44b87b1e2f3d4498a8cfd4e3493097728d`, source `9de1d979154857b741279bcd55511ee9fa8fd272`.
+
+---
+
+# Historical Numbers source-comparison handoff (unchanged content)
+
+The following is the exact prior handoff content from the content-starting commit. Its next-action and no-art restrictions describe the completed source milestone and are superseded only by the current visual assignment above.
+
 # Numbers — book handoff
 
 Last updated: 2026-12-04 (America/Boise). **Initial official-source access and selected comparison for Numbers 1–4 is complete with open findings.** Actual successor and sole book editor: `/root`. Two specific teacher sources were compared; no complete chapter, session, audiovisual or series comparison is claimed. The independent review remains historical and unchanged. All six deferred findings remain open, including major NUM-REV-006. The book still has only four drafted chapters out of 36.
@@ -107,6 +200,14 @@ After every completed milestone automatically supply a ready-to-paste next-chat 
 - Historical source/assets, original overviews, canonical register IDs, edition configuration, generated output, tags and archives remain unchanged. No partial book merge, new project art, offline chapter edition or release is claimed.
 
 Frozen rebuild: `Bible-Study-Guide-1.3.0-rebuild-2026-12-04.zip`, SHA-256 `279b4829b4152bf74f20f9888222ae44b87b1e2f3d4498a8cfd4e3493097728d`, source `9de1d979154857b741279bcd55511ee9fa8fd272`. Neither retrieved nor modified here.
+
+## Current coordinator publication confirmation — Numbers visuals
+
+The current main snapshot preserves the complete actual book handoff above (34,123 bytes; SHA-256 `8bc7c2a1d93daf185f32ecd6483a2e0429a70911eb0a91b1438ac0881c93ddb8`). Numbers visuals are published at [`26bc82b0fc09135e85557f21bd5e6f650559f686`](https://github.com/bentlema/bible-study-guide/commit/26bc82b0fc09135e85557f21bd5e6f650559f686), parent `5b49a18f680658a2082c7ce98318732f427e5160`, tree `913610fa14183e66a822145c485e0cfe9dbcb590`. The actual remote ref, parent, tree and all ten blobs match the reviewed candidate; separate publication/preservation review passed 13 checks. The book publication step is complete. The next separately bounded assignment is Deuteronomy 1–4 visuals, as recorded on current main; no such production began here. All six Numbers findings and all four private-bundle second-copy gaps remain open.
+
+### Historical source-checkpoint publication note
+
+The following earlier coordinator-only note is retained exactly. Its next-action statement describes the historical source checkpoint.
 
 ## Coordinator publication confirmation
 

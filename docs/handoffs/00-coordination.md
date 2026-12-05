@@ -1,3 +1,95 @@
+# Project coordination — Numbers 1–4 visual checkpoint
+
+Last updated: 2026-12-05 (America/Boise). **Numbers 1–4 visual production and independent visual review is complete and published at `26bc82b0fc09135e85557f21bd5e6f650559f686`.** Four paintings and two deterministic diagrams were actually inspected and accepted by a separate reviewer. Four visual findings were resolved; the historical six Numbers findings remain deferred. The new private visual bundle has one saved/restored durable copy and a pending second independent copy. The three older source bundles retain the same separate gaps. Historical review totals remain 13 resolved / ten deferred / zero blocking across 432 assigned verses. Edition 1.3.0 and the frozen rebuild remain unchanged.
+
+## 1. Starting version
+
+- Actual successor/coordinator: `/root`; Numbers painting producer: `/root`; diagram producer: `/root/diagram_producer`; independent visual reviewer: `/root/visual_reviewer`; generator/evidence/publication preservation reviewer: `/root/preservation_audit`.
+- Inspected live main `f2c4372310c55b9e70b870ef9e7ba611345456b7` and Numbers `5b49a18f680658a2082c7ce98318732f427e5160`, with no open PRs. Actual book source and current main instructions were read before work. Reference SHAs were never reset instructions.
+- New isolated worktrees began on `coordinator/numbers-visuals-01-04` and `visual/numbers-01-04`. All 20 previous registrations were preserved (eight accessible/twelve unavailable), together with four preexisting changed files. Two new registrations brought the total to 22.
+- Exact book ownership comprised six reader assets, three Numbers visual records and its handoff; see the [published Numbers snapshot](04-numbers.md). The shared generator was explicitly assigned to the coordinator before the delegate added it. The original in-session ownership declaration is retained below; the later archival contract JSON records that assignment but its serialization timestamp is not used as independent chronology proof.
+- Exact coordinator ownership for this milestone:
+
+- `docs/PROJECT-CONTEXT.md`
+- `docs/STATUS.md`
+- `docs/WORKFLOW.md`
+- `source/PROJECT-PLAN.md`
+- `docs/handoffs/00-coordination.md`
+- `docs/handoffs/04-numbers.md`
+- `docs/PILOT-TEACHER-COMPARISON.md`
+- `docs/BUILD-VALIDATION.md`
+- `docs/PILOT-READINESS.md`
+- `docs/PILOT-REVIEW.md`
+- `docs/ASSET-INVENTORY.md`
+- `docs/qa/numbers-visuals-2026-12-05.json`
+- `source/scripts/generate-numbers-01-04-visuals.mjs`
+
+Other book branches, historical QA, registered edition inputs/outputs, complete assets/fonts, canonical aggregates and immutable KJV are outside these edits.
+
+## 2. Completed work
+
+| Work | Actual scope and evidence |
+|---|---|
+| Numbers assets | Four planned watercolor/engraved-pen paintings; exact camp/departure and service/count SVGs. Eight image-tool calls: four generations and four edits. All original PNGs and variants retained privately. |
+| Independent visual review | `/root/visual_reviewer` inspected all four final JPEGs and both matching full-size Inkscape renders against the plans, four manuscripts and 240 unique KJV verses. Four actual painting findings resolved. Exact hashes and limitations live on the book branch. |
+| Generator review | New coordinator-owned generator passed 17 checks, including two byte-identical reproductions, fixed output boundaries and no external SVG resources. This is separate from visual acceptance. |
+| Evidence review | 39 checks passed: all ten candidate paths, 640 unchanged unowned baseline files, original generation/master chains, 21 validation input identities, three implementation identities, exact retained-version save/restore and privacy scope. |
+| Explicit pilot validation | **PASS: 188 expected/mapped/audited verses, 534 reference strings, 21 checked input identities and zero issues**; exit 0 from the explicit Numbers 1–4 command, raw report SHA-256 `84d6ba3b65a3bad95a64e82297e12e9d832aaa443451c6b7ec67afc3ff9bf378`. Generic pending labels are preserved and actual review is explained separately. |
+| Book publication | Actual remote commit `26bc82b0fc09135e85557f21bd5e6f650559f686`, parent `5b49a18f680658a2082c7ce98318732f427e5160`, tree `913610fa14183e66a822145c485e0cfe9dbcb590`; identical to the reviewed local candidate tree. Separate 13-check publication/preservation review passed. |
+| Private preservation | **one retained private copy saved and its exact backing file/version restored and verified**; **34,376,963 bytes**, SHA-256 `9daadfbc871da67908cd960d5e19ff46a08b6dd88ed26f6c90a5fdde937fb274`; **38 ZIP members**, **35 payload files / 35,032,781 bytes**, **37 checksum entries**, and all 38 extracted members verified. Required independent copies: two; actual durable copies: one; `fully_preserved: false`. |
+
+Git HTTPS push lacked credentials. The existing connected GitHub Git-data API published the exact reviewed blobs/tree with an expected-head lease and no force. Local candidate `9389a67f9127d66fc0630c142ebed39d5cf46c86` is retained; the current Numbers worktree is clean on `published/numbers-visuals-01-04` at the actual published sibling. All other remote heads/tags and all older worktrees/local changes were preserved. Main's final commit/ref/parent/tree verification follows this coordinator publication; this file cannot contain its own final commit hash.
+
+Read [current QA evidence](../qa/numbers-visuals-2026-12-05.json), [Numbers handoff](04-numbers.md), and [build validation](../BUILD-VALIDATION.md#checkpoint-14--numbers-14-visual-production-and-independent-review-2026-12-05). No former worker is assumed to remain active after its recorded assignment.
+
+## 3. Outstanding work
+
+All six Numbers findings remain deferred, including major NUM-REV-006: 22,300 versus 22,000; firstborn demographics; Deuel/Reuel; service ages 25/30; the administrative relation of repeated 603,550; and general departure ranks versus the ark-leading notice. Their exact conclusions and concrete source-specific next actions remain unchanged in the historical comparison and are copied into later visual evidence. The other four Deuteronomy/Joshua findings likewise remain deferred.
+
+Missler instructional Sessions 1–2 and handbook contents remain unaccessed for all three source milestones. No new source evidence was supplied; no unchanged failed search was repeated. Newly supplied authorized missing evidence takes canonical priority for a separately bounded Numbers, then Deuteronomy, then Joshua follow-up. Actual vidIQ use in this visual task: zero calls; no consumption, budget or balance inferred.
+
+Each of the four private bundles requires a second independent durable copy. All have one saved/restored copy and `fully_preserved: false`; public Git, caches and temporary restores do not meet the second-copy requirement. Retrieve exact earlier bundles by published filename/inventory only when an authorized independent destination is available or the contents are needed. No such destination was available in this task.
+
+Offline pilot chapter editions, later chapters, complete-book integration and releases remain separate. The partial books stay outside `edition-config.json`, canonical aggregate registers and shared generated outputs. Inkscape asset rendering does not constitute offline HTML/PDF chapter-edition rendering.
+
+## 4. Editorial decisions
+
+- Preserve original plans and artistic limits: census preparation without a full-population claim; no measured cross-shaped camp, proportional areas or invented banners; redemption silver by weight; one coherent Numbers 4 moment with the ark fully blue-covered and carried by staves under priestly direction.
+- Keep camp sides and tribe assignments exact; distinguish Numbers 2 broad order from Numbers 10 ranks, Gershon/Merari from Kohath, and the separate Numbers 10:33–36 ark-leading notice without settling its relationship or inventing a second ark.
+- Keep 22,300 distinct from stated 22,000; 22,273 − 22,000 = 273; 273 × 5 = 1,365; working service counts 2,750 / 2,630 / 3,200 = 8,580; ages 30–50 distinct from entry at 25; apprenticeship remains inference. Priest/Levite duties remain distinct.
+- Preserve all manuscript and historical review/comparison bytes. The source-stage pending-art notes describe their own prior milestone; current visual evidence documents the later acceptance.
+- Preserve P0674/P0687/P0688, immutable KJV, all completed manuscripts/assets/fonts and historical evidence/tags/archives. No human theological certification or edition/release acceptance is claimed.
+
+## 5. Source records
+
+Actual Numbers manuscripts, review, comparison, artwork plan, visual fragment and handoff were read from the live book baseline. Shared instructions came from live main. Primary visual references were the unchanged KJV and existing project plans/style; the separate visual reviewer records all 240 unique verses actually read. No new teacher article, caption, source image, audio/video, complete session or series was compared. The prior Numbers two-content-source/five-comparison, Deuteronomy three-source/six-comparison and Joshua three-source/five-comparison scopes remain unchanged.
+
+The public book records carry exact six-asset hashes, selected master identities and actual generation/review provenance. The separate private bundle **BSG-NUM-01-04-VISUALS-2026-12-05**, `Bible-Study-Guide-Numbers-01-04-private-visuals-2026-12-05.zip`, contains all eight original PNGs, four earlier reader JPEGs, eight exact call records/prompts, review diagnostics and diagram renders. Bundle SHA-256: `9daadfbc871da67908cd960d5e19ff46a08b6dd88ed26f6c90a5fdde937fb274`; associated published source: `26bc82b0fc09135e85557f21bd5e6f650559f686`. The [asset inventory](../ASSET-INVENTORY.md#incremental-pilot-bundles--2026-12-05) lists all four bundle identities and copy gaps. No private access identifier or raw source material is published.
+
+Frozen rebuild: `Bible-Study-Guide-1.3.0-rebuild-2026-12-04.zip`, SHA-256 `279b4829b4152bf74f20f9888222ae44b87b1e2f3d4498a8cfd4e3493097728d`, source `9de1d979154857b741279bcd55511ee9fa8fd272`. Existing full-edition/browser/PDF/archive evidence is reused because its implementation and registered inputs/outputs did not change.
+
+## 6. Next action
+
+After final coordinator publication verification, **stop this Numbers visual milestone**. The next separately bounded assignment is **Deuteronomy 1–4 visual production and independent visual review**, defined in [the current continuation contract](../PILOT-TEACHER-COMPARISON.md#next-separately-bounded-assignment-deuteronomy-14-visuals). Its four planned paintings and one textual covenant-journey SVG remain unproduced. No Deuteronomy/Joshua production, chapter 5+, offline pilot edition, integration or release began here.
+
+The next session must inspect live main, open task PRs, branches/worktrees, recent commits and local changes; preserve newer work; read shared coordination from main and actual Deuteronomy source from its live book branch; check actual tools; record the real successor, content-starting commit, exact ownership and acceptance before edits. Never assume a MacBook, former filesystem, private cache or active worker. Newly supplied authorized missing teacher evidence and authorized second-copy preservation take the separately stated priorities.
+
+Automatically provide a ready-to-paste next-chat prompt after every completed milestone, including actual latest published main/book checkpoints, live-state inspection, all private preservation requirements and the next recorded action.
+
+## Original in-session ownership declaration
+
+This declaration was entered before delegated production and is retained as historical assignment text. Its future-tense production statements are superseded by the completed evidence above.
+
+## Active Numbers visual assignment — 2026-12-05
+
+`/root` is the actual successor for the bounded Numbers 1–4 visual milestone, starting coordination at `f2c4372310c55b9e70b870ef9e7ba611345456b7` and book content at live `5b49a18f680658a2082c7ce98318732f427e5160`. New isolated local branches are `coordinator/numbers-visuals-01-04` and `visual/numbers-01-04`. All 20 older worktree registrations and four preexisting changed files are preserved. Exact book ownership and pre-production acceptance are recorded in its current handoff. The coordinator explicitly owns new shared `source/scripts/generate-numbers-01-04-visuals.mjs` before addition, delegating only its implementation and the two assigned SVGs to `/root/diagram_producer`; it will be published on main, not inserted into the isolated book's shared scripts. `/root/visual_reviewer` is assigned independent inspection of all final paintings and rendered diagrams. No source-follow-up evidence has been newly supplied. No authorized independent private backup destination is evidenced.
+
+---
+
+# Historical coordinator handoff at the starting commit
+
+The following prior handoff is retained byte-for-byte. Its assignments and future-tense statements describe those historical checkpoints; the current six-field handoff above governs continuation.
+
 # Project coordination — handoff
 
 Last updated: 2026-12-05 (America/Boise). **Joshua 1–4 initial official-source access and selected comparison is complete and published.** Three teaching-content sources, ten discovery/access-only entries and five comparisons are recorded; both minor findings remain deferred. Separate evidence review passed 64 checks, with 7 final mechanical checks. The three source bundles each have one saved/restored retained copy and a pending second independent copy. Historical reviews remain 13 resolved / ten deferred / zero blocking across 432 assigned verses. Edition 1.3.0 and the frozen rebuild remain unchanged. The next separate assignment is **Numbers 1–4 visual production and independent visual review**.
