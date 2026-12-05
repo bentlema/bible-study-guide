@@ -19,4 +19,10 @@ Repeated with the six generated PDFs temporarily removed to simulate source-only
 
 ## Remaining work
 
-Fresh dependency installation and HTML/PDF rebuild not performed. Existing source has exact direct Node dependency pins but no lockfile in the imported tree; Python requirements include ranges and WeasyPrint 70.0. The temporary environment has WeasyPrint 68.0 and lacks the pinned Node packages. Use the documented build prerequisites, pin dependency resolution and record actual rebuild/test results. Review existing hard-coded expansion configuration and validation before adding more books. Keep full-release validation strict while introducing source-only mode. Current repo visibility was public; review rights/access before merge/release/tag. No new release or new book completion claimed.
+Fresh dependency installation and HTML/PDF rebuild not performed. Existing source has exact direct Node dependency pins but no lockfile in the imported tree; Python requirements include ranges and WeasyPrint 70.0. The temporary environment has WeasyPrint 68.0 and lacks the pinned Node packages. Use the documented build prerequisites, pin dependency resolution and record actual rebuild/test results. Review existing hard-coded expansion configuration and validation before adding more books. Keep full-release validation strict while introducing source-only mode. No new release or new book completion claimed.
+
+## Subsequent policy and continuity update — 2026-12-04
+
+The owner accepted continued public development, third-party research informing original interpretations, and accurate citations for direct quotations. This supersedes the earlier blanket rights/access prerequisite for merge, tagging or development; private source copies remain in the supplementary archive and existing notices remain intact. See [DECISIONS.md](DECISIONS.md), D013.
+
+Six screenshots of the earlier plan were reconciled into [CONTINUITY-PLAN.md](CONTINUITY-PLAN.md), with a reusable handoff template and coordinator checkpoint. This is a documentation update. The validation runs above remain the original migration-session results; they have not been represented as a new build or new asset-backup verification. Fresh build and generalized integration work remain open.

@@ -1,6 +1,6 @@
 # Project status
 
-As of 2026-12-04. Edition 1.3.0 baseline source verified; migration review pending. Detailed survey and historical status: [source/PROJECT-PLAN.md](../source/PROJECT-PLAN.md). A survey, chapter manuscript, verse audit, independent review, teacher comparison, illustration review and integrated release are distinct statuses.
+As of 2026-12-04. Edition 1.3.0 baseline source verified; migration review pending. Six prior-chat screenshots have been reconciled into [CONTINUITY-PLAN.md](CONTINUITY-PLAN.md); current coordinator work is in [handoffs/00-coordination.md](handoffs/00-coordination.md). Detailed survey and historical status: [source/PROJECT-PLAN.md](../source/PROJECT-PLAN.md). A survey, chapter manuscript, verse audit, independent review, teacher comparison, illustration review and integrated release are distinct statuses.
 
 | Scope | Survey | Expanded chapters | Initial verse review | Further review |
 |---|---|---:|---|---|
@@ -12,21 +12,22 @@ As of 2026-12-04. Edition 1.3.0 baseline source verified; migration review pendi
 | Joshua | Complete | 0/24 | Pending | [Handoff](handoffs/06-joshua.md) |
 | Remaining 60 books | Complete | 0 | Pending | See the canonical list in source/PROJECT-PLAN.md |
 
-Totals: 66/66 surveys; 117/1,189 expanded chapters; 183 opening paintings; 1,313 passage-register entries. Initial reviews are not claims of exhaustive interpretation.
+Totals: 66/66 surveys; 117/1,189 expanded chapters; 63 books and 1,072 chapters still awaiting detailed expansion; 183 opening paintings; 1,313 passage-register entries. Initial reviews are not claims of exhaustive interpretation.
 
-## Migration gates
+## Migration and production checklist
 
 - [x] Git repository connected; initial AGENTS.md committed.
 - [x] Private preservation snapshot created; user reports archive and restored-directory verification passed (4,781 paths).
 - [x] Import 577 release files plus three Git control files, byte-equivalent Git tree verified.
 - [x] Rerun existing full-release structural validation against recovered 1.3.0 ZIP: PASS.
 - [x] Durable context, workflow, decisions, asset policy, migration verification and pilot handoffs recorded.
-- [ ] Review repository visibility and publication rights. Repository was public at inspection.
+- [x] Preserve the six-screenshot operating plan, explicit coordinator handoff and reusable six-field book handoff template.
+- [x] Record the owner's source-use decision: continue public development, consult third-party work for original synthesis, and cite direct quotations. The earlier blanket visibility/publication-rights prerequisite is superseded.
 - [ ] Generalize shared assembly and validation from three hard-coded expanded books; distinguish source-only validation from strict full-release validation.
 - [ ] Establish pinned dependency installation and reproduce HTML/PDF builds from source. Existing generated output validation is not a clean rebuild.
-- [ ] Merge reviewed migration into main; create verified baseline tag v1.3.0.
-- [ ] Establish three pilot book branches from approved baseline/integration commit.
-- [ ] Begin Numbers chapter expansion; then parallel pilot with Deuteronomy and Joshua.
+- [ ] Complete migration review and merge into main; record provenance for a baseline v1.3.0 tag.
+- [ ] Establish separate branches/worktrees for the three pilot books from a recorded integration commit.
+- [ ] Begin the first parallel batch: Numbers (canonical priority), Deuteronomy and Joshua; assign bounded chapter milestones.
 - [ ] Test incremental private asset backup and restore for the first new book milestone.
 
-No new manuscript progress is claimed in the migration documentation.
+Current documentation is on `migration/v1.3.0` in [draft PR #1](https://github.com/bentlema/bible-study-guide/pull/1); it has not been merged into `main`. No pilot branch, manuscript expansion, new artwork, new private backup, clean build or new release is claimed by this documentation checkpoint. Original release verification results remain historical results from the migration session.
