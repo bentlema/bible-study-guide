@@ -4,10 +4,8 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
-import {createRequire} from 'node:module';
-const require=createRequire(import.meta.url);
+import sharp from 'sharp';
 const ROOT=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'../..');
-let sharp;try{sharp=require('sharp');}catch{sharp=require(path.join(process.env.CODEX_PRIMARY_RUNTIME_NODE_MODULES||'','sharp'));}
 const dir=path.join(ROOT,'assets/paintings');
 const originals=path.resolve(ROOT,'../artwork-masters');
 fs.mkdirSync(originals,{recursive:true});

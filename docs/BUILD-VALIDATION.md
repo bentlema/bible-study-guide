@@ -145,25 +145,72 @@ part of the next checkpoint. WeasyPrint was absent; the installed Chromium
 launcher had no underlying browser executable. No renderer was installed and no
 PDF or release ZIP was produced in this checkpoint.
 
-The original `SHA256SUMS.txt` describes the historical 1.3.0 release. It is retained
-with that provenance and is not a checksum manifest for changed development
+The original release archive's `SHA256SUMS.txt` describes the historical 1.3.0
+release. The resumed Git checkout has no tracked copy of that file; it remains
+part of the historical archive, not a checksum manifest for changed development
 scripts/output. Generate current release checksums only with the verified release
 package; Git identifies the current development source.
 
+## Checkpoint 3 — locked installation and offline verification, 2026-12-04
+
+Resumed from `16aff04adba6a7f643363555a854c72c94b54d12`. Live PR #1 was open,
+draft and unmerged; both the branch head and the clean checkout matched that
+checkpoint. No newer work was discarded. This checkpoint consists of the
+lockfiles/runtime pins, build/import changes, dependency instructions, README
+rebuild, screen-only code overflow fix, browser checker and recorded QA report.
+
+- Clean npm installation succeeded with package integrity checks; the Python
+  virtual environment was cleared and installed from all 15 exact, hashed pins.
+  `pip check` passed. See [BUILD-DEPENDENCIES.md](BUILD-DEPENDENCIES.md) for exact
+  runtimes, native-library requirements, commands and lock-generation tools.
+- All seven HTML files were rebuilt from installed local dependencies. Before
+  updating the README instructions, every output was byte-identical to the
+  starting checkpoint. The six reading HTML files remain unchanged; the README
+  now describes the reproducible installation and preserved-asset build.
+- All 18 existing source-validation regression tests passed. Source validation
+  passed with 10,807 references, 117 expanded chapters and all 183 opening
+  paintings. The new README documentation link is included in local-file checks.
+- The normal build no longer runs asset regeneration; intentional diagram work
+  is a separate command. Existing font/license files are no longer overwritten
+  by `make_assets.py`. No manuscript, painting, diagram, font, reviewed source
+  record, coverage ledger, historical release report or KJV corpus changed.
+- The Playwright CDN download returned HTTP 403 and the system launcher lacked
+  an executable. The separately locked Linux browser package installed; actual
+  execution reported Chromium **158.0.8127.0**, with Playwright **1.62.1**.
+- All seven documents passed fresh-context `file://` tests with network offline
+  at desktop 1440×1000 and mobile 390×844. All 517 image placements and five font
+  faces per document loaded; there were zero network attempts, failed requests,
+  JavaScript exceptions or console errors.
+- The four interactive editions passed navigation/search, Scripture ranges and
+  errors, chapter selection through Revelation 22, modal content/dismissal,
+  register filters/counts, reading-progress reload and JSON export/import.
+- The first browser run found long README code/hash overflow on mobile. A
+  screen-only wrap/scroll rule fixed it; the final run passed all seven pages.
+  Selected desktop/mobile screenshots were visually reviewed, not every scroll
+  position. Firefox and Safari were not tested.
+
+Machine evidence with tested HTML/reading-asset hashes is committed in
+[`docs/qa/offline-2026-12-04.json`](qa/offline-2026-12-04.json). The reusable check is:
+
+```bash
+CHROMIUM_PATH=/path/to/installed/chromium node source/scripts/check_offline.mjs
+```
+
+The six-PDF render, PDF visual review and production package are separate,
+subsequent checkpoints. No complete fresh PDF distribution is claimed here.
+
 ## Next coordinator checkpoint
 
-1. Establish pinned, clean dependency installation and record runtime/system
-   requirements. Exact declared JS versions are available in this environment,
-   but the repository has no lockfile; several Python requirements use ranges.
-2. Reproduce HTML and render all six PDFs, then check offline interaction and PDF
-   layout. Preserve finished artwork and bundled fonts. `make_assets.py` copies
-   host fonts when present, so isolate and compare that step before adopting
-   regenerated assets.
-3. Update `package_release.py` to consume the shared volume inventory and enforce
-   private/cache exclusions before packaging. Its current recursive inclusion
-   does not independently exclude every private directory in the asset policy.
-4. Record exact results and preservation evidence; proceed with migration review,
-   integration and baseline-tag provenance before establishing pilot branches.
+1. Complete all six PDFs with the locked WeasyPrint environment, using the
+   shared inventory and retaining finished artwork/fonts. Check internal and
+   cross-file PDF links, page layout, font embedding and representative pages.
+2. Integrate and execute shared-inventory packaging with independent private,
+   artwork-master, dependency and cache exclusions. Verify the complete staged
+   release and all archive checksums; preserve a distinctly named rebuild.
+3. Record the render/package source commit, output hashes and exact review scope.
+   Migration review/integration and baseline-tag provenance remain separate.
+4. Establish the three book pilots only from a recorded integration base.
 
-No private research, new artwork masters or new non-Git dependencies were created.
-Temporary build/test copies can be reproduced from these scripts and records.
+No private research or new artwork masters were created by checkpoint 3.
+Temporary dependency environments and screenshots are reproducible from the
+committed locks/scripts. The historical private preservation archive is unchanged.

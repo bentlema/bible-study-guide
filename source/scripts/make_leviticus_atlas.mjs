@@ -2,14 +2,10 @@
 // Build a self-contained visual companion from the shared chart ledger.
 import fs from 'node:fs';
 import path from 'node:path';
-import {fileURLToPath,pathToFileURL} from 'node:url';
-import {createRequire} from 'node:module';
+import {fileURLToPath} from 'node:url';
+import {marked} from 'marked';
 import {EDITION} from './expansion.mjs';
-const require=createRequire(import.meta.url);
 const ROOT=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'../..');
-let markedPath;
-try{markedPath=require.resolve('marked');}catch{markedPath=path.join(process.env.CODEX_PRIMARY_RUNTIME_NODE_MODULES||'','marked/lib/marked.esm.js');}
-const {marked}=await import(pathToFileURL(markedPath).href);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const ledger=JSON.parse(fs.readFileSync(path.join(ROOT,'source/data/leviticus-visuals.json'),'utf8'));
 if(ledger.visuals.length!==15)throw Error('Expected fifteen Leviticus teaching diagrams.');

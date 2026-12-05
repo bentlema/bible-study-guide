@@ -63,30 +63,30 @@ The build refuses a changed source checksum. Its parsed data contains 66 books, 
 
 ## Rebuild from source
 
-Reading the finished files requires none of these development tools. Rebuilding uses Node.js 20 or newer, Python 3.10 or newer, and WeasyPrint's operating-system font/layout dependencies. The source directory records the package versions used.
+Reading the finished files requires none of these development tools. Rebuilding uses the recorded Node.js 24 and Python 3.12 toolchain, locked packages, and WeasyPrint's operating-system font/layout libraries. See [Build dependencies](docs/BUILD-DEPENDENCIES.md) for platform setup, exact versions, and the optional Linux browser fallback.
 
-From the `source` directory:
+From the repository root:
 
 ```bash
-npm install
-python3 -m pip install -r requirements.txt
-python3 scripts/make_assets.py
-python3 scripts/make_leviticus_visuals.py
-node scripts/build.mjs
-node scripts/make_companion.mjs
-node scripts/make_leviticus_atlas.mjs
-python3 scripts/render_pdf.py
-python3 scripts/render_pdf.py Genesis-Study.html Genesis-Study.pdf
-python3 scripts/render_pdf.py Exodus-Study.html Exodus-Study.pdf
-python3 scripts/render_pdf.py Leviticus-Study.html Leviticus-Study.pdf
-python3 scripts/render_pdf.py Leviticus-Visual-Atlas.html Leviticus-Visual-Atlas.pdf
-python3 scripts/render_pdf.py KJV-Prophecy-Passages.html KJV-Prophecy-Passages.pdf
-node scripts/validate.mjs
-python3 scripts/package_release.py
+npm ci --prefix source --ignore-scripts
+python3 -m venv .venv
+. .venv/bin/activate
+python -m pip install --only-binary=:all: -r source/requirements.txt
+python -m pip check
+npm run build --prefix source
+node source/scripts/validate.mjs --source
+python source/scripts/render_pdf.py
+python source/scripts/render_pdf.py Genesis-Study.html Genesis-Study.pdf
+python source/scripts/render_pdf.py Exodus-Study.html Exodus-Study.pdf
+python source/scripts/render_pdf.py Leviticus-Study.html Leviticus-Study.pdf
+python source/scripts/render_pdf.py Leviticus-Visual-Atlas.html Leviticus-Visual-Atlas.pdf
+python source/scripts/render_pdf.py KJV-Prophecy-Passages.html KJV-Prophecy-Passages.pdf
+node source/scripts/validate.mjs --release
+python source/scripts/package_release.py
 ```
 
-The optional `render_pdf.mjs` uses Playwright/Chromium if preferred; install the corresponding browser first. The delivered PDFs were rendered from the same local HTML with WeasyPrint. The SVG and HTML builds have no runtime network dependency. Existing bundled fonts are retained when the figure generator is run on a system without the Linux DejaVu font directory.
+The normal HTML/PDF build consumes finished artwork, SVG diagrams and bundled fonts. Intentional diagram changes are separate from rebuilding the reading edition. The optional `render_pdf.mjs` uses Playwright/Chromium; install the corresponding browser before using it. Source validation permits only the configured generated PDFs to be absent; a complete release requires them and separate offline interaction/PDF layout review.
 
-The opening paintings are finished assets, so rebuilding the HTML/PDF does not call an image service. To add new paintings, generate them from the recorded prompts, place PNG outputs in `assets/paintings`, then use `node scripts/prepare_art.mjs` to encode release JPEGs. The original generated PNGs are retained outside the release folder by that helper. A repeated image-generation prompt may produce a different painting.
+The opening paintings are finished assets, so rebuilding the HTML/PDF does not call an image service. To add new paintings, generate them from the recorded prompts, place PNG outputs in `assets/paintings`, then use `node source/scripts/prepare_art.mjs` to encode release JPEGs. The original generated PNGs are retained outside the release folder by that helper. A repeated image-generation prompt may produce a different painting.
 
 Keep the source, assets, and the generated HTML/PDF together when preparing a revised edition. Re-run validation after edits, and update the manifest, coverage ledger, and checksums before creating a new ZIP.

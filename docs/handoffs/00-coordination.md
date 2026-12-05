@@ -1,6 +1,6 @@
 # Project coordination — handoff
 
-Last updated: 2026-12-04. Scope: migration, durable context, shared integration and release coordination. Source-only validation and shared expanded-book assembly/validation are verified; detailed work on the next three books has not started.
+Last updated: 2026-12-04. Scope: migration, durable context, shared integration and release coordination. Source-only validation, shared expanded-book assembly/validation, locked installation and offline browser checks are verified; detailed work on the next three books has not started.
 
 ## 1. Starting version
 
@@ -10,6 +10,7 @@ Last updated: 2026-12-04. Scope: migration, durable context, shared integration 
 - Last inspected `main`: `7e3ff89bea71abc5f227aa39898169e9be7b6197`, containing the initial AGENTS.md; migration source/documents not merged.
 - Source-validation task baseline: `ebdb812542381b80903bcc4705ad4b0ae5e6ad1e`. PR #1 remains open, draft and unmerged; checkout was clean before this task.
 - Published source-validation checkpoint and shared-refactor baseline: `b03ff5aea21c500b63c047a7ac7f7f81b249ad3f`. The current shared-refactor commit is identified by the live branch head; this document intentionally records its already existing parent checkpoint.
+- Resumed dependency/browser checkpoint baseline: `16aff04adba6a7f643363555a854c72c94b54d12`; live PR #1 was still open/draft/unmerged, and the checkout was clean.
 - Coordinator ownership: shared scripts/configuration, artwork registration, aggregate records/indexes, common HTML/CSS/navigation, edition/release metadata and project-wide documents.
 
 Read [AGENTS.md](../../AGENTS.md), [PROJECT-CONTEXT.md](../PROJECT-CONTEXT.md), [STATUS.md](../STATUS.md), [WORKFLOW.md](../WORKFLOW.md), [CONTINUITY-PLAN.md](../CONTINUITY-PLAN.md) and [source/PROJECT-PLAN.md](../../source/PROJECT-PLAN.md). Inspect branch, commit and outstanding changes before edits.
@@ -42,10 +43,19 @@ See [MIGRATION-VERIFICATION.md](../MIGRATION-VERIFICATION.md) for exact historic
 - Recorded Node 24.22.3, npm 11.19.1, Python 3.12.16 and use of runtime `marked 17.0.5`. This is fresh HTML assembly, not a clean dependency installation or fresh PDF release. No private dependency, PDF, release ZIP or new book manuscript was produced.
 - Details, exact commands and the preservation/verification limits are in [BUILD-VALIDATION.md](../BUILD-VALIDATION.md).
 
+### Verified checkpoint: locked dependencies and offline interaction
+
+- Added npm lockfiles, all 15 hashed Python pins, runtime version records and installation documentation. Clean npm and Python installations plus `pip check` succeeded; local imports replace runtime Marked/Sharp substitution.
+- The normal build assembles HTML without regenerating diagrams or replacing completed artwork/fonts. Existing font/license files are retained by the optional asset generator.
+- All seven HTML documents rebuilt; the six reading documents stayed byte-identical. README installation instructions changed and its long-code/hash overflow was fixed with screen-only CSS.
+- All 18 source tests passed. A new browser harness passed all seven local documents offline at 1440px and 390px widths, with 517 image placements, five loaded font faces per document, zero network/resource/JavaScript failures, and actual navigation/Scripture/filter/progress/export/import interactions in the four readers.
+- Actual Chromium version: 158.0.8127.0; Playwright 1.62.1. Selected screenshots were visually reviewed. Firefox/Safari and a complete fresh PDF distribution are not claimed.
+- Machine results and input hashes: `docs/qa/offline-2026-12-04.json`; commands and limitations: `docs/BUILD-DEPENDENCIES.md` and checkpoint 3 in `docs/BUILD-VALIDATION.md`.
+
 ## 3. Outstanding work
 
-- Reproducible dependency installation and all six PDF builds, with offline browser/PDF visual checks. HTML assembly now reproduces the baseline with one documented welcome correction, but dependency lockfiles and a clean install are not yet established.
-- WeasyPrint was absent and the Chromium launcher lacked its underlying browser executable in this session; install a supported renderer for the next build checkpoint.
+- Complete all six PDF builds and PDF visual/portable-link checks. Dependency locks, clean installation and offline browser verification are complete.
+- WeasyPrint 70.0 now works; the Linux packaged Chromium fallback ran successfully after the standard Playwright download was blocked. Preserve the tested runtime/browser versions and output hashes.
 - Packaging must consume the shared volume inventory and independently exclude private/cache locations before it is run in a workspace containing them; the current recursive inclusion is broader than the documented asset policy. Preserve existing fonts when assessing the asset-generation script, which can copy host fonts.
 - Migration review/merge and a baseline tag with clear provenance. Do not describe a validated existing release as a fresh rebuild.
 - Separate pilot branches/worktrees from a recorded integration commit; assign Numbers, Deuteronomy and Joshua bounded chapter milestones.
@@ -72,9 +82,11 @@ The source-validation checkpoint consulted the live PR/branch, all required cont
 
 The shared-refactor checkpoint additionally consulted the actual build/companion/atlas scripts and generated output, and used isolated baseline/failure fixtures and independent code review. Historical teaching claims were retained; no new teacher content was reviewed. No private historical archive was retrieved or modified.
 
+The dependency/browser checkpoint consulted package lock metadata, the installed WeasyPrint API, versioned official WeasyPrint installation guidance, the packaged-browser upstream instructions, actual source/build output, and browser evidence. No new teacher or biblical commentary content was reviewed.
+
 ## 6. Next action
 
-Continue the build/release migration from the current `migration/v1.3.0` head, after checking PR #1 and any subsequent changes. Source-only validation and shared expanded-book assembly/validation are complete. Next establish reproducible dependency installation; render all six PDFs from the rebuilt HTML and perform offline/browser/PDF visual checks. Harden packaging's shared inventory and private/cache exclusions before producing a versioned package. Preserve finished paintings/fonts and record actual results, source commit and output checksums. The existing HTML comparison does not establish a clean install or a new PDF release.
+Continue the build/release migration from the current `migration/v1.3.0` head, after checking PR #1 and any subsequent changes. Source-only validation, shared expanded-book assembly/validation, clean locked installation and offline browser checks are complete. Next render all six PDFs from the rebuilt HTML and perform PDF visual/portable-link checks. Harden packaging's shared inventory and private/cache exclusions before producing a versioned package. Preserve finished paintings/fonts and record actual results, source commit and output checksums. The clean dependency/browser checkpoint does not establish a complete new PDF release.
 
 After the shared integration base is ready, record the actual base SHA and establish the three pilot branches/worktrees and owners. Update each book handoff before its first chapter milestone. No need to recover completed source from the old chat.
 
@@ -87,6 +99,6 @@ After the shared integration base is ready, record the actual base SHA and estab
 | Current integration review | [PR #1](https://github.com/bentlema/bible-study-guide/pull/1), draft and unmerged at inspection |
 | New private assets from this checkpoint | None |
 | New backup automation or incremental bundle | None; use existing owner-controlled backup and authorized transfers |
-| Immediate resume dependency | Current repository access, pinned installation plan and a working PDF/browser renderer; historical private PDFs are needed only for original-release comparison, not to regenerate them from tracked HTML/assets |
+| Immediate resume dependency | Current repository access and the verified locked installation; complete six-PDF layout/package verification; historical private PDFs are needed only for original-release comparison, not to regenerate them from tracked HTML/assets |
 
 Future milestones must push source/documentation and save new non-Git dependencies. Update this record with actual tests, source commits, archive references and remaining gaps.

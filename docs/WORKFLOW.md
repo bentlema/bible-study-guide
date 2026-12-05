@@ -47,6 +47,8 @@ Coordinate shared changes with book workers. Collect chapter studies, passage au
 
 Shared `source/data/edition-config.json` now supplies expanded books, chapter counts, source-review/visual placements, artwork review inventory and supplemental volumes. Assembly and validation use the same derived source/output paths and HTML/PDF inventory. Add an integrated book only when its complete chapter manuscript, audit, paintings and reviews are available; partial pilot branches remain separate. Configured chapter counts and canonical identity must agree with the immutable Scripture metadata. Preserve the specific historical teacher-review checks instead of implying all books share those completed comparisons.
 
+Install the recorded lockfiles as described in [BUILD-DEPENDENCIES.md](BUILD-DEPENDENCIES.md). The normal HTML build consumes existing artwork/diagrams/fonts; regenerate them only for an intentional visual change. Use `check_offline.mjs` for the recorded desktop/mobile interaction checks.
+
 Run `node source/scripts/validate.mjs --source` for the tracked checkout; it permits only configured release-root PDFs to be absent and writes a separate source report. Full-release validation is the default and requires every PDF. Use `--report-dir DIRECTORY` for exploratory results. See [BUILD-VALIDATION.md](BUILD-VALIDATION.md) for commands, scope and verified checkpoints. Full teacher comparison remains a separate editorial milestone. Packaging must still be updated to consume this configuration and enforce private/cache exclusions before the next release.
 
 ## Release verification
@@ -57,7 +59,7 @@ Review independent editorial findings and resolve or document them. Check the co
 
 For the current coordinator task:
 
-> Continue Bible Study Guide in bentlema/bible-study-guide. The migration source and continuity documents are currently on migration/v1.3.0 in PR #1; check whether it has since merged before selecting the branch. Read AGENTS.md, docs/PROJECT-CONTEXT.md, docs/STATUS.md, docs/WORKFLOW.md, source/PROJECT-PLAN.md and docs/handoffs/00-coordination.md. Inspect the current commit and changes. Resume the recorded next coordinator milestone, preserve completed source and assets, and update the handoff after each verified checkpoint. Use the repository records rather than assuming access to the previous chat.
+> Continue Bible Study Guide in bentlema/bible-study-guide. The migration source and continuity documents are currently on migration/v1.3.0 in PR #1; check whether it has since merged before selecting the branch. Read AGENTS.md, docs/PROJECT-CONTEXT.md, docs/STATUS.md, docs/WORKFLOW.md, source/PROJECT-PLAN.md, docs/handoffs/00-coordination.md and docs/BUILD-VALIDATION.md. Inspect the current commit and changes. Resume the recorded next coordinator milestone, preserve completed source and assets, and update the handoff after each verified checkpoint. Use the repository records rather than assuming access to the previous chat.
 
 For an assigned book:
 

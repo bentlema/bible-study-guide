@@ -3,16 +3,12 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
-import {fileURLToPath, pathToFileURL} from 'node:url';
-import {createRequire} from 'node:module';
+import {fileURLToPath} from 'node:url';
+import {marked} from 'marked';
 import {loadArtwork,artFigure,loadBookAudit,loadBookChapters,buildBookVolume} from './expansion.mjs';
 import {EDITION,EDITION_DATE,KJV_SHA256,EXPANDED_BOOKS,EDITORIAL_NOTES,SUPPLEMENTAL_VOLUMES} from './edition-config.mjs';
-const require=createRequire(import.meta.url);
 const ROOT=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'../..');
 const SRC=path.join(ROOT,'source'), AS=path.join(ROOT,'assets');
-const modRoot=process.env.CODEX_PRIMARY_RUNTIME_NODE_MODULES;
-let markedPath;try{markedPath=require.resolve('marked');}catch{if(!modRoot)throw Error('Run npm install in source, then retry.');markedPath=path.join(modRoot,'marked/lib/marked.esm.js');}
-const {marked}=await import(pathToFileURL(markedPath).href);
 marked.setOptions({gfm:true,breaks:false});
 const BOOKS=['Genesis','Exodus','Leviticus','Numbers','Deuteronomy','Joshua','Judges','Ruth','1 Samuel','2 Samuel','1 Kings','2 Kings','1 Chronicles','2 Chronicles','Ezra','Nehemiah','Esther','Job','Psalms','Proverbs','Ecclesiastes','Song of Solomon','Isaiah','Jeremiah','Lamentations','Ezekiel','Daniel','Hosea','Joel','Amos','Obadiah','Jonah','Micah','Nahum','Habakkuk','Zephaniah','Haggai','Zechariah','Malachi','Matthew','Mark','Luke','John','Acts','Romans','1 Corinthians','2 Corinthians','Galatians','Ephesians','Philippians','Colossians','1 Thessalonians','2 Thessalonians','1 Timothy','2 Timothy','Titus','Philemon','Hebrews','James','1 Peter','2 Peter','1 John','2 John','3 John','Jude','Revelation'];
 const codes=['Ge','Ex','Le','Nu','De','Jos','Jg','Ru','1Sa','2Sa','1Ki','2Ki','1Ch','2Ch','Ezr','Ne','Es','Job','Ps','Pr','Ec','Song','Isa','Jer','La','Eze','Da','Ho','Joe','Am','Ob','Jon','Mic','Na','Hab','Zep','Hag','Zec','Mal','Mt','Mr','Lu','Joh','Ac','Ro','1Co','2Co','Ga','Eph','Php','Col','1Th','2Th','1Ti','2Ti','Tit','Phm','Heb','Jas','1Pe','2Pe','1Jo','2Jo','3Jo','Jude','Re'];

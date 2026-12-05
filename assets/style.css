@@ -11,3 +11,6 @@
 
 /* Keep the two-column source-review summary labels readable in both editions. */
 #genesis-review > table:first-of-type th:first-child{width:28%}
+
+/* Keep long hashes and copyable build commands inside narrow reading screens. */
+@media screen{code{overflow-wrap:anywhere}pre{max-width:100%;overflow-x:auto}}

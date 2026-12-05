@@ -283,7 +283,9 @@ if __name__=='__main__':
     fonts=OUT/'fonts';fonts.mkdir(exist_ok=True)
     base=Path('/usr/share/fonts/truetype/dejavu')
     for name in ['DejaVuSerif.ttf','DejaVuSerif-Bold.ttf','DejaVuSerif-Italic.ttf','DejaVuSans.ttf','DejaVuSans-Bold.ttf']:
-        if (base/name).exists():shutil.copy2(base/name,fonts/name)
+        if not (fonts/name).exists() and (base/name).exists():
+            shutil.copy2(base/name,fonts/name)
     copyright=Path('/usr/share/doc/fonts-dejavu-core/copyright')
-    if copyright.exists():shutil.copy2(copyright,fonts/'LICENSE.txt')
+    if not (fonts/'LICENSE.txt').exists() and copyright.exists():
+        shutil.copy2(copyright,fonts/'LICENSE.txt')
     print('Created',len(list(OUT.glob('*.svg'))),'SVG figures.')
