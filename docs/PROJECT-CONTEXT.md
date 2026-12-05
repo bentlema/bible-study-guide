@@ -1,5 +1,20 @@
 # Bible Study Guide — durable project context
 
+## Current checkpoint — delivered Numbers pilot evaluated
+
+The exact accepted Numbers 1–4 reader has now received its separately bounded coordinator evaluation. [The evaluation](NUMBERS-PILOT-EVALUATION.md) and [new evidence](qa/numbers-01-04-pilot-evaluation-2026-12-05.json) record two medium navigation improvements and one low-priority suggestion. The accepted reader/tooling, manuscripts, Scripture, artwork, historical findings and source records remain unchanged.
+
+Fresh work inspected the restored original ZIP, actual HTML/CSS/book inputs and 22 identity-bound retained screenshots. These are historical renders viewed again. A fresh browser run was unavailable: the connected browser lacked its originating context and cloud policy rejected local file URLs. No runtime gate was marked PASS; no Safari/physical-device claim or Mark reading-feedback claim is made.
+
+**One proposed next bounded assignment:** [Numbers 1–4 static Scripture navigation refinement](NUMBERS-PILOT-FOLLOWUP-CONTRACT.md), covering per-passage access, clear return context and an index of the existing 38 Scripture groups. It has twelve exact owned paths and fresh changed-output acceptance/delivery gates. **Implementation has not begun.** Chapter/diagram shortcuts, PDF, chapter 5+, another book, artwork, integration and release remain outside it.
+
+All ten historical deferred findings and all six private second-independent-copy gaps remain unchanged. The original ZIP SHA-256 remains `ac289a5c5e5cfdedfa1a1cba667feefadcdb2de9156cb8df93b7f08e6d202de6`, naming tooling `d38cb1cd5a2a70f4a9089702cfab9b67cdf1c30c`. Actual containing publication is verified separately after creation and carried by the next-chat prompt; no rebuild is needed for coordinator documentation.
+
+## Earlier checkpoint records retained unchanged
+
+The earlier current/next-action statements below describe their historical checkpoints. The current evaluation and proposed follow-up above govern continuation.
+
+
 ## Current checkpoint — accepted Numbers 1–4 HTML pilot
 
 **Numbers 1–4 offline HTML review pilot accepted and delivered.** The exact nineteen-file partial reader contains all four frozen manuscripts, four accepted paintings, two accepted SVGs, five bundled fonts/license, local public source notes and **487 unique KJV verses: 188 assigned plus 299 supporting**. The actual desktop (1440 × 1000) and mobile (390 × 844) browser checks passed with networking disabled, no external requests, missing local resources, browser errors or page overflow. Separate named rendered-layout/content and implementation reviews passed. This is Chromium viewport testing, not a Safari/iPhone-device claim.

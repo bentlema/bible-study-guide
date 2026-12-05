@@ -1,0 +1,2645 @@
+{
+  "schema_version": 1,
+  "scope": "Coordinator evaluation of exact delivered Numbers 1–4 pilot; documentation only",
+  "status": "EVALUATION-COMPLETE-WITH-EXPLICIT-FRESH-RUNTIME-LIMIT",
+  "date": "2026-12-05",
+  "timezone": "America/Boise",
+  "actual_coordinator": "/root",
+  "actual_branch": "coordinator/numbers-pilot-evaluation-01-04",
+  "pre_edit_contract": {
+    "assignment": "Numbers 1–4 delivered-pilot coordinator evaluation",
+    "recorded_before_repository_edits": true,
+    "actual_successor": "/root",
+    "recorded_at_utc": "2026-12-05T22:36:31.686673+00:00",
+    "user_facing_date": "2026-12-05",
+    "timezone": "America/Boise",
+    "inspected_starting_commits": {
+      "main": "dbddd5bb0b167fa50e8fc1b56f80dc3b8c18dcc1",
+      "tooling/numbers-html-pilot-01-04": "d38cb1cd5a2a70f4a9089702cfab9b67cdf1c30c",
+      "book/04-numbers": "26bc82b0fc09135e85557f21bd5e6f650559f686",
+      "book/05-deuteronomy": "13771f2371a65e302b4430899739d676a854b6c8",
+      "book/06-joshua": "a0fb8b249a2bc5c49d1815b0112e6611de164475"
+    },
+    "shared_content_pin": "23982e4bc230ff6d4012480b74a80610a121f6d7",
+    "planned_local_branch": "coordinator/numbers-pilot-evaluation-01-04",
+    "owned_repository_paths": [
+      "docs/NUMBERS-PILOT-EVALUATION.md",
+      "docs/NUMBERS-PILOT-FOLLOWUP-CONTRACT.md",
+      "docs/qa/numbers-01-04-pilot-evaluation-2026-12-05.json",
+      "docs/PROJECT-CONTEXT.md",
+      "docs/STATUS.md",
+      "docs/WORKFLOW.md",
+      "source/PROJECT-PLAN.md",
+      "docs/handoffs/00-coordination.md",
+      "docs/NUMBERS-PILOT-EDITION.md"
+    ],
+    "reviewers": {
+      "preservation": "/root/preservation_review",
+      "authority_and_final_docs": "/root/authority_review",
+      "independent_static_content_presentation": "/root/content_presentation_review"
+    },
+    "acceptance_contract": [
+      "Inspect live refs/open PRs/recent commits/all actual registrations/changes before selecting work; preserve all original state.",
+      "Verify exact delivered version/size/SHA and freshly extracted identity; do not rebuild or repackage accepted reader.",
+      "Read current-main shared authority and actual Numbers branch source/evidence.",
+      "Evaluate practical navigation, readability and content/status/source presentation from exact artifact; distinguish direct static observation, historical screenshot observation, usability inference and absent user feedback.",
+      "Any new browser/runtime/layout claim requires corresponding fresh permitted checks; otherwise record unavailable/unmet scope without relabeling historical results.",
+      "Record ranked findings and exactly one proposed subsequent bounded assignment with ownership/acceptance; do not implement it.",
+      "Independently review changed documentation/evidence, publish coherent allowed diff with expected-head/no-force semantics, verify resulting commit/parent/tree/blobs and preservation.",
+      "Stop after evaluation evidence/handoff and provide actual latest checkpoints plus ready-to-paste next-chat prompt."
+    ],
+    "exclusions": [
+      "reader/tooling changes",
+      "rebuild/repackage",
+      "full accepted/offline/release suite reruns",
+      "PDF",
+      "chapter 5+",
+      "other-book production",
+      "new artwork",
+      "new teacher source access",
+      "private bundle retrieval/copy",
+      "edition configuration",
+      "canonical aggregate updates",
+      "integrated release"
+    ],
+    "browser_capability_observations": [
+      "Connected Browser requires originating browser context and unavailable here.",
+      "Cloud browser rejects file:// protocol under URL security policy; no workaround attempted.",
+      "No new runtime result claimed; historical evidence may be inspected after exact identity binding."
+    ]
+  },
+  "pre_edit_record_identity": {
+    "bytes": 3360,
+    "sha256": "0e98e6fdbb8a3be7308a4fe8b7279ffffb7de9a1d558b97c161ee4cd570bd2d8"
+  },
+  "inspected_main_parent": "d38cb1cd5a2a70f4a9089702cfab9b67cdf1c30c",
+  "inspected_main_tree": "5f93596440400ceb3a72646e88248e8586dac3cf",
+  "initial_open_pull_requests": [],
+  "recent_commit_shas": [
+    "dbddd5bb0b167fa50e8fc1b56f80dc3b8c18dcc1",
+    "d38cb1cd5a2a70f4a9089702cfab9b67cdf1c30c",
+    "c840acc3ffc82875e8981fc4401b95998cd29e31",
+    "23982e4bc230ff6d4012480b74a80610a121f6d7",
+    "f0b92e6ecaf165c137433f49262f3109c2aa2350",
+    "d90bc449a996a2abf1e4208e87f3e9b176002585",
+    "f2c4372310c55b9e70b870ef9e7ba611345456b7",
+    "91dc996f2460d11348bf7cadc4a9c29cfffcf5fa"
+  ],
+  "artifact": {
+    "archive": {
+      "filename": "Bible-Study-Guide-Numbers-01-04-HTML-Pilot-2026-12-05.zip",
+      "bytes": 5529960,
+      "sha256": "ac289a5c5e5cfdedfa1a1cba667feefadcdb2de9156cb8df93b7f08e6d202de6",
+      "library_file_id": "libfile_2a025976e85c8191b450d41459f288fe",
+      "file_id": "file_0000000089a881fdb56c96c80e0bb0cc",
+      "version": 0
+    },
+    "members": [
+      {
+        "path": "ASSET-CREDITS.md",
+        "bytes": 4881,
+        "sha256": "427518df65d4a914cc23e5f0354a72bfccf795fa551e46d38e2b39a0a47092ec"
+      },
+      {
+        "path": "Numbers-01-04-Pilot.html",
+        "bytes": 367075,
+        "sha256": "cf3eeec5134825e87b9789db569be540a96e89600298ad8d5535f2e726c6ace2"
+      },
+      {
+        "path": "PILOT-PROVENANCE.json",
+        "bytes": 25694,
+        "sha256": "e06d060fb2a94ce30db5cde139522a2fa64d9206ac14f6edc29500153205ee81"
+      },
+      {
+        "path": "README.txt",
+        "bytes": 2276,
+        "sha256": "a9fd324ce208b2f4378bb609c822ed352d9604af28ca1bfdb713df66c888ad21"
+      },
+      {
+        "path": "SHA256SUMS.txt",
+        "bytes": 1702,
+        "sha256": "044fde399c0e13f50f8c29ebb5e3e095e5206b30d073d6264cb19cb446887ce7"
+      },
+      {
+        "path": "assets/fonts/DejaVuSans-Bold.ttf",
+        "bytes": 708920,
+        "sha256": "a4c5bc453ca281d90ea079e596da7ae0dfeb5777497c29ec254e76d97ff6f890"
+      },
+      {
+        "path": "assets/fonts/DejaVuSans.ttf",
+        "bytes": 759720,
+        "sha256": "57f73e11f51999432bf7ab22ce55b6f945d5eca1bf824404cfa9ec2e3718c84e"
+      },
+      {
+        "path": "assets/fonts/DejaVuSerif-Bold.ttf",
+        "bytes": 356668,
+        "sha256": "aac3f559445d23f0f567a243f91f3f6ad6cb4b5cafa1521a3479fffe0637f0bd"
+      },
+      {
+        "path": "assets/fonts/DejaVuSerif-Italic.ttf",
+        "bytes": 346544,
+        "sha256": "d843bf414381dd64b89e6c7c954075657b74168521f02b30e11d308558eda1d2"
+      },
+      {
+        "path": "assets/fonts/DejaVuSerif.ttf",
+        "bytes": 380660,
+        "sha256": "8cb29f7db250ebb2551a6ce2c1e0bfd5a0eb520e9e233370db0493e82e1f36f7"
+      },
+      {
+        "path": "assets/fonts/LICENSE.txt",
+        "bytes": 3859,
+        "sha256": "63d3ba759d12804c5b31a9d5940d855c1820d1f5999e6b0872eb1c7ff045fbc9"
+      },
+      {
+        "path": "assets/numbers-camp-and-departure-order.svg",
+        "bytes": 19400,
+        "sha256": "9272b3dd7e5496ee3609a2a42dc497ddbc9ff7a3d6749183a6ae0d77db0348bf"
+      },
+      {
+        "path": "assets/numbers-levitical-service-and-counts.svg",
+        "bytes": 20627,
+        "sha256": "758b5fc28e78d2ff1e023a9a0343f6bf20b02a2cd21f17c60656840b6e0ee71b"
+      },
+      {
+        "path": "assets/paintings/numbers-01.jpg",
+        "bytes": 1016652,
+        "sha256": "4d913b11e64f99bd5505f747d75f36781b0baabd503f01cb0017471afad6b43e"
+      },
+      {
+        "path": "assets/paintings/numbers-02.jpg",
+        "bytes": 1142034,
+        "sha256": "03f719ef8da617ec9b1f72299f7d520f252f6125fe1808b4c8deb42611196cc2"
+      },
+      {
+        "path": "assets/paintings/numbers-03.jpg",
+        "bytes": 943029,
+        "sha256": "61d7ef60140d4eb04eed68c299ae58a16ed03dc697ba95f998ba27e76ebcd7d0"
+      },
+      {
+        "path": "assets/paintings/numbers-04.jpg",
+        "bytes": 995214,
+        "sha256": "ba8d6ba1372069800b60074cd39fa82e14c9dcd38f15d9de03e1c77dd9218d06"
+      },
+      {
+        "path": "assets/pilot.css",
+        "bytes": 9603,
+        "sha256": "ae86bece6ff4984935a029e851e6c0978f4d2024ce09efa273dac87fdb6f3d71"
+      },
+      {
+        "path": "assets/style.css",
+        "bytes": 14602,
+        "sha256": "e41c8cf708f0b1b7af4d8cbc1e9b07ef5afad0773a64dcdb7eeed825bb7960f8"
+      }
+    ],
+    "scope": "Identity-bound fresh extraction for coordinator evaluation; no rebuild, repackage, or release suite rerun."
+  },
+  "reader_zip_rebuilt": false,
+  "reader_zip_repackaged": false,
+  "historical_evidence_binding_and_reinspection": {
+    "reader_archive_sha256": "ac289a5c5e5cfdedfa1a1cba667feefadcdb2de9156cb8df93b7f08e6d202de6",
+    "evidence_archive_sha256": "316ca6cfa968f6b2e93bfd8dafeb61de01af20257157813e3837195c74143be3",
+    "all_19_match_final_browser_before": true,
+    "all_19_match_final_browser_after": true,
+    "all_19_match_final_layout_payload": true,
+    "all_five_implementation_files_match_live_main": true,
+    "implementation_files": [
+      {
+        "path": "source/scripts/build-pilot.mjs",
+        "bytes": 42595,
+        "sha256": "6df28e902ccff70c5968c63b4e8acb45e6cd58d754f1b06a78402f4ceb7071a8"
+      },
+      {
+        "path": "source/scripts/check-pilot-offline.mjs",
+        "bytes": 24930,
+        "sha256": "8a802f778b668753cd40eee993dddf49f008ef523545915a1acbc8e092d64012"
+      },
+      {
+        "path": "source/scripts/tests/build-pilot.test.mjs",
+        "bytes": 17256,
+        "sha256": "0b97a7e69a61985c84b39a72581cd1dc8d6204bcb5d4768d7302e31c26871ce6"
+      },
+      {
+        "path": "source/pilots/numbers-01-04.json",
+        "bytes": 12776,
+        "sha256": "c5b27024a68385b469b186b17bcebff60cddf656f8c27666b749f8ee8fb59a48"
+      },
+      {
+        "path": "source/pilots/pilot.css",
+        "bytes": 9603,
+        "sha256": "ae86bece6ff4984935a029e851e6c0978f4d2024ce09efa273dac87fdb6f3d71"
+      }
+    ],
+    "historical_browser_version": "158.0.8127.0",
+    "historical_viewports": [
+      {
+        "name": "desktop",
+        "width": 1440,
+        "height": 1000
+      },
+      {
+        "name": "mobile",
+        "width": 390,
+        "height": 844
+      }
+    ],
+    "selected_screenshots": [
+      {
+        "name": "desktop-status.png",
+        "bytes": 70745,
+        "sha256": "97041454eaee1359c463b19aea08095a06b904d7f0798196b6620eb35b3cdcf4",
+        "retained_member": "screenshots/97041454eaee1359c463b19aea08095a06b904d7f0798196b6620eb35b3cdcf4.png",
+        "source_report": "reports/layout-review-final.json",
+        "origin": "historical accepted browser capture; not a fresh browser run",
+        "actually_inspected_this_evaluation": true,
+        "reviewer": "/root",
+        "inspection_method": "Direct view_image of unchanged retained PNG; historical capture, fresh visual reading only."
+      },
+      {
+        "name": "mobile-status.png",
+        "bytes": 48145,
+        "sha256": "1c434ebf5e63f01b9275d2f13ca431e452ec6faf0df9cbe3bda1e394ec72cb6d",
+        "retained_member": "screenshots/1c434ebf5e63f01b9275d2f13ca431e452ec6faf0df9cbe3bda1e394ec72cb6d.png",
+        "source_report": "reports/layout-review-final.json",
+        "origin": "historical accepted browser capture; not a fresh browser run",
+        "actually_inspected_this_evaluation": true,
+        "reviewer": "/root",
+        "inspection_method": "Direct view_image of unchanged retained PNG; historical capture, fresh visual reading only."
+      },
+      {
+        "name": "desktop-chapter-1-opening.png",
+        "bytes": 1212249,
+        "sha256": "9ecd7c46cc4ae915b98f5373d78f187a08db8dadd00a1d0e16aa227aa7fc628f",
+        "retained_member": "screenshots/9ecd7c46cc4ae915b98f5373d78f187a08db8dadd00a1d0e16aa227aa7fc628f.png",
+        "source_report": "reports/layout-review-final.json",
+        "origin": "historical accepted browser capture; not a fresh browser run",
+        "actually_inspected_this_evaluation": true,
+        "reviewer": "/root",
+        "inspection_method": "Direct view_image of unchanged retained PNG; historical capture, fresh visual reading only."
+      },
+      {
+        "name": "mobile-chapter-1-opening.png",
+        "bytes": 191933,
+        "sha256": "e2bcad292500db66cbd5d0ca8dbef660daca969bb5f8eb3f05919432977a7a33",
+        "retained_member": "screenshots/e2bcad292500db66cbd5d0ca8dbef660daca969bb5f8eb3f05919432977a7a33.png",
+        "source_report": "reports/layout-review-final.json",
+        "origin": "historical accepted browser capture; not a fresh browser run",
+        "actually_inspected_this_evaluation": true,
+        "reviewer": "/root",
+        "inspection_method": "Direct view_image of unchanged retained PNG; historical capture, fresh visual reading only."
+      },
+      {
+        "name": "mobile-chapter-2-opening.png",
+        "bytes": 187684,
+        "sha256": "adafdb894e5c4842a47d77e98ea53b9110ab63e3668b7f22023cf2d5b70ae552",
+        "retained_member": "screenshots/adafdb894e5c4842a47d77e98ea53b9110ab63e3668b7f22023cf2d5b70ae552.png",
+        "source_report": "reports/layout-review-final.json",
+        "origin": "historical accepted browser capture; not a fresh browser run",
+        "actually_inspected_this_evaluation": true,
+        "reviewer": "/root",
+        "inspection_method": "Direct view_image of unchanged retained PNG; historical capture, fresh visual reading only."
+      },
+      {
+        "name": "mobile-chapter-3-opening.png",
+        "bytes": 190539,
+        "sha256": "2111819c569c723bc9d4c2ae8789fc8a325fcbb26e172e95e7bdbec8a711734d",
+        "retained_member": "screenshots/2111819c569c723bc9d4c2ae8789fc8a325fcbb26e172e95e7bdbec8a711734d.png",
+        "source_report": "reports/layout-review-final.json",
+        "origin": "historical accepted browser capture; not a fresh browser run",
+        "actually_inspected_this_evaluation": true,
+        "reviewer": "/root",
+        "inspection_method": "Direct view_image of unchanged retained PNG; historical capture, fresh visual reading only."
+      },
+      {
+        "name": "mobile-chapter-4-opening.png",
+        "bytes": 192040,
+        "sha256": "cf2d27f2131eb31b7f6a82f2ef08fdbf099a1ddd1a3b877c036e9d5945c5f244",
+        "retained_member": "screenshots/cf2d27f2131eb31b7f6a82f2ef08fdbf099a1ddd1a3b877c036e9d5945c5f244.png",
+        "source_report": "reports/layout-review-final.json",
+        "origin": "historical accepted browser capture; not a fresh browser run",
+        "actually_inspected_this_evaluation": true,
+        "reviewer": "/root",
+        "inspection_method": "Direct view_image of unchanged retained PNG; historical capture, fresh visual reading only."
+      },
+      {
+        "name": "desktop-prose.png",
+        "bytes": 138219,
+        "sha256": "ad6129d2b623204609be26ead571d0ba4226f3c03f047b599e4528d9a56a6bd6",
+        "retained_member": "screenshots/ad6129d2b623204609be26ead571d0ba4226f3c03f047b599e4528d9a56a6bd6.png",
+        "source_report": "reports/layout-review-final.json",
+        "origin": "historical accepted browser capture; not a fresh browser run",
+        "actually_inspected_this_evaluation": true,
+        "reviewer": "/root",
+        "inspection_method": "Direct view_image of unchanged retained PNG; historical capture, fresh visual reading only."
+      },
+      {
+        "name": "mobile-prose.png",
+        "bytes": 72424,
+        "sha256": "6b3f0369983091edc78b93bcd6ae7787f9234a1df7ed76b4a853427bc9194678",
+        "retained_member": "screenshots/6b3f0369983091edc78b93bcd6ae7787f9234a1df7ed76b4a853427bc9194678.png",
+        "source_report": "reports/layout-review-final.json",
+        "origin": "historical accepted browser capture; not a fresh browser run",
+        "actually_inspected_this_evaluation": true,
+        "reviewer": "/root",
+        "inspection_method": "Direct view_image of unchanged retained PNG; historical capture, fresh visual reading only."
+      },
+      {
+        "name": "desktop-findings.png",
+        "bytes": 96495,
+        "sha256": "4b6f733fd756028bf534d4d0ab2bed3062c23df6bb4173fa581055f61fee86ff",
+        "retained_member": "screenshots/4b6f733fd756028bf534d4d0ab2bed3062c23df6bb4173fa581055f61fee86ff.png",
+        "source_report": "reports/layout-review-final.json",
+        "origin": "historical accepted browser capture; not a fresh browser run",
+        "actually_inspected_this_evaluation": true,
+        "reviewer": "/root",
+        "inspection_method": "Direct view_image of unchanged retained PNG; historical capture, fresh visual reading only."
+      },
+      {
+        "name": "mobile-findings.png",
+        "bytes": 53002,
+        "sha256": "b5334a819fd94089997a1f39a2ca45c73e45fdee53a8ed5a0a7d1cc2f55b74ed",
+        "retained_member": "screenshots/b5334a819fd94089997a1f39a2ca45c73e45fdee53a8ed5a0a7d1cc2f55b74ed.png",
+        "source_report": "reports/layout-review-final.json",
+        "origin": "historical accepted browser capture; not a fresh browser run",
+        "actually_inspected_this_evaluation": true,
+        "reviewer": "/root",
+        "inspection_method": "Direct view_image of unchanged retained PNG; historical capture, fresh visual reading only."
+      },
+      {
+        "name": "desktop-scripture.png",
+        "bytes": 80844,
+        "sha256": "0e3f9da929619eb6654e818971a25dca8adec2bdb1f88846c0afc3337fca8fe2",
+        "retained_member": "screenshots/0e3f9da929619eb6654e818971a25dca8adec2bdb1f88846c0afc3337fca8fe2.png",
+        "source_report": "reports/layout-review-final.json",
+        "origin": "historical accepted browser capture; not a fresh browser run",
+        "actually_inspected_this_evaluation": true,
+        "reviewer": "/root",
+        "inspection_method": "Direct view_image of unchanged retained PNG; historical capture, fresh visual reading only."
+      },
+      {
+        "name": "mobile-scripture.png",
+        "bytes": 60111,
+        "sha256": "b47a7bc78ec1ab73d15f73ae5d16d850a4b8c26ef390681340c73c472949abf2",
+        "retained_member": "screenshots/b47a7bc78ec1ab73d15f73ae5d16d850a4b8c26ef390681340c73c472949abf2.png",
+        "source_report": "reports/layout-review-final.json",
+        "origin": "historical accepted browser capture; not a fresh browser run",
+        "actually_inspected_this_evaluation": true,
+        "reviewer": "/root",
+        "inspection_method": "Direct view_image of unchanged retained PNG; historical capture, fresh visual reading only."
+      },
+      {
+        "name": "mobile-questions.png",
+        "bytes": 60994,
+        "sha256": "6f2784c59f9b101c6fe19d52029939d4abcf8331f540cf7d0d367e63165a4cdf",
+        "retained_member": "screenshots/6f2784c59f9b101c6fe19d52029939d4abcf8331f540cf7d0d367e63165a4cdf.png",
+        "source_report": "reports/layout-review-final.json",
+        "origin": "historical accepted browser capture; not a fresh browser run",
+        "actually_inspected_this_evaluation": true,
+        "reviewer": "/root",
+        "inspection_method": "Direct view_image of unchanged retained PNG; historical capture, fresh visual reading only."
+      },
+      {
+        "name": "mobile-table.png",
+        "bytes": 47126,
+        "sha256": "5b39babcd3b7166507d46035d6f6013e74b332c616d959d5091872cf35373f86",
+        "retained_member": "screenshots/5b39babcd3b7166507d46035d6f6013e74b332c616d959d5091872cf35373f86.png",
+        "source_report": "reports/layout-review-final.json",
+        "origin": "historical accepted browser capture; not a fresh browser run",
+        "actually_inspected_this_evaluation": true,
+        "reviewer": "/root",
+        "inspection_method": "Direct view_image of unchanged retained PNG; historical capture, fresh visual reading only."
+      },
+      {
+        "name": "mobile-sources.png",
+        "bytes": 48311,
+        "sha256": "096e6169690326514489d823bff1afd5f9f4bbca62a4a6cd7dbd4e4d85f1b309",
+        "retained_member": "screenshots/096e6169690326514489d823bff1afd5f9f4bbca62a4a6cd7dbd4e4d85f1b309.png",
+        "source_report": "reports/layout-review-final.json",
+        "origin": "historical accepted browser capture; not a fresh browser run",
+        "actually_inspected_this_evaluation": true,
+        "reviewer": "/root",
+        "inspection_method": "Direct view_image of unchanged retained PNG; historical capture, fresh visual reading only."
+      },
+      {
+        "name": "desktop-embedded-camp.png",
+        "bytes": 143479,
+        "sha256": "2aa7e75cbeef9743034fab80a945c579f164e937d9edb286aa0fd116bdecb145",
+        "retained_member": "screenshots/2aa7e75cbeef9743034fab80a945c579f164e937d9edb286aa0fd116bdecb145.png",
+        "source_report": "reports/layout-review-final.json",
+        "origin": "historical accepted browser capture; not a fresh browser run",
+        "actually_inspected_this_evaluation": true,
+        "reviewer": "/root",
+        "inspection_method": "Direct view_image of unchanged retained PNG; historical capture, fresh visual reading only."
+      },
+      {
+        "name": "mobile-embedded-camp.png",
+        "bytes": 41709,
+        "sha256": "6c9819f3a0ebade3ec06108c45edb1a77c89fd3e39f95091912eea95a38c64cb",
+        "retained_member": "screenshots/6c9819f3a0ebade3ec06108c45edb1a77c89fd3e39f95091912eea95a38c64cb.png",
+        "source_report": "reports/layout-review-final.json",
+        "origin": "historical accepted browser capture; not a fresh browser run",
+        "actually_inspected_this_evaluation": true,
+        "reviewer": "/root",
+        "inspection_method": "Direct view_image of unchanged retained PNG; historical capture, fresh visual reading only."
+      },
+      {
+        "name": "mobile-embedded-counts.png",
+        "bytes": 69283,
+        "sha256": "90a90a890a4bc69841a43dd6d1234a0c26d0f73c877c06b00b18bdc9cbccfd60",
+        "retained_member": "screenshots/90a90a890a4bc69841a43dd6d1234a0c26d0f73c877c06b00b18bdc9cbccfd60.png",
+        "source_report": "reports/layout-review-final.json",
+        "origin": "historical accepted browser capture; not a fresh browser run",
+        "actually_inspected_this_evaluation": true,
+        "reviewer": "/root",
+        "inspection_method": "Direct view_image of unchanged retained PNG; historical capture, fresh visual reading only."
+      },
+      {
+        "name": "mobile-source-missler-settled.png",
+        "bytes": 52161,
+        "sha256": "c5c7a2ba21a5f99a800f561e7747ef70d19d34cb2bf4c636f931f4f474c6dea4",
+        "retained_member": "screenshots/c5c7a2ba21a5f99a800f561e7747ef70d19d34cb2bf4c636f931f4f474c6dea4.png",
+        "source_report": "reports/layout-review-final.json",
+        "origin": "historical accepted browser capture; not a fresh browser run",
+        "actually_inspected_this_evaluation": true,
+        "reviewer": "/root",
+        "inspection_method": "Direct view_image of unchanged retained PNG; historical capture, fresh visual reading only."
+      },
+      {
+        "name": "mobile-current-status.png",
+        "bytes": 62987,
+        "sha256": "7c08e2ffb18ca9256838ed25b3e155b35076e5ba45d9cc5b71abf6fe3b97b4b8",
+        "retained_member": "screenshots/7c08e2ffb18ca9256838ed25b3e155b35076e5ba45d9cc5b71abf6fe3b97b4b8.png",
+        "source_report": "reports/layout-review-final.json",
+        "origin": "historical accepted browser capture; not a fresh browser run",
+        "actually_inspected_this_evaluation": true,
+        "reviewer": "/root",
+        "inspection_method": "Direct view_image of unchanged retained PNG; historical capture, fresh visual reading only."
+      },
+      {
+        "name": "mobile-census-table.png",
+        "bytes": 23776,
+        "sha256": "99e6ddd348f8e93a7836246e62f809ab3d55a86faf60ee9532f8219eec717aad",
+        "retained_member": "screenshots/99e6ddd348f8e93a7836246e62f809ab3d55a86faf60ee9532f8219eec717aad.png",
+        "source_report": "reports/layout-review-final.json",
+        "origin": "historical accepted browser capture; not a fresh browser run",
+        "actually_inspected_this_evaluation": true,
+        "reviewer": "/root",
+        "inspection_method": "Direct view_image of unchanged retained PNG; historical capture, fresh visual reading only."
+      }
+    ],
+    "fresh_browser_run": false,
+    "new_observations": [
+      {
+        "scope": "Opening status at desktop/mobile",
+        "observation": "Clear partial 4-of-36 status and 188-assigned-verse count; the 22,300 versus 22,000 major/deferred question remains visually emphasized before contents. On the retained narrow viewport, contents begin below the initial screen; no content-loss conclusion follows."
+      },
+      {
+        "scope": "Chapter openings and representative prose",
+        "observation": "All four mobile chapter openings preserve illustration, caption and heading hierarchy. A desktop opening and desktop/mobile prose show readable spacing and distinct underlined Scripture links. No redesign assigned on this sample."
+      },
+      {
+        "scope": "Tables/questions",
+        "observation": "Two-column reading maps remain tables at mobile width; census rows become labeled cards, retaining the labels but trading side-by-side comparison for vertical scrolling. The six chapter-3 questions remain easy to distinguish in the sampled viewport."
+      },
+      {
+        "scope": "Sources/status/findings",
+        "observation": "Source summary visibly separates reviewed content, access-only entries and comparisons. The preserved manuscript status note explains historical pending wording. Major count discrepancy is repeated prominently in findings with separate historical/later-source text."
+      },
+      {
+        "scope": "Scripture appendix",
+        "observation": "The 487-verse local appendix explains supplied-word italics and supporting-range gaps. Sampled desktop/mobile opening proceeds directly to Genesis 12 without a chapter jump index. Return-citation controls use collapsed details under first verses."
+      },
+      {
+        "scope": "Diagrams",
+        "observation": "Desktop camp relationships are clear in the retained panel. Narrow embedded captures show only a portion of the 940px diagram; the instructions explicitly offer panning and a local full-size link. This is an accepted interaction tradeoff, not newly tested touch behavior or an assigned artwork change."
+      }
+    ],
+    "new_runtime_or_device_claim": false
+  },
+  "fresh_browser": {
+    "status": "UNAVAILABLE-UNPERFORMED-NOT-PASS",
+    "attempts": [
+      {
+        "route": "connected Browser plugin",
+        "result": "Requires originating connected browser context; unavailable in this session."
+      },
+      {
+        "route": "cloud browser local file URL",
+        "result": "URL security policy rejects file:// protocol; no bypass or alternate route attempted."
+      }
+    ],
+    "local_launcher_observation": {
+      "launcher_present": true,
+      "underlying_executable_present": false,
+      "executed": false
+    },
+    "fresh_browser_run": false,
+    "fresh_screenshots": 0,
+    "new_offline_or_device_certification": false,
+    "historical_results_relabelled_fresh": false
+  },
+  "capabilities": {
+    "github_reads": "Connected GitHub API and exact object fetch available.",
+    "execution": "Git, Python 3.12.16, Node v24.22.3 used/observed.",
+    "dependency_changes": 0,
+    "browser": "Unavailable for fresh local-reader checks as detailed above.",
+    "research": "Search and vidIQ capabilities exposed; not invoked because no new source investigation is assigned.",
+    "storage": "Exact public reader and public review-evidence versions restored through Library; no private bundle retrieved."
+  },
+  "mark_reading_feedback": {
+    "supplied": false,
+    "inferred_preferences": false,
+    "human_acceptance_claim": false
+  },
+  "authority_review": {
+    "reviewer": "/root/authority_review",
+    "main_commit": "dbddd5bb0b167fa50e8fc1b56f80dc3b8c18dcc1",
+    "scope": "Read-only current-main authority review; complete byte reads and structured parsing of listed records; no historical tests rerun",
+    "inputs": [
+      {
+        "path": "AGENTS.md",
+        "bytes": 6294,
+        "sha256": "9cbde2a1198fbeb3e8e32bef4a338c339f39b771e3631329678ece7020faf147",
+        "blob": "56afae7743c330f14e3563e10655825255b4d32f",
+        "lines": 37
+      },
+      {
+        "path": "docs/PROJECT-CONTEXT.md",
+        "bytes": 46240,
+        "sha256": "e38be5c2fa6f320cbbf1405c7388f2fca02b286434c5f02e2f500cf2cc7abda5",
+        "blob": "57adb4db3516bab8f8de819273420ccaf6fee042",
+        "lines": 187
+      },
+      {
+        "path": "docs/STATUS.md",
+        "bytes": 48557,
+        "sha256": "d4e907d752667e1282120203861c21f4d59cfad49feafe221a69f8be18b1ae90",
+        "blob": "eec64011bbc139b5ec915d660fa311531051755e",
+        "lines": 232
+      },
+      {
+        "path": "docs/WORKFLOW.md",
+        "bytes": 17614,
+        "sha256": "761a66a97ba6608136c25772c89f9c1d3fc883d34d3bf0b1d297d79823adf295",
+        "blob": "5440093d32afe66101044bfcb2f2345f685d6648",
+        "lines": 106
+      },
+      {
+        "path": "source/PROJECT-PLAN.md",
+        "bytes": 12651,
+        "sha256": "0905f34b3ac16a0050c69e2d07f853979cfb0ef95758911cabb95f28d75319bc",
+        "blob": "573f22ea84b94a481ccd44c358a41400425fc655",
+        "lines": 127
+      },
+      {
+        "path": "docs/handoffs/00-coordination.md",
+        "bytes": 116908,
+        "sha256": "24d561c3159eb7abf06cd874efeab45b9fdab59a4cbdb80cdbc2f062769986df",
+        "blob": "7639536c3572d5cbbcf56660d9a76c09993b7c42",
+        "lines": 812
+      },
+      {
+        "path": "docs/BUILD-VALIDATION.md",
+        "bytes": 62657,
+        "sha256": "3d7517ec9ce351f291a6d25b2fa860616fbab7a75a3ef3b6028c520fe1db273f",
+        "blob": "5bdda230f38965c004394e332810df839528d990",
+        "lines": 722
+      },
+      {
+        "path": "docs/BUILD-DEPENDENCIES.md",
+        "bytes": 4763,
+        "sha256": "190333bc83e348fd96bdc91845885c491d173c36b21bff0bee2fda42956675bd",
+        "blob": "f39795dff7f6d3579e9a7ace70efeb56e122dea4",
+        "lines": 100
+      },
+      {
+        "path": "docs/BASELINE-PROVENANCE.md",
+        "bytes": 7609,
+        "sha256": "1da8468e4aabf79eadb1bc890d410639198fc429f2749887b43de613ea6147cc",
+        "blob": "4f100b5fa4037a081fa07804a260352de822794c",
+        "lines": 130
+      },
+      {
+        "path": "docs/PILOT-READINESS.md",
+        "bytes": 21116,
+        "sha256": "2ccdc212b7ba17f9ebac622e4837ab09e009e36b4b3ce521138afa217f6bd696",
+        "blob": "8422b38701342b4367e0c6cb1724f7ab38bb4a5d",
+        "lines": 207
+      },
+      {
+        "path": "docs/PILOT-VALIDATION.md",
+        "bytes": 11160,
+        "sha256": "336834259a2bf3d81e888c4ea792c717d470ce5fea9fd4491adc254b1ea5cf40",
+        "blob": "85e7b35fb6332d10d7b1a39e7d126d48edaa44a1",
+        "lines": 195
+      },
+      {
+        "path": "docs/PILOT-REVIEW.md",
+        "bytes": 9587,
+        "sha256": "53a8dc368d864aa84343b8accc33f9ed9232ee2d8242952258e1a476713aaa39",
+        "blob": "108beb7fe6b51284ce984fcc738fd6543dc01d9f",
+        "lines": 129
+      },
+      {
+        "path": "docs/PILOT-TEACHER-COMPARISON.md",
+        "bytes": 82933,
+        "sha256": "6852363ff2a7162ad4beae6ac45ec0c325832019aeec2cfd66cfb192d5d9a1be",
+        "blob": "e89030f2c6cea96e7b23570653b607ae44d43263",
+        "lines": 448
+      },
+      {
+        "path": "docs/ASSET-INVENTORY.md",
+        "bytes": 10871,
+        "sha256": "481c31e80d671fdc484d4259d572ce152bff62fb1a0ddd7b18c09aed2d8da231",
+        "blob": "c698576b821e8cc1a6999ed82b5f93f80a53e26f",
+        "lines": 52
+      },
+      {
+        "path": "docs/PILOT-READINESS-REVIEW.md",
+        "bytes": 20593,
+        "sha256": "7ae56fdf1498e9ec8fc76c4e2cc9b96ddfeaa9b1a7b576933a61f13a9e4b6792",
+        "blob": "d64c4b80fd5f54bf02fdc11bb71585c20dab9678",
+        "lines": 136
+      },
+      {
+        "path": "docs/NUMBERS-PILOT-EDITION-CONTRACT.md",
+        "bytes": 19896,
+        "sha256": "19b9507d903f0306b199015e47c03ed8a9f3b47cfda1eb2ae7477752fc79d16c",
+        "blob": "8ea922ae39adfbfa06fb44406a8844638dadce41",
+        "lines": 180
+      },
+      {
+        "path": "docs/NUMBERS-PILOT-EDITION.md",
+        "bytes": 19752,
+        "sha256": "2049a5212a0af17980850651e87aa7df90e94c059e432d29a3f703c7aaf0450a",
+        "blob": "fa7874b897344912de7fc0de3872cf0af9389e10",
+        "lines": 145
+      },
+      {
+        "path": "docs/qa/pilot-readiness-review-2026-12-05.json",
+        "bytes": 274530,
+        "sha256": "6a8bfcd8bb8cc266bc39434c1c181399bbf26e3d118c98a1757b2f94775d0476",
+        "blob": "347e1ad3c52ad0879294121003b554ef2b911459",
+        "lines": 5882,
+        "full_parse": {
+          "objects": 793,
+          "arrays": 212,
+          "scalars": 3900
+        },
+        "top_level_fields": [
+          "schema_version",
+          "date",
+          "timezone",
+          "milestone",
+          "status",
+          "coordinator",
+          "scope",
+          "pre_edit_contract",
+          "starting_publications",
+          "initial_live_inspection",
+          "capabilities",
+          "current_main_document_inputs",
+          "actual_book_assessments",
+          "validation_reuse_summary",
+          "shared_tooling_reuse",
+          "historical_editorial_state",
+          "source_scope",
+          "private_preservation",
+          "protected_edition",
+          "implementation_contract",
+          "activity_counts",
+          "usage_limits",
+          "publication_contract",
+          "final_reviews",
+          "stopping_point"
+        ]
+      },
+      {
+        "path": "docs/qa/numbers-01-04-pilot-html.json",
+        "bytes": 214492,
+        "sha256": "404e1dac3a6119c021b1492d0434c9afe857d5016e5d4d68d00b256cc9b3a595",
+        "blob": "726cd83d7135171c085fa4e9fa6e28a57d722504",
+        "lines": 5206,
+        "full_parse": {
+          "objects": 819,
+          "arrays": 126,
+          "scalars": 3358
+        },
+        "top_level_fields": [
+          "schema_version",
+          "date",
+          "timezone",
+          "milestone",
+          "status",
+          "coordinator",
+          "starting_coordinator",
+          "pre_edit_contract",
+          "initial_live_inspection",
+          "initial_open_pr_query",
+          "capabilities",
+          "input_preflight",
+          "published_tooling",
+          "behavioral_tests",
+          "implementation_review",
+          "rendered_layout_and_content_review",
+          "browser_candidate",
+          "browser_final_relocated",
+          "final_build",
+          "explicit_build_metadata",
+          "transport",
+          "independent_transport_preservation_delivery",
+          "durable_pilot_delivery",
+          "historical_editorial_state_unchanged",
+          "historical_source_scope_unchanged",
+          "private_preservation_unchanged",
+          "protected_edition_unchanged",
+          "activity_counts",
+          "scope_limits",
+          "coordinator_publication_contract",
+          "stopping_point",
+          "next_bounded_action",
+          "final_coordinator_document_review",
+          "raw_review_evidence_retention"
+        ]
+      },
+      {
+        "path": "docs/qa/numbers-teacher-comparison-2026-12-04.json",
+        "bytes": 54372,
+        "sha256": "13a1ddb313e7b78f7a60d9dba056c2a968259a78a8846b3ecc5dc22e3db18cfe",
+        "blob": "fc8576738cb020427746349fc79d5fd84fb35a8b",
+        "lines": 1093,
+        "full_parse": {
+          "objects": 110,
+          "arrays": 89,
+          "scalars": 712
+        },
+        "top_level_fields": [
+          "schema_version",
+          "recorded",
+          "timezone",
+          "milestone",
+          "coordinator",
+          "coordinator_start",
+          "coordinator_owned_paths",
+          "book_start",
+          "book_branch",
+          "published_book_commit",
+          "published_book_tree",
+          "book_publication",
+          "unchanged_book_checkpoints",
+          "live_inspection",
+          "contributors",
+          "book_owned_paths",
+          "changed_book_inputs",
+          "book_record",
+          "result",
+          "acceptance_status",
+          "scope",
+          "chapter_coverage",
+          "reading_counts",
+          "scripture_read",
+          "source_inventory",
+          "source_inventory_counts",
+          "comparisons",
+          "finding_dispositions",
+          "historical_review",
+          "changes",
+          "tool_usage",
+          "validation",
+          "evidence_review",
+          "preservation",
+          "private_inventory_location",
+          "limits",
+          "preserved_boundaries",
+          "prior_validation_reuse",
+          "coordinator_document_review",
+          "remaining_work",
+          "next_action",
+          "publication_boundary",
+          "frozen_rebuild",
+          "next_chat_prompt_required"
+        ]
+      },
+      {
+        "path": "docs/qa/deuteronomy-teacher-comparison-2026-12-05.json",
+        "bytes": 88093,
+        "sha256": "7663268a50716714d45e657c9753c3e522bc3a7b1ca07421a903c955b96dce03",
+        "blob": "2042e2e9efb1766cd5c9cb271166348475636d77",
+        "lines": 1842,
+        "full_parse": {
+          "objects": 217,
+          "arrays": 100,
+          "scalars": 1219
+        },
+        "top_level_fields": [
+          "schema_version",
+          "milestone",
+          "date",
+          "timezone",
+          "coordinator",
+          "starting_main_commit",
+          "starting_book_commit",
+          "open_prs_at_start",
+          "book_publication",
+          "other_book_heads",
+          "current_main_commit_note",
+          "required_continuity_reads",
+          "actual_successors",
+          "book_owner",
+          "book_owned_paths",
+          "book_changed_paths",
+          "book_evidence_contract",
+          "book_record",
+          "historical_review",
+          "historical_all_book_review_totals",
+          "performed_scope",
+          "source_inventory_summary",
+          "comparisons",
+          "finding_dispositions",
+          "current_owner_scripture_read",
+          "changes",
+          "validation",
+          "evidence_review",
+          "tool_usage",
+          "preservation",
+          "private_inventory_location",
+          "numbers_preservation",
+          "preexisting_work",
+          "unchanged_scope",
+          "reuse_of_historical_checks",
+          "frozen_rebuild",
+          "next_assignment",
+          "stop_boundary",
+          "result",
+          "coordinator_acceptance_review"
+        ]
+      },
+      {
+        "path": "docs/qa/joshua-teacher-comparison-2026-12-05.json",
+        "bytes": 53586,
+        "sha256": "dfe1d7aee7ccf115a3fbc7dd9f0f17d4e2351d060f065beef72715d4a08591f1",
+        "blob": "d53f648bb7da14c3b43e17a98ad0fcc8f35b9232",
+        "lines": 1163,
+        "full_parse": {
+          "objects": 163,
+          "arrays": 47,
+          "scalars": 752
+        },
+        "top_level_fields": [
+          "schema_version",
+          "checkpoint",
+          "recorded",
+          "timezone",
+          "coordinator",
+          "coordination_start_commit",
+          "content_start_commit",
+          "result",
+          "book_acceptance_status",
+          "coordinator_acceptance_status",
+          "coordinator_owned_paths",
+          "book_owned_paths",
+          "live_inspection",
+          "available_and_used_capabilities",
+          "publication",
+          "published_book_file_identities",
+          "comparison_record",
+          "comparison_record_sha256",
+          "source_results",
+          "reviewed_teaching_sources",
+          "scope",
+          "chapter_coverage",
+          "limitations",
+          "historical_review",
+          "later_finding_dispositions",
+          "substantive_exposition_corrections",
+          "validation",
+          "separate_evidence_review",
+          "mechanical_acceptance_confirmation",
+          "private_preservation",
+          "private_inventory_location",
+          "earlier_private_bundles",
+          "worktree_preservation",
+          "tool_usage",
+          "historical_scope_preserved",
+          "next_action",
+          "coordinator_review",
+          "self_publication_note"
+        ]
+      },
+      {
+        "path": "docs/qa/numbers-visuals-2026-12-05.json",
+        "bytes": 136818,
+        "sha256": "ed64cd139e22cbb8b147475170f5e9ead8dff44308258d5c488db973724518a4",
+        "blob": "62cf44389bf80e0e77bdce974a9e61d6213b38ef",
+        "lines": 3050,
+        "full_parse": {
+          "objects": 467,
+          "arrays": 102,
+          "scalars": 1933
+        },
+        "top_level_fields": [
+          "schema_version",
+          "date",
+          "timezone",
+          "milestone",
+          "status",
+          "coordinator",
+          "starting_commits",
+          "ownership",
+          "ownership_chronology",
+          "capabilities",
+          "book_publication",
+          "book_publication_review",
+          "independent_visual_review",
+          "generator_review",
+          "independent_evidence_review",
+          "explicit_validation",
+          "historical_preservation",
+          "private_preservation",
+          "unchanged_frozen_rebuild",
+          "next_action",
+          "coordinator_publication",
+          "scope_exclusions",
+          "main_numbers_handoff_snapshot",
+          "coordinator_review"
+        ]
+      },
+      {
+        "path": "docs/qa/deuteronomy-visuals-2026-12-05.json",
+        "bytes": 142253,
+        "sha256": "78696935e74cd8483a526084c653b0edebcad2eacafb4dc642270ef9ea1dd10e",
+        "blob": "271d97330cad9348ef56e41748c2ad28f0ce7515",
+        "lines": 3655,
+        "full_parse": {
+          "objects": 595,
+          "arrays": 129,
+          "scalars": 2225
+        },
+        "top_level_fields": [
+          "schema_version",
+          "milestone",
+          "date",
+          "timezone",
+          "owner",
+          "status",
+          "coordination_content_start",
+          "book_content_start",
+          "ownership",
+          "publication",
+          "live_book_checkpoints",
+          "production",
+          "independent_visual_review",
+          "historical_editorial_review",
+          "preserved_book_inputs",
+          "selected_source_comparisons",
+          "validation",
+          "review_gates",
+          "private_preservation",
+          "worktree_preservation",
+          "rendering",
+          "capabilities",
+          "limits",
+          "next_action"
+        ]
+      },
+      {
+        "path": "docs/qa/joshua-visuals-2026-12-05.json",
+        "bytes": 155288,
+        "sha256": "d7674a089fcda51ddd6968907a075f9268190a127ebe7eeeda78234dec092083",
+        "blob": "dba5a62182a57f18d2e2f1399e568061dd1f5ce1",
+        "lines": 3399,
+        "full_parse": {
+          "objects": 521,
+          "arrays": 162,
+          "scalars": 2065
+        },
+        "top_level_fields": [
+          "schema_version",
+          "milestone",
+          "date",
+          "timezone",
+          "status",
+          "coordinator_start_commit",
+          "book_content_start_commit",
+          "actual_workers",
+          "ownership",
+          "initial_live_refs",
+          "initial_open_prs",
+          "environment_continuity",
+          "production",
+          "independent_visual_review",
+          "separate_producer_correction",
+          "separate_private_provenance_correction",
+          "generator_and_initial_provenance_review",
+          "final_book_input_review",
+          "book_prepublication_preservation_review",
+          "validation",
+          "historical_editorial_state",
+          "source_scope",
+          "preservation",
+          "book_publication",
+          "protected_scope",
+          "coordinator_publication_contract",
+          "next_assignment",
+          "book_remote_publication_review",
+          "coordinator_candidate_review"
+        ]
+      },
+      {
+        "path": "docs/handoffs/04-numbers.md",
+        "bytes": 36228,
+        "sha256": "4e6099309110b4f9673acf252058fe7aad9f9f747b01b110e2fc123eb18d61cb",
+        "blob": "45863fe50fc8f9e8144ef4192e9476e247545a9b",
+        "lines": 214
+      },
+      {
+        "path": "docs/handoffs/05-deuteronomy.md",
+        "bytes": 33202,
+        "sha256": "0f6f9e815595ac8fa2cce7bf2a081e56598d8ec540540f0bfbc571d4cbc42f6f",
+        "blob": "2818e8e57bd6515e1f8e1ff20abd327753121986",
+        "lines": 209
+      },
+      {
+        "path": "docs/handoffs/06-joshua.md",
+        "bytes": 29524,
+        "sha256": "ef26559dc2062fad1389b5d78d68b4be5e1d74b2e7a6581b585d68ae79f24ffb",
+        "blob": "62a9bd8d7bdbe310185a78f2ba8558b283e739dd",
+        "lines": 203
+      },
+      {
+        "path": "docs/handoffs/TEMPLATE.md",
+        "bytes": 3925,
+        "sha256": "a80d8b03348db339e9c55758d9419c879322bf19ac54b30f1dbca705f7967255",
+        "blob": "7115ec39a352b6cff129efaf9f5709159b861817",
+        "lines": 72
+      }
+    ],
+    "source_counts": {
+      "Numbers": {
+        "content_sources": 2,
+        "access_only": 7,
+        "comparisons": 5,
+        "chapter_gaps": "No chapter-specific teacher content for 1 or 4; only selected topics for 2 and 3."
+      },
+      "Deuteronomy": {
+        "content_sources": 3,
+        "access_only": 7,
+        "comparisons": 6,
+        "chapter_gaps": "No actual chapter 3 teacher content or Deuteronomy 4:19 treatment compared."
+      },
+      "Joshua": {
+        "content_sources": 3,
+        "access_only": 10,
+        "comparisons": 5,
+        "chapter_gaps": "No chapter 1 teacher exposition; chapter 3 limited related crossing/memorial interpretation."
+      },
+      "global_limits": [
+        "No complete chapter/session/series or audiovisual comparison.",
+        "Missler Sessions 1-2 instructional media and handbook contents remain unaccessed for all three.",
+        "Breaker caption starts are not verified utterance endpoints; caption uncertainties retained.",
+        "Missler selected passages are bounded comparisons, not full-article theological assessments.",
+        "Acquisition of full files and context reading do not expand substantive comparison."
+      ],
+      "new_source_evidence_or_route": null,
+      "conditional_priority": [
+        "Numbers",
+        "Deuteronomy",
+        "Joshua"
+      ],
+      "unchanged_failed_searches_repeated": 0
+    },
+    "historical_findings": {
+      "assigned_verses": 432,
+      "resolved": 13,
+      "deferred": 10,
+      "blocking": 0,
+      "deferred_ids": [
+        "NUM-REV-006",
+        "NUM-REV-007",
+        "NUM-REV-008",
+        "NUM-REV-009",
+        "NUM-REV-010",
+        "NUM-REV-011",
+        "DEU-REV-005",
+        "DEU-REV-006",
+        "JOS-REVIEW-005",
+        "JOS-REVIEW-006"
+      ],
+      "major_deferred": [
+        "NUM-REV-006"
+      ],
+      "later_dispositions": "Keep separate; no historical review/comparison record modified."
+    },
+    "private_fully_preserved_flags": [
+      {
+        "file": "docs/qa/pilot-readiness-review-2026-12-05.json",
+        "field": ".private_preservation.bundles[0].fully_preserved",
+        "value": false
+      },
+      {
+        "file": "docs/qa/pilot-readiness-review-2026-12-05.json",
+        "field": ".private_preservation.bundles[1].fully_preserved",
+        "value": false
+      },
+      {
+        "file": "docs/qa/pilot-readiness-review-2026-12-05.json",
+        "field": ".private_preservation.bundles[2].fully_preserved",
+        "value": false
+      },
+      {
+        "file": "docs/qa/pilot-readiness-review-2026-12-05.json",
+        "field": ".private_preservation.bundles[3].fully_preserved",
+        "value": false
+      },
+      {
+        "file": "docs/qa/pilot-readiness-review-2026-12-05.json",
+        "field": ".private_preservation.bundles[4].fully_preserved",
+        "value": false
+      },
+      {
+        "file": "docs/qa/pilot-readiness-review-2026-12-05.json",
+        "field": ".private_preservation.bundles[5].fully_preserved",
+        "value": false
+      },
+      {
+        "file": "docs/qa/pilot-readiness-review-2026-12-05.json",
+        "field": ".private_preservation.assessment.fully_preserved",
+        "value": false
+      },
+      {
+        "file": "docs/qa/pilot-readiness-review-2026-12-05.json",
+        "field": ".private_preservation.all_six_fully_preserved",
+        "value": false
+      },
+      {
+        "file": "docs/qa/numbers-01-04-pilot-html.json",
+        "field": ".private_preservation_unchanged.bundles[0].fully_preserved",
+        "value": false
+      },
+      {
+        "file": "docs/qa/numbers-01-04-pilot-html.json",
+        "field": ".private_preservation_unchanged.bundles[1].fully_preserved",
+        "value": false
+      },
+      {
+        "file": "docs/qa/numbers-01-04-pilot-html.json",
+        "field": ".private_preservation_unchanged.bundles[2].fully_preserved",
+        "value": false
+      },
+      {
+        "file": "docs/qa/numbers-01-04-pilot-html.json",
+        "field": ".private_preservation_unchanged.bundles[3].fully_preserved",
+        "value": false
+      },
+      {
+        "file": "docs/qa/numbers-01-04-pilot-html.json",
+        "field": ".private_preservation_unchanged.bundles[4].fully_preserved",
+        "value": false
+      },
+      {
+        "file": "docs/qa/numbers-01-04-pilot-html.json",
+        "field": ".private_preservation_unchanged.bundles[5].fully_preserved",
+        "value": false
+      },
+      {
+        "file": "docs/qa/numbers-01-04-pilot-html.json",
+        "field": ".private_preservation_unchanged.assessment.fully_preserved",
+        "value": false
+      },
+      {
+        "file": "docs/qa/numbers-01-04-pilot-html.json",
+        "field": ".private_preservation_unchanged.all_six_fully_preserved",
+        "value": false
+      },
+      {
+        "file": "docs/qa/numbers-teacher-comparison-2026-12-04.json",
+        "field": ".preservation.fully_preserved",
+        "value": false
+      },
+      {
+        "file": "docs/qa/deuteronomy-teacher-comparison-2026-12-05.json",
+        "field": ".evidence_review.report.preservation.fully_preserved",
+        "value": false
+      },
+      {
+        "file": "docs/qa/deuteronomy-teacher-comparison-2026-12-05.json",
+        "field": ".preservation.fully_preserved",
+        "value": false
+      },
+      {
+        "file": "docs/qa/deuteronomy-teacher-comparison-2026-12-05.json",
+        "field": ".preservation.saved_version_restore.fully_preserved",
+        "value": false
+      },
+      {
+        "file": "docs/qa/deuteronomy-teacher-comparison-2026-12-05.json",
+        "field": ".numbers_preservation.fully_preserved",
+        "value": false
+      },
+      {
+        "file": "docs/qa/deuteronomy-teacher-comparison-2026-12-05.json",
+        "field": ".preexisting_work.final_recheck.public_summary.preservation.fully_preserved",
+        "value": false
+      },
+      {
+        "file": "docs/qa/joshua-teacher-comparison-2026-12-05.json",
+        "field": ".private_preservation.fully_preserved",
+        "value": false
+      },
+      {
+        "file": "docs/qa/joshua-teacher-comparison-2026-12-05.json",
+        "field": ".earlier_private_bundles[0].fully_preserved",
+        "value": false
+      },
+      {
+        "file": "docs/qa/joshua-teacher-comparison-2026-12-05.json",
+        "field": ".earlier_private_bundles[1].fully_preserved",
+        "value": false
+      },
+      {
+        "file": "docs/qa/numbers-visuals-2026-12-05.json",
+        "field": ".independent_evidence_review.report.checks[36].evidence.fully_preserved",
+        "value": false
+      },
+      {
+        "file": "docs/qa/numbers-visuals-2026-12-05.json",
+        "field": ".independent_evidence_review.report.preservation.fully_preserved",
+        "value": false
+      },
+      {
+        "file": "docs/qa/numbers-visuals-2026-12-05.json",
+        "field": ".private_preservation.new_visual_bundle.fully_preserved",
+        "value": false
+      },
+      {
+        "file": "docs/qa/numbers-visuals-2026-12-05.json",
+        "field": ".private_preservation.earlier_bundles[0].fully_preserved",
+        "value": false
+      },
+      {
+        "file": "docs/qa/numbers-visuals-2026-12-05.json",
+        "field": ".private_preservation.earlier_bundles[1].fully_preserved",
+        "value": false
+      },
+      {
+        "file": "docs/qa/numbers-visuals-2026-12-05.json",
+        "field": ".private_preservation.earlier_bundles[2].fully_preserved",
+        "value": false
+      },
+      {
+        "file": "docs/qa/numbers-visuals-2026-12-05.json",
+        "field": ".coordinator_review.report.checks[26].evidence.fully_preserved",
+        "value": false
+      },
+      {
+        "file": "docs/qa/numbers-visuals-2026-12-05.json",
+        "field": ".coordinator_review.report.checks[27].evidence.bundles[0].fully_preserved",
+        "value": false
+      },
+      {
+        "file": "docs/qa/numbers-visuals-2026-12-05.json",
+        "field": ".coordinator_review.report.checks[27].evidence.bundles[1].fully_preserved",
+        "value": false
+      },
+      {
+        "file": "docs/qa/numbers-visuals-2026-12-05.json",
+        "field": ".coordinator_review.report.checks[27].evidence.bundles[2].fully_preserved",
+        "value": false
+      },
+      {
+        "file": "docs/qa/deuteronomy-visuals-2026-12-05.json",
+        "field": ".review_gates.book-publication-review.checks[11].evidence.fully_preserved",
+        "value": false
+      },
+      {
+        "file": "docs/qa/deuteronomy-visuals-2026-12-05.json",
+        "field": ".review_gates.book-publication-review.preservation.fully_preserved",
+        "value": false
+      },
+      {
+        "file": "docs/qa/deuteronomy-visuals-2026-12-05.json",
+        "field": ".private_preservation.new_visual_bundle.fully_preserved",
+        "value": false
+      },
+      {
+        "file": "docs/qa/deuteronomy-visuals-2026-12-05.json",
+        "field": ".private_preservation.older_distinct_bundles[0].fully_preserved",
+        "value": false
+      },
+      {
+        "file": "docs/qa/deuteronomy-visuals-2026-12-05.json",
+        "field": ".private_preservation.older_distinct_bundles[1].fully_preserved",
+        "value": false
+      },
+      {
+        "file": "docs/qa/deuteronomy-visuals-2026-12-05.json",
+        "field": ".private_preservation.older_distinct_bundles[2].fully_preserved",
+        "value": false
+      },
+      {
+        "file": "docs/qa/deuteronomy-visuals-2026-12-05.json",
+        "field": ".private_preservation.older_distinct_bundles[3].fully_preserved",
+        "value": false
+      },
+      {
+        "file": "docs/qa/joshua-visuals-2026-12-05.json",
+        "field": ".book_prepublication_preservation_review.checks[5].evidence.at_packaging.fully_preserved",
+        "value": false
+      },
+      {
+        "file": "docs/qa/joshua-visuals-2026-12-05.json",
+        "field": ".book_prepublication_preservation_review.checks[13].evidence.fully_preserved",
+        "value": false
+      },
+      {
+        "file": "docs/qa/joshua-visuals-2026-12-05.json",
+        "field": ".book_prepublication_preservation_review.checks[19].evidence.fully_preserved",
+        "value": false
+      },
+      {
+        "file": "docs/qa/joshua-visuals-2026-12-05.json",
+        "field": ".book_prepublication_preservation_review.bundle.fully_preserved",
+        "value": false
+      },
+      {
+        "file": "docs/qa/joshua-visuals-2026-12-05.json",
+        "field": ".preservation.new_bundle.fully_preserved",
+        "value": false
+      },
+      {
+        "file": "docs/qa/joshua-visuals-2026-12-05.json",
+        "field": ".preservation.earlier_bundles[0].fully_preserved",
+        "value": false
+      },
+      {
+        "file": "docs/qa/joshua-visuals-2026-12-05.json",
+        "field": ".preservation.earlier_bundles[1].fully_preserved",
+        "value": false
+      },
+      {
+        "file": "docs/qa/joshua-visuals-2026-12-05.json",
+        "field": ".preservation.earlier_bundles[2].fully_preserved",
+        "value": false
+      },
+      {
+        "file": "docs/qa/joshua-visuals-2026-12-05.json",
+        "field": ".preservation.earlier_bundles[3].fully_preserved",
+        "value": false
+      },
+      {
+        "file": "docs/qa/joshua-visuals-2026-12-05.json",
+        "field": ".preservation.earlier_bundles[4].fully_preserved",
+        "value": false
+      },
+      {
+        "file": "docs/qa/joshua-visuals-2026-12-05.json",
+        "field": ".coordinator_candidate_review.checks[19].evidence.fully_preserved",
+        "value": false
+      },
+      {
+        "file": "docs/qa/joshua-visuals-2026-12-05.json",
+        "field": ".coordinator_candidate_review.checks[20].evidence.earlier_bundle_identities[0].fully_preserved",
+        "value": false
+      },
+      {
+        "file": "docs/qa/joshua-visuals-2026-12-05.json",
+        "field": ".coordinator_candidate_review.checks[20].evidence.earlier_bundle_identities[1].fully_preserved",
+        "value": false
+      },
+      {
+        "file": "docs/qa/joshua-visuals-2026-12-05.json",
+        "field": ".coordinator_candidate_review.checks[20].evidence.earlier_bundle_identities[2].fully_preserved",
+        "value": false
+      },
+      {
+        "file": "docs/qa/joshua-visuals-2026-12-05.json",
+        "field": ".coordinator_candidate_review.checks[20].evidence.earlier_bundle_identities[3].fully_preserved",
+        "value": false
+      },
+      {
+        "file": "docs/qa/joshua-visuals-2026-12-05.json",
+        "field": ".coordinator_candidate_review.checks[20].evidence.earlier_bundle_identities[4].fully_preserved",
+        "value": false
+      }
+    ],
+    "all_observed_fully_preserved_flags_false": true,
+    "book_handoff_snapshot_checks": [
+      {
+        "path": "docs/handoffs/04-numbers.md",
+        "book_commit": "26bc82b0fc09135e85557f21bd5e6f650559f686",
+        "main_equals_book": false,
+        "main_starts_with_exact_book": true,
+        "book_bytes": 34123,
+        "main_bytes": 36228,
+        "book_sha256": "8bc7c2a1d93daf185f32ecd6483a2e0429a70911eb0a91b1438ac0881c93ddb8"
+      },
+      {
+        "path": "docs/handoffs/05-deuteronomy.md",
+        "book_commit": "13771f2371a65e302b4430899739d676a854b6c8",
+        "main_equals_book": true,
+        "main_starts_with_exact_book": true,
+        "book_bytes": 33202,
+        "main_bytes": 33202,
+        "book_sha256": "0f6f9e815595ac8fa2cce7bf2a081e56598d8ec540540f0bfbc571d4cbc42f6f"
+      },
+      {
+        "path": "docs/handoffs/06-joshua.md",
+        "book_commit": "a0fb8b249a2bc5c49d1815b0112e6611de164475",
+        "main_equals_book": true,
+        "main_starts_with_exact_book": true,
+        "book_bytes": 29524,
+        "main_bytes": 29524,
+        "book_sha256": "ef26559dc2062fad1389b5d78d68b4be5e1d74b2e7a6581b585d68ae79f24ffb"
+      }
+    ],
+    "repository_mutations": 0,
+    "new_teacher_source_access": 0,
+    "private_bundle_access": 0,
+    "browser_calls": 0
+  },
+  "independent_static_content_review": {
+    "schema_version": 1,
+    "reviewer": "/root/content_presentation_review",
+    "review_date_timezone": "America/Boise",
+    "reviewed_at_utc": "2026-12-05T22:39:40.212899+00:00",
+    "review_type": "Independent static content-presentation evaluation of exact delivered artifact",
+    "authority_commit": "dbddd5bb0b167fa50e8fc1b56f80dc3b8c18dcc1",
+    "numbers_commit": "26bc82b0fc09135e85557f21bd5e6f650559f686",
+    "artifact": {
+      "html_sha256": "cf3eeec5134825e87b9789db569be540a96e89600298ad8d5535f2e726c6ace2",
+      "html_bytes": 367075,
+      "zip_sha256_from_parent_restore": "ac289a5c5e5cfdedfa1a1cba667feefadcdb2de9156cb8df93b7f08e6d202de6",
+      "pilot_css_sha256": "ae86bece6ff4984935a029e851e6c0978f4d2024ce09efa273dac87fdb6f3d71",
+      "common_css_sha256": "e41c8cf708f0b1b7af4d8cbc1e9b07ef5afad0773a64dcdb7eeed825bb7960f8"
+    },
+    "mark_reading_feedback": "None supplied to this reviewer; no user satisfaction or physical-device experience inferred.",
+    "review_scope": [
+      "Complete four Numbers manuscripts from live book commit",
+      "Actual delivered HTML structure, displayed finding and source summaries, reading order, exact links and return menus",
+      "Actual delivered pilot/common CSS read as static files",
+      "Actual book audit/research/historical review/comparison/artwork plans/visual fragments/acceptance/handoff",
+      "Shared AGENTS, edition contract and production documentation from inspected main commit"
+    ],
+    "limits": [
+      "No browser or screenshot inspection performed by this reviewer.",
+      "No fresh rendering, layout, accessibility, keyboard, touch or physical-device acceptance claimed.",
+      "No full accepted composition, offline, transport or release suite rerun; no rebuild or repackage.",
+      "No complete 487-verse transcription recheck; prior accepted Scripture results remain historical.",
+      "No new teacher-source, private-bundle, image-generation/edit, vidIQ or web access.",
+      "Existing all-ten deferred findings and private preservation gaps remain unchanged."
+    ],
+    "strengths": [
+      {
+        "id": "NUM-PRES-S01",
+        "locator": "#pilot-status .status-badge; #contents",
+        "finding": "Partial 4-of-36 scope and four named chapter entries are unambiguous."
+      },
+      {
+        "id": "NUM-PRES-S02",
+        "locator": "#pilot-status .important-question; #finding-NUM-REV-006; #chapter-3-section-8",
+        "finding": "The major 22,300-versus-22,000 difficulty is prominent, remains deferred, and is distinguished from the clear redemption arithmetic. No invented 300-person category is supplied."
+      },
+      {
+        "id": "NUM-PRES-S03",
+        "locator": "#sources .source-summary; #source-NUM-01-04-BREAKER-PRIESTHOODS; #source-NUM-01-04-MISSLER-CAMP",
+        "finding": "Two reviewed sources/seven access-only entries/five comparisons, exact selected locators, missing chapters 1/4 comparison and unaccessed Missler sessions/handbook are explicit. Caption starts versus utterance endpoints and no audiovisual verification are retained."
+      },
+      {
+        "id": "NUM-PRES-S04",
+        "locator": ".manuscript .current-status; #scripture .verse-text",
+        "finding": "Current presentation notes distinguish historical source-stage pending text; Scripture is separately labeled and supplied words use italics."
+      },
+      {
+        "id": "NUM-PRES-S05",
+        "locator": ".chapter-opening; .pilot-diagram .full-size-diagram; .diagram-frame",
+        "finding": "Each chapter begins with its accepted painting; exact caption/alt metadata and matching diagram placements are present. Full-size SVG links and pan instructions are explicit. Visual acceptance is historical, not newly certified here."
+      },
+      {
+        "id": "NUM-PRES-S06",
+        "locator": "assets/pilot.css .numbers-pilot a:focus-visible; .wide-table td::before; .return-links",
+        "finding": "The static design includes focus outlines, narrow-screen stacked table labels, expandable return menus and fragment target emphasis. Runtime behavior is for separate actual browser review."
+      }
+    ],
+    "findings": [
+      {
+        "id": "NUM-PRES-001",
+        "priority": "medium",
+        "kind": "navigation improvement; not a failed release gate",
+        "title": "Grouped citations have only one reachable starting point",
+        "observed_static_fact": "36 scripture anchors contain textual passage-list delimiters: 28 with semicolons, eight additional with commas, and zero overlap. Seven comma anchors use same-book/chapter discontiguous ranges; one uses a named-book comma (Isaiah 6, Ezekiel 1). Each has one href to the first resolved verse, while every data-verse-keys destination exists. This delimiter-based count is not a claim to count all possible semantic discontiguities. The KJV appendix is in canonical chapter order, and no local index link targets any of its 38 scripture-chapter headings.",
+        "examples": [
+          {
+            "id": "reference-97",
+            "text": "Genesis 49:8–10; Hebrews 7:11–17",
+            "href": "#verse-1-49-8",
+            "second_target_exists": "verse-58-7-11",
+            "second_target_has_backlink_to_origin": false
+          },
+          {
+            "id": "reference-219",
+            "text": "Luke 3:23; Hebrews 4:14–16; Hebrews 7:11–17; Hebrews 9:1–14; Hebrews 10:19–22",
+            "href": "#verse-42-3-23"
+          },
+          {
+            "id": "reference-80",
+            "text": "1 Corinthians 14:40; 1 Corinthians 12:14–26",
+            "href": "#verse-46-14-40",
+            "note": "The second passage precedes the first in canonical appendix order."
+          },
+          {
+            "id": "reference-141",
+            "text": "Numbers 3:32, 38",
+            "href": "#verse-4-3-32",
+            "later_target_exists": "verse-4-3-38"
+          }
+        ],
+        "reader_implication": "A comparison task can require manual scrolling or browser Find for later passages, sometimes backward or across distant books. This is an inference from static navigation, not a timed user test. Browser Back remains an explicitly supplied return route. No omitted verse or broken target is alleged.",
+        "recommended_change": "Expose each constituent resolved passage as a separately actionable local destination, including comma-separated ranges and named-book commas, while preserving exact manuscript text and existing resolver semantics. Keep original fragment IDs stable, ensure later passages can return to the same source context, and add a compact book/chapter index for the existing 38 Scripture chapter groups only."
+      },
+      {
+        "id": "NUM-PRES-002",
+        "priority": "medium",
+        "kind": "navigation improvement",
+        "title": "Return labels do not identify the specific reading location",
+        "observed_static_fact": "33 verse return menus contain repeated identical visible labels for different reference IDs. At verse-4-1-1 four different destinations are labeled Chapter 1 — Numbers 1; the largest observed menu has 18 entries at verse-4-2-1.",
+        "examples": [
+          {
+            "verse_id": "verse-4-1-1",
+            "duplicate_label": "Chapter 1 — Numbers 1",
+            "destinations": [
+              "#reference-2",
+              "#reference-41",
+              "#reference-54",
+              "#reference-55"
+            ]
+          },
+          {
+            "verse_id": "verse-4-4-1",
+            "duplicate_label": "Chapter 4 — Numbers 4",
+            "count": 6
+          }
+        ],
+        "reader_implication": "When using the explicit return menu instead of browser Back, a reader cannot distinguish repeated destinations by the visible labels. This is a directly observed ambiguity in labels; its subjective annoyance was not measured.",
+        "recommended_change": "Include nearest chapter section and, when needed, a stable occurrence label in static backlinks; each group should visibly distinguish all distinct destinations. Add corresponding return links for later constituent passages exposed by NUM-PRES-001."
+      },
+      {
+        "id": "NUM-PRES-003",
+        "priority": "low",
+        "kind": "navigation improvement",
+        "title": "Useful section and diagram targets are not offered as navigation choices",
+        "observed_static_fact": "The four manuscripts have 49 heading IDs; none has an inbound local href. The five diagram-placement IDs also have no inbound href. Chapter cards reach chapter openings and chapter-navigation controls appear after each chapter and its diagrams.",
+        "examples": [
+          {
+            "id": "chapter-3-section-8",
+            "heading": "Difficult passages and questions"
+          },
+          {
+            "id": "chapter-3-section-11",
+            "heading": "Study questions"
+          },
+          {
+            "id": "diagram-3-numbers-levitical-service-and-counts",
+            "heading": "Three censuses, three purposes; assigned Levitical burdens"
+          }
+        ],
+        "reader_implication": "Returning to a specific question, difficult passage or diagram after first reading requires manual scrolling or browser Find. The accepted order is retained and is sensible for linear reading, but repeated study would benefit from shortcuts.",
+        "recommended_change": "Add a compact chapter-local navigation row near the chapter heading, including its KJV text, reading map, questions, sources and accepted diagram placements. Do not reorder manuscript blocks or regenerate artwork.",
+        "next_assignment_disposition": "Outside the single proposed next assignment; retain as low-priority observation for later coordinator scheduling."
+      }
+    ],
+    "mechanical_observations": {
+      "semicolon_grouped_links": [
+        {
+          "id": "reference-36",
+          "href": "#verse-4-3-6",
+          "text": "Numbers 3:6–10; Numbers 4:15–20",
+          "data_verse_keys": "4-3-6 4-3-7 4-3-8 4-3-9 4-3-10 4-4-15 4-4-16 4-4-17 4-4-18 4-4-19 4-4-20"
+        },
+        {
+          "id": "reference-47",
+          "href": "#verse-58-9-1",
+          "text": "Hebrews 9:1–14; Hebrews 10:19–22",
+          "data_verse_keys": "58-9-1 58-9-2 58-9-3 58-9-4 58-9-5 58-9-6 58-9-7 58-9-8 58-9-9 58-9-10 58-9-11 58-9-12 58-9-13 58-9-14 58-10-19 58-10-20 58-10-21 58-10-22"
+        },
+        {
+          "id": "reference-49",
+          "href": "#verse-1-12-1",
+          "text": "Genesis 12:1–3; Genesis 46:26–27; Genesis 48:5–6; Exodus 1:5–7",
+          "data_verse_keys": "1-12-1 1-12-2 1-12-3 1-46-26 1-46-27 1-48-5 1-48-6 2-1-5 2-1-6 2-1-7"
+        },
+        {
+          "id": "reference-50",
+          "href": "#verse-2-30-11",
+          "text": "Exodus 30:11–16; Exodus 38:25–28; Exodus 40:1–2; Numbers 10:11–13",
+          "data_verse_keys": "2-30-11 2-30-12 2-30-13 2-30-14 2-30-15 2-30-16 2-38-25 2-38-26 2-38-27 2-38-28 2-40-1 2-40-2 4-10-11 4-10-12 4-10-13"
+        },
+        {
+          "id": "reference-51",
+          "href": "#verse-4-14-26",
+          "text": "Numbers 14:26–35; 1 Corinthians 10:1–13",
+          "data_verse_keys": "4-14-26 4-14-27 4-14-28 4-14-29 4-14-30 4-14-31 4-14-32 4-14-33 4-14-34 4-14-35 46-10-1 46-10-2 46-10-3 46-10-4 46-10-5 46-10-6 46-10-7 46-10-8 46-10-9 46-10-10 46-10-11 46-10-12 46-10-13"
+        },
+        {
+          "id": "reference-52",
+          "href": "#verse-58-9-1",
+          "text": "Hebrews 9:1–14; Hebrews 10:19–22",
+          "data_verse_keys": "58-9-1 58-9-2 58-9-3 58-9-4 58-9-5 58-9-6 58-9-7 58-9-8 58-9-9 58-9-10 58-9-11 58-9-12 58-9-13 58-9-14 58-10-19 58-10-20 58-10-21 58-10-22"
+        },
+        {
+          "id": "reference-80",
+          "href": "#verse-46-14-40",
+          "text": "1 Corinthians 14:40; 1 Corinthians 12:14–26",
+          "data_verse_keys": "46-14-40 46-12-14 46-12-15 46-12-16 46-12-17 46-12-18 46-12-19 46-12-20 46-12-21 46-12-22 46-12-23 46-12-24 46-12-25 46-12-26"
+        },
+        {
+          "id": "reference-81",
+          "href": "#verse-1-49-8",
+          "text": "Genesis 49:8–10; Hebrews 7:14",
+          "data_verse_keys": "1-49-8 1-49-9 1-49-10 58-7-14"
+        },
+        {
+          "id": "reference-96",
+          "href": "#verse-4-1-20",
+          "text": "Numbers 1:20–53; Numbers 3:21–38",
+          "data_verse_keys": "4-1-20 4-1-21 4-1-22 4-1-23 4-1-24 4-1-25 4-1-26 4-1-27 4-1-28 4-1-29 4-1-30 4-1-31 4-1-32 4-1-33 4-1-34 4-1-35 4-1-36 4-1-37 4-1-38 4-1-39 4-1-40 4-1-41 4-1-42 4-1-43 4-1-44 4-1-45 4-1-46 4-1-47 4-1-48 4-1-49 4-1-50 4-1-51 4-1-52 4-1-53 4-3-21 4-3-22 4-3-23 4-3-24 4-3-25 4-3-26 4-3-27 4-3-28 4-3-29 4-3-30 4-3-31 4-3-32 4-3-33 4-3-34 4-3-35 4-3-36 4-3-37 4-3-38"
+        },
+        {
+          "id": "reference-97",
+          "href": "#verse-1-49-8",
+          "text": "Genesis 49:8–10; Hebrews 7:11–17",
+          "data_verse_keys": "1-49-8 1-49-9 1-49-10 58-7-11 58-7-12 58-7-13 58-7-14 58-7-15 58-7-16 58-7-17"
+        },
+        {
+          "id": "reference-98",
+          "href": "#verse-4-10-17",
+          "text": "Numbers 10:17–21; Numbers 10:33–36",
+          "data_verse_keys": "4-10-17 4-10-18 4-10-19 4-10-20 4-10-21 4-10-33 4-10-34 4-10-35 4-10-36"
+        },
+        {
+          "id": "reference-99",
+          "href": "#verse-46-12-14",
+          "text": "1 Corinthians 12:14–26; 1 Corinthians 14:40",
+          "data_verse_keys": "46-12-14 46-12-15 46-12-16 46-12-17 46-12-18 46-12-19 46-12-20 46-12-21 46-12-22 46-12-23 46-12-24 46-12-25 46-12-26 46-14-40"
+        },
+        {
+          "id": "reference-100",
+          "href": "#verse-43-1-14",
+          "text": "John 1:14; Ephesians 2:18–22; Hebrews 10:19–22",
+          "data_verse_keys": "43-1-14 49-2-18 49-2-19 49-2-20 49-2-21 49-2-22 58-10-19 58-10-20 58-10-21 58-10-22"
+        },
+        {
+          "id": "reference-155",
+          "href": "#verse-2-13-1",
+          "text": "Exodus 13:1–2; Exodus 13:11–16; Numbers 8:14–19",
+          "data_verse_keys": "2-13-1 2-13-2 2-13-11 2-13-12 2-13-13 2-13-14 2-13-15 2-13-16 4-8-14 4-8-15 4-8-16 4-8-17 4-8-18 4-8-19"
+        },
+        {
+          "id": "reference-157",
+          "href": "#verse-4-1-47",
+          "text": "Numbers 1:47–53; Numbers 4:15–20",
+          "data_verse_keys": "4-1-47 4-1-48 4-1-49 4-1-50 4-1-51 4-1-52 4-1-53 4-4-15 4-4-16 4-4-17 4-4-18 4-4-19 4-4-20"
+        },
+        {
+          "id": "reference-159",
+          "href": "#verse-58-7-11",
+          "text": "Hebrews 7:11–17; Hebrews 9:1–14; 1 Peter 1:18–19",
+          "data_verse_keys": "58-7-11 58-7-12 58-7-13 58-7-14 58-7-15 58-7-16 58-7-17 58-9-1 58-9-2 58-9-3 58-9-4 58-9-5 58-9-6 58-9-7 58-9-8 58-9-9 58-9-10 58-9-11 58-9-12 58-9-13 58-9-14 60-1-18 60-1-19"
+        },
+        {
+          "id": "reference-196",
+          "href": "#verse-10-6-6",
+          "text": "2 Samuel 6:6–7; 1 Chronicles 15:12–15",
+          "data_verse_keys": "10-6-6 10-6-7 13-15-12 13-15-13 13-15-14 13-15-15"
+        },
+        {
+          "id": "reference-215",
+          "href": "#verse-3-2-1",
+          "text": "Leviticus 2:1–3; Numbers 3:14–39",
+          "data_verse_keys": "3-2-1 3-2-2 3-2-3 4-3-14 4-3-15 4-3-16 4-3-17 4-3-18 4-3-19 4-3-20 4-3-21 4-3-22 4-3-23 4-3-24 4-3-25 4-3-26 4-3-27 4-3-28 4-3-29 4-3-30 4-3-31 4-3-32 4-3-33 4-3-34 4-3-35 4-3-36 4-3-37 4-3-38 4-3-39"
+        },
+        {
+          "id": "reference-216",
+          "href": "#verse-4-7-6",
+          "text": "Numbers 7:6–9; Numbers 8:23–26; Numbers 10:17–21",
+          "data_verse_keys": "4-7-6 4-7-7 4-7-8 4-7-9 4-8-23 4-8-24 4-8-25 4-8-26 4-10-17 4-10-18 4-10-19 4-10-20 4-10-21"
+        },
+        {
+          "id": "reference-217",
+          "href": "#verse-10-6-6",
+          "text": "2 Samuel 6:6–7; 1 Chronicles 15:12–15",
+          "data_verse_keys": "10-6-6 10-6-7 13-15-12 13-15-13 13-15-14 13-15-15"
+        },
+        {
+          "id": "reference-219",
+          "href": "#verse-42-3-23",
+          "text": "Luke 3:23; Hebrews 4:14–16; Hebrews 7:11–17; Hebrews 9:1–14; Hebrews 10:19–22",
+          "data_verse_keys": "42-3-23 58-4-14 58-4-15 58-4-16 58-7-11 58-7-12 58-7-13 58-7-14 58-7-15 58-7-16 58-7-17 58-9-1 58-9-2 58-9-3 58-9-4 58-9-5 58-9-6 58-9-7 58-9-8 58-9-9 58-9-10 58-9-11 58-9-12 58-9-13 58-9-14 58-10-19 58-10-20 58-10-21 58-10-22"
+        },
+        {
+          "id": "reference-231",
+          "href": "#verse-4-3-22",
+          "text": "Numbers 3:22; Numbers 3:28; Numbers 3:34; Numbers 3:39; Numbers 3:46-50",
+          "data_verse_keys": "4-3-22 4-3-28 4-3-34 4-3-39 4-3-46 4-3-47 4-3-48 4-3-49 4-3-50"
+        },
+        {
+          "id": "reference-233",
+          "href": "#verse-4-1-2",
+          "text": "Numbers 1:2-3; Numbers 1:46; Numbers 3:12; Numbers 3:40-43",
+          "data_verse_keys": "4-1-2 4-1-3 4-1-46 4-3-12 4-3-40 4-3-41 4-3-42 4-3-43"
+        },
+        {
+          "id": "reference-235",
+          "href": "#verse-4-1-14",
+          "text": "Numbers 1:14; Numbers 2:14; Numbers 10:20",
+          "data_verse_keys": "4-1-14 4-2-14 4-10-20"
+        },
+        {
+          "id": "reference-240",
+          "href": "#verse-4-4-3",
+          "text": "Numbers 4:3; Numbers 4:23; Numbers 4:30; Numbers 8:23-26",
+          "data_verse_keys": "4-4-3 4-4-23 4-4-30 4-8-23 4-8-24 4-8-25 4-8-26"
+        },
+        {
+          "id": "reference-245",
+          "href": "#verse-2-30-11",
+          "text": "Exodus 30:11-16; Exodus 38:25-28; Numbers 1:1-3; Numbers 1:44-46",
+          "data_verse_keys": "2-30-11 2-30-12 2-30-13 2-30-14 2-30-15 2-30-16 2-38-25 2-38-26 2-38-27 2-38-28 4-1-1 4-1-2 4-1-3 4-1-44 4-1-45 4-1-46"
+        },
+        {
+          "id": "reference-248",
+          "href": "#verse-4-2-17",
+          "text": "Numbers 2:17; Numbers 10:21; Numbers 10:33-36",
+          "data_verse_keys": "4-2-17 4-10-21 4-10-33 4-10-34 4-10-35 4-10-36"
+        },
+        {
+          "id": "reference-299",
+          "href": "#verse-26-1-1",
+          "text": "Ezekiel 1; Ezekiel 10",
+          "data_verse_keys": "26-1-1 26-1-2 26-1-3 26-1-4 26-1-5 26-1-6 26-1-7 26-1-8 26-1-9 26-1-10 26-1-11 26-1-12 26-1-13 26-1-14 26-1-15 26-1-16 26-1-17 26-1-18 26-1-19 26-1-20 26-1-21 26-1-22 26-1-23 26-1-24 26-1-25 26-1-26 26-1-27 26-1-28 26-10-1 26-10-2 26-10-3 26-10-4 26-10-5 26-10-6 26-10-7 26-10-8 26-10-9 26-10-10 26-10-11 26-10-12 26-10-13 26-10-14 26-10-15 26-10-16 26-10-17 26-10-18 26-10-19 26-10-20 26-10-21 26-10-22"
+        }
+      ],
+      "return_menus_with_duplicate_labels": [
+        {
+          "verse_id": "verse-3-10-1",
+          "duplicate_labels": {
+            "Chapter 3 — Leviticus 10:1–7": 2
+          }
+        },
+        {
+          "verse_id": "verse-4-1-1",
+          "duplicate_labels": {
+            "Chapter 1 — Numbers 1": 4
+          }
+        },
+        {
+          "verse_id": "verse-4-1-5",
+          "duplicate_labels": {
+            "Chapter 1 — Numbers 1:5–16": 2
+          }
+        },
+        {
+          "verse_id": "verse-4-1-14",
+          "duplicate_labels": {
+            "NUM-REV-008 — Numbers 1:14": 2
+          }
+        },
+        {
+          "verse_id": "verse-4-1-17",
+          "duplicate_labels": {
+            "Chapter 1 — Numbers 1:17–19": 2
+          }
+        },
+        {
+          "verse_id": "verse-4-1-20",
+          "duplicate_labels": {
+            "Chapter 1 — Numbers 1:20–43": 2
+          }
+        },
+        {
+          "verse_id": "verse-4-1-44",
+          "duplicate_labels": {
+            "Chapter 1 — Numbers 1:44–46": 2
+          }
+        },
+        {
+          "verse_id": "verse-4-1-47",
+          "duplicate_labels": {
+            "Chapter 1 — Numbers 1:47–53": 2
+          }
+        },
+        {
+          "verse_id": "verse-4-1-54",
+          "duplicate_labels": {
+            "Chapter 1 — Numbers 1:54": 3
+          }
+        },
+        {
+          "verse_id": "verse-4-2-1",
+          "duplicate_labels": {
+            "Chapter 2 — Numbers 2": 5,
+            "Chapter 2 — Numbers 2:1–2": 2,
+            "NUM-01-04-MISSLER-CAMP — Numbers 2": 2
+          }
+        },
+        {
+          "verse_id": "verse-4-2-3",
+          "duplicate_labels": {
+            "Chapter 2 — Numbers 2:3–9": 3
+          }
+        },
+        {
+          "verse_id": "verse-4-2-10",
+          "duplicate_labels": {
+            "Chapter 2 — Numbers 2:10–16": 2
+          }
+        },
+        {
+          "verse_id": "verse-4-2-17",
+          "duplicate_labels": {
+            "Chapter 2 — Numbers 2:17": 2
+          }
+        },
+        {
+          "verse_id": "verse-4-2-32",
+          "duplicate_labels": {
+            "Chapter 2 — Numbers 2:32–34": 2
+          }
+        },
+        {
+          "verse_id": "verse-4-3-1",
+          "duplicate_labels": {
+            "Chapter 3 — Numbers 3": 3,
+            "Chapter 3 — Numbers 3:1–4": 2
+          }
+        },
+        {
+          "verse_id": "verse-4-3-5",
+          "duplicate_labels": {
+            "Chapter 3 — Numbers 3:5–10": 2
+          }
+        },
+        {
+          "verse_id": "verse-4-3-11",
+          "duplicate_labels": {
+            "Chapter 3 — Numbers 3:11–13": 2
+          }
+        },
+        {
+          "verse_id": "verse-4-3-14",
+          "duplicate_labels": {
+            "Chapter 3 — Numbers 3:14–20": 2
+          }
+        },
+        {
+          "verse_id": "verse-4-3-21",
+          "duplicate_labels": {
+            "Chapter 3 — Numbers 3:21–26": 2
+          }
+        },
+        {
+          "verse_id": "verse-4-3-33",
+          "duplicate_labels": {
+            "Chapter 3 — Numbers 3:33–37": 2
+          }
+        },
+        {
+          "verse_id": "verse-4-3-49",
+          "duplicate_labels": {
+            "Chapter 3 — Numbers 3:49–51": 2
+          }
+        },
+        {
+          "verse_id": "verse-4-4-1",
+          "duplicate_labels": {
+            "Chapter 4 — Numbers 4": 6,
+            "Chapter 4 — Numbers 4:1–4": 2,
+            "NUM-REV-009 — Numbers 4": 2
+          }
+        },
+        {
+          "verse_id": "verse-4-4-5",
+          "duplicate_labels": {
+            "Chapter 4 — Numbers 4:5–14": 2
+          }
+        },
+        {
+          "verse_id": "verse-4-4-15",
+          "duplicate_labels": {
+            "Chapter 4 — Numbers 4:15–20": 3
+          }
+        },
+        {
+          "verse_id": "verse-4-4-21",
+          "duplicate_labels": {
+            "Chapter 4 — Numbers 4:21–28": 2
+          }
+        },
+        {
+          "verse_id": "verse-4-4-29",
+          "duplicate_labels": {
+            "Chapter 4 — Numbers 4:29–33": 2
+          }
+        },
+        {
+          "verse_id": "verse-4-8-1",
+          "duplicate_labels": {
+            "Chapter 4 — Numbers 8": 2
+          }
+        },
+        {
+          "verse_id": "verse-4-10-17",
+          "duplicate_labels": {
+            "Chapter 2 — Numbers 10:17–21": 2
+          }
+        },
+        {
+          "verse_id": "verse-4-10-20",
+          "duplicate_labels": {
+            "NUM-REV-008 — Numbers 10:20": 2
+          }
+        },
+        {
+          "verse_id": "verse-4-14-26",
+          "duplicate_labels": {
+            "Chapter 1 — Numbers 14:26–35": 2
+          }
+        },
+        {
+          "verse_id": "verse-10-6-6",
+          "duplicate_labels": {
+            "Chapter 4 — 2 Samuel 6:6–7; 1 Chronicles 15:12–15": 2
+          }
+        },
+        {
+          "verse_id": "verse-46-12-14",
+          "duplicate_labels": {
+            "Chapter 3 — 1 Corinthians 12:14–26": 2,
+            "Chapter 4 — 1 Corinthians 12:14–26": 2
+          }
+        },
+        {
+          "verse_id": "verse-58-9-1",
+          "duplicate_labels": {
+            "Chapter 1 — Hebrews 9:1–14; Hebrews 10:19–22": 2
+          }
+        }
+      ],
+      "scripture_chapter_headings": 38,
+      "manuscript_heading_ids": 49,
+      "inbound_links_to_manuscript_heading_ids": 0,
+      "diagram_placement_ids": 5,
+      "inbound_links_to_diagram_placement_ids": 0,
+      "script_count": 0,
+      "comma_grouped_links": [
+        {
+          "id": "reference-14",
+          "href": "#verse-4-1-2",
+          "text": "Numbers 1:2–3, 44–49",
+          "data_verse_keys": "4-1-2 4-1-3 4-1-44 4-1-45 4-1-46 4-1-47 4-1-48 4-1-49"
+        },
+        {
+          "id": "reference-88",
+          "href": "#verse-4-2-1",
+          "text": "Numbers 2:1–2, 17",
+          "data_verse_keys": "4-2-1 4-2-2 4-2-17"
+        },
+        {
+          "id": "reference-141",
+          "href": "#verse-4-3-32",
+          "text": "Numbers 3:32, 38",
+          "data_verse_keys": "4-3-32 4-3-38"
+        },
+        {
+          "id": "reference-149",
+          "href": "#verse-4-3-1",
+          "text": "Numbers 3:1–10, 38",
+          "data_verse_keys": "4-3-1 4-3-2 4-3-3 4-3-4 4-3-5 4-3-6 4-3-7 4-3-8 4-3-9 4-3-10 4-3-38"
+        },
+        {
+          "id": "reference-150",
+          "href": "#verse-4-3-11",
+          "text": "Numbers 3:11–13, 40–45",
+          "data_verse_keys": "4-3-11 4-3-12 4-3-13 4-3-40 4-3-41 4-3-42 4-3-43 4-3-44 4-3-45"
+        },
+        {
+          "id": "reference-195",
+          "href": "#verse-4-4-15",
+          "text": "Numbers 4:15, 17–20",
+          "data_verse_keys": "4-4-15 4-4-17 4-4-18 4-4-19 4-4-20"
+        },
+        {
+          "id": "reference-209",
+          "href": "#verse-4-4-1",
+          "text": "Numbers 4:1–4, 21–49",
+          "data_verse_keys": "4-4-1 4-4-2 4-4-3 4-4-4 4-4-21 4-4-22 4-4-23 4-4-24 4-4-25 4-4-26 4-4-27 4-4-28 4-4-29 4-4-30 4-4-31 4-4-32 4-4-33 4-4-34 4-4-35 4-4-36 4-4-37 4-4-38 4-4-39 4-4-40 4-4-41 4-4-42 4-4-43 4-4-44 4-4-45 4-4-46 4-4-47 4-4-48 4-4-49"
+        },
+        {
+          "id": "reference-297",
+          "href": "#verse-23-6-1",
+          "text": "Isaiah 6, Ezekiel 1",
+          "data_verse_keys": "23-6-1 23-6-2 23-6-3 23-6-4 23-6-5 23-6-6 23-6-7 23-6-8 23-6-9 23-6-10 23-6-11 23-6-12 23-6-13 26-1-1 26-1-2 26-1-3 26-1-4 26-1-5 26-1-6 26-1-7 26-1-8 26-1-9 26-1-10 26-1-11 26-1-12 26-1-13 26-1-14 26-1-15 26-1-16 26-1-17 26-1-18 26-1-19 26-1-20 26-1-21 26-1-22 26-1-23 26-1-24 26-1-25 26-1-26 26-1-27 26-1-28"
+        }
+      ],
+      "passage_list_delimiter_definition": {
+        "semicolon_anchors": 28,
+        "comma_anchors": 8,
+        "overlap": 0,
+        "unique_anchors": 36,
+        "same_book_chapter_comma_anchors": 7,
+        "named_book_comma_anchors": 1,
+        "every_declared_key_has_existing_verse_target": true,
+        "every_selected_anchor_lands_on_first_declared_key": true,
+        "not_a_comprehensive_reference_parser_or_discontiguity_metric": true
+      },
+      "all_scripture_link_anchors": 306
+    },
+    "book_inputs": [
+      {
+        "commit": "26bc82b0fc09135e85557f21bd5e6f650559f686",
+        "path": "source/numbers-chapters/01.md",
+        "bytes": 11632,
+        "sha256": "b4a4af921ccdca9b81c9eb2435c2d739606863e5c0dc5c175e4c055b37313457",
+        "read_scope": "Full manuscript/handoff; semantic JSON fields including findings, comparisons, limitations, source access and visual acceptance. Repetitive identity inventories read programmatically; historical checks not rerun."
+      },
+      {
+        "commit": "26bc82b0fc09135e85557f21bd5e6f650559f686",
+        "path": "source/numbers-chapters/02.md",
+        "bytes": 12476,
+        "sha256": "63e7a6c0fa4d7bad0666ef5e8192ebf25d73ef4a18bad92f7c70dcd2ca3d6731",
+        "read_scope": "Full manuscript/handoff; semantic JSON fields including findings, comparisons, limitations, source access and visual acceptance. Repetitive identity inventories read programmatically; historical checks not rerun."
+      },
+      {
+        "commit": "26bc82b0fc09135e85557f21bd5e6f650559f686",
+        "path": "source/numbers-chapters/03.md",
+        "bytes": 13146,
+        "sha256": "633c64e2e1381d9e3dc23d007ba3712512231318fad5747f5de8336ec389a4db",
+        "read_scope": "Full manuscript/handoff; semantic JSON fields including findings, comparisons, limitations, source access and visual acceptance. Repetitive identity inventories read programmatically; historical checks not rerun."
+      },
+      {
+        "commit": "26bc82b0fc09135e85557f21bd5e6f650559f686",
+        "path": "source/numbers-chapters/04.md",
+        "bytes": 12998,
+        "sha256": "5b414801b74a305f0f2d5d6dd620c46aa9e90c67e8913014f199ddc46b76060a",
+        "read_scope": "Full manuscript/handoff; semantic JSON fields including findings, comparisons, limitations, source access and visual acceptance. Repetitive identity inventories read programmatically; historical checks not rerun."
+      },
+      {
+        "commit": "26bc82b0fc09135e85557f21bd5e6f650559f686",
+        "path": "source/data/numbers-audit-01-04.json",
+        "bytes": 30185,
+        "sha256": "71954de82b9e6e09017b643ded838f0340bf1dd95211008185ca52e545fa30bc",
+        "read_scope": "Full manuscript/handoff; semantic JSON fields including findings, comparisons, limitations, source access and visual acceptance. Repetitive identity inventories read programmatically; historical checks not rerun."
+      },
+      {
+        "commit": "26bc82b0fc09135e85557f21bd5e6f650559f686",
+        "path": "source/data/research-numbers-01-04.json",
+        "bytes": 10869,
+        "sha256": "832e3d305ed02e982f67b83c78bf0bcec7d6642af29bdfb32adc83a77b74c46a",
+        "read_scope": "Full manuscript/handoff; semantic JSON fields including findings, comparisons, limitations, source access and visual acceptance. Repetitive identity inventories read programmatically; historical checks not rerun."
+      },
+      {
+        "commit": "26bc82b0fc09135e85557f21bd5e6f650559f686",
+        "path": "source/data/review-numbers-01-04.json",
+        "bytes": 25865,
+        "sha256": "2289482e1f2b1a4e2bf92a9a8b0c489302e3295d6a46575d1f0232ba0569debc",
+        "read_scope": "Full manuscript/handoff; semantic JSON fields including findings, comparisons, limitations, source access and visual acceptance. Repetitive identity inventories read programmatically; historical checks not rerun."
+      },
+      {
+        "commit": "26bc82b0fc09135e85557f21bd5e6f650559f686",
+        "path": "source/data/comparison-numbers-01-04.json",
+        "bytes": 63605,
+        "sha256": "e8d05a5a3ea07093bd8b1caef8d7ed75568b470f811d5e92dc79bf6255668086",
+        "read_scope": "Full manuscript/handoff; semantic JSON fields including findings, comparisons, limitations, source access and visual acceptance. Repetitive identity inventories read programmatically; historical checks not rerun."
+      },
+      {
+        "commit": "26bc82b0fc09135e85557f21bd5e6f650559f686",
+        "path": "source/data/artwork-plan-numbers-01-04.json",
+        "bytes": 21907,
+        "sha256": "502394f61809312b71996afdea9e60e83ed8361b43fcfa3a2eaf35cc6bfd8620",
+        "read_scope": "Full manuscript/handoff; semantic JSON fields including findings, comparisons, limitations, source access and visual acceptance. Repetitive identity inventories read programmatically; historical checks not rerun."
+      },
+      {
+        "commit": "26bc82b0fc09135e85557f21bd5e6f650559f686",
+        "path": "source/data/artwork-validation-numbers-01-04.json",
+        "bytes": 27546,
+        "sha256": "5eb1b164f6ae7ca7292e5fcda0eaff52dfc9f09825cdf0126f881ed668ecab58",
+        "read_scope": "Full manuscript/handoff; semantic JSON fields including findings, comparisons, limitations, source access and visual acceptance. Repetitive identity inventories read programmatically; historical checks not rerun."
+      },
+      {
+        "commit": "26bc82b0fc09135e85557f21bd5e6f650559f686",
+        "path": "source/data/visuals-numbers-01-04.json",
+        "bytes": 11073,
+        "sha256": "2277900cbe45d29c5ff18d3aa3d467a24fae7eea96b8c81214285edee5f61089",
+        "read_scope": "Full manuscript/handoff; semantic JSON fields including findings, comparisons, limitations, source access and visual acceptance. Repetitive identity inventories read programmatically; historical checks not rerun."
+      },
+      {
+        "commit": "26bc82b0fc09135e85557f21bd5e6f650559f686",
+        "path": "docs/handoffs/04-numbers.md",
+        "bytes": 34123,
+        "sha256": "8bc7c2a1d93daf185f32ecd6483a2e0429a70911eb0a91b1438ac0881c93ddb8",
+        "read_scope": "Full manuscript/handoff; semantic JSON fields including findings, comparisons, limitations, source access and visual acceptance. Repetitive identity inventories read programmatically; historical checks not rerun."
+      }
+    ],
+    "suggested_next_assignment": {
+      "name": "Numbers 1–4 static Scripture navigation refinement",
+      "status": "Proposal only; implementation not started or authorized by this child review",
+      "goal": "Make each constituent Scripture passage independently reachable, every return label identify its source context, and the existing 38 Scripture chapter groups accessible from a compact local index.",
+      "scope": [
+        "NUM-PRES-001 and NUM-PRES-002 only: distinct passage destinations, unambiguous return context and compact book/chapter index for the existing 38 Scripture groups. NUM-PRES-003, global chapter/diagram shortcuts and broad layout redesign remain outside this single assignment.",
+        "Only isolated pilot builder, pilot CSS, focused navigation tests/checks and new revision evidence/handoff",
+        "Use existing scripture resolver; preserve unchanged manuscripts, source qualifications, historical records, KJV, paintings, SVGs, fonts and protected shared paths",
+        "Preserve accepted delivered ZIP exactly; any future changed artifact must have a distinct filename/identity and separate acceptance/delivery receipt"
+      ],
+      "acceptance": [
+        "Every constituent reference range has a correct locally reachable start and recognizable route back without requiring external fetch or JavaScript",
+        "Repeated visible backlink labels are disambiguated by actual source context",
+        "Cover ordinary single passage, semicolon lists, same-chapter comma lists, named-book comma lists and backward canonical order, without a new independent Scripture parser.",
+        "A compact, keyboard-accessible index reaches exactly the existing 38 Scripture chapter groups; it retains the warning that supporting chapters may contain only the cited ranges.",
+        "Existing reader IDs continue to resolve or receive explicit stable aliases",
+        "Actual new desktop/mobile offline interaction and named rendered inspection for changed controls; no claim from static analysis alone",
+        "Exact KJV text/supplied-word semantics and all manuscript content, source limits, six deferred Numbers findings and accepted asset bytes remain preserved",
+        "A separately named artifact, exact-member hashes, publication expected-head/no-force verification and appropriate handoff are required if implementation is later assigned"
+      ],
+      "exclusions": [
+        "PDF",
+        "chapter 5+",
+        "other-book production",
+        "new artwork",
+        "new sources",
+        "canonical or edition-config registration",
+        "integrated release",
+        "rewriting accepted artifact or historical evidence"
+      ]
+    }
+  },
+  "accepted_assets_compared_to_live_book": [
+    {
+      "path": "assets/numbers-camp-and-departure-order.svg",
+      "bytes": 19400,
+      "sha256": "9272b3dd7e5496ee3609a2a42dc497ddbc9ff7a3d6749183a6ae0d77db0348bf",
+      "matches_live_book": true
+    },
+    {
+      "path": "assets/numbers-levitical-service-and-counts.svg",
+      "bytes": 20627,
+      "sha256": "758b5fc28e78d2ff1e023a9a0343f6bf20b02a2cd21f17c60656840b6e0ee71b",
+      "matches_live_book": true
+    },
+    {
+      "path": "assets/paintings/numbers-01.jpg",
+      "bytes": 1016652,
+      "sha256": "4d913b11e64f99bd5505f747d75f36781b0baabd503f01cb0017471afad6b43e",
+      "matches_live_book": true
+    },
+    {
+      "path": "assets/paintings/numbers-02.jpg",
+      "bytes": 1142034,
+      "sha256": "03f719ef8da617ec9b1f72299f7d520f252f6125fe1808b4c8deb42611196cc2",
+      "matches_live_book": true
+    },
+    {
+      "path": "assets/paintings/numbers-03.jpg",
+      "bytes": 943029,
+      "sha256": "61d7ef60140d4eb04eed68c299ae58a16ed03dc697ba95f998ba27e76ebcd7d0",
+      "matches_live_book": true
+    },
+    {
+      "path": "assets/paintings/numbers-04.jpg",
+      "bytes": 995214,
+      "sha256": "ba8d6ba1372069800b60074cd39fa82e14c9dcd38f15d9de03e1c77dd9218d06",
+      "matches_live_book": true
+    }
+  ],
+  "immutable_kjv_sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5",
+  "historical_acceptance_scope": {
+    "reused_only_as_historical": true,
+    "complete_content_units": 442,
+    "study_questions": 24,
+    "displayed_verses": 487,
+    "assigned_verses": 188,
+    "supporting_verses": 299,
+    "fresh_complete_composition_or_transcription_rerun": false,
+    "historical_scopes_not_summed": true
+  },
+  "decision": {
+    "retain_accepted_reader": true,
+    "findings": [
+      {
+        "id": "NUM-PRES-001",
+        "priority": "medium",
+        "assigned_to_proposed_followup": true
+      },
+      {
+        "id": "NUM-PRES-002",
+        "priority": "medium",
+        "assigned_to_proposed_followup": true
+      },
+      {
+        "id": "NUM-PRES-003",
+        "priority": "low",
+        "assigned_to_proposed_followup": false
+      }
+    ],
+    "one_proposed_followup": "Numbers 1–4 static Scripture navigation refinement",
+    "followup_contract": "docs/NUMBERS-PILOT-FOLLOWUP-CONTRACT.md",
+    "followup_implementation_begun": false,
+    "followup_subtasks": [
+      "Distinct local passage access for compound/discontiguous citations",
+      "Recognizable per-location return labels",
+      "Compact local index of the existing 38 Scripture groups"
+    ]
+  },
+  "preservation_baseline": {
+    "initial_record_identity": {
+      "bytes": 36619,
+      "sha256": "2c10fe010a952572e1d74dcbc3c40e575f7fa2c54f9822c25ba89e432e069748"
+    },
+    "counts": {
+      "registrations": 16,
+      "available": 4,
+      "unavailable": 12,
+      "local_head_tag_refs": 19,
+      "remote_tracking_refs": 7,
+      "preexisting_changed_files": 4,
+      "advertised_remote_branches": 7,
+      "historical_pr_refs": 2,
+      "remote_tags": 2
+    },
+    "observed_worktrees_public_path_hashes": [
+      {
+        "observed_path_sha256": "8e2b11a7160fa611e2fac803e27ef7fdd766ab5d7693ea81a1861ef7b3894630",
+        "head": "b4778c0d1ba9b0c906697cc5321ade9ace6b03b9",
+        "branch": "refs/heads/main",
+        "available": true,
+        "status_text": "",
+        "changed_files": []
+      },
+      {
+        "observed_path_sha256": "60a2a7fa8fc1200a7476d6f7398489e7caa92cae4d628e331eea14639dac6e3d",
+        "head": "d2636bdcbcf59dac36cfda5d04237b04597222a3",
+        "branch": "refs/heads/coordinator/pilot-drafts-01-04",
+        "available": false,
+        "status_text": null,
+        "changed_files": []
+      },
+      {
+        "observed_path_sha256": "b0a12390a0756741defc8b9c0feb42d4308aa9a2559cb02101b5ef90a3183b1d",
+        "head": "e7c5b84e2037416499ed69f1bdb4ae1b79306f14",
+        "branch": "refs/heads/coordinator/pilot-readiness",
+        "available": false,
+        "status_text": null,
+        "changed_files": []
+      },
+      {
+        "observed_path_sha256": "c29cff3aa5741364e6629b0ea051e5f2a8e3430f1f68c4d9341367492380f354",
+        "head": "0cd4a4a0c87776d43e801f1b930f8cdcd976744b",
+        "branch": "refs/heads/coordinator/pilot-launch",
+        "available": false,
+        "status_text": null,
+        "changed_files": []
+      },
+      {
+        "observed_path_sha256": "60b957348f960af753d75e106a13330c5dfa1629cd901415fff7f0a79942e031",
+        "head": "2517f233748c87eeb9a2ca908419875eb5d269bb",
+        "branch": "refs/heads/book/04-numbers",
+        "available": false,
+        "status_text": null,
+        "changed_files": []
+      },
+      {
+        "observed_path_sha256": "c3bfe456ddff8d1e49a7b5d3f849cc450605d3631a85040d9838e9c942c1a33a",
+        "head": "ea8c3065a2d0a72ff936414ea97db2086a57c382",
+        "branch": "refs/heads/book/05-deuteronomy",
+        "available": false,
+        "status_text": null,
+        "changed_files": []
+      },
+      {
+        "observed_path_sha256": "5039b8b87ab7a2f33caa7387574cf8a7291673c3b5e03a39041c057e537cbb5a",
+        "head": "5cc7db974e84d3ef628826316a72977967e1aba5",
+        "branch": "refs/heads/book/06-joshua",
+        "available": false,
+        "status_text": null,
+        "changed_files": []
+      },
+      {
+        "observed_path_sha256": "0d2acd2b884e6e10ad405269929140d9736896bd5f1a9a583fa3bdae6b7282a8",
+        "head": "5f2e9b614933b79e4d602ed181cd057e5f0d2a94",
+        "branch": "refs/heads/coordinator/pilot-tests",
+        "available": false,
+        "status_text": null,
+        "changed_files": []
+      },
+      {
+        "observed_path_sha256": "21b6b3f4e19e34fb27c11ed28c799692adf3dc4743343842e3955f2556f381d6",
+        "head": "6d0da0412100337b46cd1d7928b235d53ae0185e",
+        "branch": "refs/heads/coordinator/pilot-validator",
+        "available": false,
+        "status_text": null,
+        "changed_files": []
+      },
+      {
+        "observed_path_sha256": "b9bbfa423f8f1f2f38ba1f51210e062460887b78ec9b6b959abe7b4409a2d616",
+        "head": "2d580dc1f0c2f819d7e196d1d40e283d6363155e",
+        "branch": "refs/heads/docs/pilot-readiness",
+        "available": true,
+        "status_text": " M docs/handoffs/04-numbers.md\n M docs/handoffs/05-deuteronomy.md\n M docs/handoffs/06-joshua.md\n?? docs/PILOT-READINESS.md\n",
+        "changed_files": [
+          {
+            "status": " M",
+            "path": "docs/handoffs/04-numbers.md",
+            "identity": {
+              "kind": "file",
+              "size_bytes": 8277,
+              "sha256": "96c96aaf58f960cfcb1f4890f483ec45717d78e052dee504d950cbff6dbe2503"
+            }
+          },
+          {
+            "status": " M",
+            "path": "docs/handoffs/05-deuteronomy.md",
+            "identity": {
+              "kind": "file",
+              "size_bytes": 8440,
+              "sha256": "972e9e2a6e6d56b1bd733b4016cd11aa58bc08868ec3ebbfeee11fca431f07ff"
+            }
+          },
+          {
+            "status": " M",
+            "path": "docs/handoffs/06-joshua.md",
+            "identity": {
+              "kind": "file",
+              "size_bytes": 8333,
+              "sha256": "ac5edd3ef74bc3aeb6bff99f7478ec764955707f92af9df393d657cf2651806b"
+            }
+          },
+          {
+            "status": "??",
+            "path": "docs/PILOT-READINESS.md",
+            "identity": {
+              "kind": "file",
+              "size_bytes": 11077,
+              "sha256": "9172c4789100c7d8ae61e5efb732fc4b01200d72be47266378f5bb61245314a7"
+            }
+          }
+        ]
+      },
+      {
+        "observed_path_sha256": "276c574ecff90eb2135f81b0590b27d3dd06eeb6ea4664cfcc2c0cbbf6b3d509",
+        "head": "b4aea31f8b90bc9ee70f10c4f3ac1292aa37f108",
+        "branch": "refs/heads/coordinator/numbers-source-comparison-01-04",
+        "available": true,
+        "status_text": "",
+        "changed_files": []
+      },
+      {
+        "observed_path_sha256": "d6b8865273c4b94de7444ed36a64fb1d07f389d561ae9ff3bb05790e6deafbc2",
+        "head": "5b49a18f680658a2082c7ce98318732f427e5160",
+        "branch": "refs/heads/compare/numbers-01-04",
+        "available": true,
+        "status_text": "",
+        "changed_files": []
+      },
+      {
+        "observed_path_sha256": "ac45eec31a5bd09c57e1d0305b5f4f726d5abdcb1a067c3148d7c782683c7566",
+        "head": "c25d53e085a1cb465805452925093fce971c1dd3",
+        "branch": "refs/heads/coordinator/pilot-review-01-04",
+        "available": false,
+        "status_text": null,
+        "changed_files": []
+      },
+      {
+        "observed_path_sha256": "efcc4c1a48ee4ad4823926238b9012b3ff6f4b2ebe0b01a51ed6c30e0d8b2ce3",
+        "head": "c7b2d8335dc837dfba27bc617a2217b57e1feb24",
+        "branch": "refs/heads/review/deuteronomy-01-04",
+        "available": false,
+        "status_text": null,
+        "changed_files": []
+      },
+      {
+        "observed_path_sha256": "a84f18a399dcddbf1991d681b91b05717fefee9594128c59ebecf7e74a1b9e72",
+        "head": "c1fb0bbf03ac0bc816afce50332bc98be47ef970",
+        "branch": "refs/heads/review/joshua-01-04",
+        "available": false,
+        "status_text": null,
+        "changed_files": []
+      },
+      {
+        "observed_path_sha256": "2ff177e689372f494d4ce68c421c4d1c138331bb99d87c7cbde73852c0862f36",
+        "head": "7a2c94b1e6a283eee390b2faea5bc377c37c6baf",
+        "branch": "refs/heads/review/numbers-01-04",
+        "available": false,
+        "status_text": null,
+        "changed_files": []
+      }
+    ],
+    "original_local_head_tag_refs": {
+      "refs/heads/book/04-numbers": "2517f233748c87eeb9a2ca908419875eb5d269bb",
+      "refs/heads/book/05-deuteronomy": "ea8c3065a2d0a72ff936414ea97db2086a57c382",
+      "refs/heads/book/06-joshua": "5cc7db974e84d3ef628826316a72977967e1aba5",
+      "refs/heads/compare/numbers-01-04": "5b49a18f680658a2082c7ce98318732f427e5160",
+      "refs/heads/coordinator/numbers-source-comparison-01-04": "b4aea31f8b90bc9ee70f10c4f3ac1292aa37f108",
+      "refs/heads/coordinator/pilot-drafts-01-04": "d2636bdcbcf59dac36cfda5d04237b04597222a3",
+      "refs/heads/coordinator/pilot-launch": "0cd4a4a0c87776d43e801f1b930f8cdcd976744b",
+      "refs/heads/coordinator/pilot-readiness": "e7c5b84e2037416499ed69f1bdb4ae1b79306f14",
+      "refs/heads/coordinator/pilot-review-01-04": "c25d53e085a1cb465805452925093fce971c1dd3",
+      "refs/heads/coordinator/pilot-tests": "5f2e9b614933b79e4d602ed181cd057e5f0d2a94",
+      "refs/heads/coordinator/pilot-validator": "6d0da0412100337b46cd1d7928b235d53ae0185e",
+      "refs/heads/docs/pilot-readiness": "2d580dc1f0c2f819d7e196d1d40e283d6363155e",
+      "refs/heads/main": "b4778c0d1ba9b0c906697cc5321ade9ace6b03b9",
+      "refs/heads/migration/v1.3.0": "fc485cb97771868731d108150aee085178c0468a",
+      "refs/heads/review/deuteronomy-01-04": "c7b2d8335dc837dfba27bc617a2217b57e1feb24",
+      "refs/heads/review/joshua-01-04": "c1fb0bbf03ac0bc816afce50332bc98be47ef970",
+      "refs/heads/review/numbers-01-04": "7a2c94b1e6a283eee390b2faea5bc377c37c6baf",
+      "refs/tags/v1.3.0": "56433c805834a151bf970dae9e9d2596bd91df5a",
+      "refs/tags/v1.3.0-rebuild-2026-12-04": "9de1d979154857b741279bcd55511ee9fa8fd272"
+    },
+    "original_remote_tracking_refs": {
+      "refs/remotes/origin/HEAD": "b4aea31f8b90bc9ee70f10c4f3ac1292aa37f108",
+      "refs/remotes/origin/book/04-numbers": "5b49a18f680658a2082c7ce98318732f427e5160",
+      "refs/remotes/origin/book/05-deuteronomy": "c7b2d8335dc837dfba27bc617a2217b57e1feb24",
+      "refs/remotes/origin/book/06-joshua": "c1fb0bbf03ac0bc816afce50332bc98be47ef970",
+      "refs/remotes/origin/coordinator/pilot-readiness": "2234e00ec48c9dd77e051ad3bc826fce22748272",
+      "refs/remotes/origin/main": "b4aea31f8b90bc9ee70f10c4f3ac1292aa37f108",
+      "refs/remotes/origin/migration/v1.3.0": "fc485cb97771868731d108150aee085178c0468a"
+    },
+    "initially_advertised_remote_refs": {
+      "HEAD": "dbddd5bb0b167fa50e8fc1b56f80dc3b8c18dcc1",
+      "refs/heads/book/04-numbers": "26bc82b0fc09135e85557f21bd5e6f650559f686",
+      "refs/heads/book/05-deuteronomy": "13771f2371a65e302b4430899739d676a854b6c8",
+      "refs/heads/book/06-joshua": "a0fb8b249a2bc5c49d1815b0112e6611de164475",
+      "refs/heads/coordinator/pilot-readiness": "2234e00ec48c9dd77e051ad3bc826fce22748272",
+      "refs/heads/main": "dbddd5bb0b167fa50e8fc1b56f80dc3b8c18dcc1",
+      "refs/heads/migration/v1.3.0": "fc485cb97771868731d108150aee085178c0468a",
+      "refs/heads/tooling/numbers-html-pilot-01-04": "d38cb1cd5a2a70f4a9089702cfab9b67cdf1c30c",
+      "refs/pull/1/head": "fc485cb97771868731d108150aee085178c0468a",
+      "refs/pull/2/head": "2234e00ec48c9dd77e051ad3bc826fce22748272",
+      "refs/tags/v1.3.0": "56433c805834a151bf970dae9e9d2596bd91df5a",
+      "refs/tags/v1.3.0-rebuild-2026-12-04": "9de1d979154857b741279bcd55511ee9fa8fd272"
+    },
+    "historical_objects": [
+      {
+        "sha": "624e6f764c0bbf411f08f2fc5c436f63b9b3e47a",
+        "present": false,
+        "type": null
+      },
+      {
+        "sha": "15501cff671f2d2dae3d51574f015e60803d2dee",
+        "present": false,
+        "type": null
+      },
+      {
+        "sha": "0e636d68f5f30c043ae33b7f883ebd78fc7e17e5",
+        "present": false,
+        "type": null
+      },
+      {
+        "sha": "90b8d63a5e79a0acfd13840d6c02dd5061037087",
+        "present": false,
+        "type": null
+      },
+      {
+        "sha": "f86c2f51d35d69ada232dab6ad4db3d7ca948a76",
+        "present": false,
+        "type": null
+      },
+      {
+        "sha": "2e5d0cefb6e558760932a4faa8feca4e5a357780",
+        "present": false,
+        "type": null
+      },
+      {
+        "sha": "06bd4ed1309c1d9478e6c7c647e7fedcffdfa2e8",
+        "present": false,
+        "type": null
+      },
+      {
+        "sha": "af52c864e17ac028819681ef93e07c2292306c1c",
+        "present": false,
+        "type": null
+      },
+      {
+        "sha": "834c3737b41ba23e50cf24960d1b2ec086f2a10e",
+        "present": false,
+        "type": null
+      }
+    ],
+    "added_worktrees": [
+      {
+        "branch": "coordinator/numbers-pilot-evaluation-01-04",
+        "start": "dbddd5bb0b167fa50e8fc1b56f80dc3b8c18dcc1"
+      }
+    ],
+    "registrations_after_addition": 17,
+    "available_after_addition": 5,
+    "unavailable_after_addition": 12
+  },
+  "private_preservation": {
+    "distinct_bundles": 6,
+    "historical_saved_exact_version_restored_copies_per_bundle": 1,
+    "second_independent_copy_pending_for_each": true,
+    "fully_preserved": false,
+    "new_private_retrievals_copies_rewrites": 0,
+    "identity_authority": "docs/ASSET-INVENTORY.md and unchanged readiness/source/visual evidence",
+    "deuteronomy_frozen_manifest_origin": "private-deuteronomy-visuals/validation/implementation-identities.json",
+    "deuteronomy_clarification_separate_and_archive_unchanged": true,
+    "joshua_separate_clarifications_predate_archive_freeze": true
+  },
+  "activity_counts": {
+    "new_teacher_source_access": 0,
+    "private_bundle_access": 0,
+    "image_generation_or_edit_calls": 0,
+    "vidiq_calls": 0,
+    "fresh_browser_runs_of_reader": 0,
+    "new_screenshots": 0,
+    "rebuilds": 0,
+    "repackages": 0,
+    "full_offline_release_suites": 0
+  },
+  "independent_review_records": {
+    "location": "Separate final publication receipt retains actual reviewer results, reviewed file identities and final commit/tree verification; no preclaimed result or self-referential hash is embedded here."
+  },
+  "publication": {
+    "status": "Containing commit publication and final expected-head/no-force verification recorded separately after creation; no self-referential commit SHA.",
+    "expected_parent": "dbddd5bb0b167fa50e8fc1b56f80dc3b8c18dcc1",
+    "branch": "main",
+    "force": false
+  },
+  "scope_limits": [
+    "Static link facts and direct viewing of exact historical PNGs only; no fresh runtime/layout certification.",
+    "No new source comparison, theological review, comprehensive Scripture revalidation or artwork acceptance.",
+    "All historical deferred findings, source locators/gaps and six private second-copy gaps remain unchanged.",
+    "No PDF, later chapters, other-book production, artwork, edition-config/canonical integration or integrated release."
+  ],
+  "source_limits": {
+    "Numbers": {
+      "counts": [
+        2,
+        7,
+        5
+      ],
+      "breaker": "Selected English captions 11:41–14:57; starts are not verified utterance endpoints.",
+      "missler": "The Camp of Israel, actual HTML text paragraphs 1–5 plus selected static source image.",
+      "gaps": [
+        "No chapter-specific teacher comparison for Numbers 1 or 4.",
+        "Missler Sessions 1–2 instructional media and handbook contents unaccessed."
+      ]
+    },
+    "Deuteronomy": {
+      "counts": [
+        3,
+        7,
+        6
+      ],
+      "breaker_selected_caption_starts": [
+        "27:58",
+        "28:14",
+        "28:30",
+        "28:45",
+        "29:01"
+      ],
+      "breaker_following_entry_start": "29:19",
+      "missler": "Actual HTML paragraphs 46–49 and 50–56 in the two recorded articles; retain original paragraph-counting method.",
+      "record": "docs/qa/deuteronomy-teacher-comparison-2026-12-05.json",
+      "gaps": [
+        "No actual chapter 3 treatment compared.",
+        "No actual Deuteronomy 4:19 treatment compared.",
+        "Missler Sessions 1–2 instructional media and handbook contents unaccessed."
+      ]
+    },
+    "Joshua": {
+      "counts": [
+        3,
+        10,
+        5
+      ],
+      "breaker_selected_caption_starts": [
+        "57:41",
+        "58:00",
+        "58:17",
+        "58:34"
+      ],
+      "breaker_following_entry_start": "58:49",
+      "breaker_context": {
+        "entries": 14,
+        "first_start": "56:03",
+        "last_start": "59:39"
+      },
+      "missler": [
+        {
+          "article": "The Conquering Hero – Joshua",
+          "locators": "paragraphs 3–4, 17, 19 and Notes 1–2"
+        },
+        {
+          "article": "According To The Scriptures",
+          "locators": "paragraphs 10–20; paragraph-10 preceding-example transition is context only"
+        }
+      ],
+      "gaps": [
+        "No chapter 1 exposition compared.",
+        "Chapter 3 limited related crossing/memorial interpretation.",
+        "Missler Sessions 1–2 instructional media and handbook contents unaccessed."
+      ],
+      "JOS_REVIEW_005": "Preserve commended reception/sending versus broader moral approval. New authorized route must audibly verify selected qualified Breaker entries with immediate qualifications and inspect actual Missler Session 2/handbook treatment at exact locators.",
+      "JOS_REVIEW_006": "Any chronology must state dispatch, overlap and counting assumptions, be tested against KJV and retain uncertainty."
+    },
+    "shared": "Selected passages are not complete articles/chapters/sessions/series or audiovisual comparisons. No new source access. New missing evidence requires a real authorized route and separate Numbers/Deuteronomy/Joshua priority scope."
+  }
+}

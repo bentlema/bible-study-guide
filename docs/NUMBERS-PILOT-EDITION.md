@@ -1,5 +1,10 @@
 # Numbers 1–4 offline HTML review pilot
 
+## Subsequent coordinator evaluation — 2026-12-05
+
+The exact delivered reader has been evaluated without changing or repackaging it. Read [the evaluation](NUMBERS-PILOT-EVALUATION.md), [its evidence](qa/numbers-01-04-pilot-evaluation-2026-12-05.json), and [the single proposed Scripture-navigation follow-up](NUMBERS-PILOT-FOLLOWUP-CONTRACT.md). The follow-up has not begun. This evaluation used static artifact inspection and identity-bound retained renders; fresh browser access was unavailable and no new runtime certification is claimed. The production acceptance/delivery record below is retained unchanged and remains bound to the original artifact. Its earlier next-evaluation wording is now historical.
+
+
 Production date: **2026-12-05 (America/Boise)**. Status: **local reading acceptance and exact durable delivery complete; tooling published**. The containing coordinator evidence is published and checked separately after creation. Actual coordinator `/root`; behavioral/offline/transport reviewer `/root/offline_checks`; independent implementation reviewer `/root/browser_capability`; separate rendered-layout/content reviewer `/root/source_contract_review`.
 
 **Numbers 1–4 offline HTML review pilot accepted and delivered.** The exact nineteen-file partial reader contains all four frozen manuscripts, four accepted paintings, two accepted SVGs, five bundled fonts/license, local public source notes and **487 unique KJV verses: 188 assigned plus 299 supporting**. The actual desktop (1440 × 1000) and mobile (390 × 844) browser checks passed with networking disabled, no external requests, missing local resources, browser errors or page overflow. Separate named rendered-layout/content and implementation reviews passed. This is Chromium viewport testing, not a Safari/iPhone-device claim.

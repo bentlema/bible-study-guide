@@ -1,3 +1,55 @@
+# Project coordination — Numbers delivered-pilot evaluation
+
+Updated **2026-12-05 (America/Boise)**. Actual successor `/root`; read-only reviewers `/root/authority_review`, `/root/content_presentation_review` and `/root/preservation_review`. **Bounded evaluation complete; one Scripture-navigation follow-up proposed, not implemented.** Stop after this evaluation's evidence, independent review, verified publication and handoff. Historical worker identities and schedules below are not new assignments.
+
+## 1. Starting version and ownership
+
+Inspected live main `dbddd5bb0b167fa50e8fc1b56f80dc3b8c18dcc1`, parent/tooling `d38cb1cd5a2a70f4a9089702cfab9b67cdf1c30c`, main tree `5f93596440400ceb3a72646e88248e8586dac3cf`; Numbers `26bc82b0fc09135e85557f21bd5e6f650559f686`, Deuteronomy `13771f2371a65e302b4430899739d676a854b6c8`, Joshua `a0fb8b249a2bc5c49d1815b0112e6611de164475`. Shared content remains pinned to `23982e4bc230ff6d4012480b74a80610a121f6d7`. No open PRs were found. Recent commits, every advertised remote branch/PR ref/tag, original local heads/tags/tracking refs and every registration/change were recorded before selecting work.
+
+The actual successor, starting commits, nine exact documentation-only paths and acceptance contract were recorded before repository edits. New local branch/worktree `coordinator/numbers-pilot-evaluation-01-04` starts from that live main. All original sixteen registrations (four available/twelve unavailable), nineteen local head/tag refs, seven remote-tracking refs and four preexisting changed-file identities were recorded. One actual addition gives seventeen registrations, five available/twelve unavailable. Nine supplied historical local objects were absent; no recovery is claimed. See [evaluation ownership](../NUMBERS-PILOT-EVALUATION.md) and [complete scoped QA](../qa/numbers-01-04-pilot-evaluation-2026-12-05.json).
+
+## 2. Completed work and evidence
+
+Restored the exact original reader version 0: `Bible-Study-Guide-Numbers-01-04-HTML-Pilot-2026-12-05.zip`, 5,529,960 bytes, SHA-256 `ac289a5c5e5cfdedfa1a1cba667feefadcdb2de9156cb8df93b7f08e6d202de6`. Saved item `libfile_2a025976e85c8191b450d41459f288fe`, backing `file_0000000089a881fdb56c96c80e0bb0cc`. Its nineteen regular files were freshly extracted and matched to the retained final browser before/after inventories and final layout inventory. The five implementation identities match current main, and the six accepted asset files match live Numbers. The immutable KJV hash also matches.
+
+Restored public review-evidence version 0 (`libfile_11476a72c2008191bb936eede4193b22`, SHA-256 `316ca6cfa968f6b2e93bfd8dafeb61de01af20257157813e3837195c74143be3`). `/root` directly inspected 22 unchanged, hash-bound retained PNGs. These are historical rendered images viewed again, not a fresh browser run. The authority reviewer read 29 current-main authority/template/handoff files and the eight requested QA records; the separate content reviewer read actual Numbers source/evidence plus delivered HTML/CSS.
+
+New presentation findings are NUM-PRES-001 (compound passage access and Scripture index, medium), NUM-PRES-002 (indistinguishable return labels, medium), and NUM-PRES-003 (optional chapter/diagram shortcuts, low). There are 28 semicolon-bearing and eight additional comma-bearing citation anchors; every declared verse target exists. Thirty-three return menus have duplicated labels. The appendix has 38 existing chapter groups without index links. These are navigation improvements, not omitted Scripture or revised historical editorial dispositions. The [evaluation](../NUMBERS-PILOT-EVALUATION.md) documents examples, strengths, implications and limits.
+
+Only documentation/evidence changed. No reader build, repackage, implementation change or full unchanged offline/release suite occurred. The containing coordinator commit/parent/tree, exact published blobs and final preservation are verified externally after creation; its actual SHA belongs in the final receipt/next-chat prompt rather than inside itself.
+
+## 3. Outstanding work and explicit gaps
+
+The connected browser lacked an originating context; cloud browser security rejected the local file URL. No bypass was attempted. The local Chromium launcher lacked its executable. **No fresh interactive/browser evaluation was performed, and no missing gate was marked PASS.** Historical Chromium 158.0.8127.0 desktop/mobile acceptance remains bound to the exact original artifact. New HTML/CSS will need a new permitted browser route and actual changed-output acceptance. There is no new Safari, Firefox, physical-device, keyboard/touch or accessibility-conformance claim.
+
+No Mark reading feedback was supplied. The table-card and diagram-panning layouts are recorded tradeoffs, not assigned redesigns. NUM-PRES-003 is outside the proposed follow-up. All ten historical editorial findings remain deferred in their original records: 13 resolved/ten deferred/zero blocking across 432 verses, with major NUM-REV-006 retained. All six distinct private bundles still have one historically saved and exact-version-restored copy, every second independent durable copy pending and every `fully_preserved` false.
+
+Complete teacher comparisons, their precise source-specific gaps, PDFs, later chapters, other-book production, full integration and release remain separate. Frozen artifacts and the Deuteronomy/Joshua provenance clarifications remain unchanged.
+
+## 4. Decisions and rationale
+
+Retain the accepted reader and all content/artwork. Prioritize the recurring task of moving from commentary to multiple cited passages and returning to the right location. Propose one static Scripture-navigation revision: per-passage access, distinguishable return context and an index of existing Scripture groups. This is a focused refinement supported by exact link evidence, not permission to implement during this evaluation.
+
+Use new presentation IDs and evidence rather than rewriting historical source/theological findings. Preserve the 22,300-versus-22,000 prominence and every demographic, name, age, repeated-census and marching/ark qualification. Keep all Scripture and manuscript content, source scope, accepted assets/fonts, shared resolver and canonical aggregates unchanged. Preserve original fragment meanings and the existing nineteen-file boundary in any subsequently assigned revision.
+
+## 5. Sources actually consulted and limits
+
+Current authority came from live main; actual Numbers manuscript/audit/research/historical-review/comparison/artwork/visual/acceptance/handoff inputs came from `book/04-numbers`. The exact saved reader, public evidence reports/index/PNG bytes, current Git objects and preservation observations supplied this evaluation's evidence. No raw private teacher sources were needed or retrieved.
+
+Numbers remains two reviewed content sources/seven access-only entries/five comparisons: selected Breaker captions 11:41–14:57 and Missler “The Camp of Israel,” actual HTML paragraphs 1–5 plus selected static image. No chapter-specific teacher comparison for Numbers 1 or 4 is added. Caption starts are not utterance endpoints; no full-article/chapter/session/series or audiovisual coverage follows. Missler Sessions 1–2 instructional media and handbook contents remain unaccessed for all three books. Deuteronomy 3/7/6 and Joshua 3/10/5, exact locators, gaps and JOS-REVIEW-005/006 qualifications are retained in the unchanged source authorities and new QA.
+
+New teacher/source/audio/video access: zero. Private-bundle retrieval/copy/rewrite: zero. Image-generation/edit and vidIQ calls: zero; no consumption claim. Public review evidence and temporary restores do not provide independent private backups. Canonical P0674/P0687/P0688, KJV SHA-256 `ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5` and frozen rebuild SHA-256 `279b4829b4152bf74f20f9888222ae44b87b1e2f3d4498a8cfd4e3493097728d` at source `9de1d979154857b741279bcd55511ee9fa8fd272` remain unchanged.
+
+## 6. One next proposed action and stopping point
+
+The single proposed next assignment is [Numbers 1–4 static Scripture navigation refinement](../NUMBERS-PILOT-FOLLOWUP-CONTRACT.md), addressing NUM-PRES-001/002 only. The contract gives twelve exact future owned paths, immutable inputs, changed-output composition/navigation checks, actual network-blocked desktop/mobile tests, independent rendered review, distinct artifact/delivery identity, expected-head/no-force publication and a stop after that revision. **It has not begun.** The next actual successor must inspect live state and record actual starts and ownership before implementation.
+
+Stop this evaluation after its appropriate evidence/handoff and verified publication. Do not begin PDF, chapter 5+, another book, artwork, complete-book integration, edition-config registration, canonical updates or integrated release. A real new authorized source route or independent private-copy destination requires a separate bounded assignment and does not silently expand this one.
+
+Automatically provide a ready-to-paste next-chat prompt at completion, with actual latest coordinator/book/tooling checkpoints, live-state inspection, preservation requirements and the next recorded bounded action. Preserve this prompt-at-completion instruction. Checkpoint SHAs are references, never reset instructions.
+
+# Historical coordinator handoff retained unchanged below
+
 # Project coordination — accepted Numbers 1–4 HTML review pilot
 
 Updated 2026-12-05 (America/Boise). Actual successor `/root`. **Stop after this accepted partial pilot, publication verification and exact delivery.** Earlier schedules/worker identities below are historical.
