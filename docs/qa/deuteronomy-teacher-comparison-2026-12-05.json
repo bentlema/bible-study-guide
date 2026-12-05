@@ -1,0 +1,1842 @@
+{
+  "schema_version": 1,
+  "milestone": "Deuteronomy 1–4 official teacher-source access and initial comparison",
+  "date": "2026-12-05",
+  "timezone": "America/Boise",
+  "coordinator": "/root",
+  "starting_main_commit": "b4aea31f8b90bc9ee70f10c4f3ac1292aa37f108",
+  "starting_book_commit": "c7b2d8335dc837dfba27bc617a2217b57e1feb24",
+  "open_prs_at_start": 0,
+  "book_publication": {
+    "branch": "book/05-deuteronomy",
+    "commit": "811a67ea0af78399434df9b20944bf410816e4c7",
+    "parent": "c7b2d8335dc837dfba27bc617a2217b57e1feb24",
+    "tree": "bc45eb8b213f49c52eb84c3cb443036bb5422fc9",
+    "url": "https://github.com/bentlema/bible-study-guide/commit/811a67ea0af78399434df9b20944bf410816e4c7",
+    "published_via": "Connected GitHub Git-data tools: create_tree, create_commit, expected-head update_ref with force=false",
+    "remote_commit_parent_tree_verified": true,
+    "staged_reviewed_tree_equals_published_tree": true,
+    "local_worktree_clean_at_published_commit": true,
+    "remote_verified_utc": "2026-12-05T11:45:44.349905+00:00",
+    "changed_paths": [
+      "docs/handoffs/05-deuteronomy.md",
+      "source/data/comparison-deuteronomy-01-04.json",
+      "source/data/deuteronomy-audit-01-04.json",
+      "source/data/research-deuteronomy-01-04.json",
+      "source/deuteronomy-chapters/01.md",
+      "source/deuteronomy-chapters/02.md",
+      "source/deuteronomy-chapters/03.md",
+      "source/deuteronomy-chapters/04.md"
+    ],
+    "comparison_record_sha256": "42c57e7beca0d1248eeba6695a5a106d6fbd30699f1004eb15fc6d514e8df142",
+    "comparison_record_bytes": 94767,
+    "separate_evidence_review_sha256": "ed10f6a663fb75cbe7d0e39e6c2cc025b0bbd2984c77ab0d9abe8f613918cb02",
+    "evidence_review_input_identity_reuse_verified": true
+  },
+  "other_book_heads": {
+    "book/04-numbers": "5b49a18f680658a2082c7ce98318732f427e5160",
+    "book/06-joshua": "c1fb0bbf03ac0bc816afce50332bc98be47ef970"
+  },
+  "current_main_commit_note": "This record is published by its containing coordinator commit; final actual main head is reported after remote verification. No self-referential SHA.",
+  "required_continuity_reads": "Current main instructions, context/status/workflow/plan, coordinator/all pilot handoffs, BUILD-VALIDATION, BASELINE-PROVENANCE, PILOT-READINESS/VALIDATION/REVIEW/TEACHER-COMPARISON, ASSET-INVENTORY and all requested historical pilot/Numbers QA records; actual Deuteronomy manuscripts/fragments/review/handoff and Numbers source comparison/handoff. Exact read identities retained privately.",
+  "actual_successors": [
+    {
+      "name": "/root/breaker_deuteronomy_sources",
+      "role": "Robert Breaker source access/research only; no source edits"
+    },
+    {
+      "name": "/root/missler_deuteronomy_sources",
+      "role": "Chuck Missler source access/research only; no source edits"
+    },
+    {
+      "name": "/root/continuity_audit",
+      "role": "Read-only live continuity and preservation audit, followed by separately assigned pre-acceptance contract inspection and comparison-source/evidence/preservation review. No repository edits; outcome is recorded separately in evidence_review."
+    }
+  ],
+  "book_owner": "/root",
+  "book_owned_paths": [
+    "source/deuteronomy-chapters/01.md",
+    "source/deuteronomy-chapters/02.md",
+    "source/deuteronomy-chapters/03.md",
+    "source/deuteronomy-chapters/04.md",
+    "source/data/deuteronomy-audit-01-04.json",
+    "source/data/research-deuteronomy-01-04.json",
+    "source/data/prophecy-deuteronomy-01-04.json",
+    "source/data/artwork-plan-deuteronomy-01-04.json",
+    "source/data/visuals-deuteronomy-01-04.json",
+    "docs/handoffs/05-deuteronomy.md",
+    "source/data/comparison-deuteronomy-01-04.json"
+  ],
+  "book_changed_paths": [
+    "source/deuteronomy-chapters/01.md",
+    "source/deuteronomy-chapters/02.md",
+    "source/deuteronomy-chapters/03.md",
+    "source/deuteronomy-chapters/04.md",
+    "source/data/deuteronomy-audit-01-04.json",
+    "source/data/research-deuteronomy-01-04.json",
+    "source/data/comparison-deuteronomy-01-04.json",
+    "docs/handoffs/05-deuteronomy.md"
+  ],
+  "book_evidence_contract": {
+    "path": "docs/PILOT-TEACHER-COMPARISON.md",
+    "section": "Deuteronomy evidence contract established before acceptance — 2026-12-05",
+    "separately_reviewed_before_acceptance": true,
+    "additional_comparison_not_pilot_validator_input": true
+  },
+  "book_record": {
+    "path": "source/data/comparison-deuteronomy-01-04.json",
+    "commit": "811a67ea0af78399434df9b20944bf410816e4c7",
+    "bytes": 94767,
+    "sha256": "42c57e7beca0d1248eeba6695a5a106d6fbd30699f1004eb15fc6d514e8df142"
+  },
+  "historical_review": {
+    "path": "source/data/review-deuteronomy-01-04.json",
+    "source_commit": "c7b2d8335dc837dfba27bc617a2217b57e1feb24",
+    "bytes": 26315,
+    "sha256": "68e6475af4ac162586dc63eb1da88f88b64d5fa92a4e5b65b806857b1b13e11d",
+    "preserved_unchanged": true,
+    "result": "complete-with-open-findings",
+    "resolved_findings": 4,
+    "deferred_findings": [
+      "DEU-REV-005",
+      "DEU-REV-006"
+    ],
+    "later_dispositions_location": "finding_dispositions in this new record; no rewrite of historical review"
+  },
+  "historical_all_book_review_totals": {
+    "resolved": 13,
+    "deferred": 10,
+    "blocking": 0,
+    "major_unresolved": [
+      "NUM-REV-006"
+    ],
+    "assigned_verses": 432,
+    "scope": "Historical independent review remains unchanged; this initial source task resolves none of its deferred findings."
+  },
+  "performed_scope": {
+    "assignment": "Official teacher-source access and initial selected comparison of Deuteronomy 1–4",
+    "manuscripts_read_in_full": 4,
+    "source_inventory_entries": 10,
+    "reviewed_content_sources": 3,
+    "discovery_access_only_entries": 7,
+    "comparisons": 6,
+    "complete_chapter_comparison": false,
+    "complete_session_comparison": false,
+    "complete_series_comparison": false,
+    "audio_video_review": false,
+    "images_reviewed": false,
+    "chapter_3_teacher_content_reviewed": false,
+    "morris_cmi": "Not consulted; no specific relevant creation/historical question required an additional source for these selected comparisons."
+  },
+  "source_inventory_summary": [
+    {
+      "id": "DEU-SRC-BREAKER-INDEX",
+      "title": "Verse by Verse",
+      "teacher": "Robert Breaker",
+      "ministry": "The Cloud Church",
+      "url": "https://thecloudchurch.org/verse-by-verse/",
+      "original_medium": "HTML ministry index",
+      "actual_review_medium": "HTML textual extraction",
+      "teaching_content_reviewed": false,
+      "access_attempts": [
+        {
+          "method": "web retrieval",
+          "result": "Web extraction succeeded"
+        }
+      ],
+      "reviewed_scope": "Current Genesis listing and displayed verse-by-verse playlist index, lines 14–131; no Deuteronomy-specific series link appears in this displayed inventory.",
+      "review_bounds": null,
+      "unavailable_or_unreviewed": [
+        "This index inspection does not prove no dedicated Deuteronomy teaching exists elsewhere, and supplies no teaching-position evidence."
+      ]
+    },
+    {
+      "id": "DEU-SRC-BREAKER-CHANNEL",
+      "title": "VIDEO CHANNEL PLATFORMS",
+      "teacher": "Robert Breaker",
+      "ministry": "The Cloud Church",
+      "url": "https://thecloudchurch.org/video-channel-platforms/",
+      "original_medium": "HTML ministry identity/link page",
+      "actual_review_medium": "HTML textual extraction and resolved link metadata",
+      "teaching_content_reviewed": false,
+      "access_attempts": [
+        {
+          "method": "web retrieval",
+          "result": "Web extraction and official YouTube link click succeeded; YouTube page itself yielded footer only"
+        }
+      ],
+      "reviewed_scope": "YouTube heading and Breaker channel link, lines 4–16, resolved to https://www.youtube.com/user/Robertbreaker3. A vidIQ search constrained to that official URL returned canonical channel UCPkTFG8FeBL6iR8YemTaMYQ.",
+      "review_bounds": null,
+      "unavailable_or_unreviewed": [
+        "Identity evidence only; not a teaching source."
+      ]
+    },
+    {
+      "id": "DEU-SRC-BREAKER-COVENANT",
+      "title": "Established Covenant with Israel LIVESTREAM on Uptime Community Church Youtube Channel",
+      "teacher": "Robert Breaker",
+      "ministry": "The Cloud Church / official Robert Breaker YouTube channel; uploaded excerpt of Uptime Community Church livestream",
+      "url": "https://www.youtube.com/watch?v=htt3wGItsSQ",
+      "original_medium": "YouTube audiovisual upload",
+      "actual_review_medium": "English captions only",
+      "teaching_content_reviewed": true,
+      "access_attempts": [
+        {
+          "tool": "vidIQ youtube_search",
+          "result": "Official channel metadata returned title, ID, duration, description and publication date."
+        },
+        {
+          "tool": "vidIQ video_transcript",
+          "language": "en",
+          "result": "Succeeded, English captions returned."
+        },
+        {
+          "tool": "web open",
+          "result": "Direct YouTube watch URL not accessible via web tool (Internal Error); no audio/video obtained."
+        }
+      ],
+      "reviewed_scope": "Five selected caption entries beginning 27:58, 28:14, 28:30, 28:45 and 29:01; the next caption begins 29:19. Context entries from 27:11 through 29:50 were read to locate the selection; only the specified five entries were substantively compared. Keyword screening elsewhere is discovery, not full-caption review.",
+      "review_bounds": {
+        "kind": "caption-entry-starts",
+        "selected_entry_starts_seconds": [
+          1678,
+          1694,
+          1710,
+          1725,
+          1741
+        ],
+        "next_entry_start_seconds": 1759,
+        "exact_utterance_ends_verified": false
+      },
+      "unavailable_or_unreviewed": [
+        "Audio/video, on-screen texts/diagrams and the remainder of the session were not reviewed.",
+        "The description links a full-length original livestream at https://youtu.be/sNEdioNOZnM; its contents were not accessed or compared.",
+        "No dedicated Deuteronomy 1–4 series, complete chapter/session, or complete series was compared.",
+        "Selected captions do not address Deuteronomy 2:28–29/Numbers 20:14–21 or Deuteronomy 4:19."
+      ]
+    },
+    {
+      "id": "DEU-SRC-MISSLER-TRUST",
+      "title": "Deuteronomy: The Value of Trust",
+      "teacher": "Chuck Missler",
+      "ministry": "Koinonia House",
+      "url": "https://www.khouse.org/personal_update/articles/2017/deuteronomy-value-trust",
+      "original_medium": "Public HTML written adaptation, not the recorded commentary",
+      "actual_review_medium": "HTML text",
+      "teaching_content_reviewed": true,
+      "access_attempts": [
+        {
+          "method": "Web open and direct HTTPS GET",
+          "result": "Accessible article text; direct GET HTTP 200"
+        }
+      ],
+      "reviewed_scope": "Selected article body p46–49 under Embracing Fear Means Failure; p46 timing phrase, p47–48 quoted Deut 1:20–22, p49 request for scouts",
+      "review_bounds": {
+        "kind": "article-body-p-elements",
+        "first_paragraph": 46,
+        "last_paragraph": 49,
+        "numbering_method": "Python standard-library HTMLParser. Inside article element and its field--name-body div, count p elements from 1, including Scripture quotation, Scripture-reference labels and paragraph-form section headings; actual h2/h3 headings retained but not counted. Source extractor and paragraph-index JSON files retained."
+      },
+      "unavailable_or_unreviewed": "No recording, captions, image, unseen diagram or full commentary-session comparison. Article’s other theological/ancestry/political claims are outside this selected comparison."
+    },
+    {
+      "id": "DEU-SRC-MISSLER-CONFIDENCE",
+      "title": "Deuteronomy: The Source of Our Confidence",
+      "teacher": "Chuck Missler",
+      "ministry": "Koinonia House",
+      "url": "https://www.khouse.org/personal_update/articles/2017/deuteronomy-source-our-confidence",
+      "original_medium": "Public HTML written adaptation, not the recorded commentary",
+      "actual_review_medium": "HTML text",
+      "teaching_content_reviewed": true,
+      "access_attempts": [
+        {
+          "method": "Web open and direct HTTPS GET",
+          "result": "Accessible article text; direct GET HTTP 200"
+        }
+      ],
+      "reviewed_scope": "Selected article body p50–56: Setting Boundaries final two p elements and Whose Sovereignty? p52–56, including Deut 2:26–30 quotes and comments",
+      "review_bounds": {
+        "kind": "article-body-p-elements",
+        "first_paragraph": 50,
+        "last_paragraph": 56,
+        "numbering_method": "Python standard-library HTMLParser. Inside article element and its field--name-body div, count p elements from 1, including Scripture quotation, Scripture-reference labels and paragraph-form section headings; actual h2/h3 headings retained but not counted. Source extractor and paragraph-index JSON files retained."
+      },
+      "unavailable_or_unreviewed": "No recording, captions, full chapter or commentary-session comparison; no treatment of Deut 4:19 is present in the selected material."
+    },
+    {
+      "id": "DEU-SRC-MISSLER-SESSION-01",
+      "title": "05 - E01 - Deuteronomy: An Expositional Commentary",
+      "teacher": "Chuck Missler",
+      "ministry": "Koinonia House / K-House TV",
+      "url": "https://www.khouse.tv/deuteronomy-an-expositional-commentary/season:1/videos/05-e01-deuteronomy-an-expositional-commentary",
+      "original_medium": "Video commentary",
+      "actual_review_medium": "Access-page text only",
+      "teaching_content_reviewed": false,
+      "access_attempts": [
+        {
+          "method": "Web open",
+          "result": "Official landing-page metadata accessible; Subscribe / Sign in wall displayed. Instructional media not accessed."
+        }
+      ],
+      "reviewed_scope": "Metadata/access result only; no teaching-position comparison.",
+      "review_bounds": null,
+      "unavailable_or_unreviewed": "All instructional media, captions, diagrams and exact treatment of Deut 2:28–29."
+    },
+    {
+      "id": "DEU-SRC-MISSLER-SESSION-02",
+      "title": "05 - E02 - Deuteronomy: An Expositional Commentary",
+      "teacher": "Chuck Missler",
+      "ministry": "Koinonia House / K-House TV",
+      "url": "https://www.khouse.tv/deuteronomy-an-expositional-commentary/season:1/videos/05-e02-deuteronomy-an-expositional-commentary",
+      "original_medium": "Video commentary",
+      "actual_review_medium": "Access-page text only",
+      "teaching_content_reviewed": false,
+      "access_attempts": [
+        {
+          "method": "Web open",
+          "result": "Official landing-page metadata accessible; Subscribe / Sign in wall displayed. Instructional media not accessed."
+        }
+      ],
+      "reviewed_scope": "Metadata/access result only; no teaching-position comparison.",
+      "review_bounds": null,
+      "unavailable_or_unreviewed": "All instructional media, captions, diagrams and exact treatment of Deut 4:19."
+    },
+    {
+      "id": "DEU-SRC-MISSLER-HANDBOOK",
+      "title": "Deuteronomy: Commentary Handbook",
+      "teacher": "Chuck Missler",
+      "ministry": "Koinonia House",
+      "url": "https://store.khouse.org/products/deuteronomy-commentary-handbook",
+      "original_medium": "Printed/PDF study handbook",
+      "actual_review_medium": "Catalog metadata only",
+      "teaching_content_reviewed": false,
+      "access_attempts": [
+        {
+          "method": "Web open",
+          "result": "Official product page accessible; paper/PDF purchase options and table of topics visible. No handbook purchased or downloaded."
+        }
+      ],
+      "reviewed_scope": "Metadata/access result only; no teaching-position comparison.",
+      "review_bounds": null,
+      "unavailable_or_unreviewed": "All actual handbook pages."
+    },
+    {
+      "id": "DEU-SRC-MISSLER-INTRO",
+      "title": "The Book of Deuteronomy",
+      "teacher": "Chuck Missler",
+      "ministry": "Koinonia House",
+      "url": "https://www.khouse.org/personal_update/articles/2017/book-deuteronomy",
+      "original_medium": "Public HTML article",
+      "actual_review_medium": "Discovery/introductory access only",
+      "teaching_content_reviewed": false,
+      "access_attempts": [
+        {
+          "method": "Web open",
+          "result": "Article and introductory text accessible."
+        }
+      ],
+      "reviewed_scope": "Metadata/access result only; no teaching-position comparison.",
+      "review_bounds": null,
+      "unavailable_or_unreviewed": "No detailed comparison of this article; no positions drawn from it."
+    },
+    {
+      "id": "DEU-SRC-MISSLER-CHANNEL",
+      "title": "On Demand / official Koinonia House YouTube channel",
+      "teacher": "Chuck Missler / ministry distribution",
+      "ministry": "Koinonia House",
+      "url": "https://www.khouse.org/on-demand",
+      "original_medium": "Official ministry distribution/link page and YouTube search metadata",
+      "actual_review_medium": "Identity and discovery metadata only",
+      "teaching_content_reviewed": false,
+      "access_attempts": [
+        {
+          "method": "Web open, link click, one vidIQ official-channel search for Deuteronomy",
+          "result": "Ten video results returned; no dedicated Deuteronomy Session 1/2 appeared in this limited result set. This does not prove absence from the entire channel."
+        }
+      ],
+      "reviewed_scope": "Metadata/access result only; no teaching-position comparison.",
+      "review_bounds": null,
+      "unavailable_or_unreviewed": "Search and identity metadata only; discovered candidate not accessed as teaching content."
+    }
+  ],
+  "comparisons": [
+    {
+      "id": "DEU-CMP-001",
+      "source_ids": [
+        "DEU-SRC-MISSLER-TRUST"
+      ],
+      "locator": "Article body p49, Embracing Fear Means Failure, opening Notice that it was the people’s idea",
+      "attributed_claim": "Missler treats the request for scouts as not necessarily unbelief.",
+      "kjv_basis": [
+        "Deuteronomy 1:19-26",
+        "Numbers 13:1-3"
+      ],
+      "manuscript": {
+        "path": "source/deuteronomy-chapters/01.md",
+        "section": "Good evidence can be received with unbelief"
+      },
+      "agreement_or_difference": "Agreement on the distinction between gathering information and the subsequent refusal. Deuteronomy reports the people's request and Moses' approval; Numbers explicitly reports the LORD's command. Do not flatten Missler's statement about what God required into denial of that command.",
+      "guide_conclusion": "No exposition correction needed; preserve existing two-account explanation.",
+      "classification": "Textual observations with interpretive distinction",
+      "correction_decision": "No substantive exposition change; record limited source comparison and preserve the existing qualified text.",
+      "source_locators": [
+        {
+          "source_id": "DEU-SRC-MISSLER-TRUST",
+          "paragraphs": [
+            49
+          ]
+        }
+      ]
+    },
+    {
+      "id": "DEU-CMP-002",
+      "source_ids": [
+        "DEU-SRC-MISSLER-TRUST"
+      ],
+      "locator": "Article body p46, Embracing Fear Means Failure, Moses continually admonished",
+      "attributed_claim": "The article uses forty further years for the wilderness aftermath.",
+      "kjv_basis": [
+        "Deuteronomy 1:3",
+        "Deuteronomy 2:7",
+        "Deuteronomy 2:13-15",
+        "Numbers 14:28-35"
+      ],
+      "manuscript": {
+        "path": "source/deuteronomy-chapters/02.md",
+        "section": "Thirty-eight years make the earlier oath visible"
+      },
+      "agreement_or_difference": "Retain the guide's precise distinction: forty-year summary and thirty-eight years from Kadeshbarnea to Zered. The article's loose phrase does not replace the stated interval.",
+      "guide_conclusion": "No guide correction. Do not adopt the source's forty-further-years phrase as the precise Kadesh–Zered interval.",
+      "classification": "Explicit textual chronology versus loose source summary",
+      "correction_decision": "No substantive exposition change; record limited source comparison and preserve the existing qualified text.",
+      "source_locators": [
+        {
+          "source_id": "DEU-SRC-MISSLER-TRUST",
+          "paragraphs": [
+            46
+          ]
+        }
+      ]
+    },
+    {
+      "id": "DEU-CMP-003",
+      "source_ids": [
+        "DEU-SRC-MISSLER-CONFIDENCE"
+      ],
+      "locator": "Article body p50–52, Setting Boundaries close and Whose Sovereignty? opening",
+      "attributed_claim": "Missler compares the peaceful proposal to Sihon with dealings involving Edom/Moab and notes the offer to buy supplies.",
+      "kjv_basis": [
+        "Deuteronomy 2:4-9",
+        "Deuteronomy 2:26-30",
+        "Numbers 20:14-21"
+      ],
+      "manuscript": {
+        "path": "source/deuteronomy-chapters/02.md",
+        "section": "A new command changes the permitted action"
+      },
+      "agreement_or_difference": "The selection gives relevant actual treatment but does not explain the refused Edomite passage or establish the supplies-only reconciliation. Retain the existing plausible/possible wording; do not treat the article as proof of either a treaty or a precise route.",
+      "guide_conclusion": "No correction; finding remains deferred.",
+      "classification": "Text plus unresolved harmonizing inference",
+      "correction_decision": "No substantive exposition change; record limited source comparison and preserve the existing qualified text.",
+      "source_locators": [
+        {
+          "source_id": "DEU-SRC-MISSLER-CONFIDENCE",
+          "paragraphs": [
+            50,
+            51,
+            52
+          ]
+        }
+      ],
+      "related_findings": [
+        "DEU-REV-005"
+      ]
+    },
+    {
+      "id": "DEU-CMP-004",
+      "source_ids": [
+        "DEU-SRC-MISSLER-CONFIDENCE"
+      ],
+      "locator": "Article body p53–56, Whose Sovereignty?",
+      "attributed_claim": "Missler interprets hardening as confirming Sihon's prior obstinacy, using a Pharaoh comparison and Romans 1:21.",
+      "kjv_basis": [
+        "Deuteronomy 2:26-32",
+        "Romans 1:18-28"
+      ],
+      "manuscript": {
+        "path": "source/deuteronomy-chapters/02.md",
+        "section": "A new command changes the permitted action"
+      },
+      "agreement_or_difference": "Deuteronomy states both Sihon's refusal and God's hardening. Romans 1:21 supplies a broader analogy, not a direct narrative of Sihon's earlier decisions. The guide properly does not invent that biography.",
+      "guide_conclusion": "Retain both the narrated refusal and divine hardening. The broader analogy does not supply an independent account of Sihon’s earlier decisions; no historical biography is added.",
+      "classification": "Teacher's broader theological inference, distinguishable from narrated text",
+      "correction_decision": "No substantive exposition change; record limited source comparison and preserve the existing qualified text.",
+      "source_locators": [
+        {
+          "source_id": "DEU-SRC-MISSLER-CONFIDENCE",
+          "paragraphs": [
+            53,
+            54,
+            55,
+            56
+          ]
+        }
+      ]
+    },
+    {
+      "id": "DEU-CMP-005",
+      "source_ids": [
+        "DEU-SRC-BREAKER-COVENANT"
+      ],
+      "locator": "Caption entries beginning 28:30, 28:45 and 29:01",
+      "source_locators": [
+        {
+          "source_id": "DEU-SRC-BREAKER-COVENANT",
+          "caption_entry_starts_seconds": [
+            1710,
+            1725,
+            1741
+          ]
+        }
+      ],
+      "attributed_claim": "Breaker presents Deuteronomy 4:30–31 as addressed to Israel and emphasizes God's mercy and continuing commitment to the fathers' covenant, applying it to Israel's restored presence in the land.",
+      "kjv_basis": [
+        "Deuteronomy 4:25–31",
+        "Deuteronomy 30:1-10",
+        "Romans 11:25-29"
+      ],
+      "manuscript": {
+        "path": "source/deuteronomy-chapters/04.md",
+        "section": "Mercy remains tied to the LORD and his oath"
+      },
+      "agreement_or_difference": "The KJV explicitly conditions seeking/turning and promises mercy and covenant remembrance. The manuscript retains that national/covenant identity and distinguishes future national restoration as its wider canonical synthesis. Breaker's present-land application is further interpretive application, not a contemporary event established by these verses or by this review.",
+      "guide_conclusion": "No evidence-supported exposition defect; retain the manuscript's distinctions. A source note may document the narrow comparison.",
+      "classification": "Explicit covenant mercy and remembered oath, followed by teacher interpretation/application.",
+      "correction_decision": "No substantive exposition change; preserve the distinction between direct text, broader synthesis and present-event/timing inference."
+    },
+    {
+      "id": "DEU-CMP-006",
+      "source_ids": [
+        "DEU-SRC-BREAKER-COVENANT"
+      ],
+      "locator": "Caption entries beginning 27:58, 28:14, 28:30 and 28:45",
+      "source_locators": [
+        {
+          "source_id": "DEU-SRC-BREAKER-COVENANT",
+          "caption_entry_starts_seconds": [
+            1678,
+            1694,
+            1710,
+            1725
+          ]
+        }
+      ],
+      "attributed_claim": "Breaker supplies a future seven-year period from his reading of Daniel 9 before applying Deuteronomy's latter-days distress to a near future tribulation.",
+      "kjv_basis": [
+        "Deuteronomy 4:29–31",
+        "Daniel 9:24–27"
+      ],
+      "manuscript": {
+        "path": "source/deuteronomy-chapters/04.md",
+        "section": "Mercy remains tied to the LORD and his oath; paragraph beginning Within this guide's dispensational and premillennial framework"
+      },
+      "agreement_or_difference": "The selection itself makes the Daniel 9 connection, so it would be inaccurate to say Breaker derives seven years solely from Deuteronomy 4. The manuscript already distinguishes Deuteronomy's direct warning/mercy from a further framework synthesis and does not date the rapture or quantify this passage's distress. Retain that boundary; this initial comparison does not independently establish a current-event date.",
+      "guide_conclusion": "No evidence-supported exposition correction; preserve source-specific distinction rather than infer blanket agreement or conflict.",
+      "classification": "Eschatological synthesis and time-nearness inference, not a seven-year duration explicitly stated in Deuteronomy 4.",
+      "correction_decision": "No substantive exposition change; preserve the distinction between direct text, broader synthesis and present-event/timing inference."
+    }
+  ],
+  "finding_dispositions": [
+    {
+      "finding_id": "DEU-REV-005",
+      "prior_severity": "minor",
+      "prior_status": "deferred",
+      "later_status": "deferred",
+      "source_ids": [
+        "DEU-SRC-MISSLER-CONFIDENCE"
+      ],
+      "comparison_ids": [
+        "DEU-CMP-003"
+      ],
+      "source_treatment": "Actual relevant Missler article treatment at body p50–52; selected Breaker captions do not address this question. No instructional Session 1 or handbook page was accessed.",
+      "conclusion": "The selected article discusses the peaceful proposal and supplies but does not reconcile the refused Edomite passage. Deuteronomy 2:28–29 and Numbers 20:14–21 still do not narrate every transaction; the supplies-based reading remains possible/plausible rather than proved. No treaty or precise itinerary is invented.",
+      "next_action": "When an authorized Session 1 excerpt, relevant handbook pages or another specific official treatment becomes available, compare the exact argument about supplies versus passage beside both KJV accounts. Retain the qualification unless that evidence establishes more; do not repeat unchanged failed access attempts without a new route."
+    },
+    {
+      "finding_id": "DEU-REV-006",
+      "prior_severity": "minor",
+      "prior_status": "deferred",
+      "later_status": "deferred",
+      "source_ids": [],
+      "comparison_ids": [],
+      "source_treatment": "No Deuteronomy 4:19 teaching was reviewed in the three compared selections. Session 2 instructional media and handbook pages remain unaccessed. Absence from these selections is not a claim about either teacher’s position.",
+      "conclusion": "Retain the explicit prohibition on worshiping the heavenly lights and the unresolved precise distribution nuance. No Hebrew lexical source was accessed or position inferred.",
+      "next_action": "Inspect an authorized Session 2 excerpt, relevant handbook pages or another accessible official treatment of Deuteronomy 4:19. If the wording remains disputed, separately scope a Hebrew lexical/contextual comparison using actual accessed primary resources."
+    }
+  ],
+  "current_owner_scripture_read": {
+    "ranges": [
+      "Deuteronomy 1:1-46",
+      "Deuteronomy 2:1-37",
+      "Deuteronomy 3:1-29",
+      "Deuteronomy 4:1-49",
+      "Numbers 13:1-3",
+      "Numbers 13:25-33",
+      "Numbers 14:20-45",
+      "Numbers 20:14-21",
+      "Daniel 9:24-27",
+      "Deuteronomy 30:1-10",
+      "Romans 11:25-29",
+      "Romans 1:18-28"
+    ],
+    "assigned_unique_verses": 161,
+    "supporting_unique_verses": 76,
+    "total_unique_verses": 237
+  },
+  "changes": {
+    "substantive_exposition_corrections": [],
+    "manuscript_bodies_before_source_notes_unchanged": true,
+    "paths": [
+      {
+        "path": "source/deuteronomy-chapters/01.md",
+        "reason": "Update Source notes to actual selected comparison/access scope; no change before that heading."
+      },
+      {
+        "path": "source/deuteronomy-chapters/02.md",
+        "reason": "Update Source notes to actual selected comparison/access scope; no change before that heading."
+      },
+      {
+        "path": "source/deuteronomy-chapters/03.md",
+        "reason": "Update Source notes to actual selected comparison/access scope; no change before that heading."
+      },
+      {
+        "path": "source/deuteronomy-chapters/04.md",
+        "reason": "Update Source notes to actual selected comparison/access scope; no change before that heading."
+      },
+      {
+        "path": "source/data/deuteronomy-audit-01-04.json",
+        "reason": "Add separately dated subsequent-comparison metadata without rewriting original author passages or review provenance."
+      },
+      {
+        "path": "source/data/research-deuteronomy-01-04.json",
+        "reason": "Append three actual selected-content source records; preserve first three historical records."
+      },
+      {
+        "path": "source/data/comparison-deuteronomy-01-04.json",
+        "reason": "New separately reviewed access/comparison evidence and later finding dispositions."
+      },
+      {
+        "path": "docs/handoffs/05-deuteronomy.md",
+        "reason": "Record ownership and all six continuity fields for this bounded checkpoint."
+      }
+    ],
+    "unchanged_proposals_and_visual_plans": true,
+    "unchanged_historical_review": true,
+    "unchanged_canonical_ids": [
+      "P0674",
+      "P0687",
+      "P0688"
+    ],
+    "partial_book_remains_unregistered": true,
+    "manuscript_prefix_verification": [
+      {
+        "path": "source/deuteronomy-chapters/01.md",
+        "bytes_before_source_notes": 10168,
+        "sha256_before_source_notes": "b96a7a1202be2a9c96d2210ce37a10c79f5948801ae46399d70abe53cdbeb519",
+        "unchanged": true
+      },
+      {
+        "path": "source/deuteronomy-chapters/02.md",
+        "bytes_before_source_notes": 10849,
+        "sha256_before_source_notes": "e6a9edcc83870588c74067635ef4c77acd5947a4c4e1a58466d602b08b7b5cd9",
+        "unchanged": true
+      },
+      {
+        "path": "source/deuteronomy-chapters/03.md",
+        "bytes_before_source_notes": 10054,
+        "sha256_before_source_notes": "3a23239eb634209d151ba434cc782c4407709889b5af84a0cc812eff5af373d7",
+        "unchanged": true
+      },
+      {
+        "path": "source/deuteronomy-chapters/04.md",
+        "bytes_before_source_notes": 14448,
+        "sha256_before_source_notes": "b018a9c94c642cedd5ff09fb787603f5165b0abb002ba0d6c771a30950f9b928",
+        "unchanged": true
+      }
+    ]
+  },
+  "validation": {
+    "status": "PASS",
+    "validation_mode": "pilot-draft",
+    "expected_verses": 161,
+    "reading_map_verses": 161,
+    "reviewed_verses": 161,
+    "reference_strings_checked": 429,
+    "complete_book": false,
+    "release_ready": false,
+    "issues": [],
+    "kjv_sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5",
+    "command": "node source/scripts/validate-pilot.mjs --book Deuteronomy --chapters 1-4 --report-dir <outside-repository>",
+    "exit_code": 0,
+    "report_sha256": "b86b8b67af69ab590711495e04a4e944085eca216279d60b7ea28bb4bb767277",
+    "checked_inputs": [
+      {
+        "path": "assets/kjv-data.js",
+        "bytes": 4409101,
+        "sha256": "bb35796b232a41e23c8e323092873a45889063383ce5d44ebc70a34d4b20e26d"
+      },
+      {
+        "path": "source/data/artwork-plan-deuteronomy-01-04.json",
+        "bytes": 10408,
+        "sha256": "4eb2133849a234eba14a3eddfb239ceafc163bb628142ad86e594c4cac0e9323"
+      },
+      {
+        "path": "source/data/artwork-plan.json",
+        "bytes": 239558,
+        "sha256": "8687f3670baa028c4d5020f2a1ba8153bd6ec785e0e05000d0d58a344f850267"
+      },
+      {
+        "path": "source/data/deuteronomy-audit-01-04.json",
+        "bytes": 32683,
+        "sha256": "cbd47a31ee146c15b07c43d8e9325742e2492e01cba9b35e141bd7e2a278c813"
+      },
+      {
+        "path": "source/data/prophecy-deuteronomy-01-04.json",
+        "bytes": 5804,
+        "sha256": "8604380e7b9b4336e2482a4a96178e6cac46f2d0a6747be7398449417f6a5e2f"
+      },
+      {
+        "path": "source/data/prophecy-register.json",
+        "bytes": 723860,
+        "sha256": "8957f1ad1c238a739ace157d789e3fb7c3d1f96beb53439584f3f0b8c80695c6"
+      },
+      {
+        "path": "source/data/research-deuteronomy-01-04.json",
+        "bytes": 9779,
+        "sha256": "4b7bc721cff47d2a9dcf81433327b3b7735b7640eab0511f4998a71adbd02e3b"
+      },
+      {
+        "path": "source/data/TEXT-PCE.txt",
+        "bytes": 4492936,
+        "sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5"
+      },
+      {
+        "path": "source/data/visuals-deuteronomy-01-04.json",
+        "bytes": 2440,
+        "sha256": "5181f172441d76cd528c2dc79a57ab7fd39728475f579d9c93ae06cde6c6ecc5"
+      },
+      {
+        "path": "source/deuteronomy-chapters/01.md",
+        "bytes": 11071,
+        "sha256": "34751ca1a694ca30e7bb16bc8380a674e0b2baa639a34258c465c531f6539e0b"
+      },
+      {
+        "path": "source/deuteronomy-chapters/02.md",
+        "bytes": 11815,
+        "sha256": "d839fd5233fe1a0199577bbc592b50247e0c0b7e6147a7fac030f12ed5e1caed"
+      },
+      {
+        "path": "source/deuteronomy-chapters/03.md",
+        "bytes": 10875,
+        "sha256": "ab2cba156d098a589e361e02a7562654216ede1fa03b8243140c7b1a5f44e2f1"
+      },
+      {
+        "path": "source/deuteronomy-chapters/04.md",
+        "bytes": 15429,
+        "sha256": "e7839adbbd822a8ca18c2d9b2e201a7c21d412666cf01dcc56e4a069d6f4dfdd"
+      },
+      {
+        "path": "validator:assets/app.js",
+        "bytes": 7180,
+        "sha256": "d1272a6f1bf2013af78d3c5514268b4c5cac4285f84e3f878beb4ae9e731068c"
+      }
+    ],
+    "implementation": [
+      {
+        "path": "source/scripts/validate-pilot.mjs",
+        "bytes": 35160,
+        "sha256": "7570968a9635ed95c0386bcca1116672a3a670a9329fc4019c3267b072928c62"
+      },
+      {
+        "path": "source/scripts/scripture.mjs",
+        "bytes": 1112,
+        "sha256": "d090114eecbec53138aaa3924ea74702c20856df59f349ff10689c2d0e6cf6b9"
+      },
+      {
+        "path": "assets/app.js",
+        "bytes": 7180,
+        "sha256": "d1272a6f1bf2013af78d3c5514268b4c5cac4285f84e3f878beb4ae9e731068c"
+      }
+    ],
+    "limits": "Structural validation of only the selected manuscript, initial audit, source records, register proposals and visual plans. An initial author audit is not independent editorial review. Source metadata cannot prove a source was read or that an attribution is accurate. Reference scanning covers fully named citations and their numeric continuations; ambiguous shorthand still needs human review. Asset metadata does not certify visual accuracy, backup copies or restoration. No edition, release or completed book is asserted.",
+    "machine_pending_list": [
+      "teacher_comparison",
+      "independent_editorial_review",
+      "chapter_edition_rendering",
+      "private_asset_backup_restore",
+      "artwork_generation_review"
+    ],
+    "additional_record_validated": false
+  },
+  "evidence_review": {
+    "status": "pass-with-explicit-independent-copy-gap",
+    "reviewer": "/root/continuity_audit",
+    "reviewed_utc": "2026-12-05T11:42:06.861157+00:00",
+    "contract_inspection": "Completed and independently reviewed before acceptance. Field checks alone do not certify source claims or interpretation.",
+    "checks_passed": 38,
+    "issues": [],
+    "original_final_report": {
+      "filename": "deuteronomy-evidence-review-final.json",
+      "bytes": 16087,
+      "sha256": "ed10f6a663fb75cbe7d0e39e6c2cc025b0bbd2984c77ab0d9abe8f613918cb02",
+      "preservation": "The complete sanitized report object is embedded below in public Git; raw private source and saved-version receipts remain in their private preservation records."
+    },
+    "report": {
+      "schema_version": 1,
+      "reviewer": "/root/continuity_audit",
+      "reviewed_utc": "2026-12-05T11:42:06.861157+00:00",
+      "timezone": "America/Boise",
+      "phase": "Final separate comparison-source/evidence/preservation/diff/handoff review before publication",
+      "result": "PASS-with-explicit-independent-copy-gap",
+      "issues": [],
+      "acceptance_scope": "Accept the bounded initial official-source access and selected-comparison record with both Deuteronomy deferred findings and the disclosed second-independent-copy gap. This is separate from structural pilot validation and from remote publication verification.",
+      "coordination_commit": "b4aea31f8b90bc9ee70f10c4f3ac1292aa37f108",
+      "content_start_commit": "c7b2d8335dc837dfba27bc617a2217b57e1feb24",
+      "checks": {
+        "schema_book_chapters": true,
+        "live_start_and_coordination": true,
+        "all_17_pre_edit_identities": true,
+        "owned_paths_exact": true,
+        "historical_review_bytes_unchanged": true,
+        "four_exposition_prefixes_unchanged": true,
+        "original_three_research_records_retained": true,
+        "original_audit_fields_retained_except_qualified_scope": true,
+        "changed_paths_exact_eight_owned": true,
+        "protected_baseline_paths_unchanged": true,
+        "pilot_14_inputs_match_current": true,
+        "pilot_range_pass_and_limits": true,
+        "source_and_comparison_ids_unique": true,
+        "source_split_3_reviewed_7_access_only": true,
+        "all_comparison_sources_reviewed": true,
+        "all_comparison_locators_in_reviewed_bounds": true,
+        "all_private_evidence_paths_exist": true,
+        "research_ids_resolve": true,
+        "two_actual_deferred_dispositions": true,
+        "caption_selection_matches_raw_receipt": true,
+        "vidiq_four_receipts_20_credits": true,
+        "same_saved_retained_backing_version_restored": true,
+        "original_and_restored_archive_exact": true,
+        "retained_file_xattrs_match": true,
+        "zip_crc_exact_membership_safe_paths": true,
+        "all_40_payload_members_and_extracted_files_match": true,
+        "all_42_checksum_entries_match": true,
+        "manifest_identity": true,
+        "public_inventory_matches_manifest": true,
+        "preservation_gap_honest": true,
+        "final_all_six_handoff_fields_reviewed": true,
+        "current_source_subset_unchanged_from_direct_review": true,
+        "all_validation_metadata_matches_actual_fresh_report": true,
+        "all_14_current_pilot_inputs_and_implementation_match": true,
+        "comparison_contributor_role_finalized": true,
+        "public_private_boundary_scan_clear": true,
+        "no_extra_changed_paths": true,
+        "no_final_documentation_correction_needed": true
+      },
+      "review_phases": [
+        {
+          "phase": "read-only live continuity and existing preservation inspection",
+          "record": "qa/continuity-records-review.json",
+          "sha256": "4d2de19890073bec32c1050a58b5a8c33b2da57b0e679018d3ed5e2bb69ae669"
+        },
+        {
+          "phase": "pre-acceptance evidence contract inspection",
+          "record": "qa/deuteronomy-contract-review.json",
+          "sha256": "08fba88b1fd4abe692082097579f3fe6c2f058d627625dd677a634c5f81b1ade",
+          "result": "contract-ready-for-evidence-review"
+        },
+        {
+          "phase": "direct selected-source, KJV, manuscript, raw receipt, and exact saved-version preservation inspection",
+          "record": "qa/deuteronomy-evidence-review-pre-final.json",
+          "sha256": "e8c6db8819c970ad4bfdf65cbb0231a1c54bbe9ce1a1ffb06017e5c65063d6d2",
+          "result": "PASS-with-final-handoff-and-publication-pending"
+        },
+        {
+          "phase": "final handoff, metadata, diff, privacy boundary and reusable publication input identity inspection",
+          "result": "PASS-with-explicit-independent-copy-gap"
+        }
+      ],
+      "direct_source_inspection": {
+        "breaker": "Five declared selected entries match raw successful English transcript response exactly; context entries 27:11 through 29:50 inspected; no audio/video or full-session review.",
+        "missler": "Selected raw HTML paragraphs independently recounted by regex inside article field body, and exact selected extraction matched. Trust p46–49 and Confidence p50–56 read in full; no other source claims adopted.",
+        "manuscripts": "Read full changed source-note paragraphs and relevant exposition sections for six comparisons and both deferred findings. Full tracked diff inspected; added comparison record inspected field-by-field. This is not another complete manuscript editorial review.",
+        "scripture_read": [
+          "Deuteronomy 1:3",
+          "Deuteronomy 1:19-26",
+          "Deuteronomy 2:4-9",
+          "Deuteronomy 2:13-15",
+          "Deuteronomy 2:26-32",
+          "Deuteronomy 4:15-20",
+          "Deuteronomy 4:25-31",
+          "Deuteronomy 4:35-39",
+          "Deuteronomy 30:1-10",
+          "Numbers 13:1-3",
+          "Numbers 14:28-35",
+          "Numbers 20:14-21",
+          "Romans 1:18-28",
+          "Romans 11:25-29",
+          "Daniel 9:24-27"
+        ],
+        "scripture_unique_verses": 92,
+        "assessment": "No evidence-supported source attribution or exposition correction found. Source statements are correctly distinguished from explicit text, loose chronology, uncertain harmonization, hardening inference and eschatological application. Both deferred findings remain appropriately open."
+      },
+      "actual_scope": {
+        "assignment": "Official teacher-source access and initial selected comparison of Deuteronomy 1–4",
+        "manuscripts_read_in_full": 4,
+        "source_inventory_entries": 10,
+        "reviewed_content_sources": 3,
+        "discovery_access_only_entries": 7,
+        "comparisons": 6,
+        "complete_chapter_comparison": false,
+        "complete_session_comparison": false,
+        "complete_series_comparison": false,
+        "audio_video_review": false,
+        "images_reviewed": false,
+        "chapter_3_teacher_content_reviewed": false,
+        "morris_cmi": "Not consulted; no specific relevant creation/historical question required an additional source for these selected comparisons."
+      },
+      "deferred_findings": {
+        "DEU-REV-005": "minor/deferred; selected Missler material does not resolve supplies versus refused Edomite passage",
+        "DEU-REV-006": "minor/deferred; selected teaching content does not treat Deuteronomy 4:19 precise distribution nuance"
+      },
+      "preservation": {
+        "saved_and_restored_same_private_file_version_verified": true,
+        "zip_bytes": 249361,
+        "zip_sha256": "7cb5a0f9ddea30deecaff990ac7dd3851ff602dca2ea5f27b163c179d7547bce",
+        "members": 43,
+        "payload_files": 40,
+        "payload_bytes": 778635,
+        "sha256sum_entries": 42,
+        "independent_durable_copies": 1,
+        "required": 2,
+        "fully_preserved": false,
+        "raw_private_ids_not_in_this_report": true
+      },
+      "source_evidence_subset": {
+        "fields": [
+          "source_inventory",
+          "comparisons",
+          "finding_dispositions",
+          "scripture_read",
+          "scripture_read_counts",
+          "limitations",
+          "changes",
+          "tool_usage"
+        ],
+        "sha256": "9996271ea4b6be49cedc66773da4b37bbd2aa0835731b122e7ccad2a74545db5",
+        "canonicalization": "UTF-8 JSON; sorted keys; ensure_ascii=false; separators comma/colon; no trailing newline"
+      },
+      "publication_reviewed_inputs": {
+        "changed_paths": [
+          "docs/handoffs/05-deuteronomy.md",
+          "source/data/comparison-deuteronomy-01-04.json",
+          "source/data/deuteronomy-audit-01-04.json",
+          "source/data/research-deuteronomy-01-04.json",
+          "source/deuteronomy-chapters/01.md",
+          "source/deuteronomy-chapters/02.md",
+          "source/deuteronomy-chapters/03.md",
+          "source/deuteronomy-chapters/04.md"
+        ],
+        "exact_byte_identities": [
+          {
+            "path": "docs/handoffs/05-deuteronomy.md",
+            "bytes": 17825,
+            "sha256": "249d93b13c84bdd6c33a423cf9e96d20c68a86c7b256d2a4f422e58ffe6f07c2"
+          },
+          {
+            "path": "source/data/deuteronomy-audit-01-04.json",
+            "bytes": 32683,
+            "sha256": "cbd47a31ee146c15b07c43d8e9325742e2492e01cba9b35e141bd7e2a278c813"
+          },
+          {
+            "path": "source/data/research-deuteronomy-01-04.json",
+            "bytes": 9779,
+            "sha256": "4b7bc721cff47d2a9dcf81433327b3b7735b7640eab0511f4998a71adbd02e3b"
+          },
+          {
+            "path": "source/deuteronomy-chapters/01.md",
+            "bytes": 11071,
+            "sha256": "34751ca1a694ca30e7bb16bc8380a674e0b2baa639a34258c465c531f6539e0b"
+          },
+          {
+            "path": "source/deuteronomy-chapters/02.md",
+            "bytes": 11815,
+            "sha256": "d839fd5233fe1a0199577bbc592b50247e0c0b7e6147a7fac030f12ed5e1caed"
+          },
+          {
+            "path": "source/deuteronomy-chapters/03.md",
+            "bytes": 10875,
+            "sha256": "ab2cba156d098a589e361e02a7562654216ede1fa03b8243140c7b1a5f44e2f1"
+          },
+          {
+            "path": "source/deuteronomy-chapters/04.md",
+            "bytes": 15429,
+            "sha256": "e7839adbbd822a8ca18c2d9b2e201a7c21d412666cf01dcc56e4a069d6f4dfdd"
+          }
+        ],
+        "comparison": {
+          "path": "source/data/comparison-deuteronomy-01-04.json",
+          "reviewed_raw_bytes_before_evidence_review": 76615,
+          "reviewed_raw_sha256_before_evidence_review": "0a26bb0207bfab561253091b94b75ab9cb6ae83f6203e6de071e5b5b7f1c20a7",
+          "excluded_root_keys": [
+            "evidence_review"
+          ],
+          "canonical_bytes_excluding_evidence_review": 64940,
+          "sha256_excluding_evidence_review": "6ad8ded432ee8684f5673e1e4d9e8f2c342fdb4b149c58a24e7d53f31f5989e4",
+          "canonicalization": "json.dumps(parsed_object_without_root_evidence_review, sort_keys=True, separators=(\",\", \":\"), ensure_ascii=False).encode(\"utf-8\")",
+          "allowed_final_change": "Only root evidence_review may change to record this actual named outcome, direct scope, limits, report identity and input identities. All other comparison fields and the seven other changed files must match these identities before publication."
+        },
+        "unchanged_historical_review": {
+          "path": "source/data/review-deuteronomy-01-04.json",
+          "bytes": 26315,
+          "sha256": "68e6475af4ac162586dc63eb1da88f88b64d5fa92a4e5b65b806857b1b13e11d"
+        },
+        "unchanged_exposition_prefixes": [
+          {
+            "path": "source/deuteronomy-chapters/01.md",
+            "prefix_end_exclusive": "## Source notes",
+            "bytes": 10168,
+            "sha256": "b96a7a1202be2a9c96d2210ce37a10c79f5948801ae46399d70abe53cdbeb519",
+            "unchanged": true
+          },
+          {
+            "path": "source/deuteronomy-chapters/02.md",
+            "prefix_end_exclusive": "## Source notes",
+            "bytes": 10849,
+            "sha256": "e6a9edcc83870588c74067635ef4c77acd5947a4c4e1a58466d602b08b7b5cd9",
+            "unchanged": true
+          },
+          {
+            "path": "source/deuteronomy-chapters/03.md",
+            "prefix_end_exclusive": "## Source notes",
+            "bytes": 10054,
+            "sha256": "3a23239eb634209d151ba434cc782c4407709889b5af84a0cc812eff5af373d7",
+            "unchanged": true
+          },
+          {
+            "path": "source/deuteronomy-chapters/04.md",
+            "prefix_end_exclusive": "## Source notes",
+            "bytes": 14448,
+            "sha256": "b018a9c94c642cedd5ff09fb787603f5165b0abb002ba0d6c771a30950f9b928",
+            "unchanged": true
+          }
+        ],
+        "pilot_checked_inputs": [
+          {
+            "path": "assets/kjv-data.js",
+            "bytes": 4409101,
+            "sha256": "bb35796b232a41e23c8e323092873a45889063383ce5d44ebc70a34d4b20e26d"
+          },
+          {
+            "path": "source/data/artwork-plan-deuteronomy-01-04.json",
+            "bytes": 10408,
+            "sha256": "4eb2133849a234eba14a3eddfb239ceafc163bb628142ad86e594c4cac0e9323"
+          },
+          {
+            "path": "source/data/artwork-plan.json",
+            "bytes": 239558,
+            "sha256": "8687f3670baa028c4d5020f2a1ba8153bd6ec785e0e05000d0d58a344f850267"
+          },
+          {
+            "path": "source/data/deuteronomy-audit-01-04.json",
+            "bytes": 32683,
+            "sha256": "cbd47a31ee146c15b07c43d8e9325742e2492e01cba9b35e141bd7e2a278c813"
+          },
+          {
+            "path": "source/data/prophecy-deuteronomy-01-04.json",
+            "bytes": 5804,
+            "sha256": "8604380e7b9b4336e2482a4a96178e6cac46f2d0a6747be7398449417f6a5e2f"
+          },
+          {
+            "path": "source/data/prophecy-register.json",
+            "bytes": 723860,
+            "sha256": "8957f1ad1c238a739ace157d789e3fb7c3d1f96beb53439584f3f0b8c80695c6"
+          },
+          {
+            "path": "source/data/research-deuteronomy-01-04.json",
+            "bytes": 9779,
+            "sha256": "4b7bc721cff47d2a9dcf81433327b3b7735b7640eab0511f4998a71adbd02e3b"
+          },
+          {
+            "path": "source/data/TEXT-PCE.txt",
+            "bytes": 4492936,
+            "sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5"
+          },
+          {
+            "path": "source/data/visuals-deuteronomy-01-04.json",
+            "bytes": 2440,
+            "sha256": "5181f172441d76cd528c2dc79a57ab7fd39728475f579d9c93ae06cde6c6ecc5"
+          },
+          {
+            "path": "source/deuteronomy-chapters/01.md",
+            "bytes": 11071,
+            "sha256": "34751ca1a694ca30e7bb16bc8380a674e0b2baa639a34258c465c531f6539e0b"
+          },
+          {
+            "path": "source/deuteronomy-chapters/02.md",
+            "bytes": 11815,
+            "sha256": "d839fd5233fe1a0199577bbc592b50247e0c0b7e6147a7fac030f12ed5e1caed"
+          },
+          {
+            "path": "source/deuteronomy-chapters/03.md",
+            "bytes": 10875,
+            "sha256": "ab2cba156d098a589e361e02a7562654216ede1fa03b8243140c7b1a5f44e2f1"
+          },
+          {
+            "path": "source/deuteronomy-chapters/04.md",
+            "bytes": 15429,
+            "sha256": "e7839adbbd822a8ca18c2d9b2e201a7c21d412666cf01dcc56e4a069d6f4dfdd"
+          },
+          {
+            "path": "validator:assets/app.js",
+            "bytes": 7180,
+            "sha256": "d1272a6f1bf2013af78d3c5514268b4c5cac4285f84e3f878beb4ae9e731068c"
+          }
+        ],
+        "pilot_implementation": [
+          {
+            "path": "source/scripts/validate-pilot.mjs",
+            "bytes": 35160,
+            "sha256": "7570968a9635ed95c0386bcca1116672a3a670a9329fc4019c3267b072928c62"
+          },
+          {
+            "path": "source/scripts/scripture.mjs",
+            "bytes": 1112,
+            "sha256": "d090114eecbec53138aaa3924ea74702c20856df59f349ff10689c2d0e6cf6b9"
+          },
+          {
+            "path": "assets/app.js",
+            "bytes": 7180,
+            "sha256": "d1272a6f1bf2013af78d3c5514268b4c5cac4285f84e3f878beb4ae9e731068c"
+          }
+        ],
+        "pilot_report": {
+          "path": "qa/deuteronomy/pilot-deuteronomy-1-4.json",
+          "bytes": 4270,
+          "sha256": "b86b8b67af69ab590711495e04a4e944085eca216279d60b7ea28bb4bb767277",
+          "fresh_execution_by": "/root",
+          "rerun_by_evidence_reviewer": false
+        }
+      },
+      "handoff_fields_reviewed": [
+        {
+          "number": 1,
+          "field": "Starting version"
+        },
+        {
+          "number": 2,
+          "field": "Completed work"
+        },
+        {
+          "number": 3,
+          "field": "Outstanding work"
+        },
+        {
+          "number": 4,
+          "field": "Editorial decisions"
+        },
+        {
+          "number": 5,
+          "field": "Source records"
+        },
+        {
+          "number": 6,
+          "field": "Next action"
+        }
+      ],
+      "publication_state": "Remote book and coordinator commit/parent/tree verification remains the publishing coordinator responsibility; no remote mutation or publication verification is claimed in this report.",
+      "preservation_limits": "One independently durable exact private copy and its restoration were verified. A second independent destination remains pending for this Deuteronomy bundle and the earlier Numbers bundle; fully_preserved remains false.",
+      "review_limits": [
+        "No additional source search, web or vidIQ calls, audiovisual review, complete chapter/session/series comparison, or whole-manuscript editorial re-review was performed by this reviewer.",
+        "Direct reviewer Scripture reading was 92 unique verses, separately attributed from owner reading of 237 and historical review reading of 399.",
+        "No theological interpretation is certified by structural or field checks. The source attributions and selected comparisons were read and assessed directly within their stated scope.",
+        "The fresh pilot report is reused only because all 14 relevant inputs and implementation identities match. No unchanged historical build, browser, PDF or release suite was repeated.",
+        "This report contains no retained-file IDs, private links, source payload, transfer tokens or personal filesystem paths."
+      ]
+    }
+  },
+  "tool_usage": {
+    "available_capabilities": [
+      "Git CLI read/fetch/worktrees and Node/Python execution in hosted workspace",
+      "Connected GitHub read and Git-data publication tools",
+      "Web primary-source search/open",
+      "vidIQ official-channel search and English-caption retrieval",
+      "Private retained-file create and exact-version materialization"
+    ],
+    "environment_limit": "No MacBook access or prior/private source bundle assumed. Four older worktrees were actually available, twelve registrations unavailable; preexisting changes preserved. No authorized independent second private destination was identified.",
+    "vidiq_calls": [
+      {
+        "tool": "youtube_search",
+        "query": "Deuteronomy",
+        "channel": "https://www.youtube.com/user/Robertbreaker3",
+        "receipt": "private-sources/breaker/vidiqSearch1.json",
+        "credits_explicitly_reported": 5
+      },
+      {
+        "tool": "youtube_search",
+        "query": "\"Deuteronomy 4\"",
+        "channel": "UCPkTFG8FeBL6iR8YemTaMYQ",
+        "receipt": "private-sources/breaker/vidiqSearch2.json",
+        "credits_explicitly_reported": 5
+      },
+      {
+        "tool": "video_transcript",
+        "video_id": "htt3wGItsSQ",
+        "language": "en",
+        "receipt": "private-sources/breaker/vidiq-transcript-htt3wGItsSQ.json",
+        "credits_explicitly_reported": 5
+      },
+      {
+        "tool": "vidiq_youtube_search",
+        "arguments": {
+          "channelId": "@koinoniahouse",
+          "query": "Deuteronomy",
+          "type": [
+            "video"
+          ],
+          "limit": 10,
+          "order": "relevance"
+        },
+        "result": "Success, ten results",
+        "credits_explicitly_reported": 5,
+        "receipt": "private-sources/missler/vidiq-official-youtube-search.json"
+      }
+    ],
+    "vidiq_counts": {
+      "searches": 3,
+      "caption_retrievals": 1,
+      "receipts": 4,
+      "credits_explicitly_reported": 20,
+      "budget_or_remaining_balance_inferred": false
+    },
+    "other_access": "Official ministry/index/channel/article/session/store pages inspected with web tools. Two public article HTML copies obtained by direct HTTPS GET. Actual raw receipts and researcher notes retained privately; no exact aggregate web-call consumption is inferred.",
+    "no_purchases_or_new_account_access": true
+  },
+  "preservation": {
+    "status": "One retained private copy saved and its exact version restored; second independent copy pending",
+    "fully_preserved": false,
+    "private_material_in_public_git": false,
+    "bundle_id": "BSG-DEU-01-04-SOURCES-2026-12-05",
+    "filename": "Bible-Study-Guide-Deuteronomy-01-04-private-sources-2026-12-05.zip",
+    "bytes": 249361,
+    "sha256": "7cb5a0f9ddea30deecaff990ac7dd3851ff602dca2ea5f27b163c179d7547bce",
+    "manifest_sha256": "12566caeb7d19fe568461e9af8b17814d58da1c32cd5aae414db35d4b4134c2a",
+    "payload_file_count": 40,
+    "payload_bytes": 778635,
+    "zip_members": 43,
+    "sha256sum_entries": 42,
+    "permissions": "Private research preservation; no public redistribution of raw captions, HTML, extracted source text or private receipts.",
+    "actual_copies": [
+      {
+        "kind": "original working bundle and local ZIP verification",
+        "durable": false,
+        "independently_durable": false,
+        "status": "Local CRC, membership, sizes and hashes verified; transient workspace only."
+      },
+      {
+        "kind": "private retained ChatGPT file",
+        "durable": true,
+        "independently_durable": true,
+        "status": "Create succeeded; original identity attributes and returned size verified; same saved backing file/version restored to a separate directory."
+      },
+      {
+        "kind": "saved-version restored ZIP and extracted payload",
+        "durable": false,
+        "independently_durable": false,
+        "status": "Exact ZIP and all payload verification passed; temporary verification copy only."
+      }
+    ],
+    "saved_version_restore": {
+      "status": "PASS",
+      "same_file_id_and_version": true,
+      "zip_bytes_and_sha256_match": true,
+      "zip_crc_check": "PASS",
+      "exact_membership": true,
+      "zip_members": 43,
+      "payload_files_verified": 40,
+      "payload_bytes": 778635,
+      "sha256sum_entries_verified": 42,
+      "manifest_sha256": "12566caeb7d19fe568461e9af8b17814d58da1c32cd5aae414db35d4b4134c2a",
+      "all_payload_bytes_and_sha256_match": true,
+      "retained_file_identity_xattrs_verified": true,
+      "independent_durable_copies_verified": 1,
+      "required_independent_durable_copies": 2,
+      "fully_preserved": false
+    },
+    "independent_durable_copies_verified": 1,
+    "required_independent_durable_copies": 2,
+    "gap": "No second independent authorized durable private destination was identified and verified. Temporary workspace copies and public Git are not a second backup.",
+    "private_receipts": "Retained privately outside public Git. Public evidence omits retained-file IDs, personal paths, transfer tokens and private links.",
+    "association": "Associated with the book commit publishing this comparison record; current main records its actual published commit/tree.",
+    "next_action": "Copy and restore-verify this exact bundle to an authorized second independent durable private destination. Keep the existing Numbers second-copy gap open separately."
+  },
+  "private_inventory_location": "Book comparison preservation.inventory and the private bundle MANIFEST.json record all 40 original relative paths, provenance, sizes and SHA-256. Raw material remains private.",
+  "numbers_preservation": {
+    "bundle_id": "BSG-NUM-01-04-SOURCES-2026-12-04",
+    "filename": "Bible-Study-Guide-Numbers-01-04-private-sources-2026-12-04.zip",
+    "bytes": 229048,
+    "sha256": "ef61d8613bc533b0af965241a5efe023aef90e3d15cb2128a02e0e9a6809825d",
+    "independent_durable_copies_verified": 1,
+    "required_independent_durable_copies": 2,
+    "fully_preserved": false,
+    "this_session": "No newly supplied missing Numbers source or authorized independent second destination was identified. No unchanged failed Numbers searches or source edits were repeated; historical saved-version evidence was preserved, not rerun."
+  },
+  "preexisting_work": {
+    "initial_worktree_registrations": 16,
+    "available_older_worktrees": 4,
+    "unavailable_registrations": 12,
+    "preexisting_changed_files": 4,
+    "policy": "All preserved; no prune/reset/repair of older registrations; exact paths and preexisting file hashes are in the private continuity audit. Final preservation recheck recorded separately before coordinator publication.",
+    "final_recheck": {
+      "summary_report_filename": "final-continuity-before-main-public-summary.json",
+      "summary_report_bytes": 12527,
+      "summary_report_sha256": "a5f6d0de892c8868e702048dd2c7100b7778367a0cb746ff4e41516c9a3a0219",
+      "public_summary": {
+        "schema_version": 1,
+        "reviewer": "/root/continuity_audit",
+        "reviewed_utc": "2026-12-05T11:48:09.451754+00:00",
+        "timezone": "America/Boise",
+        "phase": "Final preservation and continuity recheck after book publication and before coordinator publication",
+        "result": "PASS",
+        "checks": {
+          "all_16_old_registrations_retained": true,
+          "old_registration_heads_branches_availability_prunable_markers_unchanged": true,
+          "four_available_old_worktree_statuses_unchanged": true,
+          "four_preexisting_changed_file_bytes_and_sha256_unchanged": true,
+          "exactly_two_new_available_worktrees": true,
+          "book_worktree_clean_at_published_commit": true,
+          "book_remote_commit_matches": true,
+          "book_commit_parent_tree_match": true,
+          "book_full_comparison_identity_matches_publication": true,
+          "comparison_reviewed_content_unchanged_excluding_only_evidence_review": true,
+          "embedded_final_evidence_report_exact": true,
+          "seven_other_reviewed_changed_files_match": true,
+          "published_commit_exact_eight_owned_paths": true,
+          "only_expected_book_remote_ref_changed_since_prepublication": true,
+          "remaining_five_remote_heads_and_two_tags_unchanged": true,
+          "no_open_pull_requests": true,
+          "original_and_saved_version_restored_bundle_identities_still_exact": true,
+          "second_independent_copy_gap_still_explicit": true,
+          "coordinator_pending_changes_within_recorded_ownership": true
+        },
+        "issues": [],
+        "counts": {
+          "registrations": 18,
+          "available": 6,
+          "unavailable": 12,
+          "old_registrations_retained": 16,
+          "old_available_preserved": 4,
+          "old_unavailable_preserved": 12,
+          "new_worktrees": 2,
+          "preexisting_changed_files_preserved": 4
+        },
+        "preexisting_changed_file_identities": [
+          {
+            "path": "docs/handoffs/04-numbers.md",
+            "bytes": 8277,
+            "sha256": "96c96aaf58f960cfcb1f4890f483ec45717d78e052dee504d950cbff6dbe2503",
+            "match": true
+          },
+          {
+            "path": "docs/handoffs/05-deuteronomy.md",
+            "bytes": 8440,
+            "sha256": "972e9e2a6e6d56b1bd733b4016cd11aa58bc08868ec3ebbfeee11fca431f07ff",
+            "match": true
+          },
+          {
+            "path": "docs/handoffs/06-joshua.md",
+            "bytes": 8333,
+            "sha256": "ac5edd3ef74bc3aeb6bff99f7478ec764955707f92af9df393d657cf2651806b",
+            "match": true
+          },
+          {
+            "path": "docs/PILOT-READINESS.md",
+            "bytes": 11077,
+            "sha256": "9172c4789100c7d8ae61e5efb732fc4b01200d72be47266378f5bb61245314a7",
+            "match": true
+          }
+        ],
+        "old_available_worktrees": [
+          {
+            "branch": "refs/heads/main",
+            "head": "b4778c0d1ba9b0c906697cc5321ade9ace6b03b9",
+            "status_preserved": true,
+            "preexisting_change_count": 0
+          },
+          {
+            "branch": "refs/heads/docs/pilot-readiness",
+            "head": "2d580dc1f0c2f819d7e196d1d40e283d6363155e",
+            "status_preserved": true,
+            "preexisting_change_count": 4
+          },
+          {
+            "branch": "refs/heads/coordinator/numbers-source-comparison-01-04",
+            "head": "b4aea31f8b90bc9ee70f10c4f3ac1292aa37f108",
+            "status_preserved": true,
+            "preexisting_change_count": 0
+          },
+          {
+            "branch": "refs/heads/compare/numbers-01-04",
+            "head": "5b49a18f680658a2082c7ce98318732f427e5160",
+            "status_preserved": true,
+            "preexisting_change_count": 0
+          }
+        ],
+        "old_unavailable_worktree_registrations": [
+          {
+            "branch": "refs/heads/coordinator/pilot-drafts-01-04",
+            "head": "d2636bdcbcf59dac36cfda5d04237b04597222a3",
+            "retained": true
+          },
+          {
+            "branch": "refs/heads/coordinator/pilot-readiness",
+            "head": "e7c5b84e2037416499ed69f1bdb4ae1b79306f14",
+            "retained": true
+          },
+          {
+            "branch": "refs/heads/coordinator/pilot-launch",
+            "head": "0cd4a4a0c87776d43e801f1b930f8cdcd976744b",
+            "retained": true
+          },
+          {
+            "branch": "refs/heads/book/04-numbers",
+            "head": "2517f233748c87eeb9a2ca908419875eb5d269bb",
+            "retained": true
+          },
+          {
+            "branch": "refs/heads/book/05-deuteronomy",
+            "head": "ea8c3065a2d0a72ff936414ea97db2086a57c382",
+            "retained": true
+          },
+          {
+            "branch": "refs/heads/book/06-joshua",
+            "head": "5cc7db974e84d3ef628826316a72977967e1aba5",
+            "retained": true
+          },
+          {
+            "branch": "refs/heads/coordinator/pilot-tests",
+            "head": "5f2e9b614933b79e4d602ed181cd057e5f0d2a94",
+            "retained": true
+          },
+          {
+            "branch": "refs/heads/coordinator/pilot-validator",
+            "head": "6d0da0412100337b46cd1d7928b235d53ae0185e",
+            "retained": true
+          },
+          {
+            "branch": "refs/heads/coordinator/pilot-review-01-04",
+            "head": "c25d53e085a1cb465805452925093fce971c1dd3",
+            "retained": true
+          },
+          {
+            "branch": "refs/heads/review/deuteronomy-01-04",
+            "head": "c7b2d8335dc837dfba27bc617a2217b57e1feb24",
+            "retained": true
+          },
+          {
+            "branch": "refs/heads/review/joshua-01-04",
+            "head": "c1fb0bbf03ac0bc816afce50332bc98be47ef970",
+            "retained": true
+          },
+          {
+            "branch": "refs/heads/review/numbers-01-04",
+            "head": "7a2c94b1e6a283eee390b2faea5bc377c37c6baf",
+            "retained": true
+          }
+        ],
+        "new_worktrees": [
+          {
+            "branch": "refs/heads/coordinator/deuteronomy-source-comparison-01-04",
+            "head": "b4aea31f8b90bc9ee70f10c4f3ac1292aa37f108",
+            "status": "intentionally dirty; coordinator publication pending",
+            "changed_paths": [
+              "docs/PILOT-TEACHER-COMPARISON.md",
+              "docs/PROJECT-CONTEXT.md",
+              "docs/STATUS.md",
+              "docs/WORKFLOW.md",
+              "docs/handoffs/00-coordination.md",
+              "docs/handoffs/05-deuteronomy.md",
+              "source/PROJECT-PLAN.md",
+              "docs/qa/deuteronomy-teacher-comparison-2026-12-05.json"
+            ]
+          },
+          {
+            "branch": "refs/heads/compare/deuteronomy-01-04",
+            "head": "811a67ea0af78399434df9b20944bf410816e4c7",
+            "status": "clean",
+            "changed_paths": []
+          }
+        ],
+        "remote_ref_verification": {
+          "baseline_scope": "Complete heads and tags observed immediately before the first remote mutation in this session (Deuteronomy publication). This is a pre-publication baseline, not claimed as the initial inspection receipt.",
+          "baseline": {
+            "path": "qa/pre-book-publication-remote-refs.json",
+            "bytes": 1040,
+            "sha256": "ec6105cde262103888bba716b1f7efca4809589393aae724a9bf5d07028f44a2"
+          },
+          "observed_at_utc": "2026-12-05T11:48:09.451754+00:00",
+          "actual_refs": {
+            "refs/heads/book/04-numbers": "5b49a18f680658a2082c7ce98318732f427e5160",
+            "refs/heads/book/05-deuteronomy": "811a67ea0af78399434df9b20944bf410816e4c7",
+            "refs/heads/book/06-joshua": "c1fb0bbf03ac0bc816afce50332bc98be47ef970",
+            "refs/heads/coordinator/pilot-readiness": "2234e00ec48c9dd77e051ad3bc826fce22748272",
+            "refs/heads/main": "b4aea31f8b90bc9ee70f10c4f3ac1292aa37f108",
+            "refs/heads/migration/v1.3.0": "fc485cb97771868731d108150aee085178c0468a",
+            "refs/tags/v1.3.0": "56433c805834a151bf970dae9e9d2596bd91df5a",
+            "refs/tags/v1.3.0-rebuild-2026-12-04": "9de1d979154857b741279bcd55511ee9fa8fd272"
+          },
+          "expected_and_actual_deltas": [
+            {
+              "ref": "refs/heads/book/05-deuteronomy",
+              "before": "c7b2d8335dc837dfba27bc617a2217b57e1feb24",
+              "after": "811a67ea0af78399434df9b20944bf410816e4c7"
+            }
+          ]
+        },
+        "open_pr_verification": {
+          "tool": "GitHub search_prs",
+          "query": {
+            "query": "is:open",
+            "repository_full_name": "bentlema/bible-study-guide",
+            "state": "open",
+            "topn": 100
+          },
+          "returned_open_prs": 0,
+          "receipt": {
+            "path": "qa/final-continuity-open-prs.json",
+            "bytes": 333,
+            "sha256": "17083eb81f44031cc8e960b8a4a97eb0602c7b8401df424202dc2372160696ca"
+          }
+        },
+        "book_publication": {
+          "branch": "book/05-deuteronomy",
+          "commit": "811a67ea0af78399434df9b20944bf410816e4c7",
+          "parent": "c7b2d8335dc837dfba27bc617a2217b57e1feb24",
+          "tree": "bc45eb8b213f49c52eb84c3cb443036bb5422fc9",
+          "url": "https://github.com/bentlema/bible-study-guide/commit/811a67ea0af78399434df9b20944bf410816e4c7",
+          "published_via": "Connected GitHub Git-data tools: create_tree, create_commit, expected-head update_ref with force=false",
+          "remote_commit_parent_tree_verified": true,
+          "staged_reviewed_tree_equals_published_tree": true,
+          "local_worktree_clean_at_published_commit": true,
+          "remote_verified_utc": "2026-12-05T11:45:44.349905+00:00",
+          "changed_paths": [
+            "docs/handoffs/05-deuteronomy.md",
+            "source/data/comparison-deuteronomy-01-04.json",
+            "source/data/deuteronomy-audit-01-04.json",
+            "source/data/research-deuteronomy-01-04.json",
+            "source/deuteronomy-chapters/01.md",
+            "source/deuteronomy-chapters/02.md",
+            "source/deuteronomy-chapters/03.md",
+            "source/deuteronomy-chapters/04.md"
+          ],
+          "comparison_record_sha256": "42c57e7beca0d1248eeba6695a5a106d6fbd30699f1004eb15fc6d514e8df142",
+          "comparison_record_bytes": 94767,
+          "separate_evidence_review_sha256": "ed10f6a663fb75cbe7d0e39e6c2cc025b0bbd2984c77ab0d9abe8f613918cb02",
+          "evidence_review_input_identity_reuse_verified": true
+        },
+        "reviewed_publication_identity": {
+          "comparison_sha256_excluding_evidence_review": "6ad8ded432ee8684f5673e1e4d9e8f2c342fdb4b149c58a24e7d53f31f5989e4",
+          "only_allowed_evidence_review_metadata_changed": true,
+          "embedded_final_evidence_report_exact": true,
+          "seven_other_changed_files": [
+            {
+              "path": "docs/handoffs/05-deuteronomy.md",
+              "bytes": 17825,
+              "sha256": "249d93b13c84bdd6c33a423cf9e96d20c68a86c7b256d2a4f422e58ffe6f07c2",
+              "match": true
+            },
+            {
+              "path": "source/data/deuteronomy-audit-01-04.json",
+              "bytes": 32683,
+              "sha256": "cbd47a31ee146c15b07c43d8e9325742e2492e01cba9b35e141bd7e2a278c813",
+              "match": true
+            },
+            {
+              "path": "source/data/research-deuteronomy-01-04.json",
+              "bytes": 9779,
+              "sha256": "4b7bc721cff47d2a9dcf81433327b3b7735b7640eab0511f4998a71adbd02e3b",
+              "match": true
+            },
+            {
+              "path": "source/deuteronomy-chapters/01.md",
+              "bytes": 11071,
+              "sha256": "34751ca1a694ca30e7bb16bc8380a674e0b2baa639a34258c465c531f6539e0b",
+              "match": true
+            },
+            {
+              "path": "source/deuteronomy-chapters/02.md",
+              "bytes": 11815,
+              "sha256": "d839fd5233fe1a0199577bbc592b50247e0c0b7e6147a7fac030f12ed5e1caed",
+              "match": true
+            },
+            {
+              "path": "source/deuteronomy-chapters/03.md",
+              "bytes": 10875,
+              "sha256": "ab2cba156d098a589e361e02a7562654216ede1fa03b8243140c7b1a5f44e2f1",
+              "match": true
+            },
+            {
+              "path": "source/deuteronomy-chapters/04.md",
+              "bytes": 15429,
+              "sha256": "e7839adbbd822a8ca18c2d9b2e201a7c21d412666cf01dcc56e4a069d6f4dfdd",
+              "match": true
+            }
+          ]
+        },
+        "preservation": {
+          "bundle_id": "BSG-DEU-01-04-SOURCES-2026-12-05",
+          "filename": "Bible-Study-Guide-Deuteronomy-01-04-private-sources-2026-12-05.zip",
+          "bytes": 249361,
+          "sha256": "7cb5a0f9ddea30deecaff990ac7dd3851ff602dca2ea5f27b163c179d7547bce",
+          "original_and_saved_version_restored_bytes_still_exact": true,
+          "prior_full_restore_verification_reused": true,
+          "independent_durable_copies_verified": 1,
+          "required_independent_durable_copies": 2,
+          "fully_preserved": false,
+          "numbers_second_independent_copy_pending": true
+        },
+        "private_exact_report": {
+          "filename": "final-continuity-before-main.json",
+          "bytes": 41341,
+          "sha256": "bbd61ecdca98af2ef07add6329938beb8f54886a37dcc8d2e7ff5b9b33cb602b",
+          "absolute_worktree_paths_omitted_from_public_summary": true
+        },
+        "mutations_performed": false,
+        "prune_repair_reset_performed": false,
+        "limits": [
+          "Complete remote-head/tag continuity is measured against the retained pre-book-publication observation immediately before this session first remote mutation; it is not mislabeled as an unavailable initial-session all-ref receipt.",
+          "The four main/book starting checkpoints were independently inspected earlier; old worktree continuity is measured against the initial 16-registration inventory.",
+          "Coordinator remains intentionally dirty with only its eight recorded owned paths before publication; its later publication is outside this point-in-time report.",
+          "The existing Numbers private bundle remains at one saved/restored durable copy with its second independent destination pending; no new Numbers source access or bundle retrieval was performed."
+        ]
+      }
+    }
+  },
+  "unchanged_scope": [
+    "All four manuscript bodies before Source notes",
+    "Historical independent reviews/QA, Numbers and Joshua book refs",
+    "Immutable KJV, finished artwork/diagrams/fonts/notices",
+    "Book overview, proposal/painting/diagram plans, canonical P0674/P0687/P0688 and aggregates",
+    "Edition configuration and all shared generated outputs/build scripts",
+    "Historical tags/archives and frozen rebuild"
+  ],
+  "reuse_of_historical_checks": "Tooling/build/offline/PDF/archive evidence remains historical and is reused only for unchanged implementation/registered-edition input. Fresh explicit Deuteronomy validation and added-record review were performed.",
+  "frozen_rebuild": {
+    "filename": "Bible-Study-Guide-1.3.0-rebuild-2026-12-04.zip",
+    "sha256": "279b4829b4152bf74f20f9888222ae44b87b1e2f3d4498a8cfd4e3493097728d",
+    "source_commit": "9de1d979154857b741279bcd55511ee9fa8fd272",
+    "unchanged": true
+  },
+  "next_assignment": "Joshua 1–4 official teacher-source access and initial comparison, separately bounded; earlier supplied authorized evidence has canonical priority for targeted follow-up.",
+  "stop_boundary": "No Joshua comparison, later chapter, art production, offline pilot rendering, complete-book integration or new release was begun in this Deuteronomy task.",
+  "result": "published-initial-comparison-with-open-findings-and-explicit-preservation-gap",
+  "coordinator_acceptance_review": {
+    "status": "PASS",
+    "reviewer": "/root/breaker_deuteronomy_sources",
+    "checks_passed": 30,
+    "issues": [],
+    "report_filename": "coordinator-deuteronomy-review.json",
+    "report_bytes": 8184,
+    "report_sha256": "3608aaf4e22e40f26e7b145aa0cfa0a942ecec442589a33f16486e8ec961499a",
+    "reviewed_snapshot_reuse": {
+      "before_metadata_additions_bytes": 63450,
+      "before_metadata_additions_sha256": "9a4de9aa955a387d5a02865ab930f6306b3774ef15b600a4fc5f3b68c086309b",
+      "only_added_fields": [
+        "preexisting_work.final_recheck",
+        "coordinator_acceptance_review"
+      ],
+      "all_prior_qa_fields_unchanged": true,
+      "seven_reviewed_markdown_file_identities_unchanged": true,
+      "root_inspected_both_added_sanitized_report_objects": true,
+      "limit": "Remote coordinator publication verification follows publication and is reported with the actual containing commit; this record does not assert its own future commit identity."
+    },
+    "report": {
+      "schema_version": 1,
+      "reviewer": "/root/breaker_deuteronomy_sources",
+      "reviewed_utc": "2026-12-05T11:47:59.496507+00:00",
+      "timezone": "America/Boise",
+      "phase": "Separate read-only coordinator consistency and publication-snapshot review",
+      "result": "PASS",
+      "issues": [],
+      "checks": {
+        "eight_exact_coordinator_paths": true,
+        "coordinator_baseline": true,
+        "book_commit_tree_parent": true,
+        "book_worktree_clean_published": true,
+        "main_publication_snapshot_only": true,
+        "main_excludes_pilot_manuscripts_and_comparison": true,
+        "source_counts": true,
+        "qa_scope_matches_book": true,
+        "qa_matches_book_historical_review": true,
+        "qa_matches_book_finding_dispositions": true,
+        "qa_matches_book_comparisons": true,
+        "qa_matches_book_changes": true,
+        "qa_matches_book_validation": true,
+        "qa_matches_book_evidence_review": true,
+        "qa_matches_book_tool_usage": true,
+        "qa_preservation_matches_book": true,
+        "book_record_identity": true,
+        "historical_review_unchanged": true,
+        "exact_deferred_findings": true,
+        "both_copy_gaps_explicit": true,
+        "vidiq_counts_match_observed": true,
+        "historical_totals_retained": true,
+        "no_exposition_prefix_changes": true,
+        "relative_markdown_links_resolve": true,
+        "six_handoff_fields_00-coordination": true,
+        "six_handoff_fields_05-deuteronomy": true,
+        "next_joshua_bounded_assignment": true,
+        "no_shared_or_release_inputs_changed": true,
+        "diff_whitespace_check": true,
+        "new_public_content_no_private_identity_or_path": true
+      },
+      "checks_passed": 30,
+      "acceptance_scope": "The eight intended coordinator files consistently describe published Deuteronomy initial selected comparison, unchanged historical findings and exposition, exact source/media/locator limits, one-copy preservation gaps and the separately bounded next Joshua assignment. This is a coordinator consistency review, not another full theological or source-series review.",
+      "full_diff_review": "Read the complete tracked seven-file diff, including the handoff diff middle in a bounded reread; parsed the complete added QA object and compared its substantive shared evidence fields with the published book record. Read current book comparison claims and handoff; exact main handoff prefix matches published book handoff plus coordinator-only snapshot.",
+      "book_publication": {
+        "branch": "book/05-deuteronomy",
+        "commit": "811a67ea0af78399434df9b20944bf410816e4c7",
+        "parent": "c7b2d8335dc837dfba27bc617a2217b57e1feb24",
+        "tree": "bc45eb8b213f49c52eb84c3cb443036bb5422fc9",
+        "url": "https://github.com/bentlema/bible-study-guide/commit/811a67ea0af78399434df9b20944bf410816e4c7",
+        "published_via": "Connected GitHub Git-data tools: create_tree, create_commit, expected-head update_ref with force=false",
+        "remote_commit_parent_tree_verified": true,
+        "staged_reviewed_tree_equals_published_tree": true,
+        "local_worktree_clean_at_published_commit": true,
+        "remote_verified_utc": "2026-12-05T11:45:44.349905+00:00",
+        "changed_paths": [
+          "docs/handoffs/05-deuteronomy.md",
+          "source/data/comparison-deuteronomy-01-04.json",
+          "source/data/deuteronomy-audit-01-04.json",
+          "source/data/research-deuteronomy-01-04.json",
+          "source/deuteronomy-chapters/01.md",
+          "source/deuteronomy-chapters/02.md",
+          "source/deuteronomy-chapters/03.md",
+          "source/deuteronomy-chapters/04.md"
+        ],
+        "comparison_record_sha256": "42c57e7beca0d1248eeba6695a5a106d6fbd30699f1004eb15fc6d514e8df142",
+        "comparison_record_bytes": 94767,
+        "separate_evidence_review_sha256": "ed10f6a663fb75cbe7d0e39e6c2cc025b0bbd2984c77ab0d9abe8f613918cb02",
+        "evidence_review_input_identity_reuse_verified": true
+      },
+      "checked_inputs": [
+        {
+          "path": "docs/PILOT-TEACHER-COMPARISON.md",
+          "scope": "coordinator-working-snapshot",
+          "bytes": 25445,
+          "sha256": "0695508949ffe134801c31ca729d7834f2e9ef1b8ef368521c1add18b64669df"
+        },
+        {
+          "path": "docs/PROJECT-CONTEXT.md",
+          "scope": "coordinator-working-snapshot",
+          "bytes": 22602,
+          "sha256": "707ee7f5470b3d756bd937f67a4d6d40a6b050278fce2a6dca34bc4e4e3a7e26"
+        },
+        {
+          "path": "docs/STATUS.md",
+          "scope": "coordinator-working-snapshot",
+          "bytes": 22446,
+          "sha256": "d8beccb2482d10e8daed648c742605b42ee5c9ce325c9cfe626240d851a0049d"
+        },
+        {
+          "path": "docs/WORKFLOW.md",
+          "scope": "coordinator-working-snapshot",
+          "bytes": 13770,
+          "sha256": "93765e61682cd64991356ad209de0f81a4ebbd52aaef7f618af7eb8c46e02907"
+        },
+        {
+          "path": "docs/handoffs/00-coordination.md",
+          "scope": "coordinator-working-snapshot",
+          "bytes": 53403,
+          "sha256": "9d22ceacd25a46fe3b1bb13316de10299f0567fb9e80e26d1c027d7c405d4e6c"
+        },
+        {
+          "path": "docs/handoffs/05-deuteronomy.md",
+          "scope": "coordinator-working-snapshot",
+          "bytes": 18659,
+          "sha256": "1c9d56a6439e581ef9280999491b3bee5bfb1a9bf2ad5c015e85aab175daf989"
+        },
+        {
+          "path": "docs/qa/deuteronomy-teacher-comparison-2026-12-05.json",
+          "scope": "coordinator-working-snapshot",
+          "bytes": 63450,
+          "sha256": "9a4de9aa955a387d5a02865ab930f6306b3774ef15b600a4fc5f3b68c086309b"
+        },
+        {
+          "path": "source/PROJECT-PLAN.md",
+          "scope": "coordinator-working-snapshot",
+          "bytes": 8508,
+          "sha256": "bbb1efc3aae47d9505fdaf16ff75d37b663b7152bf848bb01015e1972586abae"
+        },
+        {
+          "path": "source/data/comparison-deuteronomy-01-04.json",
+          "scope": "published-book",
+          "bytes": 94767,
+          "sha256": "42c57e7beca0d1248eeba6695a5a106d6fbd30699f1004eb15fc6d514e8df142",
+          "commit": "811a67ea0af78399434df9b20944bf410816e4c7"
+        },
+        {
+          "path": "docs/handoffs/05-deuteronomy.md",
+          "scope": "published-book",
+          "bytes": 17825,
+          "sha256": "249d93b13c84bdd6c33a423cf9e96d20c68a86c7b256d2a4f422e58ffe6f07c2",
+          "commit": "811a67ea0af78399434df9b20944bf410816e4c7"
+        },
+        {
+          "path": "source/data/review-deuteronomy-01-04.json",
+          "scope": "published-book",
+          "bytes": 26315,
+          "sha256": "68e6475af4ac162586dc63eb1da88f88b64d5fa92a4e5b65b806857b1b13e11d",
+          "commit": "811a67ea0af78399434df9b20944bf410816e4c7"
+        }
+      ],
+      "relative_markdown_link_check": {
+        "checked": 107,
+        "missing": [],
+        "scope": "All relative file destinations in the seven changed Markdown files; remote HTTP availability was not rechecked."
+      },
+      "source_scope": {
+        "inventory_entries": 10,
+        "reviewed_content_sources": 3,
+        "access_only": 7,
+        "comparisons": 6,
+        "breaker_caption_starts": [
+          "27:58",
+          "28:14",
+          "28:30",
+          "28:45",
+          "29:01"
+        ],
+        "next_caption_start": "29:19",
+        "missler_article_body_paragraphs": {
+          "Deuteronomy: The Value of Trust": [
+            46,
+            49
+          ],
+          "Deuteronomy: The Source of Our Confidence": [
+            50,
+            56
+          ]
+        },
+        "complete_chapter_session_series_or_audio_video_review": false
+      },
+      "preservation_scope": "Checked consistency of published book evidence and coordinator summaries, including exact archive identity/counts and honest fully_preserved:false. Relied on the completed separately named source/evidence/preservation review; did not reperform save, download, restore or source acquisition.",
+      "approved_followup_metadata_only": "Root may append the actual final preexisting-work preservation check metadata to coordinator QA after this review. That addition must not change compared source claims, findings, preservation identities, scope or next assignment. The captured QA hash identifies the pre-addition snapshot; final publish verification remains coordinator responsibility.",
+      "review_limits": [
+        "No new web or vidIQ call; no new charges.",
+        "No repository edit or commit by this reviewer.",
+        "Remote publication verification is recorded by root and consistent with the fetched local commit object; this review did not independently repeat network publication checks.",
+        "Current coordinator commit cannot embed its own final SHA. Root must verify its remote commit/tree after publication."
+      ]
+    }
+  }
+}
