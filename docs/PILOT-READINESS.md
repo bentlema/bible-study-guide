@@ -1,14 +1,6 @@
 # Numbers, Deuteronomy and Joshua — pilot readiness
 
-Recorded: 2026-12-04. Migration PR #1 was merged into `main` at
-`2d580dc1f0c2f819d7e196d1d40e283d6363155e`. That historical integration baseline is preserved. Pilot tooling is now merged
-through [PR #2](https://github.com/bentlema/bible-study-guide/pull/2) at
-`954519ecdcd92d25eb2121eedff5fa07a17d6e98`; all three pilot branches/worktrees
-were established from that reviewed main descendant and their actual workers
-completed read-only launch checks. The first chapter drafts are now published; actual artwork remains pending.
-[First-draft evidence](qa/pilot-drafts-2026-12-04.json) and the handoffs record
-the successor authors and exact draft commits. [Independent review](PILOT-REVIEW.md) is now complete with explicit deferred findings; [review evidence](qa/pilot-review-2026-12-04.json) supplies the subsequent published commits. [Numbers initial source comparison](PILOT-TEACHER-COMPARISON.md) is now published with limited content coverage, six retained findings and one verified durable copy; the second independent copy remains pending. [Current evidence](qa/numbers-teacher-comparison-2026-12-04.json) records the actual result. Deuteronomy 1–4 is the next separately bounded source assignment. Inspect live history before choosing the next branch; preserve later
-commits and any launch-documentation fast-forwards.
+Recorded: 2026-12-04; current milestone update 2026-12-05 (America/Boise). Migration PR #1 and tooling PR #2 remain historical merged baselines. All three first drafts and independent reviews are published, with 432 assigned verses and ten deferred findings. Numbers, Deuteronomy and Joshua now each have an initial selected-source comparison with explicitly limited coverage; see [the comparison checkpoints](PILOT-TEACHER-COMPARISON.md) and [current Joshua evidence](qa/joshua-teacher-comparison-2026-12-05.json). Each private bundle has one saved/restored retained copy and a pending second independent copy. Actual pilot artwork remains unproduced. The next separate assignment is **Numbers 1–4 visual production and independent visual review**. This current main assignment supersedes historical scheduling statements retained on older book branches; it does not reopen their completed review records. Inspect live history and local changes before selecting a branch.
 
 Read [AGENTS.md](../AGENTS.md), [WORKFLOW.md](WORKFLOW.md),
 [PROJECT-CONTEXT.md](PROJECT-CONTEXT.md), [STATUS.md](STATUS.md),
@@ -36,7 +28,7 @@ audit, accurately scoped research records, register proposals and a visual
 plan on each isolated book branch. Actual paintings, full teacher comparison and an
 integrated release are separate milestones. The subsequent independent reviews are complete with open findings; keep every stage’s status explicit.
 
-## Verified readiness and next manuscript milestone
+## Verified readiness and next bounded milestone
 
 1. **Implemented and verified:** `source/scripts/validate-pilot.mjs` checks an
    explicit book/range using the existing resolver and immutable canonical data.
@@ -64,7 +56,9 @@ integrated release are separate milestones. The subsequent independent reviews a
    no blocking finding was recorded. Exact scope and hashes are in
    [review evidence](qa/pilot-review-2026-12-04.json).
 6. **Numbers initial comparison published:** two specific content sources, seven access-only entries and five comparisons; no complete chapter/session/series review. All six findings remain deferred. Fresh Numbers validation passes 188 verses and 534 references with zero issues; separate evidence review checks the additional record. One private bundle was saved and restored, but the second independent durable copy remains pending.
-7. **Next:** [Deuteronomy 1–4 official source access and initial comparison](PILOT-TEACHER-COMPARISON.md), with targeted Numbers follow-up first if authorized missing content becomes available. Joshua comparison, generated/reviewed visuals, offline chapter rendering, later chapters and full-book integration remain separate. No work on that next assignment has begun.
+7. **Deuteronomy initial comparison published:** three reviewed teaching sources, seven access-only entries and six comparisons; both findings deferred; validation 161 verses / 429 references / zero issues.
+8. **Joshua initial comparison published:** three reviewed teaching sources, ten access-only entries and five comparisons; both findings deferred; validation 83 verses / 398 references / zero issues. Separate evidence review passed 64 checks and final mechanical confirmation passed 7. Neither chapter/session/series nor audiovisual review is complete.
+9. **Next:** [Numbers 1–4 visual production and independent visual review](PILOT-TEACHER-COMPARISON.md#next-separately-bounded-assignment-numbers-14-visuals), beginning with actual plans, live ownership and visual acceptance contract. Targeted authorized new teacher evidence receives canonical priority. No asset production began in the Joshua source milestone. Other-book production, offline chapter rendering, later chapters and full-book integration remain separate.
 
 
 The current `validate.mjs --source` run checks the configured expanded books,

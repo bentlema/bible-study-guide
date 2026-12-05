@@ -1,0 +1,1163 @@
+{
+  "schema_version": 1,
+  "checkpoint": "Joshua1–4 official teacher-source access and initial selected comparison",
+  "recorded": "2026-12-05",
+  "timezone": "America/Boise",
+  "coordinator": "/root",
+  "coordination_start_commit": "91dc996f2460d11348bf7cadc4a9c29cfffcf5fa",
+  "content_start_commit": "c1fb0bbf03ac0bc816afce50332bc98be47ef970",
+  "result": "initial-comparison-with-open-findings",
+  "book_acceptance_status": "accepted-initial-selected-comparison-with-open-findings-and-independent-copy-gap",
+  "coordinator_acceptance_status": "accepted-with-documented-independent-copy-gaps",
+  "coordinator_owned_paths": [
+    "docs/PROJECT-CONTEXT.md",
+    "docs/STATUS.md",
+    "docs/WORKFLOW.md",
+    "source/PROJECT-PLAN.md",
+    "docs/handoffs/00-coordination.md",
+    "docs/handoffs/06-joshua.md",
+    "docs/PILOT-TEACHER-COMPARISON.md",
+    "docs/BUILD-VALIDATION.md",
+    "docs/PILOT-READINESS.md",
+    "docs/PILOT-REVIEW.md",
+    "docs/qa/joshua-teacher-comparison-2026-12-05.json"
+  ],
+  "book_owned_paths": [
+    "source/joshua-chapters/01.md",
+    "source/joshua-chapters/02.md",
+    "source/joshua-chapters/03.md",
+    "source/joshua-chapters/04.md",
+    "source/data/joshua-audit-01-04.json",
+    "source/data/research-joshua-01-04.json",
+    "source/data/comparison-joshua-01-04.json",
+    "docs/handoffs/06-joshua.md"
+  ],
+  "live_inspection": {
+    "prepublication_remote_refs": [
+      {
+        "ref": "refs/heads/book/04-numbers",
+        "sha": "5b49a18f680658a2082c7ce98318732f427e5160",
+        "type": "commit"
+      },
+      {
+        "ref": "refs/heads/book/05-deuteronomy",
+        "sha": "811a67ea0af78399434df9b20944bf410816e4c7",
+        "type": "commit"
+      },
+      {
+        "ref": "refs/heads/book/06-joshua",
+        "sha": "c1fb0bbf03ac0bc816afce50332bc98be47ef970",
+        "type": "commit"
+      },
+      {
+        "ref": "refs/heads/coordinator/pilot-readiness",
+        "sha": "2234e00ec48c9dd77e051ad3bc826fce22748272",
+        "type": "commit"
+      },
+      {
+        "ref": "refs/heads/main",
+        "sha": "91dc996f2460d11348bf7cadc4a9c29cfffcf5fa",
+        "type": "commit"
+      },
+      {
+        "ref": "refs/heads/migration/v1.3.0",
+        "sha": "fc485cb97771868731d108150aee085178c0468a",
+        "type": "commit"
+      },
+      {
+        "ref": "refs/tags/v1.3.0",
+        "sha": "56433c805834a151bf970dae9e9d2596bd91df5a",
+        "type": "commit"
+      },
+      {
+        "ref": "refs/tags/v1.3.0-rebuild-2026-12-04",
+        "sha": "9de1d979154857b741279bcd55511ee9fa8fd272",
+        "type": "commit"
+      }
+    ],
+    "open_prs_at_initial_and_prepublication_inspection": [],
+    "checkpoint_shas_are_not_reset_instructions": true,
+    "fresh_worktrees_created_after_live_inspection": true,
+    "older_shared_book_branch_documents_do_not_override_live_main": true,
+    "no_previous_worker_filesystem_or_macbook_assumed": true
+  },
+  "available_and_used_capabilities": {
+    "github": "Connected GitHub read and Git-data publication tools; shell Git read/fetch work. Shell push lacked configured write authentication; exact-tree connector publication used instead.",
+    "execution": "Hosted shell, Python3 and Node; working Git common directory inspected and preserved.",
+    "research": "Official-source web search/open and direct HTTP acquisition; actually available vidIQ channel searches and English-caption retrieval; receipt-specific outcomes recorded.",
+    "storage": "Private ChatGPT Library create and exact-version restore completed through actual available tools; no authorized independent second durable destination identified.",
+    "not_performed": [
+      "audio/video/whiteboard review",
+      "image generation",
+      "new Morris/CMI research",
+      "offline pilot chapter rendering",
+      "full-book integration",
+      "release creation"
+    ]
+  },
+  "publication": {
+    "repository": "bentlema/bible-study-guide",
+    "branch": "book/06-joshua",
+    "commit": "ac5e0f417804639c94a287b6aad365c18f0657b8",
+    "parent": "c1fb0bbf03ac0bc816afce50332bc98be47ef970",
+    "tree": "06c83273ace4d2af15b5787f44d936faf7703f5a",
+    "local_reviewed_tree": "06c83273ace4d2af15b5787f44d936faf7703f5a",
+    "remote_ref_verified": true,
+    "remote_commit_parent_tree_verified": true,
+    "publication_method": "Connected GitHub Git-data create_tree/create_commit and non-forced update_ref with exact expected prior head; command-line push had no configured write authentication",
+    "local_prepublication_commit": "d88607ea83a535bf4c22d766df309cf5c84b3a85",
+    "local_prepublication_commit_preserved": true
+  },
+  "published_book_file_identities": [
+    {
+      "path": "source/joshua-chapters/01.md",
+      "bytes": 11363,
+      "sha256": "4c66efd922fa3b934c8fb486dc83606a4f0765bc479404d4b4e92ef0a9701089"
+    },
+    {
+      "path": "source/joshua-chapters/02.md",
+      "bytes": 12133,
+      "sha256": "76e9121822a0af51c28eba7d506707a910dd35f9e6b1e6d6a44e9f1ffce00af5"
+    },
+    {
+      "path": "source/joshua-chapters/03.md",
+      "bytes": 11951,
+      "sha256": "900be3188ddb742aecf0f1fe3cf62dee4020f0cd6fc13e30d7c0614b05058cd1"
+    },
+    {
+      "path": "source/joshua-chapters/04.md",
+      "bytes": 12309,
+      "sha256": "65bf4b567f5f2fbdb1d81faf0f12f0b6cce91d53046747aa9c7726b9179bc60c"
+    },
+    {
+      "path": "source/data/joshua-audit-01-04.json",
+      "bytes": 24785,
+      "sha256": "7df40ae9ee18297f913b3cf6a02f8b56f37e1dd5da631e60e000579ada93fe52"
+    },
+    {
+      "path": "source/data/research-joshua-01-04.json",
+      "bytes": 11882,
+      "sha256": "dad8a83e85d1fd7c7c9223c46581de7f78b1617e39629693960a1a9b23d36718"
+    },
+    {
+      "path": "source/data/comparison-joshua-01-04.json",
+      "bytes": 119808,
+      "sha256": "af72c342ce19ddf84756b081a69437ff0e5c59001328aec87b6813b967097b1a"
+    },
+    {
+      "path": "docs/handoffs/06-joshua.md",
+      "bytes": 14749,
+      "sha256": "aba905bd5dbe6cc71f50ec99c4e397326e27434f24678a04ff17b52658859d23"
+    }
+  ],
+  "comparison_record": "source/data/comparison-joshua-01-04.json",
+  "comparison_record_sha256": "af72c342ce19ddf84756b081a69437ff0e5c59001328aec87b6813b967097b1a",
+  "source_results": {
+    "inventory_entries": 13,
+    "reviewed_teaching_content_sources": 3,
+    "discovery_access_only_entries": 10,
+    "comparisons": 5,
+    "substantive_exposition_corrections": 0,
+    "deferred_findings": [
+      "JOS-REVIEW-005",
+      "JOS-REVIEW-006"
+    ],
+    "caption_comparison_entry_starts": [
+      "57:41",
+      "58:00",
+      "58:17",
+      "58:34"
+    ],
+    "following_caption_entry_start": "58:49",
+    "immediate_context_entries_read": 14,
+    "vidiq_search_calls": 3,
+    "vidiq_caption_calls": 1,
+    "observed_vidiq_credits": 20,
+    "budget_or_balance_inferred": false
+  },
+  "reviewed_teaching_sources": [
+    {
+      "source_id": "JOS-SRC-BREAKER-JAMES-2-21-26",
+      "title": "James 2:21 to 26",
+      "url": "https://www.youtube.com/watch?v=ObetQndrnsI"
+    },
+    {
+      "source_id": "JOS-SRC-MISSLER-HERO",
+      "title": "The Conquering Hero - Joshua",
+      "url": "https://khouse.org/personal_update/articles/2001/conquering-hero-joshua"
+    },
+    {
+      "source_id": "JOS-SRC-MISSLER-SCRIPTURES",
+      "title": "According To The Scriptures",
+      "url": "https://www.khouse.org/personal_update/articles/2011/according-scriptures"
+    }
+  ],
+  "scope": "Official access assessment and initial selected-content comparison for Joshua 1–4. Root read all four manuscripts, book fragments, historical review and all 83 assigned KJV verses plus 98 supporting verses; directly inspected the selected captions/context and article extractions. No full chapter/session/series or audiovisual comparison.",
+  "chapter_coverage": [
+    {
+      "chapter": 1,
+      "performed_scope": "No actual chapter 1 teacher exposition compared. JOS-REVIEW-006 reconsidered against the selected three-day allusion, which supplies no timetable.",
+      "source_ids": [],
+      "complete_chapter_comparison": false
+    },
+    {
+      "chapter": 2,
+      "performed_scope": "Selected Breaker Rahab captions and two Missler article selections; ethics, rescue/genealogy and cord/three-day allusion. No complete chapter comparison.",
+      "source_ids": [
+        "JOS-SRC-BREAKER-JAMES-2-21-26",
+        "JOS-SRC-MISSLER-HERO",
+        "JOS-SRC-MISSLER-SCRIPTURES"
+      ],
+      "complete_chapter_comparison": false
+    },
+    {
+      "chapter": 3,
+      "performed_scope": "Limited related Jordan/memorial interpretation in Missler article p3; no full crossing exposition or exact three-day chronology compared.",
+      "source_ids": [
+        "JOS-SRC-MISSLER-HERO"
+      ],
+      "complete_chapter_comparison": false
+    },
+    {
+      "chapter": 4,
+      "performed_scope": "Selected Missler article p3–4 and Notes 1–2: two stone settings, further typology and claimed John/memorial identification. No complete chapter comparison.",
+      "source_ids": [
+        "JOS-SRC-MISSLER-HERO"
+      ],
+      "complete_chapter_comparison": false
+    }
+  ],
+  "limitations": [
+    "Three actual teaching-content sources; ten distinct discovery/access-only entries. Discovery/access pages do not establish instructional contents.",
+    "Complete returned Breaker captions were acquired privately; four entries were compared and fourteen immediate-context entries inspected. Root did not read the complete transcript or review audio/video/whiteboard.",
+    "Caption starts are not verified utterance endpoints; and less, him in and garbled context remain caption uncertainties, not proof of speaker error.",
+    "Missler article comparisons are confined to the exact listed paragraphs/notes. No source image, complete-article theological audit, original-language verification, modern site or archaeology assessment.",
+    "No actual chapter 1 teacher exposition compared. Chapter 3 received only the limited related crossing/memorial interpretation, not a full chapter treatment.",
+    "Missler Sessions 1–2 instructional media and handbook contents remain unaccessed; preview/series/catalog metadata are access evidence only.",
+    "No Morris/CMI source was needed for a specific relevant question in the selected comparisons.",
+    "Historical author audit and independent review remain distinct; no fresh independent chapter review or human theological certification is asserted."
+  ],
+  "historical_review": {
+    "path": "source/data/review-joshua-01-04.json",
+    "commit": "c1fb0bbf03ac0bc816afce50332bc98be47ef970",
+    "bytes": 22241,
+    "sha256": "9fd8b5ac918546d495eaad5b3797da4efed0520445d8fffd92fe13b25cf88b1f",
+    "preserved_byte_for_byte": true,
+    "resolved": 4,
+    "deferred": 2,
+    "later_dispositions_location": "source/data/comparison-joshua-01-04.json#finding_dispositions on the published Joshua branch; copied here under later_finding_dispositions"
+  },
+  "later_finding_dispositions": [
+    {
+      "finding_id": "JOS-REVIEW-005",
+      "prior_status": "deferred",
+      "prior_severity": "minor",
+      "status": "deferred",
+      "reference": "Joshua 2:4-7; Hebrews 11:31; James 2:14-26; Exodus 20:16; Romans 3:5-8",
+      "source_ids_considered": [
+        "JOS-SRC-BREAKER-JAMES-2-21-26",
+        "JOS-SRC-MISSLER-HERO",
+        "JOS-SRC-MISSLER-SCRIPTURES"
+      ],
+      "source_treatment": "The selected Breaker captions directly address deception with a qualified ethical aside. The Missler selections discuss rescue, genealogy and typology without a developed moral argument. His Session 2 and handbook contents were not accessed; their silence is not inferred.",
+      "conclusion": "A real interpretive difference is now documented, but the bounded selection does not complete comparative ethics or remove caption uncertainty. Preserve the distinction between specifically commended reception/action and broader moral approval.",
+      "classification": "Text retained; broader comparative ethics remains open",
+      "next_action": "In a separately bounded follow-up using a new authorized access route, verify the Breaker entries audibly, retaining the immediate qualifications; inspect Missler Session 2 or supplied handbook discussion of Joshua 2:4–7 at exact locators. Compare the actual ethical premises. Do not substitute another unchanged search or infer arguments from a title."
+    },
+    {
+      "finding_id": "JOS-REVIEW-006",
+      "prior_status": "deferred",
+      "prior_severity": "minor",
+      "status": "deferred",
+      "reference": "Joshua 1:11; Joshua 2:16-23; Joshua 3:1-5",
+      "source_ids_considered": [
+        "JOS-SRC-BREAKER-JAMES-2-21-26",
+        "JOS-SRC-MISSLER-SCRIPTURES"
+      ],
+      "source_treatment": "The Breaker selection supplies no timetable. Missler’s three-day wordplay is an allusion rather than a schedule linking the notices. Sessions 1–2/handbook remain unaccessed.",
+      "conclusion": "Retain all individual notices and the non-diary qualification. No exact dispatch time, overlap or total sequence is established by the compared content.",
+      "classification": "Historical notices retained; chronology unestablished",
+      "next_action": "When authorized Session 1/2 or handbook content explicitly comparing the three notices is supplied or newly accessible, record its exact locator, proposed dispatch time, inclusive-counting assumptions and overlaps. Test those assumptions against the KJV; retain uncertainty if evidence does not decide."
+    }
+  ],
+  "substantive_exposition_corrections": 0,
+  "validation": {
+    "status": "PASS",
+    "validation_mode": "pilot-draft",
+    "expected_verses": 83,
+    "reading_map_verses": 83,
+    "reviewed_verses": 83,
+    "reference_strings_checked": 398,
+    "complete_book": false,
+    "release_ready": false,
+    "issues": [],
+    "kjv_sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5",
+    "command": "node source/scripts/validate-pilot.mjs --book Joshua --chapters 1-4 --report-dir <outside-repository>",
+    "exit_code": 0,
+    "report_filename": "pilot-joshua-1-4.json",
+    "report_sha256": "871bf005778594be350bfc485d1c7d4c75e4a4c2292e281d0276f6c07a02f5f6",
+    "checked_inputs": [
+      {
+        "path": "assets/kjv-data.js",
+        "bytes": 4409101,
+        "sha256": "bb35796b232a41e23c8e323092873a45889063383ce5d44ebc70a34d4b20e26d"
+      },
+      {
+        "path": "source/data/artwork-plan-joshua-01-04.json",
+        "bytes": 10610,
+        "sha256": "b869dc1806aba9ae5c4868f16e949ca6c5302a880155ed8c11068d0daa1760a4"
+      },
+      {
+        "path": "source/data/artwork-plan.json",
+        "bytes": 239558,
+        "sha256": "8687f3670baa028c4d5020f2a1ba8153bd6ec785e0e05000d0d58a344f850267"
+      },
+      {
+        "path": "source/data/joshua-audit-01-04.json",
+        "bytes": 24785,
+        "sha256": "7df40ae9ee18297f913b3cf6a02f8b56f37e1dd5da631e60e000579ada93fe52"
+      },
+      {
+        "path": "source/data/prophecy-joshua-01-04.json",
+        "bytes": 5896,
+        "sha256": "32bd7e20f70ab020cd1834bbaa159ded967b5ea5a255b70e9f5c396673a96357"
+      },
+      {
+        "path": "source/data/prophecy-register.json",
+        "bytes": 723860,
+        "sha256": "8957f1ad1c238a739ace157d789e3fb7c3d1f96beb53439584f3f0b8c80695c6"
+      },
+      {
+        "path": "source/data/research-joshua-01-04.json",
+        "bytes": 11882,
+        "sha256": "dad8a83e85d1fd7c7c9223c46581de7f78b1617e39629693960a1a9b23d36718"
+      },
+      {
+        "path": "source/data/TEXT-PCE.txt",
+        "bytes": 4492936,
+        "sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5"
+      },
+      {
+        "path": "source/data/visuals-joshua-01-04.json",
+        "bytes": 3490,
+        "sha256": "b0ed6aaada5e339f885413d84800d95705c1090980f36d48d88d4246c0925241"
+      },
+      {
+        "path": "source/joshua-chapters/01.md",
+        "bytes": 11363,
+        "sha256": "4c66efd922fa3b934c8fb486dc83606a4f0765bc479404d4b4e92ef0a9701089"
+      },
+      {
+        "path": "source/joshua-chapters/02.md",
+        "bytes": 12133,
+        "sha256": "76e9121822a0af51c28eba7d506707a910dd35f9e6b1e6d6a44e9f1ffce00af5"
+      },
+      {
+        "path": "source/joshua-chapters/03.md",
+        "bytes": 11951,
+        "sha256": "900be3188ddb742aecf0f1fe3cf62dee4020f0cd6fc13e30d7c0614b05058cd1"
+      },
+      {
+        "path": "source/joshua-chapters/04.md",
+        "bytes": 12309,
+        "sha256": "65bf4b567f5f2fbdb1d81faf0f12f0b6cce91d53046747aa9c7726b9179bc60c"
+      },
+      {
+        "path": "validator:assets/app.js",
+        "bytes": 7180,
+        "sha256": "d1272a6f1bf2013af78d3c5514268b4c5cac4285f84e3f878beb4ae9e731068c"
+      }
+    ],
+    "implementation": [
+      {
+        "path": "source/scripts/validate-pilot.mjs",
+        "bytes": 35160,
+        "sha256": "7570968a9635ed95c0386bcca1116672a3a670a9329fc4019c3267b072928c62"
+      },
+      {
+        "path": "source/scripts/scripture.mjs",
+        "bytes": 1112,
+        "sha256": "d090114eecbec53138aaa3924ea74702c20856df59f349ff10689c2d0e6cf6b9"
+      },
+      {
+        "path": "assets/app.js",
+        "bytes": 7180,
+        "sha256": "d1272a6f1bf2013af78d3c5514268b4c5cac4285f84e3f878beb4ae9e731068c"
+      }
+    ],
+    "limits": "Structural validation of only the selected manuscript, initial audit, source records, register proposals and visual plans. An initial author audit is not independent editorial review. Source metadata cannot prove a source was read or that an attribution is accurate. Reference scanning covers fully named citations and their numeric continuations; ambiguous shorthand still needs human review. Asset metadata does not certify visual accuracy, backup copies or restoration. No edition, release or completed book is asserted.",
+    "machine_pending_list": [
+      "teacher_comparison",
+      "independent_editorial_review",
+      "chapter_edition_rendering",
+      "private_asset_backup_restore",
+      "artwork_generation_review"
+    ],
+    "additional_record_validated": false
+  },
+  "separate_evidence_review": {
+    "reviewer": "/root/evidence_review",
+    "status": "passed-with-documented-independent-copy-gap",
+    "checks_passed": 64,
+    "check_groups": {
+      "source_and_continuity": 38,
+      "actual_save_restore": 20,
+      "final_diff_and_status": 6
+    },
+    "report_filename": "joshua-source-evidence-final.json",
+    "report_sha256": "edfedb1caf2b42cc3c2420ea5ef8aca7b09cffaaef32e13b0d3c49102a57a062",
+    "complete_sanitized_report_location": "Published book comparison record evidence_review.report; pre-preservation report also inside frozen private bundle"
+  },
+  "mechanical_acceptance_confirmation": {
+    "reviewer": "/root/evidence_review",
+    "result": "PASS",
+    "checks": {
+      "source_projection_unchanged": true,
+      "exact_review_embedded": true,
+      "valid_status": true,
+      "one_copy_gap_preserved": true,
+      "validator_inputs_unchanged": true,
+      "implementation_unchanged": true,
+      "diff_check_pass": true
+    },
+    "content_start_commit": "c1fb0bbf03ac0bc816afce50332bc98be47ef970",
+    "final_owned_path_identities": [
+      {
+        "path": "source/joshua-chapters/01.md",
+        "bytes": 11363,
+        "sha256": "4c66efd922fa3b934c8fb486dc83606a4f0765bc479404d4b4e92ef0a9701089"
+      },
+      {
+        "path": "source/joshua-chapters/02.md",
+        "bytes": 12133,
+        "sha256": "76e9121822a0af51c28eba7d506707a910dd35f9e6b1e6d6a44e9f1ffce00af5"
+      },
+      {
+        "path": "source/joshua-chapters/03.md",
+        "bytes": 11951,
+        "sha256": "900be3188ddb742aecf0f1fe3cf62dee4020f0cd6fc13e30d7c0614b05058cd1"
+      },
+      {
+        "path": "source/joshua-chapters/04.md",
+        "bytes": 12309,
+        "sha256": "65bf4b567f5f2fbdb1d81faf0f12f0b6cce91d53046747aa9c7726b9179bc60c"
+      },
+      {
+        "path": "source/data/joshua-audit-01-04.json",
+        "bytes": 24785,
+        "sha256": "7df40ae9ee18297f913b3cf6a02f8b56f37e1dd5da631e60e000579ada93fe52"
+      },
+      {
+        "path": "source/data/research-joshua-01-04.json",
+        "bytes": 11882,
+        "sha256": "dad8a83e85d1fd7c7c9223c46581de7f78b1617e39629693960a1a9b23d36718"
+      },
+      {
+        "path": "source/data/comparison-joshua-01-04.json",
+        "bytes": 119808,
+        "sha256": "af72c342ce19ddf84756b081a69437ff0e5c59001328aec87b6813b967097b1a"
+      },
+      {
+        "path": "docs/handoffs/06-joshua.md",
+        "bytes": 14749,
+        "sha256": "aba905bd5dbe6cc71f50ec99c4e397326e27434f24678a04ff17b52658859d23"
+      }
+    ],
+    "limits": "Mechanical refresh confirmed; actual remote commit/parent/tree remains a separate publication check."
+  },
+  "private_preservation": {
+    "bundle_id": "BSG-JOS-01-04-SOURCES-2026-12-05",
+    "filename": "Bible-Study-Guide-Joshua-01-04-private-sources-2026-12-05.zip",
+    "bytes": 541470,
+    "sha256": "00f9e300b0e344696482fc8bded8b3b7f736fda6023bdfd54908cdf6c0fb82d8",
+    "manifest_sha256": "3b1ced9106b31e246568507e82d0016e0d638470b549252a5413968d3b121831",
+    "payload_file_count": 49,
+    "payload_bytes": 2196655,
+    "zip_members": 52,
+    "checksum_entries": 51,
+    "status": "One retained private copy saved and its exact backing-file version restored; second independent durable copy pending",
+    "independent_durable_copies": 1,
+    "required_independent_copies": 2,
+    "fully_preserved": false,
+    "private_material_in_public_git": false,
+    "actual_durable_copies": [
+      {
+        "destination": "Private ChatGPT Library retention",
+        "filename": "Bible-Study-Guide-Joshua-01-04-private-sources-2026-12-05.zip",
+        "version": 0,
+        "save_result": "succeeded",
+        "saved_bytes": 541470,
+        "restore_result": "PASS",
+        "restored_bytes": 541470,
+        "restored_sha256": "00f9e300b0e344696482fc8bded8b3b7f736fda6023bdfd54908cdf6c0fb82d8",
+        "same_exact_saved_version": true,
+        "returned_identity_and_version_xattrs_verified": true
+      }
+    ],
+    "restore_verification": {
+      "verified": "2026-12-05",
+      "timezone": "America/Boise",
+      "same_original_and_restored_bytes": true,
+      "zip_crc_pass": true,
+      "safe_paths_pass": true,
+      "exact_member_list_pass": true,
+      "zip_members": 52,
+      "payload_file_count": 49,
+      "payload_bytes": 2196655,
+      "checksum_entries": 51,
+      "all_payloads_extracted_and_hash_verified": true
+    },
+    "gap": "One retained private Library copy saved and exact version restored. No authorized independent second destination identified among available tools. Temporary restores, public Git and caches do not count as second backups.",
+    "snapshot_stage": "Frozen pre-publication source/evidence snapshot. Final save/restore and acceptance results are recorded here in public Git, not recursively inside the bundle. Raw third-party source materials and private receipt identities remain out of public Git.",
+    "historical_bundles": "Numbers and Deuteronomy bundles remain separate and each still has one verified retained copy with a second independent copy pending. The historical edition archive and frozen rebuild also remain separate."
+  },
+  "private_inventory_location": "Published book comparison record preservation.inventory; exact matching MANIFEST.json in the frozen bundle",
+  "earlier_private_bundles": [
+    {
+      "bundle_id": "BSG-NUM-01-04-SOURCES-2026-12-04",
+      "filename": "Bible-Study-Guide-Numbers-01-04-private-sources-2026-12-04.zip",
+      "bytes": 229048,
+      "sha256": "ef61d8613bc533b0af965241a5efe023aef90e3d15cb2128a02e0e9a6809825d",
+      "zip_members": 37,
+      "payload_file_count": 34,
+      "independent_durable_copies": 1,
+      "fully_preserved": false,
+      "rechecked_this_task": false,
+      "evidence": "docs/qa/numbers-teacher-comparison-2026-12-04.json"
+    },
+    {
+      "bundle_id": "BSG-DEU-01-04-SOURCES-2026-12-05",
+      "filename": "Bible-Study-Guide-Deuteronomy-01-04-private-sources-2026-12-05.zip",
+      "bytes": 249361,
+      "sha256": "7cb5a0f9ddea30deecaff990ac7dd3851ff602dca2ea5f27b163c179d7547bce",
+      "zip_members": 43,
+      "payload_file_count": 40,
+      "payload_bytes": 778635,
+      "checksum_entries": 42,
+      "independent_durable_copies": 1,
+      "fully_preserved": false,
+      "rechecked_this_task": false,
+      "evidence": "docs/qa/deuteronomy-teacher-comparison-2026-12-05.json"
+    }
+  ],
+  "worktree_preservation": {
+    "observed": "2026-12-05",
+    "stage": "Before coordinator publication; Joshua already published",
+    "result": "PASS",
+    "old_registrations_retained": 18,
+    "old_available": 6,
+    "old_unavailable": 12,
+    "new_worktrees": [
+      "/workspace/scratch/16456c669aa7/coordinator",
+      "/workspace/scratch/16456c669aa7/joshua"
+    ],
+    "current_total_registrations": 20,
+    "current_available": 8,
+    "current_unavailable": 12,
+    "old_available_heads_and_statuses_unchanged": true,
+    "preexisting_changed_files_verified": 4,
+    "old_worktrees": [
+      {
+        "path": "/workspace/scratch/995a382f988f/bible-study-guide",
+        "available": true,
+        "registration_retained": true,
+        "head_unchanged": true,
+        "status_unchanged": true,
+        "changed_file_checks": []
+      },
+      {
+        "path": "/workspace/scratch/52d6b2f661ce/bible-study-guide",
+        "available": false,
+        "registration_retained": true
+      },
+      {
+        "path": "/workspace/scratch/6b3ec4fc30aa/bible-study-guide",
+        "available": false,
+        "registration_retained": true
+      },
+      {
+        "path": "/workspace/scratch/6b3ec4fc30aa/bible-study-guide-launch",
+        "available": false,
+        "registration_retained": true
+      },
+      {
+        "path": "/workspace/scratch/6b3ec4fc30aa/book-04-numbers",
+        "available": false,
+        "registration_retained": true
+      },
+      {
+        "path": "/workspace/scratch/6b3ec4fc30aa/book-05-deuteronomy",
+        "available": false,
+        "registration_retained": true
+      },
+      {
+        "path": "/workspace/scratch/6b3ec4fc30aa/book-06-joshua",
+        "available": false,
+        "registration_retained": true
+      },
+      {
+        "path": "/workspace/scratch/6b3ec4fc30aa/pilot-tests",
+        "available": false,
+        "registration_retained": true
+      },
+      {
+        "path": "/workspace/scratch/6b3ec4fc30aa/pilot-validator",
+        "available": false,
+        "registration_retained": true
+      },
+      {
+        "path": "/workspace/scratch/995a382f988f/bible-study-guide-pilot-readiness",
+        "available": true,
+        "registration_retained": true,
+        "head_unchanged": true,
+        "status_unchanged": true,
+        "changed_file_checks": [
+          {
+            "path": "docs/PILOT-READINESS.md",
+            "bytes": 11077,
+            "sha256": "9172c4789100c7d8ae61e5efb732fc4b01200d72be47266378f5bb61245314a7"
+          },
+          {
+            "path": "docs/handoffs/04-numbers.md",
+            "bytes": 8277,
+            "sha256": "96c96aaf58f960cfcb1f4890f483ec45717d78e052dee504d950cbff6dbe2503"
+          },
+          {
+            "path": "docs/handoffs/05-deuteronomy.md",
+            "bytes": 8440,
+            "sha256": "972e9e2a6e6d56b1bd733b4016cd11aa58bc08868ec3ebbfeee11fca431f07ff"
+          },
+          {
+            "path": "docs/handoffs/06-joshua.md",
+            "bytes": 8333,
+            "sha256": "ac5edd3ef74bc3aeb6bff99f7478ec764955707f92af9df393d657cf2651806b"
+          }
+        ]
+      },
+      {
+        "path": "/workspace/scratch/a67482746331/coordinator",
+        "available": true,
+        "registration_retained": true,
+        "head_unchanged": true,
+        "status_unchanged": true,
+        "changed_file_checks": []
+      },
+      {
+        "path": "/workspace/scratch/a67482746331/numbers",
+        "available": true,
+        "registration_retained": true,
+        "head_unchanged": true,
+        "status_unchanged": true,
+        "changed_file_checks": []
+      },
+      {
+        "path": "/workspace/scratch/b39715f7f6fb/coordinator",
+        "available": true,
+        "registration_retained": true,
+        "head_unchanged": true,
+        "status_unchanged": true,
+        "changed_file_checks": []
+      },
+      {
+        "path": "/workspace/scratch/b39715f7f6fb/deuteronomy",
+        "available": true,
+        "registration_retained": true,
+        "head_unchanged": true,
+        "status_unchanged": true,
+        "changed_file_checks": []
+      },
+      {
+        "path": "/workspace/scratch/fb8f0fef7882/bible-study-guide",
+        "available": false,
+        "registration_retained": true
+      },
+      {
+        "path": "/workspace/scratch/fb8f0fef7882/review-deuteronomy",
+        "available": false,
+        "registration_retained": true
+      },
+      {
+        "path": "/workspace/scratch/fb8f0fef7882/review-joshua",
+        "available": false,
+        "registration_retained": true
+      },
+      {
+        "path": "/workspace/scratch/fb8f0fef7882/review-numbers",
+        "available": false,
+        "registration_retained": true
+      }
+    ],
+    "current_joshua_clean": true
+  },
+  "tool_usage": {
+    "available_and_used": [
+      "Connected GitHub live refs/PR reads",
+      "Hosted execution and Git remote access",
+      "Web official-source retrieval",
+      "vidIQ search and caption retrieval",
+      "Private file save/restore tools, results recorded below"
+    ],
+    "macbook_access_assumed_or_used": false,
+    "breaker": {
+      "vidiq_calls": [
+        {
+          "tool": "vidiq_youtube_search",
+          "arguments": {
+            "channelId": "UCPkTFG8FeBL6iR8YemTaMYQ",
+            "query": "Joshua",
+            "type": [
+              "video"
+            ],
+            "limit": 8
+          },
+          "result": "8 results, topical/site clips rather than a located Joshua 1–4 series. Titles alone were not used as teaching evidence.",
+          "credits_explicit": 5,
+          "receipt": "vidiq-search-joshua.json"
+        },
+        {
+          "tool": "vidiq_youtube_search",
+          "arguments": {
+            "channelId": "UCPkTFG8FeBL6iR8YemTaMYQ",
+            "query": "Rahab",
+            "type": [
+              "video"
+            ],
+            "limit": 8
+          },
+          "result": "Empty result list.",
+          "credits_explicit": 5,
+          "receipt": "vidiq-search-rahab.json"
+        },
+        {
+          "tool": "vidiq_youtube_search",
+          "arguments": {
+            "channelId": "UCPkTFG8FeBL6iR8YemTaMYQ",
+            "query": "James 2",
+            "type": [
+              "video"
+            ],
+            "limit": 6
+          },
+          "result": "6 results including official James 2:21 to 26.",
+          "credits_explicit": 5,
+          "receipt": "vidiq-search-james2.json"
+        },
+        {
+          "tool": "vidiq_video_transcript",
+          "arguments": {
+            "videoId": "ObetQndrnsI",
+            "language": "en"
+          },
+          "result": "Successful English caption retrieval; selected comparison only.",
+          "credits_explicit": 5,
+          "receipt": "vidiq-transcript-ObetQndrnsI.json"
+        }
+      ],
+      "observed_vidiq_calls": 4,
+      "observed_vidiq_credits": 20,
+      "budget_or_balance_inferred": false,
+      "web_research": "Initial routine system2 searches had incomplete topical recall; system1 and official page opens supplied official identity/index evidence. Exact raw web receipts preserved. Source watch/playlist pages were inaccessible through web, then captions retrieved through authorized vidIQ.",
+      "direct_fetch": "Original official identity/index HTML fetched using urllib.request over HTTPS with 200 responses. First attempt to use requests failed because the Python package was unavailable; no HTTP request occurred in that failed attempt.",
+      "audio_video_calls": 0
+    },
+    "missler": {
+      "web_tool_calls": 5,
+      "web_search_queries": 6,
+      "web_open_commands": 4,
+      "web_click_commands": 5,
+      "direct_https_requests": 7,
+      "direct_https_outcomes": "Four status-200 HTML acquisitions (two articles and two catalogs); three status-403 access-page responses recorded without bypass or retry.",
+      "initial_environment_failure": "The first planned direct-fetch script failed importing requests, before any HTTP request; switched to the Python standard library urllib.request.",
+      "vidiq_calls": 0,
+      "vidiq_usage_receipts": [],
+      "credit_claim": "No vidIQ calls made by this researcher; no budget or balance inferred. Root's separate Breaker researcher reports that worker's actual usage.",
+      "morris_cmi": "Not consulted; no specific creation/historical question required those sources for the selected comparison."
+    },
+    "root_web_scope": "Opened the two official article URLs independently; the official Breaker upload open returned not accessible through web. Compared privately acquired original source evidence directly.",
+    "vidiq_total_search_calls": 3,
+    "vidiq_total_transcript_calls": 1,
+    "vidiq_video_watch_calls": 0,
+    "vidiq_observed_total_credits_used": 20,
+    "credit_evidence": "Four distinct successful vidIQ receipts explicitly report five credits each. No budget or remaining balance inferred. Missler researcher made no vidIQ call."
+  },
+  "historical_scope_preserved": {
+    "independent_review_totals": {
+      "assigned_verses": 432,
+      "resolved_findings": 13,
+      "deferred_findings": 10,
+      "blocking_findings": 0,
+      "unresolved_major": "NUM-REV-006"
+    },
+    "numbers_and_deuteronomy_branches_not_modified": true,
+    "historical_review_and_qa_records_not_modified": true,
+    "immutable_kjv_sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5",
+    "partial_books_registered": false,
+    "canonical_ids_preserved": [
+      "P0674",
+      "P0687",
+      "P0688"
+    ],
+    "shared_scripts_edition_inputs_generated_outputs_and_finished_assets_unchanged": true,
+    "rebuild_filename": "Bible-Study-Guide-1.3.0-rebuild-2026-12-04.zip",
+    "rebuild_sha256": "279b4829b4152bf74f20f9888222ae44b87b1e2f3d4498a8cfd4e3493097728d",
+    "rebuild_source": "9de1d979154857b741279bcd55511ee9fa8fd272",
+    "historical_archive_and_frozen_rebuild_separate": true,
+    "historical_full_edition_browser_pdf_archive_checks_repeated": false
+  },
+  "next_action": {
+    "assignment": "Numbers1–4 visual production and independent visual review",
+    "contract": "docs/PILOT-TEACHER-COMPARISON.md#next-separately-bounded-assignment-numbers-14-visuals",
+    "status": "not begun",
+    "anticipated_assets": [
+      "assets/paintings/numbers-01.jpg",
+      "assets/paintings/numbers-02.jpg",
+      "assets/paintings/numbers-03.jpg",
+      "assets/paintings/numbers-04.jpg",
+      "assets/numbers-camp-and-departure-order.svg",
+      "assets/numbers-levitical-service-and-counts.svg"
+    ],
+    "source_followup_priority": "Newly supplied authorized missing teacher evidence takes canonical priority for a separately bounded source follow-up: Numbers, Deuteronomy, then Joshua; no unchanged failed-search loops.",
+    "stopping_point": "Stop after Numbers1–4 visual production, independent actual visual review, private master preservation and verified book/coordinator checkpoint. No other-book production, chapter5+, offline chapter edition, integration or release.",
+    "automatic_next_chat_prompt_required": true
+  },
+  "coordinator_review": {
+    "status": "PASS",
+    "reviewer": "/root/evidence_review",
+    "checks_passed": 40,
+    "report_filename": "joshua-coordinator-continuity-final.json",
+    "report_sha256": "3e5c6b4dc087dd10c7fb29914f9ca1ba506820aa74153dc31923d90afe8cad13",
+    "report": {
+      "schema_version": 1,
+      "reviewer": "/root/evidence_review",
+      "reviewed": "2026-12-05",
+      "timezone": "America/Boise",
+      "result": "PASS",
+      "checks_passed": 40,
+      "checks": [
+        {
+          "id": "live-baselines",
+          "result": "PASS",
+          "evidence": "Current main instructions/start 91dc996f2460d11348bf7cadc4a9c29cfffcf5fa and actual Joshua start c1fb0bbf03ac0bc816afce50332bc98be47ef970 remain explicitly identified; historical SHAs are not reset instructions."
+        },
+        {
+          "id": "coordinator-owned-paths",
+          "result": "PASS",
+          "evidence": "Full diff and new QA inspected; exactly eleven owned documentation paths changed, with no code, manuscript or asset integration."
+        },
+        {
+          "id": "diff-format",
+          "result": "PASS",
+          "evidence": "git diff --check passes after the final spacing cleanup."
+        },
+        {
+          "id": "six-field-coordinator-handoff",
+          "result": "PASS",
+          "evidence": "All six handoff fields reflect actual starts, completed work, open findings/preservation, decisions, sources and next action."
+        },
+        {
+          "id": "book-handoff-snapshot",
+          "result": "PASS",
+          "evidence": "Coordinator Joshua handoff retains every published book-handoff byte as its prefix and adds only the explicit remote-publication snapshot."
+        },
+        {
+          "id": "eight-published-book-identities",
+          "result": "PASS",
+          "evidence": "All eight remote published book file byte sizes/SHA-256 identities match the separately accepted identities and coordinator QA."
+        },
+        {
+          "id": "remote-book-identity",
+          "result": "PASS",
+          "evidence": "Independent live ls-remote and GitHub fetch_commit confirm ac5e0f417804639c94a287b6aad365c18f0657b8; fetched Git object parent c1fb0bbf03ac0bc816afce50332bc98be47ef970 and tree 06c83273ace4d2af15b5787f44d936faf7703f5a match."
+        },
+        {
+          "id": "other-remote-heads-tags",
+          "result": "PASS",
+          "evidence": "Complete live head/tag set matches the prepublication receipt, allowing only the recorded Joshua head advance. Main/Numbers/Deuteronomy, both other heads and both historical tags are unchanged before coordinator publication."
+        },
+        {
+          "id": "open-pr-inspection",
+          "result": "PASS",
+          "evidence": "Independent GitHub search_prs query for repo:bentlema/bible-study-guide is:open returned an empty issue list; no open task PR found."
+        },
+        {
+          "id": "old-worktree-registrations",
+          "result": "PASS",
+          "evidence": "All eighteen older worktree registrations remain present; six available and twelve unavailable states unchanged."
+        },
+        {
+          "id": "old-available-worktrees",
+          "result": "PASS",
+          "evidence": "All six available older worktrees retain their initial HEAD and exact status output."
+        },
+        {
+          "id": "preexisting-changed-files",
+          "result": "PASS",
+          "evidence": "All four preexisting changed files retain their original byte counts and SHA-256 hashes; independently verified after the coordinator draft."
+        },
+        {
+          "id": "new-worktree-and-local-commit-continuity",
+          "result": "PASS",
+          "evidence": "Two new worktrees bring the total to twenty; published Joshua worktree is clean. The original unpublished local commit remains reachable on its original branch and has the published tree."
+        },
+        {
+          "id": "historical-evidence-unchanged",
+          "result": "PASS",
+          "evidence": "Historical pilot tooling/launch/draft/review and Numbers/Deuteronomy QA records, earlier book handoffs, provenance and asset-inventory policy remain unchanged."
+        },
+        {
+          "id": "immutable-implementation-and-assets",
+          "result": "PASS",
+          "evidence": "Immutable KJV, validator/resolver implementation, finished assets and shared generated reading inputs remain unchanged; no historical full-edition suite rerun claimed."
+        },
+        {
+          "id": "canonical-isolation",
+          "result": "PASS",
+          "evidence": "Partial books remain outside edition configuration and canonical aggregates; P0674/P0687/P0688 and source registers remain untouched."
+        },
+        {
+          "id": "source-result-consistency",
+          "result": "PASS",
+          "evidence": "QA and current summaries retain thirteen inventory entries, three teaching-content sources, ten discovery/access-only entries and five comparisons, matching the accepted book record."
+        },
+        {
+          "id": "source-locator-consistency",
+          "result": "PASS",
+          "evidence": "Exact Breaker four caption starts/following start and fourteen context entries, both Missler selected paragraph/note scopes, and entry-start limitations remain accurate."
+        },
+        {
+          "id": "finding-continuity",
+          "result": "PASS",
+          "evidence": "Both Joshua findings remain minor/deferred with exact later dispositions; all historical totals remain 13 resolved, 10 deferred, zero blocking, including unresolved major NUM-REV-006."
+        },
+        {
+          "id": "validation-evidence-consistency",
+          "result": "PASS",
+          "evidence": "QA validation object exactly matches accepted book evidence: 83 verses, 398 reference strings, zero issues, fourteen checked inputs and three implementation identities. No rerun needed or performed in coordinator review."
+        },
+        {
+          "id": "separate-review-boundary",
+          "result": "PASS",
+          "evidence": "The 64-check independent source/evidence review and exact seven-check mechanical confirmation are accurately reported; structural validation does not inspect the added comparison record or certify interpretation."
+        },
+        {
+          "id": "joshua-private-preservation",
+          "result": "PASS",
+          "evidence": "QA preservation object exactly matches accepted book evidence and independently checked actual save/restore: 541470-byte ZIP, 52 members, 49 payloads/2196655 bytes, 51 checksums, one retained durable copy, fully_preserved false."
+        },
+        {
+          "id": "earlier-preservation-gaps",
+          "result": "PASS",
+          "evidence": "Numbers and Deuteronomy retain their exact separate bundle filenames/hashes and one-copy gaps; rechecked_this_task is false, avoiding a false claim of fresh restoration."
+        },
+        {
+          "id": "coverage-limits",
+          "result": "PASS",
+          "evidence": "No full chapter/session/series, audiovisual, whiteboard, source-image, independent lexical or archaeological comparison is implied; chapter 1 absence and limited chapter 3 coverage remain explicit."
+        },
+        {
+          "id": "vidiq-usage",
+          "result": "PASS",
+          "evidence": "Three actual searches and one English-caption retrieval, 20 observed credits, no inferred budget/balance, match the accepted receipt-based evidence."
+        },
+        {
+          "id": "successor-and-reading-attribution",
+          "result": "PASS",
+          "evidence": "Actual owner, source contributors and reviewer remain separately named; reading scopes 181/102/138/147 are not merged or attributed to prior workers."
+        },
+        {
+          "id": "current-scheduling",
+          "result": "PASS",
+          "evidence": "Current entry points consistently name Numbers 1–4 visual production and independent visual review. Earlier Numbers/Deuteronomy/Joshua scheduling language is explicitly historical or superseded."
+        },
+        {
+          "id": "historical-book-scope-supersession",
+          "result": "PASS",
+          "evidence": "Current main explicitly distinguishes the future visual assignment from the completed Numbers source task whose older handoff excluded artwork; earlier book handoffs and review bytes are not rewritten."
+        },
+        {
+          "id": "visual-plan-paths",
+          "result": "PASS",
+          "evidence": "Next assignment matches actual published Numbers plans: four reader JPEGs and two exact SVG filenames, plus existing plan fragments, separate new visual-validation evidence and handoff."
+        },
+        {
+          "id": "painting-constraints",
+          "result": "PASS",
+          "evidence": "Future production retains actual watercolor/engraved-pen style, landscape/no lettering limits, census representation, neutral camp geometry, silver by weight and coherent completed-covering scene constraints."
+        },
+        {
+          "id": "diagram-counts-and-order",
+          "result": "PASS",
+          "evidence": "Future deterministic diagrams preserve separate 22300/22000 figures, redemption arithmetic, 2750/2630/3200=8580 service totals, ages 25 versus 30–50, priest/Levite duties, camp sides and unresolved separate ark-leading notice."
+        },
+        {
+          "id": "future-six-numbers-findings",
+          "result": "PASS",
+          "evidence": "All six Numbers questions and their qualifications remain open; future imagery must not silently settle demographics, names, ages, repeated census administration or departure/ark relationships."
+        },
+        {
+          "id": "independent-visual-acceptance",
+          "result": "PASS",
+          "evidence": "The next contract requires a separately named reviewer to inspect four final JPEGs and both rendered SVGs, with actual hashes/provenance and matching acceptance records; a plan or structural PASS is insufficient."
+        },
+        {
+          "id": "future-master-preservation",
+          "result": "PASS",
+          "evidence": "New original masters and unique dependencies require a separate incremental private bundle, original-relative-path provenance, byte hashes, actual copy counts and restore verification; existing source bundles/archive/rebuild stay separate."
+        },
+        {
+          "id": "future-live-ownership",
+          "result": "PASS",
+          "evidence": "Future production begins with live-state/tool/schema inspection, real successor, content start, exact paths and contract; a new shared generator needs explicit coordinator ownership."
+        },
+        {
+          "id": "bounded-stop",
+          "result": "PASS",
+          "evidence": "No visual production occurred in this Joshua source milestone. Next visual milestone stops before other-book visuals, chapter 5+, offline chapter editions, integration or release."
+        },
+        {
+          "id": "new-source-priority",
+          "result": "PASS",
+          "evidence": "Newly supplied authorized missing teacher evidence has canonical priority for a bounded follow-up; unchanged failed access routes are not repeated."
+        },
+        {
+          "id": "public-private-boundary",
+          "result": "PASS",
+          "evidence": "No private retained-file/backing-file IDs, upload tokens, raw captions, full HTML or selected third-party source extracts are added to public coordinator evidence. This review report contains no private absolute paths."
+        },
+        {
+          "id": "continuation-prompt-and-self-reference",
+          "result": "PASS",
+          "evidence": "Automatic next-chat prompt requirement persists with actual published book checkpoints, live main inspection, preservation and next action; QA correctly avoids claiming its own unpublished coordinator SHA."
+        },
+        {
+          "id": "review-clarifications-resolved",
+          "result": "PASS",
+          "evidence": "Historical Deuteronomy ownership label and explicit book/coordinator later-disposition pointer were corrected and independently verified; no unresolved acceptance defect remains."
+        }
+      ],
+      "coordination_start_commit": "91dc996f2460d11348bf7cadc4a9c29cfffcf5fa",
+      "published_book": {
+        "branch": "book/06-joshua",
+        "commit": "ac5e0f417804639c94a287b6aad365c18f0657b8",
+        "parent": "c1fb0bbf03ac0bc816afce50332bc98be47ef970",
+        "tree": "06c83273ace4d2af15b5787f44d936faf7703f5a"
+      },
+      "reviewed_coordinator_markdown_identities": [
+        {
+          "path": "docs/PROJECT-CONTEXT.md",
+          "bytes": 27554,
+          "sha256": "a0cb2d0fa2fad7be5d9c5daa63e5efb3c9d87851b7941c60f753f43a6564a023"
+        },
+        {
+          "path": "docs/STATUS.md",
+          "bytes": 27046,
+          "sha256": "4ab99c17526e51e3d82b52f65c13f3bee18563164fe6fee853630f44375ad081"
+        },
+        {
+          "path": "docs/WORKFLOW.md",
+          "bytes": 14070,
+          "sha256": "f41b64732e222b6ee5298d62aad201c74e5c5e5eeb55e5768f80ab992620af33"
+        },
+        {
+          "path": "source/PROJECT-PLAN.md",
+          "bytes": 8603,
+          "sha256": "29f9a49c2df9884fd21c960f7d4dc7ba851909203ab085e4c290fb3c37e2883f"
+        },
+        {
+          "path": "docs/handoffs/00-coordination.md",
+          "bytes": 61542,
+          "sha256": "9f85a45dbd9b882dbf041a5f018df7d31720090f484dea5f24ce586c99ae3cf4"
+        },
+        {
+          "path": "docs/handoffs/06-joshua.md",
+          "bytes": 15732,
+          "sha256": "70cde6de438bd4a94d1578cadba3e18c468dae57c69eafa2fea55d2e7d8775fb"
+        },
+        {
+          "path": "docs/PILOT-TEACHER-COMPARISON.md",
+          "bytes": 39241,
+          "sha256": "fb2ed1b1333bac8028ae66c606564a66125cf7133f2fd616fb0531615a6d8b8a"
+        },
+        {
+          "path": "docs/BUILD-VALIDATION.md",
+          "bytes": 44283,
+          "sha256": "dd941cef4e30cebe133123b85e0093cf6a16a51ae74630079657bceffaace0c3"
+        },
+        {
+          "path": "docs/PILOT-READINESS.md",
+          "bytes": 14650,
+          "sha256": "484d261d83e00b7cd1a68ebe6597459571676f37deca7c744311951a832b6e78"
+        },
+        {
+          "path": "docs/PILOT-REVIEW.md",
+          "bytes": 8794,
+          "sha256": "9ef99607e098fb17ad8ded315c123d100617d381e1bf7b6f72616150cd37cbb1"
+        }
+      ],
+      "qa_projection_identity": {
+        "path": "docs/qa/joshua-teacher-comparison-2026-12-05.json",
+        "method": "All top-level QA fields except coordinator_review and coordinator_acceptance_status; JSON UTF-8 with keys sorted, compact separators and ensure_ascii false. Final QA file hash/status excluded to avoid self-reference.",
+        "excluded_fields": [
+          "coordinator_review",
+          "coordinator_acceptance_status"
+        ],
+        "bytes": 29151,
+        "sha256": "4f0d3da6f46fb9654a210cc79b3b80d2d27d29b84eaadfe55462d7f0b9c96b07"
+      },
+      "remote_refs_before_coordinator_publication": {
+        "refs/heads/book/04-numbers": "5b49a18f680658a2082c7ce98318732f427e5160",
+        "refs/heads/book/05-deuteronomy": "811a67ea0af78399434df9b20944bf410816e4c7",
+        "refs/heads/book/06-joshua": "ac5e0f417804639c94a287b6aad365c18f0657b8",
+        "refs/heads/coordinator/pilot-readiness": "2234e00ec48c9dd77e051ad3bc826fce22748272",
+        "refs/heads/main": "91dc996f2460d11348bf7cadc4a9c29cfffcf5fa",
+        "refs/heads/migration/v1.3.0": "fc485cb97771868731d108150aee085178c0468a",
+        "refs/tags/v1.3.0": "56433c805834a151bf970dae9e9d2596bd91df5a",
+        "refs/tags/v1.3.0-rebuild-2026-12-04": "9de1d979154857b741279bcd55511ee9fa8fd272"
+      },
+      "open_pr_count_at_independent_inspection": 0,
+      "worktree_continuity": {
+        "old_registrations_retained": 18,
+        "old_available": 6,
+        "old_unavailable": 12,
+        "new_worktrees": 2,
+        "current_total_registrations": 20,
+        "old_available_heads_and_statuses_unchanged": true,
+        "preexisting_changed_files": [
+          {
+            "path": "docs/PILOT-READINESS.md",
+            "bytes": 11077,
+            "sha256": "9172c4789100c7d8ae61e5efb732fc4b01200d72be47266378f5bb61245314a7"
+          },
+          {
+            "path": "docs/handoffs/04-numbers.md",
+            "bytes": 8277,
+            "sha256": "96c96aaf58f960cfcb1f4890f483ec45717d78e052dee504d950cbff6dbe2503"
+          },
+          {
+            "path": "docs/handoffs/05-deuteronomy.md",
+            "bytes": 8440,
+            "sha256": "972e9e2a6e6d56b1bd733b4016cd11aa58bc08868ec3ebbfeee11fca431f07ff"
+          },
+          {
+            "path": "docs/handoffs/06-joshua.md",
+            "bytes": 8333,
+            "sha256": "ac5edd3ef74bc3aeb6bff99f7478ec764955707f92af9df393d657cf2651806b"
+          }
+        ],
+        "published_joshua_clean": true
+      },
+      "allowed_mechanical_completion": [
+        "Embed this sanitized report in coordinator_review and update coordinator_acceptance_status to the actual accepted result.",
+        "Confirm the ten Markdown identities and nonrecursive QA projection after report insertion before publication.",
+        "Publish coordinator documentation without force against the freshly inspected expected main head; separately verify actual remote commit/parent/tree and final live refs."
+      ],
+      "limits": [
+        "This coordinator review reuses the accepted source/evidence/restore checks and unchanged validation identities; it performs no new teacher-source acquisition, source comparison, visual production or validator run.",
+        "All private source bundles still have a second independent durable-copy gap; source comparison remains selected and findings remain deferred.",
+        "The Numbers visual contract is planning for the next bounded milestone, not evidence that production or visual review occurred.",
+        "Actual coordinator publication and final postpublication ref/tree/clean-worktree verification remain separate."
+      ]
+    }
+  },
+  "self_publication_note": "The coordinator commit cannot contain its own SHA. After publication, inspect live main and the final user handoff for that actual commit; this record names the preceding coordinator and published book commits."
+}

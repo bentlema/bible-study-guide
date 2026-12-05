@@ -625,6 +625,27 @@ The comparison JSON and handoff are not pilot-validator inputs. Separate source 
 
 Evidence: [Numbers source-comparison checkpoint](qa/numbers-teacher-comparison-2026-12-04.json), [book record](https://github.com/bentlema/bible-study-guide/blob/5b49a18f680658a2082c7ce98318732f427e5160/source/data/comparison-numbers-01-04.json), and [Numbers handoff](handoffs/04-numbers.md).
 
+## Checkpoint 12 — Deuteronomy initial official-source comparison, 2026-12-05
+
+This entry records the already published Deuteronomy checkpoint `811a67ea0af78399434df9b20944bf410816e4c7`, tree `bc45eb8b213f49c52eb84c3cb443036bb5422fc9`, from [existing evidence](qa/deuteronomy-teacher-comparison-2026-12-05.json). No Deuteronomy check was rerun in the Joshua task. Its fresh-at-that-checkpoint validation passed 161 verses / 429 reference strings / zero issues; separate evidence, coordinator and continuity reviews passed 38, 30 and 19 checks respectively. Selected coverage is three teaching sources and six comparisons, with both findings deferred and no substantive exposition change. Its private bundle has one saved/exact-version-restored copy, 43 members and 40 payload files; the second independent copy remains pending. Historical raw evidence is unchanged.
+
+## Checkpoint 13 — Joshua initial official-source comparison, 2026-12-05
+
+Current coordinator start: `91dc996f2460d11348bf7cadc4a9c29cfffcf5fa`; actual book start: `c1fb0bbf03ac0bc816afce50332bc98be47ef970`. Published Joshua: [ac5e0f417804639c94a287b6aad365c18f0657b8](https://github.com/bentlema/bible-study-guide/commit/ac5e0f417804639c94a287b6aad365c18f0657b8), tree `06c83273ace4d2af15b5787f44d936faf7703f5a`. Remote parent/ref/tree match the accepted tree. Only the eight recorded book paths changed; all manuscript exposition and historical independent-review bytes remain unchanged. The three source records, dated audit metadata, Source notes and new comparison record preserve actual selected scope and both deferred findings.
+
+| Executed check | Actual result |
+|---|---|
+| Required explicit Joshua 1–4 validation | PASS; 83 expected/mapped/audited verses, 398 reference strings, zero issues |
+| Fresh report identity | `pilot-joshua-1-4.json`, SHA-256 `871bf005778594be350bfc485d1c7d4c75e4a4c2292e281d0276f6c07a02f5f6` |
+| Continued applicability | All 14 checked inputs and 3 implementation identities match; later acceptance/handoff edits are outside those inputs |
+| Separate evidence review | 64 checks passed: 38 source/continuity, 20 actual save/restore and 6 final diff/status; 7 mechanical confirmation checks passed |
+| Source coverage | 13 inventory entries: 3 selected teaching sources and 10 discovery/access-only; 5 comparisons; no complete chapter/session/series or audiovisual review |
+| Actual vidIQ receipts | 3 searches + 1 caption retrieval; 20 explicitly reported credits, no budget/balance inferred |
+| Private save and exact-version restore | 541,470 bytes, SHA-256 `00f9e300b0e344696482fc8bded8b3b7f736fda6023bdfd54908cdf6c0fb82d8`; all 52 members, 49 payloads / 2,196,655 bytes and 51 checksum entries verified |
+| Preservation limit | One independent durable copy verified, two required; `fully_preserved: false` |
+
+The pilot validator does not read the added comparison record or certify interpretation; separate actual evidence establishes acceptance. The complete sanitized review is in the book comparison record; [coordinator evidence](qa/joshua-teacher-comparison-2026-12-05.json) records publication and continuity. Historical Numbers/Deuteronomy QA, immutable KJV, shared implementation, edition inputs, canonical IDs, completed assets and archives remain unchanged. No prior full-edition/browser/PDF/archive suite was repeated because those inputs did not change.
+
 ## Next coordinator checkpoint
 
-Follow [PILOT-TEACHER-COMPARISON.md](PILOT-TEACHER-COMPARISON.md) for **Deuteronomy 1–4 official teacher-source access and initial comparison**, as a separately bounded future assignment. Numbers’ six findings and missing-source backlog remain visible; authorized new Numbers content can receive targeted follow-up first. Its second independent durable private copy must be verified when an authorized destination is available. Joshua comparison, later chapters, paintings/diagrams, offline rendering and complete-book integration remain separate. Automatically provide a next-chat prompt with the actual latest coordinator/book commits and preservation gap after each completed milestone.
+Follow [the current continuation contract](PILOT-TEACHER-COMPARISON.md#next-separately-bounded-assignment-numbers-14-visuals) for **Numbers 1–4 visual production and independent visual review**. Inspect live state, actual plans and capabilities, record exact ownership and establish acceptance before producing anything. All ten historical findings and fuller teacher-access backlogs remain visible; new authorized missing evidence takes canonical priority for bounded follow-up. All three private bundles need second independent durable copies when an authorized destination exists. No visual production began in the Joshua source milestone. Other-book production, later chapters, offline pilot editions, integration and release remain separate. Automatically provide the next-chat prompt after publication.

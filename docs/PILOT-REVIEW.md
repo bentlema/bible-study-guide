@@ -11,8 +11,7 @@ with `complete-with-open-findings`: 13 findings resolved, 10 deferred, no blocki
 finding. NUM-REV-006 remains major and deferred. See
 [the review evidence](qa/pilot-review-2026-12-04.json) for exact commits, hashes
 and reviewer scope. The instructions below preserve the contract followed; they
-do not assign another review of unchanged inputs. The next separately bounded
-action is [Numbers 1–4 source comparison](PILOT-TEACHER-COMPARISON.md).
+do not assign another review of unchanged inputs. At that historical checkpoint, Numbers 1–4 source comparison was next. The three subsequent initial comparisons are now published; see the [current source checkpoints and next Numbers visual assignment](PILOT-TEACHER-COMPARISON.md). Historical review records remain unchanged; later finding dispositions live in separate comparison evidence.
 
 Read current shared coordination documents from live `main`, then read each
 book's manuscript, data fragments and author handoff from its published book
