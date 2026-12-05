@@ -100,6 +100,38 @@ export function validateManuscriptReferences(markdown, {resolve, sourceIds, dete
   }
 }
 
+// Navigation groups consume the authoritative resolver's ordered verse rows.
+// They do not parse reference syntax. A chapter boundary or a gap starts a new
+// local passage; canonical order is deliberately not imposed on a citation.
+export function groupResolvedPassages(rows, D) {
+  assert(Array.isArray(rows) && rows.length > 0, 'Cannot group an empty resolved citation.');
+  const groups = [];
+  for (const row of rows) {
+    assert(D.books.includes(row.book) && D.verses[row.book]?.[row.c]?.[row.v] === row.text,
+      'Passage grouping requires verified authoritative verse rows.');
+    const previous = groups.at(-1)?.rows.at(-1);
+    if (!previous || row.book !== previous.book || row.c !== previous.c || row.v !== previous.v + 1) {
+      groups.push({rows: []});
+    }
+    groups.at(-1).rows.push(row);
+  }
+  const key = row => `${D.books.indexOf(row.book) + 1}-${row.c}-${row.v}`;
+  for (const group of groups) {
+    const first = group.rows[0], last = group.rows.at(-1);
+    group.keys = group.rows.map(key);
+    group.target = `verse-${group.keys[0]}`;
+    const completeChapter = first.v === 1 && last.v === Object.keys(D.verses[first.book][first.c]).length;
+    group.label = `${first.book} ${first.c}${completeChapter ? '' : ':' + first.v + (last.v === first.v ? '' : '–' + last.v)}`;
+  }
+  assert(same(groups.flatMap(group => group.keys), rows.map(key)), 'Passage grouping changed resolved coverage/order.');
+  return groups;
+}
+
+export function citationReturnLabel({id, context, reference}) {
+  assert(/^reference-\d+$/.test(id) && context && reference, 'Return links need real context and a stable occurrence.');
+  return `${context} · citation ${id.slice('reference-'.length)} — ${reference}`;
+}
+
 function verifyCorpus(raw, D) {
   assert(sha(raw) === KJV_HASH && D.source_sha256 === KJV_HASH, 'Immutable KJV identity mismatch.');
   assert(D.books.length === 66 && D.books[3] === 'Numbers' && D.chapters[3] === 36,
@@ -194,11 +226,12 @@ export async function buildPilot({configPath, bookRoot, sharedRoot, outputDir, m
   assert(sha(configBytes) === tooling.find(x => x.path === 'source/pilots/numbers-01-04.json').sha256,
     'Selected configuration differs from committed tooling configuration.');
   assert(process.versions.node.startsWith('24.'), 'Use the recorded Node 24 environment.');
-  const require = createRequire(path.join(TOOL_ROOT, 'source/package.json'));
+  const dependencyRoot = path.resolve(process.env.BSG_PILOT_DEPENDENCY_ROOT || path.join(TOOL_ROOT, 'source/node_modules'));
+  const require = createRequire(path.join(dependencyRoot, '__pilot_dependency_resolution__.cjs'));
   for (const dependency of ['marked','playwright']) {
-    const installed = path.join(TOOL_ROOT,'source/node_modules',dependency);
+    const installed = path.join(dependencyRoot,dependency);
     assert(fs.existsSync(path.join(installed,'package.json')), `Missing local build dependency: ${dependency}; install the recorded lockfile.`);
-    assert(within(installed,fs.realpathSync(require.resolve(dependency))), `Build dependency resolved outside local installation: ${dependency}`);
+    assert(within(fs.realpathSync(installed),fs.realpathSync(require.resolve(dependency))), `Build dependency resolved outside the explicit installation: ${dependency}`);
   }
   const markedPackage = require('marked/package.json');
   const playwrightPackage = require('playwright/package.json');
@@ -243,20 +276,31 @@ export async function buildPilot({configPath, bookRoot, sharedRoot, outputDir, m
 
   const verses = new Map(), citations = [], sourceCitations = [];
   const verseKey = v => `${D.books.indexOf(v.book)+1}-${v.c}-${v.v}`;
-  function addVerses(reference) {
+  function resolveCitation(reference) {
     // The existing detector recognizes comma-separated named-book citations,
     // whereas the authoritative resolver uses semicolons between named books.
     // Normalize only that separator; all range/chapter/verse parsing is unchanged.
-    const rows = resolve(reference.replace(namedBookComma,'; '));
-    for (const row of rows) verses.set(verseKey(row), row);
-    return rows.map(verseKey);
+    return resolve(reference.replace(namedBookComma,'; '));
   }
-  const assignedKeys = addVerses('Numbers 1-4');
+  function addVerses(reference) {
+    const rows = resolveCitation(reference);
+    for (const row of rows) verses.set(verseKey(row), row);
+    return rows;
+  }
+  const assignedKeys = addVerses('Numbers 1-4').map(verseKey);
   assert(assignedKeys.length === 188, 'Expected all 188 assigned verses.');
   function referenceLink(reference, context) {
-    const keys = addVerses(reference), id = `reference-${citations.length+1}`;
-    citations.push({id,reference,context,keys});
-    return `<a class="scripture-link" id="${id}" href="#verse-${keys[0]}" data-reference="${esc(reference)}" data-verse-keys="${keys.join(' ')}">${esc(reference)}</a>`;
+    const rows = addVerses(reference), keys = rows.map(verseKey), id = `reference-${citations.length+1}`;
+    const passages = groupResolvedPassages(rows, D);
+    const citation = {id,reference,context,keys,passages};
+    citation.returnLabel = citationReturnLabel(citation);
+    citations.push(citation);
+    // Preserve the original text, fragment and first destination. Additional
+    // phrasing-content controls are siblings, so citations inside paragraphs,
+    // headings, table cells and emphasis never acquire nested anchors/blocks.
+    const original = `<a class="scripture-link" id="${id}" href="#verse-${keys[0]}" data-reference="${esc(reference)}" data-verse-keys="${keys.join(' ')}" data-passage-count="${passages.length}" data-return-context="${esc(context)}">${esc(reference)}</a>`;
+    const choices = passages.length > 1 ? `<span class="passage-navigation" data-navigation="passages" role="group" aria-label="Passages for citation ${citations.length}"><span class="passage-prompt">Passages:</span> ${passages.map((passage, i) => `<a class="passage-link" id="${id}-passage-${i+1}" href="#${passage.target}" data-origin="${id}" data-verse-keys="${passage.keys.join(' ')}">${esc(passage.label)}</a>`).join(' · ')}</span>` : '';
+    return original + choices;
   }
   function sourceLink(id, context) {
     assert(sourceIds.has(id), `Unknown source marker: ${id}`);
@@ -264,12 +308,12 @@ export async function buildPilot({configPath, bookRoot, sharedRoot, outputDir, m
     sourceCitations.push({id,origin,context});
     return `<a class="source-link" id="${origin}" href="#source-${id}">[source:${id}]</a>`;
   }
-  function linkText(text, context) {
+  function linkText(text, context, sourceContext = context) {
     text=display(text);
     let result = '', cursor = 0;
     // Protect source markers while passing all reference candidates to the single resolver.
     for (const marker of text.matchAll(/\[source:([^\]]+)\]/g)) {
-      result += linkReferences(text.slice(cursor, marker.index), context) + sourceLink(marker[1], context);
+      result += linkReferences(text.slice(cursor, marker.index), context) + sourceLink(marker[1], sourceContext);
       cursor = marker.index + marker[0].length;
     }
     return result + linkReferences(text.slice(cursor), context);
@@ -302,17 +346,24 @@ export async function buildPilot({configPath, bookRoot, sharedRoot, outputDir, m
       const labeled=body.replace(/<td(\s[^>]*)?>/g, (_tag,attrs='')=>`<td${attrs} data-label="${esc(headers[cell++%headers.length])}">`);
       return `<table${headers.length>=3?' class="wide-table"':''}>${labeled}</table>`;
     });
-    let section = 0;
+    const headingTitles = [...responsive.matchAll(/<h[1-6]>([\s\S]*?)<\/h[1-6]>/g)].map(match => decode(match[1].replace(/<[^>]*>/g, '')));
+    let section = 0, context = `Chapter ${chapter}`;
     const html = responsive.split(/(<[^>]*>)/g).map(part => {
       if (part.startsWith('<')) {
-        if (/^<h[1-6]>$/.test(part)) return part.replace('>',` id="chapter-${chapter}-section-${++section}">`);
+        if (/^<h[1-6]>$/.test(part)) {
+          context = `Chapter ${chapter} — ${headingTitles[section]}`;
+          return part.replace('>',` id="chapter-${chapter}-section-${++section}">`);
+        }
         return part;
       }
-      return linkText(decode(part), `Chapter ${chapter}`);
+      return linkText(decode(part), context, `Chapter ${chapter}`);
     }).join('');
     // Rendering changes markup only; every original Markdown text node is retained.
     const textOnly = h => decode(h.replace(/<[^>]*>/g,'')).replace(/\s+/g,' ').trim();
-    assert(textOnly(baseline) === textOnly(html), `Manuscript text changed during composition: ${name}`);
+    // Only explicitly marked new navigation annotations are excluded; original
+    // source notes, table labels and all citation wording remain in this check.
+    const withoutNavigation = html.replace(/<span class="passage-navigation"[^>]*><span class="passage-prompt">Passages:<\/span> [\s\S]*?<\/span>/g, '');
+    assert(textOnly(baseline) === textOnly(withoutNavigation), `Manuscript text changed during composition: ${name}`);
     manuscriptChecks.push({path:name,sha256:sha(B.get(name)),rendered_plaintext_sha256:sha(textOnly(baseline)),
       rendered_fragment_sha256:sha(html),headings:section,reading_map:true,study_questions:true,source_notes:true});
     const status = `<aside class="current-status" aria-label="Current status beside preserved source notes"><strong>Current pilot status.</strong> The source notes below are preserved from the earlier manuscript stage. Their pending-art and pending-rendering wording is historical. Four paintings and two diagrams are now accepted; this HTML page has its own separate layout and offline checks. The six editorial questions and fuller teacher comparison remain open.</aside>`;
@@ -347,13 +398,26 @@ export async function buildPilot({configPath, bookRoot, sharedRoot, outputDir, m
     const x=a[0].split('-').map(Number),y=b[0].split('-').map(Number);
     return x[0]-y[0] || x[1]-y[1] || x[2]-y[2];
   });
-  const citationsByFirst = new Map();
-  for (const c of citations) { const key=c.keys[0]; if(!citationsByFirst.has(key)) citationsByFirst.set(key,[]); citationsByFirst.get(key).push(c); }
+  const citationsByVerse = new Map();
+  for (const citation of citations) for (const key of citation.keys) {
+    if (!citationsByVerse.has(key)) citationsByVerse.set(key, []);
+    citationsByVerse.get(key).push(citation);
+  }
+  for (const returns of citationsByVerse.values()) {
+    assert(new Set(returns.map(c => c.id)).size === returns.length, 'Duplicate citation return destination.');
+    assert(new Set(returns.map(c => c.returnLabel)).size === returns.length, 'Indistinguishable citation return labels.');
+  }
+  const scriptureGroups = [...new Map(sortedVerses.map(([, v]) => {
+    const number = D.books.indexOf(v.book) + 1;
+    return [`${number}-${v.c}`, {id:`scripture-${number}-${v.c}`, label:`${v.book} ${v.c}`, assigned:number === 4 && v.c <= 4}];
+  })).values()];
+  assert(scriptureGroups.length === 38, 'Existing Scripture chapter group inventory changed.');
+  const scriptureIndex = `<details class="scripture-index" id="scripture-index"><summary>Browse ${scriptureGroups.length} Scripture chapters</summary><nav aria-label="Local Scripture chapter index"><p>Numbers 1–4 are complete assigned chapters. Other groups contain supporting Scripture and may include only the cited ranges.</p><ul>${scriptureGroups.map(group => `<li><a href="#${group.id}" data-scripture-group="${group.id}">${esc(group.label)} <span>${group.assigned ? 'complete assigned chapter' : 'supporting Scripture'}</span></a></li>`).join('')}</ul></nav></details>`;
   let lastGroup='';
-  const scriptureHTML=`<section id="scripture" class="pilot-section scripture-appendix"><p class="eyebrow">LOCAL KJV PURE CAMBRIDGE EDITION</p><h2>Scripture for this pilot</h2><p>All <strong>188 assigned verses</strong> and every resolved supporting verse used by the displayed manuscripts, visual notes, findings and source appendix are included: <strong>${verses.size} unique verses</strong>. Text is separate from commentary. Supplied words marked by brackets in the corpus appear in <em>italics</em>; the source bytes remain unchanged. Some supporting chapters are represented only by the cited ranges; verse labels show where gaps occur.</p><p>Each reference includes its complete resolved range. Return links are grouped under the first verse of each citation. <a href="#contents">Return to reading contents</a>.</p>${sortedVerses.map(([key,v])=>{
-    const group=`${v.book} ${v.c}`,head=group!==lastGroup?`<h3 class="scripture-chapter" id="scripture-${D.books.indexOf(v.book)+1}-${v.c}">${esc(group)}</h3>`:'';lastGroup=group;
-    const returns=citationsByFirst.get(key)||[];
-    return `${head}<div class="scripture-verse" id="verse-${key}" data-verse-key="${key}"><p><span class="verse-label">${esc(group+':'+v.v)}</span> <span class="verse-text">${esc(v.text).replace(/\[([^\]]+)\]/g,'<em>$1</em>')}</span></p>${returns.length?`<details class="return-links"><summary>Return to citations of this passage (${returns.length})</summary><ul>${returns.map(c=>`<li><a href="#${c.id}">${esc(c.context)} — ${esc(c.reference)}</a></li>`).join('')}</ul></details>`:''}</div>`;
+  const scriptureHTML=`<section id="scripture" class="pilot-section scripture-appendix"><p class="eyebrow">LOCAL KJV PURE CAMBRIDGE EDITION</p><h2>Scripture for this pilot</h2><p>All <strong>188 assigned verses</strong> and every resolved supporting verse used by the displayed manuscripts, visual notes, findings and source appendix are included: <strong>${verses.size} unique verses</strong>. Text is separate from commentary. Supplied words marked by brackets in the corpus appear in <em>italics</em>; the source bytes remain unchanged. Some supporting chapters are represented only by the cited ranges; verse labels show where gaps occur.</p><p>Each reference includes its complete resolved range. Added passage links let you choose each chapter or separated range without changing the original citation. Every cited verse offers returns labeled with the reading context and a stable citation number. <a href="#contents">Return to reading contents</a>.</p>${scriptureIndex}${sortedVerses.map(([key,v])=>{
+    const group=`${v.book} ${v.c}`,head=group!==lastGroup?`<h3 class="scripture-chapter" id="scripture-${D.books.indexOf(v.book)+1}-${v.c}" tabindex="-1">${esc(group)}</h3>`:'';lastGroup=group;
+    const returns=citationsByVerse.get(key)||[];
+    return `${head}<div class="scripture-verse" id="verse-${key}" data-verse-key="${key}" tabindex="-1"><p><span class="verse-label">${esc(group+':'+v.v)}</span> <span class="verse-text">${esc(v.text).replace(/\[([^\]]+)\]/g,'<em>$1</em>')}</span></p>${returns.length?`<details class="return-links"><summary>Return to citations of this verse (${returns.length})</summary><ul>${returns.map(c=>`<li><a href="#${c.id}">${esc(c.returnLabel)}</a></li>`).join('')}</ul></details>`:''}</div>`;
   }).join('')}${backTop}</section>`;
   const credits=`<section id="pilot-credits" class="pilot-section"><p class="eyebrow">SCOPE AND CREDITS</p><h2>A partial reading pilot</h2><p>This folder contains Numbers chapters 1–4, with original project commentary and accepted artwork. Numbers has 36 chapters. The full 1.3.0 edition, its PDFs and other chapter studies are separate deliverables. This pilot is not a complete book, a new integrated-edition release, or a claim of human theological approval.</p><p>Four original project paintings were generated and independently inspected in the prior visual milestone. Two original deterministic SVGs show exact counts and qualified schematic relationships. Their accepted captions, alt text and bytes are retained. Diagrams do not establish a scale-derived camp shape or one reconstructed ark procession.</p><p>DejaVu fonts are bundled with their <a href="assets/fonts/LICENSE.txt">license</a>. <a href="ASSET-CREDITS.md">Upstream asset credits</a> are retained unchanged as historical parent-edition credits; only this folder’s six visual assets and five fonts are included. <a href="README.txt">Reading instructions</a>, <a href="PILOT-PROVENANCE.json">pilot provenance</a> and <a href="SHA256SUMS.txt">file checksums</a> accompany the page.</p><p class="corpus-identity">Immutable KJV source SHA-256: ${KJV_HASH}</p>${backTop}</section>`;
   const html=`<!doctype html>\n<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file:; style-src 'self' file:; font-src 'self' file:; base-uri 'none'; form-action 'none'"><title>${title} · Partial Review Pilot</title><link rel="stylesheet" href="assets/style.css"><link rel="stylesheet" href="assets/pilot.css"></head><body class="numbers-pilot"><a class="skip-link" href="#contents">Skip to reading contents</a><div class="pilot-topbar"><a href="#pilot-status">BIBLE STUDY GUIDE</a><span>NUMBERS 1–4 · REVIEW PILOT</span></div><main class="pilot-main">${intro}${chapters}${findingHTML}${sourcesHTML}${scriptureHTML}${credits}<footer class="pilot-footer">Bible Study Guide · Numbers 1–4 partial review pilot · ${metadata.build_date}<br>Scripture, fonts, diagrams and reading content included locally.</footer></main></body></html>\n`;
@@ -377,13 +441,18 @@ export async function buildPilot({configPath, bookRoot, sharedRoot, outputDir, m
     scope:{complete_book:false,integrated_release:false,files:EXPECTED_FILES,assigned_verses:assignedKeys.length,
       supporting_verses:verses.size-assignedKeys.length,unique_verses:verses.size,corpus_verses_verified:totalCorpusVerses,
       reference_occurrences:citations.length,source_markers:sourceCitations.length,manuscript_composition:manuscriptChecks,
+      navigation:{revision:1,grouping:'Consecutive same-chapter runs of authoritative resolved rows in citation order.',
+        citation_occurrences:citations.length,passage_groups:citations.reduce((n,c)=>n+c.passages.length,0),
+        citations_with_passage_choices:citations.filter(c=>c.passages.length>1).length,
+        scripture_chapter_groups:scriptureGroups,return_coverage:'Every verse in every resolved citation.',
+        original_reference_fragments_retained:true},
       scripture_verse_keys:sortedVerses.map(([key])=>key),reviewed_content_sources:2,access_only_entries:7,comparisons:5,
       historical_deferred_findings:findings.map(f=>({id:f.finding_id,status:f.status,severity:f.severity})),
       accepted_visual_assets:config.paintings.map(p=>p.path).concat(config.diagrams.map(d=>d.path))},
     unresolved_gates:metadata.unresolved_gates,
     limits:['Builder checks are not browser/layout/delivery acceptance.','Historical editorial findings and source-access limits remain open.',
       'No private source material is included. This public pilot is not an independent private backup.']};
-  const readme=`BIBLE STUDY GUIDE — NUMBERS 1–4\nPartial offline HTML review pilot · ${metadata.build_date}\n\nOpen Numbers-01-04-Pilot.html in a modern browser. Keep the assets directory beside it.\nExtract the entire ZIP first; do not open only the HTML inside an archive preview.\nOn a phone, use a browser/file app that permits local HTML with adjacent assets.\nAll required reading content, KJV passages, fonts, paintings and diagrams are local.\nExternal teacher citations require internet only when deliberately opened.\nUse the contents, Scripture links and return links, or your browser Back command.\nThe tall diagrams can be panned at narrow widths and opened locally at full size.\n\nSCOPE\nFour complete studies, selected from the 36 chapters of Numbers; not a complete book.\n188 assigned KJV verses plus ${verses.size-assignedKeys.length} unique supporting verses (${verses.size} total).\nFour accepted paintings and two accepted deterministic SVGs retain exact bytes.\nAll six Numbers deferred findings remain open, especially NUM-REV-006 (22,300 vs 22,000).\nNo invented 300-person category is supplied. Historical manuscript source notes remain\nverbatim, with a separate current-status explanation. Two reviewed teaching sources,\nseven access-only entries and five selected comparisons do not establish full chapter,\nsession, series, audio/video or Missler handbook review. Chapters 1 and 4 have no\nchapter-specific teacher comparison. No PDF or full-guide application is included.\n\nCREDITS\nOriginal Bible Study Guide commentary, four prior accepted generated paintings, and\ntwo original deterministic SVGs. Accepted captions/alt text appear in the HTML.\nASSET-CREDITS.md is the unchanged upstream parent-edition record, not a claim that\nall its historical assets are in this folder. DejaVu fonts retain their bundled license.\n\nVERIFY\nThis folder has exactly nineteen regular files. SHA256SUMS.txt lists the other eighteen.\nThe checksum file and transport ZIP hashes are recorded in separate delivery evidence.\nPILOT-PROVENANCE.json records pinned inputs and exact tooling; its build-time pending\ngates are historical. The subsequent published delivery receipt records actual\noffline/layout/extraction checks and maps this exact artifact to published source.\nThis transport is a partial review artifact, not an integrated-edition release.\n`;
+  const readme=`BIBLE STUDY GUIDE — NUMBERS 1–4\nPartial offline HTML review pilot · ${metadata.build_date}\n\nOpen Numbers-01-04-Pilot.html in a modern browser. Keep the assets directory beside it.\nExtract the entire ZIP first; do not open only the HTML inside an archive preview.\nOn a phone, use a browser/file app that permits local HTML with adjacent assets.\nAll required reading content, KJV passages, fonts, paintings and diagrams are local.\nExternal teacher citations require internet only when deliberately opened.\nUse the contents, Scripture links and return links, or your browser Back command.\nAdded passage links select each chapter or separated range; the local Scripture\nindex lists the existing 38 chapter groups. Every cited verse has contextual returns.\nThe tall diagrams can be panned at narrow widths and opened locally at full size.\n\nSCOPE\nFour complete studies, selected from the 36 chapters of Numbers; not a complete book.\n188 assigned KJV verses plus ${verses.size-assignedKeys.length} unique supporting verses (${verses.size} total).\nFour accepted paintings and two accepted deterministic SVGs retain exact bytes.\nAll six Numbers deferred findings remain open, especially NUM-REV-006 (22,300 vs 22,000).\nNo invented 300-person category is supplied. Historical manuscript source notes remain\nverbatim, with a separate current-status explanation. Two reviewed teaching sources,\nseven access-only entries and five selected comparisons do not establish full chapter,\nsession, series, audio/video or Missler handbook review. Chapters 1 and 4 have no\nchapter-specific teacher comparison. No PDF or full-guide application is included.\n\nCREDITS\nOriginal Bible Study Guide commentary, four prior accepted generated paintings, and\ntwo original deterministic SVGs. Accepted captions/alt text appear in the HTML.\nASSET-CREDITS.md is the unchanged upstream parent-edition record, not a claim that\nall its historical assets are in this folder. DejaVu fonts retain their bundled license.\n\nVERIFY\nThis folder has exactly nineteen regular files. SHA256SUMS.txt lists the other eighteen.\nThe checksum file and transport ZIP hashes are recorded in separate delivery evidence.\nPILOT-PROVENANCE.json records pinned inputs, exact tooling and build-time gate state.\nThe builder does not certify runtime, rendered layout, extraction or delivery.\nOnly a separate acceptance/delivery receipt bound to these exact bytes can establish\ncompleted gates. Without that receipt, this remains an unaccepted build.\n${metadata.unresolved_gates.length ? "UNMET BUILD-TIME GATES\n" + metadata.unresolved_gates.map(gate => "- " + gate).join("\n") + "\n" : "No acceptance is inferred from an empty build-time gate list.\n"}This is a partial review artifact, not an integrated-edition release.\n`;
   const payload=new Map();
   for(const name of EXPECTED_FILES){
     if(name==='Numbers-01-04-Pilot.html')payload.set(name,Buffer.from(html));

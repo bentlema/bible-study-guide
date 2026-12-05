@@ -102,10 +102,22 @@ async function pageStructure(page, pilotDir) {
       links: [...document.querySelectorAll('a[href]')].map(a => ({href: a.getAttribute('href'), text: a.textContent.trim(), ariaLabel: a.getAttribute('aria-label'), external: a.classList.contains('external'), verseKeys: a.dataset.verseKeys})),
       prohibited_elements: document.querySelectorAll('base, script, iframe, embed, object, audio, video, link[rel="preconnect"], link[rel="dns-prefetch"]').length,
       manuscripts: [...document.querySelectorAll('.manuscript')].map(e => ({chapter: e.dataset.chapter, text: e.textContent})),
+      nested_anchors: document.querySelectorAll('a a').length,
+      navigation: {
+        citations: [...document.querySelectorAll('a.scripture-link')].map(a => ({
+          id:a.id, reference:a.dataset.reference, text:a.textContent, href:a.getAttribute('href'),
+          keys:a.dataset.verseKeys.split(' '), passage_count:Number(a.dataset.passageCount),
+          passages:[...document.querySelectorAll(`a.passage-link[data-origin="${a.id}"]`)].map(link => ({id:link.id, href:link.getAttribute('href'), keys:link.dataset.verseKeys.split(' '), label:link.textContent})),
+        })),
+        index:[...document.querySelectorAll('.scripture-index a[data-scripture-group]')].map(a => ({href:a.getAttribute('href'), text:a.textContent})),
+        groups:[...document.querySelectorAll('.scripture-chapter')].map(e => e.id),
+        returns:[...document.querySelectorAll('.scripture-verse')].map(e => ({key:e.dataset.verseKey, links:[...e.querySelectorAll('.return-links a')].map(a => ({href:a.getAttribute('href'), text:a.textContent.trim(), accessible:a.getAttribute('aria-label') || a.textContent.trim()}))})),
+      },
       title: document.title,
     };
   });
   assert.equal(new Set(structure.ids).size, structure.ids.length, 'all anchors are unique');
+  assert.equal(structure.nested_anchors, 0, 'no nested anchors');
   assert.equal(structure.prohibited_elements, 0, 'no app runtime, embedding or network hint');
   assert.match(structure.title, /Numbers\s+1[–-]4/i, 'partial chapter title');
   assert.equal(structure.manuscripts.length, 4, 'four complete manuscript containers');
@@ -137,12 +149,33 @@ async function pageStructure(page, pilotDir) {
     if (resolved.hash && relative.endsWith('.html')) assert.ok(structure.ids.includes(decodeURIComponent(resolved.hash.slice(1))), `missing fragment: ${link.href}`);
     local.push(link.href);
   }
-  return {unique_ids: structure.ids.length, local_links: local.length, external_citations: [...new Set(external)], assigned_verses: 188, manuscript_count: 4};
+  const navigation = structure.navigation;
+  assert.equal(navigation.citations.length, 306, 'original citation occurrence inventory retained');
+  for (const citation of navigation.citations) {
+    assert.equal(citation.text, citation.reference, 'original citation wording');
+    assert.equal(citation.href, '#verse-' + citation.keys[0], 'original first-verse destination retained');
+    if (citation.passage_count > 1) {
+      assert.equal(citation.passages.length, citation.passage_count, 'all distinct resolved passage choices');
+      assert.deepEqual(citation.passages.flatMap(p => p.keys), citation.keys, 'complete passage coverage in citation order');
+      for (const passage of citation.passages) assert.equal(passage.href, '#verse-' + passage.keys[0]);
+    } else assert.equal(citation.passages.length, 0);
+  }
+  assert.equal(navigation.groups.length, 38, 'existing chapter-group inventory');
+  assert.deepEqual(navigation.index.map(a => a.href), navigation.groups.map(id => '#' + id), 'index reaches exactly the existing 38 groups');
+  assert.equal(navigation.index.filter(a => /complete assigned chapter/.test(a.text)).length, 4);
+  for (const verse of navigation.returns) {
+    const expected = navigation.citations.filter(c => c.keys.includes(verse.key)).map(c => '#' + c.id);
+    assert.deepEqual(verse.links.map(a => a.href), expected, `actual citation returns from every verse ${verse.key}`);
+    assert.equal(new Set(verse.links.map(a => a.text)).size, verse.links.length, `distinct visible returns ${verse.key}`);
+    assert.equal(new Set(verse.links.map(a => a.accessible)).size, verse.links.length, `distinct accessible returns ${verse.key}`);
+  }
+  return {unique_ids: structure.ids.length, local_links: local.length, external_citations: [...new Set(external)], assigned_verses: 188, manuscript_count: 4,
+    navigation:{citation_occurrences:navigation.citations.length,passage_choices:navigation.citations.reduce((n,c) => n+c.passages.length,0),scripture_groups:navigation.groups.length,verse_return_menus:navigation.returns.filter(v => v.links.length).length}};
 }
 
 async function geometry(page) {
   return page.evaluate(() => {
-    const relevant = [...document.querySelectorAll('main, nav, header, h1, h2, h3, p, table, figure, pre, blockquote, li, td, th')];
+    const relevant = [...document.querySelectorAll('main, nav, header, h1, h2, h3, p, table, figure, pre, blockquote, li, td, th, .passage-navigation, .passage-link, .scripture-index, .return-links, summary')];
     const outside = relevant.map(e => ({tag: e.tagName, id: e.id, class: String(e.className), left: e.getBoundingClientRect().left, right: e.getBoundingClientRect().right})).filter(box => box.left < -2 || box.right > innerWidth + 2);
     const clipped = relevant.filter(e => {
       const s = getComputedStyle(e);
@@ -182,6 +215,80 @@ async function clickLocal(page, selector, label, row) {
   return href;
 }
 
+async function keyboardLocal(page, selector, label, row) {
+  const link = page.locator(selector).first();
+  assert.equal(await link.count(), 1, `${label} keyboard target`);
+  await link.focus();
+  // Move away and back using actual keyboard input so :focus-visible is tested,
+  // rather than accepting a scripted focus that never displays an indicator.
+  await page.keyboard.press('Tab');
+  await page.keyboard.press('Shift+Tab');
+  const focus = await link.evaluate(e => ({active:document.activeElement === e, visible:e.matches(':focus-visible'), outline:getComputedStyle(e).outlineStyle, width:parseFloat(getComputedStyle(e).outlineWidth)}));
+  assert.equal(focus.active, true, `${label} keyboard focus returns to link`);
+  assert.equal(focus.visible, true, `${label} focus-visible state`);
+  assert.ok(focus.outline !== 'none' && focus.width >= 2, `${label} visible focus indicator`);
+  const href = await link.getAttribute('href');
+  assert.ok(href.startsWith('#'), `${label} local keyboard link`);
+  await page.keyboard.press('Enter');
+  assert.equal(new URL(page.url()).hash, href, `${label} Enter follows native fragment`);
+  const target = page.locator(`[id=${JSON.stringify(href.slice(1))}]`);
+  assert.equal(await target.evaluate(e => document.activeElement === e && e.matches(':target')), true, `${label} target receives focus and highlighting`);
+  row.interactions.push({label, href, keyboard:true, focus});
+  return href;
+}
+
+async function checkExpandedGeometry(page, label, row) {
+  const measured = await geometry(page);
+  assert.equal(measured.horizontal_overflow, false, `${label}: no horizontal page overflow`);
+  assert.deepEqual(measured.outside_elements, [], `${label}: controls and reading elements fit`);
+  assert.deepEqual(measured.clipped_elements, [], `${label}: no clipped controls or material`);
+  assert.deepEqual(measured.text_outside_viewport, [], `${label}: text fits viewport`);
+  row.navigation_geometry ??= [];
+  row.navigation_geometry.push({label, ...measured});
+}
+
+async function exerciseScriptureNavigation(page, row, reportDir) {
+  const expected = {
+    'reference-14':['4-1-2','4-1-44'], 'reference-80':['46-14-40','46-12-14'],
+    'reference-97':['1-49-8','58-7-11'], 'reference-219':['42-3-23','58-4-14','58-7-11','58-9-1','58-10-19'],
+    'reference-231':['4-3-22','4-3-28','4-3-34','4-3-39','4-3-46'], 'reference-297':['23-6-1','26-1-1'],
+  };
+  for (const [origin, keys] of Object.entries(expected)) {
+    await capture(page, `#${origin}`, `${origin}-passage-choices`, row, reportDir);
+    // Visit all choices, including later/backward passages, before returning to
+    // the original citation. The return must describe that precise occurrence.
+    for (let i = 0; i < keys.length; i++) {
+      const href = await keyboardLocal(page, `#${origin}-passage-${i+1}`, `${origin} passage ${i+1}`, row);
+      assert.equal(href, '#verse-' + keys[i]);
+    }
+    const finalTarget = '#verse-' + keys.at(-1), details = page.locator(`${finalTarget} details.return-links`);
+    if (!await details.evaluate(e => e.open)) await details.locator('summary').click();
+    await checkExpandedGeometry(page, `${origin} later passage returns`, row);
+    await keyboardLocal(page, `${finalTarget} .return-links a[href="#${origin}"]`, `${origin} return after multiple passage visits`, row);
+    await page.goBack();
+    assert.equal(new URL(page.url()).hash, finalTarget, `${origin} browser Back returns to the last visited passage`);
+    row.interactions.push({label:`${origin} browser Back`, href:finalTarget});
+  }
+  for (const key of ['4-1-1','4-2-1','4-4-1']) {
+    const details = page.locator(`#verse-${key} details.return-links`);
+    if (!await details.evaluate(e => e.open)) await details.locator('summary').click();
+    await capture(page, `#verse-${key} details.return-links`, `expanded-returns-${key}`, row, reportDir);
+    await capture(page, `#verse-${key} details.return-links li:last-child`, `expanded-returns-${key}-end`, row, reportDir);
+    await checkExpandedGeometry(page, `expanded verse ${key} menu`, row);
+  }
+  const index = page.locator('#scripture-index');
+  if (!await index.evaluate(e => e.open)) {
+    const summary = index.locator('summary');
+    await summary.focus(); await page.keyboard.press('Enter');
+  }
+  assert.equal(await index.evaluate(e => e.open), true, 'Scripture index expands with native keyboard interaction');
+  await capture(page, '#scripture-index', 'scripture-index-expanded', row, reportDir);
+  const groupLinks = await index.locator('a[data-scripture-group]').evaluateAll(links => links.map(a => a.getAttribute('href')));
+  assert.equal(groupLinks.length, 38);
+  for (const href of groupLinks) await keyboardLocal(page, `#scripture-index a[href="${href}"]`, `index ${href.slice(1)}`, row);
+  await checkExpandedGeometry(page, 'expanded Scripture index and returns', row);
+}
+
 async function exercise(page, row, reportDir, pilotDir) {
   for (let chapter = 1; chapter <= 4; chapter++) {
     await clickLocal(page, `a[href="#chapter-${chapter}"]`, `chapter ${chapter}`, row);
@@ -205,6 +312,7 @@ async function exercise(page, row, reportDir, pilotDir) {
   await verseReturn.first().click();
   assert.equal(new URL(page.url()).hash, `#${referenceId}`, 'Scripture return reaches its citation');
   row.interactions.push({label: 'Scripture return to citation', href: `#${referenceId}`});
+  await exerciseScriptureNavigation(page, row, reportDir);
   const sourceLinkId = await page.locator('a.source-link').first().getAttribute('id');
   const sourceHref = await clickLocal(page, 'a[href^="#source-NUM-"]', 'public source record', row);
   const source = page.locator(`[id=${JSON.stringify(sourceHref.slice(1))}]`);
@@ -269,9 +377,11 @@ export async function checkPilotOffline({pilotDir, reportDir, executablePath, im
     assert.deepEqual(report.before.map(row => row.path).sort(), PAYLOAD, 'exact nineteen regular files');
     report.checksums = validateChecksums(await fs.readFile(path.join(pilotDir, 'SHA256SUMS.txt'), 'utf8'), report.before);
     report.checksum_file_sha256 = report.before.find(row => row.path === 'SHA256SUMS.txt').sha256;
-    const require = createRequire(path.join(implementationRoot, 'source/package.json'));
-    assert.ok((await fs.stat(path.join(implementationRoot, 'source/node_modules/playwright/package.json'))).isFile(), 'Install the recorded local Playwright dependency');
-    assert.ok(inside(path.join(implementationRoot, 'source/node_modules'), require.resolve('playwright')), 'Do not silently substitute a host Playwright package');
+    const dependencyRoot = path.resolve(process.env.BSG_PILOT_DEPENDENCY_ROOT || path.join(implementationRoot, 'source/node_modules'));
+    const require = createRequire(path.join(dependencyRoot, '__pilot_dependency_resolution__.cjs'));
+    const installed = path.join(dependencyRoot, 'playwright');
+    assert.ok((await fs.stat(path.join(installed, 'package.json'))).isFile(), 'Install the recorded Playwright dependency in the explicit dependency root');
+    assert.ok(inside(await fs.realpath(installed), await fs.realpath(require.resolve('playwright'))), 'Do not silently substitute a Playwright package outside the explicit installation');
     const {chromium} = require('playwright');
     report.playwright_version = require('playwright/package.json').version;
     assert.equal(report.playwright_version, '1.62.1', 'recorded Playwright dependency');
@@ -346,7 +456,7 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
   const options = {}, keys = {'--pilot-dir': 'pilotDir', '--report-dir': 'reportDir', '--executable-path': 'executablePath'};
   for (let i = 2; i < process.argv.length; i++) {
     if (process.argv[i] === '--help') {
-      console.log('Usage: node source/scripts/check-pilot-offline.mjs --pilot-dir NEW-PAYLOAD --report-dir NEW-EVIDENCE --executable-path WORKING-CHROMIUM\nRequires recorded local Playwright 1.62.1. Missing browser or any unmet gate fails; no skipped PASS.');
+      console.log('Usage: node source/scripts/check-pilot-offline.mjs --pilot-dir NEW-PAYLOAD --report-dir NEW-EVIDENCE --executable-path WORKING-CHROMIUM\nRequires pinned Playwright 1.62.1, optionally in BSG_PILOT_DEPENDENCY_ROOT outside checkouts. Missing browser or any unmet gate fails; no skipped PASS.');
       process.exit(0);
     }
     const key = keys[process.argv[i]];

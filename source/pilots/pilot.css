@@ -80,8 +80,18 @@ main.pilot-main { width: 100%; max-width: 1060px; margin: 0 auto; padding: 0 44p
 .return-links summary { cursor: pointer; padding: 7px 0; }
 .return-links ul { margin: 10px 0 14px; padding-left: 24px; }
 .return-links a { display: inline-block; padding: 4px 0; }
+.passage-navigation { display: inline; margin-left: .45em; padding: .15em .3em; border: 1px solid #c7cfc4; border-radius: 3px; background: #eef0e6; font: 11px/1.9 GuideSans, sans-serif; overflow-wrap: anywhere; }
+.passage-prompt { color: #526970; font-weight: 700; }
+.passage-link { display: inline; padding: .15em .1em; }
+.scripture-index { margin: 22px 0 30px; padding: 15px 18px; border: 1px solid #c7cfc4; border-radius: 3px; background: #eef0e6; font: 13px/1.8 GuideSans, sans-serif; }
+.scripture-index summary { cursor: pointer; font-weight: 700; padding: 5px 0; }
+.scripture-index nav > p { margin: 14px 0; }
+.scripture-index ul { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 190px), 1fr)); gap: 8px 18px; list-style: none; margin: 14px 0 0; padding: 0; }
+.scripture-index a { display: block; padding: 6px 0; }
+.scripture-index a span { display: block; color: #526970; font-size: 10px; }
 .numbers-pilot :target { scroll-margin-top: 24px; }
 .scripture-verse:target { border-left: 4px solid #a97d3c; padding-left: 16px; background: #f0e7ce; }
+.scripture-link:target, .passage-link:target, .scripture-chapter:target { outline: 2px solid #a97d3c; outline-offset: 4px; background: #f0e7ce; }
 .source-record:target, .finding:target { outline: 2px solid #a97d3c; outline-offset: 6px; }
 .corpus-identity { font: 11px/1.8 GuideSans, sans-serif; }
 .pilot-footer { padding: 28px 0; border-top: 1px solid #c7cfc4; font: 11px/1.9 GuideSans, sans-serif; color: #617375; }

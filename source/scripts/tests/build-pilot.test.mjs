@@ -1,5 +1,6 @@
 // Behavioral isolation tests use disposable exact-byte snapshots, never book worktrees.
-// Run: BSG_NUMBERS_ROOT=/clean/pinned/numbers node --test source/scripts/tests/build-pilot.test.mjs
+// Run with BSG_NUMBERS_ROOT=/exact/numbers and BSG_PILOT_BASELINE_HTML=/original/Numbers-01-04-Pilot.html.
+// An explicit BSG_PILOT_DEPENDENCY_ROOT may locate the pinned packages outside checkouts.
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs/promises';
@@ -59,8 +60,8 @@ async function fixture(t) {
   return {dir, sharedRoot, bookRoot, outputDir, configPath, metadataPath, config};
 }
 
-function invoke(f, {builder = BUILDER, extra = [], metadataPath = f.metadataPath} = {}) {
-  return spawnSync(process.execPath, [builder, '--config', f.configPath, '--book-root', f.bookRoot, '--shared-root', f.sharedRoot, '--output-dir', f.outputDir, '--build-metadata', metadataPath, ...extra], {encoding: 'utf8', timeout: 60000, maxBuffer: 4 * 1024 * 1024});
+function invoke(f, {builder = BUILDER, extra = [], metadataPath = f.metadataPath, env = process.env} = {}) {
+  return spawnSync(process.execPath, [builder, '--config', f.configPath, '--book-root', f.bookRoot, '--shared-root', f.sharedRoot, '--output-dir', f.outputDir, '--build-metadata', metadataPath, ...extra], {encoding: 'utf8', timeout: 60000, maxBuffer: 4 * 1024 * 1024, env});
 }
 
 async function rejectedWithoutMutation(f, messagePattern = /./, options) {
@@ -230,7 +231,8 @@ test('missing build dependency fails instead of silently substituting a host pac
   const metadata = await readJSON(f.metadataPath);
   metadata.tooling_commit = git('rev-parse', 'HEAD'); metadata.tooling_tree = git('rev-parse', 'HEAD^{tree}');
   await writeJSON(f.metadataPath, metadata);
-  await rejectedWithoutMutation(f, /module|dependency|package|marked|ENOENT|missing|install|local/i, {builder: path.join(isolated, 'source/scripts/build-pilot.mjs')});
+  const env = {...process.env}; delete env.BSG_PILOT_DEPENDENCY_ROOT;
+  await rejectedWithoutMutation(f, /module|dependency|package|marked|ENOENT|missing|install|local/i, {builder: path.join(isolated, 'source/scripts/build-pilot.mjs'), env});
 });
 
 test('semantic checker rejects unknown sources and out-of-bounds citations using the shared resolver', async () => {
@@ -245,4 +247,108 @@ test('semantic checker rejects unknown sources and out-of-bounds citations using
   assert.throws(() => validateManuscriptReferences('Claim [source:NUM-UNREVIEWED].', {resolve, sourceIds, detector}), /Unknown source marker/i);
   assert.throws(() => validateManuscriptReferences('Read Numbers 1:999.', {resolve, sourceIds, detector}), /verse|range|reference/i);
   assert.throws(() => validateManuscriptReferences('Read Numbers 37:1.', {resolve, sourceIds, detector}), /chapter|range|reference/i);
+});
+
+async function authoritativeScripture() {
+  const {createResolver} = await import(pathToFileURL(path.join(IMPLEMENTATION, 'source/scripts/scripture.mjs')).href);
+  const data = await fs.readFile(path.join(IMPLEMENTATION, 'assets/kjv-data.js'), 'utf8');
+  const D = JSON.parse(data.slice('window.KJV_DATA='.length).replace(/;\s*$/, ''));
+  return {D, resolve: createResolver(D)};
+}
+
+test('passage navigation groups authoritative rows without losing order, gaps, chapters or repeated-use identity', async () => {
+  const {groupResolvedPassages, citationReturnLabel} = await import(pathToFileURL(BUILDER).href);
+  const {D, resolve} = await authoritativeScripture();
+  const cases = [
+    ['Numbers 1:1', ['Numbers 1:1'], ['verse-4-1-1']],
+    ['Numbers 1:2–3, 44–49', ['Numbers 1:2–3', 'Numbers 1:44–49'], ['verse-4-1-2', 'verse-4-1-44']],
+    ['Genesis 49:8–10; Hebrews 7:11–17', ['Genesis 49:8–10', 'Hebrews 7:11–17'], ['verse-1-49-8', 'verse-58-7-11']],
+    ['1 Corinthians 14:40; 1 Corinthians 12:14–26', ['1 Corinthians 14:40', '1 Corinthians 12:14–26'], ['verse-46-14-40', 'verse-46-12-14']],
+    ['Genesis 49', ['Genesis 49'], ['verse-1-49-1']],
+    ['Numbers 1–2', ['Numbers 1', 'Numbers 2'], ['verse-4-1-1', 'verse-4-2-1']],
+    ['Numbers 1:54–2:2', ['Numbers 1:54', 'Numbers 2:1–2'], ['verse-4-1-54', 'verse-4-2-1']],
+    ['Numbers 1:2–3; Numbers 1:2–3', ['Numbers 1:2–3'], ['verse-4-1-2']],
+    ['Isaiah 6; Ezekiel 1', ['Isaiah 6', 'Ezekiel 1'], ['verse-23-6-1', 'verse-26-1-1']],
+  ];
+  for (const [reference, labels, targets] of cases) {
+    const rows = resolve(reference), groups = groupResolvedPassages(rows, D);
+    assert.deepEqual(groups.map(group => group.label), labels, reference);
+    assert.deepEqual(groups.map(group => group.target), targets, reference);
+    assert.deepEqual(groups.flatMap(group => group.keys), rows.map(row => `${D.books.indexOf(row.book) + 1}-${row.c}-${row.v}`), 'complete resolver order retained');
+  }
+  assert.throws(() => groupResolvedPassages([], D), /empty/);
+  assert.throws(() => groupResolvedPassages([{book:'Numbers', c:1, v:1, text:'changed Scripture'}], D), /authoritative/);
+  const context = 'Chapter 1 — Source notes', reference = 'Numbers 1';
+  assert.notEqual(citationReturnLabel({id:'reference-54', context, reference}), citationReturnLabel({id:'reference-55', context, reference}), 'repeated citation context has distinct visible occurrence labels');
+  assert.match(citationReturnLabel({id:'reference-54', context, reference}), /Source notes · citation 54 — Numbers 1/);
+});
+
+const decodeHTML = value => value.replace(/&(amp|lt|gt|quot|apos);|&#(\d+);|&#x([a-f0-9]+);/gi,
+  (_all, word, decimal, hex) => word ? ({amp:'&',lt:'<',gt:'>',quot:'"',apos:"'"}[word.toLowerCase()]) : String.fromCodePoint(parseInt(decimal || hex, decimal ? 10 : 16)));
+const textHTML = value => decodeHTML(value.replace(/<[^>]*>/g, '')).replace(/\s+/g, ' ').trim();
+const attrs = tag => Object.fromEntries([...tag.matchAll(/\b([\w-]+)="([^"]*)"/g)].map(match => [match[1], decodeHTML(match[2])]));
+const anchors = html => [...html.matchAll(/<a\b([^>]*)>([\s\S]*?)<\/a>/g)].map(match => ({...attrs(match[1]), text:textHTML(match[2])}));
+
+test('all original citation fragments, passage round trips and 38-group index survive the exact delivered baseline', async t => {
+  const baselinePath = process.env.BSG_PILOT_BASELINE_HTML;
+  assert.ok(baselinePath, 'Set BSG_PILOT_BASELINE_HTML to the exact accepted original; preservation checks must not silently skip.');
+  const baselineBytes = await fs.readFile(baselinePath);
+  assert.equal(digest(baselineBytes), 'cf3eeec5134825e87b9789db569be540a96e89600298ad8d5535f2e726c6ace2', 'exact original delivered HTML');
+  const original = baselineBytes.toString('utf8'), f = await fixture(t), result = invoke(f);
+  assert.equal(result.status, 0, result.stderr + result.stdout);
+  const revised = await fs.readFile(path.join(f.outputDir, 'Numbers-01-04-Pilot.html'), 'utf8');
+  const oldLinks = anchors(original).filter(a => a.class === 'scripture-link');
+  const newLinks = anchors(revised), citations = newLinks.filter(a => a.class === 'scripture-link');
+  assert.equal(oldLinks.length, 306); assert.equal(citations.length, 306);
+  const oldIds = [...original.matchAll(/\bid="([^"]+)"/g)].map(match => match[1]);
+  const newIds = [...revised.matchAll(/\bid="([^"]+)"/g)].map(match => match[1]);
+  assert.equal(new Set(newIds).size, newIds.length, 'unique fragment IDs');
+  for (const id of oldIds) assert.ok(newIds.includes(id), `legacy fragment ${id} retained`);
+  let anchorDepth = 0;
+  for (const match of revised.matchAll(/<\/?a\b[^>]*>/g)) {
+    anchorDepth += match[0].startsWith('</') ? -1 : 1;
+    assert.ok(anchorDepth === 0 || anchorDepth === 1, 'anchors are balanced and never nested');
+  }
+  assert.equal(anchorDepth, 0);
+  for (let i = 0; i < oldLinks.length; i++) {
+    for (const field of ['id','href','text','data-reference','data-verse-keys']) assert.equal(citations[i][field], oldLinks[i][field], `original citation ${i + 1} ${field}`);
+    const choices = newLinks.filter(a => a.class === 'passage-link' && a['data-origin'] === citations[i].id);
+    if (Number(citations[i]['data-passage-count']) > 1) {
+      assert.equal(choices.length, Number(citations[i]['data-passage-count']));
+      assert.equal(choices.map(a => a['data-verse-keys']).join(' '), citations[i]['data-verse-keys'], 'passage choices retain complete ordered coverage');
+      for (const choice of choices) assert.equal(choice.href, `#verse-${choice['data-verse-keys'].split(' ')[0]}`);
+    } else assert.equal(choices.length, 0);
+  }
+  const punctuation = oldLinks.filter(a => /[,;]/.test(a.text));
+  assert.equal(punctuation.length, 36);
+  assert.equal(punctuation.filter(a => a.text.includes(';')).length, 28);
+  assert.equal(punctuation.filter(a => a.text.includes(',') && !a.text.includes(';')).length, 8);
+  for (const original of punctuation) assert.ok(newLinks.filter(a => a.class === 'passage-link' && a['data-origin'] === original.id).length > 1, `${original.id} has deliberate passage choices`);
+  const expectedTargets = {
+    'reference-14':['4-1-2','4-1-44'], 'reference-80':['46-14-40','46-12-14'],
+    'reference-97':['1-49-8','58-7-11'], 'reference-219':['42-3-23','58-4-14','58-7-11','58-9-1','58-10-19'],
+    'reference-231':['4-3-22','4-3-28','4-3-34','4-3-39','4-3-46'], 'reference-297':['23-6-1','26-1-1'],
+  };
+  for (const [id, keys] of Object.entries(expectedTargets)) assert.deepEqual(newLinks.filter(a => a.class === 'passage-link' && a['data-origin'] === id).map(a => a.href), keys.map(key => `#verse-${key}`), id);
+  const verseMenus = html => new Map([...html.matchAll(/<div class="scripture-verse"[^>]*id="verse-([^"]+)"[\s\S]*?<\/div>/g)].map(match => [match[1], anchors(match[0]).filter(a => a.href.startsWith('#reference-'))]));
+  const oldMenus = verseMenus(original), menus = verseMenus(revised);
+  const oldAmbiguous = [...oldMenus.entries()].filter(([, links]) => new Set(links.map(a => a.text)).size < links.length);
+  assert.equal(oldAmbiguous.length, 33, 'baseline ambiguous-menu inventory');
+  for (const [key, links] of menus) {
+    assert.equal(new Set(links.map(a => a.text)).size, links.length, `distinguishable visible/accessibility return labels at ${key}`);
+    const expected = citations.filter(c => c['data-verse-keys'].split(' ').includes(key));
+    assert.deepEqual(links.map(a => a.href), expected.map(c => '#' + c.id), `every verse has exactly its actual citation returns: ${key}`);
+    for (const link of links) assert.match(link.text, / · citation \d+ — /);
+  }
+  for (const [key] of oldAmbiguous) assert.ok(menus.has(key));
+  for (const id of ['reference-2','reference-41','reference-54','reference-55']) assert.ok(menus.get('4-1-1').some(a => a.href === '#' + id));
+  for (const key of ['4-2-1','4-4-1','58-7-17','46-12-26']) assert.ok(menus.get(key).length);
+  assert.match(citations.find(a => a.id === 'reference-54')['data-return-context'], /Chapter 1 — Source notes/);
+  const oldGroups = [...original.matchAll(/<h3 class="scripture-chapter" id="([^"]+)"/g)].map(match => match[1]);
+  const newGroups = [...revised.matchAll(/<h3 class="scripture-chapter" id="([^"]+)"/g)].map(match => match[1]);
+  const index = newLinks.filter(a => a['data-scripture-group']);
+  assert.equal(index.length, 38); assert.deepEqual(newGroups, oldGroups);
+  assert.deepEqual(index.map(a => a.href), oldGroups.map(id => '#' + id));
+  assert.equal(index.filter(a => a.text.includes('complete assigned chapter')).length, 4);
+  for (const link of index.filter(a => !/^#scripture-4-[1-4]$/.test(a.href))) assert.match(link.text, /supporting Scripture$/);
 });
