@@ -1,0 +1,79 @@
+{
+  "book": "Joshua",
+  "scope": "First draft explanatory plan; no SVG created",
+  "visuals": [
+    {
+      "filename": "joshua-jordan-memorial-sequence.svg",
+      "title": "The Jordan crossing and its two stone settings",
+      "caption": "A reading sequence follows the announced sign, dry crossing, carried memorial stones, priests' departure and Gilgal instruction. A separate inset distinguishes Joshua's stones set in the river from the stones carried out.",
+      "scripture_basis": [
+        "Joshua 3:5-17",
+        "Joshua 4:1-24"
+      ],
+      "chapter_placements": [
+        3,
+        4
+      ],
+      "type": "Narrative sequence with distinct memorial-setting inset",
+      "limits": [
+        "Schematic reading aid, not a scale map, geological model or archaeological identification.",
+        "Joshua 4 repeats and expands parts of the crossing; panel order does not claim that every verse is the next event in a continuous diary.",
+        "The river-stone inset follows the straightforward distinction in Joshua 4:8-9, 20; the exact placement, arrangement and later visibility are not supplied.",
+        "The two-thousand-cubit spacing, if shown, retains the biblical unit and is not used to infer timing, modern survey distance or prophecy.",
+        "Dry ground and an upstream heap follow Joshua 3; do not copy two symmetrical walls of sea water from Exodus illustrations."
+      ],
+      "source_ids": [
+        "JOS-01-04-KJV"
+      ],
+      "status": "planned",
+      "alt_text": "Labeled stages connect the Jordan forecast, crossing, removal of twelve memorial stones, return of the waters and teaching at Gilgal; a separate inset marks twelve stones set in the river.",
+      "proposed_asset_path": "assets/joshua-jordan-memorial-sequence.svg",
+      "planned_panels": [
+        {
+          "title": "Announced sign",
+          "references": [
+            "Joshua 3:5",
+            "Joshua 3:7-13"
+          ],
+          "content": "Wonders, recognized leadership and waters cut off are stated before the event."
+        },
+        {
+          "title": "Dry passage",
+          "references": [
+            "Joshua 3:14-17"
+          ],
+          "content": "Priests enter the brim; waters stop; all Israel passes while priests remain."
+        },
+        {
+          "title": "Stones carried out",
+          "references": [
+            "Joshua 4:1-8"
+          ],
+          "content": "One representative per tribe carries one stone to the lodging place."
+        },
+        {
+          "title": "The river returns",
+          "references": [
+            "Joshua 4:15-18"
+          ],
+          "content": "At the LORD's command the priests leave and the river resumes."
+        },
+        {
+          "title": "Gilgal and testimony",
+          "references": [
+            "Joshua 4:19-24"
+          ],
+          "content": "The stones are placed; children are taught; the LORD's power and fear are the stated purposes."
+        }
+      ],
+      "separate_inset": {
+        "title": "Stones in the Jordan",
+        "references": [
+          "Joshua 4:9"
+        ],
+        "content": "A distinct setting, without an invented physical arrangement or precise sequence relative to all carrying actions."
+      },
+      "production_note": "Coordinate any reusable generator with the coordinator. Generate a deterministic SVG, inspect labels/anchors/stone counts and text fit, then record asset hash and review; no production or review is claimed now."
+    }
+  ]
+}

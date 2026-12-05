@@ -1,0 +1,143 @@
+[
+  {
+    "id": "JOS-01-04-KJV",
+    "title": "Holy Bible, King James Version, supplied Pure Cambridge Edition text",
+    "path": "source/data/TEXT-PCE.txt",
+    "encoding": "windows-1252",
+    "sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5",
+    "source_metadata": {
+      "reviewed": "2026-12-04",
+      "medium": "Local immutable Scripture text decoded from Windows-1252 for reading; original bytes retained",
+      "range_read": "Joshua 1:1-4:24",
+      "chapters": 4,
+      "verses": 83,
+      "locators": [
+        "Joshua 1:1-18",
+        "Joshua 2:1-24",
+        "Joshua 3:1-17",
+        "Joshua 4:1-24",
+        "Exodus 12:1-6",
+        "Exodus 13:8-10",
+        "Exodus 14:13-31",
+        "Exodus 15:14-16",
+        "Exodus 19:10-15",
+        "Exodus 20:16",
+        "Numbers 4:15",
+        "Numbers 32:16-27",
+        "Deuteronomy 3:18-22",
+        "Deuteronomy 6:20-25",
+        "Deuteronomy 31:1-8",
+        "Deuteronomy 31:23",
+        "Deuteronomy 34:5-12",
+        "Joshua 5:10-12",
+        "Joshua 6:17",
+        "Joshua 6:22-25",
+        "Joshua 13:1-7",
+        "Joshua 21:43-45",
+        "Joshua 23:1-16",
+        "Psalms 114:1-8",
+        "Matthew 1:1-6",
+        "Matthew 28:18-20",
+        "Luke 22:19-20",
+        "Romans 3:5-8",
+        "1 Corinthians 10:1-4",
+        "Hebrews 4:1-11",
+        "Hebrews 11:30-31",
+        "Hebrews 13:5-6",
+        "James 2:14-26"
+      ],
+      "cross_reference_ranges_read": [
+        "Exodus 12:1-6",
+        "Exodus 13:8-10",
+        "Exodus 14:13-31",
+        "Exodus 15:14-16",
+        "Exodus 19:10-15",
+        "Exodus 20:16",
+        "Numbers 4:15",
+        "Numbers 32:16-27",
+        "Deuteronomy 3:18-22",
+        "Deuteronomy 6:20-25",
+        "Deuteronomy 31:1-8",
+        "Deuteronomy 31:23",
+        "Deuteronomy 34:5-12",
+        "Joshua 5:10-12",
+        "Joshua 6:17",
+        "Joshua 6:22-25",
+        "Joshua 13:1-7",
+        "Joshua 21:43-45",
+        "Joshua 23:1-16",
+        "Psalms 114:1-8",
+        "Matthew 1:1-6",
+        "Matthew 28:18-20",
+        "Luke 22:19-20",
+        "Romans 3:5-8",
+        "1 Corinthians 10:1-4",
+        "Hebrews 4:1-11",
+        "Hebrews 11:30-31",
+        "Hebrews 13:5-6",
+        "James 2:14-26"
+      ],
+      "limitations": [
+        "This records actual text reading and an initial author audit, not independent editorial approval.",
+        "Cross-reference review is confined to the explicit ranges listed; it is not a complete audit of those other chapters or books.",
+        "No original-language manuscript, external commentary, archaeological report, or teacher recording was reviewed."
+      ]
+    },
+    "used_for": "Complete assigned-verse reading, original chapter exposition, reading maps, classified initial audit, quotation/reference checks, register proposals and planned visual anchors. All 83 assigned verses and the listed cross-reference texts were read."
+  },
+  {
+    "id": "JOS-01-04-OVERVIEW",
+    "title": "Bible Study Guide: preserved Joshua overview",
+    "author": "Bible Study Guide project",
+    "path": "source/books/06-joshua.md",
+    "source_metadata": {
+      "reviewed": "2026-12-04",
+      "medium": "Tracked Markdown at content-starting commit b95c1a6fd75c8ba461b06b26a108d60211a8baae",
+      "range_read": "Entire Joshua overview, especially Reading the book and Prophecy and Messianic passages",
+      "locators": [
+        "Reading the book",
+        "Prophecy and Messianic passages",
+        "Source notes"
+      ],
+      "limitations": "Project continuity source, not a newly reviewed third-party teacher or independent authority for interpretation."
+    },
+    "used_for": "Preserve the established distinctions concerning Rahab, the scarlet cord, historical land-rest and the explicit Hebrews comparison; preserve overview without editing it."
+  },
+  {
+    "id": "JOS-01-04-FORMAT",
+    "title": "Bible Study Guide: Leviticus manuscript and audit format examples",
+    "author": "Bible Study Guide project",
+    "path": "source/leviticus-chapters/01.md",
+    "source_metadata": {
+      "reviewed": "2026-12-04",
+      "medium": "Tracked Markdown and JSON examples",
+      "range_read": "Entire Leviticus 1 manuscript; chapter 1 and chapter 2 records of leviticus-audit-01-14.json; first two research-leviticus-early.json records; global artwork style and first artwork record; first leviticus-visuals.json visual record",
+      "locators": [
+        "source/leviticus-chapters/01.md",
+        "source/data/leviticus-audit-01-14.json: chapter records 1 and 2",
+        "source/data/research-leviticus-early.json: LEV-EARLY-KJV and M-LEV-EARLY-SUPPLIED",
+        "source/data/artwork-plan.json: style and first artwork",
+        "source/data/leviticus-visuals.json: first visual"
+      ],
+      "limitations": "Read as structural and stylistic precedents. The teacher notes described by those examples were not reopened or reviewed for Joshua, and their attributions are not transferred into this draft."
+    },
+    "used_for": "Match manuscript organization, explicit per-verse audit shape, source-scope disclosure and planned visual conventions; interpretation remains grounded in the assigned Scripture."
+  },
+  {
+    "id": "JOS-01-04-REGISTER",
+    "title": "Bible Study Guide: existing Joshua register entries P0687 and P0688",
+    "author": "Bible Study Guide project",
+    "path": "source/data/prophecy-register.json",
+    "source_metadata": {
+      "reviewed": "2026-12-04",
+      "medium": "Tracked JSON entries at content-starting commit b95c1a6fd75c8ba461b06b26a108d60211a8baae",
+      "range_read": "Entries P0687 (Joshua 1:1-9) and P0688 (Joshua 3:7-13)",
+      "locators": [
+        "P0687",
+        "P0688"
+      ],
+      "limitations": "Two existing records read for identity/overlap preservation, not a new audit of the complete canonical register."
+    },
+    "used_for": "Propose refinements to preserved canonical entries without silently duplicating or renumbering them."
+  }
+]
