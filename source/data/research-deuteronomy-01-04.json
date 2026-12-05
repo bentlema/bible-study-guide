@@ -88,5 +88,81 @@
       ]
     },
     "used_for": "Avoid duplication and propose a more explicit separation of covenant warning/mercy, historical exile correspondence, and future-restoration synthesis."
+  },
+  {
+    "id": "DEU-01-04-BREAKER-COVENANT",
+    "title": "Established Covenant with Israel LIVESTREAM on Uptime Community Church Youtube Channel",
+    "author": "Robert Breaker",
+    "ministry": "The Cloud Church / official Robert Breaker YouTube channel; uploaded excerpt of Uptime Community Church livestream",
+    "url": "https://www.youtube.com/watch?v=htt3wGItsSQ",
+    "source_metadata": {
+      "reviewed": "2026-12-05",
+      "medium": "English captions only",
+      "range_read": "Five English caption entries beginning 27:58, 28:14, 28:30, 28:45 and 29:01; next entry 29:19. Full track acquired, selected entries compared.",
+      "locators": [
+        "Caption-entry starts 27:58; 28:14; 28:30; 28:45; 29:01"
+      ],
+      "limitations": [
+        "Selected content only; no complete chapter/session/series or audiovisual comparison.",
+        "Original source copies remain private and are not redistributed in public Git.",
+        "Caption at 28:45 appears to omit the preposition in the turn-to-God clause and gives an uncertain conjunction before forget; KJV Deuteronomy 4:30–31 was checked directly, and no claim of a speaker misquotation is warranted without audio.",
+        "All timestamps are caption-entry start markers; no exact word-level or utterance-end timing is claimed.",
+        "No unseen visual/whiteboard assertion is inferred from references to writing on a board."
+      ],
+      "source_inventory_id": "DEU-SRC-BREAKER-COVENANT",
+      "comparison_record": "source/data/comparison-deuteronomy-01-04.json",
+      "attribution": "Specific selected-content attribution; not general teacher agreement."
+    },
+    "used_for": "Selected covenant-mercy and further eschatological-synthesis comparison; DEU-CMP-005 and DEU-CMP-006."
+  },
+  {
+    "id": "DEU-01-04-MISSLER-TRUST",
+    "title": "Deuteronomy: The Value of Trust",
+    "author": "Chuck Missler",
+    "ministry": "Koinonia House",
+    "url": "https://www.khouse.org/personal_update/articles/2017/deuteronomy-value-trust",
+    "source_metadata": {
+      "reviewed": "2026-12-05",
+      "medium": "HTML text",
+      "range_read": "Selected article body p46–49 under Embracing Fear Means Failure; p46 timing phrase, p47–48 quoted Deut 1:20–22, p49 request for scouts",
+      "locators": [
+        "Selected article body p46–49 under Embracing Fear Means Failure; p46 timing phrase, p47–48 quoted Deut 1:20–22, p49 request for scouts",
+        "Python standard-library HTMLParser. Inside article element and its field--name-body div, count p elements from 1, including Scripture quotation, Scripture-reference labels and paragraph-form section headings; actual h2/h3 headings retained but not counted. Source extractor and paragraph-index JSON files retained."
+      ],
+      "limitations": [
+        "Selected content only; no complete chapter/session/series or audiovisual comparison.",
+        "Original source copies remain private and are not redistributed in public Git.",
+        "No recording, captions, image, unseen diagram or full commentary-session comparison. Article’s other theological/ancestry/political claims are outside this selected comparison."
+      ],
+      "source_inventory_id": "DEU-SRC-MISSLER-TRUST",
+      "comparison_record": "source/data/comparison-deuteronomy-01-04.json",
+      "attribution": "Specific selected-content attribution; not general teacher agreement."
+    },
+    "used_for": "Selected scouting/chronology comparison; DEU-CMP-001 and DEU-CMP-002."
+  },
+  {
+    "id": "DEU-01-04-MISSLER-CONFIDENCE",
+    "title": "Deuteronomy: The Source of Our Confidence",
+    "author": "Chuck Missler",
+    "ministry": "Koinonia House",
+    "url": "https://www.khouse.org/personal_update/articles/2017/deuteronomy-source-our-confidence",
+    "source_metadata": {
+      "reviewed": "2026-12-05",
+      "medium": "HTML text",
+      "range_read": "Selected article body p50–56: Setting Boundaries final two p elements and Whose Sovereignty? p52–56, including Deut 2:26–30 quotes and comments",
+      "locators": [
+        "Selected article body p50–56: Setting Boundaries final two p elements and Whose Sovereignty? p52–56, including Deut 2:26–30 quotes and comments",
+        "Python standard-library HTMLParser. Inside article element and its field--name-body div, count p elements from 1, including Scripture quotation, Scripture-reference labels and paragraph-form section headings; actual h2/h3 headings retained but not counted. Source extractor and paragraph-index JSON files retained."
+      ],
+      "limitations": [
+        "Selected content only; no complete chapter/session/series or audiovisual comparison.",
+        "Original source copies remain private and are not redistributed in public Git.",
+        "No recording, captions, full chapter or commentary-session comparison; no treatment of Deut 4:19 is present in the selected material."
+      ],
+      "source_inventory_id": "DEU-SRC-MISSLER-CONFIDENCE",
+      "comparison_record": "source/data/comparison-deuteronomy-01-04.json",
+      "attribution": "Specific selected-content attribution; not general teacher agreement."
+    },
+    "used_for": "Selected Esau/Sihon comparison; DEU-CMP-003 and DEU-CMP-004; no resolution of DEU-REV-005."
   }
 ]
