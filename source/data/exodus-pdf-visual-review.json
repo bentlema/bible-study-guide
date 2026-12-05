@@ -1,0 +1,233 @@
+{
+  "document": "Bible Study Guide — Exodus PDF visual sample review",
+  "reviewed_at": "2026-12-04",
+  "status": "PASS_SAMPLED",
+  "reviewer_role": "Independent visual reviewer",
+  "pdf": {
+    "file": "Exodus-Study.pdf",
+    "sha256": "cdd94e449b860ed207bf6c928f5d3dfd3dc4a28bd7ce5b594b1d57ae4da10275",
+    "bytes": 22840618,
+    "page_count": 263,
+    "page_size_points": [
+      612,
+      792
+    ]
+  },
+  "scope": "Purposeful sample of 17 actual pages from the newly rendered 263-page Exodus PDF. All reported visuals were rasterized from this exact PDF; no prior PDF snapshots or source-image substitutes were used for the PDF review.",
+  "reviewed_page_numbers_1_based": [
+    1,
+    12,
+    15,
+    17,
+    61,
+    70,
+    94,
+    98,
+    99,
+    114,
+    126,
+    142,
+    150,
+    171,
+    176,
+    242,
+    243
+  ],
+  "counts": {
+    "unique_pages_visually_reviewed": 17,
+    "chapter_openings_sampled": 11,
+    "new_diagrams_reviewed": 2,
+    "individual_full_page_inspections": 5,
+    "additional_detail_regions_inspected": 2,
+    "material_layout_issues_found": 0,
+    "unresolved_corrections": 0
+  },
+  "methods": {
+    "renderer": "PyMuPDF / fitz",
+    "initial_page_rasterization_dpi": 144,
+    "initial_page_pixels": [
+      1224,
+      1584
+    ],
+    "contact_sheet_pages": [
+      1,
+      12,
+      15,
+      17,
+      61,
+      70,
+      94,
+      98,
+      114,
+      126,
+      142,
+      150,
+      171,
+      176,
+      242,
+      243
+    ],
+    "contact_sheet_note": "Four sheets of four reduced page renders were inspected for overall placement, margins, heading breaks, captions, and visible table structure.",
+    "individual_full_page_numbers": [
+      12,
+      15,
+      99,
+      242,
+      243
+    ],
+    "detail_regions": [
+      {
+        "page": 171,
+        "region": "Placed chapter artwork",
+        "dpi": 288,
+        "purpose": "Verify the corrected breastplate actually embedded in the PDF has four rows of three stones."
+      },
+      {
+        "page": 99,
+        "region": "Lower body text and footer",
+        "dpi": 216,
+        "purpose": "Confirm dense exposition remains separated from the footer."
+      }
+    ],
+    "targeted_text_extraction": "Used to locate chapter openings and diagram pages, and to check page 99 body/footer positions. Text extraction was not treated as a substitute for visual layout inspection.",
+    "freshness_check": "The PDF SHA-256 was checked before rendering and again when writing this report; the bytes were unchanged."
+  },
+  "page_reviews": [
+    {
+      "page_number_1_based": 1,
+      "role": "Front cover",
+      "method": "Contact-sheet visual inspection",
+      "status": "PASS",
+      "observations": "Cover title, subtitle, artwork, framework statement, edition, and margins render cleanly."
+    },
+    {
+      "page_number_1_based": 12,
+      "role": "Dense overview prophecy table",
+      "method": "Contact sheet and individual 144-dpi full-page inspection",
+      "status": "PASS",
+      "observations": "Table header, six rows, references, paragraph text, and footer are legible; no clipped cells or overlapping text."
+    },
+    {
+      "page_number_1_based": 15,
+      "role": "Chapter contents",
+      "method": "Contact sheet and individual 144-dpi full-page inspection",
+      "status": "PASS",
+      "observations": "Two-column chapter list is aligned and legible; line wrapping stays within its columns and the footer remains separate. Continuation page 16 was not visually sampled."
+    },
+    {
+      "page_number_1_based": 17,
+      "role": "Exodus 1 opening",
+      "method": "Contact-sheet visual inspection",
+      "status": "PASS",
+      "observations": "Two-line title, chapter image, caption, and full four-row reading map are separated and aligned."
+    },
+    {
+      "page_number_1_based": 61,
+      "role": "Exodus 12 opening",
+      "method": "Contact-sheet visual inspection",
+      "status": "PASS",
+      "observations": "Passover image is placed clearly above its caption and six-row map; blood on lintel and both posts remains visible."
+    },
+    {
+      "page_number_1_based": 70,
+      "role": "Exodus 14 opening",
+      "method": "Contact-sheet visual inspection",
+      "status": "PASS",
+      "observations": "Dry seabed and both walls of water are visible; title, caption, and six-row reading map fit cleanly."
+    },
+    {
+      "page_number_1_based": 94,
+      "role": "Exodus 20 opening",
+      "method": "Contact-sheet visual inspection",
+      "status": "PASS",
+      "observations": "Three-line title retains adequate separation from the mountain image; no premature tablets are depicted; reading map remains readable."
+    },
+    {
+      "page_number_1_based": 98,
+      "role": "Exodus 21 opening and reading-map start",
+      "method": "Contact-sheet visual inspection, with continuation inspected on page 99",
+      "status": "PASS",
+      "observations": "Image, introductory paragraph, map heading, header, and first five rows render cleanly. Remaining rows continue onto the next page."
+    },
+    {
+      "page_number_1_based": 99,
+      "role": "Exodus 21 reading-map continuation and dense exposition",
+      "method": "Individual 144-dpi full-page inspection and 216-dpi footer detail",
+      "status": "PASS",
+      "observations": "Table header repeats, remaining rows are intact, exposition headings have following text, and prose stays above the footer. A targeted text-box check confirms the final body line ends around y=735.35 pt, before the footer begins around y=762.73 pt."
+    },
+    {
+      "page_number_1_based": 114,
+      "role": "Exodus 25 opening",
+      "method": "Contact-sheet visual inspection",
+      "status": "PASS",
+      "observations": "Short title, sanctuary materials artwork, caption, introduction, and five-row map fit with clear hierarchy."
+    },
+    {
+      "page_number_1_based": 126,
+      "role": "Exodus 28 opening",
+      "method": "Contact-sheet visual inspection",
+      "status": "PASS",
+      "observations": "Garment artwork and chapter introduction are well separated from the reading map. The map continues after the visible rows; its continuation was not independently sampled."
+    },
+    {
+      "page_number_1_based": 142,
+      "role": "Exodus 32 opening",
+      "method": "Contact-sheet visual inspection",
+      "status": "PASS",
+      "observations": "Broken-tablet artwork, long title, caption, introduction, and map start render without collision."
+    },
+    {
+      "page_number_1_based": 150,
+      "role": "Exodus 34 opening",
+      "method": "Contact-sheet visual inspection",
+      "status": "PASS",
+      "observations": "Replacement tablets and unhorned Moses are visible; title, artwork, introduction, and map start render cleanly."
+    },
+    {
+      "page_number_1_based": 171,
+      "role": "Exodus 39 opening and corrected breastplate",
+      "method": "Contact-sheet inspection plus 288-dpi detail rendered directly from the placed PDF image region",
+      "status": "PASS",
+      "observations": "Corrected artwork is embedded in this PDF. Twelve distinct breastplate stones are visible in four rows of three. No clipping of the image, caption, introductory paragraph, or map start."
+    },
+    {
+      "page_number_1_based": 176,
+      "role": "Exodus 40 opening",
+      "method": "Contact-sheet visual inspection",
+      "status": "PASS",
+      "observations": "Sanctuary cloud artwork, caption, introductory paragraph, and reading-map start are clearly placed."
+    },
+    {
+      "page_number_1_based": 242,
+      "role": "New Exodus literary-sequence diagram",
+      "method": "Contact sheet and individual 144-dpi full-page inspection",
+      "status": "PASS",
+      "observations": "All six numbered stages, chapter ranges, descriptions, interpretive limit, and caption are legible. No overlaps or truncated labels."
+    },
+    {
+      "page_number_1_based": 243,
+      "role": "New Passover connections diagram",
+      "method": "Contact sheet and individual 144-dpi full-page inspection",
+      "status": "PASS",
+      "observations": "All six panels, headings, Scripture references, explanatory text, and limits are legible; columns, cards, and caption fit cleanly."
+    }
+  ],
+  "findings": [
+    "No sampled page showed clipped text, overlapping elements, missing image content, unreadable table cells, or an isolated heading without following content.",
+    "The long title on the Exodus 20 opening wraps cleanly; the sampled art, captions, and reading maps maintain a consistent hierarchy.",
+    "The dense table on page 12 remains legible, and the reading-map continuation on pages 98–99 repeats its header correctly.",
+    "The corrected Exodus 39 breastplate is present in the rendered document and shows exactly twelve stones.",
+    "Both newly added Exodus diagrams render with all labels, references, and scope qualifications visible."
+  ],
+  "required_corrections": [],
+  "limitations": [
+    "This is a visual sample, not an inspection of all 263 pages.",
+    "Most chapter openings were inspected at contact-sheet scale. Larger individual views were used where dense text, table continuation, diagram labels, or stone counts required them.",
+    "The chapter 3 opening was omitted because its layout was represented by the other sampled early chapter openings.",
+    "Only one continued reading map was followed onto its next page; other continuation pages were not individually certified.",
+    "The chapter contents continuation on page 16 was not visually sampled.",
+    "Link destinations, bookmarks, all-page geometry checks, completeness checks, and PDF accessibility are outside this visual sample and are handled separately.",
+    "Any later PDF rewrite changes the reviewed artifact identity; this report applies to the SHA-256 recorded above."
+  ]
+}

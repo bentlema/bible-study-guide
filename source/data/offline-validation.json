@@ -1,0 +1,702 @@
+{
+  "date": "2026-12-04",
+  "edition": "1.3.0",
+  "method": "jsdom 26.1.0, real DOM events, bundled scripts evaluated in document order, no resource fetching",
+  "scope": "Exercises all expanded volumes from the manifest: navigation, Scripture rendering, reference bounds, register counts and filters, search, and reading-progress persistence. Checks Leviticus chapter-opening illustrations against the artwork ledger and the visual atlas against its fifteen-chart ledger, including local asset and link targets. A synthetic same-origin URL permits localStorage testing; native file-URL storage behavior is not certified. Native dialog methods are shimmed because jsdom does not implement them. This does not verify browser layout, modal focus/backdrop behavior, PDF rendering, or artwork content; asset/link checks are scoped to the stated Leviticus materials.",
+  "results": [
+    {
+      "document": "index.html",
+      "name": "Bundle metadata matches the generated guide data",
+      "pass": true,
+      "detail": {
+        "edition": "1.3.0",
+        "books": 66,
+        "expanded_books": {
+          "Genesis": 50,
+          "Exodus": 40,
+          "Leviticus": 27
+        },
+        "full_register_entries": 1313
+      }
+    },
+    {
+      "document": "index.html",
+      "name": "Book and chapter DOM completeness",
+      "pass": true,
+      "detail": {
+        "book_sections": 66,
+        "chapter_articles": 117,
+        "chapter_books": [
+          [
+            "Genesis",
+            50
+          ],
+          [
+            "Exodus",
+            40
+          ],
+          [
+            "Leviticus",
+            27
+          ]
+        ],
+        "sidebar_links": 66
+      }
+    },
+    {
+      "document": "index.html",
+      "name": "Every chapter navigation link has the expected target",
+      "pass": true,
+      "detail": {
+        "chapter_navigation_menus": 117
+      }
+    },
+    {
+      "document": "index.html",
+      "name": "Chapter navigation responds to clicks",
+      "pass": true
+    },
+    {
+      "document": "index.html",
+      "name": "Every Leviticus chapter opens with its assigned local illustration",
+      "pass": true,
+      "detail": {
+        "chapter_illustrations": 27,
+        "all_assigned_files_exist": true
+      }
+    },
+    {
+      "document": "index.html",
+      "name": "Full key chapter opens with exact KJV text",
+      "pass": true,
+      "detail": {
+        "verses": 33,
+        "all_text_matches_bundled_KJV": true
+      }
+    },
+    {
+      "document": "index.html",
+      "name": "Scripture dialog closes and another full chapter reopens",
+      "pass": true,
+      "detail": {
+        "verses": 67,
+        "all_text_matches_bundled_KJV": true
+      }
+    },
+    {
+      "document": "index.html",
+      "name": "All automatically linked and authored Scripture references resolve",
+      "pass": true,
+      "detail": {
+        "scripture_links": 10108,
+        "unique_reference_strings": 5418
+      }
+    },
+    {
+      "document": "index.html",
+      "name": "Reference form renders a range across chapters",
+      "pass": true,
+      "detail": {
+        "verses": 15,
+        "all_text_matches_bundled_KJV": true
+      }
+    },
+    {
+      "document": "index.html",
+      "name": "Invalid reference shows an error and the reader recovers",
+      "pass": true,
+      "detail": {
+        "verses": 1,
+        "all_text_matches_bundled_KJV": true
+      }
+    },
+    {
+      "document": "index.html",
+      "name": "Book and chapter controls use the complete offline Bible",
+      "pass": true,
+      "detail": {
+        "verses": 27,
+        "all_text_matches_bundled_KJV": true
+      }
+    },
+    {
+      "document": "index.html",
+      "name": "Sidebar search and reset",
+      "pass": true
+    },
+    {
+      "document": "index.html",
+      "name": "Register entries match the guide-data inventory",
+      "pass": true,
+      "detail": {
+        "rendered_entries": 1313,
+        "inventory_entries": 1313
+      }
+    },
+    {
+      "document": "index.html",
+      "name": "Register selector has the correct volume scope",
+      "pass": true,
+      "detail": {
+        "total_entries": 1313,
+        "selected_book": "Genesis",
+        "selected_entries": 271,
+        "selector_options": 67
+      }
+    },
+    {
+      "document": "index.html",
+      "name": "Register search, empty result, and reset respond to events",
+      "pass": true
+    },
+    {
+      "document": "index.html",
+      "name": "Reading progress restores saved state and updates from checkbox clicks",
+      "pass": true,
+      "detail": {
+        "saved_read_books": [
+          "Genesis",
+          "Revelation"
+        ]
+      }
+    },
+    {
+      "document": "Genesis-Study.html",
+      "name": "Bundle metadata matches the generated guide data",
+      "pass": true,
+      "detail": {
+        "edition": "1.3.0",
+        "books": 66,
+        "expanded_books": {
+          "Genesis": 50,
+          "Exodus": 40,
+          "Leviticus": 27
+        },
+        "full_register_entries": 1313
+      }
+    },
+    {
+      "document": "Genesis-Study.html",
+      "name": "Book and chapter DOM completeness",
+      "pass": true,
+      "detail": {
+        "book_sections": 1,
+        "chapter_articles": 50,
+        "chapter_books": [
+          [
+            "Genesis",
+            50
+          ]
+        ],
+        "sidebar_links": 51
+      }
+    },
+    {
+      "document": "Genesis-Study.html",
+      "name": "Every chapter navigation link has the expected target",
+      "pass": true,
+      "detail": {
+        "chapter_navigation_menus": 50
+      }
+    },
+    {
+      "document": "Genesis-Study.html",
+      "name": "Chapter navigation responds to clicks",
+      "pass": true
+    },
+    {
+      "document": "Genesis-Study.html",
+      "name": "Full key chapter opens with exact KJV text",
+      "pass": true,
+      "detail": {
+        "verses": 33,
+        "all_text_matches_bundled_KJV": true
+      }
+    },
+    {
+      "document": "Genesis-Study.html",
+      "name": "Scripture dialog closes and another full chapter reopens",
+      "pass": true,
+      "detail": {
+        "verses": 67,
+        "all_text_matches_bundled_KJV": true
+      }
+    },
+    {
+      "document": "Genesis-Study.html",
+      "name": "All automatically linked and authored Scripture references resolve",
+      "pass": true,
+      "detail": {
+        "scripture_links": 2774,
+        "unique_reference_strings": 1540
+      }
+    },
+    {
+      "document": "Genesis-Study.html",
+      "name": "Reference form renders a range across chapters",
+      "pass": true,
+      "detail": {
+        "verses": 15,
+        "all_text_matches_bundled_KJV": true
+      }
+    },
+    {
+      "document": "Genesis-Study.html",
+      "name": "Invalid reference shows an error and the reader recovers",
+      "pass": true,
+      "detail": {
+        "verses": 1,
+        "all_text_matches_bundled_KJV": true
+      }
+    },
+    {
+      "document": "Genesis-Study.html",
+      "name": "Book and chapter controls use the complete offline Bible",
+      "pass": true,
+      "detail": {
+        "verses": 27,
+        "all_text_matches_bundled_KJV": true
+      }
+    },
+    {
+      "document": "Genesis-Study.html",
+      "name": "Sidebar search and reset",
+      "pass": true
+    },
+    {
+      "document": "Genesis-Study.html",
+      "name": "Register entries match the guide-data inventory",
+      "pass": true,
+      "detail": {
+        "rendered_entries": 271,
+        "inventory_entries": 271
+      }
+    },
+    {
+      "document": "Genesis-Study.html",
+      "name": "Register selector has the correct volume scope",
+      "pass": true,
+      "detail": {
+        "total_entries": 271,
+        "selected_book": "Genesis",
+        "selected_entries": 271,
+        "selector_options": 1
+      }
+    },
+    {
+      "document": "Genesis-Study.html",
+      "name": "Register search, empty result, and reset respond to events",
+      "pass": true
+    },
+    {
+      "document": "Genesis-Study.html",
+      "name": "Reading progress restores saved state and updates from checkbox clicks",
+      "pass": true,
+      "detail": {
+        "saved_read_books": [
+          "Revelation"
+        ]
+      }
+    },
+    {
+      "document": "Exodus-Study.html",
+      "name": "Bundle metadata matches the generated guide data",
+      "pass": true,
+      "detail": {
+        "edition": "1.3.0",
+        "books": 66,
+        "expanded_books": {
+          "Genesis": 50,
+          "Exodus": 40,
+          "Leviticus": 27
+        },
+        "full_register_entries": 1313
+      }
+    },
+    {
+      "document": "Exodus-Study.html",
+      "name": "Book and chapter DOM completeness",
+      "pass": true,
+      "detail": {
+        "book_sections": 1,
+        "chapter_articles": 40,
+        "chapter_books": [
+          [
+            "Exodus",
+            40
+          ]
+        ],
+        "sidebar_links": 41
+      }
+    },
+    {
+      "document": "Exodus-Study.html",
+      "name": "Every chapter navigation link has the expected target",
+      "pass": true,
+      "detail": {
+        "chapter_navigation_menus": 40
+      }
+    },
+    {
+      "document": "Exodus-Study.html",
+      "name": "Chapter navigation responds to clicks",
+      "pass": true
+    },
+    {
+      "document": "Exodus-Study.html",
+      "name": "Full key chapter opens with exact KJV text",
+      "pass": true,
+      "detail": {
+        "verses": 51,
+        "all_text_matches_bundled_KJV": true
+      }
+    },
+    {
+      "document": "Exodus-Study.html",
+      "name": "Scripture dialog closes and another full chapter reopens",
+      "pass": true,
+      "detail": {
+        "verses": 38,
+        "all_text_matches_bundled_KJV": true
+      }
+    },
+    {
+      "document": "Exodus-Study.html",
+      "name": "All automatically linked and authored Scripture references resolve",
+      "pass": true,
+      "detail": {
+        "scripture_links": 2095,
+        "unique_reference_strings": 1384
+      }
+    },
+    {
+      "document": "Exodus-Study.html",
+      "name": "Reference form renders a range across chapters",
+      "pass": true,
+      "detail": {
+        "verses": 15,
+        "all_text_matches_bundled_KJV": true
+      }
+    },
+    {
+      "document": "Exodus-Study.html",
+      "name": "Invalid reference shows an error and the reader recovers",
+      "pass": true,
+      "detail": {
+        "verses": 1,
+        "all_text_matches_bundled_KJV": true
+      }
+    },
+    {
+      "document": "Exodus-Study.html",
+      "name": "Book and chapter controls use the complete offline Bible",
+      "pass": true,
+      "detail": {
+        "verses": 27,
+        "all_text_matches_bundled_KJV": true
+      }
+    },
+    {
+      "document": "Exodus-Study.html",
+      "name": "Sidebar search and reset",
+      "pass": true
+    },
+    {
+      "document": "Exodus-Study.html",
+      "name": "Register entries match the guide-data inventory",
+      "pass": true,
+      "detail": {
+        "rendered_entries": 210,
+        "inventory_entries": 210
+      }
+    },
+    {
+      "document": "Exodus-Study.html",
+      "name": "Register selector has the correct volume scope",
+      "pass": true,
+      "detail": {
+        "total_entries": 210,
+        "selected_book": "Exodus",
+        "selected_entries": 210,
+        "selector_options": 1
+      }
+    },
+    {
+      "document": "Exodus-Study.html",
+      "name": "Register search, empty result, and reset respond to events",
+      "pass": true
+    },
+    {
+      "document": "Exodus-Study.html",
+      "name": "Reading progress restores saved state and updates from checkbox clicks",
+      "pass": true,
+      "detail": {
+        "saved_read_books": [
+          "Genesis",
+          "Revelation"
+        ]
+      }
+    },
+    {
+      "document": "Leviticus-Study.html",
+      "name": "Bundle metadata matches the generated guide data",
+      "pass": true,
+      "detail": {
+        "edition": "1.3.0",
+        "books": 66,
+        "expanded_books": {
+          "Genesis": 50,
+          "Exodus": 40,
+          "Leviticus": 27
+        },
+        "full_register_entries": 1313
+      }
+    },
+    {
+      "document": "Leviticus-Study.html",
+      "name": "Book and chapter DOM completeness",
+      "pass": true,
+      "detail": {
+        "book_sections": 1,
+        "chapter_articles": 27,
+        "chapter_books": [
+          [
+            "Leviticus",
+            27
+          ]
+        ],
+        "sidebar_links": 28
+      }
+    },
+    {
+      "document": "Leviticus-Study.html",
+      "name": "Every chapter navigation link has the expected target",
+      "pass": true,
+      "detail": {
+        "chapter_navigation_menus": 27
+      }
+    },
+    {
+      "document": "Leviticus-Study.html",
+      "name": "Chapter navigation responds to clicks",
+      "pass": true
+    },
+    {
+      "document": "Leviticus-Study.html",
+      "name": "Every Leviticus chapter opens with its assigned local illustration",
+      "pass": true,
+      "detail": {
+        "chapter_illustrations": 27,
+        "all_assigned_files_exist": true
+      }
+    },
+    {
+      "document": "Leviticus-Study.html",
+      "name": "Full key chapter opens with exact KJV text",
+      "pass": true,
+      "detail": {
+        "verses": 34,
+        "all_text_matches_bundled_KJV": true
+      }
+    },
+    {
+      "document": "Leviticus-Study.html",
+      "name": "Scripture dialog closes and another full chapter reopens",
+      "pass": true,
+      "detail": {
+        "verses": 34,
+        "all_text_matches_bundled_KJV": true
+      }
+    },
+    {
+      "document": "Leviticus-Study.html",
+      "name": "All automatically linked and authored Scripture references resolve",
+      "pass": true,
+      "detail": {
+        "scripture_links": 1795,
+        "unique_reference_strings": 1153
+      }
+    },
+    {
+      "document": "Leviticus-Study.html",
+      "name": "Reference form renders a range across chapters",
+      "pass": true,
+      "detail": {
+        "verses": 15,
+        "all_text_matches_bundled_KJV": true
+      }
+    },
+    {
+      "document": "Leviticus-Study.html",
+      "name": "Invalid reference shows an error and the reader recovers",
+      "pass": true,
+      "detail": {
+        "verses": 1,
+        "all_text_matches_bundled_KJV": true
+      }
+    },
+    {
+      "document": "Leviticus-Study.html",
+      "name": "Book and chapter controls use the complete offline Bible",
+      "pass": true,
+      "detail": {
+        "verses": 27,
+        "all_text_matches_bundled_KJV": true
+      }
+    },
+    {
+      "document": "Leviticus-Study.html",
+      "name": "Sidebar search and reset",
+      "pass": true
+    },
+    {
+      "document": "Leviticus-Study.html",
+      "name": "Register entries match the guide-data inventory",
+      "pass": true,
+      "detail": {
+        "rendered_entries": 179,
+        "inventory_entries": 179
+      }
+    },
+    {
+      "document": "Leviticus-Study.html",
+      "name": "Register selector has the correct volume scope",
+      "pass": true,
+      "detail": {
+        "total_entries": 179,
+        "selected_book": "Leviticus",
+        "selected_entries": 179,
+        "selector_options": 1
+      }
+    },
+    {
+      "document": "Leviticus-Study.html",
+      "name": "Register search, empty result, and reset respond to events",
+      "pass": true
+    },
+    {
+      "document": "Leviticus-Study.html",
+      "name": "Reading progress restores saved state and updates from checkbox clicks",
+      "pass": true,
+      "detail": {
+        "saved_read_books": [
+          "Revelation"
+        ]
+      }
+    },
+    {
+      "document": "index.html",
+      "name": "Changed reading progress survives a fresh full-guide load",
+      "pass": true
+    },
+    {
+      "document": "Leviticus-Visual-Atlas.html",
+      "name": "All fifteen atlas diagrams match their source ledger",
+      "pass": true,
+      "detail": {
+        "atlas_diagrams": 15,
+        "all_svg_files_present_and_parseable": true
+      }
+    },
+    {
+      "document": "Leviticus-Visual-Atlas.html",
+      "name": "Atlas contents and return links reach their targets",
+      "pass": true,
+      "detail": {
+        "local_asset_references": 17,
+        "local_links": 48,
+        "verified_fragment_links": 30
+      }
+    },
+    {
+      "document": "all expanded volumes and atlas",
+      "name": "No uncaught runtime errors or network requests",
+      "pass": true
+    }
+  ],
+  "documents": [
+    {
+      "filename": "index.html",
+      "html_sha256": "b381fd03d7639464f47f0fb6a32aaba09d7ab57df20f32074134524336578668",
+      "scripts": [
+        {
+          "path": "assets/kjv-data.js",
+          "sha256": "bb35796b232a41e23c8e323092873a45889063383ce5d44ebc70a34d4b20e26d"
+        },
+        {
+          "path": "assets/guide-data.js",
+          "sha256": "c7d43aa49d50a16aebcbd49896b4b723de14dea0f9e08c30f65a6eb5d6024b01"
+        },
+        {
+          "path": "assets/app.js",
+          "sha256": "d1272a6f1bf2013af78d3c5514268b4c5cac4285f84e3f878beb4ae9e731068c"
+        }
+      ]
+    },
+    {
+      "filename": "Genesis-Study.html",
+      "html_sha256": "fadbcb46528dbffb34ece49e2243ac55c95acc7f97fbd5343cb3e369d85a7085",
+      "scripts": [
+        {
+          "path": "assets/kjv-data.js",
+          "sha256": "bb35796b232a41e23c8e323092873a45889063383ce5d44ebc70a34d4b20e26d"
+        },
+        {
+          "path": "assets/guide-data.js",
+          "sha256": "c7d43aa49d50a16aebcbd49896b4b723de14dea0f9e08c30f65a6eb5d6024b01"
+        },
+        {
+          "path": "assets/app.js",
+          "sha256": "d1272a6f1bf2013af78d3c5514268b4c5cac4285f84e3f878beb4ae9e731068c"
+        }
+      ]
+    },
+    {
+      "filename": "Exodus-Study.html",
+      "html_sha256": "186e5d22a3ce00e0200a2a89d355e4f70cfff9c68718c05fd7a1d38f1a5b4829",
+      "scripts": [
+        {
+          "path": "assets/kjv-data.js",
+          "sha256": "bb35796b232a41e23c8e323092873a45889063383ce5d44ebc70a34d4b20e26d"
+        },
+        {
+          "path": "assets/guide-data.js",
+          "sha256": "c7d43aa49d50a16aebcbd49896b4b723de14dea0f9e08c30f65a6eb5d6024b01"
+        },
+        {
+          "path": "assets/app.js",
+          "sha256": "d1272a6f1bf2013af78d3c5514268b4c5cac4285f84e3f878beb4ae9e731068c"
+        }
+      ]
+    },
+    {
+      "filename": "Leviticus-Study.html",
+      "html_sha256": "6b84a1860fecca8fc3e1c1481b2a87dc812522f4315a4df1bddda52862dc1207",
+      "scripts": [
+        {
+          "path": "assets/kjv-data.js",
+          "sha256": "bb35796b232a41e23c8e323092873a45889063383ce5d44ebc70a34d4b20e26d"
+        },
+        {
+          "path": "assets/guide-data.js",
+          "sha256": "c7d43aa49d50a16aebcbd49896b4b723de14dea0f9e08c30f65a6eb5d6024b01"
+        },
+        {
+          "path": "assets/app.js",
+          "sha256": "d1272a6f1bf2013af78d3c5514268b4c5cac4285f84e3f878beb4ae9e731068c"
+        }
+      ]
+    },
+    {
+      "filename": "Leviticus-Visual-Atlas.html",
+      "html_sha256": "5147f403230f5698e29bd5ae8f870ec641950eda8ec156a5547ee78673c10e91",
+      "scripts": []
+    }
+  ],
+  "runtime_errors": [],
+  "network_attempts": [],
+  "errors": [],
+  "status": "PASS",
+  "checks": 66,
+  "passed": 66
+}

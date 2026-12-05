@@ -1,0 +1,17 @@
+{
+  "name": "bible-study-guide",
+  "version": "1.3.0",
+  "private": true,
+  "type": "module",
+  "description": "Rebuildable offline KJV Bible Study Guide",
+  "scripts": {
+    "build": "python3 scripts/make_assets.py && node scripts/build.mjs",
+    "pdf": "python3 scripts/render_pdf.py",
+    "validate": "node scripts/validate.mjs"
+  },
+  "dependencies": {
+    "marked": "17.0.5",
+    "playwright": "1.62.1",
+    "sharp": "0.35.5"
+  }
+}

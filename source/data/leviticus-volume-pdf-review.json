@@ -1,0 +1,445 @@
+{
+  "edition": "1.3.0",
+  "review_date": "2026-12-04",
+  "document": "Leviticus-Study.pdf",
+  "document_sha256": "0832dca476c1b0f9b696582d8d8dfd16e63c425ea9cb0c2a00bc940667c76527",
+  "total_pdf_pages": 250,
+  "status": "PASS — selected-page visual review; minor cosmetic wrapping noted",
+  "method": {
+    "workflow": "PDF skill: Poppler page rendering and visual inspection; PyMuPDF used to locate bookmarks and identify relevant pages.",
+    "rasterization": "pdftoppm at 100 DPI; full-page PNGs inspected through labeled contact sheets. Chapter-opening sheets contain three complete pages at 650 pixels per page; front matter, dense tables, and diagrams use two complete pages at 850 pixels per page.",
+    "individual_page_followups": [
+      16,
+      35
+    ],
+    "contact_sheets_inspected": 29,
+    "pdf_modified": false,
+    "pdf_regenerated": false
+  },
+  "scope": "Selected-page visual QA of the 250-page Leviticus standalone volume. Includes cover and overview/contents, all 27 chapter-opening pages, all 15 new Leviticus teaching diagrams in context, and selected dense tables/continuations. This is not a claim that all 250 pages were visually reviewed, nor a fresh verification of every theological assertion.",
+  "reviewed_page_numbers": [
+    1,
+    2,
+    10,
+    12,
+    13,
+    16,
+    17,
+    18,
+    19,
+    21,
+    22,
+    26,
+    30,
+    31,
+    34,
+    35,
+    40,
+    45,
+    46,
+    51,
+    55,
+    56,
+    61,
+    66,
+    71,
+    72,
+    77,
+    78,
+    79,
+    82,
+    83,
+    88,
+    89,
+    94,
+    95,
+    96,
+    98,
+    99,
+    100,
+    104,
+    106,
+    111,
+    116,
+    121,
+    126,
+    131,
+    132,
+    133,
+    134,
+    135,
+    137,
+    138,
+    140,
+    145,
+    146,
+    147,
+    148,
+    151,
+    153,
+    154,
+    155,
+    156,
+    160,
+    162,
+    163,
+    164,
+    168
+  ],
+  "reviewed_page_count": 67,
+  "front_matter_pages": [
+    1,
+    2,
+    10,
+    12,
+    13,
+    16
+  ],
+  "chapter_opening_pages": [
+    {
+      "chapter": 1,
+      "pdf_page": 17,
+      "title": "Leviticus 1: An accepted offering before a holy God",
+      "reviewed": "Full-page contact sheet, with attention to heading, matching opening illustration, caption, reading-map placement, margins, and footer.",
+      "result": "PASS"
+    },
+    {
+      "chapter": 2,
+      "pdf_page": 22,
+      "title": "Leviticus 2: The gift of grain and the salt of the covenant",
+      "reviewed": "Full-page contact sheet, with attention to heading, matching opening illustration, caption, reading-map placement, margins, and footer.",
+      "result": "PASS"
+    },
+    {
+      "chapter": 3,
+      "pdf_page": 26,
+      "title": "Leviticus 3: Peace, fellowship, and the LORD's portion",
+      "reviewed": "Full-page contact sheet, with attention to heading, matching opening illustration, caption, reading-map placement, margins, and footer.",
+      "result": "PASS"
+    },
+    {
+      "chapter": 4,
+      "pdf_page": 30,
+      "title": "Leviticus 4: Sin, responsibility, and the blood of atonement",
+      "reviewed": "Full-page contact sheet, with attention to heading, matching opening illustration, caption, reading-map placement, margins, and footer.",
+      "result": "PASS"
+    },
+    {
+      "chapter": 5,
+      "pdf_page": 35,
+      "title": "Leviticus 5: Confession, provision for the poor, and restitution",
+      "reviewed": "Full-page contact sheet, with attention to heading, matching opening illustration, caption, reading-map placement, margins, and footer.",
+      "result": "PASS"
+    },
+    {
+      "chapter": 6,
+      "pdf_page": 40,
+      "title": "Leviticus 6: Restored trust and faithful service at the altar",
+      "reviewed": "Full-page contact sheet, with attention to heading, matching opening illustration, caption, reading-map placement, margins, and footer.",
+      "result": "PASS"
+    },
+    {
+      "chapter": 7,
+      "pdf_page": 46,
+      "title": "Leviticus 7: Holy portions and the responsibilities of fellowship",
+      "reviewed": "Full-page contact sheet, with attention to heading, matching opening illustration, caption, reading-map placement, margins, and footer.",
+      "result": "PASS"
+    },
+    {
+      "chapter": 8,
+      "pdf_page": 51,
+      "title": "Leviticus 8: Priests set apart for the LORD's service",
+      "reviewed": "Full-page contact sheet, with attention to heading, matching opening illustration, caption, reading-map placement, margins, and footer.",
+      "result": "PASS"
+    },
+    {
+      "chapter": 9,
+      "pdf_page": 56,
+      "title": "Leviticus 9: The promised glory appears",
+      "reviewed": "Full-page contact sheet, with attention to heading, matching opening illustration, caption, reading-map placement, margins, and footer.",
+      "result": "PASS"
+    },
+    {
+      "chapter": 10,
+      "pdf_page": 61,
+      "title": "Leviticus 10: Holy service, sober judgment, and a grieving priest",
+      "reviewed": "Full-page contact sheet, with attention to heading, matching opening illustration, caption, reading-map placement, margins, and footer.",
+      "result": "PASS"
+    },
+    {
+      "chapter": 11,
+      "pdf_page": 66,
+      "title": "Leviticus 11: Learning to distinguish clean and unclean",
+      "reviewed": "Full-page contact sheet, with attention to heading, matching opening illustration, caption, reading-map placement, margins, and footer.",
+      "result": "PASS"
+    },
+    {
+      "chapter": 12,
+      "pdf_page": 72,
+      "title": "Leviticus 12: Childbirth, purification, and the child presented in the temple",
+      "reviewed": "Full-page contact sheet, with attention to heading, matching opening illustration, caption, reading-map placement, margins, and footer.",
+      "result": "PASS"
+    },
+    {
+      "chapter": 13,
+      "pdf_page": 77,
+      "title": "Leviticus 13: Careful examination and the cost of uncleanness",
+      "reviewed": "Full-page contact sheet, with attention to heading, matching opening illustration, caption, reading-map placement, margins, and footer.",
+      "result": "PASS"
+    },
+    {
+      "chapter": 14,
+      "pdf_page": 83,
+      "title": "Leviticus 14: The way back into the camp",
+      "reviewed": "Full-page contact sheet, with attention to heading, matching opening illustration, caption, reading-map placement, margins, and footer.",
+      "result": "PASS"
+    },
+    {
+      "chapter": 15,
+      "pdf_page": 89,
+      "title": "Leviticus 15: Cleansing, Human Frailty, and the Holy Presence",
+      "reviewed": "Full-page contact sheet, with attention to heading, matching opening illustration, caption, reading-map placement, margins, and footer.",
+      "result": "PASS"
+    },
+    {
+      "chapter": 16,
+      "pdf_page": 94,
+      "title": "Leviticus 16: The Day of Atonement and the Greater High Priest",
+      "reviewed": "Full-page contact sheet, with attention to heading, matching opening illustration, caption, reading-map placement, margins, and footer.",
+      "result": "PASS"
+    },
+    {
+      "chapter": 17,
+      "pdf_page": 100,
+      "title": "Leviticus 17: The Life Is in the Blood",
+      "reviewed": "Full-page contact sheet, with attention to heading, matching opening illustration, caption, reading-map placement, margins, and footer.",
+      "result": "PASS"
+    },
+    {
+      "chapter": 18,
+      "pdf_page": 106,
+      "title": "Leviticus 18: A Holy People in a Defiled Land",
+      "reviewed": "Full-page contact sheet, with attention to heading, matching opening illustration, caption, reading-map placement, margins, and footer.",
+      "result": "PASS"
+    },
+    {
+      "chapter": 19,
+      "pdf_page": 111,
+      "title": "Leviticus 19: Holiness in the Field, Home, and Marketplace",
+      "reviewed": "Full-page contact sheet, with attention to heading, matching opening illustration, caption, reading-map placement, margins, and footer.",
+      "result": "PASS"
+    },
+    {
+      "chapter": 20,
+      "pdf_page": 116,
+      "title": "Leviticus 20: Covenant Sanctions and a People Set Apart",
+      "reviewed": "Full-page contact sheet, with attention to heading, matching opening illustration, caption, reading-map placement, margins, and footer.",
+      "result": "PASS"
+    },
+    {
+      "chapter": 21,
+      "pdf_page": 121,
+      "title": "Leviticus 21: Priestly Service, Holy Distinctions, and Human Dignity",
+      "reviewed": "Full-page contact sheet, with attention to heading, matching opening illustration, caption, reading-map placement, margins, and footer.",
+      "result": "PASS"
+    },
+    {
+      "chapter": 22,
+      "pdf_page": 126,
+      "title": "Leviticus 22: Holy Gifts, Worthy Offerings, and the Redeeming LORD",
+      "reviewed": "Full-page contact sheet, with attention to heading, matching opening illustration, caption, reading-map placement, margins, and footer.",
+      "result": "PASS"
+    },
+    {
+      "chapter": 23,
+      "pdf_page": 131,
+      "title": "Leviticus 23: The LORD's Appointed Times and the Work of Messiah",
+      "reviewed": "Full-page contact sheet, with attention to heading, matching opening illustration, caption, reading-map placement, margins, and footer.",
+      "result": "PASS"
+    },
+    {
+      "chapter": 24,
+      "pdf_page": 140,
+      "title": "Leviticus 24: Continual Worship and Impartial Justice",
+      "reviewed": "Full-page contact sheet, with attention to heading, matching opening illustration, caption, reading-map placement, margins, and footer.",
+      "result": "PASS"
+    },
+    {
+      "chapter": 25,
+      "pdf_page": 145,
+      "title": "Leviticus 25: Sabbath for the Land and the Liberty of Jubilee",
+      "reviewed": "Full-page contact sheet, with attention to heading, matching opening illustration, caption, reading-map placement, margins, and footer.",
+      "result": "PASS"
+    },
+    {
+      "chapter": 26,
+      "pdf_page": 153,
+      "title": "Leviticus 26: Covenant Blessing, Exile, and God's Unbroken Promise",
+      "reviewed": "Full-page contact sheet, with attention to heading, matching opening illustration, caption, reading-map placement, margins, and footer.",
+      "result": "PASS"
+    },
+    {
+      "chapter": 27,
+      "pdf_page": 162,
+      "title": "Leviticus 27: Vows, Redemption, and What Belongs to the LORD",
+      "reviewed": "Full-page contact sheet, with attention to heading, matching opening illustration, caption, reading-map placement, margins, and footer.",
+      "result": "PASS"
+    }
+  ],
+  "diagram_pages": [
+    12,
+    21,
+    34,
+    45,
+    55,
+    71,
+    82,
+    88,
+    99,
+    104,
+    137,
+    138,
+    151,
+    160,
+    168
+  ],
+  "dense_table_and_continuation_pages": [
+    18,
+    19,
+    31,
+    78,
+    79,
+    95,
+    96,
+    98,
+    132,
+    133,
+    134,
+    135,
+    146,
+    147,
+    148,
+    154,
+    155,
+    156,
+    163,
+    164
+  ],
+  "findings": [
+    {
+      "severity": "pass",
+      "pages": [
+        1,
+        2,
+        10,
+        12,
+        13,
+        16
+      ],
+      "finding": "Cover, overview, opening quotation, book-structure diagram, overview comparison table, and the two-column chapter contents are legible and remain inside the page margins. Page 16 was also inspected individually to confirm complete long titles."
+    },
+    {
+      "severity": "pass",
+      "pages": [
+        17,
+        22,
+        26,
+        30,
+        35,
+        40,
+        46,
+        51,
+        56,
+        61,
+        66,
+        72,
+        77,
+        83,
+        89,
+        94,
+        100,
+        106,
+        111,
+        116,
+        121,
+        126,
+        131,
+        140,
+        145,
+        153,
+        162
+      ],
+      "finding": "All 27 chapter openings show the intended chapter-specific image and matching caption. No missing picture, incorrect chapter picture, clipped image, overlapping heading, or footer collision was observed. Leviticus 16 visibly shows two goats; the grain/flour, priestly, cleansing, feast, Jubilee, covenant, and valuation scenes match their chapter subjects."
+    },
+    {
+      "severity": "pass",
+      "pages": [
+        12,
+        21,
+        34,
+        45,
+        55,
+        71,
+        82,
+        88,
+        99,
+        104,
+        137,
+        138,
+        151,
+        160,
+        168
+      ],
+      "finding": "All 15 new teaching diagrams are visible, readable, and contained within the page. Diagram labels, cell text, arrows, and explanatory captions remain intact; the full-page diagrams do not run into the footer."
+    },
+    {
+      "severity": "pass",
+      "pages": [
+        18,
+        19,
+        31,
+        78,
+        79,
+        95,
+        96,
+        98,
+        132,
+        133,
+        134,
+        135,
+        146,
+        147,
+        148,
+        154,
+        155,
+        156,
+        163,
+        164
+      ],
+      "finding": "Selected dense comparison tables remain within page width. Tables continued on a subsequent page repeat their headers; inspected continuation rows are intact, with no missing cell text or cut-off bottom rows. Body text and footers remain separated."
+    },
+    {
+      "severity": "minor_cosmetic",
+      "pages": [
+        10,
+        18,
+        31,
+        79,
+        96,
+        147,
+        148,
+        155,
+        156,
+        164
+      ],
+      "finding": "Several prose-table first columns are narrow enough to break a long label within a word, for example Preparation/Completion on page 96 and pastureland on page 148. The words remain fully visible and readable, but the wrapping is less polished than the wide SVG comparison diagrams.",
+      "blocking": false,
+      "possible_future_improvement": "Allow a wider first column for non-reading-map tables or avoid arbitrary within-word wrapping where normal word wrapping fits."
+    }
+  ],
+  "material_issue_count": 0,
+  "wrong_chapter_picture_count": 0,
+  "observed_clipped_image_count": 0,
+  "observed_table_overflow_count": 0,
+  "changes_made": "Only this review ledger was written; the PDF and shared build files were not edited."
+}

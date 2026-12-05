@@ -1,0 +1,178 @@
+{
+  "edition": "1.2.0",
+  "review_date": "2026-12-04",
+  "reviewer": "Independent PDF visual-review agent",
+  "pdf": "Genesis-Study.pdf",
+  "status": "PASS_SAMPLED",
+  "method": "PyMuPDF located exact PDF pages and rendered twelve complete pages at 144 dpi. Every listed image was opened with view_image and inspected visually. A 216-dpi top-of-page detail on page 220 additionally confirmed that the repeated table header was fully visible. This is a purposeful visual sample, not an all-page mechanical check.",
+  "initial_pdf": {
+    "page_count": 320,
+    "sha256": "a60d843534cfeb0995854b6ecb9142fdddbfd05b12a4dc0f840772cc4a964005",
+    "reviewed_pages_1_based": [
+      25,
+      214,
+      215,
+      216,
+      219,
+      220,
+      221,
+      222,
+      223,
+      224,
+      225,
+      291
+    ],
+    "render_dpi": 144,
+    "pages": [
+      {
+        "page": 25,
+        "purpose": "Representative chapter opening: Genesis 1",
+        "result": "pass",
+        "observations": "Title wraps cleanly; chapter artwork is sharp and undistorted; caption remains attached; the reading-map table has readable columns and intact rows. No clipping or overlap."
+      },
+      {
+        "page": 214,
+        "purpose": "First page of Genesis: Review of Prophetic Claims and Teaching Sources",
+        "result": "pass",
+        "observations": "Heading, review date, scope statements, prose, and the opening review-component table are readable with consistent margins. The table continues onto the next page with its header repeated."
+      },
+      {
+        "page": 215,
+        "purpose": "Review-component table continuation and consequential-findings section",
+        "result": "fail",
+        "observations": "The three-column findings table renders as a paragraph of raw Markdown pipes and delimiter characters. The preceding table continuation and surrounding prose are otherwise readable."
+      },
+      {
+        "page": 216,
+        "purpose": "Opening of the 50-chapter claim and source ledger",
+        "result": "pass",
+        "observations": "Five columns fit within the printable area. Heading and explanation remain with the table. Long first-row source lists wrap without clipping; rows 1–10 remain intact."
+      },
+      {
+        "page": 219,
+        "purpose": "Later continuation of the 50-chapter ledger",
+        "result": "pass",
+        "observations": "Repeated column headers and rows 36–48 are legible; alternating shading and row boundaries remain aligned. No cut-off text or unexpected split rows."
+      },
+      {
+        "page": 220,
+        "purpose": "Final ledger rows and transition into Robert Breaker recording catalog",
+        "result": "pass",
+        "observations": "Rows 49–50 and the new recording-section headings share the page cleanly. The repeated ledger header is fully visible, confirmed with a higher-resolution top detail. Recording rows B01–B14 are intact and readable."
+      },
+      {
+        "page": 221,
+        "purpose": "Breaker recording-table continuation and transition to Missler catalog",
+        "result": "pass",
+        "observations": "Rows B15–B34 remain intact with a repeated header. The Missler heading and introductory paragraph fit together at the foot of the page. The catalog table begins on the following page."
+      },
+      {
+        "page": 222,
+        "purpose": "Full Chuck Missler session table",
+        "result": "pass",
+        "observations": "All 24 catalog rows fit on one page. Review identifiers, official episode numbers, and passage ranges align and remain readable. No clipping at the bottom margin."
+      },
+      {
+        "page": 223,
+        "purpose": "Bibliography opening and long source-title handling",
+        "result": "pass_with_minor_advisory",
+        "observations": "Three columns and long source titles wrap without overlap. Clickable titles are used instead of long printed URLs; 24 external link annotations are present on this page. Some long source codes break inside words because of the narrow first column."
+      },
+      {
+        "page": 224,
+        "purpose": "Bibliography continuation and remaining-milestone transition",
+        "result": "pass_with_minor_advisory",
+        "observations": "Repeated headers, source titles, consultation scopes, and the transition into the next prose section are readable. Thirteen external link annotations are present. Long source codes wrap within words but are fully visible."
+      },
+      {
+        "page": 225,
+        "purpose": "Appendix conclusion, reproducible-record paths, and end-of-section spacing",
+        "result": "pass",
+        "observations": "Long relative file paths wrap within the prose without overflowing. The substantial lower-page whitespace follows the end of the appendix and is a normal section-ending remainder, not a blank page or detached heading."
+      },
+      {
+        "page": 291,
+        "purpose": "Visual-atlas opening and corrected patriarchal orientation map",
+        "result": "pass",
+        "observations": "Map title, limits statement, north arrow, geographic labels, connecting lines, internal Scripture caption, and external caption are sharp and readable. No label is clipped or obscured. The map remains explicitly schematic rather than claiming reconstructed travel routes."
+      }
+    ]
+  },
+  "findings": [
+    {
+      "id": "GEN-PDF-1.2-001",
+      "severity": "blocking",
+      "page_in_initial_pdf": 215,
+      "location": "Findings that affect how to read the guide",
+      "description": "Three-column findings table appears as raw Markdown instead of a table.",
+      "cause": "Parent confirmed that the Markdown separator in source/GENESIS-REVIEW.md contains only two delimiter cells for three columns.",
+      "required_action": "Correct the separator, rebuild the affected HTML/PDF, then visually recheck the findings table and the following appendix transitions.",
+      "status": "resolved_and_visually_rechecked",
+      "initial_status": "reported_to_parent_for_correction",
+      "resolution": "Parent corrected the separator and regenerated the PDF. Fresh visual inspection of final pages 215–216 confirms a proper three-column findings table and a clean transition to the ledger.",
+      "resolved_in_pdf_sha256": "33107de8acc8204448188952838eb4540d5622192aed590bc5841e37d7e9d833"
+    },
+    {
+      "id": "GEN-PDF-1.2-002",
+      "severity": "minor_advisory",
+      "pages_in_initial_pdf": [
+        223,
+        224
+      ],
+      "location": "Source bibliography: Code column",
+      "description": "Some identifiers break inside words, including M-HANDBOOK, M-COVENANTS, M-MELCHIZEDEK, and M-SEVENTHDAY. All characters remain readable and within the column.",
+      "suggested_action": "Optional column-width or controlled-wrap adjustment if convenient; this does not block readability or release.",
+      "status": "nonblocking_advisory_from_initial_sample"
+    }
+  ],
+  "scope_limits": [
+    "The review examines the actual rendered PDF images rather than inferring layout from extracted text alone.",
+    "All-page mechanical checks remain the parent agent's separate responsibility.",
+    "The review does not claim every one of the 320 pages was visually inspected.",
+    "No chapter sources, layout files, assets, or PDFs were modified by this reviewer. Only this new review record was created.",
+    "Any prior edition 1.1 visual-review record is preserved."
+  ],
+  "final_recheck": {
+    "review_date": "2026-12-04",
+    "status": "PASS_SAMPLED",
+    "pdf_sha256": "33107de8acc8204448188952838eb4540d5622192aed590bc5841e37d7e9d833",
+    "page_count": 320,
+    "reviewed_pages_1_based": [
+      214,
+      215,
+      216,
+      225
+    ],
+    "render_dpi": 144,
+    "method": "The corrected PDF was reopened from disk, its SHA-256 independently verified, and four fresh full-page images rendered with PyMuPDF and inspected with view_image.",
+    "pages": [
+      {
+        "page": 214,
+        "result": "pass",
+        "observations": "Appendix heading, scope paragraphs, and opening review table remain readable and unchanged in layout quality."
+      },
+      {
+        "page": 215,
+        "result": "pass",
+        "observations": "The formerly broken findings block now renders as a proper three-column table. Topic, reading decision, and checked-source columns are legible; rows remain intact and fit within margins."
+      },
+      {
+        "page": 216,
+        "result": "pass",
+        "observations": "The findings table continues with a repeated header and its last two rows, then transitions cleanly into the 50-chapter ledger. No raw Markdown, clipping, overlapping text, or orphaned heading."
+      },
+      {
+        "page": 225,
+        "result": "pass",
+        "observations": "Bibliography continuation, remaining-milestone explanation, and reproducible-record paths fit cleanly. Long relative file paths wrap without clipping. The appendix ends with normal remaining page space."
+      }
+    ],
+    "blocking_findings_remaining": 0,
+    "resolved_findings": [
+      "GEN-PDF-1.2-001"
+    ],
+    "notes": "The initial twelve-page visual evidence is retained unchanged. The focused recheck establishes that the known blocking defect is fixed; it does not assert an all-page visual inspection. The initial bibliography-code wrapping advisory remains nonblocking."
+  },
+  "final_pdf_sha256": "33107de8acc8204448188952838eb4540d5622192aed590bc5841e37d7e9d833",
+  "final_pdf_page_count": 320
+}

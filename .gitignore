@@ -1,0 +1,27 @@
+# Operating system files
+.DS_Store
+
+# Installed dependencies and caches
+node_modules/
+__pycache__/
+.venv/
+pdf-runtime/
+dom-runtime/
+
+# Private research and original artwork masters
+teacher-transcripts/
+artwork-masters/
+generated_images/
+
+# Temporary working files
+tmp/
+*.log
+
+# Generated release packages
+*.zip
+*.pdf
+dist/
+
+# Credentials
+.env
+.env.*

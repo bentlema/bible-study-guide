@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-04",
+  "edition": "1.3.0",
+  "method": "jsdom 26.1.0, real DOM events, bundled scripts evaluated in document order, no resource fetching",
+  "scope": "Final atlas layout retest: all fifteen diagrams, complete teaching notes, reciprocal chart/notes links, local assets and links, no network requests or runtime errors.",
+  "results": [
+    {
+      "document": "Leviticus-Visual-Atlas.html",
+      "name": "All fifteen atlas diagrams match their source ledger",
+      "pass": true,
+      "detail": {
+        "atlas_diagrams": 15,
+        "all_svg_files_present_and_parseable": true
+      }
+    },
+    {
+      "document": "Leviticus-Visual-Atlas.html",
+      "name": "Atlas contents and return links reach their targets",
+      "pass": true,
+      "detail": {
+        "local_asset_references": 17,
+        "local_links": 79,
+        "verified_fragment_links": 61
+      }
+    },
+    {
+      "document": "all expanded volumes and atlas",
+      "name": "No uncaught runtime errors or network requests",
+      "pass": true
+    }
+  ],
+  "documents": [
+    {
+      "filename": "Leviticus-Visual-Atlas.html",
+      "html_sha256": "acaeeb94693edc6419cc73935cddf084ef55531af66850e59d4fb799541a270e",
+      "scripts": []
+    }
+  ],
+  "runtime_errors": [],
+  "network_attempts": [],
+  "errors": [],
+  "status": "PASS",
+  "checks": 3,
+  "passed": 3
+}

@@ -1,0 +1,578 @@
+{
+  "title": "Independent editorial review of the Leviticus chapter manuscripts",
+  "edition": "1.3.0",
+  "review_date": "2026-12-04",
+  "reviewer": "Leviticus visual-atlas agent, independently reviewing chapter prose written by other agents",
+  "status": "Completed independent review; all three recorded precision findings resolved and verified",
+  "scope": {
+    "manuscripts": "All 27 files source/leviticus-chapters/01.md through 27.md read in full, including 25–27 after they became available.",
+    "focus": [
+      "Material biblical or doctrinal mistakes",
+      "Consistency with the fifteen Leviticus SVG charts",
+      "Ritual sequence, purity distinctions, feast dates, and Jubilee qualifications",
+      "Faithfulness of condensed tables to stated exceptions",
+      "Distinguishing explicit Messianic interpretation from typological inference"
+    ],
+    "primary_source": "source/data/TEXT-PCE.txt, KJV Pure Cambridge Edition, decoded as Windows-1252",
+    "primary_source_sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5",
+    "priority_passages_reopened_in_this_review": [
+      "Leviticus 5:1–19",
+      "Leviticus 13:1–8",
+      "Leviticus 15:1–15",
+      "Leviticus 16:1–34",
+      "Leviticus 20:1–6",
+      "Leviticus 22:1–16",
+      "Leviticus 23:1–44",
+      "Leviticus 25:1–55",
+      "Leviticus 26:1–46",
+      "Leviticus 27:1–34"
+    ],
+    "additional_basis": "Relevant offering, priesthood, purity, restoration, calendar, and Hebrews passages had also been read from the bundled KJV during the preceding SVG atlas verification. This is a new full reading of all chapter manuscripts, not a claim of a new word-by-word comparison of every biblical verse and every cross-reference.",
+    "teacher_links_or_recordings_rechecked": false,
+    "html_pdf_layout_reviewed_in_this_pass": false,
+    "manuscripts_edited_by_reviewer": false,
+    "certifies_exhaustive_prophecy_or_messianic_coverage": false,
+    "certifies_error_free_or_complete_doctrinal_agreement": false,
+    "limitations": "A finite independent editorial review cannot certify exhaustiveness, eliminate every error, resolve every disputed interpretation, or establish complete agreement with Breaker, Missler, or Morris. It does not substitute for the parent build and rendered-PDF review."
+  },
+  "summary": {
+    "manuscripts_read": 27,
+    "major_doctrinal_or_textual_errors_identified": 0,
+    "initial_recommended_minor_corrections": 1,
+    "initial_optional_clarifications": 2,
+    "resolved_findings": 3,
+    "open_findings": 0
+  },
+  "verified_priority_distinctions": [
+    {
+      "topic": "Offerings and terminology",
+      "result": "Chapters 4–7 correctly preserve the Leviticus 4:31 sweet-savour wording; 5:6–13 sin/trespass terminology; the poor person’s flour sin offering without oil or frankincense; specified restitution; and 6:30 sanctuary-blood offerings not eaten."
+    },
+    {
+      "topic": "Priestly inauguration and purity",
+      "result": "Chapters 8–12 retain seven-day consecration, eighth-day service, the lack of an explicit intoxication claim for Nadab and Abihu, distinct holy/common and clean/unclean categories, and the 40/80-day childbirth totals without a false moral accusation."
+    },
+    {
+      "topic": "Examination and restoration",
+      "result": "Chapter 13 and its SVG preserve observation and re-examination, distinguish selected cases, and avoid modern diagnostic claims. Chapter 14 begins after healing, preserves camp/tent/day-seven/day-eight stages, and distinguishes the house process."
+    },
+    {
+      "topic": "Day of Atonement",
+      "result": "Chapter 16 and the SVG agree on the priest’s own bull, incense and blood, the people’s slain goat, cleansing before live-goat confession/removal, subsequent service, month 7 day 10, and the explicit Hebrews connections. Neither identifies the scapegoat as Satan."
+    },
+    {
+      "topic": "Priestly conditions and offerings",
+      "result": "Chapter 21 retains holy-food provision in 21:22 for descendants excluded from certain duties. Chapter 22 preserves the limited freewill-offering qualification in 22:23 and the distinct thanksgiving eating period."
+    },
+    {
+      "topic": "Appointed times",
+      "result": "Chapter 23 and the calendar SVG agree on numbered dates, the separate weekly Sabbath, firstfruits relative to the Sabbath, the fifty-day count, Atonement evening boundaries, and Tabernacles with its eighth-day assembly. Feast/rapture equations are marked as inference, not dated prediction."
+    },
+    {
+      "topic": "Jubilee and redemption",
+      "result": "Chapter 25 and the charts distinguish the stated forty-nine count/fiftieth year from disputed recurring-cycle reconstruction; walled-city, village, and Levite houses; ancestral land; Israelite and foreign service; and Deuteronomy 15 debt release."
+    },
+    {
+      "topic": "Covenant outcomes",
+      "result": "Chapter 26 and its SVG preserve increasing conditional judgments, the land’s rest, confession, patriarchal covenant/land remembrance, and non-abandonment in enemy lands. The future-Israel reading is identified as a dispensational synthesis, and sevenfold language is not presented as an explicit 2,520-year schedule."
+    },
+    {
+      "topic": "Vows and devoted persons",
+      "result": "Chapter 27 correctly distinguishes person-related valuations from intrinsic worth, inherited from purchased fields, tithes from voluntary gifts, and redeemable vows from irrevocable devotion. Verse 29’s difficult judicial reading is presented with stated limits and without private authority for human sacrifice."
+    }
+  ],
+  "reference_endpoint_check": {
+    "method": "Parsed explicit named-book chapter:verse references and their immediately attached range endpoints in all manuscripts against assets/kjv-data.js, the derived bundled KJV dataset. Psalm and spelled First/Second/Third aliases were recognized.",
+    "explicit_named_reference_occurrences_checked": 768,
+    "invalid_endpoints_found": 0,
+    "limitations": "This validates the existence of those endpoints, not the interpretation of each reference. It does not automatically cover every shorthand reference that inherits a book name, every internal verse in a range, chapter-only mentions, or external URLs."
+  },
+  "findings": [
+    {
+      "id": "LEV-IND-001",
+      "severity": "minor_textual_precision",
+      "status": "resolved",
+      "file": "source/leviticus-chapters/15.md",
+      "line": 28,
+      "section": "Contact, washing, and the passage of time",
+      "observed_text": "Persons who touch affected objects wash their clothes, bathe, and remain unclean until evening.",
+      "issue": "This general sentence can impose washing and bathing on every touching case. Leviticus 15:10 distinguishes touching an object that was under the man from carrying it: touching brings uncleanness until evening; carrying additionally requires washing clothes and bathing. The surrounding teaching is otherwise sound.",
+      "scripture_basis": [
+        "Leviticus 15:5–11"
+      ],
+      "primary_evidence": "Leviticus 15:10: And whosoever toucheth any thing that was under him shall be unclean until the even: and he that beareth [any of] those things shall wash his clothes, and bathe [himself] in water, and be unclean until the even.",
+      "suggested_replacement": "Many of the specified contacts require washing clothes, bathing, and waiting until evening (15:5–8, 11). Verse 10 distinguishes touching an affected object, which brings uncleanness until evening, from carrying it, which also requires washing clothes and bathing.",
+      "chart_impact": "The holiness-and-cleanness SVG already uses the broader wording washing, waiting, and prescribed rites; no SVG correction is required for this finding.",
+      "initial_status": "recommended_correction",
+      "resolution": {
+        "verified_at": "2026-12-04T22:13:12Z",
+        "verified_by": "Leviticus visual-atlas / independent-review agent",
+        "editor": "leviticus_15_27 chapter author",
+        "current_text": "The first section follows uncleanness through beds, seats, touching, carrying, and certain bodily contact. Several listed contacts require washing clothes, bathing, and waiting until evening, but the instructions are case-specific. Verse 10 distinguishes touching an affected object, which brings uncleanness until evening, from carrying it, which also requires washing and bathing. An earthen vessel is broken, while a wooden vessel is rinsed. These are concrete covenant instructions, not a modern diagnostic manual. The chapter does not identify every organism or explain the mechanism of each condition.",
+        "current_file_sha256": "e6a02e299aa7a912b0514b2a1deb5764338f4333892d949a4d19a1d271433fd2",
+        "verification": "The revised sentence limits the general statement to several case-specific contacts and expressly preserves the difference between touching and carrying in Leviticus 15:10."
+      },
+      "history": [
+        {
+          "event": "resolution_verified",
+          "timestamp": "2026-12-04T22:13:12Z",
+          "prior_status": "recommended_correction",
+          "new_status": "resolved"
+        }
+      ]
+    },
+    {
+      "id": "LEV-IND-002",
+      "severity": "optional_terminology_clarification",
+      "status": "resolved",
+      "file": "source/leviticus-chapters/25.md",
+      "line": 60,
+      "section": "Redemption and return include important exceptions",
+      "observed_text": "Leviticus 27 will introduce additional distinctions concerning devoted fields.",
+      "issue": "Chapter 27 distinguishes redeemable sanctified fields (27:16–24) from irrevocably devoted things (27:28). The broad introductory use of devoted here can blur the technical distinction that the chapter 27 manuscript correctly explains. This is a terminology clarification, not a major error in the chapter 25 argument.",
+      "scripture_basis": [
+        "Leviticus 27:16–24",
+        "Leviticus 27:28"
+      ],
+      "suggested_replacement": "Leviticus 27 will introduce additional distinctions concerning consecrated fields.",
+      "chart_impact": "The redemption SVG already says vowed fields have additional rules.",
+      "initial_status": "optional",
+      "resolution": {
+        "verified_at": "2026-12-04T22:13:12Z",
+        "verified_by": "Leviticus visual-atlas / independent-review agent",
+        "editor": "leviticus_15_27 chapter author",
+        "current_text": "Leviticus 27 will introduce additional distinctions concerning consecrated fields. Reading the chapters together protects the study from slogans that erase legally important qualifications.",
+        "current_file_sha256": "35fa7f9880ab93abfdeec9583b1fe39885047ed82e886b856a8fbff6a5e459ba",
+        "verification": "Consecrated fields now avoids blurring the redeemable field provisions of Leviticus 27:16–24 with irrevocable devotion in 27:28."
+      },
+      "history": [
+        {
+          "event": "resolution_verified",
+          "timestamp": "2026-12-04T22:13:12Z",
+          "prior_status": "optional",
+          "new_status": "resolved"
+        }
+      ]
+    },
+    {
+      "id": "LEV-IND-003",
+      "severity": "optional_scope_clarification",
+      "status": "resolved",
+      "file": "source/leviticus-chapters/25.md",
+      "line": 15,
+      "section": "Reading map, Leviticus 25:35–38 row",
+      "observed_text": "Support for an impoverished brother without exploitative interest",
+      "issue": "The adjective exploitative could be read as limiting the prohibition to an excessive interest rate. The addressed loan to the impoverished brother is prohibited from bearing usury or increase. The exposition itself refers to prohibited interest and increase; the map can state that scope more plainly.",
+      "scripture_basis": [
+        "Leviticus 25:35–37"
+      ],
+      "primary_evidence": "Leviticus 25:36–37 prohibits usury or increase from this brother, including giving money upon usury and lending food for increase.",
+      "suggested_replacement": "Support for an impoverished brother without interest or increase",
+      "chart_impact": "No direct SVG issue.",
+      "initial_status": "optional",
+      "resolution": {
+        "verified_at": "2026-12-04T22:13:12Z",
+        "verified_by": "Leviticus visual-atlas / independent-review agent",
+        "editor": "leviticus_15_27 chapter author",
+        "current_text": "| Leviticus 25:35–38 | Support for an impoverished brother without interest or increase |",
+        "current_file_sha256": "35fa7f9880ab93abfdeec9583b1fe39885047ed82e886b856a8fbff6a5e459ba",
+        "verification": "The reading-map wording now preserves the prohibition of interest or increase for the addressed impoverished brother in Leviticus 25:35–37."
+      },
+      "history": [
+        {
+          "event": "resolution_verified",
+          "timestamp": "2026-12-04T22:13:12Z",
+          "prior_status": "optional",
+          "new_status": "resolved"
+        }
+      ]
+    }
+  ],
+  "manuscript_snapshots": [
+    {
+      "file": "source/leviticus-chapters/01.md",
+      "sha256": "67b4101773f35cd2d4af69096a692394b0ccfe9d57a3f2aeca20b8a1fd81ac11",
+      "word_count": 1243,
+      "manuscript_read_in_full": true
+    },
+    {
+      "file": "source/leviticus-chapters/02.md",
+      "sha256": "33bf9d80b02f119756511e3599fc01abf0e17f083df38c5c53de0a45245ca5a0",
+      "word_count": 1257,
+      "manuscript_read_in_full": true
+    },
+    {
+      "file": "source/leviticus-chapters/03.md",
+      "sha256": "149c239f7a3bef07d26754d80bb9367412a387d047ddd8db9df4721392efde2f",
+      "word_count": 1243,
+      "manuscript_read_in_full": true
+    },
+    {
+      "file": "source/leviticus-chapters/04.md",
+      "sha256": "07b1f425b595735818a1978e1ea61d3d25e47d9ead91a2fecbec534e9dd46f24",
+      "word_count": 1253,
+      "manuscript_read_in_full": true
+    },
+    {
+      "file": "source/leviticus-chapters/05.md",
+      "sha256": "2eb7307213e9e4d7b8517154a9a78ed4d2fd4a57bfa3a6e363419f2ee21e611b",
+      "word_count": 1293,
+      "manuscript_read_in_full": true
+    },
+    {
+      "file": "source/leviticus-chapters/06.md",
+      "sha256": "1535d6fc6941a82d15f8d4880874929978c7561d836414717a9a8c555694757d",
+      "word_count": 1326,
+      "manuscript_read_in_full": true
+    },
+    {
+      "file": "source/leviticus-chapters/07.md",
+      "sha256": "04e0703407a98011992f547bed31ce10dfabd3187b975310661348047cc3fd98",
+      "word_count": 1383,
+      "manuscript_read_in_full": true
+    },
+    {
+      "file": "source/leviticus-chapters/08.md",
+      "sha256": "3bd08f8b7cff7cf349cae1388f57ee08119bc80856acef99b8464dd6ee4155aa",
+      "word_count": 1305,
+      "manuscript_read_in_full": true
+    },
+    {
+      "file": "source/leviticus-chapters/09.md",
+      "sha256": "32dcc45f28c8e852437168b55f791cd545f53614e5dc76cac812208f80f9db55",
+      "word_count": 1254,
+      "manuscript_read_in_full": true
+    },
+    {
+      "file": "source/leviticus-chapters/10.md",
+      "sha256": "532612a8d79bd48bee7fb78e3570e7037b87470444aba0c02a7ae5e2a2bf0b77",
+      "word_count": 1333,
+      "manuscript_read_in_full": true
+    },
+    {
+      "file": "source/leviticus-chapters/11.md",
+      "sha256": "9f5397725be25e6df33b6942d502347af705499aafb3e45b4c1e53430fbb161f",
+      "word_count": 1277,
+      "manuscript_read_in_full": true
+    },
+    {
+      "file": "source/leviticus-chapters/12.md",
+      "sha256": "6bdb658c2daf766beaba794f961a143dae4898486c373f2b36b6f3e5b1b4218e",
+      "word_count": 1302,
+      "manuscript_read_in_full": true
+    },
+    {
+      "file": "source/leviticus-chapters/13.md",
+      "sha256": "2b482c4f57a3c5af3f3116d1a9e130c65733fa9baaa2d3959eefaf4d5d523239",
+      "word_count": 1346,
+      "manuscript_read_in_full": true
+    },
+    {
+      "file": "source/leviticus-chapters/14.md",
+      "sha256": "7af200ceccd769c2632367fd45717de99839ffd162de9d1e2c9123f6b49beca1",
+      "word_count": 1468,
+      "manuscript_read_in_full": true
+    },
+    {
+      "file": "source/leviticus-chapters/15.md",
+      "sha256": "00e9f0f7470ffe6956691fe8a233fb40655dff73d79e2e8c063ff0561fbe7678",
+      "word_count": 1292,
+      "manuscript_read_in_full": true
+    },
+    {
+      "file": "source/leviticus-chapters/16.md",
+      "sha256": "99c08f5a552a2994ef8d9ca03920cfec0ffff75c8f77d294a43190b4a2eaf0f2",
+      "word_count": 1615,
+      "manuscript_read_in_full": true
+    },
+    {
+      "file": "source/leviticus-chapters/17.md",
+      "sha256": "b0892b38ba2330b7b1507baa258603103008e6bba42d76e9cd17ebe9119f0747",
+      "word_count": 1329,
+      "manuscript_read_in_full": true
+    },
+    {
+      "file": "source/leviticus-chapters/18.md",
+      "sha256": "5a002736c24956fae345812c237c0ffc95a4f19f10c4a3ffb6c9c793973b90ef",
+      "word_count": 1357,
+      "manuscript_read_in_full": true
+    },
+    {
+      "file": "source/leviticus-chapters/19.md",
+      "sha256": "bbe055c83b96626e5d3779d0f29bec1c37ae4a97d6435d6aff1f3f259758482a",
+      "word_count": 1388,
+      "manuscript_read_in_full": true
+    },
+    {
+      "file": "source/leviticus-chapters/20.md",
+      "sha256": "143d338e1f3d7f2002a81d0cd4523f768debb8f2a5da0033296dd65062358507",
+      "word_count": 1362,
+      "manuscript_read_in_full": true
+    },
+    {
+      "file": "source/leviticus-chapters/21.md",
+      "sha256": "8cb20277aeb40a16373a600e3bf373b87cb5958491fed85a437c26ffdd15319b",
+      "word_count": 1326,
+      "manuscript_read_in_full": true
+    },
+    {
+      "file": "source/leviticus-chapters/22.md",
+      "sha256": "a304cd1b2d62623c170defb9a27536ef73960292369fe9e42fcc9a2a743ea91f",
+      "word_count": 1346,
+      "manuscript_read_in_full": true
+    },
+    {
+      "file": "source/leviticus-chapters/23.md",
+      "sha256": "8fee3a2150595206afbcfc3acc1b47da3df504ff546091499e9fe04f4390271c",
+      "word_count": 1848,
+      "manuscript_read_in_full": true
+    },
+    {
+      "file": "source/leviticus-chapters/24.md",
+      "sha256": "ff88ef71b41c7417421cd8a45a2d206701e7892d8e88a32b9a221243e81064ee",
+      "word_count": 1337,
+      "manuscript_read_in_full": true
+    },
+    {
+      "file": "source/leviticus-chapters/25.md",
+      "sha256": "ee1d5f6171e980bd1bbc69e5bf1ae6f04dd9fb20d8eb8a42feb245faf503f90d",
+      "word_count": 1732,
+      "manuscript_read_in_full": true
+    },
+    {
+      "file": "source/leviticus-chapters/26.md",
+      "sha256": "cdcf5c52d1e9f69cff9266e9ac89df9230ab4001d14553fd3f5aa9b2911b9783",
+      "word_count": 1785,
+      "manuscript_read_in_full": true
+    },
+    {
+      "file": "source/leviticus-chapters/27.md",
+      "sha256": "b3bf6144b56b932626050828a8238627a68d87696aaa9b69ec0dd09d416d228a",
+      "word_count": 1648,
+      "manuscript_read_in_full": true
+    }
+  ],
+  "initial_summary": {
+    "manuscripts_read": 27,
+    "major_doctrinal_or_textual_errors_identified": 0,
+    "recommended_minor_corrections": 1,
+    "optional_clarifications": 2
+  },
+  "initial_status": "Completed read-only review; one minor precision correction and two optional clarifications",
+  "last_resolution_verification_at": "2026-12-04T22:13:12Z",
+  "current_manuscript_snapshots": [
+    {
+      "file": "source/leviticus-chapters/01.md",
+      "sha256": "67b4101773f35cd2d4af69096a692394b0ccfe9d57a3f2aeca20b8a1fd81ac11",
+      "word_count": 1243,
+      "snapshot_at": "2026-12-04T22:13:12Z"
+    },
+    {
+      "file": "source/leviticus-chapters/02.md",
+      "sha256": "33bf9d80b02f119756511e3599fc01abf0e17f083df38c5c53de0a45245ca5a0",
+      "word_count": 1257,
+      "snapshot_at": "2026-12-04T22:13:12Z"
+    },
+    {
+      "file": "source/leviticus-chapters/03.md",
+      "sha256": "149c239f7a3bef07d26754d80bb9367412a387d047ddd8db9df4721392efde2f",
+      "word_count": 1243,
+      "snapshot_at": "2026-12-04T22:13:12Z"
+    },
+    {
+      "file": "source/leviticus-chapters/04.md",
+      "sha256": "07b1f425b595735818a1978e1ea61d3d25e47d9ead91a2fecbec534e9dd46f24",
+      "word_count": 1253,
+      "snapshot_at": "2026-12-04T22:13:12Z"
+    },
+    {
+      "file": "source/leviticus-chapters/05.md",
+      "sha256": "2eb7307213e9e4d7b8517154a9a78ed4d2fd4a57bfa3a6e363419f2ee21e611b",
+      "word_count": 1293,
+      "snapshot_at": "2026-12-04T22:13:12Z"
+    },
+    {
+      "file": "source/leviticus-chapters/06.md",
+      "sha256": "1535d6fc6941a82d15f8d4880874929978c7561d836414717a9a8c555694757d",
+      "word_count": 1326,
+      "snapshot_at": "2026-12-04T22:13:12Z"
+    },
+    {
+      "file": "source/leviticus-chapters/07.md",
+      "sha256": "04e0703407a98011992f547bed31ce10dfabd3187b975310661348047cc3fd98",
+      "word_count": 1383,
+      "snapshot_at": "2026-12-04T22:13:12Z"
+    },
+    {
+      "file": "source/leviticus-chapters/08.md",
+      "sha256": "3bd08f8b7cff7cf349cae1388f57ee08119bc80856acef99b8464dd6ee4155aa",
+      "word_count": 1305,
+      "snapshot_at": "2026-12-04T22:13:12Z"
+    },
+    {
+      "file": "source/leviticus-chapters/09.md",
+      "sha256": "32dcc45f28c8e852437168b55f791cd545f53614e5dc76cac812208f80f9db55",
+      "word_count": 1254,
+      "snapshot_at": "2026-12-04T22:13:12Z"
+    },
+    {
+      "file": "source/leviticus-chapters/10.md",
+      "sha256": "532612a8d79bd48bee7fb78e3570e7037b87470444aba0c02a7ae5e2a2bf0b77",
+      "word_count": 1333,
+      "snapshot_at": "2026-12-04T22:13:12Z"
+    },
+    {
+      "file": "source/leviticus-chapters/11.md",
+      "sha256": "9f5397725be25e6df33b6942d502347af705499aafb3e45b4c1e53430fbb161f",
+      "word_count": 1277,
+      "snapshot_at": "2026-12-04T22:13:12Z"
+    },
+    {
+      "file": "source/leviticus-chapters/12.md",
+      "sha256": "6bdb658c2daf766beaba794f961a143dae4898486c373f2b36b6f3e5b1b4218e",
+      "word_count": 1302,
+      "snapshot_at": "2026-12-04T22:13:12Z"
+    },
+    {
+      "file": "source/leviticus-chapters/13.md",
+      "sha256": "2b482c4f57a3c5af3f3116d1a9e130c65733fa9baaa2d3959eefaf4d5d523239",
+      "word_count": 1346,
+      "snapshot_at": "2026-12-04T22:13:12Z"
+    },
+    {
+      "file": "source/leviticus-chapters/14.md",
+      "sha256": "7af200ceccd769c2632367fd45717de99839ffd162de9d1e2c9123f6b49beca1",
+      "word_count": 1468,
+      "snapshot_at": "2026-12-04T22:13:12Z"
+    },
+    {
+      "file": "source/leviticus-chapters/15.md",
+      "sha256": "e6a02e299aa7a912b0514b2a1deb5764338f4333892d949a4d19a1d271433fd2",
+      "word_count": 1315,
+      "snapshot_at": "2026-12-04T22:13:12Z"
+    },
+    {
+      "file": "source/leviticus-chapters/16.md",
+      "sha256": "99c08f5a552a2994ef8d9ca03920cfec0ffff75c8f77d294a43190b4a2eaf0f2",
+      "word_count": 1615,
+      "snapshot_at": "2026-12-04T22:13:12Z"
+    },
+    {
+      "file": "source/leviticus-chapters/17.md",
+      "sha256": "b0892b38ba2330b7b1507baa258603103008e6bba42d76e9cd17ebe9119f0747",
+      "word_count": 1329,
+      "snapshot_at": "2026-12-04T22:13:12Z"
+    },
+    {
+      "file": "source/leviticus-chapters/18.md",
+      "sha256": "5a002736c24956fae345812c237c0ffc95a4f19f10c4a3ffb6c9c793973b90ef",
+      "word_count": 1357,
+      "snapshot_at": "2026-12-04T22:13:12Z"
+    },
+    {
+      "file": "source/leviticus-chapters/19.md",
+      "sha256": "bbe055c83b96626e5d3779d0f29bec1c37ae4a97d6435d6aff1f3f259758482a",
+      "word_count": 1388,
+      "snapshot_at": "2026-12-04T22:13:12Z"
+    },
+    {
+      "file": "source/leviticus-chapters/20.md",
+      "sha256": "143d338e1f3d7f2002a81d0cd4523f768debb8f2a5da0033296dd65062358507",
+      "word_count": 1362,
+      "snapshot_at": "2026-12-04T22:13:12Z"
+    },
+    {
+      "file": "source/leviticus-chapters/21.md",
+      "sha256": "8cb20277aeb40a16373a600e3bf373b87cb5958491fed85a437c26ffdd15319b",
+      "word_count": 1326,
+      "snapshot_at": "2026-12-04T22:13:12Z"
+    },
+    {
+      "file": "source/leviticus-chapters/22.md",
+      "sha256": "b29ac4bb74561a92bc3f41c87e66ff2d50d3daca7400f983a49b5085c2d7b318",
+      "word_count": 1367,
+      "snapshot_at": "2026-12-04T22:20:49Z"
+    },
+    {
+      "file": "source/leviticus-chapters/23.md",
+      "sha256": "8fee3a2150595206afbcfc3acc1b47da3df504ff546091499e9fe04f4390271c",
+      "word_count": 1848,
+      "snapshot_at": "2026-12-04T22:13:12Z"
+    },
+    {
+      "file": "source/leviticus-chapters/24.md",
+      "sha256": "ff88ef71b41c7417421cd8a45a2d206701e7892d8e88a32b9a221243e81064ee",
+      "word_count": 1337,
+      "snapshot_at": "2026-12-04T22:13:12Z"
+    },
+    {
+      "file": "source/leviticus-chapters/25.md",
+      "sha256": "35fa7f9880ab93abfdeec9583b1fe39885047ed82e886b856a8fbff6a5e459ba",
+      "word_count": 1733,
+      "snapshot_at": "2026-12-04T22:13:12Z"
+    },
+    {
+      "file": "source/leviticus-chapters/26.md",
+      "sha256": "cdcf5c52d1e9f69cff9266e9ac89df9230ab4001d14553fd3f5aa9b2911b9783",
+      "word_count": 1785,
+      "snapshot_at": "2026-12-04T22:13:12Z"
+    },
+    {
+      "file": "source/leviticus-chapters/27.md",
+      "sha256": "b3bf6144b56b932626050828a8238627a68d87696aaa9b69ec0dd09d416d228a",
+      "word_count": 1648,
+      "snapshot_at": "2026-12-04T22:13:12Z"
+    }
+  ],
+  "resolution_scope": {
+    "re_read_for_resolution": [
+      "source/leviticus-chapters/15.md, affected paragraph",
+      "source/leviticus-chapters/25.md, affected reading-map row and chapter 27 cross-link"
+    ],
+    "changed_files_since_original_snapshot": [
+      "source/leviticus-chapters/15.md",
+      "source/leviticus-chapters/25.md",
+      "source/leviticus-chapters/22.md"
+    ],
+    "statement": "Original observations and original manuscript snapshots are retained. The resolution pass verifies the three changes above; current hashes record the available files and do not claim a second full review of unrelated subsequent edits. The original limits and non-exhaustiveness statements remain in force."
+  },
+  "review_history": [
+    {
+      "event": "three_findings_resolved",
+      "timestamp": "2026-12-04T22:13:12Z",
+      "resolved_ids": [
+        "LEV-IND-001",
+        "LEV-IND-002",
+        "LEV-IND-003"
+      ],
+      "changed_files": [
+        "source/leviticus-chapters/15.md",
+        "source/leviticus-chapters/25.md"
+      ]
+    },
+    {
+      "event": "chapter_22_author_clarification_verified",
+      "timestamp": "2026-12-04T22:20:49Z",
+      "file": "source/leviticus-chapters/22.md",
+      "current_sha256": "b29ac4bb74561a92bc3f41c87e66ff2d50d3daca7400f983a49b5085c2d7b318",
+      "scope": "Changed paragraph only; all three original findings remain resolved."
+    }
+  ],
+  "post_review_precision_checks": [
+    {
+      "file": "source/leviticus-chapters/22.md",
+      "verified_at": "2026-12-04T22:20:49Z",
+      "origin": "Author-initiated clarification; not an original independent-review finding.",
+      "scope": "Re-read the changed paragraph against Leviticus 22:4–7 in the bundled KJV.",
+      "result": "Accurate: sunset restoration is restricted to cases governed by verses 6–7; ongoing conditions in verse 4 retain their separate cleansing requirements.",
+      "current_text": "The chapter lists several sources of uncleanness, including bodily conditions and contact with what defiles. The applicable cleansing and waiting must be observed. For the cases governed by verses 6–7, the priest washes, waits until sunset, and may then eat the holy food because it is his appointed provision. This does not shorten the separate cleansing requirements for continuing conditions such as those named in verse 4. The law includes both a restriction and a way of restoration; temporary uncleanness need not mean permanent deprivation.",
+      "previous_snapshot": {
+        "file": "source/leviticus-chapters/22.md",
+        "sha256": "a304cd1b2d62623c170defb9a27536ef73960292369fe9e42fcc9a2a743ea91f",
+        "word_count": 1346,
+        "snapshot_at": "2026-12-04T22:13:12Z"
+      },
+      "current_sha256": "b29ac4bb74561a92bc3f41c87e66ff2d50d3daca7400f983a49b5085c2d7b318"
+    }
+  ]
+}
