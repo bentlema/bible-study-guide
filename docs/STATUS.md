@@ -24,13 +24,14 @@ Totals: 66/66 surveys; 117/1,189 expanded chapters; 63 books and 1,072 chapters 
 - [x] Preserve the six-screenshot operating plan, explicit coordinator handoff and reusable six-field book handoff template.
 - [x] Record the owner's source-use decision: continue public development, consult third-party work for original synthesis, and cite direct quotations. The earlier blanket visibility/publication-rights prerequisite is superseded.
 - [x] Distinguish source-only validation from strict full-release validation; 10 isolated regression probes passed, with 10,807 references and all existing artwork checked. See [BUILD-VALIDATION.md](BUILD-VALIDATION.md).
-- [ ] Generalize shared assembly and validation from three hard-coded expanded books.
-- [ ] Establish pinned dependency installation and reproduce HTML/PDF builds from source. Existing generated output validation is not a clean rebuild.
+- [x] Generalize shared assembly and validation through `edition-config.json`; preserve baseline coverage and output, with 18 regression tests passing and independent review completed.
+- [x] Rebuild all seven HTML documents from source using the available runtime; retain all source/assets and correct the welcome section's omitted Leviticus scope/link.
+- [ ] Establish pinned clean dependency installation and reproduce all six PDFs, offline interaction and layout checks. HTML assembly verification does not establish a clean installation or a fresh PDF release.
 - [ ] Complete migration review and merge into main; record provenance for a baseline v1.3.0 tag.
 - [ ] Establish separate branches/worktrees for the three pilot books from a recorded integration commit.
 - [ ] Begin the first parallel batch: Numbers (canonical priority), Deuteronomy and Joshua; assign bounded chapter milestones.
 - [ ] Test incremental private asset backup and restore for the first new book milestone.
 
-Current documentation is on `migration/v1.3.0` in [draft PR #1](https://github.com/bentlema/bible-study-guide/pull/1); it has not been merged into `main`. No pilot branch, manuscript expansion, new artwork, new private backup, clean build or new release is claimed by this documentation checkpoint. Original release verification results remain historical results from the migration session.
+Current work is on `migration/v1.3.0` in [draft PR #1](https://github.com/bentlema/bible-study-guide/pull/1); it has not been merged into `main`. No pilot branch, manuscript expansion, new artwork, new private backup, clean dependency installation, fresh PDF build or new release is claimed. Original release verification results remain historical results from the migration session.
 
-The source-validation checkpoint adds a separate current source report and retains the historical release report. It confirms the tracked reading edition with six expected PDFs omitted; full-release validation still requires those PDFs. Packaging's private/cache exclusions need tightening before the next release package is built.
+The source-validation checkpoint was published as `b03ff5aea21c500b63c047a7ac7f7f81b249ad3f`. The subsequent shared-refactor checkpoint retains the historical release report and adds generic per-book reporting. It confirms 10,807 references, all 117 existing expanded chapters and 183 paintings, with six expected PDFs omitted; full-release validation still requires them. Packaging's inventory/private-cache exclusions need updating before the next release package is built. See [BUILD-VALIDATION.md](BUILD-VALIDATION.md) for exact environment, commands and evidence.

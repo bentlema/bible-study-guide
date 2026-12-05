@@ -7,6 +7,7 @@ import vm from 'node:vm';
 import crypto from 'node:crypto';
 import {fileURLToPath} from 'node:url';
 import {createResolver} from './scripture.mjs';
+import {EDITION,EDITION_DATE,KJV_SHA256,EXPANDED_BOOKS,REQUIRED_HTML,REQUIRED_PDFS,ARTWORK_REVIEWS,chapterFilename} from './edition-config.mjs';
 
 const ROOT=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'../..');
 const DATA=path.join(ROOT,'source/data');
@@ -23,7 +24,7 @@ for(let i=2;i<process.argv.length;i++){
   }else{console.error('Unknown or incomplete option: '+arg+'\n'+usage);process.exit(2);}
 }
 // Exact release-root paths only: source mode never ignores arbitrary PDFs.
-const requiredPDFs=['Bible-Study-Guide.pdf','Genesis-Study.pdf','Exodus-Study.pdf','Leviticus-Study.pdf','Leviticus-Visual-Atlas.pdf','KJV-Prophecy-Passages.pdf'];
+const requiredPDFs=REQUIRED_PDFS;
 const allowedMissingPDFs=new Set(requiredPDFs.map(name=>path.join(ROOT,name)));
 const omittedPDFs=[];
 const issues=[];
@@ -41,8 +42,13 @@ for(const name of requiredPDFs){
     omittedPDFs.push(name);
     requireThat(mode==='source','Missing required release PDF '+name+'.','pdf');
   }else{
-    requireThat(fs.statSync(file).isFile()&&fs.readFileSync(file).subarray(0,5).toString('ascii')==='%PDF-',
-      'Invalid or empty release PDF '+name+'.','pdf');
+    let valid=false;
+    if(fs.statSync(file).isFile()){
+      const descriptor=fs.openSync(file,'r'),header=Buffer.alloc(5);
+      try{valid=fs.readSync(descriptor,header,0,5,0)===5&&header.toString('ascii')==='%PDF-';}
+      finally{fs.closeSync(descriptor);}
+    }
+    requireThat(valid,'Invalid or empty release PDF '+name+'.','pdf');
   }
 }
 const context={window:{}};
@@ -67,7 +73,7 @@ requireThat(D.books.length===66,'Expected 66 Bible books.','scripture');
 requireThat(new Set(books.map(b=>b.name)).size===66&&D.books.every(name=>books.some(b=>b.name===name)),
   'Book studies must contain every canonical book exactly once.','survey');
 const original=fs.readFileSync(path.join(DATA,'TEXT-PCE.txt'));
-requireThat(crypto.createHash('sha256').update(original).digest('hex')===D.source_sha256,'KJV source checksum mismatch.','scripture');
+requireThat(crypto.createHash('sha256').update(original).digest('hex')===KJV_SHA256&&D.source_sha256===KJV_SHA256,'KJV source checksum mismatch.','scripture');
 const actualBibleChapters=D.books.reduce((n,b)=>n+Object.keys(D.verses[b]||{}).length,0);
 const actualBibleVerses=D.books.reduce((n,b)=>n+Object.values(D.verses[b]||{}).reduce((s,ch)=>s+Object.keys(ch).length,0),0);
 requireThat(actualBibleChapters===1189&&actualBibleVerses===31102,'Expected 1,189 chapters and 31,102 verses in bundled KJV data.','scripture');
@@ -90,389 +96,130 @@ for(const entry of entries){
   }
 }
 
-// Initial Genesis review: a record is a declared editorial review, not proof
-// that every possible prophetic/typological interpretation has been catalogued.
-const auditFiles=fs.readdirSync(DATA).filter(name=>/^genesis-audit-.*\.json$/.test(name)).sort();
-const audits=[];
-for(const name of auditFiles){
-  const data=readJSON(path.join(DATA,name),[]);
-  if(!requireThat(Array.isArray(data),name+' must contain an array.','genesis_audit'))continue;
-  for(const item of data)audits.push({...item,audit_source:'source/data/'+name});
-}
-const auditsByChapter=new Map(),validAuditChapters=new Set();
-let auditedVerseCount=0,auditPassageCount=0;
-for(const item of audits){
-  const chapter=Number(item.chapter);
-  if(!requireThat(Number.isInteger(chapter)&&chapter>=1&&chapter<=50,'Invalid Genesis audit chapter: '+item.chapter,'genesis_audit'))continue;
-  const group=auditsByChapter.get(chapter)||[];group.push(item);auditsByChapter.set(chapter,group);
-  const initialIssueCount=issues.length;
-  const expectedKeys=Object.keys(D.verses.Genesis[chapter]).map(v=>'Genesis '+chapter+':'+v);
-  const raw=item.reviewed_verses;
-  let reviewedKeys=[],declaredCount=null;
-  // Accept either explicit verse/range lists or a declared integer count.
-  // Reading-map coverage below is independently verified in both cases.
-  if(Number.isInteger(raw))declaredCount=raw;
-  else{
-    const parts=Array.isArray(raw)?raw:typeof raw==='string'?[raw]:[];
-    requireThat(parts.length>0,'Genesis '+chapter+' has no reviewed_verses declaration.','genesis_audit');
-    for(const part of parts){
-      let reference;
-      if(Number.isInteger(part))reference='Genesis '+chapter+':'+part;
-      else if(typeof part==='string'){
-        const trimmed=part.trim().replace(/[–—]/g,'-');
-        reference=/^Genesis\s/i.test(trimmed)?trimmed:/^\d+(?:-\d+)?$/.test(trimmed)?'Genesis '+chapter+':'+trimmed:'Genesis '+trimmed;
-      }else{
-        requireThat(false,'Genesis '+chapter+' has an unsupported reviewed_verses item.','genesis_audit');continue;
+// A declared initial review does not certify an exhaustive interpretation.
+// Run the same chapter, audit and reading-map checks for every integrated book.
+const escapeRegex=value=>String(value).replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
+function validateExpandedBook(config){
+  const {book,slug,count,source_dir}=config;
+  const auditCategory=slug+'_audit',sourceCategory=slug+'_source';
+  const bookPrefix=new RegExp('^'+escapeRegex(book)+'\\s','i');
+  const auditFiles=fs.readdirSync(DATA).filter(name=>name.startsWith(slug+'-audit-')&&name.endsWith('.json')).sort();
+  const audits=[],auditsByChapter=new Map(),validAuditChapters=new Set(),validSourceChapters=new Set();
+  let auditPassageCount=0,readingMapVerseCount=0;
+  const expectedChapters=Array.from({length:count},(_,i)=>i+1);
+  for(const name of auditFiles){
+    requireThat(new RegExp('^'+escapeRegex(slug)+'-audit-\\d+-\\d+\\.json$').test(name),'Invalid audit filename '+name+'.',auditCategory);
+    const data=readJSON(path.join(DATA,name),[]);
+    if(!requireThat(Array.isArray(data),name+' must contain an array.',auditCategory))continue;
+    for(const item of data){
+      if(requireThat(item&&typeof item==='object'&&!Array.isArray(item),name+' contains an invalid audit record.',auditCategory))audits.push({...item,audit_source:'source/data/'+name});
+    }
+  }
+  for(const item of audits){
+    const chapter=Number(item.chapter),label=book+' '+chapter;
+    if(!requireThat(Number.isInteger(chapter)&&chapter>=1&&chapter<=count,'Invalid '+book+' audit chapter: '+item.chapter,auditCategory))continue;
+    const group=auditsByChapter.get(chapter)||[];group.push(item);auditsByChapter.set(chapter,group);
+    const initialIssueCount=issues.length;
+    const expectedKeys=Object.keys(D.verses[book]?.[chapter]||{}).map(v=>label+':'+v);
+    requireThat(expectedKeys.length>0,label+' has no canonical Scripture chapter.',auditCategory);
+    const raw=item.reviewed_verses;
+    let reviewedKeys=[],declaredCount=null;
+    if(Number.isInteger(raw))declaredCount=raw;
+    else{
+      const parts=Array.isArray(raw)?raw:typeof raw==='string'?[raw]:[];
+      requireThat(parts.length>0,label+' has no reviewed_verses declaration.',auditCategory);
+      for(const part of parts){
+        let reference;
+        if(Number.isInteger(part))reference=label+':'+part;
+        else if(typeof part==='string'){
+          const trimmed=part.trim().replace(/[–—]/g,'-');
+          reference=bookPrefix.test(trimmed)?trimmed:/^\d+(?:-\d+)?$/.test(trimmed)?label+':'+trimmed:book+' '+trimmed;
+        }else{requireThat(false,label+' has an unsupported reviewed_verses item.',auditCategory);continue;}
+        const resolved=resolveChecked(reference,label+' reviewed_verses','audit');
+        requireThat(resolved.every(v=>v.book===book&&v.c===chapter),label+' review lists verses from another chapter.',auditCategory);
+        reviewedKeys.push(...resolved.map(verseKey));
       }
-      const resolved=resolveChecked(reference,'Genesis '+chapter+' reviewed_verses','audit');
-      requireThat(resolved.every(v=>v.book==='Genesis'&&v.c===chapter),'Genesis '+chapter+' review lists verses from another chapter.','genesis_audit');
-      reviewedKeys.push(...resolved.map(verseKey));
+      declaredCount=reviewedKeys.length;
+      requireThat(new Set(reviewedKeys).size===reviewedKeys.length,label+' reviewed_verses contains duplicate verses.',auditCategory);
+      requireThat(expectedKeys.every(key=>reviewedKeys.includes(key))&&reviewedKeys.every(key=>expectedKeys.includes(key)),label+' reviewed_verses does not cover its complete KJV chapter.',auditCategory);
     }
-    declaredCount=reviewedKeys.length;
-    requireThat(new Set(reviewedKeys).size===reviewedKeys.length,'Genesis '+chapter+' reviewed_verses contains duplicate verses.','genesis_audit');
-    requireThat(expectedKeys.every(key=>reviewedKeys.includes(key))&&reviewedKeys.every(key=>expectedKeys.includes(key)),
-      'Genesis '+chapter+' reviewed_verses does not cover its complete KJV chapter.','genesis_audit');
-  }
-  requireThat(declaredCount===expectedKeys.length,'Genesis '+chapter+' declares '+declaredCount+' reviewed verses; KJV has '+expectedKeys.length+'.','genesis_audit');
-  requireThat(typeof item.chapter_title==='string'&&item.chapter_title.trim().length>0,'Genesis '+chapter+' audit has no title.','genesis_audit');
-  requireThat(Array.isArray(item.passages),'Genesis '+chapter+' passages must be an array.','genesis_audit');
-  for(const passage of Array.isArray(item.passages)?item.passages:[]){
-    auditPassageCount++;
-    const label='Genesis '+chapter+' audit';
-    requireThat(passage.book==='Genesis',label+' passage has the wrong book.','genesis_audit');
-    const verses=resolveChecked(passage.reference,label,'audit');
-    requireThat(verses.length>0&&verses.every(v=>v.book==='Genesis'&&v.c===chapter),
-      label+' primary reference must belong to its assigned chapter: '+passage.reference,'genesis_audit');
-    for(const field of ['kind','focus','explanation','status','confidence']){
-      requireThat(typeof passage[field]==='string'&&passage[field].trim().length>0,label+' passage lacks '+field+': '+passage.reference,'genesis_audit');
+    requireThat(declaredCount===expectedKeys.length,label+' declares '+declaredCount+' reviewed verses; KJV has '+expectedKeys.length+'.',auditCategory);
+    requireThat(typeof item.chapter_title==='string'&&item.chapter_title.trim().length>0,label+' audit has no title.',auditCategory);
+    requireThat(Array.isArray(item.passages),label+' passages must be an array.',auditCategory);
+    for(const passage of Array.isArray(item.passages)?item.passages:[]){
+      auditPassageCount++;
+      if(!requireThat(passage&&typeof passage==='object',label+' has an invalid passage.',auditCategory))continue;
+      requireThat(passage.book===book,label+' audit passage has the wrong book.',auditCategory);
+      const verses=resolveChecked(passage.reference,label+' audit','audit');
+      requireThat(verses.length>0&&verses.every(v=>v.book===book&&v.c===chapter),label+' audit primary reference must belong to its assigned chapter: '+passage.reference,auditCategory);
+      for(const field of ['kind','focus','explanation','status','confidence'])requireThat(typeof passage[field]==='string'&&passage[field].trim().length>0,label+' audit passage lacks '+field+': '+passage.reference,auditCategory);
+      requireThat(Array.isArray(passage.cross_references||[]),label+' audit cross_references must be an array.',auditCategory);
+      for(const reference of Array.isArray(passage.cross_references)?passage.cross_references:[])resolveChecked(reference,label+' audit','audit');
     }
-    requireThat(Array.isArray(passage.cross_references||[]),label+' cross_references must be an array.','genesis_audit');
-    for(const reference of Array.isArray(passage.cross_references)?passage.cross_references:[]){
-      resolveChecked(reference,label,'audit');
-    }
+    if(Array.isArray(item.passages)&&item.passages.length===0)requireThat(typeof item.no_new_prediction_note==='string'&&item.no_new_prediction_note.trim().length>0,label+' needs a note explaining its empty passage list.',auditCategory);
+    if(issues.length===initialIssueCount)validAuditChapters.add(chapter);
   }
-  if(Array.isArray(item.passages)&&item.passages.length===0){
-    requireThat(typeof item.no_new_prediction_note==='string'&&item.no_new_prediction_note.trim().length>0,
-      'Genesis '+chapter+' needs a note explaining its empty passage list.','genesis_audit');
-  }
-  if(issues.length===initialIssueCount){validAuditChapters.add(chapter);auditedVerseCount+=expectedKeys.length;}
-}
-const missingAudits=Array.from({length:50},(_,i)=>i+1).filter(ch=>!auditsByChapter.has(ch));
-requireThat(audits.length===50,'Expected exactly 50 Genesis audit records; found '+audits.length+'.','genesis_audit');
-requireThat(missingAudits.length===0,'Missing Genesis audit chapters: '+rangeLabel(missingAudits),'genesis_audit');
-for(const [chapter,items] of auditsByChapter){
-  if(!requireThat(items.length===1,'Duplicate Genesis audit records for chapter '+chapter+'.','genesis_audit'))validAuditChapters.delete(chapter);
-}
+  const missingAudits=expectedChapters.filter(ch=>!auditsByChapter.has(ch));
+  requireThat(audits.length===count,'Expected exactly '+count+' '+book+' audit records; found '+audits.length+'.',auditCategory);
+  requireThat(missingAudits.length===0,'Missing '+book+' audit chapters: '+rangeLabel(missingAudits),auditCategory);
+  for(const [chapter,items] of auditsByChapter)if(!requireThat(items.length===1,'Duplicate '+book+' audit records for chapter '+chapter+'.',auditCategory))validAuditChapters.delete(chapter);
+  const auditedVerseCount=[...validAuditChapters].reduce((n,ch)=>n+Object.keys(D.verses[book][ch]).length,0);
 
-// Reading maps must account for each verse once, not merely name every chapter.
-const CHAPTERS=path.join(ROOT,'source/genesis-chapters');
-const chapterFiles=fs.existsSync(CHAPTERS)?fs.readdirSync(CHAPTERS).filter(name=>/^\d+\.md$/.test(name)).sort():[];
-const expectedChapterFiles=Array.from({length:50},(_,i)=>String(i+1).padStart(2,'0')+'.md');
-const missingChapterFiles=expectedChapterFiles.filter(name=>!chapterFiles.includes(name));
-const unexpectedChapterFiles=chapterFiles.filter(name=>!expectedChapterFiles.includes(name));
-requireThat(missingChapterFiles.length===0,'Missing Genesis chapter sources: '+rangeLabel(missingChapterFiles),'genesis_source');
-requireThat(unexpectedChapterFiles.length===0,'Unexpected Genesis chapter sources: '+rangeLabel(unexpectedChapterFiles),'genesis_source');
-const validSourceChapters=new Set();
-let readingMapVerseCount=0;
-function normalizeMapReference(value,chapter){
-  let text=value.replace(/\[([^\]]+)\]\([^)]*\)/g,'$1').replace(/[*`_]/g,'').trim().replace(/^vv?\.\s*/i,'').replace(/[–—]/g,'-');
-  if(/^Genesis\s/i.test(text))return text;
-  if(/^\d+:/.test(text))return 'Genesis '+text;
-  return 'Genesis '+chapter+':'+text;
-}
-for(const file of expectedChapterFiles.filter(name=>chapterFiles.includes(name))){
-  const chapter=Number(file.slice(0,2)),markdown=fs.readFileSync(path.join(CHAPTERS,file),'utf8'),initialIssueCount=issues.length;
-  requireThat(new RegExp('^# Genesis '+chapter+':\\s+\\S','m').test(markdown),'Genesis '+chapter+' source title mismatch.','genesis_source');
-  requireThat(!/\b(?:TODO|FIXME|PLACEHOLDER)\b/.test(markdown),'Unfinished marker in '+file+'.','genesis_source');
-  const heading=/^##\s+Reading map\s*$/im.exec(markdown);
-  requireThat(Boolean(heading),'Genesis '+chapter+' has no Reading map section.','genesis_source');
-  if(!heading)continue;
-  const rest=markdown.slice(heading.index+heading[0].length),end=rest.search(/^##\s+/m),map=end<0?rest:rest.slice(0,end);
-  const references=[];
-  for(const line of map.split(/\r?\n/)){
-    if(/^\s*\|/.test(line)){
-      const cell=line.split('|')[1]?.trim()||'';
-      if(!cell||/^[:\s-]+$/.test(cell)||/^(?:passage|verse(?:s| range)?|section|range)\b/i.test(cell))continue;
-      references.push(normalizeMapReference(cell,chapter));
-    }else{
-      // Also accept a conventional bullet reading map, e.g. **1-5:** ...
-      const m=line.match(/^\s*[-*]\s+(?:\*\*)?((?:Genesis\s+)?\d+(?::\d+)?(?:\s*[-–—]\s*\d+(?::\d+)?)?)(?:\*\*)?\s*[:–—.]/i);
-      if(m)references.push(normalizeMapReference(m[1],chapter));
-    }
+  // Every reading map must cover each verse once, with no gaps or overlaps.
+  const directory=path.join(ROOT,source_dir);
+  const chapterFiles=fs.existsSync(directory)?fs.readdirSync(directory).filter(name=>/^\d+\.md$/.test(name)).sort():[];
+  const expectedChapterFiles=expectedChapters.map(ch=>chapterFilename(config,ch));
+  const missingChapterFiles=expectedChapterFiles.filter(name=>!chapterFiles.includes(name));
+  const unexpectedChapterFiles=chapterFiles.filter(name=>!expectedChapterFiles.includes(name));
+  requireThat(missingChapterFiles.length===0,'Missing '+book+' chapter sources: '+rangeLabel(missingChapterFiles),sourceCategory);
+  requireThat(unexpectedChapterFiles.length===0,'Unexpected '+book+' chapter sources: '+rangeLabel(unexpectedChapterFiles),sourceCategory);
+  function normalizeMapReference(value,chapter){
+    const text=value.replace(/\[([^\]]+)\]\([^)]*\)/g,'$1').replace(/[*`_]/g,'').trim().replace(/^vv?\.\s*/i,'').replace(/[–—]/g,'-');
+    if(bookPrefix.test(text))return text;
+    return book+' '+(/^\d+:/.test(text)?text:chapter+':'+text);
   }
-  requireThat(references.length>0,'Genesis '+chapter+' reading map has no readable verse ranges.','genesis_source');
-  const mapKeys=[];
-  for(const reference of references){
-    const verses=resolveChecked(reference,'Genesis '+chapter+' reading map','reading_map');
-    requireThat(verses.every(v=>v.book==='Genesis'&&v.c===chapter),'Genesis '+chapter+' reading map includes another chapter: '+reference,'genesis_source');
-    mapKeys.push(...verses.map(verseKey));
-  }
-  const expected=Object.keys(D.verses.Genesis[chapter]).map(v=>'Genesis '+chapter+':'+v);
-  requireThat(new Set(mapKeys).size===mapKeys.length,'Genesis '+chapter+' reading map has overlapping ranges.','genesis_source');
-  requireThat(mapKeys.length===expected.length&&expected.every(key=>mapKeys.includes(key)),
-    'Genesis '+chapter+' reading map does not cover all '+expected.length+' verses exactly once.','genesis_source');
-  if(issues.length===initialIssueCount){validSourceChapters.add(chapter);readingMapVerseCount+=expected.length;}
-}
-
-function validateExodus(){
-// Initial Exodus review: a record is a declared editorial review, not proof
-// that every possible prophetic/typological interpretation has been catalogued.
-const auditFiles=fs.readdirSync(DATA).filter(name=>/^exodus-audit-.*\.json$/.test(name)).sort();
-const audits=[];
-for(const name of auditFiles){
-  const data=readJSON(path.join(DATA,name),[]);
-  if(!requireThat(Array.isArray(data),name+' must contain an array.','exodus_audit'))continue;
-  for(const item of data)audits.push({...item,audit_source:'source/data/'+name});
-}
-const auditsByChapter=new Map(),validAuditChapters=new Set();
-let auditedVerseCount=0,auditPassageCount=0;
-for(const item of audits){
-  const chapter=Number(item.chapter);
-  if(!requireThat(Number.isInteger(chapter)&&chapter>=1&&chapter<=40,'Invalid Exodus audit chapter: '+item.chapter,'exodus_audit'))continue;
-  const group=auditsByChapter.get(chapter)||[];group.push(item);auditsByChapter.set(chapter,group);
-  const initialIssueCount=issues.length;
-  const expectedKeys=Object.keys(D.verses.Exodus[chapter]).map(v=>'Exodus '+chapter+':'+v);
-  const raw=item.reviewed_verses;
-  let reviewedKeys=[],declaredCount=null;
-  // Accept either explicit verse/range lists or a declared integer count.
-  // Reading-map coverage below is independently verified in both cases.
-  if(Number.isInteger(raw))declaredCount=raw;
-  else{
-    const parts=Array.isArray(raw)?raw:typeof raw==='string'?[raw]:[];
-    requireThat(parts.length>0,'Exodus '+chapter+' has no reviewed_verses declaration.','exodus_audit');
-    for(const part of parts){
-      let reference;
-      if(Number.isInteger(part))reference='Exodus '+chapter+':'+part;
-      else if(typeof part==='string'){
-        const trimmed=part.trim().replace(/[–—]/g,'-');
-        reference=/^Exodus\s/i.test(trimmed)?trimmed:/^\d+(?:-\d+)?$/.test(trimmed)?'Exodus '+chapter+':'+trimmed:'Exodus '+trimmed;
+  const bulletRange=new RegExp('^\\s*[-*]\\s+(?:\\*\\*)?((?:'+escapeRegex(book)+'\\s+)?\\d+(?::\\d+)?(?:\\s*[-–—]\\s*\\d+(?::\\d+)?)?)(?:\\*\\*)?\\s*[:–—.]','i');
+  for(const file of expectedChapterFiles.filter(name=>chapterFiles.includes(name))){
+    const chapter=Number(path.basename(file,'.md')),label=book+' '+chapter;
+    const markdown=fs.readFileSync(path.join(directory,file),'utf8'),initialIssueCount=issues.length;
+    requireThat(new RegExp('^# '+escapeRegex(book)+' '+chapter+':\\s+\\S','m').test(markdown),label+' source title mismatch.',sourceCategory);
+    requireThat(!/\b(?:TODO|FIXME|PLACEHOLDER)\b/.test(markdown),'Unfinished marker in '+source_dir+'/'+file+'.',sourceCategory);
+    const heading=/^##\s+Reading map\s*$/im.exec(markdown);
+    requireThat(Boolean(heading),label+' has no Reading map section.',sourceCategory);
+    if(!heading)continue;
+    const rest=markdown.slice(heading.index+heading[0].length),end=rest.search(/^##\s+/m),map=end<0?rest:rest.slice(0,end);
+    const references=[];
+    for(const line of map.split(/\r?\n/)){
+      if(/^\s*\|/.test(line)){
+        const cell=line.split('|')[1]?.trim()||'';
+        if(!cell||/^[:\s-]+$/.test(cell)||/^(?:passage|verse(?:s| range)?|section|range)\b/i.test(cell))continue;
+        references.push(normalizeMapReference(cell,chapter));
       }else{
-        requireThat(false,'Exodus '+chapter+' has an unsupported reviewed_verses item.','exodus_audit');continue;
+        const match=line.match(bulletRange);
+        if(match)references.push(normalizeMapReference(match[1],chapter));
       }
-      const resolved=resolveChecked(reference,'Exodus '+chapter+' reviewed_verses','audit');
-      requireThat(resolved.every(v=>v.book==='Exodus'&&v.c===chapter),'Exodus '+chapter+' review lists verses from another chapter.','exodus_audit');
-      reviewedKeys.push(...resolved.map(verseKey));
     }
-    declaredCount=reviewedKeys.length;
-    requireThat(new Set(reviewedKeys).size===reviewedKeys.length,'Exodus '+chapter+' reviewed_verses contains duplicate verses.','exodus_audit');
-    requireThat(expectedKeys.every(key=>reviewedKeys.includes(key))&&reviewedKeys.every(key=>expectedKeys.includes(key)),
-      'Exodus '+chapter+' reviewed_verses does not cover its complete KJV chapter.','exodus_audit');
-  }
-  requireThat(declaredCount===expectedKeys.length,'Exodus '+chapter+' declares '+declaredCount+' reviewed verses; KJV has '+expectedKeys.length+'.','exodus_audit');
-  requireThat(typeof item.chapter_title==='string'&&item.chapter_title.trim().length>0,'Exodus '+chapter+' audit has no title.','exodus_audit');
-  requireThat(Array.isArray(item.passages),'Exodus '+chapter+' passages must be an array.','exodus_audit');
-  for(const passage of Array.isArray(item.passages)?item.passages:[]){
-    auditPassageCount++;
-    const label='Exodus '+chapter+' audit';
-    requireThat(passage.book==='Exodus',label+' passage has the wrong book.','exodus_audit');
-    const verses=resolveChecked(passage.reference,label,'audit');
-    requireThat(verses.length>0&&verses.every(v=>v.book==='Exodus'&&v.c===chapter),
-      label+' primary reference must belong to its assigned chapter: '+passage.reference,'exodus_audit');
-    for(const field of ['kind','focus','explanation','status','confidence']){
-      requireThat(typeof passage[field]==='string'&&passage[field].trim().length>0,label+' passage lacks '+field+': '+passage.reference,'exodus_audit');
+    requireThat(references.length>0,label+' reading map has no readable verse ranges.',sourceCategory);
+    const mapKeys=[];
+    for(const reference of references){
+      const verses=resolveChecked(reference,label+' reading map','reading_map');
+      requireThat(verses.every(v=>v.book===book&&v.c===chapter),label+' reading map includes another chapter: '+reference,sourceCategory);
+      mapKeys.push(...verses.map(verseKey));
     }
-    requireThat(Array.isArray(passage.cross_references||[]),label+' cross_references must be an array.','exodus_audit');
-    for(const reference of Array.isArray(passage.cross_references)?passage.cross_references:[]){
-      resolveChecked(reference,label,'audit');
-    }
+    const expected=Object.keys(D.verses[book]?.[chapter]||{}).map(v=>label+':'+v);
+    requireThat(new Set(mapKeys).size===mapKeys.length,label+' reading map has overlapping ranges.',sourceCategory);
+    requireThat(mapKeys.length===expected.length&&expected.every(key=>mapKeys.includes(key)),label+' reading map does not cover all '+expected.length+' verses exactly once.',sourceCategory);
+    if(issues.length===initialIssueCount){validSourceChapters.add(chapter);readingMapVerseCount+=expected.length;}
   }
-  if(Array.isArray(item.passages)&&item.passages.length===0){
-    requireThat(typeof item.no_new_prediction_note==='string'&&item.no_new_prediction_note.trim().length>0,
-      'Exodus '+chapter+' needs a note explaining its empty passage list.','exodus_audit');
-  }
-  if(issues.length===initialIssueCount){validAuditChapters.add(chapter);auditedVerseCount+=expectedKeys.length;}
+  return {config,auditFiles,audits,auditsByChapter,validAuditChapters,validSourceChapters,auditedVerseCount,auditPassageCount,readingMapVerseCount,missingAudits,missingChapterFiles};
 }
-const missingAudits=Array.from({length:40},(_,i)=>i+1).filter(ch=>!auditsByChapter.has(ch));
-requireThat(audits.length===40,'Expected exactly 40 Exodus audit records; found '+audits.length+'.','exodus_audit');
-requireThat(missingAudits.length===0,'Missing Exodus audit chapters: '+rangeLabel(missingAudits),'exodus_audit');
-for(const [chapter,items] of auditsByChapter){
-  if(!requireThat(items.length===1,'Duplicate Exodus audit records for chapter '+chapter+'.','exodus_audit'))validAuditChapters.delete(chapter);
+const expandedStates=new Map();
+for(const config of EXPANDED_BOOKS){
+  const canonical=D.books.indexOf(config.book);
+  requireThat(canonical>=0&&config.number===canonical+1,'Expanded-book canonical identity mismatch: '+config.book+'.','configuration');
+  requireThat(config.count===D.chapters[canonical],'Expanded-book chapter count must match the complete KJV book: '+config.book+'.','configuration');
+  expandedStates.set(config.book,validateExpandedBook(config));
 }
-
-// Reading maps must account for each verse once, not merely name every chapter.
-const CHAPTERS=path.join(ROOT,'source/exodus-chapters');
-const chapterFiles=fs.existsSync(CHAPTERS)?fs.readdirSync(CHAPTERS).filter(name=>/^\d+\.md$/.test(name)).sort():[];
-const expectedChapterFiles=Array.from({length:40},(_,i)=>String(i+1).padStart(2,'0')+'.md');
-const missingChapterFiles=expectedChapterFiles.filter(name=>!chapterFiles.includes(name));
-const unexpectedChapterFiles=chapterFiles.filter(name=>!expectedChapterFiles.includes(name));
-requireThat(missingChapterFiles.length===0,'Missing Exodus chapter sources: '+rangeLabel(missingChapterFiles),'exodus_source');
-requireThat(unexpectedChapterFiles.length===0,'Unexpected Exodus chapter sources: '+rangeLabel(unexpectedChapterFiles),'exodus_source');
-const validSourceChapters=new Set();
-let readingMapVerseCount=0;
-function normalizeMapReference(value,chapter){
-  let text=value.replace(/\[([^\]]+)\]\([^)]*\)/g,'$1').replace(/[*`_]/g,'').trim().replace(/^vv?\.\s*/i,'').replace(/[–—]/g,'-');
-  if(/^Exodus\s/i.test(text))return text;
-  if(/^\d+:/.test(text))return 'Exodus '+text;
-  return 'Exodus '+chapter+':'+text;
-}
-for(const file of expectedChapterFiles.filter(name=>chapterFiles.includes(name))){
-  const chapter=Number(file.slice(0,2)),markdown=fs.readFileSync(path.join(CHAPTERS,file),'utf8'),initialIssueCount=issues.length;
-  requireThat(new RegExp('^# Exodus '+chapter+':\\s+\\S','m').test(markdown),'Exodus '+chapter+' source title mismatch.','exodus_source');
-  requireThat(!/\b(?:TODO|FIXME|PLACEHOLDER)\b/.test(markdown),'Unfinished marker in '+file+'.','exodus_source');
-  const heading=/^##\s+Reading map\s*$/im.exec(markdown);
-  requireThat(Boolean(heading),'Exodus '+chapter+' has no Reading map section.','exodus_source');
-  if(!heading)continue;
-  const rest=markdown.slice(heading.index+heading[0].length),end=rest.search(/^##\s+/m),map=end<0?rest:rest.slice(0,end);
-  const references=[];
-  for(const line of map.split(/\r?\n/)){
-    if(/^\s*\|/.test(line)){
-      const cell=line.split('|')[1]?.trim()||'';
-      if(!cell||/^[:\s-]+$/.test(cell)||/^(?:passage|verse(?:s| range)?|section|range)\b/i.test(cell))continue;
-      references.push(normalizeMapReference(cell,chapter));
-    }else{
-      // Also accept a conventional bullet reading map, e.g. **1-5:** ...
-      const m=line.match(/^\s*[-*]\s+(?:\*\*)?((?:Exodus\s+)?\d+(?::\d+)?(?:\s*[-–—]\s*\d+(?::\d+)?)?)(?:\*\*)?\s*[:–—.]/i);
-      if(m)references.push(normalizeMapReference(m[1],chapter));
-    }
-  }
-  requireThat(references.length>0,'Exodus '+chapter+' reading map has no readable verse ranges.','exodus_source');
-  const mapKeys=[];
-  for(const reference of references){
-    const verses=resolveChecked(reference,'Exodus '+chapter+' reading map','reading_map');
-    requireThat(verses.every(v=>v.book==='Exodus'&&v.c===chapter),'Exodus '+chapter+' reading map includes another chapter: '+reference,'exodus_source');
-    mapKeys.push(...verses.map(verseKey));
-  }
-  const expected=Object.keys(D.verses.Exodus[chapter]).map(v=>'Exodus '+chapter+':'+v);
-  requireThat(new Set(mapKeys).size===mapKeys.length,'Exodus '+chapter+' reading map has overlapping ranges.','exodus_source');
-  requireThat(mapKeys.length===expected.length&&expected.every(key=>mapKeys.includes(key)),
-    'Exodus '+chapter+' reading map does not cover all '+expected.length+' verses exactly once.','exodus_source');
-  if(issues.length===initialIssueCount){validSourceChapters.add(chapter);readingMapVerseCount+=expected.length;}
-}
-
-
-return {auditFiles,audits,auditsByChapter,validAuditChapters,validSourceChapters,auditedVerseCount,auditPassageCount,readingMapVerseCount,missingAudits,missingChapterFiles};
-}
-const exodus=validateExodus();
-
-function validateLeviticus(){
-// Initial Leviticus review: a record is a declared editorial review, not proof
-// that every possible prophetic/typological interpretation has been catalogued.
-const auditFiles=fs.readdirSync(DATA).filter(name=>/^leviticus-audit-.*\.json$/.test(name)).sort();
-const audits=[];
-for(const name of auditFiles){
-  const data=readJSON(path.join(DATA,name),[]);
-  if(!requireThat(Array.isArray(data),name+' must contain an array.','leviticus_audit'))continue;
-  for(const item of data)audits.push({...item,audit_source:'source/data/'+name});
-}
-const auditsByChapter=new Map(),validAuditChapters=new Set();
-let auditedVerseCount=0,auditPassageCount=0;
-for(const item of audits){
-  const chapter=Number(item.chapter);
-  if(!requireThat(Number.isInteger(chapter)&&chapter>=1&&chapter<=27,'Invalid Leviticus audit chapter: '+item.chapter,'leviticus_audit'))continue;
-  const group=auditsByChapter.get(chapter)||[];group.push(item);auditsByChapter.set(chapter,group);
-  const initialIssueCount=issues.length;
-  const expectedKeys=Object.keys(D.verses.Leviticus[chapter]).map(v=>'Leviticus '+chapter+':'+v);
-  const raw=item.reviewed_verses;
-  let reviewedKeys=[],declaredCount=null;
-  // Accept either explicit verse/range lists or a declared integer count.
-  // Reading-map coverage below is independently verified in both cases.
-  if(Number.isInteger(raw))declaredCount=raw;
-  else{
-    const parts=Array.isArray(raw)?raw:typeof raw==='string'?[raw]:[];
-    requireThat(parts.length>0,'Leviticus '+chapter+' has no reviewed_verses declaration.','leviticus_audit');
-    for(const part of parts){
-      let reference;
-      if(Number.isInteger(part))reference='Leviticus '+chapter+':'+part;
-      else if(typeof part==='string'){
-        const trimmed=part.trim().replace(/[–—]/g,'-');
-        reference=/^Leviticus\s/i.test(trimmed)?trimmed:/^\d+(?:-\d+)?$/.test(trimmed)?'Leviticus '+chapter+':'+trimmed:'Leviticus '+trimmed;
-      }else{
-        requireThat(false,'Leviticus '+chapter+' has an unsupported reviewed_verses item.','leviticus_audit');continue;
-      }
-      const resolved=resolveChecked(reference,'Leviticus '+chapter+' reviewed_verses','audit');
-      requireThat(resolved.every(v=>v.book==='Leviticus'&&v.c===chapter),'Leviticus '+chapter+' review lists verses from another chapter.','leviticus_audit');
-      reviewedKeys.push(...resolved.map(verseKey));
-    }
-    declaredCount=reviewedKeys.length;
-    requireThat(new Set(reviewedKeys).size===reviewedKeys.length,'Leviticus '+chapter+' reviewed_verses contains duplicate verses.','leviticus_audit');
-    requireThat(expectedKeys.every(key=>reviewedKeys.includes(key))&&reviewedKeys.every(key=>expectedKeys.includes(key)),
-      'Leviticus '+chapter+' reviewed_verses does not cover its complete KJV chapter.','leviticus_audit');
-  }
-  requireThat(declaredCount===expectedKeys.length,'Leviticus '+chapter+' declares '+declaredCount+' reviewed verses; KJV has '+expectedKeys.length+'.','leviticus_audit');
-  requireThat(typeof item.chapter_title==='string'&&item.chapter_title.trim().length>0,'Leviticus '+chapter+' audit has no title.','leviticus_audit');
-  requireThat(Array.isArray(item.passages),'Leviticus '+chapter+' passages must be an array.','leviticus_audit');
-  for(const passage of Array.isArray(item.passages)?item.passages:[]){
-    auditPassageCount++;
-    const label='Leviticus '+chapter+' audit';
-    requireThat(passage.book==='Leviticus',label+' passage has the wrong book.','leviticus_audit');
-    const verses=resolveChecked(passage.reference,label,'audit');
-    requireThat(verses.length>0&&verses.every(v=>v.book==='Leviticus'&&v.c===chapter),
-      label+' primary reference must belong to its assigned chapter: '+passage.reference,'leviticus_audit');
-    for(const field of ['kind','focus','explanation','status','confidence']){
-      requireThat(typeof passage[field]==='string'&&passage[field].trim().length>0,label+' passage lacks '+field+': '+passage.reference,'leviticus_audit');
-    }
-    requireThat(Array.isArray(passage.cross_references||[]),label+' cross_references must be an array.','leviticus_audit');
-    for(const reference of Array.isArray(passage.cross_references)?passage.cross_references:[]){
-      resolveChecked(reference,label,'audit');
-    }
-  }
-  if(Array.isArray(item.passages)&&item.passages.length===0){
-    requireThat(typeof item.no_new_prediction_note==='string'&&item.no_new_prediction_note.trim().length>0,
-      'Leviticus '+chapter+' needs a note explaining its empty passage list.','leviticus_audit');
-  }
-  if(issues.length===initialIssueCount){validAuditChapters.add(chapter);auditedVerseCount+=expectedKeys.length;}
-}
-const missingAudits=Array.from({length:27},(_,i)=>i+1).filter(ch=>!auditsByChapter.has(ch));
-requireThat(audits.length===27,'Expected exactly 27 Leviticus audit records; found '+audits.length+'.','leviticus_audit');
-requireThat(missingAudits.length===0,'Missing Leviticus audit chapters: '+rangeLabel(missingAudits),'leviticus_audit');
-for(const [chapter,items] of auditsByChapter){
-  if(!requireThat(items.length===1,'Duplicate Leviticus audit records for chapter '+chapter+'.','leviticus_audit'))validAuditChapters.delete(chapter);
-}
-
-// Reading maps must account for each verse once, not merely name every chapter.
-const CHAPTERS=path.join(ROOT,'source/leviticus-chapters');
-const chapterFiles=fs.existsSync(CHAPTERS)?fs.readdirSync(CHAPTERS).filter(name=>/^\d+\.md$/.test(name)).sort():[];
-const expectedChapterFiles=Array.from({length:27},(_,i)=>String(i+1).padStart(2,'0')+'.md');
-const missingChapterFiles=expectedChapterFiles.filter(name=>!chapterFiles.includes(name));
-const unexpectedChapterFiles=chapterFiles.filter(name=>!expectedChapterFiles.includes(name));
-requireThat(missingChapterFiles.length===0,'Missing Leviticus chapter sources: '+rangeLabel(missingChapterFiles),'leviticus_source');
-requireThat(unexpectedChapterFiles.length===0,'Unexpected Leviticus chapter sources: '+rangeLabel(unexpectedChapterFiles),'leviticus_source');
-const validSourceChapters=new Set();
-let readingMapVerseCount=0;
-function normalizeMapReference(value,chapter){
-  let text=value.replace(/\[([^\]]+)\]\([^)]*\)/g,'$1').replace(/[*`_]/g,'').trim().replace(/^vv?\.\s*/i,'').replace(/[–—]/g,'-');
-  if(/^Leviticus\s/i.test(text))return text;
-  if(/^\d+:/.test(text))return 'Leviticus '+text;
-  return 'Leviticus '+chapter+':'+text;
-}
-for(const file of expectedChapterFiles.filter(name=>chapterFiles.includes(name))){
-  const chapter=Number(file.slice(0,2)),markdown=fs.readFileSync(path.join(CHAPTERS,file),'utf8'),initialIssueCount=issues.length;
-  requireThat(new RegExp('^# Leviticus '+chapter+':\\s+\\S','m').test(markdown),'Leviticus '+chapter+' source title mismatch.','leviticus_source');
-  requireThat(!/\b(?:TODO|FIXME|PLACEHOLDER)\b/.test(markdown),'Unfinished marker in '+file+'.','leviticus_source');
-  const heading=/^##\s+Reading map\s*$/im.exec(markdown);
-  requireThat(Boolean(heading),'Leviticus '+chapter+' has no Reading map section.','leviticus_source');
-  if(!heading)continue;
-  const rest=markdown.slice(heading.index+heading[0].length),end=rest.search(/^##\s+/m),map=end<0?rest:rest.slice(0,end);
-  const references=[];
-  for(const line of map.split(/\r?\n/)){
-    if(/^\s*\|/.test(line)){
-      const cell=line.split('|')[1]?.trim()||'';
-      if(!cell||/^[:\s-]+$/.test(cell)||/^(?:passage|verse(?:s| range)?|section|range)\b/i.test(cell))continue;
-      references.push(normalizeMapReference(cell,chapter));
-    }else{
-      // Also accept a conventional bullet reading map, e.g. **1-5:** ...
-      const m=line.match(/^\s*[-*]\s+(?:\*\*)?((?:Leviticus\s+)?\d+(?::\d+)?(?:\s*[-–—]\s*\d+(?::\d+)?)?)(?:\*\*)?\s*[:–—.]/i);
-      if(m)references.push(normalizeMapReference(m[1],chapter));
-    }
-  }
-  requireThat(references.length>0,'Leviticus '+chapter+' reading map has no readable verse ranges.','leviticus_source');
-  const mapKeys=[];
-  for(const reference of references){
-    const verses=resolveChecked(reference,'Leviticus '+chapter+' reading map','reading_map');
-    requireThat(verses.every(v=>v.book==='Leviticus'&&v.c===chapter),'Leviticus '+chapter+' reading map includes another chapter: '+reference,'leviticus_source');
-    mapKeys.push(...verses.map(verseKey));
-  }
-  const expected=Object.keys(D.verses.Leviticus[chapter]).map(v=>'Leviticus '+chapter+':'+v);
-  requireThat(new Set(mapKeys).size===mapKeys.length,'Leviticus '+chapter+' reading map has overlapping ranges.','leviticus_source');
-  requireThat(mapKeys.length===expected.length&&expected.every(key=>mapKeys.includes(key)),
-    'Leviticus '+chapter+' reading map does not cover all '+expected.length+' verses exactly once.','leviticus_source');
-  if(issues.length===initialIssueCount){validSourceChapters.add(chapter);readingMapVerseCount+=expected.length;}
-}
-
-
-return {auditFiles,audits,auditsByChapter,validAuditChapters,validSourceChapters,auditedVerseCount,auditPassageCount,readingMapVerseCount,missingAudits,missingChapterFiles};
-}
-const leviticus=validateLeviticus();
 
 // Preserve the difference between a manuscript/source review and a complete
 // comparison with recorded teaching. Catalog rows are not reviewed recordings.
@@ -527,14 +274,12 @@ for(const row of teacherRows){
 requireThat((genesisTeacherReview.sessions?.missler||[]).every(s=>s.content_reviewed===false),'Missler recording content remains unreviewed in this edition.','source_review');
 requireThat(!fs.existsSync(path.join(ROOT,'teacher-transcripts'))&&!fs.readdirSync(DATA).some(name=>/^B\d\d\.txt$/.test(name)),
  'Raw third-party caption transcripts must remain outside the distributed source folder.','source_review');
-const priorArtReview=readJSON(path.join(DATA,'artwork-validation.json'),{});
-const exodusArtReview=readJSON(path.join(DATA,'artwork-validation-exodus.json'),{});
-const leviticusArtReview=readJSON(path.join(DATA,'artwork-validation-leviticus.json'),{});
-requireThat(leviticusArtReview.status==='PASS'&&leviticusArtReview.paintings_reviewed===27,'All 27 Leviticus paintings require a completed visual review.','artwork_review');
-requireThat(priorArtReview.status==='PASS'&&priorArtReview.paintings_reviewed===116,
- 'The retained review of the original 116 opening paintings is required.','artwork_review');
-requireThat(exodusArtReview.status==='PASS'&&exodusArtReview.paintings_reviewed===40,
- 'All 40 Exodus paintings require a completed visual review.','artwork_review');
+const artworkReviews=ARTWORK_REVIEWS.map(review=>{
+  const record=readJSON(path.join(ROOT,review.file),{});
+  requireThat(record.status==='PASS'&&record.paintings_reviewed===review.count,review.label+' requires a completed visual review of '+review.count+' paintings.','artwork_review');
+  return {...review,record};
+});
+const visualReviewedCount=artworkReviews.reduce((n,review)=>n+(review.record.paintings_reviewed||0),0);
 
 const outlines=readJSON(path.join(DATA,'outline-assets.json'),[]),ledger=[];
 for(const book of books){
@@ -545,27 +290,29 @@ for(const book of books){
   }
   for(let chapter=1;chapter<=book.chapters;chapter++){
     requireThat(covered.has(chapter),'Survey outline misses '+book.name+' '+chapter+'.','survey');
-    const state=book.name==='Genesis'?{validAuditChapters,validSourceChapters,auditsByChapter}:book.name==='Exodus'?exodus:book.name==='Leviticus'?leviticus:null;
+    const state=expandedStates.get(book.name);
     const complete=Boolean(state&&state.validAuditChapters.has(chapter)&&state.validSourceChapters.has(chapter));
     ledger.push({book:book.name,chapter,covered_by_survey_outline:covered.has(chapter),primary_register_entries:[...(entryChapter.get(book.name+' '+chapter)||[])],
       initial_chapter_review:complete?'Complete':'Pending',chapter_commentary_complete:Boolean(state&&state.validSourceChapters.has(chapter)),
       reviewed_verse_count:complete?Object.keys(D.verses[book.name][chapter]).length:0,
       exhaustive_verse_audit:complete?'Initial chapter review complete; independent exhaustive inventory verification pending':'Pending',
       teacher_verse_by_verse_comparison:book.name==='Genesis'?'Breaker available-caption comparison complete; full Missler comparison pending':'Pending',source:book.source,
-      chapter_source:complete?'source/'+book.name.toLowerCase()+'-chapters/'+String(chapter).padStart(2,'0')+'.md':null,
+      chapter_source:complete?state.config.source_dir+'/'+chapterFilename(state.config,chapter):null,
       audit_source:complete?state.auditsByChapter.get(chapter)[0].audit_source:null});
   }
 }
 requireThat(ledger.length===1189,'Expected 1,189 chapter ledger rows.','ledger');
 
-// All 183 planned openings must exist as nonempty JPEGs in the release.
+// Every configured opening must exist as a nonempty JPEG in the edition.
 const artworkPlan=readJSON(path.join(DATA,'artwork-plan.json'),{artworks:[]});
 const artwork=Array.isArray(artworkPlan?.artworks)?artworkPlan.artworks:[];
-requireThat(artwork.length===183,'Expected 183 planned opening illustrations; found '+artwork.length+'.','artwork');
+const expandedChapterCount=EXPANDED_BOOKS.reduce((n,book)=>n+book.count,0),expectedOpeningCount=D.books.length+expandedChapterCount;
+requireThat(artwork.length===expectedOpeningCount,'Expected '+expectedOpeningCount+' planned opening illustrations; found '+artwork.length+'.','artwork');
+requireThat(ARTWORK_REVIEWS.reduce((n,review)=>n+review.count,0)===expectedOpeningCount,'Artwork review inventory must account for every planned opening.','artwork_review');
 const bookArt=artwork.filter(a=>a.kind==='book'),chapterArt=artwork.filter(a=>a.kind==='chapter');
 requireThat(bookArt.length===66&&D.books.every(book=>bookArt.filter(a=>a.book===book).length===1),'Artwork plan must contain one opening for each of the 66 books.','artwork');
-requireThat(chapterArt.length===117,'Expected 117 chapter-opening paintings.','artwork');
-for(const [book,count] of [['Genesis',50],['Exodus',40],['Leviticus',27]])requireThat(Array.from({length:count},(_,i)=>i+1).every(ch=>chapterArt.filter(a=>a.book===book&&Number(a.chapter)===ch).length===1),
+requireThat(chapterArt.length===expandedChapterCount,'Expected '+expandedChapterCount+' chapter-opening paintings.','artwork');
+for(const {book,count} of EXPANDED_BOOKS)requireThat(Array.from({length:count},(_,i)=>i+1).every(ch=>chapterArt.filter(a=>a.book===book&&Number(a.chapter)===ch).length===1),
   'Artwork plan must contain one opening for each '+book+' chapter.','artwork');
 requireThat(new Set(artwork.map(a=>a.filename)).size===artwork.length,'Artwork plan has duplicate filenames.','artwork');
 const missingArtwork=[];
@@ -607,7 +354,7 @@ function readDocument(file){
 const hasClass=(node,name)=>(node.attrs.class||'').split(/\s+/).includes(name);
 const ancestor=(node,predicate)=>{for(let p=node.parent;p;p=p.parent)if(predicate(p))return p;return null;};
 const descendant=(node,parent)=>Boolean(ancestor(node,p=>p===parent));
-const requiredHTML=['index.html','Genesis-Study.html','Exodus-Study.html','Leviticus-Study.html','Leviticus-Visual-Atlas.html','KJV-Prophecy-Passages.html','README.html'];
+const requiredHTML=REQUIRED_HTML;
 for(const name of requiredHTML)requireThat(fs.existsSync(path.join(ROOT,name)),'Missing release HTML file '+name+'.','html');
 const htmlFiles=unique([...requiredHTML,...fs.readdirSync(ROOT).filter(name=>/\.html$/i.test(name))]).filter(name=>fs.existsSync(path.join(ROOT,name)));
 const documents=htmlFiles.map(name=>readDocument(path.join(ROOT,name)));
@@ -649,14 +396,15 @@ for(const cssFile of linkedCSS){
 }
 requireThat(missingLocalFiles.size===0,'Missing local references: '+[...missingLocalFiles].join(', '),'html');
 const illustrationCounts={};
-for(const name of ['index.html','Genesis-Study.html','Exodus-Study.html','Leviticus-Study.html']){
+for(const name of ['index.html',...EXPANDED_BOOKS.map(book=>book.html)]){
   const doc=readDocument(path.join(ROOT,name));if(!doc)continue;
   const figures=doc.nodes.filter(n=>n.tag==='figure'&&hasClass(n,'opening-art'));
   const bookFigures=figures.filter(n=>hasClass(n,'book-art')),chapterFigures=figures.filter(n=>hasClass(n,'chapter-art'));
-  const standalone=name==='index.html'?null:name.split('-')[0];
+  const standaloneConfig=EXPANDED_BOOKS.find(book=>book.html===name);
+  const standalone=standaloneConfig?.book;
   const expectedBooks=standalone?[standalone]:D.books;
-  const expanded=standalone?[[standalone,({Genesis:50,Exodus:40,Leviticus:27}[standalone])]]:[['Genesis',50],['Exodus',40],['Leviticus',27]];
-  const expectedChapterCount=expanded.reduce((n,[book,count])=>n+count,0);
+  const expanded=standaloneConfig?[standaloneConfig]:EXPANDED_BOOKS;
+  const expectedChapterCount=expanded.reduce((n,book)=>n+book.count,0);
   requireThat(bookFigures.length===expectedBooks.length,name+' has '+bookFigures.length+' book-opening figures; expected '+expectedBooks.length+'.','html_artwork');
   requireThat(chapterFigures.length===expectedChapterCount,name+' has '+chapterFigures.length+' chapter-opening figures; expected '+expectedChapterCount+'.','html_artwork');
   for(const book of expectedBooks){
@@ -668,7 +416,7 @@ for(const name of ['index.html','Genesis-Study.html','Exodus-Study.html','Leviti
       requireThat(Boolean(img&&img.attrs.src===art?.asset&&img.attrs.alt?.trim()),name+' has the wrong or unlabeled opening image for '+book+'.','html_artwork');
     }
   }
-  for(const [book,count] of expanded)for(let chapter=1;chapter<=count;chapter++){
+  for(const {book,count,slug} of expanded)for(let chapter=1;chapter<=count;chapter++){
     const matches=chapterFigures.filter(n=>{
       const article=ancestor(n,p=>p.tag==='article'&&hasClass(p,'chapter-study'));
       return article?.attrs['data-study-book']===book&&Number(article?.attrs['data-chapter'])===chapter;
@@ -679,7 +427,7 @@ for(const name of ['index.html','Genesis-Study.html','Exodus-Study.html','Leviti
       const img=doc.nodes.find(n=>n.tag==='img'&&descendant(n,fig));
       requireThat(Boolean(img&&img.attrs.src===art?.asset&&img.attrs.alt?.trim()),name+' has the wrong or unlabeled image for '+book+' '+chapter+'.','html_artwork');
     }
-    requireThat(doc.ids.has(book.toLowerCase()+'-chapter-'+chapter),name+' is missing the '+book+' '+chapter+' article anchor.','html');
+    requireThat(doc.ids.has(slug+'-chapter-'+chapter),name+' is missing the '+book+' '+chapter+' article anchor.','html');
   }
   if(standalone){
     requireThat(doc.nodes.filter(n=>n.tag==='section'&&hasClass(n,'book')).every(n=>n.attrs['data-book']===standalone),standalone+' volume contains another book study.','html');
@@ -708,29 +456,28 @@ const csv=value=>'"'+String(Array.isArray(value)?value.join('; '):value??'').rep
 fs.writeFileSync(path.join(reportDir,'chapter-coverage.csv'),[columns.join(','),...ledger.map(row=>columns.map(key=>csv(row[key])).join(','))].join('\n')+'\n');
 const errors=issues.map(issue=>issue.message),errorCounts={};
 for(const issue of issues)errorCounts[issue.category]=(errorCounts[issue.category]||0)+1;
-const completedGenesis=ledger.filter(row=>row.book==='Genesis'&&row.initial_chapter_review==='Complete').length;
-const report={date:'2026-12-04',edition:'1.3.0',books:books.length,chapters:ledger.length,register_entries:entries.length,
+const expandedBookReport=Object.fromEntries([...expandedStates].map(([book,state])=>[book,{
+  audit_files:state.auditFiles,audit_records:state.audits.length,
+  initial_chapters_reviewed:ledger.filter(row=>row.book===book&&row.initial_chapter_review==='Complete').length,
+  declared_reviewed_verses:state.auditedVerseCount,reading_map_verses:state.readingMapVerseCount,audit_passages:state.auditPassageCount,
+  missing_audit_chapters:state.missingAudits,missing_source_files:state.missingChapterFiles
+}]));
+// Preserve historical per-book report keys for existing consumers as well.
+const legacyBookReport=Object.fromEntries([...expandedStates].flatMap(([book,state])=>Object.entries(expandedBookReport[book]).map(([key,value])=>[state.config.slug.replaceAll('-','_')+'_'+key,value])));
+const report={date:EDITION_DATE,edition:EDITION,books:books.length,chapters:ledger.length,register_entries:entries.length,
   validation_mode:mode,required_pdf_files:requiredPDFs,omitted_generated_pdfs:omittedPDFs,
   reference_strings_checked:Object.values(referenceCounts).reduce((a,b)=>a+b,0),reference_counts:referenceCounts,
-  genesis_audit_files:auditFiles,genesis_audit_records:audits.length,genesis_initial_chapters_reviewed:completedGenesis,
-  genesis_declared_reviewed_verses:auditedVerseCount,genesis_reading_map_verses:readingMapVerseCount,genesis_audit_passages:auditPassageCount,
-  genesis_missing_audit_chapters:missingAudits,genesis_missing_source_files:missingChapterFiles,
+  expanded_books:expandedBookReport,...legacyBookReport,
   genesis_manuscript_claim_reviews:teacherRows.filter(r=>r.manuscript_claim_review_complete).length,
   genesis_full_recorded_series_comparison_complete:genesisTeacherReview.full_series_comparison_complete,
   genesis_breaker_transcripts_fully_read:breakerTranscriptReviews.length,
   genesis_breaker_transcript_comparison_complete:genesisTeacherReview.breaker_transcript_comparison_complete,
-  visual_reviewed_opening_illustrations:(priorArtReview.paintings_reviewed||0)+(exodusArtReview.paintings_reviewed||0)+(leviticusArtReview.paintings_reviewed||0),
-  exodus_audit_records:exodus.audits.length,exodus_initial_chapters_reviewed:ledger.filter(row=>row.book==='Exodus'&&row.initial_chapter_review==='Complete').length,
-  exodus_declared_reviewed_verses:exodus.auditedVerseCount,exodus_reading_map_verses:exodus.readingMapVerseCount,exodus_audit_passages:exodus.auditPassageCount,
-  exodus_missing_audit_chapters:exodus.missingAudits,exodus_missing_source_files:exodus.missingChapterFiles,
-  leviticus_audit_records:leviticus.audits.length,leviticus_initial_chapters_reviewed:ledger.filter(row=>row.book==='Leviticus'&&row.initial_chapter_review==='Complete').length,
-  leviticus_declared_reviewed_verses:leviticus.auditedVerseCount,leviticus_reading_map_verses:leviticus.readingMapVerseCount,leviticus_audit_passages:leviticus.auditPassageCount,
-  leviticus_missing_audit_chapters:leviticus.missingAudits,leviticus_missing_source_files:leviticus.missingChapterFiles,
+  visual_reviewed_opening_illustrations:visualReviewedCount,
   planned_opening_illustrations:artwork.length,opening_illustrations_present:artwork.length-missingArtwork.length,
   opening_artwork_missing_files:missingArtwork,html_illustration_counts:illustrationCounts,
   local_html_asset_links_checked:localReferences,local_html_fragment_links_checked:fragmentReferences,css_asset_links_checked:cssReferences,
   companion_unique_verses:companion.unique_verse_count,error_counts:errorCounts,errors,status:errors.length?'FAIL':'PASS',release_ready:mode==='release'&&errors.length===0,
-  scope:'Checks KJV source checksum, reference bounds, 66 survey outlines, one initial review record and complete verse reading map for all 50 Genesis, 40 Exodus, and 27 Leviticus chapters, 183 JPEG opening assets, figure placement, local file/anchor links, and companion text equality. Initial editorial review declarations do not certify an exhaustive inventory of all possible prophetic or typological interpretations. All 34 Breaker available-caption review declarations, source URLs, timestamp locators, and chapter mappings are checked for consistency; this does not verify the accuracy or audiovisual completeness of captions. Full Missler comparison remains pending. PDF layout and image accuracy require separate visual review.'};
+  scope:'Checks KJV source checksum, reference bounds, 66 survey outlines, one initial review record and complete verse reading map for every configured expanded-book chapter ('+EXPANDED_BOOKS.map(book=>book.book+' '+book.count).join(', ')+'), '+expectedOpeningCount+' JPEG opening assets, figure placement, local file/anchor links, and companion text equality. '+(mode==='source'?'Only the configured generated root PDFs may be omitted; no release readiness is claimed. ':'All configured release PDFs must exist with PDF headers. ')+ 'Initial editorial review declarations do not certify an exhaustive inventory of all possible prophetic or typological interpretations. All 34 Breaker available-caption review declarations, source URLs, timestamp locators, and chapter mappings are checked for consistency; this does not verify the accuracy or audiovisual completeness of captions. Full Missler comparison remains pending. PDF layout and image accuracy require separate visual review.'};
 const reportName=mode==='source'?'validation-source-report.json':'validation-report.json';
 fs.writeFileSync(path.join(reportDir,reportName),JSON.stringify(report,null,2)+'\n');
 console.log(JSON.stringify({...report,opening_artwork_missing_files:missingArtwork.length>12?[...missingArtwork.slice(0,12),'... see '+reportName+' for the full list']:missingArtwork,errors:errors.length>30?[...errors.slice(0,30),'... see '+reportName+' for all '+errors.length+' issues']:errors},null,2));

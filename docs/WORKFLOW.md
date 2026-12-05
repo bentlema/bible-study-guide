@@ -14,7 +14,7 @@ Use small chapter batches (proposed 4–8 chapters; adapt to complexity). Follow
 
 Existing conventions and proposed book-specific fragments:
 
-- `source/<slug>-chapters/NN.md`: two-digit chapter filenames for the current books and heading `# <Book> <chapter>: <title>`. Set an explicit filename convention before a book with chapters above 99.
+- `source/<slug>-chapters/NN.md`: two-digit chapter filenames for the current books and heading `# <Book> <chapter>: <title>`. Shared configuration defaults to enough digits for the full book, so Psalms uses `001.md` through `150.md`; confirm the configured convention in the book handoff before starting.
 - `source/data/<slug>-audit-NN-NN.json`: chapter objects with chapter, chapter_title, reviewed_verses and passages; model on actual audited Leviticus files.
 - `source/data/research-<slug>-NN-NN.json`: source records with actual review scope, stable IDs and locators.
 - `source/data/prophecy-<slug>-NN-NN.json`: candidate register arrays; check existing overlapping entries before integration; coordinator resolves duplicates and IDs.
@@ -45,7 +45,9 @@ The coordinator owns shared `source/scripts/*`; `assets/style.css`, `app.js`, `g
 
 Coordinate shared changes with book workers. Collect chapter studies, passage audits, reviewed-source records, diagrams, artwork/provenance fragments and handoffs; review and integrate them into one consistent guide. Separate worktrees do not themselves combine independent outputs.
 
-The baseline build lists only Genesis, Exodus and Leviticus in `EXPANDED_BOOKS` and contains book-specific assembly/manifest logic. `validate.mjs` has separate audit functions and hard-coded volume/artwork counts. Generalize these through common configuration before integrating further expanded books. Preserve existing 1.3.0 checks. Run `node source/scripts/validate.mjs --source` for the tracked checkout; it permits only the six configured release-root PDFs to be absent and writes a separate source report. Full-release validation is the default and requires every PDF. Use `--report-dir DIRECTORY` for exploratory results. See [BUILD-VALIDATION.md](BUILD-VALIDATION.md) for commands, scope and verified checkpoints. Full teacher comparison remains a separate editorial milestone.
+Shared `source/data/edition-config.json` now supplies expanded books, chapter counts, source-review/visual placements, artwork review inventory and supplemental volumes. Assembly and validation use the same derived source/output paths and HTML/PDF inventory. Add an integrated book only when its complete chapter manuscript, audit, paintings and reviews are available; partial pilot branches remain separate. Configured chapter counts and canonical identity must agree with the immutable Scripture metadata. Preserve the specific historical teacher-review checks instead of implying all books share those completed comparisons.
+
+Run `node source/scripts/validate.mjs --source` for the tracked checkout; it permits only configured release-root PDFs to be absent and writes a separate source report. Full-release validation is the default and requires every PDF. Use `--report-dir DIRECTORY` for exploratory results. See [BUILD-VALIDATION.md](BUILD-VALIDATION.md) for commands, scope and verified checkpoints. Full teacher comparison remains a separate editorial milestone. Packaging must still be updated to consume this configuration and enforce private/cache exclusions before the next release.
 
 ## Release verification
 

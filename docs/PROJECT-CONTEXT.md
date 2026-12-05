@@ -1,6 +1,6 @@
 # Bible Study Guide — durable project context
 
-Last updated: 2026-12-04 (source-only validation verified; shared build generalization next).
+Last updated: 2026-12-04 (source validation and shared build/validation verified; dependency/PDF checkpoint next).
 Start with [AGENTS.md](../AGENTS.md), then [STATUS.md](STATUS.md), [WORKFLOW.md](WORKFLOW.md), the [continuing editorial plan](../source/PROJECT-PLAN.md), and the assigned book handoff. The [continuity plan](CONTINUITY-PLAN.md) preserves the six screenshots of the earlier conversation; [coordinator handoff](handoffs/00-coordination.md) records the current integration task. These files, the actual source and reviewed records, rather than any particular conversation, are the durable context for continuing work.
 
 ## Purpose and editorial standards
@@ -33,7 +33,9 @@ The owner confirmed continued public development and the use of third-party rese
 
 ## Coordination and next work
 
-The current working branch is `migration/v1.3.0`, in [draft PR #1](https://github.com/bentlema/bible-study-guide/pull/1); `main` does not yet contain the migrated source or these documents. PR status was rechecked at source-validation baseline `ebdb812542381b80903bcc4705ad4b0ae5e6ad1e`. Source-only validation now passes with 10,807 references and all existing artwork; ten isolated regression probes verify that only the six intentionally omitted PDFs are waived. The historical full-release report is preserved. See [BUILD-VALIDATION.md](BUILD-VALIDATION.md). Complete shared build/validation generalization before integrating new expanded books; reproduce HTML/PDF builds before claiming a freshly built release. Migration review/merge and baseline tagging are still pending.
+The current working branch is `migration/v1.3.0`, in [draft PR #1](https://github.com/bentlema/bible-study-guide/pull/1); `main` does not yet contain the migrated source or these documents. Source-only validation was published as `b03ff5aea21c500b63c047a7ac7f7f81b249ad3f`. Shared expanded-book assembly/validation now uses `source/data/edition-config.json`; all 18 regression tests pass, with 10,807 references and all existing artwork verified. A baseline comparison and rebuild of all seven HTML documents preserved output apart from correcting the welcome's omitted Leviticus text/link. Manuscripts, paintings/fonts, Scripture, coverage ledgers, manifest and historical full-release report are unchanged. See [BUILD-VALIDATION.md](BUILD-VALIDATION.md).
+
+Next establish pinned clean dependency installation and reproduce all six PDFs, offline interaction and layout checks; update packaging to use the shared inventory and exclude private/cache material. The runtime's exact `marked` version supported HTML assembly, but this is not a clean installation or fresh PDF release. Migration review/merge and baseline tagging remain pending.
 
 The first production batch is Numbers (36 chapters), Deuteronomy (34) and Joshua (24), with Numbers first in canonical priority. Use separate branches/worktrees and handoffs from a recorded integration commit. These tasks have not started. A coordinator owns shared configuration, edition numbering, navigation, combined indexes/prophecy register, builds and release packaging. Maintain the backlog for all remaining books; expand concurrency only after the pilot process and review capacity support it.
 

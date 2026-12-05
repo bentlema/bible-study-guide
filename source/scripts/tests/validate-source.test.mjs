@@ -19,6 +19,10 @@ after(()=>fs.rmSync(temporary,{recursive:true,force:true}));
 const pdfs=['Bible-Study-Guide.pdf','Genesis-Study.pdf','Exodus-Study.pdf','Leviticus-Study.pdf','Leviticus-Visual-Atlas.pdf','KJV-Prophecy-Passages.pdf'];
 const read=file=>fs.readFileSync(path.join(fixture,file));
 const write=(file,data)=>fs.writeFileSync(path.join(fixture,file),data);
+function withChange(file,transform,check){
+  const original=read(file);write(file,transform(original.toString()));
+  try{check();}finally{write(file,original);}
+}
 function run(...args){
   const result=spawnSync(process.execPath,['source/scripts/validate.mjs',...args],{cwd:fixture,encoding:'utf8',maxBuffer:8*1024*1024});
   assert.ifError(result.error);
@@ -109,4 +113,77 @@ test('invalid, conflicting, and incomplete flags fail before writing reports',()
     assert.match(result.stderr,/Usage:/);
   }
   assert.deepEqual(read('source/data/validation-source-report.json'),before);
+});
+
+for(const [book,slug] of [['Genesis','genesis'],['Exodus','exodus'],['Leviticus','leviticus']]){
+  test(book+' reading maps reject both a gap and an overlap through the shared validator',()=>{
+    const file='source/'+slug+'-chapters/01.md';
+    const row=new RegExp('^\\| '+book+' 1:1[–-][^\\n]+\\n','m');
+    for(const operation of ['gap','overlap']){
+      withChange(file,text=>{
+        assert.match(text,row);
+        return text.replace(row,match=>operation==='gap'?'':match+match);
+      },()=>{
+        const result=run('--source');
+        assert.equal(result.status,1);
+        assert.ok(result.report.errors.some(message=>message.includes(book+' 1 reading map')&&message.includes(operation==='gap'?'does not cover':'overlapping')),result.stdout);
+        assert.equal(result.report.expanded_books[book].initial_chapters_reviewed,({Genesis:50,Exodus:40,Leviticus:27}[book])-1);
+      });
+    }
+  });
+}
+
+test('duplicate audit records fail and cannot inflate completed chapter/verse counts',()=>{
+  const file='source/data/leviticus-audit-01-14.json';
+  withChange(file,text=>{const rows=JSON.parse(text);rows.push(rows[0]);return JSON.stringify(rows);},()=>{
+    const result=run('--source');
+    assert.equal(result.status,1);
+    assert.ok(result.report.errors.includes('Duplicate Leviticus audit records for chapter 1.'));
+    assert.equal(result.report.expanded_books.Leviticus.initial_chapters_reviewed,26);
+    assert.equal(result.report.expanded_books.Leviticus.declared_reviewed_verses,859-17);
+  });
+});
+
+test('missing chapter source fails and remains pending in the shared coverage ledger',()=>{
+  without('source/exodus-chapters/01.md',()=>{
+    const result=run('--source');
+    assert.equal(result.status,1);
+    assert.deepEqual(result.report.expanded_books.Exodus.missing_source_files,['01.md']);
+    const ledger=JSON.parse(read('source/data/chapter-coverage.json'));
+    assert.equal(ledger.find(row=>row.book==='Exodus'&&row.chapter===1).initial_chapter_review,'Pending');
+  });
+});
+
+test('configuration cannot shorten a complete canonical book to hide absent chapters',()=>{
+  withChange('source/data/edition-config.json',text=>{
+    const config=JSON.parse(text);config.expanded_books[0].count=49;return JSON.stringify(config);
+  },()=>{
+    const result=run('--source');
+    assert.equal(result.status,1);
+    assert.ok(result.report.errors.includes('Expanded-book chapter count must match the complete KJV book: Genesis.'));
+  });
+});
+
+test('a newly configured book must supply its own chapters, audits, paintings and standalone volume',()=>{
+  withChange('source/data/edition-config.json',text=>{
+    const config=JSON.parse(text);
+    config.expanded_books.push({book:'Numbers',slug:'numbers',count:36,number:4,subtitle:'Validation fixture',heading:'Validation fixture'});
+    return JSON.stringify(config);
+  },()=>{
+    const result=run('--source');
+    assert.equal(result.status,1);
+    assert.equal(result.report.expanded_books.Numbers.audit_records,0);
+    assert.equal(result.report.expanded_books.Numbers.missing_audit_chapters.length,36);
+    assert.equal(result.report.expanded_books.Numbers.missing_source_files.length,36);
+    assert.ok(result.report.errors.includes('Missing release HTML file Numbers-Study.html.'));
+    assert.ok(result.report.errors.some(message=>message.includes('one opening for each Numbers chapter')));
+  });
+});
+
+test('the immutable checksum is independent of altered derived bundle metadata',()=>{
+  withChange('assets/kjv-data.js',text=>text.replace(/"source_sha256":"[a-f0-9]{64}"/,'"source_sha256":"'+'0'.repeat(64)+'"'),()=>{
+    const result=run('--source');
+    assert.equal(result.status,1);
+    assert.ok(result.report.errors.includes('KJV source checksum mismatch.'));
+  });
 });
