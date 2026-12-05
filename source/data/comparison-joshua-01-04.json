@@ -1,0 +1,2156 @@
+{
+  "schema_version": 1,
+  "book": "Joshua",
+  "chapters": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "reviewed": "2026-12-05",
+  "timezone": "America/Boise",
+  "owner": "/root",
+  "contributors": [
+    {
+      "id": "/root/breaker_joshua_sources",
+      "role": "Official Breaker discovery, selected-caption and context research; no repository edits",
+      "scripture_read": {
+        "researcher": "/root/breaker_joshua_sources",
+        "method": "Original TEXT-PCE.txt bytes decoded cp1252; emitted and actually read every listed verse. No corpus edits. This researcher reading is separate from root reading.",
+        "corpus_sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5",
+        "ranges": [
+          "Joshua 1:1-18",
+          "Joshua 2:1-24",
+          "Joshua 3:1-17",
+          "Joshua 4:1-24",
+          "James 2:14-26",
+          "Hebrews 11:31",
+          "Exodus 20:16",
+          "Romans 3:5-8"
+        ],
+        "assigned_verses": 83,
+        "additional_verses": 19,
+        "total_unique_verses": 102
+      }
+    },
+    {
+      "id": "/root/missler_joshua_sources",
+      "role": "Official Missler article/access research and reproducible HTML extraction; no repository edits",
+      "scripture_read": {
+        "file": "scripture-reading.json",
+        "text": "scripture-selected.txt",
+        "verses": 138,
+        "assigned_verses": 83,
+        "additional_verses": 55,
+        "ranges": [
+          "Joshua 1:1-18",
+          "Joshua 2:1-24",
+          "Joshua 3:1-17",
+          "Joshua 4:1-24",
+          "Joshua 6:22-25",
+          "Matthew 1:1-6",
+          "Matthew 3:7-10",
+          "Luke 3:7-9",
+          "John 1:19-28",
+          "Hebrews 11:30-31",
+          "James 2:14-26",
+          "1 Corinthians 10:1-4",
+          "1 Corinthians 15:1-4",
+          "Exodus 20:16",
+          "Romans 3:5-8"
+        ],
+        "note": "This is the researcher's actual reading, not an assertion about root or the independent reviewer. Full text emitted and read using Windows-1252 decoding; immutable source unchanged."
+      }
+    },
+    {
+      "id": "/root/evidence_review",
+      "role": "Independent continuity/contract, selected-source, actual preservation and full eight-path diff review completed; 64 checks passed with explicit second-independent-copy gap"
+    }
+  ],
+  "coordination_commit": "91dc996f2460d11348bf7cadc4a9c29cfffcf5fa",
+  "content_start_commit": "c1fb0bbf03ac0bc816afce50332bc98be47ef970",
+  "local_branch": "compare/joshua-01-04",
+  "publication_target": "book/06-joshua",
+  "owned_paths": [
+    "source/joshua-chapters/01.md",
+    "source/joshua-chapters/02.md",
+    "source/joshua-chapters/03.md",
+    "source/joshua-chapters/04.md",
+    "source/data/joshua-audit-01-04.json",
+    "source/data/research-joshua-01-04.json",
+    "source/data/comparison-joshua-01-04.json",
+    "docs/handoffs/06-joshua.md"
+  ],
+  "ownership_recorded_before_content_edits": true,
+  "evidence_contract": {
+    "path": "docs/PILOT-TEACHER-COMPARISON.md",
+    "established": "2026-12-05 before acceptance",
+    "required_deferred_ids": [
+      "JOS-REVIEW-005",
+      "JOS-REVIEW-006"
+    ],
+    "separate_review_required": true,
+    "pilot_validator_loads_comparison_record": false
+  },
+  "inputs": [
+    {
+      "path": "source/joshua-chapters/01.md",
+      "bytes": 11102,
+      "sha256": "56cec32489dde40da4cf51568f6a79d024d4c6eddd1c464bf83cebe76aba4d08"
+    },
+    {
+      "path": "source/joshua-chapters/02.md",
+      "bytes": 11338,
+      "sha256": "e69be0b903a219ab405816c6b25a5ee6e96a9d13b318eabbf9961756f0d9602e"
+    },
+    {
+      "path": "source/joshua-chapters/03.md",
+      "bytes": 11636,
+      "sha256": "857e09ff28dd56cf176e16527d1955d9a86ad6af90e2d611d3f7c256c59dd1e8"
+    },
+    {
+      "path": "source/joshua-chapters/04.md",
+      "bytes": 12052,
+      "sha256": "b74a39293cbfd2ee2bfcee7711f86379d5d51011b46a45cd0e6c4ff96925bfb4"
+    },
+    {
+      "path": "source/data/joshua-audit-01-04.json",
+      "bytes": 22111,
+      "sha256": "61655a7b90ac42bba5bfd9da32cea408532116d969b3bf89c1656d6f12e514c5"
+    },
+    {
+      "path": "source/data/research-joshua-01-04.json",
+      "bytes": 8310,
+      "sha256": "12f221e8c9229c87433fdd41e493a8c798b78ddca6c17bbfa987e4487331c21c"
+    },
+    {
+      "path": "source/data/prophecy-joshua-01-04.json",
+      "bytes": 5896,
+      "sha256": "32bd7e20f70ab020cd1834bbaa159ded967b5ea5a255b70e9f5c396673a96357"
+    },
+    {
+      "path": "source/data/artwork-plan-joshua-01-04.json",
+      "bytes": 10610,
+      "sha256": "b869dc1806aba9ae5c4868f16e949ca6c5302a880155ed8c11068d0daa1760a4"
+    },
+    {
+      "path": "source/data/visuals-joshua-01-04.json",
+      "bytes": 3490,
+      "sha256": "b0ed6aaada5e339f885413d84800d95705c1090980f36d48d88d4246c0925241"
+    },
+    {
+      "path": "source/data/review-joshua-01-04.json",
+      "bytes": 22241,
+      "sha256": "9fd8b5ac918546d495eaad5b3797da4efed0520445d8fffd92fe13b25cf88b1f"
+    },
+    {
+      "path": "docs/handoffs/06-joshua.md",
+      "bytes": 15351,
+      "sha256": "3909b98284068e0dd98669fdd676e0cc25628bf0613e6ea49ea30a6fdbbab4c7"
+    },
+    {
+      "path": "source/scripts/validate-pilot.mjs",
+      "bytes": 35160,
+      "sha256": "7570968a9635ed95c0386bcca1116672a3a670a9329fc4019c3267b072928c62"
+    },
+    {
+      "path": "source/data/TEXT-PCE.txt",
+      "bytes": 4492936,
+      "sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5"
+    },
+    {
+      "path": "assets/app.js",
+      "bytes": 7180,
+      "sha256": "d1272a6f1bf2013af78d3c5514268b4c5cac4285f84e3f878beb4ae9e731068c"
+    },
+    {
+      "path": "assets/kjv-data.js",
+      "bytes": 4409101,
+      "sha256": "bb35796b232a41e23c8e323092873a45889063383ce5d44ebc70a34d4b20e26d"
+    },
+    {
+      "path": "source/data/prophecy-register.json",
+      "bytes": 723860,
+      "sha256": "8957f1ad1c238a739ace157d789e3fb7c3d1f96beb53439584f3f0b8c80695c6"
+    },
+    {
+      "path": "source/data/edition-config.json",
+      "bytes": 4929,
+      "sha256": "68d000e54c83dc58f4219a4c4b92bb157054e69f014a5107a68a1f1a43971054"
+    },
+    {
+      "path": "source/data/artwork-plan.json",
+      "bytes": 239558,
+      "sha256": "8687f3670baa028c4d5020f2a1ba8153bd6ec785e0e05000d0d58a344f850267"
+    },
+    {
+      "path": "source/scripts/scripture.mjs",
+      "bytes": 1112,
+      "sha256": "d090114eecbec53138aaa3924ea74702c20856df59f349ff10689c2d0e6cf6b9"
+    }
+  ],
+  "historical_review": {
+    "path": "source/data/review-joshua-01-04.json",
+    "commit": "c1fb0bbf03ac0bc816afce50332bc98be47ef970",
+    "bytes": 22241,
+    "sha256": "9fd8b5ac918546d495eaad5b3797da4efed0520445d8fffd92fe13b25cf88b1f",
+    "preserved_byte_for_byte": true,
+    "resolved": 4,
+    "deferred": 2,
+    "later_dispositions_location": "finding_dispositions in this new record"
+  },
+  "scope": "Official access assessment and initial selected-content comparison for Joshua 1–4. Root read all four manuscripts, book fragments, historical review and all 83 assigned KJV verses plus 98 supporting verses; directly inspected the selected captions/context and article extractions. No full chapter/session/series or audiovisual comparison.",
+  "scripture_read": [
+    "Joshua 1:1-18",
+    "Joshua 2:1-24",
+    "Joshua 3:1-17",
+    "Joshua 4:1-24",
+    "James 2:14-26",
+    "Hebrews 11:30-31",
+    "Exodus 20:16",
+    "Romans 3:5-8",
+    "Romans 4:1-8",
+    "Romans 6:3-5",
+    "Ephesians 2:8-10",
+    "1 Corinthians 15:1-4",
+    "1 Corinthians 10:1-4",
+    "Matthew 1:1-6",
+    "Matthew 3:5-10",
+    "Luke 3:3-9",
+    "John 1:19-28",
+    "Joshua 6:17",
+    "Joshua 6:22-25",
+    "Exodus 14:21-31",
+    "Hebrews 4:1-11"
+  ],
+  "scripture_read_counts": {
+    "assigned": 83,
+    "additional": 98,
+    "total_unique": 181,
+    "owner": "/root",
+    "method": "Windows-1252 decoded for reading; bytes unchanged",
+    "private_reading_record": "private/joshua/coordinator/owner-scripture-reading.json"
+  },
+  "limitations": [
+    "Three actual teaching-content sources; ten distinct discovery/access-only entries. Discovery/access pages do not establish instructional contents.",
+    "Complete returned Breaker captions were acquired privately; four entries were compared and fourteen immediate-context entries inspected. Root did not read the complete transcript or review audio/video/whiteboard.",
+    "Caption starts are not verified utterance endpoints; and less, him in and garbled context remain caption uncertainties, not proof of speaker error.",
+    "Missler article comparisons are confined to the exact listed paragraphs/notes. No source image, complete-article theological audit, original-language verification, modern site or archaeology assessment.",
+    "No actual chapter 1 teacher exposition compared. Chapter 3 received only the limited related crossing/memorial interpretation, not a full chapter treatment.",
+    "Missler Sessions 1–2 instructional media and handbook contents remain unaccessed; preview/series/catalog metadata are access evidence only.",
+    "No Morris/CMI source was needed for a specific relevant question in the selected comparisons.",
+    "Historical author audit and independent review remain distinct; no fresh independent chapter review or human theological certification is asserted."
+  ],
+  "source_inventory": [
+    {
+      "title": "MY VIDEO CHANNEL PLATFORMS",
+      "teacher": "Robert Breaker",
+      "ministry": "The Cloud Church",
+      "url": "https://thecloudchurch.org/video-channel-platforms",
+      "original_medium": "Official HTML link index",
+      "access_result": "Web open succeeded; direct HTTPS original bytes also returned 200. Official outgoing link is https://www.youtube.com/user/Robertbreaker3.",
+      "review_medium": "HTML/link metadata",
+      "reviewed_scope": "Title and official YouTube outbound link only; not teaching content.",
+      "teaching_content_reviewed": false,
+      "id": "JOS-SRC-BREAKER-IDENTITY",
+      "private_evidence": [
+        "private/joshua/breaker/video-channel-platforms.html",
+        "private/joshua/breaker/official-link-extraction.json",
+        "private/joshua/breaker/official-pages-fetch.json",
+        "private/joshua/breaker/web-search-02-and-official-pages.json",
+        "private/joshua/breaker/official-channel-link-receipt.json"
+      ],
+      "official_identity": "Official The Cloud Church domain or its directly linked James playlist; identity/discovery evidence only.",
+      "unavailable_or_unreviewed": "Underlying teaching contents are not inferred from this discovery/access entry."
+    },
+    {
+      "title": "Verse by Verse",
+      "teacher": "Robert Breaker",
+      "ministry": "The Cloud Church",
+      "url": "https://thecloudchurch.org/verse-by-verse",
+      "original_medium": "Official HTML teaching index",
+      "access_result": "Web open and direct HTTPS 200. Index links James playlist; inspected returned index has no Joshua listing. This is not a claim that no relevant Joshua teaching exists anywhere.",
+      "review_medium": "HTML/link metadata",
+      "reviewed_scope": "Displayed series names and James playlist link; no linked series content inferred.",
+      "teaching_content_reviewed": false,
+      "id": "JOS-SRC-BREAKER-INDEX",
+      "private_evidence": [
+        "private/joshua/breaker/verse-by-verse.html",
+        "private/joshua/breaker/official-link-extraction.json",
+        "private/joshua/breaker/official-pages-fetch.json",
+        "private/joshua/breaker/web-search-02-and-official-pages.json"
+      ],
+      "official_identity": "Official The Cloud Church domain or its directly linked James playlist; identity/discovery evidence only.",
+      "unavailable_or_unreviewed": "Underlying teaching contents are not inferred from this discovery/access entry."
+    },
+    {
+      "title": "The Book of JAMES",
+      "teacher": "Robert Breaker",
+      "ministry": "The Cloud Church",
+      "url": "https://www.youtube.com/watch?v=Nqxql2Nja4c&list=PLl6x9lXY7YFqW702kaE1ffIun6UUNvrLf",
+      "original_medium": "YouTube playlist linked from official ministry index",
+      "access_result": "Web click returned not-accessible/internal-error result. Channel-restricted vidIQ search used as an alternative route and found a relevant official individual upload.",
+      "review_medium": "Link/access-result metadata",
+      "reviewed_scope": "Official index label/link and failed web-access result only; no playlist audiovisual review or complete playlist inspection.",
+      "teaching_content_reviewed": false,
+      "id": "JOS-SRC-BREAKER-JAMES-PLAYLIST",
+      "private_evidence": [
+        "private/joshua/breaker/watch-and-playlist-access.json",
+        "private/joshua/breaker/vidiq-search-james2.json"
+      ],
+      "official_identity": "Official The Cloud Church domain or its directly linked James playlist; identity/discovery evidence only.",
+      "unavailable_or_unreviewed": "Underlying teaching contents are not inferred from this discovery/access entry."
+    },
+    {
+      "title": "James 2:21 to 26",
+      "teacher": "Robert Breaker",
+      "ministry": "The Cloud Church / official Robert Breaker YouTube channel",
+      "url": "https://www.youtube.com/watch?v=ObetQndrnsI",
+      "original_medium": "YouTube teaching video",
+      "official_identity": "The official ministry page links /user/Robertbreaker3; web channel metadata identifies @Robertbreaker3 and UCPkTFG8FeBL6iR8YemTaMYQ. vidIQ channel-restricted result returns this same channel ID, title and a description identifying thecloudchurch.org and Robert Breaker.",
+      "publishedAt": "2019-08-26T22:49:04Z",
+      "duration_metadata": "PT1H20S",
+      "access_result": "Web video open was not accessible. vidIQ returned English captions successfully; complete returned caption text acquired privately.",
+      "review_medium": "Selected returned English-caption text only",
+      "teaching_content_reviewed": true,
+      "comparison_scope": {
+        "entry_starts": [
+          "57:41",
+          "58:00",
+          "58:17",
+          "58:34"
+        ],
+        "next_entry_start": "58:49",
+        "endpoint_status": "These are caption entry starts and a following-entry boundary, not verified utterance endpoints.",
+        "topic": "Dispensational setting, Rahab reception/sending, interpretation linking justification with deception, and a qualified end-times aside."
+      },
+      "context_read_scope": {
+        "entry_starts": [
+          "56:03",
+          "56:20",
+          "56:35",
+          "56:53",
+          "57:09",
+          "57:24",
+          "57:41",
+          "58:00",
+          "58:17",
+          "58:34",
+          "58:49",
+          "59:04",
+          "59:21",
+          "59:39"
+        ],
+        "purpose": "Immediate context inspected to keep the broader Old Testament/tribulation framework distinct from the ethical aside. Context reading is not a complete session comparison."
+      },
+      "other_discovery_scan": "Breaker research contributor only: Programmatic full-caption keyword scan emitted scattered relevant hits; entries around 43:52–45:48 were also inspected as context. No complete-caption read or whole-session comparison is claimed. Root did not inspect that additional scattered range; owner comparison/context scope remains separately declared.",
+      "uncertainties": [
+        "At 58:17 the transition contains caption text \"and less\", which may reflect a mistranscription; do not silently normalize it as verified speech.",
+        "At 58:34 the final admonition includes uncertain text \"him in\" after \"we should never lie\". Retain this as caption uncertainty; no audio established the exact words.",
+        "Immediate context includes visibly garbled wording at 56:53, 57:09 and 58:49. Do not treat those strings as proof of speaker misquotation or a reliable transcription of unseen board content."
+      ],
+      "not_reviewed": [
+        "Audio",
+        "Video",
+        "Whiteboard/gestures",
+        "Complete James session",
+        "Complete Joshua chapter teaching",
+        "Any Joshua 1–4 series",
+        "Source content addressing the three-day chronological notices"
+      ],
+      "id": "JOS-SRC-BREAKER-JAMES-2-21-26",
+      "private_evidence": [
+        "private/joshua/breaker/vidiq-transcript-ObetQndrnsI.json",
+        "private/joshua/breaker/ObetQndrnsI-en-captions.txt",
+        "private/joshua/breaker/ObetQndrnsI-selected-entries.txt",
+        "private/joshua/breaker/ObetQndrnsI-context-entries.txt",
+        "private/joshua/breaker/vidiq-search-james2.json",
+        "private/joshua/breaker/watch-and-playlist-access.json"
+      ]
+    },
+    {
+      "title": "The Conquering Hero - Joshua",
+      "teacher": "Chuck Missler",
+      "ministry": "Koinonia House",
+      "publication_date": "2001-02-01",
+      "url": "https://khouse.org/personal_update/articles/2001/conquering-hero-joshua",
+      "official_identity_evidence": "Official khouse.org article byline identifies Chuck Missler; Koinonia House footer. The article links its ministry store and commentary.",
+      "original_medium": "Written HTML article",
+      "actual_review_medium": "HTML article text; no source image review",
+      "access_result": "Successful public web open and direct HTTPS HTML retrieval, status 200",
+      "original_file": "conquering-hero-joshua.html",
+      "original_bytes": 60557,
+      "original_sha256": "6ff1e63bd44ec85f01d28b3d595f3bbc5e8818ee334d6cb2480a4b060dbdff59",
+      "extraction": "conquering-hero-joshua-paragraphs.json",
+      "reviewed_scope": "Article-body paragraphs 3–4 under Two Memorials; paragraphs 17 and 19 under The House of Rahab; Notes 1–2. Surrounding page was navigated for context, but no complete article assessment or later-chapter comparison is claimed.",
+      "reviewed_paragraphs": [
+        3,
+        4,
+        17,
+        19
+      ],
+      "reviewed_notes": [
+        1,
+        2
+      ],
+      "claims_compared": "Two stone settings; further death/resurrection typology; assertion identifying John's stones with this memorial; Rahab's genealogy and wall-house rescue.",
+      "unreviewed_portions": "Remaining article claims, later Joshua chapters, linked commentary, source images and any associated audiovisual material.",
+      "uncertainty": "The selected text is directly read, not caption-derived. It does not independently establish a surviving archaeological memorial or exact site, and does not argue Rahab's deception ethics or harmonize the three-day notices.",
+      "id": "JOS-SRC-MISSLER-HERO",
+      "teaching_content_reviewed": true,
+      "paragraph_numbering_method": "Parse the first div having the class token field--name-body. Number every descendant p element in document order from 1, including Scripture quotation and Scripture-reference-only paragraphs. Headings and list items do not increment paragraph numbering. HTML entities decoded and whitespace normalized. Footnote list items inside div.field--name-field-notes numbered separately. This article-body numbering differs from browser-search line numbers or page-wide paragraph numbering. Reproducible implementation: extract_articles.py.",
+      "private_evidence": [
+        "private/joshua/missler/conquering-hero-joshua.html",
+        "private/joshua/missler/conquering-hero-joshua-paragraphs.json",
+        "private/joshua/missler/selected-content.json",
+        "private/joshua/missler/extract_articles.py"
+      ]
+    },
+    {
+      "title": "According To The Scriptures",
+      "teacher": "Chuck Missler",
+      "ministry": "Koinonia House",
+      "publication_date": "2011-05-01",
+      "url": "https://www.khouse.org/personal_update/articles/2011/according-scriptures",
+      "official_identity_evidence": "Official khouse.org article byline identifies Chuck Missler; Koinonia House footer.",
+      "original_medium": "Written HTML article",
+      "actual_review_medium": "HTML article text; no source image review",
+      "access_result": "Successful public web open and direct HTTPS HTML retrieval, status 200",
+      "original_file": "according-scriptures.html",
+      "original_bytes": 56078,
+      "original_sha256": "722f874c49c6981013fcca362313b4c8cee606546e8021fc9383b787fbbc513d",
+      "extraction": "according-scriptures-paragraphs.json",
+      "reviewed_scope": "Article-body paragraphs 10–20, focusing on the Rahab discussion. Paragraph 10 opens with two transition sentences from the preceding Akedah discussion; these were read as context and are not assessed. Comparison begins with its third numbered example.",
+      "reviewed_paragraphs": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "claims_compared": "Missler proposes a resurrection allusion using attributed senses of the two Hebrew cord terms and the intervening three-day hiding instruction.",
+      "unreviewed_portions": "Other proposed examples, full article theological evaluation, displayed image, linked or associated audiovisual material.",
+      "uncertainty": "No Hebrew lexicon or original-language resource was consulted: word meanings are attributed to Missler, not independently established here. The argument is a typological proposal, not a chronology harmonization of Joshua 1–3.",
+      "id": "JOS-SRC-MISSLER-SCRIPTURES",
+      "teaching_content_reviewed": true,
+      "paragraph_numbering_method": "Parse the first div having the class token field--name-body. Number every descendant p element in document order from 1, including Scripture quotation and Scripture-reference-only paragraphs. Headings and list items do not increment paragraph numbering. HTML entities decoded and whitespace normalized. Footnote list items inside div.field--name-field-notes numbered separately. This article-body numbering differs from browser-search line numbers or page-wide paragraph numbering. Reproducible implementation: extract_articles.py.",
+      "private_evidence": [
+        "private/joshua/missler/according-scriptures.html",
+        "private/joshua/missler/according-scriptures-paragraphs.json",
+        "private/joshua/missler/selected-content.json",
+        "private/joshua/missler/extract_articles.py"
+      ]
+    },
+    {
+      "title": "Joshua: An Expositional Commentary",
+      "url": "https://store.khouse.org/products/joshua-an-expositional-commentary",
+      "id": "JOS-SRC-MISSLER-CATALOG",
+      "teacher": "Chuck Missler",
+      "ministry": "Koinonia House",
+      "original_medium": "Official product HTML metadata",
+      "access_result": "Web and original HTML accessed. Session listing maps Session 1 to chapter 1 and Session 2 to chapters 2–4. Original instructional content not accessed.",
+      "reviewed_scope": "Title, speaker, formats, session mapping, handbook inclusion and official preview link. Recorded 2001/remastered 2024 is this product page's metadata, not media verification.",
+      "review_medium": "Discovery/access metadata only",
+      "official_identity": "Official Koinonia House store/TV domain or player linked directly from the official product page.",
+      "teaching_content_reviewed": false,
+      "private_evidence": [
+        "private/joshua/missler/web-search-02.json",
+        "private/joshua/missler/commentary-catalog.html",
+        "private/joshua/missler/access-html-fetches.json"
+      ],
+      "unavailable_or_unreviewed": "Instructional media, captions or handbook pages were not acquired or compared through this route."
+    },
+    {
+      "title": "Joshua: An Expositional Commentary - K-House TV",
+      "url": "https://www.khouse.tv/joshua-an-expositional-commentary",
+      "id": "JOS-SRC-MISSLER-SERIES",
+      "teacher": "Chuck Missler",
+      "ministry": "Koinonia House",
+      "original_medium": "Official series access page",
+      "access_result": "Web text accessed; separate direct HTTPS HTML retrieval returned 403. No instructional media acquired.",
+      "reviewed_scope": "Episode list and official links to Session 1, Session 2 and handbook. Page labels its presentation audio-only and remastered 2025; this is preserved as page metadata without reconciling it with store-format metadata.",
+      "review_medium": "Discovery/access metadata only",
+      "official_identity": "Official Koinonia House store/TV domain or player linked directly from the official product page.",
+      "teaching_content_reviewed": false,
+      "private_evidence": [
+        "private/joshua/missler/web-access-01.json",
+        "private/joshua/missler/access-html-fetches.json"
+      ],
+      "unavailable_or_unreviewed": "Instructional media, captions or handbook pages were not acquired or compared through this route."
+    },
+    {
+      "title": "06 - E01 - Joshua: An Expositional Commentary",
+      "url": "https://www.khouse.tv/joshua-an-expositional-commentary/season:1/videos/06-e01-joshua-an-expositional-commentary",
+      "id": "JOS-SRC-MISSLER-SESSION-01",
+      "teacher": "Chuck Missler",
+      "ministry": "Koinonia House",
+      "original_medium": "Official session access page",
+      "access_result": "Web access page shows Subscribe/Sign in; separate direct HTTPS request returned 403. No session audio, video or transcript acquired/reviewed.",
+      "reviewed_scope": "Only title, speaker, access controls and chapter 1 metadata inspected.",
+      "review_medium": "Discovery/access metadata only",
+      "official_identity": "Official Koinonia House store/TV domain or player linked directly from the official product page.",
+      "teaching_content_reviewed": false,
+      "private_evidence": [
+        "private/joshua/missler/web-access-02.json",
+        "private/joshua/missler/access-html-fetches.json"
+      ],
+      "unavailable_or_unreviewed": "Instructional media, captions or handbook pages were not acquired or compared through this route."
+    },
+    {
+      "title": "06 - E02 - Joshua: An Expositional Commentary",
+      "url": "https://www.khouse.tv/videos/06-e02-joshua-an-expositional-commentary",
+      "id": "JOS-SRC-MISSLER-SESSION-02",
+      "teacher": "Chuck Missler",
+      "ministry": "Koinonia House",
+      "original_medium": "Official session access page",
+      "access_result": "Web access page shows Subscribe/Sign in; separate direct HTTPS request returned 403. No session audio, video or transcript acquired/reviewed.",
+      "reviewed_scope": "Only title, speaker, access controls and chapters 2–4 metadata inspected.",
+      "review_medium": "Discovery/access metadata only",
+      "official_identity": "Official Koinonia House store/TV domain or player linked directly from the official product page.",
+      "teaching_content_reviewed": false,
+      "private_evidence": [
+        "private/joshua/missler/web-search-02.json",
+        "private/joshua/missler/access-html-fetches.json"
+      ],
+      "unavailable_or_unreviewed": "Instructional media, captions or handbook pages were not acquired or compared through this route."
+    },
+    {
+      "title": "Joshua: Commentary Handbook",
+      "url": "https://store.khouse.org/products/joshua-commentary-handbook",
+      "id": "JOS-SRC-MISSLER-HANDBOOK",
+      "teacher": "Chuck Missler",
+      "ministry": "Koinonia House",
+      "original_medium": "Official product HTML metadata",
+      "access_result": "Web and original catalog HTML accessed. Handbook offered for purchase; no PDF pages or instructional contents acquired or reviewed.",
+      "reviewed_scope": "Title, study-companion description, formats and availability, not underlying contents.",
+      "review_medium": "Discovery/access metadata only",
+      "official_identity": "Official Koinonia House store/TV domain or player linked directly from the official product page.",
+      "teaching_content_reviewed": false,
+      "private_evidence": [
+        "private/joshua/missler/web-access-02.json",
+        "private/joshua/missler/handbook-catalog.html",
+        "private/joshua/missler/access-html-fetches.json"
+      ],
+      "unavailable_or_unreviewed": "Instructional media, captions or handbook pages were not acquired or compared through this route."
+    },
+    {
+      "title": "Official Session 1 preview embedded by Joshua commentary catalog",
+      "url": "https://player.vimeo.com/video/1052434418",
+      "id": "JOS-SRC-MISSLER-PREVIEW",
+      "teacher": "Chuck Missler",
+      "ministry": "Koinonia House",
+      "original_medium": "Officially linked Vimeo player URL",
+      "access_result": "Web click returned not accessible via this tool. No captions, playback or instructional content inspected.",
+      "reviewed_scope": "Discovered from official product Preview iframe; no title/content claim inferred beyond that embedding.",
+      "review_medium": "Discovery/access metadata only",
+      "official_identity": "Official Koinonia House store/TV domain or player linked directly from the official product page.",
+      "teaching_content_reviewed": false,
+      "private_evidence": [
+        "private/joshua/missler/web-search-02.json",
+        "private/joshua/missler/web-access-01.json"
+      ],
+      "unavailable_or_unreviewed": "Instructional media, captions or handbook pages were not acquired or compared through this route."
+    },
+    {
+      "title": "Search Results - Koinonia House (Joshua commentary book formats)",
+      "url": "https://store.khouse.org/pages/search-results-page?q=Joshua+commentary&rb_collections=Books%7CHandbooks%7CAudiobooks%7CeBooks%7CWorkbooks%7CLeader%27s+Guides%7CSmall+Group+Packs",
+      "id": "JOS-SRC-MISSLER-BOOK-FORMATS",
+      "teacher": "Chuck Missler",
+      "ministry": "Koinonia House",
+      "original_medium": "Official storefront search result page",
+      "access_result": "Official catalog's book-formats link opened; text contained page/navigation but no instructional content. Handbook then located through the separate official series link.",
+      "reviewed_scope": "Access route only.",
+      "review_medium": "Discovery/access metadata only",
+      "official_identity": "Official Koinonia House store/TV domain or player linked directly from the official product page.",
+      "teaching_content_reviewed": false,
+      "private_evidence": [
+        "private/joshua/missler/web-access-01.json"
+      ],
+      "unavailable_or_unreviewed": "Instructional media, captions or handbook pages were not acquired or compared through this route."
+    }
+  ],
+  "comparisons": [
+    {
+      "id": "JOS-CMP-001",
+      "source_ids": [
+        "JOS-SRC-BREAKER-JAMES-2-21-26"
+      ],
+      "locator": "English caption entries beginning 57:41, 58:00, 58:17 and 58:34; following entry starts 58:49. Immediate context entries 56:03 through 59:39 inspected separately.",
+      "source_locators": [
+        {
+          "source_id": "JOS-SRC-BREAKER-JAMES-2-21-26",
+          "entry_starts": [
+            "57:41",
+            "58:00",
+            "58:17",
+            "58:34"
+          ],
+          "following_entry_start": "58:49"
+        }
+      ],
+      "attributed_claim": "Within a dispensational argument, the captions connect Rahab’s justification with deception, followed by a hesitant Antichrist-era application and an admonition against lying.",
+      "kjv_basis": [
+        "Joshua 2:4-14",
+        "James 2:14-26",
+        "Hebrews 11:31",
+        "Exodus 20:16",
+        "Romans 3:5-8"
+      ],
+      "manuscript": {
+        "path": "source/joshua-chapters/02.md",
+        "sections": [
+          "Does Rahab's commendation approve her lie?",
+          "How do Hebrews and James fit together?"
+        ]
+      },
+      "agreement_or_difference": "Both discuss Rahab’s reception of the messengers. James names receiving and sending them another way; Hebrews names faith and peaceful reception. Treating the false report itself as the ground of divine commendation is an additional interpretive step. The source’s hesitation prevents describing this selection as a settled general permission to deceive.",
+      "guide_conclusion": "Retain the manuscript’s limited distinction and record the actual difference with its qualification. The excerpt does not settle the larger ethical debate or establish the teacher’s entire soteriology. Caption uncertainties remain; no speaker error is inferred.",
+      "classification": [
+        "Explicit narrative",
+        "Explicit later commendation",
+        "Teacher ethical inference",
+        "Qualified speculative application"
+      ],
+      "correction_decision": "No substantive exposition correction; add source notes and keep JOS-REVIEW-005 deferred."
+    },
+    {
+      "id": "JOS-CMP-002",
+      "source_ids": [
+        "JOS-SRC-MISSLER-SCRIPTURES"
+      ],
+      "locator": "Article-body paragraphs 10–20, third numbered example; especially p13, p16–20. Opening transition in p10 is context only.",
+      "source_locators": [
+        {
+          "source_id": "JOS-SRC-MISSLER-SCRIPTURES",
+          "paragraphs": [
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ]
+        }
+      ],
+      "attributed_claim": "Missler proposes a resurrection allusion joining attributed sorrow/hope senses of the cord terms with the three-day hiding instruction.",
+      "kjv_basis": [
+        "Joshua 2:15-23",
+        "Joshua 1:11",
+        "Joshua 3:1-5",
+        "1 Corinthians 15:1-4",
+        "Hebrews 11:31",
+        "James 2:25"
+      ],
+      "manuscript": {
+        "path": "source/joshua-chapters/02.md",
+        "sections": [
+          "What does the scarlet cord mean?"
+        ],
+        "related_path": "source/joshua-chapters/01.md",
+        "related_section": "Preparation expresses confidence in the gift"
+      },
+      "agreement_or_difference": "Joshua states a pursuit-related reason for hiding and identifies the window sign. The compared New Testament texts do not give this wordplay. A proposed allusion does not reconcile the separate notices or locate the spy dispatch.",
+      "guide_conclusion": "Record the allusion as Missler’s inference. No lexical resource was consulted, so his word senses are attributed rather than independently verified. Retain the historical sign and non-diary qualifications.",
+      "classification": [
+        "Historical instruction and sign",
+        "Attributed lexical and typological inference",
+        "Chronology unestablished"
+      ],
+      "correction_decision": "No substantive exposition correction; JOS-REVIEW-006 remains deferred."
+    },
+    {
+      "id": "JOS-CMP-003",
+      "source_ids": [
+        "JOS-SRC-MISSLER-HERO"
+      ],
+      "locator": "Article-body p3, Two Memorials.",
+      "source_locators": [
+        {
+          "source_id": "JOS-SRC-MISSLER-HERO",
+          "paragraphs": [
+            3
+          ]
+        }
+      ],
+      "attributed_claim": "Missler distinguishes Gilgal and river stones and assigns them death/resurrection significance.",
+      "kjv_basis": [
+        "Joshua 4:1-9",
+        "Joshua 4:19-24",
+        "Joshua 3:14-17",
+        "Romans 6:3-5",
+        "1 Corinthians 10:1-4"
+      ],
+      "manuscript": {
+        "path": "source/joshua-chapters/04.md",
+        "sections": [
+          "Distinguish the carried stones from the stones in the river",
+          "Prophecy and Messianic connections"
+        ],
+        "related_path": "source/joshua-chapters/03.md",
+        "related_section": "Is the Jordan a direct prediction of baptism, death, or the rapture?"
+      },
+      "agreement_or_difference": "The two settings agree with the manuscript. Joshua explains the memorial as testimony about the crossing and the LORD’s power. Romans explains baptism in relation to Christ’s death and resurrection; 1 Corinthians names the sea. Neither passage identifies these Jordan stones as that prediction.",
+      "guide_conclusion": "Keep the textual two-setting distinction and classify the added mapping as typology. The stone arrangement, visibility and modern location remain unspecified.",
+      "classification": [
+        "Explicit memorial narrative",
+        "Teacher typological extension"
+      ],
+      "correction_decision": "No substantive exposition or visual-plan change."
+    },
+    {
+      "id": "JOS-CMP-004",
+      "source_ids": [
+        "JOS-SRC-MISSLER-HERO"
+      ],
+      "locator": "Article-body p4, Two Memorials; Notes 1–2.",
+      "source_locators": [
+        {
+          "source_id": "JOS-SRC-MISSLER-HERO",
+          "paragraphs": [
+            4
+          ],
+          "notes": [
+            1,
+            2
+          ]
+        }
+      ],
+      "attributed_claim": "Missler identifies John’s referenced stones with Joshua’s memorial and its location with Bethabara.",
+      "kjv_basis": [
+        "Joshua 4:9",
+        "Joshua 4:19-24",
+        "Matthew 3:5-10",
+        "Luke 3:3-9",
+        "John 1:19-28"
+      ],
+      "manuscript": {
+        "path": "source/joshua-chapters/04.md",
+        "sections": [
+          "Distinguish the carried stones from the stones in the river",
+          "Difficult passages and reading cautions"
+        ]
+      },
+      "agreement_or_difference": "The Gospel passages name stones and a Jordan setting; John names Bethabara. They do not expressly identify Joshua’s memorial or demonstrate identical coordinates. The narrator’s unto-this-day notice does not establish later survival.",
+      "guide_conclusion": "Treat the site/object identification as further historical-geographical inference. Retain the manuscript’s refusal to identify a surviving memorial; this task has no archaeological evidence establishing it.",
+      "classification": [
+        "Teacher geographical/object identification beyond the cited text"
+      ],
+      "correction_decision": "No substantive exposition correction or new site claim."
+    },
+    {
+      "id": "JOS-CMP-005",
+      "source_ids": [
+        "JOS-SRC-MISSLER-HERO"
+      ],
+      "locator": "Article-body p17 and p19, The House of Rahab.",
+      "source_locators": [
+        {
+          "source_id": "JOS-SRC-MISSLER-HERO",
+          "paragraphs": [
+            17,
+            19
+          ]
+        }
+      ],
+      "attributed_claim": "Missler links Rahab to Christ’s genealogy and emphasizes rescue in her wall-house.",
+      "kjv_basis": [
+        "Joshua 2:12-21",
+        "Joshua 6:17",
+        "Joshua 6:22-25",
+        "Matthew 1:1-6"
+      ],
+      "manuscript": {
+        "path": "source/joshua-chapters/02.md",
+        "sections": [
+          "A promise of mercy includes stated responsibilities",
+          "What does the scarlet cord mean?"
+        ]
+      },
+      "agreement_or_difference": "The genealogical and household-rescue connections agree. Preserve the oath’s conditions and distinguish Matthew’s genealogy from cord symbolism. The source’s safety contrast is rhetorical, not a quantified reconstruction of relative wartime risk.",
+      "guide_conclusion": "Retain the existing historical rescue and canonical connection. This selection does not supply an ethical argument deciding the false-report question.",
+      "classification": [
+        "Historical rescue",
+        "Explicit New Testament genealogy"
+      ],
+      "correction_decision": "No substantive exposition correction."
+    }
+  ],
+  "chapter_coverage": [
+    {
+      "chapter": 1,
+      "performed_scope": "No actual chapter 1 teacher exposition compared. JOS-REVIEW-006 reconsidered against the selected three-day allusion, which supplies no timetable.",
+      "source_ids": [],
+      "complete_chapter_comparison": false
+    },
+    {
+      "chapter": 2,
+      "performed_scope": "Selected Breaker Rahab captions and two Missler article selections; ethics, rescue/genealogy and cord/three-day allusion. No complete chapter comparison.",
+      "source_ids": [
+        "JOS-SRC-BREAKER-JAMES-2-21-26",
+        "JOS-SRC-MISSLER-HERO",
+        "JOS-SRC-MISSLER-SCRIPTURES"
+      ],
+      "complete_chapter_comparison": false
+    },
+    {
+      "chapter": 3,
+      "performed_scope": "Limited related Jordan/memorial interpretation in Missler article p3; no full crossing exposition or exact three-day chronology compared.",
+      "source_ids": [
+        "JOS-SRC-MISSLER-HERO"
+      ],
+      "complete_chapter_comparison": false
+    },
+    {
+      "chapter": 4,
+      "performed_scope": "Selected Missler article p3–4 and Notes 1–2: two stone settings, further typology and claimed John/memorial identification. No complete chapter comparison.",
+      "source_ids": [
+        "JOS-SRC-MISSLER-HERO"
+      ],
+      "complete_chapter_comparison": false
+    }
+  ],
+  "finding_dispositions": [
+    {
+      "finding_id": "JOS-REVIEW-005",
+      "prior_status": "deferred",
+      "prior_severity": "minor",
+      "status": "deferred",
+      "reference": "Joshua 2:4-7; Hebrews 11:31; James 2:14-26; Exodus 20:16; Romans 3:5-8",
+      "source_ids_considered": [
+        "JOS-SRC-BREAKER-JAMES-2-21-26",
+        "JOS-SRC-MISSLER-HERO",
+        "JOS-SRC-MISSLER-SCRIPTURES"
+      ],
+      "source_treatment": "The selected Breaker captions directly address deception with a qualified ethical aside. The Missler selections discuss rescue, genealogy and typology without a developed moral argument. His Session 2 and handbook contents were not accessed; their silence is not inferred.",
+      "conclusion": "A real interpretive difference is now documented, but the bounded selection does not complete comparative ethics or remove caption uncertainty. Preserve the distinction between specifically commended reception/action and broader moral approval.",
+      "classification": "Text retained; broader comparative ethics remains open",
+      "next_action": "In a separately bounded follow-up using a new authorized access route, verify the Breaker entries audibly, retaining the immediate qualifications; inspect Missler Session 2 or supplied handbook discussion of Joshua 2:4–7 at exact locators. Compare the actual ethical premises. Do not substitute another unchanged search or infer arguments from a title."
+    },
+    {
+      "finding_id": "JOS-REVIEW-006",
+      "prior_status": "deferred",
+      "prior_severity": "minor",
+      "status": "deferred",
+      "reference": "Joshua 1:11; Joshua 2:16-23; Joshua 3:1-5",
+      "source_ids_considered": [
+        "JOS-SRC-BREAKER-JAMES-2-21-26",
+        "JOS-SRC-MISSLER-SCRIPTURES"
+      ],
+      "source_treatment": "The Breaker selection supplies no timetable. Missler’s three-day wordplay is an allusion rather than a schedule linking the notices. Sessions 1–2/handbook remain unaccessed.",
+      "conclusion": "Retain all individual notices and the non-diary qualification. No exact dispatch time, overlap or total sequence is established by the compared content.",
+      "classification": "Historical notices retained; chronology unestablished",
+      "next_action": "When authorized Session 1/2 or handbook content explicitly comparing the three notices is supplied or newly accessible, record its exact locator, proposed dispatch time, inclusive-counting assumptions and overlaps. Test those assumptions against the KJV; retain uncertainty if evidence does not decide."
+    }
+  ],
+  "changes": {
+    "substantive_exposition_corrections": [],
+    "manuscript_bodies_before_source_notes_unchanged": true,
+    "manuscript_prefix_verification": [
+      {
+        "path": "source/joshua-chapters/01.md",
+        "bytes_before_source_notes": 10018,
+        "sha256_before_source_notes": "9b12558e92806b8fd0dd9e66ee032a8a313ba03c21f21466c411c3e73574b2c6",
+        "unchanged": true
+      },
+      {
+        "path": "source/joshua-chapters/02.md",
+        "bytes_before_source_notes": 10407,
+        "sha256_before_source_notes": "589bdbe22e0059fa306b0f6d7107a24b2a14f4c2662a29c58b861ff49d711dda",
+        "unchanged": true
+      },
+      {
+        "path": "source/joshua-chapters/03.md",
+        "bytes_before_source_notes": 10776,
+        "sha256_before_source_notes": "b5347c34e8fa662621cdb8e8221e8c3c6e8ba979cce71f004e0fd4fd91645045",
+        "unchanged": true
+      },
+      {
+        "path": "source/joshua-chapters/04.md",
+        "bytes_before_source_notes": 11157,
+        "sha256_before_source_notes": "342b2c97381c62118eadd41946a06140c92dfe3f9c71d3a03c9a7e961e16ef4a",
+        "unchanged": true
+      }
+    ],
+    "paths": [
+      {
+        "path": "source/joshua-chapters/01.md",
+        "reason": "Update source notes with actual selected scope; preserve prior exposition"
+      },
+      {
+        "path": "source/joshua-chapters/02.md",
+        "reason": "Update source notes with actual selected scope; preserve prior exposition"
+      },
+      {
+        "path": "source/joshua-chapters/03.md",
+        "reason": "Update source notes with actual selected scope; preserve prior exposition"
+      },
+      {
+        "path": "source/joshua-chapters/04.md",
+        "reason": "Update source notes with actual selected scope; preserve prior exposition"
+      },
+      {
+        "path": "source/data/joshua-audit-01-04.json",
+        "reason": "Add separately dated comparison metadata while retaining historical author audit"
+      },
+      {
+        "path": "source/data/research-joshua-01-04.json",
+        "reason": "Append three reviewed sources; preserve four original records unchanged"
+      },
+      {
+        "path": "source/data/comparison-joshua-01-04.json",
+        "reason": "New separate access/comparison/disposition/preservation evidence"
+      },
+      {
+        "path": "docs/handoffs/06-joshua.md",
+        "reason": "Update all six continuity fields and record actual ownership"
+      }
+    ],
+    "unchanged_proposals_and_visual_plans": true,
+    "unchanged_historical_review": true,
+    "unchanged_canonical_ids": [
+      "P0674",
+      "P0687",
+      "P0688"
+    ],
+    "partial_book_remains_unregistered": true
+  },
+  "tool_usage": {
+    "available_and_used": [
+      "Connected GitHub live refs/PR reads",
+      "Hosted execution and Git remote access",
+      "Web official-source retrieval",
+      "vidIQ search and caption retrieval",
+      "Private file save/restore tools, results recorded below"
+    ],
+    "macbook_access_assumed_or_used": false,
+    "breaker": {
+      "vidiq_calls": [
+        {
+          "tool": "vidiq_youtube_search",
+          "arguments": {
+            "channelId": "UCPkTFG8FeBL6iR8YemTaMYQ",
+            "query": "Joshua",
+            "type": [
+              "video"
+            ],
+            "limit": 8
+          },
+          "result": "8 results, topical/site clips rather than a located Joshua 1–4 series. Titles alone were not used as teaching evidence.",
+          "credits_explicit": 5,
+          "receipt": "vidiq-search-joshua.json"
+        },
+        {
+          "tool": "vidiq_youtube_search",
+          "arguments": {
+            "channelId": "UCPkTFG8FeBL6iR8YemTaMYQ",
+            "query": "Rahab",
+            "type": [
+              "video"
+            ],
+            "limit": 8
+          },
+          "result": "Empty result list.",
+          "credits_explicit": 5,
+          "receipt": "vidiq-search-rahab.json"
+        },
+        {
+          "tool": "vidiq_youtube_search",
+          "arguments": {
+            "channelId": "UCPkTFG8FeBL6iR8YemTaMYQ",
+            "query": "James 2",
+            "type": [
+              "video"
+            ],
+            "limit": 6
+          },
+          "result": "6 results including official James 2:21 to 26.",
+          "credits_explicit": 5,
+          "receipt": "vidiq-search-james2.json"
+        },
+        {
+          "tool": "vidiq_video_transcript",
+          "arguments": {
+            "videoId": "ObetQndrnsI",
+            "language": "en"
+          },
+          "result": "Successful English caption retrieval; selected comparison only.",
+          "credits_explicit": 5,
+          "receipt": "vidiq-transcript-ObetQndrnsI.json"
+        }
+      ],
+      "observed_vidiq_calls": 4,
+      "observed_vidiq_credits": 20,
+      "budget_or_balance_inferred": false,
+      "web_research": "Initial routine system2 searches had incomplete topical recall; system1 and official page opens supplied official identity/index evidence. Exact raw web receipts preserved. Source watch/playlist pages were inaccessible through web, then captions retrieved through authorized vidIQ.",
+      "direct_fetch": "Original official identity/index HTML fetched using urllib.request over HTTPS with 200 responses. First attempt to use requests failed because the Python package was unavailable; no HTTP request occurred in that failed attempt.",
+      "audio_video_calls": 0
+    },
+    "missler": {
+      "web_tool_calls": 5,
+      "web_search_queries": 6,
+      "web_open_commands": 4,
+      "web_click_commands": 5,
+      "direct_https_requests": 7,
+      "direct_https_outcomes": "Four status-200 HTML acquisitions (two articles and two catalogs); three status-403 access-page responses recorded without bypass or retry.",
+      "initial_environment_failure": "The first planned direct-fetch script failed importing requests, before any HTTP request; switched to the Python standard library urllib.request.",
+      "vidiq_calls": 0,
+      "vidiq_usage_receipts": [],
+      "credit_claim": "No vidIQ calls made by this researcher; no budget or balance inferred. Root's separate Breaker researcher reports that worker's actual usage.",
+      "morris_cmi": "Not consulted; no specific creation/historical question required those sources for the selected comparison."
+    },
+    "root_web_scope": "Opened the two official article URLs independently; the official Breaker upload open returned not accessible through web. Compared privately acquired original source evidence directly.",
+    "vidiq_total_search_calls": 3,
+    "vidiq_total_transcript_calls": 1,
+    "vidiq_video_watch_calls": 0,
+    "vidiq_observed_total_credits_used": 20,
+    "credit_evidence": "Four distinct successful vidIQ receipts explicitly report five credits each. No budget or remaining balance inferred. Missler researcher made no vidIQ call."
+  },
+  "preservation": {
+    "bundle_id": "BSG-JOS-01-04-SOURCES-2026-12-05",
+    "filename": "Bible-Study-Guide-Joshua-01-04-private-sources-2026-12-05.zip",
+    "bytes": 541470,
+    "sha256": "00f9e300b0e344696482fc8bded8b3b7f736fda6023bdfd54908cdf6c0fb82d8",
+    "manifest_sha256": "3b1ced9106b31e246568507e82d0016e0d638470b549252a5413968d3b121831",
+    "payload_file_count": 49,
+    "payload_bytes": 2196655,
+    "zip_members": 52,
+    "checksum_entries": 51,
+    "inventory": [
+      {
+        "original_relative_path": "private/joshua/breaker/ObetQndrnsI-context-entries.txt",
+        "bytes": 3777,
+        "sha256": "4d43afcabca50e5854748df88b50a63f1c5a6f71d6dd871b030511f085be8a5c",
+        "provenance": "Robert Breaker official-source discovery, caption acquisition or researcher evidence; exact title/URL/call/selection relationships in private/joshua/breaker/research-report.json and original receipts.",
+        "source_urls": [
+          "https://www.youtube.com/watch?v=ObetQndrnsI"
+        ],
+        "permissions_scope": "Private project research/continuity retention; no public redistribution permission for raw third-party captions, HTML or extracted text is asserted."
+      },
+      {
+        "original_relative_path": "private/joshua/breaker/ObetQndrnsI-en-captions.txt",
+        "bytes": 56338,
+        "sha256": "ca700eb187a0dc0fe20d025de0b163b1ae6d8e3bb729701574d3e5cca9e2d1f2",
+        "provenance": "Robert Breaker official-source discovery, caption acquisition or researcher evidence; exact title/URL/call/selection relationships in private/joshua/breaker/research-report.json and original receipts.",
+        "source_urls": [
+          "https://www.youtube.com/watch?v=ObetQndrnsI"
+        ],
+        "permissions_scope": "Private project research/continuity retention; no public redistribution permission for raw third-party captions, HTML or extracted text is asserted."
+      },
+      {
+        "original_relative_path": "private/joshua/breaker/ObetQndrnsI-selected-entries.txt",
+        "bytes": 1125,
+        "sha256": "b895bbed8b7ea6ef330dd1a2508c3ee6147092aa5c9b8dcdadf7b8561d8d61c0",
+        "provenance": "Robert Breaker official-source discovery, caption acquisition or researcher evidence; exact title/URL/call/selection relationships in private/joshua/breaker/research-report.json and original receipts.",
+        "source_urls": [
+          "https://www.youtube.com/watch?v=ObetQndrnsI"
+        ],
+        "permissions_scope": "Private project research/continuity retention; no public redistribution permission for raw third-party captions, HTML or extracted text is asserted."
+      },
+      {
+        "original_relative_path": "private/joshua/breaker/build-report.py",
+        "bytes": 13480,
+        "sha256": "686ee93c8105b1a47cd06b1039cbf3198fc0b65918f1d6227306902e7a4658c9",
+        "provenance": "Robert Breaker official-source discovery, caption acquisition or researcher evidence; exact title/URL/call/selection relationships in private/joshua/breaker/research-report.json and original receipts.",
+        "source_urls": [],
+        "permissions_scope": "Private project research/continuity retention; no public redistribution permission for raw third-party captions, HTML or extracted text is asserted."
+      },
+      {
+        "original_relative_path": "private/joshua/breaker/files-inventory.json",
+        "bytes": 7491,
+        "sha256": "0c9cef6f97ebfd12fd183ed7f4959ba9954c1c0a1a979d4a1d1fe72d16204976",
+        "provenance": "Robert Breaker official-source discovery, caption acquisition or researcher evidence; exact title/URL/call/selection relationships in private/joshua/breaker/research-report.json and original receipts.",
+        "source_urls": [],
+        "permissions_scope": "Private project research/continuity retention; no public redistribution permission for raw third-party captions, HTML or extracted text is asserted."
+      },
+      {
+        "original_relative_path": "private/joshua/breaker/official-channel-link-receipt.json",
+        "bytes": 676,
+        "sha256": "0c15e9b1cca53215a88167bd02dae3235f98a67913ecc80ef90d5b0031cadfd6",
+        "provenance": "Robert Breaker official-source discovery, caption acquisition or researcher evidence; exact title/URL/call/selection relationships in private/joshua/breaker/research-report.json and original receipts.",
+        "source_urls": [],
+        "permissions_scope": "Private project research/continuity retention; no public redistribution permission for raw third-party captions, HTML or extracted text is asserted."
+      },
+      {
+        "original_relative_path": "private/joshua/breaker/official-link-extraction.json",
+        "bytes": 643,
+        "sha256": "d03b7de53b240158afcd94951e92c9af3e843d25fc3e302fafe84ee4ac6f0c86",
+        "provenance": "Robert Breaker official-source discovery, caption acquisition or researcher evidence; exact title/URL/call/selection relationships in private/joshua/breaker/research-report.json and original receipts.",
+        "source_urls": [],
+        "permissions_scope": "Private project research/continuity retention; no public redistribution permission for raw third-party captions, HTML or extracted text is asserted."
+      },
+      {
+        "original_relative_path": "private/joshua/breaker/official-pages-fetch.json",
+        "bytes": 569,
+        "sha256": "9074f67f706019c9d0d42cbdc2873303eae79f9eca2b40a9280293f1ca2f0020",
+        "provenance": "Robert Breaker official-source discovery, caption acquisition or researcher evidence; exact title/URL/call/selection relationships in private/joshua/breaker/research-report.json and original receipts. Original HTTP acquisition metadata with observed status and source hash.",
+        "source_urls": [],
+        "permissions_scope": "Private project research/continuity retention; no public redistribution permission for raw third-party captions, HTML or extracted text is asserted."
+      },
+      {
+        "original_relative_path": "private/joshua/breaker/research-report.json",
+        "bytes": 15071,
+        "sha256": "673af98469113539ef6550938fa44366468afc2871a5cac1ce634fd20701232a",
+        "provenance": "Robert Breaker official-source discovery, caption acquisition or researcher evidence; exact title/URL/call/selection relationships in private/joshua/breaker/research-report.json and original receipts.",
+        "source_urls": [],
+        "permissions_scope": "Private project research/continuity retention; no public redistribution permission for raw third-party captions, HTML or extracted text is asserted."
+      },
+      {
+        "original_relative_path": "private/joshua/breaker/scripture-reading.json",
+        "bytes": 581,
+        "sha256": "2cb13501b5751a7a4f4db48eb5dc28921bdff70d4e24733e435f3d82f80507e0",
+        "provenance": "Robert Breaker official-source discovery, caption acquisition or researcher evidence; exact title/URL/call/selection relationships in private/joshua/breaker/research-report.json and original receipts.",
+        "source_urls": [],
+        "permissions_scope": "Private project research/continuity retention; no public redistribution permission for raw third-party captions, HTML or extracted text is asserted."
+      },
+      {
+        "original_relative_path": "private/joshua/breaker/verse-by-verse.html",
+        "bytes": 160455,
+        "sha256": "13e93bc4f23ebd28fa51facb424f39f30470c5978985325218723f6bbc23c51e",
+        "provenance": "Robert Breaker official-source discovery, caption acquisition or researcher evidence; exact title/URL/call/selection relationships in private/joshua/breaker/research-report.json and original receipts. Original HTTP HTML bytes retained.",
+        "source_urls": [
+          "https://thecloudchurch.org/verse-by-verse"
+        ],
+        "permissions_scope": "Private project research/continuity retention; no public redistribution permission for raw third-party captions, HTML or extracted text is asserted."
+      },
+      {
+        "original_relative_path": "private/joshua/breaker/video-channel-platforms.html",
+        "bytes": 138249,
+        "sha256": "3d3809b4ae4e61fa1c13722c670e35f40b8671db34e43dd46d831647a6bac4b0",
+        "provenance": "Robert Breaker official-source discovery, caption acquisition or researcher evidence; exact title/URL/call/selection relationships in private/joshua/breaker/research-report.json and original receipts. Original HTTP HTML bytes retained.",
+        "source_urls": [
+          "https://thecloudchurch.org/video-channel-platforms"
+        ],
+        "permissions_scope": "Private project research/continuity retention; no public redistribution permission for raw third-party captions, HTML or extracted text is asserted."
+      },
+      {
+        "original_relative_path": "private/joshua/breaker/vidiq-search-james2.json",
+        "bytes": 10291,
+        "sha256": "cafefbfa68daed02c3e28a11cc46b69bcb721e4caded8f252ea1d385c123c409",
+        "provenance": "Robert Breaker official-source discovery, caption acquisition or researcher evidence; exact title/URL/call/selection relationships in private/joshua/breaker/research-report.json and original receipts.",
+        "source_urls": [
+          "https://www.youtube.com/channel/UCPkTFG8FeBL6iR8YemTaMYQ"
+        ],
+        "permissions_scope": "Private project research/continuity retention; no public redistribution permission for raw third-party captions, HTML or extracted text is asserted."
+      },
+      {
+        "original_relative_path": "private/joshua/breaker/vidiq-search-joshua.json",
+        "bytes": 10855,
+        "sha256": "b9bd3fa1a71de2e07fd3b39cb2b44631c0a00140a2752f2bea08c7902ef9f00e",
+        "provenance": "Robert Breaker official-source discovery, caption acquisition or researcher evidence; exact title/URL/call/selection relationships in private/joshua/breaker/research-report.json and original receipts.",
+        "source_urls": [
+          "https://www.youtube.com/channel/UCPkTFG8FeBL6iR8YemTaMYQ"
+        ],
+        "permissions_scope": "Private project research/continuity retention; no public redistribution permission for raw third-party captions, HTML or extracted text is asserted."
+      },
+      {
+        "original_relative_path": "private/joshua/breaker/vidiq-search-rahab.json",
+        "bytes": 225,
+        "sha256": "c1a1ce0b61e9dcecc720f6bbd44957d54391feacfb07bbfafca72e57571e8f1e",
+        "provenance": "Robert Breaker official-source discovery, caption acquisition or researcher evidence; exact title/URL/call/selection relationships in private/joshua/breaker/research-report.json and original receipts.",
+        "source_urls": [
+          "https://www.youtube.com/channel/UCPkTFG8FeBL6iR8YemTaMYQ"
+        ],
+        "permissions_scope": "Private project research/continuity retention; no public redistribution permission for raw third-party captions, HTML or extracted text is asserted."
+      },
+      {
+        "original_relative_path": "private/joshua/breaker/vidiq-transcript-ObetQndrnsI.json",
+        "bytes": 113670,
+        "sha256": "1c9cb663243bd01ec7c5a643676b5d058925ed44aa58a290c4977befc9caf7f1",
+        "provenance": "Robert Breaker official-source discovery, caption acquisition or researcher evidence; exact title/URL/call/selection relationships in private/joshua/breaker/research-report.json and original receipts.",
+        "source_urls": [
+          "https://www.youtube.com/watch?v=ObetQndrnsI"
+        ],
+        "permissions_scope": "Private project research/continuity retention; no public redistribution permission for raw third-party captions, HTML or extracted text is asserted."
+      },
+      {
+        "original_relative_path": "private/joshua/breaker/watch-and-playlist-access.json",
+        "bytes": 654,
+        "sha256": "fa0905729ba74cf259f6f1b6e49ca0ca972b123474a95376b379fdaa4b94ae40",
+        "provenance": "Robert Breaker official-source discovery, caption acquisition or researcher evidence; exact title/URL/call/selection relationships in private/joshua/breaker/research-report.json and original receipts.",
+        "source_urls": [],
+        "permissions_scope": "Private project research/continuity retention; no public redistribution permission for raw third-party captions, HTML or extracted text is asserted."
+      },
+      {
+        "original_relative_path": "private/joshua/breaker/web-search-01.json",
+        "bytes": 33780,
+        "sha256": "1c9856ae3d9d81c4d1517000c69b9e7cc6362dd20846887026c432af16b3176e",
+        "provenance": "Robert Breaker official-source discovery, caption acquisition or researcher evidence; exact title/URL/call/selection relationships in private/joshua/breaker/research-report.json and original receipts.",
+        "source_urls": [],
+        "permissions_scope": "Private project research/continuity retention; no public redistribution permission for raw third-party captions, HTML or extracted text is asserted."
+      },
+      {
+        "original_relative_path": "private/joshua/breaker/web-search-02-and-official-pages.json",
+        "bytes": 27869,
+        "sha256": "fe6d2403c2a7a2d95be00b2df92648afd8a2d2421a12b41e2c4a8941bae61656",
+        "provenance": "Robert Breaker official-source discovery, caption acquisition or researcher evidence; exact title/URL/call/selection relationships in private/joshua/breaker/research-report.json and original receipts.",
+        "source_urls": [],
+        "permissions_scope": "Private project research/continuity retention; no public redistribution permission for raw third-party captions, HTML or extracted text is asserted."
+      },
+      {
+        "original_relative_path": "private/joshua/coordinator/independent-caption-receipt-check.json",
+        "bytes": 1611,
+        "sha256": "62200cd63c3d2c19ca026a51ccf59e23619fd4578d8353cc8ddfccc274f4e21c",
+        "provenance": "Original coordinator or independent-review evidence for bounded Joshua comparison; generated from inspected Git/KJV inputs or separately named review. Original source bytes remain unchanged.",
+        "source_urls": [],
+        "permissions_scope": "Private project research/continuity retention; no public redistribution permission for raw third-party captions, HTML or extracted text is asserted."
+      },
+      {
+        "original_relative_path": "private/joshua/coordinator/independent-git-input-check.json",
+        "bytes": 5093,
+        "sha256": "ea652e84a4b9629165a3a8dc03ae3ee18dc68e9e57c71f4ba5f02bdd7d897c73",
+        "provenance": "Original coordinator or independent-review evidence for bounded Joshua comparison; generated from inspected Git/KJV inputs or separately named review. Original source bytes remain unchanged.",
+        "source_urls": [],
+        "permissions_scope": "Private project research/continuity retention; no public redistribution permission for raw third-party captions, HTML or extracted text is asserted."
+      },
+      {
+        "original_relative_path": "private/joshua/coordinator/independent-html-extraction-check.json",
+        "bytes": 906,
+        "sha256": "308c7e13f941e8fcca6c03259e0e167421d2ec9082dd6d95b5971a8dc26188b3",
+        "provenance": "Original coordinator or independent-review evidence for bounded Joshua comparison; generated from inspected Git/KJV inputs or separately named review. Original source bytes remain unchanged.",
+        "source_urls": [],
+        "permissions_scope": "Private project research/continuity retention; no public redistribution permission for raw third-party captions, HTML or extracted text is asserted."
+      },
+      {
+        "original_relative_path": "private/joshua/coordinator/initial-continuity-contract.json",
+        "bytes": 12659,
+        "sha256": "f7f09ceab16b4880ca9357d4097ee3bca44e4d63af4a33aff408abc17b449d40",
+        "provenance": "Original coordinator or independent-review evidence for bounded Joshua comparison; generated from inspected Git/KJV inputs or separately named review. Original source bytes remain unchanged.",
+        "source_urls": [],
+        "permissions_scope": "Private project research/continuity retention; no public redistribution permission for raw third-party captions, HTML or extracted text is asserted."
+      },
+      {
+        "original_relative_path": "private/joshua/coordinator/joshua-source-evidence-pre-preservation.json",
+        "bytes": 13368,
+        "sha256": "85c930d20d7c85cdc4638a7de455cb37492c64f3f8b89bce8c8ee02b07f8f0ee",
+        "provenance": "Original coordinator or independent-review evidence for bounded Joshua comparison; generated from inspected Git/KJV inputs or separately named review. Original source bytes remain unchanged.",
+        "source_urls": [],
+        "permissions_scope": "Private project research/continuity retention; no public redistribution permission for raw third-party captions, HTML or extracted text is asserted."
+      },
+      {
+        "original_relative_path": "private/joshua/coordinator/owner-primary-scripture.txt",
+        "bytes": 14350,
+        "sha256": "be480802175d6930f5a42ab5c270e26ed4936f7b403a216ada722df43a4ff797",
+        "provenance": "Original coordinator or independent-review evidence for bounded Joshua comparison; generated from inspected Git/KJV inputs or separately named review. Original source bytes remain unchanged. Current owner reading: 83 primary plus98 supporting verses; exact ranges in owner-scripture-reading.json.",
+        "source_urls": [],
+        "permissions_scope": "Private project research/continuity retention; no public redistribution permission for raw third-party captions, HTML or extracted text is asserted."
+      },
+      {
+        "original_relative_path": "private/joshua/coordinator/owner-scripture-reading.json",
+        "bytes": 1020,
+        "sha256": "5ad2c2c7da5ca06c585859744b7ecc01687c821f6afd63ca1d967515bfa68505",
+        "provenance": "Original coordinator or independent-review evidence for bounded Joshua comparison; generated from inspected Git/KJV inputs or separately named review. Original source bytes remain unchanged. Current owner reading: 83 primary plus98 supporting verses; exact ranges in owner-scripture-reading.json.",
+        "source_urls": [],
+        "permissions_scope": "Private project research/continuity retention; no public redistribution permission for raw third-party captions, HTML or extracted text is asserted."
+      },
+      {
+        "original_relative_path": "private/joshua/coordinator/owner-supporting-scripture.txt",
+        "bytes": 12348,
+        "sha256": "6f2a4f9b030f02b1c2b2ca3b6bee29c30a3a3a982839da99e5d984cfb4c9c813",
+        "provenance": "Original coordinator or independent-review evidence for bounded Joshua comparison; generated from inspected Git/KJV inputs or separately named review. Original source bytes remain unchanged. Current owner reading: 83 primary plus98 supporting verses; exact ranges in owner-scripture-reading.json.",
+        "source_urls": [],
+        "permissions_scope": "Private project research/continuity retention; no public redistribution permission for raw third-party captions, HTML or extracted text is asserted."
+      },
+      {
+        "original_relative_path": "private/joshua/coordinator/pilot-joshua-1-4.json",
+        "bytes": 4183,
+        "sha256": "871bf005778594be350bfc485d1c7d4c75e4a4c2292e281d0276f6c07a02f5f6",
+        "provenance": "Original coordinator or independent-review evidence for bounded Joshua comparison; generated from inspected Git/KJV inputs or separately named review. Original source bytes remain unchanged.",
+        "source_urls": [],
+        "permissions_scope": "Private project research/continuity retention; no public redistribution permission for raw third-party captions, HTML or extracted text is asserted."
+      },
+      {
+        "original_relative_path": "private/joshua/coordinator/pre-edit-inputs.json",
+        "bytes": 2971,
+        "sha256": "a08f4523d59baa9c642f99cc958257a3d4437ccded56c5461b3fec0be7dae440",
+        "provenance": "Original coordinator or independent-review evidence for bounded Joshua comparison; generated from inspected Git/KJV inputs or separately named review. Original source bytes remain unchanged.",
+        "source_urls": [],
+        "permissions_scope": "Private project research/continuity retention; no public redistribution permission for raw third-party captions, HTML or extracted text is asserted."
+      },
+      {
+        "original_relative_path": "private/joshua/missler/access-html-fetches.json",
+        "bytes": 1533,
+        "sha256": "031021ee69714e1cef82267325f42aa1ed1a559dc96d67b61677bcc6ae1b58ad",
+        "provenance": "Chuck Missler / Koinonia House official article/access acquisition or researcher evidence; exact title/URL/HTTP outcomes and extraction method in private/joshua/missler/research-report.json and receipts. Original HTTP acquisition metadata with observed status and source hash.",
+        "source_urls": [],
+        "permissions_scope": "Private project research/continuity retention; no public redistribution permission for raw third-party captions, HTML or extracted text is asserted."
+      },
+      {
+        "original_relative_path": "private/joshua/missler/according-scriptures-fetch.json",
+        "bytes": 499,
+        "sha256": "0fe983026ac2bb4ab4951274df36debcb3d43d1816b9e944486d5216f3cb4724",
+        "provenance": "Chuck Missler / Koinonia House official article/access acquisition or researcher evidence; exact title/URL/HTTP outcomes and extraction method in private/joshua/missler/research-report.json and receipts. Original HTTP acquisition metadata with observed status and source hash.",
+        "source_urls": [
+          "https://www.khouse.org/personal_update/articles/2011/according-scriptures"
+        ],
+        "permissions_scope": "Private project research/continuity retention; no public redistribution permission for raw third-party captions, HTML or extracted text is asserted."
+      },
+      {
+        "original_relative_path": "private/joshua/missler/according-scriptures-paragraphs.json",
+        "bytes": 8131,
+        "sha256": "3fb563a50f626cfada57cf3222a6e5d91608228d5af1655f4e423adb6b770d47",
+        "provenance": "Chuck Missler / Koinonia House official article/access acquisition or researcher evidence; exact title/URL/HTTP outcomes and extraction method in private/joshua/missler/research-report.json and receipts.",
+        "source_urls": [
+          "https://www.khouse.org/personal_update/articles/2011/according-scriptures"
+        ],
+        "permissions_scope": "Private project research/continuity retention; no public redistribution permission for raw third-party captions, HTML or extracted text is asserted."
+      },
+      {
+        "original_relative_path": "private/joshua/missler/according-scriptures.html",
+        "bytes": 56078,
+        "sha256": "722f874c49c6981013fcca362313b4c8cee606546e8021fc9383b787fbbc513d",
+        "provenance": "Chuck Missler / Koinonia House official article/access acquisition or researcher evidence; exact title/URL/HTTP outcomes and extraction method in private/joshua/missler/research-report.json and receipts. Original HTTP HTML bytes retained.",
+        "source_urls": [
+          "https://www.khouse.org/personal_update/articles/2011/according-scriptures"
+        ],
+        "permissions_scope": "Private project research/continuity retention; no public redistribution permission for raw third-party captions, HTML or extracted text is asserted."
+      },
+      {
+        "original_relative_path": "private/joshua/missler/commentary-catalog.html",
+        "bytes": 630384,
+        "sha256": "da714dba2bd5a87ab947d6b5a87c290dc2fce85db8a8c864abe84f5ff0068f39",
+        "provenance": "Chuck Missler / Koinonia House official article/access acquisition or researcher evidence; exact title/URL/HTTP outcomes and extraction method in private/joshua/missler/research-report.json and receipts. Original HTTP HTML bytes retained.",
+        "source_urls": [
+          "https://store.khouse.org/products/joshua-an-expositional-commentary"
+        ],
+        "permissions_scope": "Private project research/continuity retention; no public redistribution permission for raw third-party captions, HTML or extracted text is asserted."
+      },
+      {
+        "original_relative_path": "private/joshua/missler/conquering-hero-joshua-fetch.json",
+        "bytes": 495,
+        "sha256": "457aace5564838a81af5adff2702b85f7637f15a32144fe2268741080b97fa10",
+        "provenance": "Chuck Missler / Koinonia House official article/access acquisition or researcher evidence; exact title/URL/HTTP outcomes and extraction method in private/joshua/missler/research-report.json and receipts. Original HTTP acquisition metadata with observed status and source hash.",
+        "source_urls": [
+          "https://khouse.org/personal_update/articles/2001/conquering-hero-joshua"
+        ],
+        "permissions_scope": "Private project research/continuity retention; no public redistribution permission for raw third-party captions, HTML or extracted text is asserted."
+      },
+      {
+        "original_relative_path": "private/joshua/missler/conquering-hero-joshua-paragraphs.json",
+        "bytes": 9352,
+        "sha256": "b6219ce3d6407e9adb40012e0028387ced6ea1ebc1d60ef19ffcc4365a25886e",
+        "provenance": "Chuck Missler / Koinonia House official article/access acquisition or researcher evidence; exact title/URL/HTTP outcomes and extraction method in private/joshua/missler/research-report.json and receipts.",
+        "source_urls": [
+          "https://khouse.org/personal_update/articles/2001/conquering-hero-joshua"
+        ],
+        "permissions_scope": "Private project research/continuity retention; no public redistribution permission for raw third-party captions, HTML or extracted text is asserted."
+      },
+      {
+        "original_relative_path": "private/joshua/missler/conquering-hero-joshua.html",
+        "bytes": 60557,
+        "sha256": "6ff1e63bd44ec85f01d28b3d595f3bbc5e8818ee334d6cb2480a4b060dbdff59",
+        "provenance": "Chuck Missler / Koinonia House official article/access acquisition or researcher evidence; exact title/URL/HTTP outcomes and extraction method in private/joshua/missler/research-report.json and receipts. Original HTTP HTML bytes retained.",
+        "source_urls": [
+          "https://khouse.org/personal_update/articles/2001/conquering-hero-joshua"
+        ],
+        "permissions_scope": "Private project research/continuity retention; no public redistribution permission for raw third-party captions, HTML or extracted text is asserted."
+      },
+      {
+        "original_relative_path": "private/joshua/missler/extract_articles.py",
+        "bytes": 3492,
+        "sha256": "bdbc05f83053e787a1f479e8147c0b968c422df33059826785167915ee0a2475",
+        "provenance": "Chuck Missler / Koinonia House official article/access acquisition or researcher evidence; exact title/URL/HTTP outcomes and extraction method in private/joshua/missler/research-report.json and receipts. Reproducible first-article-body paragraph/footnote extraction implementation.",
+        "source_urls": [],
+        "permissions_scope": "Private project research/continuity retention; no public redistribution permission for raw third-party captions, HTML or extracted text is asserted."
+      },
+      {
+        "original_relative_path": "private/joshua/missler/handbook-catalog.html",
+        "bytes": 598712,
+        "sha256": "8b1cbc5623c8949b11ad23ce169db9872fb7c77250e475d1a568d90e96a28ef2",
+        "provenance": "Chuck Missler / Koinonia House official article/access acquisition or researcher evidence; exact title/URL/HTTP outcomes and extraction method in private/joshua/missler/research-report.json and receipts. Original HTTP HTML bytes retained.",
+        "source_urls": [
+          "https://store.khouse.org/products/joshua-commentary-handbook"
+        ],
+        "permissions_scope": "Private project research/continuity retention; no public redistribution permission for raw third-party captions, HTML or extracted text is asserted."
+      },
+      {
+        "original_relative_path": "private/joshua/missler/private-file-inventory.json",
+        "bytes": 8864,
+        "sha256": "b8f733303e93c9efe58166a65b3623e66debbc915171de2033e49effb6de7bbc",
+        "provenance": "Chuck Missler / Koinonia House official article/access acquisition or researcher evidence; exact title/URL/HTTP outcomes and extraction method in private/joshua/missler/research-report.json and receipts.",
+        "source_urls": [],
+        "permissions_scope": "Private project research/continuity retention; no public redistribution permission for raw third-party captions, HTML or extracted text is asserted."
+      },
+      {
+        "original_relative_path": "private/joshua/missler/research-report.json",
+        "bytes": 18026,
+        "sha256": "290e6b842bcf0a5f0c899855d009577d7549d57f8d6d11eb0e9f2df33b290cab",
+        "provenance": "Chuck Missler / Koinonia House official article/access acquisition or researcher evidence; exact title/URL/HTTP outcomes and extraction method in private/joshua/missler/research-report.json and receipts.",
+        "source_urls": [],
+        "permissions_scope": "Private project research/continuity retention; no public redistribution permission for raw third-party captions, HTML or extracted text is asserted."
+      },
+      {
+        "original_relative_path": "private/joshua/missler/scripture-reading.json",
+        "bytes": 1323,
+        "sha256": "d82f837b6ccc02b9ba90cf316add8cf6206a1b4d82872b992e2290075183abc0",
+        "provenance": "Chuck Missler / Koinonia House official article/access acquisition or researcher evidence; exact title/URL/HTTP outcomes and extraction method in private/joshua/missler/research-report.json and receipts.",
+        "source_urls": [],
+        "permissions_scope": "Private project research/continuity retention; no public redistribution permission for raw third-party captions, HTML or extracted text is asserted."
+      },
+      {
+        "original_relative_path": "private/joshua/missler/scripture-selected.txt",
+        "bytes": 21008,
+        "sha256": "5472690b118d3692fc04e12cac1aa1156cee2c099e76784fc10aa5c4c2f44df2",
+        "provenance": "Chuck Missler / Koinonia House official article/access acquisition or researcher evidence; exact title/URL/HTTP outcomes and extraction method in private/joshua/missler/research-report.json and receipts.",
+        "source_urls": [],
+        "permissions_scope": "Private project research/continuity retention; no public redistribution permission for raw third-party captions, HTML or extracted text is asserted."
+      },
+      {
+        "original_relative_path": "private/joshua/missler/selected-content.json",
+        "bytes": 4788,
+        "sha256": "6d65c659c7ba0180fad8fce714840b5cb285061e146d9ac6c8c6939a7570cf85",
+        "provenance": "Chuck Missler / Koinonia House official article/access acquisition or researcher evidence; exact title/URL/HTTP outcomes and extraction method in private/joshua/missler/research-report.json and receipts.",
+        "source_urls": [
+          "https://khouse.org/personal_update/articles/2001/conquering-hero-joshua",
+          "https://www.khouse.org/personal_update/articles/2011/according-scriptures"
+        ],
+        "permissions_scope": "Private project research/continuity retention; no public redistribution permission for raw third-party captions, HTML or extracted text is asserted."
+      },
+      {
+        "original_relative_path": "private/joshua/missler/web-access-01.json",
+        "bytes": 11616,
+        "sha256": "75e7e7715e60517576933f57467e3198771d65e358a682494e3136b13bdc0dcf",
+        "provenance": "Chuck Missler / Koinonia House official article/access acquisition or researcher evidence; exact title/URL/HTTP outcomes and extraction method in private/joshua/missler/research-report.json and receipts.",
+        "source_urls": [],
+        "permissions_scope": "Private project research/continuity retention; no public redistribution permission for raw third-party captions, HTML or extracted text is asserted."
+      },
+      {
+        "original_relative_path": "private/joshua/missler/web-access-02.json",
+        "bytes": 15661,
+        "sha256": "d5575625534738f4009b2ef7a0e95b08f2a4cef45b4cf2e86e9830a7af6f2f44",
+        "provenance": "Chuck Missler / Koinonia House official article/access acquisition or researcher evidence; exact title/URL/HTTP outcomes and extraction method in private/joshua/missler/research-report.json and receipts.",
+        "source_urls": [],
+        "permissions_scope": "Private project research/continuity retention; no public redistribution permission for raw third-party captions, HTML or extracted text is asserted."
+      },
+      {
+        "original_relative_path": "private/joshua/missler/web-open-articles.json",
+        "bytes": 18700,
+        "sha256": "a205782416b4483bc99cfbae03a56857a0d040ae3b4645561274682c0edd5b4f",
+        "provenance": "Chuck Missler / Koinonia House official article/access acquisition or researcher evidence; exact title/URL/HTTP outcomes and extraction method in private/joshua/missler/research-report.json and receipts.",
+        "source_urls": [],
+        "permissions_scope": "Private project research/continuity retention; no public redistribution permission for raw third-party captions, HTML or extracted text is asserted."
+      },
+      {
+        "original_relative_path": "private/joshua/missler/web-search-01.json",
+        "bytes": 31934,
+        "sha256": "d12539871e204be31f9af3366d3ca4f48dca673108529681a8a8f954f94932b8",
+        "provenance": "Chuck Missler / Koinonia House official article/access acquisition or researcher evidence; exact title/URL/HTTP outcomes and extraction method in private/joshua/missler/research-report.json and receipts.",
+        "source_urls": [],
+        "permissions_scope": "Private project research/continuity retention; no public redistribution permission for raw third-party captions, HTML or extracted text is asserted."
+      },
+      {
+        "original_relative_path": "private/joshua/missler/web-search-02.json",
+        "bytes": 31194,
+        "sha256": "e333a8d1aa71d2a63f8b9827bd5b2ef90fc682876b73f227174710e27924dd48",
+        "provenance": "Chuck Missler / Koinonia House official article/access acquisition or researcher evidence; exact title/URL/HTTP outcomes and extraction method in private/joshua/missler/research-report.json and receipts.",
+        "source_urls": [],
+        "permissions_scope": "Private project research/continuity retention; no public redistribution permission for raw third-party captions, HTML or extracted text is asserted."
+      }
+    ],
+    "status": "One retained private copy saved and its exact backing-file version restored; second independent durable copy pending",
+    "independent_durable_copies": 1,
+    "required_independent_copies": 2,
+    "fully_preserved": false,
+    "private_material_in_public_git": false,
+    "actual_durable_copies": [
+      {
+        "destination": "Private ChatGPT Library retention",
+        "filename": "Bible-Study-Guide-Joshua-01-04-private-sources-2026-12-05.zip",
+        "version": 0,
+        "save_result": "succeeded",
+        "saved_bytes": 541470,
+        "restore_result": "PASS",
+        "restored_bytes": 541470,
+        "restored_sha256": "00f9e300b0e344696482fc8bded8b3b7f736fda6023bdfd54908cdf6c0fb82d8",
+        "same_exact_saved_version": true,
+        "returned_identity_and_version_xattrs_verified": true
+      }
+    ],
+    "restore_verification": {
+      "verified": "2026-12-05",
+      "timezone": "America/Boise",
+      "same_original_and_restored_bytes": true,
+      "zip_crc_pass": true,
+      "safe_paths_pass": true,
+      "exact_member_list_pass": true,
+      "zip_members": 52,
+      "payload_file_count": 49,
+      "payload_bytes": 2196655,
+      "checksum_entries": 51,
+      "all_payloads_extracted_and_hash_verified": true
+    },
+    "gap": "One retained private Library copy saved and exact version restored. No authorized independent second destination identified among available tools. Temporary restores, public Git and caches do not count as second backups.",
+    "snapshot_stage": "Frozen pre-publication source/evidence snapshot. Final save/restore and acceptance results are recorded here in public Git, not recursively inside the bundle. Raw third-party source materials and private receipt identities remain out of public Git.",
+    "historical_bundles": "Numbers and Deuteronomy bundles remain separate and each still has one verified retained copy with a second independent copy pending. The historical edition archive and frozen rebuild also remain separate."
+  },
+  "validation": {
+    "status": "PASS",
+    "validation_mode": "pilot-draft",
+    "expected_verses": 83,
+    "reading_map_verses": 83,
+    "reviewed_verses": 83,
+    "reference_strings_checked": 398,
+    "complete_book": false,
+    "release_ready": false,
+    "issues": [],
+    "kjv_sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5",
+    "command": "node source/scripts/validate-pilot.mjs --book Joshua --chapters 1-4 --report-dir <outside-repository>",
+    "exit_code": 0,
+    "report_filename": "pilot-joshua-1-4.json",
+    "report_sha256": "871bf005778594be350bfc485d1c7d4c75e4a4c2292e281d0276f6c07a02f5f6",
+    "checked_inputs": [
+      {
+        "path": "assets/kjv-data.js",
+        "bytes": 4409101,
+        "sha256": "bb35796b232a41e23c8e323092873a45889063383ce5d44ebc70a34d4b20e26d"
+      },
+      {
+        "path": "source/data/artwork-plan-joshua-01-04.json",
+        "bytes": 10610,
+        "sha256": "b869dc1806aba9ae5c4868f16e949ca6c5302a880155ed8c11068d0daa1760a4"
+      },
+      {
+        "path": "source/data/artwork-plan.json",
+        "bytes": 239558,
+        "sha256": "8687f3670baa028c4d5020f2a1ba8153bd6ec785e0e05000d0d58a344f850267"
+      },
+      {
+        "path": "source/data/joshua-audit-01-04.json",
+        "bytes": 24785,
+        "sha256": "7df40ae9ee18297f913b3cf6a02f8b56f37e1dd5da631e60e000579ada93fe52"
+      },
+      {
+        "path": "source/data/prophecy-joshua-01-04.json",
+        "bytes": 5896,
+        "sha256": "32bd7e20f70ab020cd1834bbaa159ded967b5ea5a255b70e9f5c396673a96357"
+      },
+      {
+        "path": "source/data/prophecy-register.json",
+        "bytes": 723860,
+        "sha256": "8957f1ad1c238a739ace157d789e3fb7c3d1f96beb53439584f3f0b8c80695c6"
+      },
+      {
+        "path": "source/data/research-joshua-01-04.json",
+        "bytes": 11882,
+        "sha256": "dad8a83e85d1fd7c7c9223c46581de7f78b1617e39629693960a1a9b23d36718"
+      },
+      {
+        "path": "source/data/TEXT-PCE.txt",
+        "bytes": 4492936,
+        "sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5"
+      },
+      {
+        "path": "source/data/visuals-joshua-01-04.json",
+        "bytes": 3490,
+        "sha256": "b0ed6aaada5e339f885413d84800d95705c1090980f36d48d88d4246c0925241"
+      },
+      {
+        "path": "source/joshua-chapters/01.md",
+        "bytes": 11363,
+        "sha256": "4c66efd922fa3b934c8fb486dc83606a4f0765bc479404d4b4e92ef0a9701089"
+      },
+      {
+        "path": "source/joshua-chapters/02.md",
+        "bytes": 12133,
+        "sha256": "76e9121822a0af51c28eba7d506707a910dd35f9e6b1e6d6a44e9f1ffce00af5"
+      },
+      {
+        "path": "source/joshua-chapters/03.md",
+        "bytes": 11951,
+        "sha256": "900be3188ddb742aecf0f1fe3cf62dee4020f0cd6fc13e30d7c0614b05058cd1"
+      },
+      {
+        "path": "source/joshua-chapters/04.md",
+        "bytes": 12309,
+        "sha256": "65bf4b567f5f2fbdb1d81faf0f12f0b6cce91d53046747aa9c7726b9179bc60c"
+      },
+      {
+        "path": "validator:assets/app.js",
+        "bytes": 7180,
+        "sha256": "d1272a6f1bf2013af78d3c5514268b4c5cac4285f84e3f878beb4ae9e731068c"
+      }
+    ],
+    "implementation": [
+      {
+        "path": "source/scripts/validate-pilot.mjs",
+        "bytes": 35160,
+        "sha256": "7570968a9635ed95c0386bcca1116672a3a670a9329fc4019c3267b072928c62"
+      },
+      {
+        "path": "source/scripts/scripture.mjs",
+        "bytes": 1112,
+        "sha256": "d090114eecbec53138aaa3924ea74702c20856df59f349ff10689c2d0e6cf6b9"
+      },
+      {
+        "path": "assets/app.js",
+        "bytes": 7180,
+        "sha256": "d1272a6f1bf2013af78d3c5514268b4c5cac4285f84e3f878beb4ae9e731068c"
+      }
+    ],
+    "limits": "Structural validation of only the selected manuscript, initial audit, source records, register proposals and visual plans. An initial author audit is not independent editorial review. Source metadata cannot prove a source was read or that an attribution is accurate. Reference scanning covers fully named citations and their numeric continuations; ambiguous shorthand still needs human review. Asset metadata does not certify visual accuracy, backup copies or restoration. No edition, release or completed book is asserted.",
+    "machine_pending_list": [
+      "teacher_comparison",
+      "independent_editorial_review",
+      "chapter_edition_rendering",
+      "private_asset_backup_restore",
+      "artwork_generation_review"
+    ],
+    "additional_record_validated": false
+  },
+  "evidence_review": {
+    "status": "passed-with-documented-independent-copy-gap",
+    "reviewer": "/root/evidence_review",
+    "initial_contract_checks_passed": 15,
+    "pre_preservation_status": "pre-preservation-source-evidence-review-passed",
+    "pre_preservation_checks_passed": 38,
+    "pre_preservation_report_sha256": "85c930d20d7c85cdc4638a7de455cb37492c64f3f8b89bce8c8ee02b07f8f0ee",
+    "pre_preservation_report_bundle_path": "private/joshua/coordinator/joshua-source-evidence-pre-preservation.json",
+    "checks_passed": 64,
+    "report_filename": "joshua-source-evidence-final.json",
+    "report_sha256": "edfedb1caf2b42cc3c2420ea5ef8aca7b09cffaaef32e13b0d3c49102a57a062",
+    "report": {
+      "schema_version": 1,
+      "reviewer": "/root/evidence_review",
+      "reviewed": "2026-12-05",
+      "timezone": "America/Boise",
+      "result": "PASS",
+      "acceptance": "Initial official teacher-source access and selected comparison accepted within the stated scope, with two deferred findings and an explicit second-copy preservation gap. Ready for coherent book checkpoint publication after mechanical report/status insertion.",
+      "checks_passed": 64,
+      "check_groups": {
+        "source_and_continuity": 38,
+        "actual_save_restore": 20,
+        "final_diff_and_status": 6
+      },
+      "checks": [
+        {
+          "id": "live-instruction-precedence",
+          "result": "PASS",
+          "evidence": "Current main instructions and book-specific current content starts are distinguished from stale shared instructions on the book branch."
+        },
+        {
+          "id": "ownership-before-edits",
+          "result": "PASS",
+          "evidence": "Actual successor, live content start and eight owned paths were recorded before content edits; contract inspected separately before acceptance."
+        },
+        {
+          "id": "nineteen-pre-edit-identities",
+          "result": "PASS",
+          "evidence": "All nineteen input byte sizes and SHA-256 identities match content-start commit c1fb0bbf03ac0bc816afce50332bc98be47ef970."
+        },
+        {
+          "id": "owned-path-scope",
+          "result": "PASS",
+          "evidence": "Seven changed tracked files plus the new comparison record equal exactly the eight allowed paths; no additional untracked file in the book worktree."
+        },
+        {
+          "id": "historical-independent-review",
+          "result": "PASS",
+          "evidence": "Historical independent review is byte-identical: 22241 bytes; SHA-256 9fd8b5ac918546d495eaad5b3797da4efed0520445d8fffd92fe13b25cf88b1f."
+        },
+        {
+          "id": "manuscript-prefixes",
+          "result": "PASS",
+          "evidence": "All bytes before Source notes in all four manuscripts equal the starting commit; current complete manuscripts and new Source notes read."
+        },
+        {
+          "id": "original-research-records",
+          "result": "PASS",
+          "evidence": "Four original research records remain semantically unchanged and in original order; exactly three reviewed source records appended."
+        },
+        {
+          "id": "original-author-audit",
+          "result": "PASS",
+          "evidence": "Only the temporal clarification of teacher_source_scope and separately dated subsequent_teacher_comparison fields differ; passage findings, coverage, author and independent-review identity retained."
+        },
+        {
+          "id": "protected-inputs",
+          "result": "PASS",
+          "evidence": "All twelve read-only members of the nineteen-input inventory remain byte-identical, including KJV, historical review, proposals, visual plans, canonical registers and implementation."
+        },
+        {
+          "id": "comparison-schema-and-ids",
+          "result": "PASS",
+          "evidence": "Schema 1, Joshua, chapters 1–4, unique thirteen JOS-SRC identifiers and five JOS-CMP identifiers; comparison/disposition/chapter coverage inventory links resolve."
+        },
+        {
+          "id": "source-scope-split",
+          "result": "PASS",
+          "evidence": "Thirteen inventory entries correctly distinguish three actually reviewed teaching-content sources from ten discovery/access-only entries."
+        },
+        {
+          "id": "official-breaker-identity",
+          "result": "PASS",
+          "evidence": "Preserved official ministry links, channel metadata and channel-restricted vidIQ metadata support the recorded official upload title, ministry and URL."
+        },
+        {
+          "id": "caption-receipt-integrity",
+          "result": "PASS",
+          "evidence": "Raw successful transcript receipt content equals structuredContent; full private caption text and both selections exactly match returned text."
+        },
+        {
+          "id": "four-selected-caption-starts",
+          "result": "PASS",
+          "evidence": "Selected entry starts 57:41, 58:00, 58:17 and 58:34 checked against receipt; immediately following entry starts 58:49."
+        },
+        {
+          "id": "fourteen-context-entries",
+          "result": "PASS",
+          "evidence": "All fourteen immediate-context entries beginning 56:03 through 59:39 directly read; context file matches receipt at every selected start."
+        },
+        {
+          "id": "caption-endpoint-and-medium-limits",
+          "result": "PASS",
+          "evidence": "Entry starts are not represented as verified utterance endpoints; no audio, video, whiteboard or full-session review asserted."
+        },
+        {
+          "id": "caption-uncertainties",
+          "result": "PASS",
+          "evidence": "Unclear and less and him in strings remain caption uncertainties; not normalized into verified speech or speaker error."
+        },
+        {
+          "id": "breaker-interpretation-and-qualification",
+          "result": "PASS",
+          "evidence": "Selected source inference about deception is documented with its hesitant later application and admonition against lying. No settled blanket permission or complete soteriology inferred."
+        },
+        {
+          "id": "researcher-only-extra-scan",
+          "result": "PASS",
+          "evidence": "Additional keyword scan and 43:52–45:48 context reading explicitly attributed to Breaker contributor only, excluding owner and independent reviewer."
+        },
+        {
+          "id": "missler-original-html-identities",
+          "result": "PASS",
+          "evidence": "Both actual HTML byte lengths/hashes match public inventory and retrieval records; official titles/bylines present."
+        },
+        {
+          "id": "independent-html-numbering",
+          "result": "PASS",
+          "evidence": "Independently built generic HTML tree and class-selected paragraphs reproduce all 22 and 31 paragraph indexes and 10 notes without executing researcher extraction script."
+        },
+        {
+          "id": "missler-selected-html-content",
+          "result": "PASS",
+          "evidence": "Conquering Hero p3–4, p17, p19 and Notes 1–2; According To The Scriptures p10–20 directly read and exact against original HTML. Opening p10 transition is context only."
+        },
+        {
+          "id": "access-boundaries",
+          "result": "PASS",
+          "evidence": "Actual web-access/403/preview failure and catalog records support discovery-only classifications; sessions and handbook instructional content remain unaccessed."
+        },
+        {
+          "id": "catalog-metadata-distinction",
+          "result": "PASS",
+          "evidence": "TV audio-only/remastered 2025 and store formats/remastered 2024 retained as separate page metadata; no media equivalence inferred."
+        },
+        {
+          "id": "independent-primary-reading",
+          "result": "PASS",
+          "evidence": "Reviewer actually read all 83 Joshua 1–4 verses and 64 supporting verses, 147 unique; counts are distinct from owner 181 and contributor 102/138 reading scopes."
+        },
+        {
+          "id": "five-claim-comparisons",
+          "result": "PASS",
+          "evidence": "Each comparison checked against the listed KJV verses, named manuscript sections and directly inspected source content. No evidence-supported exposition defect found within this bounded scope."
+        },
+        {
+          "id": "typology-versus-text",
+          "result": "PASS",
+          "evidence": "Cord/three-day and memorial death/resurrection arguments labeled further inference; no independent lexical verification claimed."
+        },
+        {
+          "id": "geographical-identification-limits",
+          "result": "PASS",
+          "evidence": "Gospel stones/Bethabara references do not explicitly identify Joshua memorial or demonstrate identical coordinates; no archaeological/survival finding manufactured."
+        },
+        {
+          "id": "rescue-and-genealogy",
+          "result": "PASS",
+          "evidence": "Explicit household rescue/oath conditions and Matthew genealogy distinguished from rhetorical risk comparison and cord symbolism."
+        },
+        {
+          "id": "exact-deferred-findings",
+          "result": "PASS",
+          "evidence": "Exactly JOS-REVIEW-005 and JOS-REVIEW-006 remain minor/deferred; historical review unchanged and later dispositions kept in new evidence."
+        },
+        {
+          "id": "concrete-source-specific-next-actions",
+          "result": "PASS",
+          "evidence": "Ethics follow-up requires actual audible/caption clarification or exact supplied Missler treatment; chronology follow-up requires explicit dispatch/counting/overlap assumptions. Unchanged failed routes are not repeated."
+        },
+        {
+          "id": "chapter-coverage-limits",
+          "result": "PASS",
+          "evidence": "No actual chapter 1 teacher exposition compared; chapter 3 limited related crossing/memorial reading, with no complete chapter/session/series claim."
+        },
+        {
+          "id": "observed-vidiq-receipts",
+          "result": "PASS",
+          "evidence": "Three search receipts and one English-caption receipt each explicitly report 5 used credits; independently verified 20 total, no inferred budget/balance."
+        },
+        {
+          "id": "fresh-validator-results",
+          "result": "PASS",
+          "evidence": "Actual report PASS: 83 expected/mapped/reviewed verses, 398 reference strings, zero issues; report SHA-256 871bf005778594be350bfc485d1c7d4c75e4a4c2292e281d0276f6c07a02f5f6."
+        },
+        {
+          "id": "validator-input-identity",
+          "result": "PASS",
+          "evidence": "All fourteen checked input identities and three implementation identities match current files; no redundant validation rerun performed."
+        },
+        {
+          "id": "validator-boundary",
+          "result": "PASS",
+          "evidence": "The added comparison record is not loaded by the pilot validator; interpretation and source-review acceptance are separate, and machine pending labels retained."
+        },
+        {
+          "id": "no-out-of-scope-integration",
+          "result": "PASS",
+          "evidence": "Partial Joshua remains outside edition configuration; no chapter 5+, visual production, renderer/shared-output or release work."
+        },
+        {
+          "id": "next-bounded-assignment",
+          "result": "PASS",
+          "evidence": "Next separately bounded assignment is Numbers 1–4 visual production and independent visual review, preceded by live inspection/ownership/contract; newly supplied authorized earlier-source evidence takes priority."
+        },
+        {
+          "id": "preservation-exact-bytes-equal",
+          "result": "PASS",
+          "evidence": "exact bytes equal independently checked against actual saved/restored ZIP, receipts, manifest and filesystem bytes as applicable."
+        },
+        {
+          "id": "preservation-byte-count-matches-preparation",
+          "result": "PASS",
+          "evidence": "byte count matches preparation independently checked against actual saved/restored ZIP, receipts, manifest and filesystem bytes as applicable."
+        },
+        {
+          "id": "preservation-sha-matches-preparation",
+          "result": "PASS",
+          "evidence": "sha matches preparation independently checked against actual saved/restored ZIP, receipts, manifest and filesystem bytes as applicable."
+        },
+        {
+          "id": "preservation-save-succeeded",
+          "result": "PASS",
+          "evidence": "save succeeded independently checked against actual saved/restored ZIP, receipts, manifest and filesystem bytes as applicable."
+        },
+        {
+          "id": "preservation-restore-succeeded",
+          "result": "PASS",
+          "evidence": "restore succeeded independently checked against actual saved/restored ZIP, receipts, manifest and filesystem bytes as applicable."
+        },
+        {
+          "id": "preservation-same-saved-restored-identity",
+          "result": "PASS",
+          "evidence": "same saved restored identity independently checked against actual saved/restored ZIP, receipts, manifest and filesystem bytes as applicable."
+        },
+        {
+          "id": "preservation-saved-size-matches",
+          "result": "PASS",
+          "evidence": "saved size matches independently checked against actual saved/restored ZIP, receipts, manifest and filesystem bytes as applicable."
+        },
+        {
+          "id": "preservation-actual-restored-xattrs-match",
+          "result": "PASS",
+          "evidence": "actual restored xattrs match independently checked against actual saved/restored ZIP, receipts, manifest and filesystem bytes as applicable."
+        },
+        {
+          "id": "preservation-crc-pass",
+          "result": "PASS",
+          "evidence": "crc pass independently checked against actual saved/restored ZIP, receipts, manifest and filesystem bytes as applicable."
+        },
+        {
+          "id": "preservation-unique-safe-relative-paths",
+          "result": "PASS",
+          "evidence": "unique safe relative paths independently checked against actual saved/restored ZIP, receipts, manifest and filesystem bytes as applicable."
+        },
+        {
+          "id": "preservation-same-member-list",
+          "result": "PASS",
+          "evidence": "same member list independently checked against actual saved/restored ZIP, receipts, manifest and filesystem bytes as applicable."
+        },
+        {
+          "id": "preservation-manifest-hash",
+          "result": "PASS",
+          "evidence": "manifest hash independently checked against actual saved/restored ZIP, receipts, manifest and filesystem bytes as applicable."
+        },
+        {
+          "id": "preservation-exact-manifest-member-list",
+          "result": "PASS",
+          "evidence": "exact manifest member list independently checked against actual saved/restored ZIP, receipts, manifest and filesystem bytes as applicable."
+        },
+        {
+          "id": "preservation-manifest-inventory-equals-preparation",
+          "result": "PASS",
+          "evidence": "manifest inventory equals preparation independently checked against actual saved/restored ZIP, receipts, manifest and filesystem bytes as applicable."
+        },
+        {
+          "id": "preservation-checksum-exact-member-list",
+          "result": "PASS",
+          "evidence": "checksum exact member list independently checked against actual saved/restored ZIP, receipts, manifest and filesystem bytes as applicable."
+        },
+        {
+          "id": "preservation-all-checksums",
+          "result": "PASS",
+          "evidence": "all checksums independently checked against actual saved/restored ZIP, receipts, manifest and filesystem bytes as applicable."
+        },
+        {
+          "id": "preservation-all-payloads-verified",
+          "result": "PASS",
+          "evidence": "all payloads verified independently checked against actual saved/restored ZIP, receipts, manifest and filesystem bytes as applicable."
+        },
+        {
+          "id": "preservation-counts-match",
+          "result": "PASS",
+          "evidence": "counts match independently checked against actual saved/restored ZIP, receipts, manifest and filesystem bytes as applicable."
+        },
+        {
+          "id": "preservation-all-private-source-files-covered",
+          "result": "PASS",
+          "evidence": "all private source files covered independently checked against actual saved/restored ZIP, receipts, manifest and filesystem bytes as applicable."
+        },
+        {
+          "id": "preservation-snapshot-limit-disclosed",
+          "result": "PASS",
+          "evidence": "snapshot limit disclosed independently checked against actual saved/restored ZIP, receipts, manifest and filesystem bytes as applicable."
+        },
+        {
+          "id": "stable-source-projection",
+          "result": "PASS",
+          "evidence": "The same nonrecursive substantive source-field projection remains SHA-256 6704bd65ee9bf291d5898a6a2c0381eeaf70302622510137e582e97fcd1057d5 after preservation updates."
+        },
+        {
+          "id": "full-eight-path-diff",
+          "result": "PASS",
+          "evidence": "Full eight-path change scope inspected: four complete current manuscripts/new Source notes, audit and research diffs, new comparison fields/manifest, and six-field handoff. Changes remain exactly within ownership; git diff --check passes."
+        },
+        {
+          "id": "final-six-field-handoff",
+          "result": "PASS",
+          "evidence": "Starting version, completed work, outstanding work, decisions, exact source records and next action all updated; historical provenance, open findings, limited coverage, preservation gap and bounded next assignment retained. Acceptance-status labels await mechanical refresh after this report."
+        },
+        {
+          "id": "public-manifest-provenance",
+          "result": "PASS",
+          "evidence": "All forty-nine public inventory entries exactly equal the frozen bundle manifest/preparation inventory, with original relative paths, byte sizes, SHA-256, provenance and permission limits."
+        },
+        {
+          "id": "public-private-boundary",
+          "result": "PASS",
+          "evidence": "Reviewed public changes contain bounded paraphrases and provenance, not raw captions/HTML/extracts; no private absolute path, retained-file ID, backing-file ID or access token detected."
+        },
+        {
+          "id": "current-validator-identity-after-preservation",
+          "result": "PASS",
+          "evidence": "All fourteen validator inputs and three implementation identities still match the fresh PASS report; later comparison/handoff updates do not load into that validator. No rerun needed."
+        }
+      ],
+      "coordination_commit": "91dc996f2460d11348bf7cadc4a9c29cfffcf5fa",
+      "content_start_commit": "c1fb0bbf03ac0bc816afce50332bc98be47ef970",
+      "scripture_read": {
+        "corpus_sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5",
+        "method": "Immutable original text decoded Windows-1252, emitted and actually read; no corpus edits. Reviewer scope is separate from owner and source contributors.",
+        "ranges": [
+          "Joshua 1:1–18",
+          "Joshua 2:1–24",
+          "Joshua 3:1–17",
+          "Joshua 4:1–24",
+          "James 2:14–26",
+          "Hebrews 11:31",
+          "Exodus 20:16",
+          "Romans 3:5–8",
+          "1 Corinthians 15:1–4",
+          "Romans 6:3–5",
+          "1 Corinthians 10:1–4",
+          "Matthew 3:5–10",
+          "Luke 3:3–9",
+          "John 1:19–28",
+          "Joshua 6:17",
+          "Joshua 6:22–25",
+          "Matthew 1:1–6"
+        ],
+        "assigned_verses": 83,
+        "additional_verses": 64,
+        "total_unique_verses": 147
+      },
+      "source_projection_identity": {
+        "fields": [
+          "schema_version",
+          "book",
+          "chapters",
+          "reviewed",
+          "timezone",
+          "owner",
+          "coordination_commit",
+          "content_start_commit",
+          "local_branch",
+          "publication_target",
+          "owned_paths",
+          "ownership_recorded_before_content_edits",
+          "evidence_contract",
+          "inputs",
+          "historical_review",
+          "scope",
+          "scripture_read",
+          "scripture_read_counts",
+          "limitations",
+          "source_inventory",
+          "comparisons",
+          "chapter_coverage",
+          "finding_dispositions",
+          "changes",
+          "tool_usage",
+          "result",
+          "next_action"
+        ],
+        "method": "Selected object fields, JSON UTF-8, keys sorted, compact separators, ensure_ascii false. Volatile acceptance/preservation/contributor-status fields excluded.",
+        "bytes": 40665,
+        "sha256": "6704bd65ee9bf291d5898a6a2c0381eeaf70302622510137e582e97fcd1057d5"
+      },
+      "reviewed_file_identities": [
+        {
+          "path": "source/joshua-chapters/01.md",
+          "bytes": 11363,
+          "sha256": "4c66efd922fa3b934c8fb486dc83606a4f0765bc479404d4b4e92ef0a9701089",
+          "identity_stage": "Final accepted validator-input bytes"
+        },
+        {
+          "path": "source/joshua-chapters/02.md",
+          "bytes": 12133,
+          "sha256": "76e9121822a0af51c28eba7d506707a910dd35f9e6b1e6d6a44e9f1ffce00af5",
+          "identity_stage": "Final accepted validator-input bytes"
+        },
+        {
+          "path": "source/joshua-chapters/03.md",
+          "bytes": 11951,
+          "sha256": "900be3188ddb742aecf0f1fe3cf62dee4020f0cd6fc13e30d7c0614b05058cd1",
+          "identity_stage": "Final accepted validator-input bytes"
+        },
+        {
+          "path": "source/joshua-chapters/04.md",
+          "bytes": 12309,
+          "sha256": "65bf4b567f5f2fbdb1d81faf0f12f0b6cce91d53046747aa9c7726b9179bc60c",
+          "identity_stage": "Final accepted validator-input bytes"
+        },
+        {
+          "path": "source/data/joshua-audit-01-04.json",
+          "bytes": 24785,
+          "sha256": "7df40ae9ee18297f913b3cf6a02f8b56f37e1dd5da631e60e000579ada93fe52",
+          "identity_stage": "Final accepted validator-input bytes"
+        },
+        {
+          "path": "source/data/research-joshua-01-04.json",
+          "bytes": 11882,
+          "sha256": "dad8a83e85d1fd7c7c9223c46581de7f78b1617e39629693960a1a9b23d36718",
+          "identity_stage": "Final accepted validator-input bytes"
+        },
+        {
+          "path": "source/data/comparison-joshua-01-04.json",
+          "bytes": 92692,
+          "sha256": "9799cd7182c343c681935b02c1b2845a8f752ca2ca3864b72b40e577d97c3cb8",
+          "identity_stage": "Before mechanical embedding of this independent report and final acceptance/contributor/handoff status refresh"
+        },
+        {
+          "path": "docs/handoffs/06-joshua.md",
+          "bytes": 14671,
+          "sha256": "c3d88dace397e2c09a1c9bee934541c65966c6760b85179e5b8147b80f08f04b",
+          "identity_stage": "Before mechanical embedding of this independent report and final acceptance/contributor/handoff status refresh"
+        }
+      ],
+      "validation": {
+        "report_filename": "pilot-joshua-1-4.json",
+        "report_sha256": "871bf005778594be350bfc485d1c7d4c75e4a4c2292e281d0276f6c07a02f5f6",
+        "checked_input_count": 14,
+        "implementation_identity_count": 3,
+        "rerun_by_reviewer": false
+      },
+      "preservation": {
+        "bundle_id": "BSG-JOS-01-04-SOURCES-2026-12-05",
+        "filename": "Bible-Study-Guide-Joshua-01-04-private-sources-2026-12-05.zip",
+        "bytes": 541470,
+        "sha256": "00f9e300b0e344696482fc8bded8b3b7f736fda6023bdfd54908cdf6c0fb82d8",
+        "manifest_sha256": "3b1ced9106b31e246568507e82d0016e0d638470b549252a5413968d3b121831",
+        "zip_members": 52,
+        "payload_file_count": 49,
+        "payload_bytes": 2196655,
+        "checksum_entries": 51,
+        "actual_saved_and_restored_version": 0,
+        "actual_independent_durable_copies": 1,
+        "fully_preserved": false,
+        "gap": "A second independent durable copy is still pending. The same-version temporary restore is verification of the retained copy, not another durable destination."
+      },
+      "source_results": {
+        "inventory_entries": 13,
+        "reviewed_teaching_content_sources": 3,
+        "discovery_access_only_entries": 10,
+        "comparisons": 5,
+        "substantive_exposition_corrections": 0,
+        "deferred_findings": [
+          "JOS-REVIEW-005",
+          "JOS-REVIEW-006"
+        ],
+        "caption_comparison_entry_starts": [
+          "57:41",
+          "58:00",
+          "58:17",
+          "58:34"
+        ],
+        "following_caption_entry_start": "58:49",
+        "immediate_context_entries_read": 14,
+        "vidiq_search_calls": 3,
+        "vidiq_caption_calls": 1,
+        "observed_vidiq_credits": 20,
+        "budget_or_balance_inferred": false
+      },
+      "resolved_review_comments": [
+        {
+          "issue": "Chapter coverage source identifiers referred to research fragment identifiers rather than inventory identifiers.",
+          "disposition": "Owner corrected to JOS-SRC inventory identifiers; verified."
+        },
+        {
+          "issue": "Extra Breaker scan/context attribution could be read as owner review.",
+          "disposition": "Owner explicitly attributed it to Breaker contributor only; verified."
+        },
+        {
+          "issue": "Remaining-work preservation sentence still said the actual result awaited recording after the result was already inserted.",
+          "disposition": "Owner updated to one verified retained copy and second independent copy pending; verified."
+        }
+      ],
+      "mechanical_completion_allowed": [
+        "Embed this sanitized report in the comparison evidence.",
+        "Change comparison acceptance/evidence status and reviewer contributor role from pending to the actual accepted scope; insert reviewer scope if desired without changing substantive claims.",
+        "Refresh handoff status/evidence-check count to this accepted result, preserving the actual one-copy gap and publication still pending until remote verification.",
+        "Have the reviewer confirm those mechanical changes before publication; compare and publish the resulting actual tree."
+      ],
+      "separate_followup_checks": [
+        "Actual remote book commit, parent and tree after safe publication.",
+        "Coordinator current-status/QA/handoff snapshot consistency and preservation of other refs, registrations and preexisting local changes."
+      ],
+      "limits": [
+        "This is independent review of the bounded new comparison evidence, not a new full-chapter editorial review or a certification of interpretation.",
+        "No audio/video, whiteboard, source-image, complete-caption/session/series, complete-article theological audit, independent Hebrew lexical or archaeological review occurred.",
+        "Independent HTML index consistency checks cover exact extraction, not evaluation of all unselected article claims.",
+        "One retained private copy was actually saved and its exact version restored; fully_preserved remains false until a second independent durable copy is made and restore-verified.",
+        "No publication or additional storage mutation performed by this reviewer. Final report is sanitized public evidence outside the frozen private bundle."
+      ]
+    }
+  },
+  "result": "initial-comparison-with-open-findings",
+  "acceptance_status": "accepted-initial-selected-comparison-with-open-findings-and-independent-copy-gap",
+  "remaining_work": [
+    "JOS-REVIEW-005 and JOS-REVIEW-006 remain minor/deferred with exact next actions above",
+    "Fuller official source access and exact audible clarification; no unchanged failed-search loops",
+    "One retained private copy saved and its exact version restore-verified; a second independent durable copy remains pending; fully_preserved is false",
+    "Chapter artwork/diagram production and independent visual review; offline reading later",
+    "All later Joshua chapters and complete-book integration/release remain separate"
+  ],
+  "next_action": "Publish and verify this bounded Joshua access/comparison checkpoint, then stop. Next separately bounded assignment: Numbers 1–4 visual production and independent visual review from its actual reviewed plans, after live inspection and exact ownership/contract confirmation. Newly supplied authorized missing teacher evidence takes canonical priority for a specifically bounded source follow-up. No visual work begins in this session."
+}
