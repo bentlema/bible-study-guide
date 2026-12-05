@@ -17,7 +17,10 @@ Ran node source/scripts/validate.mjs with Node 22.16.0 on a temporary extraction
 
 Repeated with the six generated PDFs temporarily removed to simulate source-only inventory. Exit 1 / FAIL: the sole reported error was missing local references to Bible-Study-Guide.pdf, Genesis-Study.pdf, Exodus-Study.pdf, Leviticus-Study.pdf, Leviticus-Visual-Atlas.pdf and KJV-Prophecy-Passages.pdf. Restored the six PDFs in the temporary extraction and reran; exit 0. No original release or Git source modified by these checks.
 
-## Remaining work
+## Remaining work at the original migration checkpoint
+
+The following paragraph records the original migration session's state. Later
+completed checkpoints are identified in the subsequent-status section below.
 
 Fresh dependency installation and HTML/PDF rebuild not performed. Existing source has exact direct Node dependency pins but no lockfile in the imported tree; Python requirements include ranges and WeasyPrint 70.0. The temporary environment has WeasyPrint 68.0 and lacks the pinned Node packages. Use the documented build prerequisites, pin dependency resolution and record actual rebuild/test results. Review existing hard-coded expansion configuration and validation before adding more books. Keep full-release validation strict while introducing source-only mode. No new release or new book completion claimed.
 
@@ -25,4 +28,20 @@ Fresh dependency installation and HTML/PDF rebuild not performed. Existing sourc
 
 The owner accepted continued public development, third-party research informing original interpretations, and accurate citations for direct quotations. This supersedes the earlier blanket rights/access prerequisite for merge, tagging or development; private source copies remain in the supplementary archive and existing notices remain intact. See [DECISIONS.md](DECISIONS.md), D013.
 
-Six screenshots of the earlier plan were reconciled into [CONTINUITY-PLAN.md](CONTINUITY-PLAN.md), with a reusable handoff template and coordinator checkpoint. This is a documentation update. The validation runs above remain the original migration-session results; they have not been represented as a new build or new asset-backup verification. Fresh build and generalized integration work remain open.
+Six screenshots of the earlier plan were reconciled into [CONTINUITY-PLAN.md](CONTINUITY-PLAN.md), with a reusable handoff template and coordinator checkpoint. That was a documentation update. The validation runs above remain the original migration-session results; they have not been represented as a new build or new asset-backup verification. Fresh build and generalized integration work were still open at that documentation checkpoint.
+
+## Subsequent completed work and baseline references — 2026-12-04
+
+[BUILD-VALIDATION.md](BUILD-VALIDATION.md), checkpoints 1–5, records the later
+source validation, shared assembly, locked clean installation, fresh HTML/PDF
+builds, offline review and verified rebuild delivery. Those completed milestones
+supersede the historical remaining-work paragraph without changing its evidence.
+
+PR #1 is now merged into `main` at
+`2d580dc1f0c2f819d7e196d1d40e283d6363155e`. The published `v1.3.0` tag points to
+the original imported source `56433c805834a151bf970dae9e9d2596bd91df5a`;
+`v1.3.0-rebuild-2026-12-04` points to the exact frozen rebuild source
+`9de1d979154857b741279bcd55511ee9fa8fd272`. See
+[BASELINE-PROVENANCE.md](BASELINE-PROVENANCE.md) for verified remote ref types,
+source trees, separate archive identities and integration review. The original
+archive and historical private preservation snapshot remain unchanged.

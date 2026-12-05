@@ -1,0 +1,169 @@
+# Numbers, Deuteronomy and Joshua — pilot readiness
+
+Recorded: 2026-12-04. Migration PR #1 was merged into `main` at
+`2d580dc1f0c2f819d7e196d1d40e283d6363155e`. This is the integrated source
+baseline, not a claim that pilot branches, workers, chapter drafts or new
+artwork exist. Inspect live history before choosing the next working branch;
+preserve later commits.
+
+Read [AGENTS.md](../AGENTS.md), [WORKFLOW.md](WORKFLOW.md),
+[PROJECT-CONTEXT.md](PROJECT-CONTEXT.md), [STATUS.md](STATUS.md),
+[the editorial plan](../source/PROJECT-PLAN.md) and the assigned book handoff.
+This document defines the shared preparation and acceptance requirements;
+book handoffs record their exact scope, ownership and later evidence.
+
+## First bounded scope
+
+| Reserved worker role | Planned branch, not yet created | First chapter scope | Verses by chapter | Total | Handoff |
+|---|---|---|---|---:|---|
+| Numbers pilot worker | `book/04-numbers` | 1–4 | 54, 34, 51, 49 | 188 | [Numbers](handoffs/04-numbers.md) |
+| Deuteronomy pilot worker | `book/05-deuteronomy` | 1–4 | 46, 37, 29, 49 | 161 | [Deuteronomy](handoffs/05-deuteronomy.md) |
+| Joshua pilot worker | `book/06-joshua` | 1–4 | 18, 24, 17, 24 | 83 | [Joshua](handoffs/06-joshua.md) |
+
+The counts were checked against the bundled KJV data at the integrated
+baseline. Numbers remains first in canonical priority. These four-chapter
+batches replace the earlier tentative 1–6 scopes: they provide bounded tests
+of camp/service exposition, Deuteronomy's opening discourse, and Joshua's
+commission/crossing narrative without waiting for a complete book.
+
+The first drafting checkpoint will comprise manuscripts, an initial verse
+audit, accurately scoped research records, register proposals and a visual
+plan. Actual paintings, independent review, full teacher comparison and an
+integrated release are separate milestones. Keep their status explicit.
+
+## Next coordinator milestone — before drafting
+
+1. Implement meaningful checks for an explicitly selected book and chapter
+   range in coordinator-owned scripts. Use the existing Scripture resolver and
+   canonical data; preserve the KJV bytes and existing edition behavior.
+2. Verify those checks with representative valid and invalid pilot fixtures,
+   record their limits and publish the coherent tooling checkpoint. Do not
+   change `edition-config.json` to register incomplete books or reduce their
+   canonical chapter counts.
+3. Inspect the latest reviewed `main` descendant and record the actual shared
+   starting SHA. Establish and publish the three pilot branches, create
+   separate worktrees, and assign one actual worker to each reserved role.
+   Update each handoff with its actual branch/start SHA and ownership before
+   independent chapter edits. Inspect any existing branches before reuse;
+   never reset or overwrite newer work.
+
+The current `validate.mjs --source` run checks the configured expanded books,
+which are Genesis, Exodus and Leviticus. A pass does **not** check unregistered
+Numbers, Deuteronomy or Joshua chapter drafts, their audits or their new art.
+The new checks must identify the exact range and files checked, fail on missing
+or malformed assigned material, and distinguish a draft checkpoint from a
+complete book or release. No range-checking command is claimed to exist yet.
+
+At minimum, verify canonical chapter bounds, expected filenames/titles, one
+audit per assigned chapter, every verse exactly once in each reading map and
+reviewed-verse declaration, valid passage/cross-reference bounds, required
+record fields and consistent source/artwork references. Exercise missing
+files, duplicate audits, reading-map gaps/overlaps and invalid references as
+failure cases. Reports must stay outside shared historical reports and
+coverage ledgers. Source-record structure cannot prove a source was actually
+reviewed; machine reference checks cannot certify interpretation or capture
+every ambiguous shorthand citation. Record those limits for human review.
+
+## Worker file contract
+
+Use two-digit chapter filenames for these three books. Each book handoff lists
+the exact first-batch paths. The following conventions apply to its slug.
+
+| File | Content and acceptance |
+|---|---|
+| `source/<slug>-chapters/01.md` through `04.md` | Title `# <Book> <chapter>: <title>`; complete reading map, substantial exposition, prophetic/Messianic distinctions, cross-references, study questions and scoped source notes; follow `source/leviticus-chapters/01.md`. |
+| `source/data/<slug>-audit-01-04.json` | JSON array with exactly four chapter records; use the audit contract below. |
+| `source/data/research-<slug>-01-04.json` | JSON array of actual reviewed sources with stable IDs, provenance, locators, use and limitations. |
+| `source/data/prophecy-<slug>-01-04.json` | JSON array of proposed passage entries; retain existing entry IDs in integration notes and leave assignment of new canonical `P####` IDs to the coordinator. An empty proposal array is valid when justified. |
+| `source/data/artwork-plan-<slug>-01-04.json` | Book-specific object with the established `style` and four proposed `artworks`; planned entries do not imply completed images. |
+| `source/data/visuals-<slug>-01-04.json` | Book-specific object with a `visuals` array for proposed or completed diagrams; label each item's actual status and proposed placements. An empty array is valid when no additional diagram is useful. |
+| `source/data/artwork-validation-<slug>-01-04.json` | Create when actual paintings have been inspected; record files/hashes, scope, findings and resolutions. Never assert `PASS` for a plan. |
+| `assets/paintings/<slug>-01.jpg` through `04.jpg` | Finished reading assets when generated and reviewed; preserve original masters separately. |
+
+Book-specific SVG filenames must begin with the book slug; record exact names
+in the handoff before creation. Coordinate any reusable generator's source
+path because shared `source/scripts/*` belongs to the coordinator. Preserve
+the existing overview Markdown and book-opening painting unless an overview
+edit is explicitly assigned.
+
+The coordinator retains `edition-config.json`, global `artwork-plan.json`,
+aggregated registers/ledgers/source indexes, navigation, CSS, shared scripts,
+common HTML, edition metadata and release outputs. Submit proposed
+registrations and placements in book-specific fragments. Partial books remain
+outside the integrated edition until its complete-book requirements are met.
+
+## Audit and source details
+
+Model chapter audits on `source/data/leviticus-audit-01-14.json`. Each chapter
+record has `chapter`, `chapter_title`, `reviewed_verses` and `passages`. Prefer
+an explicit array of fully named canonical verse references for
+`reviewed_verses`, covering the entire chapter exactly once. Each passage has
+`book`, `reference`, `kind`, `focus`, `explanation`, `cross_references`,
+`status` and `confidence`. Its primary reference stays within the assigned
+chapter; its cross-references may identify other canonical passages. An empty
+passage list needs a reasoned `no_new_prediction_note`. Retain
+`teacher_sources` and `teacher_source_scope` to state the actual comparison
+scope rather than implying a complete teacher-series review.
+
+Model research records on `source/data/research-leviticus-early.json`: stable
+`id`, `title`, applicable `author`, `url` or `path`, `source_metadata` and
+`used_for`. Include the date, medium and exact range actually reviewed;
+page/section/timestamp locators for quotations and specific attributions; and
+uncertainty or unavailable portions. Suggested disjoint ID prefixes are
+`NUM-01-04-`, `DEU-01-04-` and `JOS-01-04-`. The primary Scripture record
+identifies `source/data/TEXT-PCE.txt`, Windows-1252 encoding and SHA-256
+`ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5`.
+
+Unavailable Breaker/Missler material is recorded as pending access or review.
+It does not prohibit original Scripture-grounded drafting. Do not infer a
+recording's contents from a catalog, equate caption review with audiovisual
+review, attribute an unreviewed claim or claim completed comparisons. Existing
+Genesis/Exodus/Leviticus comparison gaps remain pending as well.
+
+## Review, visuals and preservation
+
+Before accepting the draft checkpoint, independently inspect the assigned
+manuscripts and audits for verse coverage, difficult passages, the distinction
+between explicit text and inference, accurate citations and consistency of
+cross-references. Record the reviewer, actual scope, findings and resolutions;
+an initial audit by the author does not count as independent review. Any
+pending independent review must remain visible when a draft is handed off.
+
+Artwork proposals follow the global registry's fields: `id`, `book`,
+`chapter`, `title`, `scene`, `biblical_basis`, `filename`, `kind` and `prompt`.
+The registry convention uses a master filename such as `numbers-01.png`; the
+reader derives `assets/paintings/numbers-01.jpg`. The scene supplies alt text,
+and title/Scripture basis supply the caption. Retain the established watercolor
+and engraved-pen style. Generate paintings with the available image tool;
+construct exact charts/maps with deterministic tools. Label artistic or
+geographical reconstruction limits. Diagram records should include filename,
+title, caption, Scripture basis, chapter placements, type and limits, following
+the applicable fields in `source/data/leviticus-visuals.json`.
+
+Actual paintings require visual inspection against their Scripture basis and
+preservation of their original masters. Raw research, supplied notes,
+transcripts and masters stay outside public Git. Follow
+[ASSET-INVENTORY.md](ASSET-INVENTORY.md): inventory relative paths, sizes,
+SHA-256 values, source/generation provenance and scope; create the incremental
+private bundle; verify extraction/restoration; retain two independent copies;
+record only its non-sensitive ID/checksum, associated published source commit
+and actual preservation results. An ignored file or local commit is not a
+backup. If a copy or restore test is incomplete, mark that gap explicitly.
+
+Review offline rendering for the actual deliverables a milestone creates.
+Draft Markdown and visual plans do not establish an offline chapter edition.
+Complete-book integration, finished paintings, HTML/PDF verification and a
+versioned release remain later coordinator milestones. Preserve the frozen
+1.3.0 rebuild and historical archives.
+
+## Checkpoint and continuation
+
+This preparation consulted repository instructions, the three overviews and
+handoffs, actual manuscript/audit/research/artwork schemas, the existing
+register and canonical verse counts. It did not review new teacher content,
+write chapters, generate art or create private bundles.
+
+Update all six handoff fields with actual evidence at each milestone. Commit
+and push coherent completed work, record unperformed checks and preservation
+gaps, and always provide a ready-to-paste next-chat prompt with the latest
+published SHA, live-state inspection instructions and the next bounded action.

@@ -2,15 +2,15 @@
 
 ## Start a session
 
-Read [AGENTS.md](../AGENTS.md), [PROJECT-CONTEXT.md](PROJECT-CONTEXT.md), [STATUS.md](STATUS.md), the [continuing editorial plan](../source/PROJECT-PLAN.md) and the assigned handoff. Inspect the actual branch/commit, prior diffs and current files. Until the migration is merged, the source and these documents are on `migration/v1.3.0`, in [draft PR #1](https://github.com/bentlema/bible-study-guide/pull/1); do not assume `main` contains them.
+Read [AGENTS.md](../AGENTS.md), [PROJECT-CONTEXT.md](PROJECT-CONTEXT.md), [STATUS.md](STATUS.md), the [continuing editorial plan](../source/PROJECT-PLAN.md) and the assigned handoff. Inspect the actual branch/commit, prior diffs and current files. [PR #1](https://github.com/bentlema/bible-study-guide/pull/1) merged the migration into `main` at `2d580dc1f0c2f819d7e196d1d40e283d6363155e`. Inspect live main and any task PR before selecting the working branch; preserve newer commits and local changes. Historical source/rebuild tags are defined in [BASELINE-PROVENANCE.md](BASELINE-PROVENANCE.md).
 
 Use [CONTINUITY-PLAN.md](CONTINUITY-PLAN.md) for the accepted ChatGPT/Git/optional-Codex arrangement and conversation roles. Confirm Git access, image generation, transcript tools and private assets needed for the task are actually available. A fresh chat or different environment must not assume access to the prior workspace or full conversation. Retrieve a verified private asset bundle only when needed. Preserve finished artwork instead of regenerating it to compensate for a missing cache.
 
 ## Book workers
 
-After the coordinator establishes the integration base, use separate branches/worktrees for `book/04-numbers`, `book/05-deuteronomy` and `book/06-joshua`, or another assigned book/range. These branch names are planned, not evidence that the branches exist. Record the actual starting SHA, owned paths and milestone. The first batch is these three books, with Numbers first in canonical priority; do not wait for all 36 Numbers chapters before allowing assigned independent pilot work.
+The migration integration base is recorded. After the coordinator completes [pilot readiness](PILOT-READINESS.md), use separate branches/worktrees for `book/04-numbers`, `book/05-deuteronomy` and `book/06-joshua`, or another assigned book/range. These branch names are planned, not evidence that the branches exist. Record the actual starting SHA, owned paths, worker and milestone from the latest reviewed main descendant containing the handoffs and range checks. The first batch is these three books, with Numbers first in canonical priority; do not wait for all 36 Numbers chapters before allowing assigned independent pilot work.
 
-Use small chapter batches (proposed 4–8 chapters; adapt to complexity). Follow the actual style in `source/leviticus-chapters/01.md`. Keep a complete reading map, exposition, prophecy/Messianic classifications, cross-references, study questions and specific source notes. Confirm all Scripture anchors against the immutable KJV. A large book such as Psalms can have chapter-group workers under one book coordinator, with disjoint paths and one integration owner.
+Use small chapter batches; the first three pilots are chapters 1–4 each, with later ranges adapted to complexity. Follow the actual style in `source/leviticus-chapters/01.md`. Keep a complete reading map, exposition, prophecy/Messianic classifications, cross-references, study questions and specific source notes. Confirm all Scripture anchors against the immutable KJV. A large book such as Psalms can have chapter-group workers under one book coordinator, with disjoint paths and one integration owner.
 
 Existing conventions and proposed book-specific fragments:
 
@@ -49,6 +49,14 @@ Coordinate shared changes with book workers. Collect chapter studies, passage au
 
 Shared `source/data/edition-config.json` now supplies expanded books, chapter counts, source-review/visual placements, artwork review inventory and supplemental volumes. Assembly and validation use the same derived source/output paths and HTML/PDF inventory. Add an integrated book only when its complete chapter manuscript, audit, paintings and reviews are available; partial pilot branches remain separate. Configured chapter counts and canonical identity must agree with the immutable Scripture metadata. Preserve the specific historical teacher-review checks instead of implying all books share those completed comparisons.
 
+The full-edition validator checks only configured expanded books. A source-mode
+PASS does not validate new Numbers, Deuteronomy or Joshua pilot files. Before
+claiming a partial chapter checkpoint, use explicit range checks on those
+manuscripts, reading maps, audits, references and planned/produced assets, with
+the checked paths and limitations recorded. The next coordinator milestone
+supplies that support; do not lower canonical book counts or register partial
+books to make them pass. See [PILOT-READINESS.md](PILOT-READINESS.md).
+
 Install the recorded lockfiles as described in [BUILD-DEPENDENCIES.md](BUILD-DEPENDENCIES.md). The normal HTML build consumes existing artwork/diagrams/fonts; regenerate them only for an intentional visual change. Use `check_offline.mjs` for the recorded desktop/mobile interaction checks.
 
 Run `node source/scripts/validate.mjs --source` for the tracked checkout; it permits only configured release-root PDFs to be absent and writes a separate source report. Full-release validation is the default and requires every PDF. Use `--report-dir DIRECTORY` for exploratory results. `render_pdf.py --all`, `check_pdfs.py` and `package_release.py` consume the same configured inventory through `release-inventory.mjs`. See [BUILD-VALIDATION.md](BUILD-VALIDATION.md) for commands, scope and verified checkpoints. Full teacher comparison remains a separate editorial milestone.
@@ -63,7 +71,7 @@ Use [RELEASE-PACKAGING.md](RELEASE-PACKAGING.md) for the payload boundary and pr
 
 For the current coordinator task:
 
-> Continue Bible Study Guide in bentlema/bible-study-guide. The migration source and continuity documents are currently on migration/v1.3.0 in PR #1; check whether it has since merged before selecting the branch. Read AGENTS.md, docs/PROJECT-CONTEXT.md, docs/STATUS.md, docs/WORKFLOW.md, source/PROJECT-PLAN.md, docs/handoffs/00-coordination.md and docs/BUILD-VALIDATION.md. Inspect the current commit and changes. Resume the recorded next coordinator milestone, preserve completed source and assets, and update the handoff after each verified checkpoint. Use the repository records rather than assuming access to the previous chat.
+> Continue Bible Study Guide in bentlema/bible-study-guide. PR #1 merged at 2d580dc1f0c2f819d7e196d1d40e283d6363155e; subsequent coordinator documentation is on main. Inspect live branch/PR state and preserve newer work; the recorded SHA is a historical integration reference, never a reset instruction. Read AGENTS.md, docs/PROJECT-CONTEXT.md, docs/STATUS.md, docs/WORKFLOW.md, source/PROJECT-PLAN.md, docs/handoffs/00-coordination.md, docs/BUILD-VALIDATION.md, docs/BASELINE-PROVENANCE.md, docs/PILOT-READINESS.md and the three pilot handoffs. Resume the next bounded coordinator milestone: supply explicit partial-range validation and establish isolated pilot branches/worktrees with actual ownership and start SHAs. Use repository records, retain the frozen archive and update handoffs at verified checkpoints. Commit/push coherent milestones and always provide the next-chat prompt with the latest published checkpoint.
 
 For an assigned book:
 

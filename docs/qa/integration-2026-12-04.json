@@ -1,0 +1,363 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-04",
+  "timezone": "America/Boise",
+  "scope": "Migration integration, original/rebuild baseline provenance and bounded pilot handoff preparation; no new editorial content or rebuild.",
+  "task_start_commit": "fc485cb97771868731d108150aee085178c0468a",
+  "checkout_initially_clean": true,
+  "newer_migration_work_at_start": false,
+  "pr": {
+    "number": 1,
+    "url": "https://github.com/bentlema/bible-study-guide/pull/1",
+    "initial_state": "open",
+    "initial_draft": true,
+    "base_commit": "7e3ff89bea71abc5f227aa39898169e9be7b6197",
+    "reviewed_head": "fc485cb97771868731d108150aee085178c0468a",
+    "review_summary_recorded_in_pr": true,
+    "marked_ready_before_merge": true,
+    "merge_method": "merge",
+    "expected_head_sha": "fc485cb97771868731d108150aee085178c0468a",
+    "state": "closed",
+    "merged": true,
+    "merge_commit": "2d580dc1f0c2f819d7e196d1d40e283d6363155e",
+    "merged_at_utc": "2026-12-05T02:30:16Z",
+    "parents": [
+      "7e3ff89bea71abc5f227aa39898169e9be7b6197",
+      "fc485cb97771868731d108150aee085178c0468a"
+    ],
+    "merge_tree_matches_reviewed_head": true
+  },
+  "review_requirements_observed": {
+    "main_protected": false,
+    "repository_rulesets": [],
+    "requested_reviewers": [],
+    "requested_team_reviewers": [],
+    "reviews": [],
+    "review_threads": [],
+    "discussion_comments": [],
+    "commit_statuses": [],
+    "check_runs": [],
+    "pull_request_workflow_runs": [],
+    "push_workflow_runs": [],
+    "required_gate_bypassed": false
+  },
+  "review": {
+    "coordinator": "Reviewed required continuity records, full change inventory, live repository process, preservation and evidence consistency.",
+    "independent_implementation": "Reviewed shared assembly/configuration, validator scope, packaging membership/exclusions/provenance, renderer resource/link handling, QA boundaries and finished-asset preservation. No concrete blocker found.",
+    "independent_provenance": "Independently verified Git identities/ancestry/preservation, existing evidence consistency, remote merge/ref targets and published release records. No preservation blocker found.",
+    "pilot_planning": "Reviewed existing handoffs/schemas, canonical first-four-chapter counts and register overlaps; identified unregistered-pilot validation gap.",
+    "formal_human_github_approval": false,
+    "concrete_issue_resolved": "Historical MIGRATION-VERIFICATION.md remaining-work statements now explicitly scoped to their original checkpoint, with subsequent completion references."
+  },
+  "fresh_checks": {
+    "environment": {
+      "node": "24.22.3",
+      "python": "3.12.16"
+    },
+    "source_validation_command": "node source/scripts/validate.mjs --source --report-dir <task-local directory outside checkout>",
+    "source_validation": {
+      "date": "2026-12-04",
+      "edition": "1.3.0",
+      "books": 66,
+      "chapters": 1189,
+      "register_entries": 1313,
+      "validation_mode": "source",
+      "required_pdf_files": [
+        "Bible-Study-Guide.pdf",
+        "Genesis-Study.pdf",
+        "Exodus-Study.pdf",
+        "Leviticus-Study.pdf",
+        "Leviticus-Visual-Atlas.pdf",
+        "KJV-Prophecy-Passages.pdf"
+      ],
+      "omitted_generated_pdfs": [
+        "Bible-Study-Guide.pdf",
+        "Genesis-Study.pdf",
+        "Exodus-Study.pdf",
+        "Leviticus-Study.pdf",
+        "Leviticus-Visual-Atlas.pdf",
+        "KJV-Prophecy-Passages.pdf"
+      ],
+      "reference_strings_checked": 10807,
+      "reference_counts": {
+        "register": 3603,
+        "audit": 5608,
+        "reading_map": 666,
+        "outline": 377,
+        "teacher_review": 553
+      },
+      "expanded_books": {
+        "Genesis": {
+          "audit_files": [
+            "genesis-audit-01-17.json",
+            "genesis-audit-18-34.json",
+            "genesis-audit-35-50.json"
+          ],
+          "audit_records": 50,
+          "initial_chapters_reviewed": 50,
+          "declared_reviewed_verses": 1533,
+          "reading_map_verses": 1533,
+          "audit_passages": 244,
+          "missing_audit_chapters": [],
+          "missing_source_files": []
+        },
+        "Exodus": {
+          "audit_files": [
+            "exodus-audit-01-20.json",
+            "exodus-audit-21-40.json"
+          ],
+          "audit_records": 40,
+          "initial_chapters_reviewed": 40,
+          "declared_reviewed_verses": 1213,
+          "reading_map_verses": 1213,
+          "audit_passages": 199,
+          "missing_audit_chapters": [],
+          "missing_source_files": []
+        },
+        "Leviticus": {
+          "audit_files": [
+            "leviticus-audit-01-14.json",
+            "leviticus-audit-15-27.json"
+          ],
+          "audit_records": 27,
+          "initial_chapters_reviewed": 27,
+          "declared_reviewed_verses": 859,
+          "reading_map_verses": 859,
+          "audit_passages": 170,
+          "missing_audit_chapters": [],
+          "missing_source_files": []
+        }
+      },
+      "genesis_audit_files": [
+        "genesis-audit-01-17.json",
+        "genesis-audit-18-34.json",
+        "genesis-audit-35-50.json"
+      ],
+      "genesis_audit_records": 50,
+      "genesis_initial_chapters_reviewed": 50,
+      "genesis_declared_reviewed_verses": 1533,
+      "genesis_reading_map_verses": 1533,
+      "genesis_audit_passages": 244,
+      "genesis_missing_audit_chapters": [],
+      "genesis_missing_source_files": [],
+      "exodus_audit_files": [
+        "exodus-audit-01-20.json",
+        "exodus-audit-21-40.json"
+      ],
+      "exodus_audit_records": 40,
+      "exodus_initial_chapters_reviewed": 40,
+      "exodus_declared_reviewed_verses": 1213,
+      "exodus_reading_map_verses": 1213,
+      "exodus_audit_passages": 199,
+      "exodus_missing_audit_chapters": [],
+      "exodus_missing_source_files": [],
+      "leviticus_audit_files": [
+        "leviticus-audit-01-14.json",
+        "leviticus-audit-15-27.json"
+      ],
+      "leviticus_audit_records": 27,
+      "leviticus_initial_chapters_reviewed": 27,
+      "leviticus_declared_reviewed_verses": 859,
+      "leviticus_reading_map_verses": 859,
+      "leviticus_audit_passages": 170,
+      "leviticus_missing_audit_chapters": [],
+      "leviticus_missing_source_files": [],
+      "genesis_manuscript_claim_reviews": 50,
+      "genesis_full_recorded_series_comparison_complete": false,
+      "genesis_breaker_transcripts_fully_read": 34,
+      "genesis_breaker_transcript_comparison_complete": true,
+      "visual_reviewed_opening_illustrations": 183,
+      "planned_opening_illustrations": 183,
+      "opening_illustrations_present": 183,
+      "opening_artwork_missing_files": [],
+      "html_illustration_counts": {
+        "index.html": {
+          "book_opening_figures": 66,
+          "chapter_opening_figures": 117
+        },
+        "Genesis-Study.html": {
+          "book_opening_figures": 1,
+          "chapter_opening_figures": 50
+        },
+        "Exodus-Study.html": {
+          "book_opening_figures": 1,
+          "chapter_opening_figures": 40
+        },
+        "Leviticus-Study.html": {
+          "book_opening_figures": 1,
+          "chapter_opening_figures": 27
+        }
+      },
+      "local_html_asset_links_checked": 609,
+      "local_html_fragment_links_checked": 3576,
+      "css_asset_links_checked": 5,
+      "companion_unique_verses": 7775,
+      "error_counts": {},
+      "errors": [],
+      "status": "PASS",
+      "release_ready": false,
+      "scope": "Checks KJV source checksum, reference bounds, 66 survey outlines, one initial review record and complete verse reading map for every configured expanded-book chapter (Genesis 50, Exodus 40, Leviticus 27), 183 JPEG opening assets, figure placement, local file/anchor links, and companion text equality. Only the configured generated root PDFs may be omitted; no release readiness is claimed. Initial editorial review declarations do not certify an exhaustive inventory of all possible prophetic or typological interpretations. All 34 Breaker available-caption review declarations, source URLs, timestamp locators, and chapter mappings are checked for consistency; this does not verify the accuracy or audiovisual completeness of captions. Full Missler comparison remains pending. PDF layout and image accuracy require separate visual review."
+    },
+    "packaging_tests": {
+      "command": "PYTHONDONTWRITEBYTECODE=1 python -m unittest discover -s source/scripts/tests -p 'test_package_release.py' -v",
+      "passed": 13,
+      "failed": 0,
+      "duration_seconds": 2.662
+    },
+    "diff_whitespace_check": "passed",
+    "merge_tree_diff": "empty",
+    "documentation": {
+      "files_changed_or_added": 13,
+      "only_docs_changed": true,
+      "local_markdown_links_checked": 135,
+      "broken_links": 0,
+      "handoffs_with_all_six_fields": 4,
+      "json_parse": "passed",
+      "diff_whitespace": "passed",
+      "independent_final_provenance_review": "No blocker; commit/tree/count/KJV identities, all eight reused-evidence hashes and local links verified."
+    }
+  },
+  "source_identities": {
+    "original": {
+      "commit": "56433c805834a151bf970dae9e9d2596bd91df5a",
+      "tree": "2354dd27733e15665f6b92ea9aa97f5f5ad5deb3",
+      "tracked_files": 580
+    },
+    "rebuild": {
+      "commit": "9de1d979154857b741279bcd55511ee9fa8fd272",
+      "tree": "63f3c0ab5059e343cef918657a97d353f464edd7",
+      "tracked_files": 620
+    },
+    "reviewed": {
+      "commit": "fc485cb97771868731d108150aee085178c0468a",
+      "tree": "fa68f7314cfdda13d723013be5b2b8ed0a0110d2",
+      "tracked_files": 622
+    },
+    "integration": {
+      "commit": "2d580dc1f0c2f819d7e196d1d40e283d6363155e",
+      "tree": "fa68f7314cfdda13d723013be5b2b8ed0a0110d2",
+      "tracked_files": 622
+    }
+  },
+  "preservation": {
+    "original_paths": 580,
+    "retained_original_paths": 580,
+    "unchanged_original_paths": 564,
+    "changed_original_paths": [
+      "AGENTS.md",
+      "README.html",
+      "README.md",
+      "assets/style.css",
+      "index.html",
+      "source/package.json",
+      "source/requirements.txt",
+      "source/scripts/build.mjs",
+      "source/scripts/expansion.mjs",
+      "source/scripts/make_assets.py",
+      "source/scripts/make_leviticus_atlas.mjs",
+      "source/scripts/package_release.py",
+      "source/scripts/prepare_art.mjs",
+      "source/scripts/render_pdf.mjs",
+      "source/scripts/render_pdf.py",
+      "source/scripts/validate.mjs"
+    ],
+    "missing_original_paths": [],
+    "original_manuscripts_source_data_reviews_artwork_diagrams_fonts_notices_unchanged": true,
+    "kjv_sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5",
+    "kjv_git_blob": "6d599524ddd617893056b37e66894ac87430d06d",
+    "kjv_verified_at_all_recorded_source_commits": true
+  },
+  "existing_evidence_consistency": {
+    "html_hashes_matched": 7,
+    "reading_asset_hashes_matched": 4,
+    "pdf_hash_size_page_records_agree": 6,
+    "package_delivery_source_tree_archive_identity_agree": true,
+    "actual_artifacts_downloaded_this_session": false,
+    "reused_evidence_sha256": {
+      "docs/qa/offline-release-2026-12-04.json": "535140644abf03678f18e8fe3c244d0045563b54e1fbe52773ae67b0f94dfe05",
+      "docs/qa/pdf-render-2026-12-04.json": "4f1daa6197d4a6bbf61f4fc4a2bc930591e833d940170d98d20ac79f95efa7a0",
+      "docs/qa/pdf-2026-12-04.json": "936e3f5f91580e4a18153e68f616dbead41e1fed937198c1ac0b6a38fb3ae714",
+      "docs/qa/pdf-visual-review-2026-12-04.json": "31f44483de47ab516acc81139487c97deede5a061103a99fa532d22c6925f7f7",
+      "docs/qa/structural-release-2026-12-04.json": "20c4462183ec6836dc0866bef342549082cce00bc320a23cfd71ca46d4eef5a8",
+      "docs/qa/package-2026-12-04.json": "01500e899a935d0a61cd98ab7dae683f357043c244d8183984810d6a2fbd6d92",
+      "docs/qa/offline-extracted-2026-12-04.json": "5c88431f5d7c94766c6597db44fb98fe10a512d4264b96daffb8814a32a5f78e",
+      "docs/qa/artifact-delivery-2026-12-04.json": "1eb63989b803e63789ad80d90e6d7960265662207530e108725c269af1cb0a07"
+    }
+  },
+  "tags": [
+    {
+      "name": "v1.3.0",
+      "ref": "refs/tags/v1.3.0",
+      "type": "lightweight",
+      "remote_object_type": "commit",
+      "target_commit": "56433c805834a151bf970dae9e9d2596bd91df5a",
+      "annotated_tag_object": null,
+      "signature_claimed": false,
+      "release_id": 469955051,
+      "release_url": "https://github.com/bentlema/bible-study-guide/releases/tag/v1.3.0",
+      "published_at_utc": "2026-12-05T02:31:20Z",
+      "attached_distribution_assets": 0,
+      "archive_filename": "Bible-Study-Guide-1.3.0.zip",
+      "archive_sha256": "59e7742a85f0833c99f989701f0ffe42b07fe55a282491de859178ec646357d3"
+    },
+    {
+      "name": "v1.3.0-rebuild-2026-12-04",
+      "ref": "refs/tags/v1.3.0-rebuild-2026-12-04",
+      "type": "lightweight",
+      "remote_object_type": "commit",
+      "target_commit": "9de1d979154857b741279bcd55511ee9fa8fd272",
+      "annotated_tag_object": null,
+      "signature_claimed": false,
+      "release_id": 469955735,
+      "release_url": "https://github.com/bentlema/bible-study-guide/releases/tag/v1.3.0-rebuild-2026-12-04",
+      "published_at_utc": "2026-12-05T02:32:08Z",
+      "attached_distribution_assets": 0,
+      "archive_filename": "Bible-Study-Guide-1.3.0-rebuild-2026-12-04.zip",
+      "archive_sha256": "279b4829b4152bf74f20f9888222ae44b87b1e2f3d4498a8cfd4e3493097728d"
+    }
+  ],
+  "tag_publication": {
+    "method": "Official GitHub release UI; authenticated GitHub connector has no tag-creation operation and local Git push is unauthenticated.",
+    "verified_with": [
+      "GitHub refs API (object.type=commit)",
+      "git ls-remote --tags",
+      "published release notes and target_commitish"
+    ],
+    "policy": "Keep published targets fixed; use distinct references for later revisions. No enforced tag-protection or immutable-release setting is claimed.",
+    "automatic_source_downloads_are_distribution_archives": false
+  },
+  "next_milestone": {
+    "name": "Pilot readiness",
+    "integration_base": "2d580dc1f0c2f819d7e196d1d40e283d6363155e",
+    "requirements": "Implement and verify explicit range-scoped pilot checks, then establish isolated branches/worktrees and actual owner/start records from latest reviewed main descendant.",
+    "chapter_ranges": {
+      "Numbers": {
+        "from": 1,
+        "to": 4,
+        "verses": 188
+      },
+      "Deuteronomy": {
+        "from": 1,
+        "to": 4,
+        "verses": 161
+      },
+      "Joshua": {
+        "from": 1,
+        "to": 4,
+        "verses": 83
+      }
+    },
+    "pilot_branches_worktrees_created": false,
+    "pilot_workers_started": false,
+    "new_manuscripts": 0,
+    "new_artwork": 0,
+    "new_private_bundle": false
+  },
+  "limits": [
+    "No fresh PDF render, browser run, ZIP extraction or repackaging in this integration checkpoint.",
+    "No new teacher-series review, theological content audit or exhaustive visual review.",
+    "Existing PDFs/ZIP were not fetched; their previously saved identities and verification evidence were checked for consistency.",
+    "Current full-edition source validation does not cover unregistered pilot drafts.",
+    "First new private asset backup/restore remains pending."
+  ]
+}

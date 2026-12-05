@@ -1,19 +1,22 @@
 # Project coordination — handoff
 
-Last updated: 2026-12-04. Scope: migration, durable context, shared integration and release coordination. Source validation, shared assembly, locked installation, offline interaction, all six PDF renders/reviews and checked rebuild delivery are verified. Migration integration review is next. Detailed work on the next three books has not started.
+Last updated: 2026-12-04. Scope: migration, durable context, shared integration and release coordination. Source validation, shared assembly, locked installation, offline interaction, all six PDF renders/reviews and checked rebuild delivery are verified. Migration integration and separate original/rebuild baseline tags are complete. Next: bounded pilot validation and branch/worktree readiness. Detailed work on the next three books has not started.
 
 ## 1. Starting version
 
 - Original edition: 1.3.0; imported source commit `56433c805834a151bf970dae9e9d2596bd91df5a`.
-- Working branch: `migration/v1.3.0`, [draft PR #1](https://github.com/bentlema/bible-study-guide/pull/1).
+- Historical migration branch: `migration/v1.3.0`, [PR #1](https://github.com/bentlema/bible-study-guide/pull/1), now merged. Current coordinator documentation follows the merge on `main`.
 - Documentation head before this screenshot-reconciliation checkpoint: `04109150421d247a28bf44af1d74d727d58f8a64`. Read the live branch head for the next task; this field intentionally refers to an already existing commit.
-- Last inspected `main`: `7e3ff89bea71abc5f227aa39898169e9be7b6197`, containing the initial AGENTS.md; migration source/documents not merged.
-- Source-validation task baseline: `ebdb812542381b80903bcc4705ad4b0ae5e6ad1e`. PR #1 remains open, draft and unmerged; checkout was clean before this task.
+- Historical pre-integration `main`: `7e3ff89bea71abc5f227aa39898169e9be7b6197`, then containing only the initial AGENTS.md.
+- Source-validation task baseline: `ebdb812542381b80903bcc4705ad4b0ae5e6ad1e`. At that checkpoint PR #1 was open, draft and unmerged; checkout was clean before the task.
 - Published source-validation checkpoint and shared-refactor baseline: `b03ff5aea21c500b63c047a7ac7f7f81b249ad3f`. The shared-refactor checkpoint was published as `16aff04adba6a7f643363555a854c72c94b54d12`; later coordinator checkpoints follow below.
 - Resumed dependency/browser checkpoint baseline: `16aff04adba6a7f643363555a854c72c94b54d12`; live PR #1 was still open/draft/unmerged, and the checkout was clean.
 - Published dependency/browser checkpoint and six-PDF/package preparation baseline: `dc84cacb4d627c796457eebfbeb0f58d0f42c40d`.
 - Published six-PDF/packaging source and exact rebuild archive source: `9de1d979154857b741279bcd55511ee9fa8fd272`, tree `63f3c0ab5059e343cef918657a97d353f464edd7`. The later documentation checkpoint records completed archive verification and delivery without changing this frozen snapshot.
 - Published archive/delivery verification checkpoint and continuation-prompt instruction baseline: `01e3671130e6a9319c84a03f9908fa929aef12a5`. The following documentation-only update records the user's standing request for a next-chat prompt after every milestone; the integration milestone and frozen archive identity are unchanged.
+- Published continuation-prompt checkpoint and integration-review task baseline: `fc485cb97771868731d108150aee085178c0468a`. The live draft PR matched this head; the new checkout was clean and there was no newer work to reconcile.
+- Verified migration integration commit: `2d580dc1f0c2f819d7e196d1d40e283d6363155e`, tree `fa68f7314cfdda13d723013be5b2b8ed0a0110d2`. PR #1 is closed/merged; the merge tree equals reviewed `fc485cb`. This subsequent documentation checkpoint is on main. Inspect its live head; do not reset to the historical merge.
+- Published lightweight source tags: `v1.3.0` → `56433c805834a151bf970dae9e9d2596bd91df5a`; `v1.3.0-rebuild-2026-12-04` → `9de1d979154857b741279bcd55511ee9fa8fd272`. [Baseline provenance](../BASELINE-PROVENANCE.md) records the distinct archives, remote ref types and GitHub release records.
 - Coordinator ownership: shared scripts/configuration, artwork registration, aggregate records/indexes, common HTML/CSS/navigation, edition/release metadata and project-wide documents.
 
 Read [AGENTS.md](../../AGENTS.md), [PROJECT-CONTEXT.md](../PROJECT-CONTEXT.md), [STATUS.md](../STATUS.md), [WORKFLOW.md](../WORKFLOW.md), [CONTINUITY-PLAN.md](../CONTINUITY-PLAN.md) and [source/PROJECT-PLAN.md](../../source/PROJECT-PLAN.md). Inspect branch, commit and outstanding changes before edits.
@@ -74,10 +77,43 @@ See [MIGRATION-VERIFICATION.md](../MIGRATION-VERIFICATION.md) for exact historic
 - All six PDFs and the rebuild ZIP have confirmed saved artifact IDs in `docs/qa/artifact-delivery-2026-12-04.json`. The ZIP artifact ID is `libfile_47c32e662c588191abd0e7e527d99c9a`. The historical edition archive and private preservation snapshot remain untouched; no new private research or artwork masters required backup.
 - Final evidence: `docs/qa/package-2026-12-04.json`, `docs/qa/offline-extracted-2026-12-04.json` and checkpoint 5 of [BUILD-VALIDATION.md](../BUILD-VALIDATION.md). Source `9de1d97` inside the archive intentionally predates the documentation recording its subsequent verification; do not rewrite the archive to chase its own checksum.
 
+### Verified checkpoint: migration integration and baseline provenance
+
+- Reviewed the full migration inventory and implementation changes after the
+  original import. Coordinator and separate implementation/provenance reviews
+  found no concrete blocker. GitHub reported main unprotected, no repository
+  rulesets, no requested reviewers/reviews/threads and no status/check/workflow
+  results for the head. No required approval or CI gate was bypassed; no human
+  GitHub approval is claimed.
+- Fresh source validation passed 10,807 references, all 117 chapters / 3,605
+  mapped and initially reviewed verses, 183 paintings, 609 file links, 3,576
+  fragments and five CSS URLs. All 13 packaging boundary tests passed again.
+  Reports stayed outside tracked source. Existing completed rebuild evidence
+  was reused after verifying matching reading-input hashes and consistent
+  PDF/archive identities; no rerender or repackaging was necessary.
+- Marked PR #1 ready and merged with the expected reviewed head. The merge at
+  `2d580dc` preserves both parents and exactly the reviewed tree. All original
+  580 paths remain, with 564 byte/mode-identical; original manuscripts, source
+  data/reviews, artwork, diagrams, fonts/notices and KJV bytes are unchanged.
+- Published both baseline tags through GitHub's official release interface,
+  then independently verified their remote commit targets. They are lightweight
+  tags, with provenance in the release descriptions and committed records.
+  No distribution binaries were uploaded or historical archives changed.
+- Corrected the historical migration document's stale current-tense wording
+  without replacing its original evidence. Added baseline/integration evidence
+  and bounded Numbers/Deuteronomy/Joshua handoffs for chapters 1–4. Pilot
+  branches, active workers, new manuscripts/artwork and private bundles remain
+  unstarted. The range-validator gap is explicitly recorded as the next work.
+
+Evidence: [BASELINE-PROVENANCE.md](../BASELINE-PROVENANCE.md), checkpoint 6 in
+[BUILD-VALIDATION.md](../BUILD-VALIDATION.md),
+[integration record](../qa/integration-2026-12-04.json) and
+[PILOT-READINESS.md](../PILOT-READINESS.md).
+
 ## 3. Outstanding work
 
-- Migration review/merge and a baseline tag with clear provenance. Do not describe a validated existing release as a fresh rebuild.
-- Separate pilot branches/worktrees from a recorded integration commit; assign Numbers, Deuteronomy and Joshua bounded chapter milestones.
+- Coordinator-owned partial-range validator and meaningful failure checks for unregistered pilot drafts; an ordinary source-mode PASS covers only the existing edition.
+- Separate pilot branches/worktrees and actual worker/start records from a reviewed descendant of the recorded integration commit. First assigned scopes are Numbers 1–4, Deuteronomy 1–4 and Joshua 1–4; ownership roles are reserved, workers have not started.
 - Ongoing teacher comparisons and other editorial gaps recorded in STATUS.md and source/PROJECT-PLAN.md.
 - First new milestone's incremental private asset backup and restore test.
 
@@ -109,22 +145,48 @@ The six-PDF/package preparation checkpoint consulted the installed WeasyPrint 70
 
 The delivery checkpoint consulted the actual newly generated ZIP and extracted bytes, its checksum/provenance records, a second independent package, relocated browser output and confirmed artifact-save receipts. These establish this rebuild's delivery; they are not evidence of a new theological or teacher-series review.
 
+The integration checkpoint consulted live GitHub PR/review/rule/check state,
+the actual Git history/objects/diffs, current source and QA records, separate
+implementation/provenance reviews, a fresh source-validation result and 13
+packaging tests. Remote tag refs, release descriptions and merge parents/tree
+were verified after publication. Pilot planning checked actual existing schemas
+and canonical first-four-chapter verse counts; it did not review new teacher
+material or constitute a chapter manuscript/audit. No historical/private archive
+was retrieved and no PDF/ZIP was rebuilt.
+
 ## 6. Next action
 
-Check the live state of PR #1 and any newer commits before selecting the next branch. The complete rebuild milestone is finished and preserved. Next review the migration integration diff and merge through the repository's applicable review process, then record baseline-tag provenance explicitly: original imported edition, rebuilt source and rebuilt archive have distinct identities. Do not attach the historical archive hash to this rebuild. PR #1 remains draft/open/unmerged at this checkpoint; no tag or merge is claimed.
+Inspect live `main`, open task PRs and existing changes. PR #1 is already merged
+at `2d580dc`; later documentation is on main. Preserve newer work. The completed
+rebuild and both baseline tags are frozen and require no routine regeneration.
 
-After the shared integration base is ready, record the actual base SHA and establish the three pilot branches/worktrees and owners. Update each book handoff before its first chapter milestone. No need to recover completed source from the old chat.
+Complete the bounded **pilot readiness** milestone in
+[PILOT-READINESS.md](../PILOT-READINESS.md): implement explicit range checks for
+unregistered chapter manuscripts/audits/references/artwork plans, verify useful
+success/failure cases without changing `edition-config.json`, and then establish
+the three separate pilot branches/worktrees from the latest reviewed main
+descendant containing that support. Inspect any existing branches before
+creating or resuming them. Record actual owner, starting SHA and exact paths in
+each handoff; publish the setup and leave a ready-to-paste prompt.
+
+The first following content milestones are Numbers 1–4 (188 verses),
+Deuteronomy 1–4 (161) and Joshua 1–4 (83): manuscripts, initial audits, actual
+source records, register proposals and visual plans. Keep teacher comparisons,
+generated/visually reviewed paintings, independent review and private bundle
+restoration separate. No book worker should edit shared outputs or register a
+partial book as complete. No prior-chat filesystem recovery is required.
 
 ## Preservation and checkpoint references
 
 | Item | State |
 |---|---|
 | Historical source/assets | Verified 1.3.0 Git import and immutable private preservation snapshot |
-| Current branch/history | [migration/v1.3.0 history](https://github.com/bentlema/bible-study-guide/commits/migration/v1.3.0) |
-| Current integration review | [PR #1](https://github.com/bentlema/bible-study-guide/pull/1), draft and unmerged at inspection |
+| Current branch/history | [main history](https://github.com/bentlema/bible-study-guide/commits/main); original migration history retained |
+| Migration integration | [PR #1](https://github.com/bentlema/bible-study-guide/pull/1), merged at `2d580dc1f0c2f819d7e196d1d40e283d6363155e` |
+| Published source baselines | `v1.3.0` at original import; `v1.3.0-rebuild-2026-12-04` at frozen rebuild source; exact identities in BASELINE-PROVENANCE.md |
 | New deliverables | Six PDFs and verified versioned rebuild ZIP; exact hashes and saved artifact IDs in `docs/qa/artifact-delivery-2026-12-04.json` |
 | New private research/artwork masters from this checkpoint | None |
 | New backup automation or incremental bundle | None; use existing owner-controlled backup and authorized transfers |
-| Immediate resume dependency | Current repository and live PR state for migration review; saved rebuild ZIP/PDFs or the committed locked build process if output is needed; no need to recover the previous chat's filesystem |
+| Immediate resume dependency | Current repository/main and pilot-readiness records; existing KJV/source/examples suffice for range-check preparation; no need to retrieve PDFs/private historical bundles or recover the previous chat's filesystem |
 
 Future milestones must push source/documentation and save new non-Git dependencies. Update this record with actual tests, source commits, archive references and remaining gaps.

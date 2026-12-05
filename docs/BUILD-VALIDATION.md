@@ -393,12 +393,60 @@ six PDFs, finished paintings/diagrams/fonts, notices and build locks. It does no
 replace the separate historical private research/masters preservation snapshot.
 No new private research or original artwork was produced in this milestone.
 
+## Checkpoint 6 — migration integration and baseline provenance, 2026-12-04
+
+Reviewed migration head: `fc485cb97771868731d108150aee085178c0468a`.
+PR #1 merged into main at `2d580dc1f0c2f819d7e196d1d40e283d6363155e`, with parents
+`7e3ff89bea71abc5f227aa39898169e9be7b6197` and the reviewed migration head.
+Its tree `fa68f7314cfdda13d723013be5b2b8ed0a0110d2` is identical to the reviewed
+head. No newer branch changes were discarded and no required review/CI gate
+was bypassed. Coordinator and separate implementation/provenance reviews found
+no concrete integration blocker.
+
+Fresh checks on the retrieved source, with Node 24.22.3 and Python 3.12.16:
+
+```bash
+node source/scripts/validate.mjs --source --report-dir /tmp/bible-integration-source
+PYTHONDONTWRITEBYTECODE=1 python -m unittest discover -s source/scripts/tests -p 'test_package_release.py' -v
+git diff --check 56433c805834a151bf970dae9e9d2596bd91df5a fc485cb97771868731d108150aee085178c0468a
+git diff --exit-code fc485cb97771868731d108150aee085178c0468a 2d580dc1f0c2f819d7e196d1d40e283d6363155e
+```
+
+The source report was actually written to a task-local directory outside the
+checkout; `/tmp/bible-integration-source` is the equivalent reproducible path.
+Source validation passed with 10,807 references, all 117 chapters / 3,605 mapped
+and initially reviewed verses, 183 paintings, 609 file links, 3,576 fragments
+and five CSS URLs. Source mode remains `release_ready: false`. All 13 packaging
+tests passed again; both diff checks passed. Historical source reports stayed
+unchanged.
+
+Git-object comparisons confirmed all 580 original paths remain present, with
+564 byte/mode-identical. All original manuscripts, source data/reviews, finished
+visual/font assets and immutable KJV bytes are unchanged. Seven HTML hashes and
+four recorded reading-asset hashes match the final offline report. PDF
+hashes/sizes/page counts agree across rendering, machine-QA and delivery records;
+package and delivery source/tree/archive identities also agree.
+
+These checks justify reusing checkpoints 3–5. No fresh PDF render, browser suite,
+archive extraction or repackaging was performed in this integration checkpoint.
+No private historical bundle was accessed or new teacher content reviewed.
+
+Published lightweight tags `v1.3.0` and `v1.3.0-rebuild-2026-12-04` identify the
+original import `56433c8` and frozen rebuild source `9de1d97` respectively.
+Remote commit targets and the published GitHub provenance records were verified.
+Their automatic Git source downloads are separate from the checked full
+distribution archive. See [BASELINE-PROVENANCE.md](BASELINE-PROVENANCE.md) and
+[integration evidence](qa/integration-2026-12-04.json).
+
 ## Next coordinator checkpoint
 
-1. Inspect the current live PR/branch, complete migration review/integration and
-   record baseline-tag provenance. The historical import and newly rebuilt
-   archive have distinct checksums and source identities.
-2. Establish the three pilot book branches/worktrees and owners only from a
-   recorded integration base; update each bounded chapter handoff first.
-3. Keep outstanding teacher-series comparisons and the first new private asset
-   backup/restore test explicit. The completed rebuild does not finish them.
+1. Implement and verify explicit partial-range checks for the first three
+   pilots, following [PILOT-READINESS.md](PILOT-READINESS.md). The established
+   edition validator alone does not validate unregistered pilot drafts.
+2. Establish the three isolated pilot branches/worktrees and actual worker/start
+   records from the latest reviewed main descendant of integration base
+   `2d580dc`. Preserve newer work. First manuscript/audit/visual-plan scopes are
+   chapters 1–4 each; the current handoffs record exact paths and acceptance.
+3. Keep outstanding teacher comparisons, artwork/independent review and the
+   first new private asset backup/restore test explicit. Pilot readiness does
+   not complete those later content milestones.

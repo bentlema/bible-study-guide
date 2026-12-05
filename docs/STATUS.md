@@ -1,6 +1,6 @@
 # Project status
 
-As of 2026-12-04. Edition 1.3.0 baseline source and fresh rebuild verified; migration review pending. Six prior-chat screenshots have been reconciled into [CONTINUITY-PLAN.md](CONTINUITY-PLAN.md); current coordinator work is in [handoffs/00-coordination.md](handoffs/00-coordination.md). Detailed survey and historical status: [source/PROJECT-PLAN.md](../source/PROJECT-PLAN.md). A survey, chapter manuscript, verse audit, independent review, teacher comparison, illustration review and integrated release are distinct statuses.
+As of 2026-12-04. Edition 1.3.0 source and fresh rebuild verified; migration merged into main and original/rebuild baseline tags published. Bounded pilot preparation is next. Six prior-chat screenshots have been reconciled into [CONTINUITY-PLAN.md](CONTINUITY-PLAN.md); current coordinator work is in [handoffs/00-coordination.md](handoffs/00-coordination.md). Detailed survey and historical status: [source/PROJECT-PLAN.md](../source/PROJECT-PLAN.md). A survey, chapter manuscript, verse audit, independent review, teacher comparison, illustration review and integrated release are distinct statuses.
 
 | Scope | Survey | Expanded chapters | Initial verse review | Further review |
 |---|---|---:|---|---|
@@ -30,12 +30,14 @@ Totals: 66/66 surveys; 117/1,189 expanded chapters; 63 books and 1,072 chapters 
 - [x] Render all six PDFs and verify complete-page machine checks, representative visual layout, embedded fonts and portable links; final offline browser check passed again.
 - [x] Implement shared-inventory packaging, independent private/cache exclusions and explicit rebuild provenance; all 13 packaging boundary probes passed.
 - [x] Produce and preserve a checked rebuild package from a clean published source checkpoint; verify the extracted archive and all checksums, repeatable real packaging and relocated offline interaction.
-- [ ] Complete migration review and merge into main; record provenance for a baseline v1.3.0 tag.
+- [x] Complete migration review and merge PR #1 into main at `2d580dc1f0c2f819d7e196d1d40e283d6363155e`; publish separate original/rebuild tags and record [baseline provenance](BASELINE-PROVENANCE.md).
+- [x] Record bounded chapters 1–4 scopes, exact ownership proposals and acceptance criteria for the three pilots; [readiness requirements](PILOT-READINESS.md) remain distinct from started work.
+- [ ] Supply range-scoped pilot validation with meaningful success/failure checks; the existing edition validator does not cover partial unregistered books.
 - [ ] Establish separate branches/worktrees for the three pilot books from a recorded integration commit.
 - [ ] Begin the first parallel batch: Numbers (canonical priority), Deuteronomy and Joshua; assign bounded chapter milestones.
 - [ ] Test incremental private asset backup and restore for the first new book milestone.
 
-Current work is on `migration/v1.3.0` in [draft PR #1](https://github.com/bentlema/bible-study-guide/pull/1); it has not been merged into `main`. No pilot branch, manuscript expansion, new artwork or new private research/masters backup is claimed. Clean dependency installation, offline browser checks, a complete fresh six-PDF render and a verified rebuild ZIP are complete. All seven deliverables have confirmed saved artifact IDs. Original release verification results remain historical results from the migration session; this rebuild has its own provenance and hashes.
+Current coordinator documentation follows the migration merge on `main`; [PR #1](https://github.com/bentlema/bible-study-guide/pull/1) is closed and merged. The migration branch is retained as historical work. No pilot branch/worktree, manuscript expansion, new artwork or new private research/masters backup is claimed. Clean dependency installation, offline browser checks, a complete fresh six-PDF render and a verified rebuild ZIP are complete. All seven deliverables have confirmed saved artifact IDs. Original release verification results remain historical results from the migration session; this rebuild has its own provenance and hashes.
 
 The source-validation checkpoint was published as `b03ff5aea21c500b63c047a7ac7f7f81b249ad3f`. The subsequent shared-refactor checkpoint retains the historical release report and adds generic per-book reporting. The current strict release check includes all six PDFs and passes 10,807 references, all 117 existing expanded chapters, 183 paintings, 609 file links, 3,576 fragments and five CSS asset links. Its `release_ready` flag concerns structural checks; visual and editorial scope are recorded separately. See [BUILD-VALIDATION.md](BUILD-VALIDATION.md) for exact environment, commands and evidence.
 
@@ -43,4 +45,27 @@ Checkpoint 3 resumed from `16aff04adba6a7f643363555a854c72c94b54d12`; all 18 sou
 
 Checkpoint 3 was published as `dc84cacb4d627c796457eebfbeb0f58d0f42c40d`. Checkpoint 4 adds shared six-volume rendering, strict local-resource/link handling, print table wrapping and PDF/package verification tools. All 27 Python tests and the existing 18 Node source probes passed. The final PDFs contain 2,597 pages and all 5,943 expected source headings. All-page machine checks and visual inspection of 40 selected pages found no blocking issue; two nominal margin warnings were visually checked and did not clip text. The final seven-document offline run passed. No claim is made that every PDF page was visually read, that remote links were fetched, or that outstanding teacher comparisons are complete.
 
-Checkpoint 4 was published as `9de1d979154857b741279bcd55511ee9fa8fd272`. The completed rebuild archive identifies that clean source commit/tree. It contains 628 files; all 627 payload checksums passed before and after extraction, strict validation and relocated browser checks. A second real ZIP was byte-identical. Archive SHA-256: `279b4829b4152bf74f20f9888222ae44b87b1e2f3d4498a8cfd4e3493097728d`. See [package evidence](qa/package-2026-12-04.json) and [delivery references](qa/artifact-delivery-2026-12-04.json). This subsequent checkpoint records the archive's verification and delivery; it does not change the frozen source snapshot inside the ZIP. Next: migration review/integration and baseline-tag provenance, followed by pilot worktrees from a recorded integration base.
+Checkpoint 4 was published as `9de1d979154857b741279bcd55511ee9fa8fd272`. The completed rebuild archive identifies that clean source commit/tree. It contains 628 files; all 627 payload checksums passed before and after extraction, strict validation and relocated browser checks. A second real ZIP was byte-identical. Archive SHA-256: `279b4829b4152bf74f20f9888222ae44b87b1e2f3d4498a8cfd4e3493097728d`. See [package evidence](qa/package-2026-12-04.json) and [delivery references](qa/artifact-delivery-2026-12-04.json). Subsequent documentation records the archive's verification and delivery; it does not change the frozen source snapshot inside the ZIP.
+
+## Integration checkpoint and next scope
+
+PR #1 merged reviewed head `fc485cb97771868731d108150aee085178c0468a` with an
+expected-head check, retaining its history. The merge tree is identical to that
+reviewed head. Main was unprotected with no required reviews or CI gates;
+coordinator and independent automated implementation/provenance reviews found
+no concrete blocker. Fresh source validation and all 13 packaging tests passed.
+Existing PDF/offline/archive evidence was reused after checking matching input
+hashes and consistent artifact identities. See [integration evidence](qa/integration-2026-12-04.json).
+
+Published lightweight tags: `v1.3.0` → `56433c8` (original import) and
+`v1.3.0-rebuild-2026-12-04` → `9de1d97` (frozen rebuild source). Their source
+downloads differ from the retained full distribution archives. Original
+manuscripts, source data/reviews, artwork, diagrams, fonts/notices and KJV bytes
+remain unchanged; no teacher comparison was advanced by this milestone.
+
+Next: implement explicit partial-range validation, then establish the three
+isolated pilot branches/worktrees and actual owner/start records from a reviewed
+descendant of the integration base. First intended drafting scopes are Numbers
+1–4 (188 verses), Deuteronomy 1–4 (161) and Joshua 1–4 (83). Partial books remain
+outside edition configuration. Drafting, artwork production, independent review
+and private backup/restore verification remain separate milestones.

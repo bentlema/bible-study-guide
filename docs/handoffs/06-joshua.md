@@ -1,60 +1,81 @@
 # Joshua — book handoff
 
-Last updated: 2026-12-04. Status: original book overview complete; detailed expansion not started. Chapter count: 24. This handoff follows [TEMPLATE.md](TEMPLATE.md).
+Last updated: 2026-12-04. Status: original overview complete; detailed expansion not started. Full book: 24 chapters. Reserved first scope: **chapters 1–4**. The Joshua pilot worker role is reserved, not running or assigned to an actual worker. This handoff follows [TEMPLATE.md](TEMPLATE.md).
 
 ## 1. Starting version
 
 - Historical source baseline: edition 1.3.0, commit `56433c805834a151bf970dae9e9d2596bd91df5a`.
-- Current migration documents/source: `migration/v1.3.0`, [draft PR #1](https://github.com/bentlema/bible-study-guide/pull/1). Check its live head and merge status.
-- Planned task branch/worktree: `book/06-joshua`; not established or assigned yet.
-- Actual task starting commit and owner: **unassigned**. Coordinator records both before independent edits.
+- Integrated source baseline: `main`, merge commit `2d580dc1f0c2f819d7e196d1d40e283d6363155e`; [PR #1](https://github.com/bentlema/bible-study-guide/pull/1) is merged. Inspect live history and preserve newer work.
+- Planned pilot branch/worktree: `book/06-joshua`; **not established or published** at this checkpoint.
+- Actual worker, task starting SHA and worktree: **unassigned**. After the preparation milestone, the coordinator records these from the latest reviewed `main` descendant before independent edits. The integration baseline above does not authorize resetting later work.
 
-Read [AGENTS.md](../../AGENTS.md), [PROJECT-CONTEXT.md](../PROJECT-CONTEXT.md), [STATUS.md](../STATUS.md), [WORKFLOW.md](../WORKFLOW.md), [CONTINUITY-PLAN.md](../CONTINUITY-PLAN.md) and [source/PROJECT-PLAN.md](../../source/PROJECT-PLAN.md). Read `source/books/06-joshua.md` and every assigned chapter in the immutable KJV.
+Read [AGENTS.md](../../AGENTS.md), [PROJECT-CONTEXT.md](../PROJECT-CONTEXT.md), [STATUS.md](../STATUS.md), [WORKFLOW.md](../WORKFLOW.md), [CONTINUITY-PLAN.md](../CONTINUITY-PLAN.md), [PILOT-READINESS.md](../PILOT-READINESS.md) and [source/PROJECT-PLAN.md](../../source/PROJECT-PLAN.md). Before drafting, read `source/books/06-joshua.md`, the Leviticus manuscript/audit examples identified in readiness, and every assigned verse in the immutable KJV.
 
 ## 2. Completed work
 
-- Original Joshua overview and opening book painting are present in edition 1.3.0.
-- Starting instructions, intended ownership and first-batch proposal are recorded here.
-- No expanded chapter, new artwork, teacher-series comparison or new private bundle is claimed by this checkpoint.
+- The original Joshua overview, source records and book-opening painting are preserved in the integrated edition.
+- The integration base, reserved role, first chapter scope and owned-path contract are recorded here. Branch creation, worker assignment and range-scoped verification tooling remain pending.
+- Canonical verse counts for chapters 1–4 were checked against the bundled KJV: **18, 24, 17, 24**, totaling **83 verses**. This count check is not an initial editorial audit of those verses.
+- No expanded chapter, new painting/diagram, teacher-series comparison or new private bundle was produced by this preparation.
 
-Preserve the existing overview painting `assets/paintings/book-06-joshua.jpg` and source format. Existing source is the recovery baseline; do not reconstruct it from conversation.
+Preserve `source/books/06-joshua.md` and `assets/paintings/book-06-joshua.jpg`. Coordinate any overview edit; do not reconstruct existing material from conversation.
 
 ## 3. Outstanding work
 
-- [ ] Chapter manuscripts 1–24, complete reading maps and initial passage audit.
-- [ ] A matching original painting for every expanded chapter, with provenance and private master backup.
-- [ ] Useful diagrams/maps with Scripture anchors, captions and stated uncertainty.
-- [ ] Independent review of verse coverage, interpretive distinctions, citations, difficult passages and visual accuracy.
-- [ ] Specific reviewed-source comparisons with applicable Breaker and Missler teaching; Morris/CMI where relevant. Record unavailable material and caption/audio/visual limits.
-- [ ] Coordinator integration of book-specific files, artwork registrations, indexes and combined registers.
-- [ ] Offline HTML and full/standalone PDF review, edition records and verified release package.
+- [ ] Coordinator implements and verifies checks for partial pilot ranges, then establishes/publishes the pilot branch and records an actual worker/start SHA.
+- [ ] First drafting checkpoint: four manuscripts (1–4), complete reading maps and initial verse audit, reviewed-source records, passage proposals and visual plan.
+- [ ] Remaining chapter manuscripts 5–24 and their audits, in later bounded assignments.
+- [ ] Matching original chapter paintings, useful diagrams, provenance, visual review and private master preservation.
+- [ ] Independent review of verse coverage, difficult passages, interpretive distinctions, citations and visual accuracy.
+- [ ] Specific comparisons with applicable Breaker/Missler teaching and Morris/CMI where relevant; unavailable materials and caption/audio/visual limitations recorded.
+- [ ] Coordinator integration of complete book files, artwork registrations, indexes and combined registers; offline HTML/PDF review and verified versioned release.
 
-Access to specific teacher materials has not been assessed for this book's expansion task. No catalog listing should be treated as evidence of a completed review.
+Specific teacher access has not been assessed for this expansion. Record it honestly; missing teacher access does not prohibit original Scripture-grounded drafting after pilot preparation. Catalog discovery is not completed content review. Existing teacher/editorial gaps elsewhere remain pending.
 
 ## 4. Editorial decisions
 
-Apply the shared exact-KJV, young-earth/no-gap and dispensational/pretribulational/premillennial requirements. Distinguish explicit text, prediction, promise, warning, New Testament fulfillment, typology and inference; attribute teachers accurately. Use third-party research for original synthesis and cite direct quotations as required by AGENTS.md.
+The initial 1–4 range replaces the earlier tentative 1–6 proposal. The commission, Rahab narrative, Jordan crossing and memorial stones form a bounded first study. The first manuscript/audit/visual-plan checkpoint does not complete chapter artwork, independent review, full teacher comparison or a book release.
 
-No new book-specific interpretive decision has been made in this documentation checkpoint. Record future decisions with Scripture/source evidence, rationale and any unresolved alternatives.
+Apply the shared exact-KJV, young-earth/no-gap and dispensational/pretribulational/premillennial requirements. Distinguish explicit text, prediction, promise, warning, New Testament fulfillment, typology and inference. No new book-specific interpretation was adopted in this preparation; record later decisions with evidence and unresolved alternatives.
+
+Existing entry `P0687` covers Joshua 1:1–9 and `P0688` covers Joshua 3:7–13. Identify refinements and distinct additions in integration notes; leave canonical IDs to the coordinator. Preserve the overview’s distinction between Rahab’s explicit New Testament connections and inference about the scarlet cord.
 
 ## 5. Source records
 
-The historical overview and its existing source records are the starting material. The current update reconciled project instructions and prior-chat screenshots; it did not review new Joshua teacher content.
+The historical overview and its existing source records remain the starting material. This preparation consulted repository instructions, the actual manuscript/audit/research/artwork conventions, existing passage-register entries and canonical verse counts. It reviewed no new Joshua teacher content and did not claim to read and audit every assigned verse.
 
-For every future review record the actual author/title/URL, page/section/timestamp, date and medium reviewed, chapter/verse scope, conclusion or quotation used, and limitations. A source URL alone is not evidence of content review.
+Use `source/data/research-joshua-01-04.json` for sources actually reviewed. Follow the provenance contract in [PILOT-READINESS.md](../PILOT-READINESS.md): author/title/URL or local source identity, exact pages/sections/timestamps, date and medium, passage scope, use and limitations. Keep raw private research outside public Git. A URL alone does not establish review.
 
 ## 6. Next action
 
-Coordinator first records the actual integration commit, branch/worktree and owner. The assigned worker then reads the overview and exact KJV Joshua 1–6, confirms the established manuscript/audit conventions, and prepares a first bounded manuscript/audit and visual-plan milestone. The proposed 1–6 range may be adjusted for complexity. Follow the shared verification and preservation workflow, then update this handoff.
+The **coordinator** first implements and verifies meaningful range-scoped pilot checks in shared scripts, without changing `edition-config.json`. Ordinary `validate.mjs --source` currently validates only the integrated books and cannot establish that these unregistered drafts passed. See the specific checks and failure cases in [PILOT-READINESS.md](../PILOT-READINESS.md).
+
+After publishing that preparation, inspect the latest reviewed `main` descendant, establish/publish the three pilot branches/worktrees, and record this book’s actual worker and starting SHA. Only then begin Joshua 1–4 manuscripts, audit, reviewed-source records, passage proposals and visual plan. Stop at a verified, pushed four-chapter draft checkpoint; keep artwork, independent review, teacher comparisons and preservation gaps explicit. Provide the required ready-to-paste continuation prompt with the latest published SHA and next action.
 
 ## Ownership and preservation record
 
-Planned owned paths: `source/joshua-chapters/`, `source/data/joshua-audit-*.json`, `source/data/research-joshua-*.json`, candidate `source/data/prophecy-joshua-*.json`, book-specific reviews/provenance/visuals, new `assets/paintings/joshua-NN.jpg` assets and this handoff. Coordinate overview edits. Shared scripts, global registration, navigation, edition and aggregate/release outputs belong to the coordinator.
+Once assigned, this role owns only the following first-batch paths; subsequent chapter ranges need an updated assignment:
+
+| Deliverable | Owned path |
+|---|---|
+| Manuscripts | `source/joshua-chapters/01.md` through `04.md` |
+| Initial audit | `source/data/joshua-audit-01-04.json` |
+| Reviewed sources | `source/data/research-joshua-01-04.json` |
+| Register proposals | `source/data/prophecy-joshua-01-04.json` |
+| Painting plan | `source/data/artwork-plan-joshua-01-04.json` |
+| Diagram plan/provenance | `source/data/visuals-joshua-01-04.json` |
+| Actual painting review, when performed | `source/data/artwork-validation-joshua-01-04.json` |
+| Finished chapter paintings, when produced | `assets/paintings/joshua-01.jpg` through `joshua-04.jpg` |
+| This continuity record | `docs/handoffs/06-joshua.md` |
+
+Record exact proposed `assets/joshua-*.svg` names before creating diagrams. The shared readiness document defines schemas, visual acceptance and private bundle/restore requirements. The coordinator assigns independent review and any additional review-file path; an author’s initial audit is not independent review. Shared scripts/configuration, global registrations, navigation, edition metadata and aggregate/release outputs remain coordinator-owned.
 
 | Checkpoint field | Current state |
 |---|---|
-| Last tested chapter milestone / commit | None; detailed expansion not started |
-| Changes committed and pushed | This handoff is maintained on the migration branch; inspect live history |
-| New asset/master inventory | None created by this checkpoint |
-| Private incremental bundle / checksum / restore test | None created; historical 1.3.0 archive remains the preserved baseline |
-| Integration notes | Await coordinator assignment; no shared output generated |
+| Integrated baseline | `2d580dc1f0c2f819d7e196d1d40e283d6363155e` on `main` |
+| Actual pilot branch/worktree/worker | Not established; reserved role only |
+| Last tested chapter milestone / commit | None; drafting awaits preparation |
+| Publication of this handoff | Part of the coordinator documentation checkpoint after integration; inspect live history for its actual published SHA |
+| New asset/master inventory | None |
+| Private incremental bundle / checksum / restore test | None; first new-asset milestone must record actual preservation and any gaps |
+| Integration notes | Book-specific fragments only; no shared output or new release generated |
