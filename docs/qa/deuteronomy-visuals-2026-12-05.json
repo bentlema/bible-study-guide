@@ -1,0 +1,3655 @@
+{
+  "schema_version": 1,
+  "milestone": "Deuteronomy 1–4 visual production and independent visual review",
+  "date": "2026-12-05",
+  "timezone": "America/Boise",
+  "owner": "/root",
+  "status": "book-published-visuals-accepted",
+  "coordination_content_start": "d90bc449a996a2abf1e4208e87f3e9b176002585",
+  "book_content_start": "811a67ea0af78399434df9b20944bf410816e4c7",
+  "ownership": {
+    "book": [
+      "assets/paintings/deuteronomy-01.jpg",
+      "assets/paintings/deuteronomy-02.jpg",
+      "assets/paintings/deuteronomy-03.jpg",
+      "assets/paintings/deuteronomy-04.jpg",
+      "assets/deuteronomy-01-04-covenant-journey.svg",
+      "source/data/artwork-plan-deuteronomy-01-04.json",
+      "source/data/visuals-deuteronomy-01-04.json",
+      "source/data/artwork-validation-deuteronomy-01-04.json",
+      "docs/handoffs/05-deuteronomy.md"
+    ],
+    "coordinator": [
+      "docs/PROJECT-CONTEXT.md",
+      "docs/STATUS.md",
+      "docs/WORKFLOW.md",
+      "source/PROJECT-PLAN.md",
+      "docs/handoffs/00-coordination.md",
+      "docs/handoffs/05-deuteronomy.md",
+      "docs/PILOT-TEACHER-COMPARISON.md",
+      "docs/ASSET-INVENTORY.md",
+      "docs/qa/deuteronomy-visuals-2026-12-05.json",
+      "source/scripts/generate-deuteronomy-01-04-visuals.mjs",
+      "docs/BUILD-VALIDATION.md",
+      "docs/PILOT-READINESS.md",
+      "docs/PILOT-REVIEW.md"
+    ],
+    "declared_before_edits": true,
+    "delegates": {
+      "paintings": "/root",
+      "diagram": "/root/diagram_producer",
+      "independent_visual_review": "/root/visual_reviewer",
+      "generator_evidence_preservation_review": "/root/evidence_reviewer"
+    }
+  },
+  "publication": {
+    "book": {
+      "branch": "book/05-deuteronomy",
+      "commit": "13771f2371a65e302b4430899739d676a854b6c8",
+      "parent": "811a67ea0af78399434df9b20944bf410816e4c7",
+      "tree": "94095f505361802cfff95a197ca8ca3e3e4bef12",
+      "local_candidate_commit": "af52c864e17ac028819681ef93e07c2292306c1c",
+      "expected_prior_head": "811a67ea0af78399434df9b20944bf410816e4c7",
+      "method": "Connected GitHub Git-data API; exact reviewed blobs/tree; expected-head update with force:false",
+      "commit_parent_tree_fetched_and_verified": true,
+      "live_ref_verified": true,
+      "verified_utc": "2026-12-05T14:12:28.649Z",
+      "blobs": [
+        {
+          "path": "assets/paintings/deuteronomy-01.jpg",
+          "sha": "0d8884ed557bcac52b32e94ef77868ca07a82ed4",
+          "bytes": 1213140
+        },
+        {
+          "path": "assets/paintings/deuteronomy-02.jpg",
+          "sha": "b45c1744252af245e49edf5f55ad264423191a8a",
+          "bytes": 1198593
+        },
+        {
+          "path": "assets/paintings/deuteronomy-03.jpg",
+          "sha": "9bc5805d14c876c3270a00da621870ec2d303e9e",
+          "bytes": 1054668
+        },
+        {
+          "path": "assets/paintings/deuteronomy-04.jpg",
+          "sha": "3e6bb5e54a7ce192a80090c8cbdb5acf8f030465",
+          "bytes": 1080058
+        },
+        {
+          "path": "assets/deuteronomy-01-04-covenant-journey.svg",
+          "sha": "23717c2b09c97529368bed1c8eca9a38290b2bf6",
+          "bytes": 29196
+        },
+        {
+          "path": "source/data/artwork-plan-deuteronomy-01-04.json",
+          "sha": "f95f84aa6991b2104cb5fb0c4a887f5eb907349b",
+          "bytes": 20074
+        },
+        {
+          "path": "source/data/visuals-deuteronomy-01-04.json",
+          "sha": "ef98dbd1df7b7bbabd15f8278e99a3b0b3ec0a95",
+          "bytes": 9354
+        },
+        {
+          "path": "source/data/artwork-validation-deuteronomy-01-04.json",
+          "sha": "8c7974d24e906421daa5ca7dc2e4ffa4b24f3248",
+          "bytes": 30345
+        },
+        {
+          "path": "docs/handoffs/05-deuteronomy.md",
+          "sha": "2818e8e57bd6515e1f8e1ff20abd327753121986",
+          "bytes": 33202
+        }
+      ]
+    },
+    "coordinator": {
+      "branch": "main",
+      "expected_prior_head": "d90bc449a996a2abf1e4208e87f3e9b176002585",
+      "policy": "Publish only the independently reviewed candidate tree with expected-head check and no force; verify actual containing commit/ref/parent/tree after publication and retain the final receipt/continuation prompt without a self-referential hash."
+    }
+  },
+  "live_book_checkpoints": {
+    "book/04-numbers": "26bc82b0fc09135e85557f21bd5e6f650559f686",
+    "book/05-deuteronomy": "13771f2371a65e302b4430899739d676a854b6c8",
+    "book/06-joshua": "ac5e0f417804639c94a287b6aad365c18f0657b8"
+  },
+  "production": {
+    "paintings": [
+      {
+        "id": "deuteronomy-01",
+        "revision": 0,
+        "master": {
+          "path": "masters/deuteronomy-01.png",
+          "bytes": 3832103,
+          "sha256": "97a853db420785ff88fe5f66d4e4f455f37f3a2426b3a081d094aed7627b4aa1",
+          "original_generation_identity": "exec-b13499b5-b32d-477d-9d00-bce0aec40392.png"
+        },
+        "reader": {
+          "path": "assets/paintings/deuteronomy-01.jpg",
+          "bytes": 1213140,
+          "sha256": "ba5c6ba925eb9589a068b95dbdbefb6f42181dce89c9404c73dd8879eca4135e",
+          "dimensions": [
+            1672,
+            941
+          ]
+        },
+        "conversion": {
+          "tool": "Pillow",
+          "operation": "RGB JPEG encoding",
+          "quality": 95,
+          "subsampling": 0,
+          "optimize": true,
+          "pixel_resize_crop_or_retouch": false
+        },
+        "prompt_sha256": "bc861a0bf41af861c89031931d04567fbac808a3a073003ce1081e73d6cea34c",
+        "calls": 1
+      },
+      {
+        "id": "deuteronomy-02",
+        "revision": 0,
+        "master": {
+          "path": "masters/deuteronomy-02.png",
+          "bytes": 3815195,
+          "sha256": "ca4db35a5e9400c61131a5cbc2c9e61c3151f777f7ed79ab81aae485e6648609",
+          "original_generation_identity": "exec-79efc624-0fc9-47f7-a771-1ee46f1fffb2.png"
+        },
+        "reader": {
+          "path": "assets/paintings/deuteronomy-02.jpg",
+          "bytes": 1198593,
+          "sha256": "3dd7218b003f69244cda98149f13bd111d8377baec177fdeb3d4d17cb8d92663",
+          "dimensions": [
+            1672,
+            941
+          ]
+        },
+        "conversion": {
+          "tool": "Pillow",
+          "operation": "RGB JPEG encoding",
+          "quality": 95,
+          "subsampling": 0,
+          "optimize": true,
+          "pixel_resize_crop_or_retouch": false
+        },
+        "prompt_sha256": "6e28d8741f0ac9dbec66b16c1dbb8562037b013df35fc12348de746439c32202",
+        "calls": 1
+      },
+      {
+        "id": "deuteronomy-03",
+        "revision": 0,
+        "master": {
+          "path": "masters/deuteronomy-03.png",
+          "bytes": 3460967,
+          "sha256": "d0034dc7238014b39bb622d1a29aa620ed4e49210f157bbd26a852a86e93f1e4",
+          "original_generation_identity": "exec-e7008471-ab23-47d4-b4d4-effdaee0f214.png"
+        },
+        "reader": {
+          "path": "assets/paintings/deuteronomy-03.jpg",
+          "bytes": 1054668,
+          "sha256": "1cfc99df054678226ea26801aedc9f24ac594151d7d9291374124c763df1861e",
+          "dimensions": [
+            1672,
+            941
+          ]
+        },
+        "conversion": {
+          "tool": "Pillow",
+          "operation": "RGB JPEG encoding",
+          "quality": 95,
+          "subsampling": 0,
+          "optimize": true,
+          "pixel_resize_crop_or_retouch": false
+        },
+        "prompt_sha256": "e97ab96daa05c6712c86d49b225d1c25907a55148361d5e773d82167afc6d18f",
+        "calls": 1
+      },
+      {
+        "id": "deuteronomy-04",
+        "revision": 0,
+        "master": {
+          "path": "masters/deuteronomy-04.png",
+          "bytes": 3525669,
+          "sha256": "4e78cd6021b20dbf27e712ef8171a286a861f4b09248f0649be77fc97f4f18f2",
+          "original_generation_identity": "exec-6ea390d3-1071-4a51-9634-d41d69a79fc1.png"
+        },
+        "reader": {
+          "path": "assets/paintings/deuteronomy-04.jpg",
+          "bytes": 1080058,
+          "sha256": "3a39dc5abce49c8e92ff445361d04f7b4ef9bfabf383b5457ae4c1b65757116a",
+          "dimensions": [
+            1672,
+            941
+          ]
+        },
+        "conversion": {
+          "tool": "Pillow",
+          "operation": "RGB JPEG encoding",
+          "quality": 95,
+          "subsampling": 0,
+          "optimize": true,
+          "pixel_resize_crop_or_retouch": false
+        },
+        "prompt_sha256": "0df11186466d21b9accb6456062cc2248cad3f7ce6c050ce96535f630e122e73",
+        "calls": 1
+      }
+    ],
+    "image_tool_calls": 4,
+    "generations": 4,
+    "edits": 0,
+    "reported_model": null,
+    "reported_cost": null,
+    "reported_credit_consumption": null,
+    "consumption_limit": "No image-model identity, cost, credits, budget or balance inferred.",
+    "diagram": {
+      "producer": "/root/diagram_producer",
+      "produced": "2026-12-05",
+      "timezone": "America/Boise",
+      "recorded_utc": "2026-12-05T13:59:47.321671+00:00",
+      "content_start_commit": "811a67ea0af78399434df9b20944bf410816e4c7",
+      "coordination_start_commit": "d90bc449a996a2abf1e4208e87f3e9b176002585",
+      "owned_paths": {
+        "coordinator": [
+          "source/scripts/generate-deuteronomy-01-04-visuals.mjs"
+        ],
+        "book": [
+          "assets/deuteronomy-01-04-covenant-journey.svg"
+        ]
+      },
+      "source_scope": {
+        "manuscripts_read": [
+          "source/deuteronomy-chapters/01.md",
+          "source/deuteronomy-chapters/02.md",
+          "source/deuteronomy-chapters/03.md",
+          "source/deuteronomy-chapters/04.md"
+        ],
+        "plan_read": "source/data/visuals-deuteronomy-01-04.json",
+        "scripture_read": [
+          "Deuteronomy 1:1-46",
+          "Deuteronomy 2:1-37",
+          "Deuteronomy 3:1-29",
+          "Deuteronomy 4:1-49",
+          "Numbers 20:14-21"
+        ],
+        "assigned_verses": 161,
+        "supporting_verses": 8,
+        "unique_verses": 169,
+        "teacher_sources_reviewed": 0
+      },
+      "generator": {
+        "path": "source/scripts/generate-deuteronomy-01-04-visuals.mjs",
+        "bytes": 11313,
+        "sha256": "3473e3901b1beeedb7c8cd7dc98819226414ee33c5cc81d07b4bb70e29e85e83"
+      },
+      "asset": {
+        "path": "assets/deuteronomy-01-04-covenant-journey.svg",
+        "bytes": 29196,
+        "sha256": "4f2e7c11e0972b9215e1d0355da9fb0221a3f63beead588ccec9534177e5ac45",
+        "dimensions": [
+          1560,
+          2730
+        ]
+      },
+      "render": {
+        "filename": "deuteronomy-01-04-covenant-journey.png",
+        "bytes": 1039257,
+        "sha256": "282c600f446e6776dee45bdb926b796dd86879ac11cf900009b19f9e2d45b7c1",
+        "dimensions": [
+          1560,
+          2730
+        ],
+        "renderer": "Inkscape 1.4 (e7c3feb100, 2024-10-09)"
+      },
+      "commands": {
+        "generation": "node source/scripts/generate-deuteronomy-01-04-visuals.mjs --output-dir <book-worktree>/assets",
+        "render": "inkscape <book-worktree>/assets/deuteronomy-01-04-covenant-journey.svg --export-type=png --export-filename=<private-evidence>/deuteronomy-01-04-covenant-journey.png",
+        "bounds": "inkscape <book-worktree>/assets/deuteronomy-01-04-covenant-journey.svg --query-all",
+        "repeat": "node source/scripts/generate-deuteronomy-01-04-visuals.mjs --output-dir <private-evidence>/reproduced"
+      },
+      "checks": {
+        "svg_parses": true,
+        "text_elements": 118,
+        "external_resources": 0,
+        "text_bounds_checked": 117,
+        "text_outside_canvas": [],
+        "repeat_byte_identical": true,
+        "all_text_within_canvas": true
+      },
+      "producer_visual_inspection": {
+        "actual_render_inspected": true,
+        "inspection_count": 3,
+        "final_observations": [
+          "Eight historical/teaching cards and four prospective stages are readable without observed overlap or clipping.",
+          "Eleven-day bracket links Horeb and Kadesh and is marked as a route statement. Thirty-eight-year bracket spans Kadesh through Zered, surrounding Seir/Moab. Forty-year wider summary is standalone, without a route connector.",
+          "Seir/Moab, Zered, Ammon, Sihon/Og, eastern allotments and Moab teaching are distinct. Arrows are limited explicitly to selected-passage reading order.",
+          "The prospective panel has separate spacing, border and palette, with no arrow from history. Heart/soul seeking and finding, conditional turning/obedience, mercy and oath are explicit.",
+          "No external artwork, map, coordinates or worship image; no precise itinerary, added sale/treaty, modern date or automatic historical correspondence."
+        ],
+        "production_revisions": [
+          {
+            "id": "DEU-DIAGRAM-PROD-001",
+            "finding": "Historical card text sat too close to bottom borders in first render.",
+            "resolution": "Moved body baselines upward and reduced line pitch; inspected final render."
+          },
+          {
+            "id": "DEU-DIAGRAM-PROD-002",
+            "finding": "One 40-year sidebar line extended slightly beyond its card.",
+            "resolution": "Rewrapped text and enlarged sidebar card; inspected final render."
+          },
+          {
+            "id": "DEU-DIAGRAM-PROD-003",
+            "finding": "First prospective seeking summary did not explicitly include finding in 4:29.",
+            "resolution": "Added explicit if-seeking/finding and if-turning/obedience statements with anchors; inspected final render."
+          }
+        ],
+        "independent_visual_acceptance": "Pending /root/visual_reviewer; producer inspection is not independent acceptance."
+      },
+      "generator_review_finding": {
+        "reviewer": "/root/evidence_reviewer",
+        "finding": "Initial existsSync check followed dangling output symlink.",
+        "resolution": "Changed to lstatSync with throwIfNoEntry:false, rejecting every existing non-regular path; independent recheck pending."
+      },
+      "protected_input_identities": [
+        {
+          "path": "source/data/TEXT-PCE.txt",
+          "bytes": 4492936,
+          "sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5",
+          "equals_starting_bytes_at_production": true
+        },
+        {
+          "path": "source/data/review-deuteronomy-01-04.json",
+          "bytes": 26315,
+          "sha256": "68e6475af4ac162586dc63eb1da88f88b64d5fa92a4e5b65b806857b1b13e11d",
+          "equals_starting_bytes_at_production": true
+        },
+        {
+          "path": "source/data/comparison-deuteronomy-01-04.json",
+          "bytes": 94767,
+          "sha256": "42c57e7beca0d1248eeba6695a5a106d6fbd30699f1004eb15fc6d514e8df142",
+          "equals_starting_bytes_at_production": true
+        },
+        {
+          "path": "source/data/visuals-deuteronomy-01-04.json",
+          "bytes": 2440,
+          "sha256": "5181f172441d76cd528c2dc79a57ab7fd39728475f579d9c93ae06cde6c6ecc5",
+          "equals_starting_bytes_at_production": true
+        },
+        {
+          "path": "source/deuteronomy-chapters/01.md",
+          "bytes": 11071,
+          "sha256": "34751ca1a694ca30e7bb16bc8380a674e0b2baa639a34258c465c531f6539e0b",
+          "equals_starting_bytes_at_production": true
+        },
+        {
+          "path": "source/deuteronomy-chapters/02.md",
+          "bytes": 11815,
+          "sha256": "d839fd5233fe1a0199577bbc592b50247e0c0b7e6147a7fac030f12ed5e1caed",
+          "equals_starting_bytes_at_production": true
+        },
+        {
+          "path": "source/deuteronomy-chapters/03.md",
+          "bytes": 10875,
+          "sha256": "ab2cba156d098a589e361e02a7562654216ede1fa03b8243140c7b1a5f44e2f1",
+          "equals_starting_bytes_at_production": true
+        },
+        {
+          "path": "source/deuteronomy-chapters/04.md",
+          "bytes": 15429,
+          "sha256": "e7839adbbd822a8ca18c2d9b2e201a7c21d412666cf01dcc56e4a069d6f4dfdd",
+          "equals_starting_bytes_at_production": true
+        }
+      ],
+      "limitations": [
+        "One standalone SVG generated and rendered; no offline chapter-edition, HTML/PDF, full integration or release.",
+        "GTK/Pango object-wrapper warnings accompanied successful Inkscape exports; actual PNG and bounds output inspected.",
+        "Historical review/comparison dispositions unchanged; DEU-REV-005/006 remain minor/deferred.",
+        "No image-generation tool used for the deterministic diagram; no model, cost or consumption inferred."
+      ]
+    },
+    "vidiq_calls": 0,
+    "new_teacher_content_accessed": false,
+    "source_scope": "Actual current plans/manuscripts/KJV; no new teacher access, visual source borrowing or old failed access repeated.",
+    "record_context": "The embedded diagram production record is preserved verbatim as the time-of-production snapshot. Its pending independent-acceptance and generator-recheck strings, and its input identities at production, describe that earlier point. The separately attributed independent_visual_review and final generator review_gates record the later accepted assets and completed checks; no frozen producer record is rewritten."
+  },
+  "independent_visual_review": {
+    "schema_version": 1,
+    "reviewer": "/root/visual_reviewer",
+    "book": "Deuteronomy",
+    "chapters": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "reviewed": "2026-12-05",
+    "timezone": "America/Boise",
+    "scope": "Four exact final JPEGs and one rendered deterministic SVG independently inspected against actual plans, manuscripts, historical review/comparison limitations and Scripture.",
+    "scripture_read": [
+      "Deuteronomy 1:1-46",
+      "Deuteronomy 2:1-37",
+      "Deuteronomy 3:1-29",
+      "Deuteronomy 4:1-49",
+      "Exodus 20:4-6",
+      "Numbers 14:28-35",
+      "Numbers 20:1-21",
+      "Numbers 32:20-33",
+      "Deuteronomy 30:1-10",
+      "Deuteronomy 34:1-8",
+      "Joshua 1:12-18"
+    ],
+    "scripture_read_counts": {
+      "assigned_unique_verses": 161,
+      "supporting_unique_verses": 71,
+      "total_unique_verses": 232
+    },
+    "reviews": [
+      {
+        "path": "visual-review/paintings-review.json",
+        "bytes": 14295,
+        "sha256": "f7fd93ece851f1869483c60e1b6c266d13e3e33ffadecc46211a69107c9898a4"
+      },
+      {
+        "path": "visual-review/diagram-review.json",
+        "bytes": 10732,
+        "sha256": "eaaf6948d79f7abd13eff5656cb35292362dd0e00fb8c2343ad2611310a7ba34"
+      }
+    ],
+    "accepted_paintings": [
+      {
+        "id": "deuteronomy-01",
+        "path": "assets/paintings/deuteronomy-01.jpg",
+        "bytes": 1213140,
+        "sha256": "ba5c6ba925eb9589a068b95dbdbefb6f42181dce89c9404c73dd8879eca4135e"
+      },
+      {
+        "id": "deuteronomy-02",
+        "path": "assets/paintings/deuteronomy-02.jpg",
+        "bytes": 1198593,
+        "sha256": "3dd7218b003f69244cda98149f13bd111d8377baec177fdeb3d4d17cb8d92663"
+      },
+      {
+        "id": "deuteronomy-03",
+        "path": "assets/paintings/deuteronomy-03.jpg",
+        "bytes": 1054668,
+        "sha256": "1cfc99df054678226ea26801aedc9f24ac594151d7d9291374124c763df1861e"
+      },
+      {
+        "id": "deuteronomy-04",
+        "path": "assets/paintings/deuteronomy-04.jpg",
+        "bytes": 1080058,
+        "sha256": "3a39dc5abce49c8e92ff445361d04f7b4ef9bfabf383b5457ae4c1b65757116a"
+      }
+    ],
+    "accepted_diagrams": [
+      {
+        "path": "assets/deuteronomy-01-04-covenant-journey.svg",
+        "bytes": 29196,
+        "sha256": "4f2e7c11e0972b9215e1d0355da9fb0221a3f63beead588ccec9534177e5ac45"
+      }
+    ],
+    "render_inspected": {
+      "path": "diagram/deuteronomy-01-04-covenant-journey.png",
+      "bytes": 1039257,
+      "sha256": "282c600f446e6776dee45bdb926b796dd86879ac11cf900009b19f9e2d45b7c1"
+    },
+    "findings": [],
+    "result": "accepted-four-paintings-and-one-diagram",
+    "summary": {
+      "paintings_inspected_and_accepted": 4,
+      "rendered_diagrams_inspected_and_accepted": 1,
+      "new_independent_visual_findings": 0,
+      "producer_visual_corrections_seen_in_final_state": 3,
+      "historical_editorial_findings_resolved": 0
+    },
+    "historical_findings_preserved": [
+      {
+        "id": "DEU-REV-005",
+        "severity": "minor",
+        "status": "deferred",
+        "reason": "The images do not establish a supplies-only reconciliation or invent transactions; Deuteronomy 2:28–29 remains qualified beside Numbers 20:14–21."
+      },
+      {
+        "id": "DEU-REV-006",
+        "severity": "minor",
+        "status": "deferred",
+        "reason": "The teaching scene shows no divine form or image offered for worship, but does not settle the distribution nuance of Deuteronomy 4:19."
+      }
+    ],
+    "limitations": [
+      "Exact-identity acceptance by one separately assigned AI reviewer; not human certification.",
+      "Three producer corrections are not retroactively claimed as independently discovered findings.",
+      "Historical manuscript/review/comparison bytes and deferred editorial findings are not changed or closed by this visual review.",
+      "No offline chapter-edition rendering, release validation, generation-budget/model inference or durable-copy acceptance is implied."
+    ]
+  },
+  "historical_editorial_review": {
+    "assigned_verses": 432,
+    "resolved": 13,
+    "deferred": 10,
+    "blocking": 0,
+    "major_deferred": [
+      "NUM-REV-006"
+    ],
+    "unchanged": true,
+    "deuteronomy_findings": [
+      {
+        "id": "DEU-REV-005",
+        "severity": "minor",
+        "status": "deferred"
+      },
+      {
+        "id": "DEU-REV-006",
+        "severity": "minor",
+        "status": "deferred"
+      }
+    ]
+  },
+  "preserved_book_inputs": [
+    {
+      "path": "source/deuteronomy-chapters/01.md",
+      "bytes": 11071,
+      "sha256": "34751ca1a694ca30e7bb16bc8380a674e0b2baa639a34258c465c531f6539e0b"
+    },
+    {
+      "path": "source/deuteronomy-chapters/02.md",
+      "bytes": 11815,
+      "sha256": "d839fd5233fe1a0199577bbc592b50247e0c0b7e6147a7fac030f12ed5e1caed"
+    },
+    {
+      "path": "source/deuteronomy-chapters/03.md",
+      "bytes": 10875,
+      "sha256": "ab2cba156d098a589e361e02a7562654216ede1fa03b8243140c7b1a5f44e2f1"
+    },
+    {
+      "path": "source/deuteronomy-chapters/04.md",
+      "bytes": 15429,
+      "sha256": "e7839adbbd822a8ca18c2d9b2e201a7c21d412666cf01dcc56e4a069d6f4dfdd"
+    },
+    {
+      "path": "source/data/review-deuteronomy-01-04.json",
+      "bytes": 26315,
+      "sha256": "68e6475af4ac162586dc63eb1da88f88b64d5fa92a4e5b65b806857b1b13e11d"
+    },
+    {
+      "path": "source/data/comparison-deuteronomy-01-04.json",
+      "bytes": 94767,
+      "sha256": "42c57e7beca0d1248eeba6695a5a106d6fbd30699f1004eb15fc6d514e8df142"
+    },
+    {
+      "path": "source/data/deuteronomy-audit-01-04.json",
+      "bytes": 32683,
+      "sha256": "cbd47a31ee146c15b07c43d8e9325742e2492e01cba9b35e141bd7e2a278c813"
+    },
+    {
+      "path": "source/data/research-deuteronomy-01-04.json",
+      "bytes": 9779,
+      "sha256": "4b7bc721cff47d2a9dcf81433327b3b7735b7640eab0511f4998a71adbd02e3b"
+    },
+    {
+      "path": "source/data/prophecy-deuteronomy-01-04.json",
+      "bytes": 5804,
+      "sha256": "8604380e7b9b4336e2482a4a96178e6cac46f2d0a6747be7398449417f6a5e2f"
+    },
+    {
+      "path": "source/data/TEXT-PCE.txt",
+      "bytes": 4492936,
+      "sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5"
+    },
+    {
+      "path": "source/data/edition-config.json",
+      "bytes": 4929,
+      "sha256": "68d000e54c83dc58f4219a4c4b92bb157054e69f014a5107a68a1f1a43971054"
+    },
+    {
+      "path": "source/data/prophecy-register.json",
+      "bytes": 723860,
+      "sha256": "8957f1ad1c238a739ace157d789e3fb7c3d1f96beb53439584f3f0b8c80695c6"
+    }
+  ],
+  "selected_source_comparisons": {
+    "Numbers": {
+      "teaching_content_sources": 2,
+      "access_only_entries": 7,
+      "comparisons": 5,
+      "deferred": 6
+    },
+    "Deuteronomy": {
+      "teaching_content_sources": 3,
+      "access_only_entries": 7,
+      "comparisons": 6,
+      "deferred": 2
+    },
+    "Joshua": {
+      "teaching_content_sources": 3,
+      "access_only_entries": 10,
+      "comparisons": 5,
+      "deferred": 2
+    },
+    "scope": "All actual source-specific locators, qualifiers and limitations remain in unchanged book comparison records. No whole chapter/session/series or audiovisual comparison is added."
+  },
+  "validation": {
+    "command": "node source/scripts/validate-pilot.mjs --book Deuteronomy --chapters 1-4 --report-dir <outside-repository>",
+    "exit_code": 0,
+    "raw_report_sha256": "07d8031fdee23028752f45ff5426ba64c5bed99042329333d6f6d24031cd562b",
+    "raw_report_private_path": "BSG-DEU-01-04-VISUALS-2026-12-05:validation/pilot-deuteronomy-1-4.json",
+    "result": {
+      "validation_mode": "pilot-draft",
+      "status": "PASS",
+      "book": "Deuteronomy",
+      "chapters": {
+        "start": 1,
+        "end": 4
+      },
+      "expected_verses": 161,
+      "reading_map_verses": 161,
+      "reviewed_verses": 161,
+      "complete_book": false,
+      "release_ready": false,
+      "reference_strings_checked": 430,
+      "kjv_sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5",
+      "files_checked": [
+        {
+          "path": "assets/deuteronomy-01-04-covenant-journey.svg",
+          "bytes": 29196,
+          "sha256": "4f2e7c11e0972b9215e1d0355da9fb0221a3f63beead588ccec9534177e5ac45"
+        },
+        {
+          "path": "assets/kjv-data.js",
+          "bytes": 4409101,
+          "sha256": "bb35796b232a41e23c8e323092873a45889063383ce5d44ebc70a34d4b20e26d"
+        },
+        {
+          "path": "assets/paintings/deuteronomy-01.jpg",
+          "bytes": 1213140,
+          "sha256": "ba5c6ba925eb9589a068b95dbdbefb6f42181dce89c9404c73dd8879eca4135e"
+        },
+        {
+          "path": "assets/paintings/deuteronomy-02.jpg",
+          "bytes": 1198593,
+          "sha256": "3dd7218b003f69244cda98149f13bd111d8377baec177fdeb3d4d17cb8d92663"
+        },
+        {
+          "path": "assets/paintings/deuteronomy-03.jpg",
+          "bytes": 1054668,
+          "sha256": "1cfc99df054678226ea26801aedc9f24ac594151d7d9291374124c763df1861e"
+        },
+        {
+          "path": "assets/paintings/deuteronomy-04.jpg",
+          "bytes": 1080058,
+          "sha256": "3a39dc5abce49c8e92ff445361d04f7b4ef9bfabf383b5457ae4c1b65757116a"
+        },
+        {
+          "path": "source/data/artwork-plan-deuteronomy-01-04.json",
+          "bytes": 20074,
+          "sha256": "d635d74c5369c2393107e9290eacc164c785ff9df2fd690d051d6162f7ac39fa"
+        },
+        {
+          "path": "source/data/artwork-plan.json",
+          "bytes": 239558,
+          "sha256": "8687f3670baa028c4d5020f2a1ba8153bd6ec785e0e05000d0d58a344f850267"
+        },
+        {
+          "path": "source/data/artwork-validation-deuteronomy-01-04.json",
+          "bytes": 30345,
+          "sha256": "612576d99945c13debe90ef1f9094c7bc8807c55912d5e61b782ae80fb0b2350"
+        },
+        {
+          "path": "source/data/deuteronomy-audit-01-04.json",
+          "bytes": 32683,
+          "sha256": "cbd47a31ee146c15b07c43d8e9325742e2492e01cba9b35e141bd7e2a278c813"
+        },
+        {
+          "path": "source/data/prophecy-deuteronomy-01-04.json",
+          "bytes": 5804,
+          "sha256": "8604380e7b9b4336e2482a4a96178e6cac46f2d0a6747be7398449417f6a5e2f"
+        },
+        {
+          "path": "source/data/prophecy-register.json",
+          "bytes": 723860,
+          "sha256": "8957f1ad1c238a739ace157d789e3fb7c3d1f96beb53439584f3f0b8c80695c6"
+        },
+        {
+          "path": "source/data/research-deuteronomy-01-04.json",
+          "bytes": 9779,
+          "sha256": "4b7bc721cff47d2a9dcf81433327b3b7735b7640eab0511f4998a71adbd02e3b"
+        },
+        {
+          "path": "source/data/TEXT-PCE.txt",
+          "bytes": 4492936,
+          "sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5"
+        },
+        {
+          "path": "source/data/visuals-deuteronomy-01-04.json",
+          "bytes": 9354,
+          "sha256": "a481f1dc967e443a2b098b301df4c36616080206deb2763c6c6c592687402ff4"
+        },
+        {
+          "path": "source/deuteronomy-chapters/01.md",
+          "bytes": 11071,
+          "sha256": "34751ca1a694ca30e7bb16bc8380a674e0b2baa639a34258c465c531f6539e0b"
+        },
+        {
+          "path": "source/deuteronomy-chapters/02.md",
+          "bytes": 11815,
+          "sha256": "d839fd5233fe1a0199577bbc592b50247e0c0b7e6147a7fac030f12ed5e1caed"
+        },
+        {
+          "path": "source/deuteronomy-chapters/03.md",
+          "bytes": 10875,
+          "sha256": "ab2cba156d098a589e361e02a7562654216ede1fa03b8243140c7b1a5f44e2f1"
+        },
+        {
+          "path": "source/deuteronomy-chapters/04.md",
+          "bytes": 15429,
+          "sha256": "e7839adbbd822a8ca18c2d9b2e201a7c21d412666cf01dcc56e4a069d6f4dfdd"
+        },
+        {
+          "path": "validator:assets/app.js",
+          "bytes": 7180,
+          "sha256": "d1272a6f1bf2013af78d3c5514268b4c5cac4285f84e3f878beb4ae9e731068c"
+        }
+      ],
+      "pending": [
+        "teacher_comparison",
+        "independent_editorial_review",
+        "chapter_edition_rendering",
+        "private_asset_backup_restore",
+        "artwork_generation_review"
+      ],
+      "scope": "Structural validation of only the selected manuscript, initial audit, source records, register proposals and visual plans. An initial author audit is not independent editorial review. Source metadata cannot prove a source was read or that an attribution is accurate. Reference scanning covers fully named citations and their numeric continuations; ambiguous shorthand still needs human review. Asset metadata does not certify visual accuracy, backup copies or restoration. No edition, release or completed book is asserted.",
+      "issues": [],
+      "errors": [],
+      "assigned_chapters": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "valid_reading_maps": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "valid_audits": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "draft_fragments": {
+        "audit": "source/data/deuteronomy-audit-01-04.json",
+        "research": "source/data/research-deuteronomy-01-04.json",
+        "prophecy": "source/data/prophecy-deuteronomy-01-04.json",
+        "art": "source/data/artwork-plan-deuteronomy-01-04.json",
+        "visuals": "source/data/visuals-deuteronomy-01-04.json",
+        "review": "source/data/artwork-validation-deuteronomy-01-04.json"
+      },
+      "artwork_status_counts": {
+        "planned": 0,
+        "generated": 0,
+        "reviewed": 4
+      }
+    },
+    "implementation_identities": [
+      {
+        "path": "source/scripts/validate-pilot.mjs",
+        "bytes": 35160,
+        "sha256": "7570968a9635ed95c0386bcca1116672a3a670a9329fc4019c3267b072928c62"
+      },
+      {
+        "path": "source/scripts/scripture.mjs",
+        "bytes": 1112,
+        "sha256": "d090114eecbec53138aaa3924ea74702c20856df59f349ff10689c2d0e6cf6b9"
+      },
+      {
+        "path": "assets/app.js",
+        "bytes": 7180,
+        "sha256": "d1272a6f1bf2013af78d3c5514268b4c5cac4285f84e3f878beb4ae9e731068c"
+      }
+    ],
+    "reuse_basis": "The 20 exact inputs and three implementation identities remain identical after the report; the later handoff is outside validator inputs. Generic pending labels were not changed."
+  },
+  "review_gates": {
+    "generator-review-final": {
+      "reviewer": "/root/evidence_reviewer",
+      "date": "2026-12-05",
+      "timezone": "America/Boise",
+      "scope": "Independent generator code and behavior review; no image or render acceptance claimed. Temporary probe outputs only; repository was read-only.",
+      "generator": {
+        "path": "source/scripts/generate-deuteronomy-01-04-visuals.mjs",
+        "bytes": 11313,
+        "sha256": "3473e3901b1beeedb7c8cd7dc98819226414ee33c5cc81d07b4bb70e29e85e83"
+      },
+      "asset": {
+        "path": "assets/deuteronomy-01-04-covenant-journey.svg",
+        "bytes": 29196,
+        "sha256": "4f2e7c11e0972b9215e1d0355da9fb0221a3f63beead588ccec9534177e5ac45"
+      },
+      "checks": [
+        {
+          "id": "syntax",
+          "passed": true,
+          "evidence": {
+            "exit": 0
+          }
+        },
+        {
+          "id": "help-without-writes",
+          "passed": true,
+          "evidence": {
+            "exit": 0
+          }
+        },
+        {
+          "id": "invalid-arguments-fail-without-writes",
+          "passed": true,
+          "evidence": [
+            {
+              "args": [],
+              "exit": 2,
+              "no_output_created": true
+            },
+            {
+              "args": [
+                "--unknown",
+                "output"
+              ],
+              "exit": 2,
+              "no_output_created": true
+            },
+            {
+              "args": [
+                "--output-dir"
+              ],
+              "exit": 2,
+              "no_output_created": true
+            },
+            {
+              "args": [
+                "--output-dir",
+                "a",
+                "--output-dir",
+                "b"
+              ],
+              "exit": 2,
+              "no_output_created": true
+            }
+          ]
+        },
+        {
+          "id": "first-scoped-output-and-receipt",
+          "passed": true,
+          "evidence": {
+            "exit": 0,
+            "asset": {
+              "filename": "deuteronomy-01-04-covenant-journey.svg",
+              "bytes": 29196,
+              "sha256": "4f2e7c11e0972b9215e1d0355da9fb0221a3f63beead588ccec9534177e5ac45"
+            }
+          }
+        },
+        {
+          "id": "second-scoped-output-and-receipt",
+          "passed": true,
+          "evidence": {
+            "exit": 0,
+            "asset": {
+              "filename": "deuteronomy-01-04-covenant-journey.svg",
+              "bytes": 29196,
+              "sha256": "4f2e7c11e0972b9215e1d0355da9fb0221a3f63beead588ccec9534177e5ac45"
+            }
+          }
+        },
+        {
+          "id": "regular-output-repeated-and-unrelated-file-preserved",
+          "passed": true,
+          "evidence": {
+            "exit": 0
+          }
+        },
+        {
+          "id": "independent-runs-and-final-book-asset-byte-identical",
+          "passed": true,
+          "evidence": {
+            "sha256": "4f2e7c11e0972b9215e1d0355da9fb0221a3f63beead588ccec9534177e5ac45",
+            "bytes": 29196
+          }
+        },
+        {
+          "id": "valid-svg-and-accessible-title-description",
+          "passed": true,
+          "evidence": {
+            "viewBox": "0 0 1560 2730",
+            "role": "img"
+          }
+        },
+        {
+          "id": "svg-has-no-embedded-or-external-resource",
+          "passed": true,
+          "evidence": []
+        },
+        {
+          "id": "required-contract-labels-present",
+          "passed": true,
+          "evidence": {
+            "missing": [],
+            "scope": "Text presence against assignment; not independent Scripture or visual acceptance."
+          }
+        },
+        {
+          "id": "reject-existing-directory-without-modification",
+          "passed": true,
+          "evidence": {
+            "exit": 1
+          }
+        },
+        {
+          "id": "reject-live-symlink-with-target-unchanged",
+          "passed": true,
+          "evidence": {
+            "exit": 1
+          }
+        },
+        {
+          "id": "reject-dangling-symlink-with-target-still-absent",
+          "passed": true,
+          "evidence": {
+            "exit": 1,
+            "target_created": false
+          }
+        }
+      ],
+      "passed": 13,
+      "failed": 0,
+      "dispositions": [
+        {
+          "id": "DEU-GEN-001",
+          "status": "resolved",
+          "finding": "Initial existsSync guard treated a dangling output symlink as absent and followed it, creating its outside target.",
+          "resolution": "Final lstatSync guard detects dangling symlinks and rejects existing non-regular output paths. Independent live/dangling symlink and directory probes passed."
+        },
+        {
+          "id": "DEU-GEN-OBS-001",
+          "status": "resolved",
+          "finding": "An initial generated-file comparison differed while producer layout changes were in progress.",
+          "resolution": "No nondeterminism conclusion was drawn from that transient state. Stable final script independently reproduced the exact final SVG bytes twice and on regular-file overwrite."
+        }
+      ],
+      "limits": [
+        "No offline chapter-edition rendering was performed.",
+        "No generic validator or historical review labels were changed.",
+        "Text-presence assertions do not establish theological or visual correctness; separately named visual reviewer supplies that acceptance."
+      ]
+    },
+    "book-input-review": {
+      "reviewer": "/root/evidence_reviewer",
+      "date": "2026-12-05",
+      "timezone": "America/Boise",
+      "phase": "book-visual-inputs-before-private-save-and-handoff",
+      "content_start_commit": "811a67ea0af78399434df9b20944bf410816e4c7",
+      "scope": "Read-only independent inspection of the complete eight-path current book change set, exact visual-review mapping, original-master and JPEG encoding provenance, historical byte preservation, public privacy boundaries and explicit validator identities. No visual acceptance by this evidence reviewer.",
+      "checks": [
+        {
+          "id": "exact-eight-current-book-paths",
+          "passed": true,
+          "evidence": [
+            "assets/deuteronomy-01-04-covenant-journey.svg",
+            "assets/paintings/deuteronomy-01.jpg",
+            "assets/paintings/deuteronomy-02.jpg",
+            "assets/paintings/deuteronomy-03.jpg",
+            "assets/paintings/deuteronomy-04.jpg",
+            "source/data/artwork-plan-deuteronomy-01-04.json",
+            "source/data/artwork-validation-deuteronomy-01-04.json",
+            "source/data/visuals-deuteronomy-01-04.json"
+          ]
+        },
+        {
+          "id": "diff-whitespace-check",
+          "passed": true,
+          "evidence": {
+            "exit": 0,
+            "output": ""
+          }
+        },
+        {
+          "id": "all-protected-inputs-match-start-and-declared-identities",
+          "passed": true,
+          "evidence": [
+            {
+              "path": "source/deuteronomy-chapters/01.md",
+              "bytes": 11071,
+              "sha256": "34751ca1a694ca30e7bb16bc8380a674e0b2baa639a34258c465c531f6539e0b",
+              "matches_declared": true,
+              "equals_starting_bytes": true
+            },
+            {
+              "path": "source/deuteronomy-chapters/02.md",
+              "bytes": 11815,
+              "sha256": "d839fd5233fe1a0199577bbc592b50247e0c0b7e6147a7fac030f12ed5e1caed",
+              "matches_declared": true,
+              "equals_starting_bytes": true
+            },
+            {
+              "path": "source/deuteronomy-chapters/03.md",
+              "bytes": 10875,
+              "sha256": "ab2cba156d098a589e361e02a7562654216ede1fa03b8243140c7b1a5f44e2f1",
+              "matches_declared": true,
+              "equals_starting_bytes": true
+            },
+            {
+              "path": "source/deuteronomy-chapters/04.md",
+              "bytes": 15429,
+              "sha256": "e7839adbbd822a8ca18c2d9b2e201a7c21d412666cf01dcc56e4a069d6f4dfdd",
+              "matches_declared": true,
+              "equals_starting_bytes": true
+            },
+            {
+              "path": "source/data/review-deuteronomy-01-04.json",
+              "bytes": 26315,
+              "sha256": "68e6475af4ac162586dc63eb1da88f88b64d5fa92a4e5b65b806857b1b13e11d",
+              "matches_declared": true,
+              "equals_starting_bytes": true
+            },
+            {
+              "path": "source/data/comparison-deuteronomy-01-04.json",
+              "bytes": 94767,
+              "sha256": "42c57e7beca0d1248eeba6695a5a106d6fbd30699f1004eb15fc6d514e8df142",
+              "matches_declared": true,
+              "equals_starting_bytes": true
+            },
+            {
+              "path": "source/data/deuteronomy-audit-01-04.json",
+              "bytes": 32683,
+              "sha256": "cbd47a31ee146c15b07c43d8e9325742e2492e01cba9b35e141bd7e2a278c813",
+              "matches_declared": true,
+              "equals_starting_bytes": true
+            },
+            {
+              "path": "source/data/research-deuteronomy-01-04.json",
+              "bytes": 9779,
+              "sha256": "4b7bc721cff47d2a9dcf81433327b3b7735b7640eab0511f4998a71adbd02e3b",
+              "matches_declared": true,
+              "equals_starting_bytes": true
+            },
+            {
+              "path": "source/data/prophecy-deuteronomy-01-04.json",
+              "bytes": 5804,
+              "sha256": "8604380e7b9b4336e2482a4a96178e6cac46f2d0a6747be7398449417f6a5e2f",
+              "matches_declared": true,
+              "equals_starting_bytes": true
+            },
+            {
+              "path": "source/data/TEXT-PCE.txt",
+              "bytes": 4492936,
+              "sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5",
+              "matches_declared": true,
+              "equals_starting_bytes": true
+            },
+            {
+              "path": "source/data/edition-config.json",
+              "bytes": 4929,
+              "sha256": "68d000e54c83dc58f4219a4c4b92bb157054e69f014a5107a68a1f1a43971054",
+              "matches_declared": true,
+              "equals_starting_bytes": true
+            },
+            {
+              "path": "source/data/prophecy-register.json",
+              "bytes": 723860,
+              "sha256": "8957f1ad1c238a739ace157d789e3fb7c3d1f96beb53439584f3f0b8c80695c6",
+              "matches_declared": true,
+              "equals_starting_bytes": true
+            }
+          ]
+        },
+        {
+          "id": "historical-review-comparison-and-handoff-unchanged",
+          "passed": true,
+          "evidence": {
+            "handoff_scope": "Historical handoff remains untouched at this pre-bundle stage; final six-field handoff reviewed separately."
+          }
+        },
+        {
+          "id": "original-painting-prompts-captions-alt-and-limits-retained",
+          "passed": true,
+          "evidence": [
+            {
+              "id": "deuteronomy-01",
+              "differences": []
+            },
+            {
+              "id": "deuteronomy-02",
+              "differences": []
+            },
+            {
+              "id": "deuteronomy-03",
+              "differences": []
+            },
+            {
+              "id": "deuteronomy-04",
+              "differences": []
+            }
+          ]
+        },
+        {
+          "id": "four-original-masters-and-provenance-identities-match",
+          "passed": true,
+          "evidence": [
+            {
+              "id": "deuteronomy-01",
+              "original_and_master_identical": true,
+              "matches_public_provenance": true,
+              "matches_independent_master_identity": true,
+              "original_identity_matches": true
+            },
+            {
+              "id": "deuteronomy-02",
+              "original_and_master_identical": true,
+              "matches_public_provenance": true,
+              "matches_independent_master_identity": true,
+              "original_identity_matches": true
+            },
+            {
+              "id": "deuteronomy-03",
+              "original_and_master_identical": true,
+              "matches_public_provenance": true,
+              "matches_independent_master_identity": true,
+              "original_identity_matches": true
+            },
+            {
+              "id": "deuteronomy-04",
+              "original_and_master_identical": true,
+              "matches_public_provenance": true,
+              "matches_independent_master_identity": true,
+              "original_identity_matches": true
+            }
+          ]
+        },
+        {
+          "id": "four-jpegs-exactly-reproduce-declared-conversion-without-resize",
+          "passed": true,
+          "evidence": [
+            {
+              "id": "deuteronomy-01",
+              "master_size": [
+                1672,
+                941
+              ],
+              "reader_size": [
+                1672,
+                941
+              ],
+              "format": "JPEG",
+              "mode": "RGB",
+              "exact_declared_encoding_reproduces_jpeg": true,
+              "no_exif_or_xmp": true
+            },
+            {
+              "id": "deuteronomy-02",
+              "master_size": [
+                1672,
+                941
+              ],
+              "reader_size": [
+                1672,
+                941
+              ],
+              "format": "JPEG",
+              "mode": "RGB",
+              "exact_declared_encoding_reproduces_jpeg": true,
+              "no_exif_or_xmp": true
+            },
+            {
+              "id": "deuteronomy-03",
+              "master_size": [
+                1672,
+                941
+              ],
+              "reader_size": [
+                1672,
+                941
+              ],
+              "format": "JPEG",
+              "mode": "RGB",
+              "exact_declared_encoding_reproduces_jpeg": true,
+              "no_exif_or_xmp": true
+            },
+            {
+              "id": "deuteronomy-04",
+              "master_size": [
+                1672,
+                941
+              ],
+              "reader_size": [
+                1672,
+                941
+              ],
+              "format": "JPEG",
+              "mode": "RGB",
+              "exact_declared_encoding_reproduces_jpeg": true,
+              "no_exif_or_xmp": true
+            }
+          ]
+        },
+        {
+          "id": "all-final-painting-hashes-captions-and-observations-map-to-independent-review",
+          "passed": true,
+          "evidence": [
+            {
+              "id": "deuteronomy-01",
+              "asset_matches_review": true,
+              "asset_matches_summary": true,
+              "asset_matches_plan": true,
+              "asset_matches_public_validation": true,
+              "caption_alt_matches": true,
+              "independent_observations_retained": true
+            },
+            {
+              "id": "deuteronomy-02",
+              "asset_matches_review": true,
+              "asset_matches_summary": true,
+              "asset_matches_plan": true,
+              "asset_matches_public_validation": true,
+              "caption_alt_matches": true,
+              "independent_observations_retained": true
+            },
+            {
+              "id": "deuteronomy-03",
+              "asset_matches_review": true,
+              "asset_matches_summary": true,
+              "asset_matches_plan": true,
+              "asset_matches_public_validation": true,
+              "caption_alt_matches": true,
+              "independent_observations_retained": true
+            },
+            {
+              "id": "deuteronomy-04",
+              "asset_matches_review": true,
+              "asset_matches_summary": true,
+              "asset_matches_plan": true,
+              "asset_matches_public_validation": true,
+              "caption_alt_matches": true,
+              "independent_observations_retained": true
+            }
+          ]
+        },
+        {
+          "id": "four-generation-receipts-map-to-exact-private-prompts",
+          "passed": true,
+          "evidence": [
+            {
+              "id": "deuteronomy-01",
+              "prompt_sha256_matches": true,
+              "starts_with_original_plan_prompt": true,
+              "one_generation_no_edits": true,
+              "no_reported_model_cost_or_credits": true
+            },
+            {
+              "id": "deuteronomy-02",
+              "prompt_sha256_matches": true,
+              "starts_with_original_plan_prompt": true,
+              "one_generation_no_edits": true,
+              "no_reported_model_cost_or_credits": true
+            },
+            {
+              "id": "deuteronomy-03",
+              "prompt_sha256_matches": true,
+              "starts_with_original_plan_prompt": true,
+              "one_generation_no_edits": true,
+              "no_reported_model_cost_or_credits": true
+            },
+            {
+              "id": "deuteronomy-04",
+              "prompt_sha256_matches": true,
+              "starts_with_original_plan_prompt": true,
+              "one_generation_no_edits": true,
+              "no_reported_model_cost_or_credits": true
+            }
+          ]
+        },
+        {
+          "id": "all-independent-review-receipt-hashes-match",
+          "passed": true,
+          "evidence": [
+            {
+              "path": "visual-review/paintings-review.json",
+              "matches": true
+            },
+            {
+              "path": "visual-review/diagram-review.json",
+              "matches": true
+            },
+            {
+              "path": "visual-review/independent-review.json",
+              "matches": true
+            }
+          ]
+        },
+        {
+          "id": "one-diagram-and-render-match-exact-reviewed-identities",
+          "passed": true,
+          "evidence": {
+            "asset": {
+              "path": "assets/deuteronomy-01-04-covenant-journey.svg",
+              "bytes": 29196,
+              "sha256": "4f2e7c11e0972b9215e1d0355da9fb0221a3f63beead588ccec9534177e5ac45"
+            },
+            "render": {
+              "path": "diagram/deuteronomy-01-04-covenant-journey.png",
+              "bytes": 1039257,
+              "sha256": "282c600f446e6776dee45bdb926b796dd86879ac11cf900009b19f9e2d45b7c1"
+            }
+          }
+        },
+        {
+          "id": "diagram-plan-retained-with-bounded-supporting-basis-expansion",
+          "passed": true,
+          "evidence": {
+            "unexpected_changes": [],
+            "added_support_reference_explains_reference_count": 1
+          }
+        },
+        {
+          "id": "public-generator-review-exactly-matches-independent-report",
+          "passed": true,
+          "evidence": {
+            "checks_passed": 13,
+            "checks_failed": 0
+          }
+        },
+        {
+          "id": "independent-role-and-zero-new-defect-scope-retained",
+          "passed": true,
+          "evidence": {
+            "independent_visual_defects": 0,
+            "producer_corrections_separately_attributed": 3
+          }
+        },
+        {
+          "id": "scripture-reading-scope-exactly-matches-independent-review",
+          "passed": true,
+          "evidence": {
+            "declared_counts": {
+              "assigned_unique_verses": 161,
+              "supporting_unique_verses": 71,
+              "total_unique_verses": 232
+            },
+            "scope": "Evidence mapping only; evidence reviewer does not claim a new Scripture reading."
+          }
+        },
+        {
+          "id": "source-specific-deferred-dispositions-and-next-actions-preserved",
+          "passed": true,
+          "evidence": {
+            "findings": [
+              "DEU-REV-005",
+              "DEU-REV-006"
+            ],
+            "severity": "minor",
+            "status": "deferred"
+          }
+        },
+        {
+          "id": "no-private-location-or-capability-url-in-new-public-text",
+          "passed": true,
+          "evidence": []
+        },
+        {
+          "id": "jpeg-files-have-no-exif-or-xmp-metadata",
+          "passed": true,
+          "evidence": {
+            "assets_checked": 4
+          }
+        },
+        {
+          "id": "no-private-master-or-teacher-source-in-public-change-set",
+          "passed": true,
+          "evidence": {
+            "changed_paths": 8,
+            "allowed_public_assets": 5
+          }
+        },
+        {
+          "id": "fresh-explicit-pilot-report-scope-and-result",
+          "passed": true,
+          "evidence": {
+            "verses": 161,
+            "reference_strings": 430,
+            "input_identities": 20,
+            "issues": 0
+          }
+        },
+        {
+          "id": "all-current-validator-input-identities-match-report",
+          "passed": true,
+          "evidence": [
+            {
+              "path": "assets/deuteronomy-01-04-covenant-journey.svg",
+              "matches": true
+            },
+            {
+              "path": "assets/kjv-data.js",
+              "matches": true
+            },
+            {
+              "path": "assets/paintings/deuteronomy-01.jpg",
+              "matches": true
+            },
+            {
+              "path": "assets/paintings/deuteronomy-02.jpg",
+              "matches": true
+            },
+            {
+              "path": "assets/paintings/deuteronomy-03.jpg",
+              "matches": true
+            },
+            {
+              "path": "assets/paintings/deuteronomy-04.jpg",
+              "matches": true
+            },
+            {
+              "path": "source/data/artwork-plan-deuteronomy-01-04.json",
+              "matches": true
+            },
+            {
+              "path": "source/data/artwork-plan.json",
+              "matches": true
+            },
+            {
+              "path": "source/data/artwork-validation-deuteronomy-01-04.json",
+              "matches": true
+            },
+            {
+              "path": "source/data/deuteronomy-audit-01-04.json",
+              "matches": true
+            },
+            {
+              "path": "source/data/prophecy-deuteronomy-01-04.json",
+              "matches": true
+            },
+            {
+              "path": "source/data/prophecy-register.json",
+              "matches": true
+            },
+            {
+              "path": "source/data/research-deuteronomy-01-04.json",
+              "matches": true
+            },
+            {
+              "path": "source/data/TEXT-PCE.txt",
+              "matches": true
+            },
+            {
+              "path": "source/data/visuals-deuteronomy-01-04.json",
+              "matches": true
+            },
+            {
+              "path": "source/deuteronomy-chapters/01.md",
+              "matches": true
+            },
+            {
+              "path": "source/deuteronomy-chapters/02.md",
+              "matches": true
+            },
+            {
+              "path": "source/deuteronomy-chapters/03.md",
+              "matches": true
+            },
+            {
+              "path": "source/deuteronomy-chapters/04.md",
+              "matches": true
+            },
+            {
+              "path": "validator:assets/app.js",
+              "matches": true
+            }
+          ]
+        },
+        {
+          "id": "validator-implementation-identities-preserved",
+          "passed": true,
+          "evidence": [
+            {
+              "path": "source/scripts/validate-pilot.mjs",
+              "bytes": 35160,
+              "sha256": "7570968a9635ed95c0386bcca1116672a3a670a9329fc4019c3267b072928c62",
+              "equals_starting_bytes": true
+            },
+            {
+              "path": "source/scripts/scripture.mjs",
+              "bytes": 1112,
+              "sha256": "d090114eecbec53138aaa3924ea74702c20856df59f349ff10689c2d0e6cf6b9",
+              "equals_starting_bytes": true
+            },
+            {
+              "path": "assets/app.js",
+              "bytes": 7180,
+              "sha256": "d1272a6f1bf2013af78d3c5514268b4c5cac4285f84e3f878beb4ae9e731068c",
+              "equals_starting_bytes": true
+            }
+          ]
+        },
+        {
+          "id": "generic-pending-labels-remain-unchanged",
+          "passed": true,
+          "evidence": [
+            "teacher_comparison",
+            "independent_editorial_review",
+            "chapter_edition_rendering",
+            "private_asset_backup_restore",
+            "artwork_generation_review"
+          ]
+        },
+        {
+          "id": "new-private-bundle-is-separate-and-full-preservation-not-asserted",
+          "passed": true,
+          "evidence": {
+            "master_preservation_pending": true,
+            "durable_receipt_review": "Deferred to post-save handoff and coordinator evidence."
+          }
+        },
+        {
+          "id": "production-counts-and-no-offline-edition-scope-match",
+          "passed": true,
+          "evidence": {
+            "image_calls": 4,
+            "generations": 4,
+            "edits": 0,
+            "vidiq_calls": 0,
+            "offline_chapter_editions_rendered": false
+          }
+        }
+      ],
+      "passed": 25,
+      "failed": 0,
+      "reviewed_inputs": [
+        {
+          "path": "assets/paintings/deuteronomy-01.jpg",
+          "bytes": 1213140,
+          "sha256": "ba5c6ba925eb9589a068b95dbdbefb6f42181dce89c9404c73dd8879eca4135e"
+        },
+        {
+          "path": "assets/paintings/deuteronomy-02.jpg",
+          "bytes": 1198593,
+          "sha256": "3dd7218b003f69244cda98149f13bd111d8377baec177fdeb3d4d17cb8d92663"
+        },
+        {
+          "path": "assets/paintings/deuteronomy-03.jpg",
+          "bytes": 1054668,
+          "sha256": "1cfc99df054678226ea26801aedc9f24ac594151d7d9291374124c763df1861e"
+        },
+        {
+          "path": "assets/paintings/deuteronomy-04.jpg",
+          "bytes": 1080058,
+          "sha256": "3a39dc5abce49c8e92ff445361d04f7b4ef9bfabf383b5457ae4c1b65757116a"
+        },
+        {
+          "path": "assets/deuteronomy-01-04-covenant-journey.svg",
+          "bytes": 29196,
+          "sha256": "4f2e7c11e0972b9215e1d0355da9fb0221a3f63beead588ccec9534177e5ac45"
+        },
+        {
+          "path": "source/data/artwork-plan-deuteronomy-01-04.json",
+          "bytes": 20074,
+          "sha256": "d635d74c5369c2393107e9290eacc164c785ff9df2fd690d051d6162f7ac39fa"
+        },
+        {
+          "path": "source/data/visuals-deuteronomy-01-04.json",
+          "bytes": 9354,
+          "sha256": "a481f1dc967e443a2b098b301df4c36616080206deb2763c6c6c592687402ff4"
+        },
+        {
+          "path": "source/data/artwork-validation-deuteronomy-01-04.json",
+          "bytes": 30345,
+          "sha256": "612576d99945c13debe90ef1f9094c7bc8807c55912d5e61b782ae80fb0b2350"
+        }
+      ],
+      "validator_report": {
+        "path": "validation/pilot-deuteronomy-1-4.json",
+        "bytes": 5332,
+        "sha256": "07d8031fdee23028752f45ff5426ba64c5bed99042329333d6f6d24031cd562b"
+      },
+      "validator_implementation": [
+        {
+          "path": "source/scripts/validate-pilot.mjs",
+          "bytes": 35160,
+          "sha256": "7570968a9635ed95c0386bcca1116672a3a670a9329fc4019c3267b072928c62",
+          "equals_starting_bytes": true
+        },
+        {
+          "path": "source/scripts/scripture.mjs",
+          "bytes": 1112,
+          "sha256": "d090114eecbec53138aaa3924ea74702c20856df59f349ff10689c2d0e6cf6b9",
+          "equals_starting_bytes": true
+        },
+        {
+          "path": "assets/app.js",
+          "bytes": 7180,
+          "sha256": "d1272a6f1bf2013af78d3c5514268b4c5cac4285f84e3f878beb4ae9e731068c",
+          "equals_starting_bytes": true
+        }
+      ],
+      "findings": [],
+      "limitations": [
+        "The six-field final handoff, private durable save/restore and publication receipts are reviewed separately when available.",
+        "The separately named visual reviewer actually inspected pixels/render; this report checks the exact evidence mapping rather than substituting structural checks for that review.",
+        "Generation count is corroborated against four recorded tool receipts and original output files; no image-tool calls were repeated by this reviewer.",
+        "The original validator report is retained privately because it contains an execution root; public evidence should use normalized identities."
+      ]
+    },
+    "book-publication-review": {
+      "reviewer": "/root/evidence_reviewer",
+      "date": "2026-12-05",
+      "timezone": "America/Boise",
+      "scope": "Independent pre-publication review of exact nine-path book tree, final six-field handoff and real private-save/exact-version-restoration evidence; no project or archive edits by reviewer.",
+      "content_start_commit": "811a67ea0af78399434df9b20944bf410816e4c7",
+      "reviewed_tree": "94095f505361802cfff95a197ca8ca3e3e4bef12",
+      "checks": [
+        {
+          "id": "recorded-library-save-succeeded",
+          "passed": true,
+          "evidence": {
+            "operation": "create_library_file",
+            "status": "succeeded",
+            "filename": "Bible-Study-Guide-Deuteronomy-01-04-private-visuals-2026-12-05.zip",
+            "bytes": 15368432,
+            "version": 0
+          }
+        },
+        {
+          "id": "exact-saved-backing-file-and-version-restored",
+          "passed": true,
+          "evidence": {
+            "backing_identity_match": true,
+            "library_identity_match": true,
+            "version": 0,
+            "receipt_scope": "Independently inspected recorded connector receipts; no second transfer was performed by reviewer."
+          }
+        },
+        {
+          "id": "restored-file-identity-attributes-match-saved-file",
+          "passed": true,
+          "evidence": {
+            "library_identity_attribute_matched": true,
+            "version_attribute": "0"
+          }
+        },
+        {
+          "id": "original-and-exact-restored-zip-bytes-match-published-identity",
+          "passed": true,
+          "evidence": {
+            "filename": "Bible-Study-Guide-Deuteronomy-01-04-private-visuals-2026-12-05.zip",
+            "bytes": 15368432,
+            "sha256": "ce5b0c0d7c9f60025f319bf8dfa0be3e8137b6de963acbea342e235d56d7fd3c"
+          }
+        },
+        {
+          "id": "manifest-hash-matches-recorded-identity",
+          "passed": true,
+          "evidence": {
+            "sha256": "31f39504a55f0d30cce14ee37e7adb35e27c8885cc5deac18346410cea364350"
+          }
+        },
+        {
+          "id": "zip-crc-and-member-paths-valid",
+          "passed": true,
+          "evidence": {
+            "crc": "PASS",
+            "safe_relative_paths": true,
+            "duplicate_members": 0
+          }
+        },
+        {
+          "id": "exact-zip-inventory",
+          "passed": true,
+          "evidence": {
+            "members": 28,
+            "payload_files": 25
+          }
+        },
+        {
+          "id": "all-payload-sizes-and-hashes-match",
+          "passed": true,
+          "evidence": {
+            "payload_files": 25,
+            "payload_bytes": 15804344,
+            "results": [
+              {
+                "path": "visual-review/paintings-review.json",
+                "bytes": 14295,
+                "matches": true
+              },
+              {
+                "path": "visual-review/diagram-review.json",
+                "bytes": 10732,
+                "matches": true
+              },
+              {
+                "path": "visual-review/independent-review.json",
+                "bytes": 3804,
+                "matches": true
+              },
+              {
+                "path": "diagram/deuteronomy-01-04-covenant-journey.png",
+                "bytes": 1039257,
+                "matches": true
+              },
+              {
+                "path": "diagram/element-bounds.csv",
+                "bytes": 6409,
+                "matches": true
+              },
+              {
+                "path": "diagram/generation-receipt.json",
+                "bytes": 332,
+                "matches": true
+              },
+              {
+                "path": "diagram/reproduction-receipt.json",
+                "bytes": 341,
+                "matches": true
+              },
+              {
+                "path": "diagram/production-evidence.json",
+                "bytes": 7044,
+                "matches": true
+              },
+              {
+                "path": "evidence-reviewer/generator-review-final.json",
+                "bytes": 4730,
+                "matches": true
+              },
+              {
+                "path": "evidence-reviewer/initial-contract-review.json",
+                "bytes": 7370,
+                "matches": true
+              },
+              {
+                "path": "ownership-contract.json",
+                "bytes": 3448,
+                "matches": true
+              },
+              {
+                "path": "initial-state.json",
+                "bytes": 10957,
+                "matches": true
+              },
+              {
+                "path": "protected-book-inputs.json",
+                "bytes": 1948,
+                "matches": true
+              },
+              {
+                "path": "producer-painting-review.json",
+                "bytes": 2091,
+                "matches": true
+              },
+              {
+                "path": "validation/pilot-deuteronomy-1-4.json",
+                "bytes": 5332,
+                "matches": true
+              },
+              {
+                "path": "generator/generate-deuteronomy-01-04-visuals.mjs",
+                "bytes": 11313,
+                "matches": true
+              },
+              {
+                "path": "validation/implementation-identities.json",
+                "bytes": 453,
+                "matches": true
+              },
+              {
+                "path": "masters/deuteronomy-01.png",
+                "bytes": 3832103,
+                "matches": true
+              },
+              {
+                "path": "masters/deuteronomy-02.png",
+                "bytes": 3815195,
+                "matches": true
+              },
+              {
+                "path": "masters/deuteronomy-03.png",
+                "bytes": 3460967,
+                "matches": true
+              },
+              {
+                "path": "masters/deuteronomy-04.png",
+                "bytes": 3525669,
+                "matches": true
+              },
+              {
+                "path": "generation/requests-initial.json",
+                "bytes": 6702,
+                "matches": true
+              },
+              {
+                "path": "generation/tool-receipts-initial.json",
+                "bytes": 10034,
+                "matches": true
+              },
+              {
+                "path": "generation/production-initial.json",
+                "bytes": 3463,
+                "matches": true
+              },
+              {
+                "path": "evidence-reviewer/book-input-review.json",
+                "bytes": 20355,
+                "matches": true
+              }
+            ]
+          }
+        },
+        {
+          "id": "checksum-list-covers-every-other-member-exactly",
+          "passed": true,
+          "evidence": {
+            "entries": 27
+          }
+        },
+        {
+          "id": "every-extracted-member-matches-exact-archive-bytes",
+          "passed": true,
+          "evidence": {
+            "extracted_members": 28,
+            "all_match": true
+          }
+        },
+        {
+          "id": "all-payloads-match-actual-origin-with-recorded-provenance-supplement",
+          "passed": true,
+          "evidence": [
+            {
+              "archive_path": "visual-review/paintings-review.json",
+              "actual_origin_matches_payload": true
+            },
+            {
+              "archive_path": "visual-review/diagram-review.json",
+              "actual_origin_matches_payload": true
+            },
+            {
+              "archive_path": "visual-review/independent-review.json",
+              "actual_origin_matches_payload": true
+            },
+            {
+              "archive_path": "diagram/deuteronomy-01-04-covenant-journey.png",
+              "actual_origin_matches_payload": true
+            },
+            {
+              "archive_path": "diagram/element-bounds.csv",
+              "actual_origin_matches_payload": true
+            },
+            {
+              "archive_path": "diagram/generation-receipt.json",
+              "actual_origin_matches_payload": true
+            },
+            {
+              "archive_path": "diagram/reproduction-receipt.json",
+              "actual_origin_matches_payload": true
+            },
+            {
+              "archive_path": "diagram/production-evidence.json",
+              "actual_origin_matches_payload": true
+            },
+            {
+              "archive_path": "evidence-reviewer/generator-review-final.json",
+              "actual_origin_matches_payload": true
+            },
+            {
+              "archive_path": "evidence-reviewer/initial-contract-review.json",
+              "actual_origin_matches_payload": true
+            },
+            {
+              "archive_path": "ownership-contract.json",
+              "actual_origin_matches_payload": true
+            },
+            {
+              "archive_path": "initial-state.json",
+              "actual_origin_matches_payload": true
+            },
+            {
+              "archive_path": "protected-book-inputs.json",
+              "actual_origin_matches_payload": true
+            },
+            {
+              "archive_path": "producer-painting-review.json",
+              "actual_origin_matches_payload": true
+            },
+            {
+              "archive_path": "validation/pilot-deuteronomy-1-4.json",
+              "actual_origin_matches_payload": true
+            },
+            {
+              "archive_path": "generator/generate-deuteronomy-01-04-visuals.mjs",
+              "actual_origin_matches_payload": true
+            },
+            {
+              "archive_path": "validation/implementation-identities.json",
+              "actual_origin_matches_payload": true
+            },
+            {
+              "archive_path": "masters/deuteronomy-01.png",
+              "actual_origin_matches_payload": true
+            },
+            {
+              "archive_path": "masters/deuteronomy-02.png",
+              "actual_origin_matches_payload": true
+            },
+            {
+              "archive_path": "masters/deuteronomy-03.png",
+              "actual_origin_matches_payload": true
+            },
+            {
+              "archive_path": "masters/deuteronomy-04.png",
+              "actual_origin_matches_payload": true
+            },
+            {
+              "archive_path": "generation/requests-initial.json",
+              "actual_origin_matches_payload": true
+            },
+            {
+              "archive_path": "generation/tool-receipts-initial.json",
+              "actual_origin_matches_payload": true
+            },
+            {
+              "archive_path": "generation/production-initial.json",
+              "actual_origin_matches_payload": true
+            },
+            {
+              "archive_path": "evidence-reviewer/book-input-review.json",
+              "actual_origin_matches_payload": true
+            }
+          ]
+        },
+        {
+          "id": "one-retained-copy-and-independent-copy-gap-honest",
+          "passed": true,
+          "evidence": {
+            "durable_copies": 1,
+            "required": 2,
+            "fully_preserved": false,
+            "second_independent_copy": "pending"
+          }
+        },
+        {
+          "id": "provenance-field-clarified-without-changing-frozen-archive",
+          "passed": true,
+          "evidence": {
+            "archive_path": "validation/implementation-identities.json",
+            "recorded_original_relative_path": "source/scripts/validate-pilot.mjs and its actual local implementation dependencies",
+            "actual_original_relative_path": "private-deuteronomy-visuals/validation/implementation-identities.json",
+            "explanation": "The frozen manifest field describes the implementation inputs hashed by this generated identity record, rather than the identity record own originating path. This later supplement supplies that actual relative path. Payload content, sizes, SHA-256 and the saved ZIP remain unchanged.",
+            "status": "clarified-in-later-evidence"
+          }
+        },
+        {
+          "id": "exact-nine-path-reviewed-book-tree-and-index",
+          "passed": true,
+          "evidence": {
+            "tree": "94095f505361802cfff95a197ca8ca3e3e4bef12",
+            "changed_paths": [
+              "assets/deuteronomy-01-04-covenant-journey.svg",
+              "assets/paintings/deuteronomy-01.jpg",
+              "assets/paintings/deuteronomy-02.jpg",
+              "assets/paintings/deuteronomy-03.jpg",
+              "assets/paintings/deuteronomy-04.jpg",
+              "docs/handoffs/05-deuteronomy.md",
+              "source/data/artwork-plan-deuteronomy-01-04.json",
+              "source/data/artwork-validation-deuteronomy-01-04.json",
+              "source/data/visuals-deuteronomy-01-04.json"
+            ],
+            "index_matches_tree": true,
+            "unstaged_paths": []
+          }
+        },
+        {
+          "id": "all-eight-previously-accepted-visual-inputs-unchanged",
+          "passed": true,
+          "evidence": [
+            {
+              "path": "assets/paintings/deuteronomy-01.jpg",
+              "matches": true
+            },
+            {
+              "path": "assets/paintings/deuteronomy-02.jpg",
+              "matches": true
+            },
+            {
+              "path": "assets/paintings/deuteronomy-03.jpg",
+              "matches": true
+            },
+            {
+              "path": "assets/paintings/deuteronomy-04.jpg",
+              "matches": true
+            },
+            {
+              "path": "assets/deuteronomy-01-04-covenant-journey.svg",
+              "matches": true
+            },
+            {
+              "path": "source/data/artwork-plan-deuteronomy-01-04.json",
+              "matches": true
+            },
+            {
+              "path": "source/data/visuals-deuteronomy-01-04.json",
+              "matches": true
+            },
+            {
+              "path": "source/data/artwork-validation-deuteronomy-01-04.json",
+              "matches": true
+            }
+          ]
+        },
+        {
+          "id": "all-six-current-handoff-fields-and-exact-historical-suffix",
+          "passed": true,
+          "evidence": {
+            "current_fields": [
+              [
+                "1",
+                "Starting version"
+              ],
+              [
+                "2",
+                "Completed work"
+              ],
+              [
+                "3",
+                "Outstanding work"
+              ],
+              [
+                "4",
+                "Editorial decisions"
+              ],
+              [
+                "5",
+                "Source records"
+              ],
+              [
+                "6",
+                "Next action"
+              ]
+            ],
+            "historical_bytes_preserved": true
+          }
+        },
+        {
+          "id": "handoff-publishes-actual-production-restoration-and-bounded-next-scope",
+          "passed": true,
+          "evidence": {
+            "missing": []
+          }
+        },
+        {
+          "id": "validator-report-remains-applicable-without-rerun",
+          "passed": true,
+          "evidence": {
+            "unchanged_input_identities": 20,
+            "unchanged_implementation_identities": 3,
+            "rerun": false
+          }
+        },
+        {
+          "id": "full-nine-path-public-diff-has-no-private-location-or-transfer-identity",
+          "passed": true,
+          "evidence": []
+        },
+        {
+          "id": "final-book-tree-diff-check",
+          "passed": true,
+          "evidence": {
+            "exit": 0,
+            "output": ""
+          }
+        }
+      ],
+      "passed": 20,
+      "failed": 0,
+      "findings": [
+        {
+          "id": "DEU-PRES-001",
+          "severity": "minor",
+          "status": "resolved-by-later-clarification",
+          "finding": "One frozen manifest original-path field describes implementation inputs rather than the generated identity record origin.",
+          "resolution": {
+            "archive_path": "validation/implementation-identities.json",
+            "recorded_original_relative_path": "source/scripts/validate-pilot.mjs and its actual local implementation dependencies",
+            "actual_original_relative_path": "private-deuteronomy-visuals/validation/implementation-identities.json",
+            "explanation": "The frozen manifest field describes the implementation inputs hashed by this generated identity record, rather than the identity record own originating path. This later supplement supplies that actual relative path. Payload content, sizes, SHA-256 and the saved ZIP remain unchanged.",
+            "status": "clarified-in-later-evidence"
+          },
+          "archive_changed": false
+        }
+      ],
+      "result": "accepted-for-book-publication",
+      "preservation": {
+        "bundle_id": "BSG-DEU-01-04-VISUALS-2026-12-05",
+        "filename": "Bible-Study-Guide-Deuteronomy-01-04-private-visuals-2026-12-05.zip",
+        "bytes": 15368432,
+        "sha256": "ce5b0c0d7c9f60025f319bf8dfa0be3e8137b6de963acbea342e235d56d7fd3c",
+        "manifest_sha256": "31f39504a55f0d30cce14ee37e7adb35e27c8885cc5deac18346410cea364350",
+        "zip_members": 28,
+        "payload_files": 25,
+        "payload_bytes": 15804344,
+        "checksum_entries": 27,
+        "fully_preserved": false,
+        "independently_durable_copies": 1,
+        "second_independent_copy": "pending"
+      },
+      "limits": [
+        "Acceptance applies to this exact tree; live commit/parent/tree receipt must still be verified after non-force expected-head publication.",
+        "The four earlier bundles were not retrieved or restore-verified anew; their existing recorded independent-copy gaps remain.",
+        "One retained library copy and exact-version restore are established by inspected recorded connector receipts and independently checked restored bytes; no second independent durable destination is established.",
+        "Visual acceptance remains attributable to /root/visual_reviewer. Historical editorial findings remain unchanged."
+      ]
+    },
+    "book_remote_publication_verification": {
+      "reviewer": "/root/evidence_reviewer",
+      "date": "2026-12-05",
+      "timezone": "America/Boise",
+      "observed_utc": "2026-12-05T14:14:26.485295+00:00",
+      "scope": "Independent live remote ref and fetched-object verification after book publication. Read-only operations only.",
+      "checks": [
+        {
+          "id": "independent-live-book-ref-matches-published-receipt",
+          "passed": true,
+          "evidence": {
+            "commit": "13771f2371a65e302b4430899739d676a854b6c8",
+            "branch": "book/05-deuteronomy"
+          }
+        },
+        {
+          "id": "fetched-commit-parent-and-tree-match-exact-reviewed-tree",
+          "passed": true,
+          "evidence": {
+            "commit": "13771f2371a65e302b4430899739d676a854b6c8",
+            "parent": "811a67ea0af78399434df9b20944bf410816e4c7",
+            "tree": "94095f505361802cfff95a197ca8ca3e3e4bef12"
+          }
+        },
+        {
+          "id": "all-nine-published-blobs-match-reviewed-worktree-and-receipt",
+          "passed": true,
+          "evidence": [
+            {
+              "path": "assets/paintings/deuteronomy-01.jpg",
+              "git_blob": "0d8884ed557bcac52b32e94ef77868ca07a82ed4",
+              "bytes": 1213140,
+              "sha256": "ba5c6ba925eb9589a068b95dbdbefb6f42181dce89c9404c73dd8879eca4135e",
+              "matches_receipt_and_worktree": true
+            },
+            {
+              "path": "assets/paintings/deuteronomy-02.jpg",
+              "git_blob": "b45c1744252af245e49edf5f55ad264423191a8a",
+              "bytes": 1198593,
+              "sha256": "3dd7218b003f69244cda98149f13bd111d8377baec177fdeb3d4d17cb8d92663",
+              "matches_receipt_and_worktree": true
+            },
+            {
+              "path": "assets/paintings/deuteronomy-03.jpg",
+              "git_blob": "9bc5805d14c876c3270a00da621870ec2d303e9e",
+              "bytes": 1054668,
+              "sha256": "1cfc99df054678226ea26801aedc9f24ac594151d7d9291374124c763df1861e",
+              "matches_receipt_and_worktree": true
+            },
+            {
+              "path": "assets/paintings/deuteronomy-04.jpg",
+              "git_blob": "3e6bb5e54a7ce192a80090c8cbdb5acf8f030465",
+              "bytes": 1080058,
+              "sha256": "3a39dc5abce49c8e92ff445361d04f7b4ef9bfabf383b5457ae4c1b65757116a",
+              "matches_receipt_and_worktree": true
+            },
+            {
+              "path": "assets/deuteronomy-01-04-covenant-journey.svg",
+              "git_blob": "23717c2b09c97529368bed1c8eca9a38290b2bf6",
+              "bytes": 29196,
+              "sha256": "4f2e7c11e0972b9215e1d0355da9fb0221a3f63beead588ccec9534177e5ac45",
+              "matches_receipt_and_worktree": true
+            },
+            {
+              "path": "source/data/artwork-plan-deuteronomy-01-04.json",
+              "git_blob": "f95f84aa6991b2104cb5fb0c4a887f5eb907349b",
+              "bytes": 20074,
+              "sha256": "d635d74c5369c2393107e9290eacc164c785ff9df2fd690d051d6162f7ac39fa",
+              "matches_receipt_and_worktree": true
+            },
+            {
+              "path": "source/data/visuals-deuteronomy-01-04.json",
+              "git_blob": "ef98dbd1df7b7bbabd15f8278e99a3b0b3ec0a95",
+              "bytes": 9354,
+              "sha256": "a481f1dc967e443a2b098b301df4c36616080206deb2763c6c6c592687402ff4",
+              "matches_receipt_and_worktree": true
+            },
+            {
+              "path": "source/data/artwork-validation-deuteronomy-01-04.json",
+              "git_blob": "8c7974d24e906421daa5ca7dc2e4ffa4b24f3248",
+              "bytes": 30345,
+              "sha256": "612576d99945c13debe90ef1f9094c7bc8807c55912d5e61b782ae80fb0b2350",
+              "matches_receipt_and_worktree": true
+            },
+            {
+              "path": "docs/handoffs/05-deuteronomy.md",
+              "git_blob": "2818e8e57bd6515e1f8e1ff20abd327753121986",
+              "bytes": 33202,
+              "sha256": "0f6f9e815595ac8fa2cce7bf2a081e56598d8ec540540f0bfbc571d4cbc42f6f",
+              "matches_receipt_and_worktree": true
+            }
+          ]
+        },
+        {
+          "id": "publication-diff-exactly-nine-owned-paths",
+          "passed": true,
+          "evidence": [
+            "assets/deuteronomy-01-04-covenant-journey.svg",
+            "assets/paintings/deuteronomy-01.jpg",
+            "assets/paintings/deuteronomy-02.jpg",
+            "assets/paintings/deuteronomy-03.jpg",
+            "assets/paintings/deuteronomy-04.jpg",
+            "docs/handoffs/05-deuteronomy.md",
+            "source/data/artwork-plan-deuteronomy-01-04.json",
+            "source/data/artwork-validation-deuteronomy-01-04.json",
+            "source/data/visuals-deuteronomy-01-04.json"
+          ]
+        },
+        {
+          "id": "reviewed-sibling-commit-retained-with-identical-tree",
+          "passed": true,
+          "evidence": {
+            "local_candidate_commit": "af52c864e17ac028819681ef93e07c2292306c1c",
+            "tree": "94095f505361802cfff95a197ca8ca3e3e4bef12"
+          }
+        },
+        {
+          "id": "published-book-worktree-clean-at-published-commit",
+          "passed": true,
+          "evidence": {
+            "head": "13771f2371a65e302b4430899739d676a854b6c8",
+            "branch": "published/deuteronomy-visuals-01-04",
+            "clean": true
+          }
+        }
+      ],
+      "passed": 6,
+      "failed": 0,
+      "receipt_identity": {
+        "path": "book-publication-receipt.json",
+        "bytes": 1945,
+        "sha256": "3c53dc4daa6b77d5054e8636d3a61f94681c4363cb5d8e5f3bb8164274024651"
+      },
+      "limits": [
+        "The expected-head/force:false API method is recorded by the publishing coordinator; this independent check confirms the actual live ref, single expected parent, exact tree and blobs.",
+        "Coordinator main publication and final all-worktree/ref preservation are not yet included."
+      ]
+    },
+    "coordinator_review": {
+      "reviewer": "/root/evidence_reviewer",
+      "date": "2026-12-05",
+      "timezone": "America/Boise",
+      "recorded_utc": "2026-12-05T14:26:13.660551+00:00",
+      "scope": "Independent full allowed-path coordinator diff and evidence audit after recorded corrections. Read-only project access. Existing generation, visual inspection, validation and restore evidence was reused only with exact identity/mapping checks; unchanged historical work was not repeated.",
+      "coordination_start_commit": "d90bc449a996a2abf1e4208e87f3e9b176002585",
+      "book_publication": {
+        "commit": "13771f2371a65e302b4430899739d676a854b6c8",
+        "parent": "811a67ea0af78399434df9b20944bf410816e4c7",
+        "tree": "94095f505361802cfff95a197ca8ca3e3e4bef12"
+      },
+      "checks": [
+        {
+          "id": "exact-thirteen-owned-coordinator-paths",
+          "passed": true,
+          "evidence": [
+            "docs/ASSET-INVENTORY.md",
+            "docs/BUILD-VALIDATION.md",
+            "docs/PILOT-READINESS.md",
+            "docs/PILOT-REVIEW.md",
+            "docs/PILOT-TEACHER-COMPARISON.md",
+            "docs/PROJECT-CONTEXT.md",
+            "docs/STATUS.md",
+            "docs/WORKFLOW.md",
+            "docs/handoffs/00-coordination.md",
+            "docs/handoffs/05-deuteronomy.md",
+            "docs/qa/deuteronomy-visuals-2026-12-05.json",
+            "source/PROJECT-PLAN.md",
+            "source/scripts/generate-deuteronomy-01-04-visuals.mjs"
+          ]
+        },
+        {
+          "id": "book-and-coordinator-ownership-match-pre-edit-contract",
+          "passed": true,
+          "evidence": {
+            "book_paths": 9,
+            "coordinator_paths": 13,
+            "helper_extension_recorded_before_edits": true
+          }
+        },
+        {
+          "id": "allowed-diff-whitespace-check",
+          "passed": true,
+          "evidence": {
+            "exit": 0,
+            "output": ""
+          }
+        },
+        {
+          "id": "all-existing-historical-qa-files-byte-preserved",
+          "passed": true,
+          "evidence": [
+            {
+              "path": "docs/qa/artifact-delivery-2026-12-04.json",
+              "unchanged": true
+            },
+            {
+              "path": "docs/qa/deuteronomy-teacher-comparison-2026-12-05.json",
+              "unchanged": true
+            },
+            {
+              "path": "docs/qa/integration-2026-12-04.json",
+              "unchanged": true
+            },
+            {
+              "path": "docs/qa/joshua-teacher-comparison-2026-12-05.json",
+              "unchanged": true
+            },
+            {
+              "path": "docs/qa/numbers-teacher-comparison-2026-12-04.json",
+              "unchanged": true
+            },
+            {
+              "path": "docs/qa/numbers-visuals-2026-12-05.json",
+              "unchanged": true
+            },
+            {
+              "path": "docs/qa/offline-2026-12-04.json",
+              "unchanged": true
+            },
+            {
+              "path": "docs/qa/offline-extracted-2026-12-04.json",
+              "unchanged": true
+            },
+            {
+              "path": "docs/qa/offline-release-2026-12-04.json",
+              "unchanged": true
+            },
+            {
+              "path": "docs/qa/package-2026-12-04.json",
+              "unchanged": true
+            },
+            {
+              "path": "docs/qa/pdf-2026-12-04.json",
+              "unchanged": true
+            },
+            {
+              "path": "docs/qa/pdf-render-2026-12-04.json",
+              "unchanged": true
+            },
+            {
+              "path": "docs/qa/pdf-visual-review-2026-12-04.json",
+              "unchanged": true
+            },
+            {
+              "path": "docs/qa/pilot-drafts-2026-12-04.json",
+              "unchanged": true
+            },
+            {
+              "path": "docs/qa/pilot-launch-2026-12-04.json",
+              "unchanged": true
+            },
+            {
+              "path": "docs/qa/pilot-review-2026-12-04.json",
+              "unchanged": true
+            },
+            {
+              "path": "docs/qa/pilot-tooling-2026-12-04.json",
+              "unchanged": true
+            },
+            {
+              "path": "docs/qa/structural-release-2026-12-04.json",
+              "unchanged": true
+            }
+          ]
+        },
+        {
+          "id": "canonical-edition-source-and-validator-inputs-byte-preserved",
+          "passed": true,
+          "evidence": {
+            "protected_paths": [
+              "source/data/TEXT-PCE.txt",
+              "source/data/edition-config.json",
+              "source/data/prophecy-register.json",
+              "source/data/artwork-plan.json",
+              "source/scripts/validate-pilot.mjs",
+              "source/scripts/scripture.mjs",
+              "assets/app.js",
+              "docs/PILOT-VALIDATION.md",
+              "docs/BASELINE-PROVENANCE.md"
+            ],
+            "kjv_sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5"
+          }
+        },
+        {
+          "id": "book-assets-and-fragments-remain-unmerged-on-main",
+          "passed": true,
+          "evidence": {
+            "book_asset_fragment_paths_absent_on_main": 8,
+            "partial_book_registration_changed": false
+          }
+        },
+        {
+          "id": "exact-book-publication-receipt-retained",
+          "passed": true,
+          "evidence": {
+            "book": "13771f2371a65e302b4430899739d676a854b6c8",
+            "parent": "811a67ea0af78399434df9b20944bf410816e4c7",
+            "tree": "94095f505361802cfff95a197ca8ca3e3e4bef12"
+          }
+        },
+        {
+          "id": "coordinator-publication-remains-future-receipt-with-expected-parent",
+          "passed": true,
+          "evidence": {
+            "branch": "main",
+            "expected_prior_head": "d90bc449a996a2abf1e4208e87f3e9b176002585",
+            "policy": "Publish only the independently reviewed candidate tree with expected-head check and no force; verify actual containing commit/ref/parent/tree after publication and retain the final receipt/continuation prompt without a self-referential hash."
+          }
+        },
+        {
+          "id": "independent-visual-review-mapping-exact",
+          "passed": true,
+          "evidence": {
+            "reviewer": "/root/visual_reviewer",
+            "scripture_counts": {
+              "assigned_unique_verses": 161,
+              "supporting_unique_verses": 71,
+              "total_unique_verses": 232
+            },
+            "accepted_paintings": 4,
+            "accepted_diagrams": 1,
+            "independent_findings": 0
+          }
+        },
+        {
+          "id": "all-painting-production-identities-match-published-book",
+          "passed": true,
+          "evidence": [
+            {
+              "id": "deuteronomy-01",
+              "matches": true
+            },
+            {
+              "id": "deuteronomy-02",
+              "matches": true
+            },
+            {
+              "id": "deuteronomy-03",
+              "matches": true
+            },
+            {
+              "id": "deuteronomy-04",
+              "matches": true
+            }
+          ]
+        },
+        {
+          "id": "original-producer-snapshot-retained-with-later-scope-context",
+          "passed": true,
+          "evidence": {
+            "producer_record_unchanged": true,
+            "record_context": "The embedded diagram production record is preserved verbatim as the time-of-production snapshot. Its pending independent-acceptance and generator-recheck strings, and its input identities at production, describe that earlier point. The separately attributed independent_visual_review and final generator review_gates record the later accepted assets and completed checks; no frozen producer record is rewritten."
+          }
+        },
+        {
+          "id": "reviewed-generator-and-its-independent-report-match",
+          "passed": true,
+          "evidence": {
+            "generator": {
+              "path": "source/scripts/generate-deuteronomy-01-04-visuals.mjs",
+              "bytes": 11313,
+              "sha256": "3473e3901b1beeedb7c8cd7dc98819226414ee33c5cc81d07b4bb70e29e85e83"
+            },
+            "passed": 13,
+            "failed": 0
+          }
+        },
+        {
+          "id": "previous-book-evidence-publication-and-remote-reviews-retained-exactly",
+          "passed": true,
+          "evidence": {
+            "actual_check_counts": [
+              25,
+              20,
+              6
+            ],
+            "repeated": false
+          }
+        },
+        {
+          "id": "explicit-validator-result-safely-normalized-without-claim-changes",
+          "passed": true,
+          "evidence": {
+            "verses": 161,
+            "reference_strings": 430,
+            "input_identities": 20,
+            "issues": 0,
+            "only_omitted_field": "input_root"
+          }
+        },
+        {
+          "id": "all-pilot-input-and-implementation-identities-remain-identical",
+          "passed": true,
+          "evidence": {
+            "input_identities": 20,
+            "implementation_identities": 3,
+            "validator_rerun": false
+          }
+        },
+        {
+          "id": "historical-review-totals-and-deferred-findings-unchanged",
+          "passed": true,
+          "evidence": {
+            "assigned_verses": 432,
+            "resolved": 13,
+            "deferred": 10,
+            "blocking": 0,
+            "major_deferred": [
+              "NUM-REV-006"
+            ],
+            "unchanged": true,
+            "deuteronomy_findings": [
+              {
+                "id": "DEU-REV-005",
+                "severity": "minor",
+                "status": "deferred"
+              },
+              {
+                "id": "DEU-REV-006",
+                "severity": "minor",
+                "status": "deferred"
+              }
+            ]
+          }
+        },
+        {
+          "id": "selected-source-counts-and-no-new-access-claim-retained",
+          "passed": true,
+          "evidence": {
+            "Numbers": {
+              "teaching_content_sources": 2,
+              "access_only_entries": 7,
+              "comparisons": 5,
+              "deferred": 6
+            },
+            "Deuteronomy": {
+              "teaching_content_sources": 3,
+              "access_only_entries": 7,
+              "comparisons": 6,
+              "deferred": 2
+            },
+            "Joshua": {
+              "teaching_content_sources": 3,
+              "access_only_entries": 10,
+              "comparisons": 5,
+              "deferred": 2
+            }
+          }
+        },
+        {
+          "id": "new-bundle-restoration-and-frozen-manifest-evidence-exact",
+          "passed": true,
+          "evidence": {
+            "bundle_id": "BSG-DEU-01-04-VISUALS-2026-12-05",
+            "sha256": "ce5b0c0d7c9f60025f319bf8dfa0be3e8137b6de963acbea342e235d56d7fd3c",
+            "members": 28,
+            "payload_files": 25,
+            "provenance_supplement": {
+              "archive_path": "validation/implementation-identities.json",
+              "recorded_original_relative_path": "source/scripts/validate-pilot.mjs and its actual local implementation dependencies",
+              "actual_original_relative_path": "private-deuteronomy-visuals/validation/implementation-identities.json",
+              "explanation": "The frozen manifest field describes the implementation inputs hashed by this generated identity record, rather than the identity record own originating path. This later supplement supplies that actual relative path. Payload content, sizes, SHA-256 and the saved ZIP remain unchanged.",
+              "status": "clarified-in-later-evidence"
+            }
+          }
+        },
+        {
+          "id": "four-earlier-identities-and-all-five-second-copy-gaps-preserved",
+          "passed": true,
+          "evidence": {
+            "separate_bundles": 5,
+            "each_durable_copy_count": 1,
+            "each_second_independent_copy": "pending"
+          }
+        },
+        {
+          "id": "frozen-new-archive-and-historical-rebuild-reference-preserved",
+          "passed": true,
+          "evidence": {
+            "new_zip_sha256": "ce5b0c0d7c9f60025f319bf8dfa0be3e8137b6de963acbea342e235d56d7fd3c",
+            "frozen_rebuild_source": "9de1d979154857b741279bcd55511ee9fa8fd272",
+            "old_bundle_retrieval": false
+          }
+        },
+        {
+          "id": "coordinator-six-fields-and-entire-prior-handoff-preserved",
+          "passed": true,
+          "evidence": {
+            "fields": [
+              [
+                "1",
+                "Starting version"
+              ],
+              [
+                "2",
+                "Completed work"
+              ],
+              [
+                "3",
+                "Outstanding work"
+              ],
+              [
+                "4",
+                "Editorial decisions"
+              ],
+              [
+                "5",
+                "Source records"
+              ],
+              [
+                "6",
+                "Next action"
+              ]
+            ],
+            "prior_handoff_bytes_preserved": true
+          }
+        },
+        {
+          "id": "exact-published-book-handoff-and-relocated-prior-main-snapshot",
+          "passed": true,
+          "evidence": {
+            "book_handoff_sha256": "0f6f9e815595ac8fa2cce7bf2a081e56598d8ec540540f0bfbc571d4cbc42f6f",
+            "prior_main_snapshot_retained_verbatim": true
+          }
+        },
+        {
+          "id": "two-historical-status-table-rows-restored-exactly",
+          "passed": true,
+          "evidence": {
+            "historical_rows_retained": 2,
+            "current_top_row_updated": true
+          }
+        },
+        {
+          "id": "current-joshua-contract-equals-independently-reviewed-text",
+          "passed": true,
+          "evidence": {
+            "contract_sha256": "a4c66d421057513f46f4ec1904627c26557edaac3cf3c349ba89f76426d2384e",
+            "planned_jpegs": 4,
+            "planned_svg": 1,
+            "anticipated_book_paths": 9,
+            "joshua_production_begun": false
+          }
+        },
+        {
+          "id": "current-entrypoints-and-next-action-consistently-point-to-joshua",
+          "passed": true,
+          "evidence": {
+            "current_documents": [
+              "docs/PROJECT-CONTEXT.md",
+              "docs/STATUS.md",
+              "docs/WORKFLOW.md",
+              "source/PROJECT-PLAN.md",
+              "docs/PILOT-READINESS.md",
+              "docs/PILOT-REVIEW.md",
+              "docs/BUILD-VALIDATION.md"
+            ],
+            "next_action": {
+              "assignment": "Joshua 1–4 visual production and independent visual review",
+              "contract": "docs/PILOT-TEACHER-COMPARISON.md#next-separately-bounded-assignment-joshua-14-visuals",
+              "last_inspected_joshua": "ac5e0f417804639c94a287b6aad365c18f0657b8",
+              "begun": false,
+              "source_followup_priority": "Newly supplied authorized missing teacher evidence takes a specifically bounded Numbers, then Deuteronomy, then Joshua priority.",
+              "automatic_next_chat_prompt_required": true
+            }
+          }
+        },
+        {
+          "id": "render-count-scope-clearly-distinguishes-assets-from-export-calls",
+          "passed": true,
+          "evidence": {
+            "renderer": "Inkscape 1.4 (e7c3feb100, 2024-10-09)",
+            "independent_actual_render_inspected": true,
+            "offline_chapter_edition_rendered": false,
+            "browser_attempted": false,
+            "pdf_or_release_build": false,
+            "standalone_svg_assets_rendered": 1,
+            "independently_inspected_final_renders": 1,
+            "scope": "Counts identify one final SVG asset and one accepted final render. Producer iteration renders occurred; no total export-call count is inferred."
+          }
+        },
+        {
+          "id": "actual-consumption-and-capability-scope-is-bounded",
+          "passed": true,
+          "evidence": {
+            "image_generations": 4,
+            "image_edits": 0,
+            "vidiq_calls": 0,
+            "model_cost_credit_values": null,
+            "second_independent_destination_available": false
+          }
+        },
+        {
+          "id": "independent-supporting-links-and-privacy-audit-passed",
+          "passed": true,
+          "evidence": {
+            "reviewer": "/root/visual_reviewer",
+            "checks_passed": 10,
+            "link_counts": {
+              "total_occurrences": 38,
+              "relative_occurrences": 33,
+              "anchor_occurrences": 8,
+              "external_occurrences": 5,
+              "unique_external_targets": 2
+            },
+            "receipt_sha256": "d786400e9a5ba8126cde7098750874882342aaf47365e27f7bf6777a762dc337"
+          }
+        },
+        {
+          "id": "current-candidate-added-public-text-privacy-scan",
+          "passed": true,
+          "evidence": {
+            "new_leaks": [],
+            "scope": "Added/changed text and complete new files. Preexisting historical build-command/workspace examples remain byte-preserved."
+          }
+        },
+        {
+          "id": "worktree-preservation-record-matches-pre-task-baseline-with-final-check-deferred",
+          "passed": true,
+          "evidence": {
+            "preceding": 22,
+            "added": 2,
+            "expected_total": 24,
+            "preexisting_changed_files": 4,
+            "final_after_publication_verification": "separately scheduled, not inferred from policy"
+          }
+        }
+      ],
+      "passed": 30,
+      "failed": 0,
+      "findings": [
+        {
+          "id": "DEU-COORD-001",
+          "severity": "minor",
+          "status": "resolved",
+          "finding": "An overbroad current-status row replacement also replaced two historical Deuteronomy rows.",
+          "resolution": "Both original draft/review checkpoint rows restored byte-for-byte; current top-row visual status retained."
+        },
+        {
+          "id": "DEU-COORD-002",
+          "severity": "minor",
+          "status": "resolved",
+          "finding": "Replacing main book handoff with exact published book bytes initially dropped its former main-only publication snapshot.",
+          "resolution": "Original snapshot preserved verbatim under historical/source attribution in coordinator handoff; current book handoff stays exact."
+        },
+        {
+          "id": "DEU-COORD-003",
+          "severity": "minor",
+          "status": "resolved",
+          "finding": "A render-count field conflated the single final SVG/render with an apparent total export-call count.",
+          "resolution": "Fields now explicitly count one SVG asset and one independently inspected final render, acknowledging producer iterations without inferring export-call count."
+        }
+      ],
+      "candidate_inputs": [
+        {
+          "path": "docs/ASSET-INVENTORY.md",
+          "bytes": 9041,
+          "sha256": "c3bda7cd71e7d2fd2c06d43b5abceb5e17e2dea1bd76ee0fc91a6ae2f282b679"
+        },
+        {
+          "path": "docs/BUILD-VALIDATION.md",
+          "bytes": 52914,
+          "sha256": "d77e1fd21f712c5c2361a9f18604a477d4ba21d991d1718746d5cddd15ba7d99"
+        },
+        {
+          "path": "docs/PILOT-READINESS.md",
+          "bytes": 15248,
+          "sha256": "80394ec9ec04ebe975b7e246bab80ce89286df9edee5bb8fc11db912a3a58319"
+        },
+        {
+          "path": "docs/PILOT-REVIEW.md",
+          "bytes": 9152,
+          "sha256": "fe53cdecd2a9c593d625b378292ba5b102b5a119822e3caf0b43554b5cd98083"
+        },
+        {
+          "path": "docs/PILOT-TEACHER-COMPARISON.md",
+          "bytes": 68240,
+          "sha256": "64189511044ee2aeb61852f1065d53e465eb56bd60ac58c7752c9e66d83f7b1a"
+        },
+        {
+          "path": "docs/PROJECT-CONTEXT.md",
+          "bytes": 36575,
+          "sha256": "030a91f2d94bdcb2c458a7760e18fdf88a5b3c6a93670ca9aab9454a699c4096"
+        },
+        {
+          "path": "docs/STATUS.md",
+          "bytes": 37197,
+          "sha256": "555174037397030ac9de212a1c37ea0f5f7a5ca65911b038c54eb950aceb6218"
+        },
+        {
+          "path": "docs/WORKFLOW.md",
+          "bytes": 13776,
+          "sha256": "30a0f1ad484c58aa968246328c244ecd63fccfa44ceb2fd44ac66aee70dfe6f5"
+        },
+        {
+          "path": "docs/handoffs/00-coordination.md",
+          "bytes": 86115,
+          "sha256": "b86880a956bf7a75ff09a24bb5b31e47693a77984ca83486ebb02c5282081112"
+        },
+        {
+          "path": "docs/handoffs/05-deuteronomy.md",
+          "bytes": 33202,
+          "sha256": "0f6f9e815595ac8fa2cce7bf2a081e56598d8ec540540f0bfbc571d4cbc42f6f"
+        },
+        {
+          "path": "docs/qa/deuteronomy-visuals-2026-12-05.json",
+          "bytes": 102525,
+          "sha256": "f76f6c804b903cd9ac89c5529919b525e915319397f2de4c20ab8b2961b705a4"
+        },
+        {
+          "path": "source/PROJECT-PLAN.md",
+          "bytes": 8766,
+          "sha256": "3cd5bc6fda71c673c700bbd514fa795c6e28397b32c7a891d77846aa8d89cc27"
+        },
+        {
+          "path": "source/scripts/generate-deuteronomy-01-04-visuals.mjs",
+          "bytes": 11313,
+          "sha256": "3473e3901b1beeedb7c8cd7dc98819226414ee33c5cc81d07b4bb70e29e85e83"
+        }
+      ],
+      "result": "accepted-before-review-receipt-insertion",
+      "limits": [
+        "Candidate identities describe the inspected state before inserting this review and supporting review receipts. A narrow later insertion check is required; no broader unchanged-scope testing is requested.",
+        "Actual main commit/parent/tree and final original-worktree/ref preservation remain post-publication checks.",
+        "The independent visual and supporting link reviewers retain their own exact scopes; this evidence audit does not claim an additional pixel inspection or teacher comparison.",
+        "The three coordinator findings are separate from historical editorial findings, producer visual corrections, generator guard correction and the private manifest path clarification."
+      ]
+    },
+    "coordinator_links_privacy_review": {
+      "schema_version": 1,
+      "reviewer": "/root/visual_reviewer",
+      "reviewed": "2026-12-05",
+      "timezone": "America/Boise",
+      "recorded_utc": "2026-12-05T14:23:10.978996+00:00",
+      "scope": "Read-only supporting audit of added/changed Markdown links, current continuation pointers and public-data privacy across the thirteen coordinator-owned paths against the specified main baseline. Root and /root/evidence_reviewer own full evidence semantics, preservation and publication acceptance.",
+      "starting_main": "d90bc449a996a2abf1e4208e87f3e9b176002585",
+      "inputs": [
+        {
+          "path": "docs/PROJECT-CONTEXT.md",
+          "bytes": 36575,
+          "sha256": "030a91f2d94bdcb2c458a7760e18fdf88a5b3c6a93670ca9aab9454a699c4096"
+        },
+        {
+          "path": "docs/STATUS.md",
+          "bytes": 37197,
+          "sha256": "555174037397030ac9de212a1c37ea0f5f7a5ca65911b038c54eb950aceb6218"
+        },
+        {
+          "path": "docs/WORKFLOW.md",
+          "bytes": 13776,
+          "sha256": "30a0f1ad484c58aa968246328c244ecd63fccfa44ceb2fd44ac66aee70dfe6f5"
+        },
+        {
+          "path": "source/PROJECT-PLAN.md",
+          "bytes": 8766,
+          "sha256": "3cd5bc6fda71c673c700bbd514fa795c6e28397b32c7a891d77846aa8d89cc27"
+        },
+        {
+          "path": "docs/handoffs/00-coordination.md",
+          "bytes": 86115,
+          "sha256": "b86880a956bf7a75ff09a24bb5b31e47693a77984ca83486ebb02c5282081112"
+        },
+        {
+          "path": "docs/handoffs/05-deuteronomy.md",
+          "bytes": 33202,
+          "sha256": "0f6f9e815595ac8fa2cce7bf2a081e56598d8ec540540f0bfbc571d4cbc42f6f"
+        },
+        {
+          "path": "docs/PILOT-TEACHER-COMPARISON.md",
+          "bytes": 68240,
+          "sha256": "64189511044ee2aeb61852f1065d53e465eb56bd60ac58c7752c9e66d83f7b1a"
+        },
+        {
+          "path": "docs/ASSET-INVENTORY.md",
+          "bytes": 9041,
+          "sha256": "c3bda7cd71e7d2fd2c06d43b5abceb5e17e2dea1bd76ee0fc91a6ae2f282b679"
+        },
+        {
+          "path": "docs/qa/deuteronomy-visuals-2026-12-05.json",
+          "bytes": 102525,
+          "sha256": "f76f6c804b903cd9ac89c5529919b525e915319397f2de4c20ab8b2961b705a4"
+        },
+        {
+          "path": "source/scripts/generate-deuteronomy-01-04-visuals.mjs",
+          "bytes": 11313,
+          "sha256": "3473e3901b1beeedb7c8cd7dc98819226414ee33c5cc81d07b4bb70e29e85e83"
+        },
+        {
+          "path": "docs/BUILD-VALIDATION.md",
+          "bytes": 52914,
+          "sha256": "d77e1fd21f712c5c2361a9f18604a477d4ba21d991d1718746d5cddd15ba7d99"
+        },
+        {
+          "path": "docs/PILOT-READINESS.md",
+          "bytes": 15248,
+          "sha256": "80394ec9ec04ebe975b7e246bab80ce89286df9edee5bb8fc11db912a3a58319"
+        },
+        {
+          "path": "docs/PILOT-REVIEW.md",
+          "bytes": 9152,
+          "sha256": "fe53cdecd2a9c593d625b378292ba5b102b5a119822e3caf0b43554b5cd98083"
+        }
+      ],
+      "actual_checks": [
+        {
+          "id": "link-targets",
+          "result": "PASS",
+          "detail": "33 new/changed relative Markdown link occurrences resolve to existing files within the coordinator tree."
+        },
+        {
+          "id": "heading-anchors",
+          "result": "PASS",
+          "detail": "8 new/changed fragment link occurrences resolve to the current Joshua next-assignment heading."
+        },
+        {
+          "id": "external-checkpoint-links",
+          "result": "PASS",
+          "detail": "5 external Markdown link occurrences use two expected GitHub commit URLs; both target commit objects are locally available. HTTP liveness was not fetched in this pass."
+        },
+        {
+          "id": "unmerged-book-link-boundary",
+          "result": "PASS",
+          "detail": "No added Markdown destination treats intentionally unmerged Deuteronomy or Joshua book assets/manuscripts as files present on main. Book asset paths occur as explicitly scoped inventories, not broken main-relative links."
+        },
+        {
+          "id": "joshua-contract-match",
+          "result": "PASS",
+          "detail": "The current main Joshua assignment is byte-identical to the independently reviewed contract.",
+          "sha256": "a4c66d421057513f46f4ec1904627c26557edaac3cf3c349ba89f76426d2384e"
+        },
+        {
+          "id": "current-pointers",
+          "result": "PASS",
+          "detail": "New current summaries and next-action pointers consistently identify Joshua visuals; earlier Deuteronomy/Numbers scheduling appears in explicitly historical sections. New visual publication reference is 13771f2371a65e302b4430899739d676a854b6c8."
+        },
+        {
+          "id": "historical-status-rows",
+          "result": "PASS",
+          "detail": "Both historical first-draft and independent-review Deuteronomy rows are restored byte-for-byte from starting main, preserving checkpoint links and four-column structure."
+        },
+        {
+          "id": "historical-main-only-snapshot",
+          "result": "PASS",
+          "detail": "The prior main-only Deuteronomy publication snapshot is retained verbatim in the coordinator handoff with historical/source attribution. The current Deuteronomy handoff matches the published book bytes exactly."
+        },
+        {
+          "id": "public-privacy-pattern-scan",
+          "result": "PASS",
+          "detail": "All added text and both complete new files scanned for private absolute filesystem paths, retention IDs, signed transfer URLs/domains, key material and raw caption/HTML markers. No actual leak identified. Agent identities, relative manifest paths, original generation identities, bundle names and hash inventories are intentional provenance."
+        },
+        {
+          "id": "public-json-content-inspection",
+          "result": "PASS",
+          "detail": "Inspected new QA structure and publication/production/source-scope/worktree/rendering/capability/next-action contents, preservation inventory shapes and long-string surface. No raw private transcript, teacher HTML, PNG payload, private save/transfer receipt or retained-file identifier observed."
+        }
+      ],
+      "link_counts": {
+        "total_occurrences": 38,
+        "relative_occurrences": 33,
+        "anchor_occurrences": 8,
+        "external_occurrences": 5,
+        "unique_external_targets": 2
+      },
+      "links": [
+        {
+          "source": "docs/PROJECT-CONTEXT.md",
+          "target": "qa/deuteronomy-visuals-2026-12-05.json",
+          "type": "relative",
+          "exists": true,
+          "inside_repository": true
+        },
+        {
+          "source": "docs/PROJECT-CONTEXT.md",
+          "target": "handoffs/00-coordination.md",
+          "type": "relative",
+          "exists": true,
+          "inside_repository": true
+        },
+        {
+          "source": "docs/PROJECT-CONTEXT.md",
+          "target": "https://github.com/bentlema/bible-study-guide/commit/13771f2371a65e302b4430899739d676a854b6c8",
+          "type": "external",
+          "local_commit_target_exists": true
+        },
+        {
+          "source": "docs/PROJECT-CONTEXT.md",
+          "target": "qa/deuteronomy-visuals-2026-12-05.json",
+          "type": "relative",
+          "exists": true,
+          "inside_repository": true
+        },
+        {
+          "source": "docs/PROJECT-CONTEXT.md",
+          "target": "handoffs/05-deuteronomy.md",
+          "type": "relative",
+          "exists": true,
+          "inside_repository": true
+        },
+        {
+          "source": "docs/PROJECT-CONTEXT.md",
+          "target": "PILOT-TEACHER-COMPARISON.md#next-separately-bounded-assignment-joshua-14-visuals",
+          "type": "relative",
+          "exists": true,
+          "inside_repository": true,
+          "anchor_exists": true
+        },
+        {
+          "source": "docs/STATUS.md",
+          "target": "qa/deuteronomy-visuals-2026-12-05.json",
+          "type": "relative",
+          "exists": true,
+          "inside_repository": true
+        },
+        {
+          "source": "docs/STATUS.md",
+          "target": "handoffs/00-coordination.md",
+          "type": "relative",
+          "exists": true,
+          "inside_repository": true
+        },
+        {
+          "source": "docs/STATUS.md",
+          "target": "handoffs/05-deuteronomy.md",
+          "type": "relative",
+          "exists": true,
+          "inside_repository": true
+        },
+        {
+          "source": "docs/STATUS.md",
+          "target": "https://github.com/bentlema/bible-study-guide/commit/13771f2371a65e302b4430899739d676a854b6c8",
+          "type": "external",
+          "local_commit_target_exists": true
+        },
+        {
+          "source": "docs/STATUS.md",
+          "target": "qa/deuteronomy-visuals-2026-12-05.json",
+          "type": "relative",
+          "exists": true,
+          "inside_repository": true
+        },
+        {
+          "source": "docs/STATUS.md",
+          "target": "handoffs/05-deuteronomy.md",
+          "type": "relative",
+          "exists": true,
+          "inside_repository": true
+        },
+        {
+          "source": "docs/STATUS.md",
+          "target": "PILOT-TEACHER-COMPARISON.md#next-separately-bounded-assignment-joshua-14-visuals",
+          "type": "relative",
+          "exists": true,
+          "inside_repository": true,
+          "anchor_exists": true
+        },
+        {
+          "source": "docs/WORKFLOW.md",
+          "target": "PILOT-READINESS.md",
+          "type": "relative",
+          "exists": true,
+          "inside_repository": true
+        },
+        {
+          "source": "docs/WORKFLOW.md",
+          "target": "qa/deuteronomy-visuals-2026-12-05.json",
+          "type": "relative",
+          "exists": true,
+          "inside_repository": true
+        },
+        {
+          "source": "docs/WORKFLOW.md",
+          "target": "PILOT-TEACHER-COMPARISON.md#next-separately-bounded-assignment-joshua-14-visuals",
+          "type": "relative",
+          "exists": true,
+          "inside_repository": true,
+          "anchor_exists": true
+        },
+        {
+          "source": "source/PROJECT-PLAN.md",
+          "target": "../docs/PILOT-TEACHER-COMPARISON.md#next-separately-bounded-assignment-joshua-14-visuals",
+          "type": "relative",
+          "exists": true,
+          "inside_repository": true,
+          "anchor_exists": true
+        },
+        {
+          "source": "source/PROJECT-PLAN.md",
+          "target": "../docs/STATUS.md",
+          "type": "relative",
+          "exists": true,
+          "inside_repository": true
+        },
+        {
+          "source": "source/PROJECT-PLAN.md",
+          "target": "../docs/qa/deuteronomy-visuals-2026-12-05.json",
+          "type": "relative",
+          "exists": true,
+          "inside_repository": true
+        },
+        {
+          "source": "docs/handoffs/00-coordination.md",
+          "target": "../qa/deuteronomy-visuals-2026-12-05.json",
+          "type": "relative",
+          "exists": true,
+          "inside_repository": true
+        },
+        {
+          "source": "docs/handoffs/00-coordination.md",
+          "target": "../ASSET-INVENTORY.md",
+          "type": "relative",
+          "exists": true,
+          "inside_repository": true
+        },
+        {
+          "source": "docs/handoffs/00-coordination.md",
+          "target": "../PILOT-TEACHER-COMPARISON.md#next-separately-bounded-assignment-joshua-14-visuals",
+          "type": "relative",
+          "exists": true,
+          "inside_repository": true,
+          "anchor_exists": true
+        },
+        {
+          "source": "docs/handoffs/00-coordination.md",
+          "target": "https://github.com/bentlema/bible-study-guide/commit/811a67ea0af78399434df9b20944bf410816e4c7",
+          "type": "external",
+          "local_commit_target_exists": true
+        },
+        {
+          "source": "docs/handoffs/00-coordination.md",
+          "target": "../qa/deuteronomy-teacher-comparison-2026-12-05.json",
+          "type": "relative",
+          "exists": true,
+          "inside_repository": true
+        },
+        {
+          "source": "docs/PILOT-TEACHER-COMPARISON.md",
+          "target": "https://github.com/bentlema/bible-study-guide/commit/13771f2371a65e302b4430899739d676a854b6c8",
+          "type": "external",
+          "local_commit_target_exists": true
+        },
+        {
+          "source": "docs/PILOT-TEACHER-COMPARISON.md",
+          "target": "qa/deuteronomy-visuals-2026-12-05.json",
+          "type": "relative",
+          "exists": true,
+          "inside_repository": true
+        },
+        {
+          "source": "docs/PILOT-TEACHER-COMPARISON.md",
+          "target": "handoffs/05-deuteronomy.md",
+          "type": "relative",
+          "exists": true,
+          "inside_repository": true
+        },
+        {
+          "source": "docs/PILOT-TEACHER-COMPARISON.md",
+          "target": "PILOT-TEACHER-COMPARISON.md#next-separately-bounded-assignment-joshua-14-visuals",
+          "type": "relative",
+          "exists": true,
+          "inside_repository": true,
+          "anchor_exists": true
+        },
+        {
+          "source": "docs/ASSET-INVENTORY.md",
+          "target": "qa/deuteronomy-visuals-2026-12-05.json",
+          "type": "relative",
+          "exists": true,
+          "inside_repository": true
+        },
+        {
+          "source": "docs/ASSET-INVENTORY.md",
+          "target": "handoffs/05-deuteronomy.md",
+          "type": "relative",
+          "exists": true,
+          "inside_repository": true
+        },
+        {
+          "source": "docs/BUILD-VALIDATION.md",
+          "target": "https://github.com/bentlema/bible-study-guide/commit/13771f2371a65e302b4430899739d676a854b6c8",
+          "type": "external",
+          "local_commit_target_exists": true
+        },
+        {
+          "source": "docs/BUILD-VALIDATION.md",
+          "target": "qa/deuteronomy-visuals-2026-12-05.json",
+          "type": "relative",
+          "exists": true,
+          "inside_repository": true
+        },
+        {
+          "source": "docs/BUILD-VALIDATION.md",
+          "target": "handoffs/05-deuteronomy.md",
+          "type": "relative",
+          "exists": true,
+          "inside_repository": true
+        },
+        {
+          "source": "docs/BUILD-VALIDATION.md",
+          "target": "PILOT-TEACHER-COMPARISON.md#next-separately-bounded-assignment-joshua-14-visuals",
+          "type": "relative",
+          "exists": true,
+          "inside_repository": true,
+          "anchor_exists": true
+        },
+        {
+          "source": "docs/BUILD-VALIDATION.md",
+          "target": "PILOT-TEACHER-COMPARISON.md#next-separately-bounded-assignment-joshua-14-visuals",
+          "type": "relative",
+          "exists": true,
+          "inside_repository": true,
+          "anchor_exists": true
+        },
+        {
+          "source": "docs/PILOT-READINESS.md",
+          "target": "qa/deuteronomy-visuals-2026-12-05.json",
+          "type": "relative",
+          "exists": true,
+          "inside_repository": true
+        },
+        {
+          "source": "docs/PILOT-READINESS.md",
+          "target": "handoffs/00-coordination.md",
+          "type": "relative",
+          "exists": true,
+          "inside_repository": true
+        },
+        {
+          "source": "docs/PILOT-REVIEW.md",
+          "target": "PILOT-TEACHER-COMPARISON.md",
+          "type": "relative",
+          "exists": true,
+          "inside_repository": true
+        }
+      ],
+      "findings": [
+        {
+          "id": "DEU-COORD-001",
+          "severity": "minor",
+          "status": "resolved",
+          "issue": "Two historical Deuteronomy checkpoint rows had been replaced by the current summary row, breaking their tables and removing historical checkpoint links.",
+          "resolution": "Root restored both exact baseline rows; independently rechecked. This is the same finding also tracked by /root/evidence_reviewer, not an additional defect."
+        },
+        {
+          "id": "DEU-COORD-002",
+          "severity": "minor",
+          "status": "resolved",
+          "issue": "Replacing the main Deuteronomy handoff with exact book bytes initially dropped the prior main-only publication snapshot.",
+          "resolution": "Root retained the entire old snapshot verbatim under explicit historical attribution in the coordinator handoff; current main Deuteronomy handoff remains byte-identical to its published book version."
+        }
+      ],
+      "result": "PASS-after-two-resolved-coordinator-findings",
+      "summary": {
+        "checks_passed": 10,
+        "checks_failed": 0,
+        "findings_resolved": 2,
+        "findings_open": 0
+      },
+      "limitations": [
+        "This supporting audit does not replace the main evidence reviewer’s complete semantics, tree/worktree/ref preservation, durable-copy or publication gate.",
+        "No external teacher page was fetched; no new theological/source comparison or Joshua visual production/review occurred.",
+        "Pattern scans support manual inspection but do not prove absence of every conceivable secret or data leak.",
+        "Input hashes identify the inspected candidate before later review-receipt insertion; subsequent changes require targeted follow-up where relevant.",
+        "Only the report outside the repository was written; no project file was edited by this reviewer."
+      ]
+    }
+  },
+  "private_preservation": {
+    "new_visual_bundle": {
+      "bundle_id": "BSG-DEU-01-04-VISUALS-2026-12-05",
+      "filename": "Bible-Study-Guide-Deuteronomy-01-04-private-visuals-2026-12-05.zip",
+      "bytes": 15368432,
+      "sha256": "ce5b0c0d7c9f60025f319bf8dfa0be3e8137b6de963acbea342e235d56d7fd3c",
+      "manifest_sha256": "31f39504a55f0d30cce14ee37e7adb35e27c8885cc5deac18346410cea364350",
+      "zip_members": 28,
+      "payload_files": 25,
+      "payload_bytes": 15804344,
+      "checksum_entries": 27,
+      "original_package_verification": "PASS",
+      "retained_copy_saved": true,
+      "exact_version_restore_verified": true,
+      "fully_preserved": false,
+      "verified_utc": "2026-12-05T14:06:29.065487+00:00",
+      "exact_backing_identity_matched": true,
+      "restored_version_number": 0,
+      "identity_attributes_verified": true,
+      "zip_crc": "PASS",
+      "exact_member_inventory": "PASS",
+      "payload_sizes_and_sha256": "PASS",
+      "checksum_list": "PASS",
+      "extracted_members": 28,
+      "all_extracted_member_bytes_match": true,
+      "independently_durable_copies": 1,
+      "independently_durable_copies_required": 2,
+      "second_independent_copy": "pending",
+      "gap": "No authorized independent second destination was available through the inspected tools. Working copies, worktrees, caches and temporary restores are not second backups.",
+      "old_bundles_retrieved_or_modified": false,
+      "manifest_provenance_supplement": {
+        "archive_path": "validation/implementation-identities.json",
+        "recorded_original_relative_path": "source/scripts/validate-pilot.mjs and its actual local implementation dependencies",
+        "actual_original_relative_path": "private-deuteronomy-visuals/validation/implementation-identities.json",
+        "explanation": "The frozen manifest field describes the implementation inputs hashed by this generated identity record, rather than the identity record own originating path. This later supplement supplies that actual relative path. Payload content, sizes, SHA-256 and the saved ZIP remain unchanged.",
+        "status": "clarified-in-later-evidence"
+      }
+    },
+    "exact_frozen_manifest_payload": [
+      {
+        "archive_path": "visual-review/paintings-review.json",
+        "original_relative_path": "evidence/visual-review/paintings-review.json",
+        "provenance": "Actual current-session record or render; source was read/copied byte-for-byte.",
+        "bytes": 14295,
+        "sha256": "f7fd93ece851f1869483c60e1b6c266d13e3e33ffadecc46211a69107c9898a4"
+      },
+      {
+        "archive_path": "visual-review/diagram-review.json",
+        "original_relative_path": "evidence/visual-review/diagram-review.json",
+        "provenance": "Actual current-session record or render; source was read/copied byte-for-byte.",
+        "bytes": 10732,
+        "sha256": "eaaf6948d79f7abd13eff5656cb35292362dd0e00fb8c2343ad2611310a7ba34"
+      },
+      {
+        "archive_path": "visual-review/independent-review.json",
+        "original_relative_path": "evidence/visual-review/independent-review.json",
+        "provenance": "Actual current-session record or render; source was read/copied byte-for-byte.",
+        "bytes": 3804,
+        "sha256": "2a89c03a0577be7b0595b094720051c477bd5c493dd9c690118463c3d5460abd"
+      },
+      {
+        "archive_path": "diagram/deuteronomy-01-04-covenant-journey.png",
+        "original_relative_path": "evidence/diagram/deuteronomy-01-04-covenant-journey.png",
+        "provenance": "Actual current-session record or render; source was read/copied byte-for-byte.",
+        "bytes": 1039257,
+        "sha256": "282c600f446e6776dee45bdb926b796dd86879ac11cf900009b19f9e2d45b7c1"
+      },
+      {
+        "archive_path": "diagram/element-bounds.csv",
+        "original_relative_path": "evidence/diagram/element-bounds.csv",
+        "provenance": "Actual current-session record or render; source was read/copied byte-for-byte.",
+        "bytes": 6409,
+        "sha256": "54d18480f0dc23f136591169c12dae67a7b3df77d9de40d058b80141ae0efe23"
+      },
+      {
+        "archive_path": "diagram/generation-receipt.json",
+        "original_relative_path": "evidence/diagram/generation-receipt.json",
+        "provenance": "Actual current-session record or render; source was read/copied byte-for-byte.",
+        "bytes": 332,
+        "sha256": "047caaffd6368d2829ab7410a8df559bdff84ea895a2d2eeb70079e7ae8ed4ee"
+      },
+      {
+        "archive_path": "diagram/reproduction-receipt.json",
+        "original_relative_path": "evidence/diagram/reproduction-receipt.json",
+        "provenance": "Actual current-session record or render; source was read/copied byte-for-byte.",
+        "bytes": 341,
+        "sha256": "6f39ec4c5483ec30ff2111d98f39ceee4de21d5681a389f5aeaf9f7cd105bc5b"
+      },
+      {
+        "archive_path": "diagram/production-evidence.json",
+        "original_relative_path": "evidence/diagram/production-evidence.json",
+        "provenance": "Actual current-session record or render; source was read/copied byte-for-byte.",
+        "bytes": 7044,
+        "sha256": "b7efd733a43c523064799a1b50b881e6938554e5159dcf30f5c03a03206bd534"
+      },
+      {
+        "archive_path": "evidence-reviewer/generator-review-final.json",
+        "original_relative_path": "evidence/evidence-reviewer/generator-review-final.json",
+        "provenance": "Actual current-session record or render; source was read/copied byte-for-byte.",
+        "bytes": 4730,
+        "sha256": "3bc4221bac82f6e7fc634afe43e74c3178498bdb0361bb5125751786578b18a5"
+      },
+      {
+        "archive_path": "evidence-reviewer/initial-contract-review.json",
+        "original_relative_path": "evidence/evidence-reviewer/initial-contract-review.json",
+        "provenance": "Actual current-session record or render; source was read/copied byte-for-byte.",
+        "bytes": 7370,
+        "sha256": "1754add1043d4d541438054b3c1fdb1afe78b38e763caac2c2367bb5dca5a8aa"
+      },
+      {
+        "archive_path": "ownership-contract.json",
+        "original_relative_path": "evidence/ownership-contract.json",
+        "provenance": "Actual current-session record or render; source was read/copied byte-for-byte.",
+        "bytes": 3448,
+        "sha256": "ad560e3bc5c16913e0060e59f53b5eb17909fd30850e50d4a8e6db21b1843aa1"
+      },
+      {
+        "archive_path": "initial-state.json",
+        "original_relative_path": "evidence/initial-state.json",
+        "provenance": "Actual current-session record or render; source was read/copied byte-for-byte.",
+        "bytes": 10957,
+        "sha256": "64d3fe125e8fb06d9cc54926e3f495685ad9d945aa3c55d7f0e2571d61c4155d"
+      },
+      {
+        "archive_path": "protected-book-inputs.json",
+        "original_relative_path": "evidence/protected-book-inputs.json",
+        "provenance": "Actual current-session record or render; source was read/copied byte-for-byte.",
+        "bytes": 1948,
+        "sha256": "5a83ef5d7b2ca52ea97a1a953c953e1a783dbd5c6a458b186ea4cdb09919c201"
+      },
+      {
+        "archive_path": "producer-painting-review.json",
+        "original_relative_path": "evidence/producer-painting-review.json",
+        "provenance": "Actual current-session record or render; source was read/copied byte-for-byte.",
+        "bytes": 2091,
+        "sha256": "ae9f66604d1bc7e6c5781f625191595f20bac9660f8ca6422b5bde7b5cf51bbf"
+      },
+      {
+        "archive_path": "validation/pilot-deuteronomy-1-4.json",
+        "original_relative_path": "evidence/validation/pilot-deuteronomy-1-4.json",
+        "provenance": "Actual current-session record or render; source was read/copied byte-for-byte.",
+        "bytes": 5332,
+        "sha256": "07d8031fdee23028752f45ff5426ba64c5bed99042329333d6f6d24031cd562b"
+      },
+      {
+        "archive_path": "generator/generate-deuteronomy-01-04-visuals.mjs",
+        "original_relative_path": "source/scripts/generate-deuteronomy-01-04-visuals.mjs",
+        "provenance": "Coordinator-owned deterministic generator; exact reviewed source copy; also published in Git.",
+        "bytes": 11313,
+        "sha256": "3473e3901b1beeedb7c8cd7dc98819226414ee33c5cc81d07b4bb70e29e85e83"
+      },
+      {
+        "archive_path": "validation/implementation-identities.json",
+        "original_relative_path": "source/scripts/validate-pilot.mjs and its actual local implementation dependencies",
+        "provenance": "Read-only implementation hashes; all bytes remain Git-backed.",
+        "bytes": 453,
+        "sha256": "2fd94161d29b05596028be9c5fc131723bbb40759b58fbffa7a91a9125b339a6"
+      },
+      {
+        "archive_path": "masters/deuteronomy-01.png",
+        "original_relative_path": "generated_images/exec-b13499b5-b32d-477d-9d00-bce0aec40392.png",
+        "provenance": "Exact original built-in image-generation PNG output; no crop, resize or retouch.",
+        "bytes": 3832103,
+        "sha256": "97a853db420785ff88fe5f66d4e4f455f37f3a2426b3a081d094aed7627b4aa1"
+      },
+      {
+        "archive_path": "masters/deuteronomy-02.png",
+        "original_relative_path": "generated_images/exec-79efc624-0fc9-47f7-a771-1ee46f1fffb2.png",
+        "provenance": "Exact original built-in image-generation PNG output; no crop, resize or retouch.",
+        "bytes": 3815195,
+        "sha256": "ca4db35a5e9400c61131a5cbc2c9e61c3151f777f7ed79ab81aae485e6648609"
+      },
+      {
+        "archive_path": "masters/deuteronomy-03.png",
+        "original_relative_path": "generated_images/exec-e7008471-ab23-47d4-b4d4-effdaee0f214.png",
+        "provenance": "Exact original built-in image-generation PNG output; no crop, resize or retouch.",
+        "bytes": 3460967,
+        "sha256": "d0034dc7238014b39bb622d1a29aa620ed4e49210f157bbd26a852a86e93f1e4"
+      },
+      {
+        "archive_path": "masters/deuteronomy-04.png",
+        "original_relative_path": "generated_images/exec-6ea390d3-1071-4a51-9634-d41d69a79fc1.png",
+        "provenance": "Exact original built-in image-generation PNG output; no crop, resize or retouch.",
+        "bytes": 3525669,
+        "sha256": "4e78cd6021b20dbf27e712ef8171a286a861f4b09248f0649be77fc97f4f18f2"
+      },
+      {
+        "archive_path": "generation/requests-initial.json",
+        "original_relative_path": "private-deuteronomy-visuals/generation/requests-initial.json",
+        "provenance": "Exact current-session generation request, return provenance or conversion/identity record. No model or cost inferred.",
+        "bytes": 6702,
+        "sha256": "5857aea2bff13903b93779046ec00a40a2570ffb933164b4d85e1f402dccb60d"
+      },
+      {
+        "archive_path": "generation/tool-receipts-initial.json",
+        "original_relative_path": "private-deuteronomy-visuals/generation/tool-receipts-initial.json",
+        "provenance": "Exact current-session generation request, return provenance or conversion/identity record. No model or cost inferred.",
+        "bytes": 10034,
+        "sha256": "0c604d27031ba3f03da6f0b2dfad9c6cef0a27dbc3bb2d74fd72aaabdc507286"
+      },
+      {
+        "archive_path": "generation/production-initial.json",
+        "original_relative_path": "private-deuteronomy-visuals/generation/production-initial.json",
+        "provenance": "Exact current-session generation request, return provenance or conversion/identity record. No model or cost inferred.",
+        "bytes": 3463,
+        "sha256": "abc790e2bc4cceffbcda744ed49248a5dad6f3f8bf53df502d56ffc5bfbf5a6a"
+      },
+      {
+        "archive_path": "evidence-reviewer/book-input-review.json",
+        "original_relative_path": "evidence/evidence-reviewer/book-input-review.json",
+        "provenance": "Independent 25-check review of final eight-path visual inputs, original PNG conversion chains, validation identities, historical preservation and public privacy.",
+        "bytes": 20355,
+        "sha256": "76d6e453399aa25ffe44c8605d713fa8b3abf5bbff17591cf08b3e2f9df27201"
+      }
+    ],
+    "older_distinct_bundles": [
+      {
+        "bundle_id": "BSG-NUM-01-04-SOURCES-2026-12-04",
+        "filename": "Bible-Study-Guide-Numbers-01-04-private-sources-2026-12-04.zip",
+        "bytes": 229048,
+        "sha256": "ef61d8613bc533b0af965241a5efe023aef90e3d15cb2128a02e0e9a6809825d",
+        "zip_members": 37,
+        "payload_files": 34,
+        "independently_durable_copies": 1,
+        "second_independent_copy": "pending",
+        "fully_preserved": false,
+        "retrieved_or_modified_in_this_milestone": false,
+        "scope": "Previously saved/restored exact-version result carried forward from published evidence; not reverified by retrieving unchanged bytes."
+      },
+      {
+        "bundle_id": "BSG-DEU-01-04-SOURCES-2026-12-05",
+        "filename": "Bible-Study-Guide-Deuteronomy-01-04-private-sources-2026-12-05.zip",
+        "bytes": 249361,
+        "sha256": "7cb5a0f9ddea30deecaff990ac7dd3851ff602dca2ea5f27b163c179d7547bce",
+        "zip_members": 43,
+        "payload_files": 40,
+        "payload_bytes": 778635,
+        "checksum_entries": 42,
+        "independently_durable_copies": 1,
+        "second_independent_copy": "pending",
+        "fully_preserved": false,
+        "retrieved_or_modified_in_this_milestone": false,
+        "scope": "Previously saved/restored exact-version result carried forward from published evidence; not reverified by retrieving unchanged bytes."
+      },
+      {
+        "bundle_id": "BSG-JOS-01-04-SOURCES-2026-12-05",
+        "filename": "Bible-Study-Guide-Joshua-01-04-private-sources-2026-12-05.zip",
+        "bytes": 541470,
+        "sha256": "00f9e300b0e344696482fc8bded8b3b7f736fda6023bdfd54908cdf6c0fb82d8",
+        "zip_members": 52,
+        "payload_files": 49,
+        "payload_bytes": 2196655,
+        "checksum_entries": 51,
+        "independently_durable_copies": 1,
+        "second_independent_copy": "pending",
+        "fully_preserved": false,
+        "retrieved_or_modified_in_this_milestone": false,
+        "scope": "Previously saved/restored exact-version result carried forward from published evidence; not reverified by retrieving unchanged bytes."
+      },
+      {
+        "bundle_id": "BSG-NUM-01-04-VISUALS-2026-12-05",
+        "filename": "Bible-Study-Guide-Numbers-01-04-private-visuals-2026-12-05.zip",
+        "bytes": 34376963,
+        "sha256": "9daadfbc871da67908cd960d5e19ff46a08b6dd88ed26f6c90a5fdde937fb274",
+        "zip_members": 38,
+        "payload_files": 35,
+        "payload_bytes": 35032781,
+        "checksum_entries": 37,
+        "independently_durable_copies": 1,
+        "second_independent_copy": "pending",
+        "fully_preserved": false,
+        "retrieved_or_modified_in_this_milestone": false,
+        "scope": "Previously saved/restored exact-version result carried forward from published evidence; not reverified by retrieving unchanged bytes."
+      }
+    ],
+    "private_retention_identifiers_in_git": false,
+    "independent_second_destination_available": false
+  },
+  "worktree_preservation": {
+    "preceding_registrations": 22,
+    "preceding_available": 10,
+    "preceding_unavailable": 12,
+    "added": 2,
+    "total_registrations": 24,
+    "expected_available_after_additions": 12,
+    "unavailable_after_additions": 12,
+    "preexisting_changed_files": [
+      {
+        "path": "docs/handoffs/04-numbers.md",
+        "bytes": 8277,
+        "sha256": "96c96aaf58f960cfcb1f4890f483ec45717d78e052dee504d950cbff6dbe2503"
+      },
+      {
+        "path": "docs/handoffs/05-deuteronomy.md",
+        "bytes": 8440,
+        "sha256": "972e9e2a6e6d56b1bd733b4016cd11aa58bc08868ec3ebbfeee11fca431f07ff"
+      },
+      {
+        "path": "docs/handoffs/06-joshua.md",
+        "bytes": 8333,
+        "sha256": "ac5edd3ef74bc3aeb6bff99f7478ec764955707f92af9df393d657cf2651806b"
+      },
+      {
+        "path": "docs/PILOT-READINESS.md",
+        "bytes": 11077,
+        "sha256": "9172c4789100c7d8ae61e5efb732fc4b01200d72be47266378f5bb61245314a7"
+      }
+    ],
+    "policy": "Preserve all original registrations, original local heads, other remote heads, historical PR refs/tags, status and changed-file bytes. Final after-publication verification is separately recorded; do not prune unavailable registrations."
+  },
+  "rendering": {
+    "renderer": "Inkscape 1.4 (e7c3feb100, 2024-10-09)",
+    "independent_actual_render_inspected": true,
+    "offline_chapter_edition_rendered": false,
+    "browser_attempted": false,
+    "pdf_or_release_build": false,
+    "standalone_svg_assets_rendered": 1,
+    "independently_inspected_final_renders": 1,
+    "scope": "Counts identify one final SVG asset and one accepted final render. Producer iteration renders occurred; no total export-call count is inferred."
+  },
+  "capabilities": {
+    "github": "Connected read and Git-data write operations used; ordinary HTTPS push dry-run failed because credentials unavailable.",
+    "execution": "Local Git, Node v24.22.3 and Python runtime used; no MacBook access assumed.",
+    "image_generation": "Built-in image_gen.imagegen, four actual successful calls.",
+    "research": "Research/web and vidIQ tools were available; no source retrieval or vidIQ call used.",
+    "rendering": "Inkscape 1.4 used and final PNG inspected; no browser/offline edition task.",
+    "storage": "Private retained file saved and its exact backing version restored, attributes and bytes verified; no independent second destination available."
+  },
+  "limits": [
+    "Visual acceptance, structural validation, teacher comparison, private preservation and release readiness are separate results.",
+    "All manuscript/historical review/comparison bytes remain unchanged; source-task pending-art notes remain historical.",
+    "No Joshua asset, later chapter, offline pilot edition, complete-book integration or new release began.",
+    "Partial books remain outside edition-config.json, canonical aggregates and shared generated outputs.",
+    "P0674/P0687/P0688, immutable KJV, completed assets/fonts, historical evidence/archives/tags and frozen rebuild remain unchanged."
+  ],
+  "next_action": {
+    "assignment": "Joshua 1–4 visual production and independent visual review",
+    "contract": "docs/PILOT-TEACHER-COMPARISON.md#next-separately-bounded-assignment-joshua-14-visuals",
+    "last_inspected_joshua": "ac5e0f417804639c94a287b6aad365c18f0657b8",
+    "begun": false,
+    "source_followup_priority": "Newly supplied authorized missing teacher evidence takes a specifically bounded Numbers, then Deuteronomy, then Joshua priority.",
+    "automatic_next_chat_prompt_required": true
+  }
+}
