@@ -1,0 +1,1093 @@
+{
+  "schema_version": 1,
+  "recorded": "2026-12-04",
+  "timezone": "America/Boise",
+  "milestone": "Numbers 1–4 official teacher-source access and initial comparison",
+  "coordinator": "/root",
+  "coordinator_start": "c25d53e085a1cb465805452925093fce971c1dd3",
+  "coordinator_owned_paths": [
+    "docs/PROJECT-CONTEXT.md",
+    "docs/STATUS.md",
+    "docs/WORKFLOW.md",
+    "source/PROJECT-PLAN.md",
+    "docs/handoffs/00-coordination.md",
+    "docs/handoffs/04-numbers.md",
+    "docs/BUILD-VALIDATION.md",
+    "docs/PILOT-READINESS.md",
+    "docs/PILOT-TEACHER-COMPARISON.md",
+    "docs/qa/numbers-teacher-comparison-2026-12-04.json"
+  ],
+  "book_start": "7a2c94b1e6a283eee390b2faea5bc377c37c6baf",
+  "book_branch": "book/04-numbers",
+  "published_book_commit": "5b49a18f680658a2082c7ce98318732f427e5160",
+  "published_book_tree": "87c40432245201ad49fa50b8bd960e690d24af88",
+  "book_publication": {
+    "parent": "7a2c94b1e6a283eee390b2faea5bc377c37c6baf",
+    "base_tree": "ea773ce5dc0cbd6413512dc9033a5635ee3ae341",
+    "tree": "87c40432245201ad49fa50b8bd960e690d24af88",
+    "comparison_sha256": "e8d05a5a3ea07093bd8b1caef8d7ed75568b470f811d5e92dc79bf6255668086",
+    "comparison_bytes": 63605,
+    "nonrecursive_sha256": "8f6474cc3b254418b6e8026b947c23445ea216b971c5aee945f47e2595147955",
+    "commit": "5b49a18f680658a2082c7ce98318732f427e5160",
+    "branch": "book/04-numbers",
+    "remote_commit_verified": true,
+    "remote_tree_verified": true,
+    "parent_verified": true,
+    "local_tree_matches_remote": true,
+    "local_worktree_clean": true,
+    "publication_method": "Connected GitHub Git-data create_tree/create_commit/update_ref with expected prior SHA and force=false; fetched actual objects and verified before safe local branch advancement"
+  },
+  "unchanged_book_checkpoints": {
+    "book/05-deuteronomy": "c7b2d8335dc837dfba27bc617a2217b57e1feb24",
+    "book/06-joshua": "c1fb0bbf03ac0bc816afce50332bc98be47ef970"
+  },
+  "live_inspection": {
+    "open_prs": 0,
+    "refs_rechecked_before_book_publication": true,
+    "available_older_worktrees_preserved": true,
+    "preexisting_dirty_paths_preserved": true,
+    "missing_worktree_registrations_preserved": true,
+    "no_reset_or_force_push": true,
+    "no_assumed_macbook_or_private_archive_access": true
+  },
+  "contributors": [
+    {
+      "worker": "/root/breaker_sources",
+      "role": "Official Breaker discovery and selected caption research; private outputs only"
+    },
+    {
+      "worker": "/root/missler_sources",
+      "role": "Official Missler discovery and selected written/static-image research; private outputs only"
+    },
+    {
+      "worker": "/root/comparison_evidence_review",
+      "role": "Independent evidence-contract/preservation review; acceptance status below"
+    }
+  ],
+  "book_owned_paths": [
+    "source/numbers-chapters/01.md",
+    "source/numbers-chapters/02.md",
+    "source/numbers-chapters/03.md",
+    "source/numbers-chapters/04.md",
+    "source/data/numbers-audit-01-04.json",
+    "source/data/research-numbers-01-04.json",
+    "source/data/prophecy-numbers-01-04.json",
+    "source/data/artwork-plan-numbers-01-04.json",
+    "source/data/visuals-numbers-01-04.json",
+    "source/data/comparison-numbers-01-04.json",
+    "docs/handoffs/04-numbers.md"
+  ],
+  "changed_book_inputs": [
+    {
+      "path": "docs/handoffs/04-numbers.md",
+      "bytes": 17428,
+      "sha256": "c47a3def7f8c382ff3463e55b629a1d2487acad33aa591b7f44fc5f7d4dbf88e"
+    },
+    {
+      "path": "source/data/comparison-numbers-01-04.json",
+      "bytes": 63605,
+      "sha256": "e8d05a5a3ea07093bd8b1caef8d7ed75568b470f811d5e92dc79bf6255668086"
+    },
+    {
+      "path": "source/data/numbers-audit-01-04.json",
+      "bytes": 30185,
+      "sha256": "71954de82b9e6e09017b643ded838f0340bf1dd95211008185ca52e545fa30bc"
+    },
+    {
+      "path": "source/data/research-numbers-01-04.json",
+      "bytes": 10869,
+      "sha256": "832e3d305ed02e982f67b83c78bf0bcec7d6642af29bdfb32adc83a77b74c46a"
+    },
+    {
+      "path": "source/numbers-chapters/01.md",
+      "bytes": 11632,
+      "sha256": "b4a4af921ccdca9b81c9eb2435c2d739606863e5c0dc5c175e4c055b37313457"
+    },
+    {
+      "path": "source/numbers-chapters/02.md",
+      "bytes": 12476,
+      "sha256": "63e7a6c0fa4d7bad0666ef5e8192ebf25d73ef4a18bad92f7c70dcd2ca3d6731"
+    },
+    {
+      "path": "source/numbers-chapters/03.md",
+      "bytes": 13146,
+      "sha256": "633c64e2e1381d9e3dc23d007ba3712512231318fad5747f5de8336ec389a4db"
+    },
+    {
+      "path": "source/numbers-chapters/04.md",
+      "bytes": 12998,
+      "sha256": "5b414801b74a305f0f2d5d6dd620c46aa9e90c67e8913014f199ddc46b76060a"
+    }
+  ],
+  "book_record": {
+    "path": "source/data/comparison-numbers-01-04.json",
+    "url": "https://github.com/bentlema/bible-study-guide/blob/5b49a18f680658a2082c7ce98318732f427e5160/source/data/comparison-numbers-01-04.json",
+    "sha256": "e8d05a5a3ea07093bd8b1caef8d7ed75568b470f811d5e92dc79bf6255668086",
+    "bytes": 63605
+  },
+  "result": "initial-comparison-with-open-findings",
+  "acceptance_status": "accepted for bounded initial source-access/comparison checkpoint with open findings and an explicit preservation gap",
+  "scope": "Official-source access assessment for Numbers 1–4 and initial comparison of a selected Breaker topical-caption span and a selected Missler article section/static illustration. Owner read all four manuscripts, all 188 assigned KJV verses, book fragments and historical findings, then directly checked the selected source evidence. No complete chapter, session or series comparison.",
+  "chapter_coverage": [
+    {
+      "chapter": 1,
+      "content_source_ids": [],
+      "full_chapter_teacher_comparison": false
+    },
+    {
+      "chapter": 2,
+      "content_source_ids": [
+        "NUM-01-04-MISSLER-CAMP"
+      ],
+      "full_chapter_teacher_comparison": false
+    },
+    {
+      "chapter": 3,
+      "content_source_ids": [
+        "NUM-01-04-BREAKER-PRIESTHOODS"
+      ],
+      "full_chapter_teacher_comparison": false
+    },
+    {
+      "chapter": 4,
+      "content_source_ids": [],
+      "full_chapter_teacher_comparison": false
+    }
+  ],
+  "reading_counts": {
+    "assigned_verses": 188,
+    "additional_verses": 116,
+    "total_unique_verses": 304
+  },
+  "scripture_read": [
+    "Numbers 1:1-54",
+    "Numbers 2:1-34",
+    "Numbers 3:1-51",
+    "Numbers 4:1-49",
+    "Exodus 13:1-16",
+    "Exodus 28:1-3",
+    "Exodus 30:11-16",
+    "Exodus 38:25-28",
+    "Numbers 8:1-26",
+    "Numbers 10:1-36",
+    "Hebrews 7:11-17",
+    "Isaiah 6:1-13",
+    "Ezekiel 1:10",
+    "Ezekiel 10:14",
+    "Revelation 4:6-8"
+  ],
+  "source_inventory": [
+    {
+      "source_id": "NUM-ACCESS-BREAKER-INDEX",
+      "title": "Verse by Verse",
+      "teacher": "Robert Breaker",
+      "ministry": "The Cloud Church",
+      "url": "https://thecloudchurch.org/verse-by-verse",
+      "official_identity": "Page identifies itself as the website of Robert Breaker.",
+      "original_medium": "Official HTML index",
+      "access_attempts": [
+        {
+          "date": "2026-12-04",
+          "method": "Official-page web retrieval",
+          "result": "Complete current index inspected; no Numbers entry found. This does not prove that no Numbers teaching exists elsewhere."
+        }
+      ],
+      "content_reviewed": false,
+      "actual_review_medium": "Metadata/index/access page only; no teaching content",
+      "reviewed_scope": "Discovery and access assessment only",
+      "reviewed_locators": [],
+      "unavailable_or_unreviewed": [
+        "No teaching position inferred from catalog or access metadata."
+      ]
+    },
+    {
+      "source_id": "NUM-ACCESS-BREAKER-CHANNEL",
+      "title": "VIDEO CHANNEL PLATFORMS",
+      "teacher": "Robert Breaker",
+      "ministry": "The Cloud Church",
+      "url": "https://thecloudchurch.org/video-channel-platforms",
+      "official_identity": "Ministry page links youtube.com/user/Robertbreaker3; vidIQ channel-scoped results identify UCPkTFG8FeBL6iR8YemTaMYQ.",
+      "original_medium": "Official channel-link page",
+      "access_attempts": [
+        {
+          "date": "2026-12-04",
+          "method": "Official-page web retrieval",
+          "result": "Official channel link inspected; three bounded searches recorded separately in tool_usage."
+        }
+      ],
+      "content_reviewed": false,
+      "actual_review_medium": "Metadata/index/access page only; no teaching content",
+      "reviewed_scope": "Discovery and access assessment only",
+      "reviewed_locators": [],
+      "unavailable_or_unreviewed": [
+        "No teaching position inferred from catalog or access metadata."
+      ]
+    },
+    {
+      "source_id": "NUM-01-04-BREAKER-PRIESTHOODS",
+      "title": "The 7 Priesthoods in the Bible #priesthood #priests #highpriest #dispensations #dispensationalism",
+      "teacher": "Robert Breaker",
+      "ministry": "The Cloud Church",
+      "url": "https://www.youtube.com/watch?v=JNv12sj9gXE",
+      "official_identity": "Official ministry channel link plus matching channel ID in video search results.",
+      "original_medium": "YouTube audiovisual recording",
+      "access_attempts": [
+        {
+          "date": "2026-12-04",
+          "method": "Web open of canonical YouTube URL",
+          "result": "Tool returned inaccessible; does not establish removal/private status."
+        },
+        {
+          "date": "2026-12-04",
+          "method": "vidIQ video_transcript, language en",
+          "result": "Caption text returned successfully; selected scope read by /root/breaker_sources and /root."
+        }
+      ],
+      "content_reviewed": true,
+      "actual_review_medium": "English caption text via vidIQ, language en",
+      "reviewed_scope": "Selected caption discussion only; Numbers 3:6–10 with Exodus 28:1–3. No full chapter, session or series comparison.",
+      "reviewed_locators": [
+        "11:41–14:57: selected discussion",
+        "13:02–14:40: Aaronic appointment and Levitical service",
+        "14:40–14:57: broad personal aside"
+      ],
+      "unavailable_or_unreviewed": [
+        "Audio and visual presentation not reviewed; whiteboard/diagram contents cannot be certified.",
+        "00:01–11:41 and 14:57–1:06:23 were acquired but not substantively compared for this bounded task.",
+        "No dedicated Numbers 1–4 session located in the inspected official catalog/channel searches.",
+        "No content beyond the final returned caption at 1:06:23 is evidenced by the transcript; listed video duration is 1:06:46."
+      ],
+      "session_identifier": "JNv12sj9gXE",
+      "published_at_from_metadata": "2026-09-24T03:01:41Z",
+      "listed_duration": "PT1H6M46S",
+      "caption_track_kind": "Not returned; neither automatic nor human authorship asserted.",
+      "acquired_caption_bounds": [
+        "0:01",
+        "1:06:23"
+      ],
+      "caption_uncertainty": [
+        "At 13:52 the returned caption contains both singular and plural pronoun forms while presenting Numbers 3:6; preserve the KJV rather than treating captions as exact Scripture.",
+        "At 13:52 the announced scope is Numbers 3:6–9, but the selected caption passage contains the text of verses 6–8 before commentary begins at 14:24. Do not claim verse 9 was read in the recording on caption evidence alone.",
+        "Names and other phrases elsewhere in the transcript are visibly noisy; no audio corroboration was performed."
+      ],
+      "audio_video_reviewed": false,
+      "complete_session_compared": false,
+      "complete_series_compared": false
+    },
+    {
+      "source_id": "NUM-01-04-MISSLER-CAMP",
+      "title": "The Wilderness Wanderings",
+      "teacher": "Chuck Missler",
+      "ministry": "Koinonia House",
+      "url": "https://www.khouse.org/personal_update/articles/2006/wilderness-wanderings",
+      "official_identity": "Article byline explicitly names Chuck Missler on the official ministry site.",
+      "original_medium": "Official written HTML article and embedded static JPEG",
+      "access_attempts": [
+        {
+          "date": "2026-12-04",
+          "method": "Official-page web retrieval",
+          "result": "Article text retrieved; ordinary HTTPS returned 200 for HTML and embedded image; both cached privately."
+        }
+      ],
+      "content_reviewed": true,
+      "actual_review_medium": "Official written HTML article and embedded static JPEG",
+      "reviewed_scope": "Selected The Camp of Israel section and the selected bigcamp_400x369.jpg static diagram; Numbers 2 topic only.",
+      "reviewed_locators": [
+        "The Camp of Israel, HTML text paragraph 1",
+        "The Camp of Israel, HTML text paragraphs 2–5",
+        "Embedded bigcamp_400x369.jpg"
+      ],
+      "unavailable_or_unreviewed": [
+        "Other article sections were outside the bounded comparison.",
+        "No Numbers commentary session, caption, audio or video was reviewed.",
+        "No complete chapter or series comparison; the six historical issues are not resolved by this section.",
+        "The separate embedded smcamp2.jpg was not visually reviewed.",
+        "Private preliminary researcher report used inaccurate paragraph numbering based on web extraction line breaks; source-HTML inspection corrected the public locators to text paragraphs 1–5 (geometry 2–5; symbols/totals paragraph 1). Preliminary evidence and correction reports are preserved distinctly."
+      ],
+      "published": "2006-02-01",
+      "illustration": {
+        "url": "https://www.khouse.org/sites/default/files/inline-images/bigcamp_400x369.jpg",
+        "size_pixels": [
+          400,
+          369
+        ],
+        "review": "Static source illustration visually inspected by /root/missler_sources and /root. Not produced project art.",
+        "private_sha256": "eef18fc07aaa5f16e55c169088103c32b7a3a09d708614fcea3e973148d4d465"
+      },
+      "audio_video_reviewed": false,
+      "complete_session_compared": false,
+      "complete_series_compared": false
+    },
+    {
+      "source_id": "NUM-ACCESS-MISSLER-CATALOG",
+      "title": "Numbers: An Expositional Commentary",
+      "teacher": "Chuck Missler",
+      "ministry": "Koinonia House",
+      "url": "https://store.khouse.org/products/numbers-an-expositional-commentary",
+      "official_identity": "Store page explicitly identifies speaker Dr. Chuck Missler.",
+      "original_medium": "Official product/session catalog",
+      "access_attempts": [
+        {
+          "date": "2026-12-04",
+          "method": "Official-page web retrieval",
+          "result": "Session Info maps Session 1 to Introduction/Numbers 1–2 and Session 2 to Numbers 3–4. Store-linked preview discovered."
+        }
+      ],
+      "content_reviewed": false,
+      "actual_review_medium": "Metadata/index/access page only; no teaching content",
+      "reviewed_scope": "Discovery and access assessment only",
+      "reviewed_locators": [],
+      "unavailable_or_unreviewed": [
+        "No teaching position inferred from catalog or access metadata."
+      ]
+    },
+    {
+      "source_id": "NUM-ACCESS-MISSLER-S01",
+      "title": "04 - E01 - Numbers: An Expositional Commentary",
+      "teacher": "Chuck Missler",
+      "ministry": "Koinonia House / K-House TV",
+      "url": "https://www.khouse.tv/videos/04-e01-numbers-an-expositional-commentary",
+      "official_identity": "Page explicitly names Dr. Chuck Missler and Koinonia House.",
+      "original_medium": "Official video access page",
+      "access_attempts": [
+        {
+          "date": "2026-12-04",
+          "method": "Official-page web retrieval",
+          "result": "Metadata visible, Subscribe/Sign in offered; session media/captions not obtained."
+        }
+      ],
+      "content_reviewed": false,
+      "actual_review_medium": "Metadata/index/access page only; no teaching content",
+      "reviewed_scope": "Discovery and access assessment only",
+      "reviewed_locators": [],
+      "unavailable_or_unreviewed": [
+        "No teaching position inferred from catalog or access metadata."
+      ],
+      "session_identifier": "1 of 8"
+    },
+    {
+      "source_id": "NUM-ACCESS-MISSLER-S02",
+      "title": "04 - E02 - Numbers: An Expositional Commentary",
+      "teacher": "Chuck Missler",
+      "ministry": "Koinonia House / K-House TV",
+      "url": "https://www.khouse.tv/numbers-an-expositional-commentary/season:1/videos/04-e02-numbers-an-expositional-commentary",
+      "official_identity": "Page explicitly names Dr. Chuck Missler and Koinonia House.",
+      "original_medium": "Official video access page",
+      "access_attempts": [
+        {
+          "date": "2026-12-04",
+          "method": "Official-page web retrieval",
+          "result": "Metadata visible, Subscribe/Sign in offered; session media/captions not obtained."
+        }
+      ],
+      "content_reviewed": false,
+      "actual_review_medium": "Metadata/index/access page only; no teaching content",
+      "reviewed_scope": "Discovery and access assessment only",
+      "reviewed_locators": [],
+      "unavailable_or_unreviewed": [
+        "No teaching position inferred from catalog or access metadata."
+      ],
+      "session_identifier": "2 of 8"
+    },
+    {
+      "source_id": "NUM-ACCESS-MISSLER-PREVIEW",
+      "title": "Session 1 of 8 — Introduction and Chapters 1–2 (store-linked preview label)",
+      "teacher": "Chuck Missler",
+      "ministry": "Koinonia House",
+      "url": "https://player.vimeo.com/video/273426394",
+      "official_identity": "The official commentary store page links this exact preview iframe.",
+      "original_medium": "Store-embedded audiovisual preview",
+      "access_attempts": [
+        {
+          "date": "2026-12-04",
+          "method": "Official-page web retrieval",
+          "result": "Web retrieval failed; ordinary direct HTTPS returned 403 Forbidden. No media content obtained."
+        }
+      ],
+      "content_reviewed": false,
+      "actual_review_medium": "Metadata/index/access page only; no teaching content",
+      "reviewed_scope": "Discovery and access assessment only",
+      "reviewed_locators": [],
+      "unavailable_or_unreviewed": [
+        "No teaching position inferred from catalog or access metadata."
+      ],
+      "session_identifier": "Vimeo 273426394"
+    },
+    {
+      "source_id": "NUM-ACCESS-MISSLER-HANDBOOK",
+      "title": "Numbers: Commentary Handbook",
+      "teacher": "Chuck Missler",
+      "ministry": "Koinonia House",
+      "url": "https://store.khouse.org/products/numbers-commentary-handbook",
+      "official_identity": "Official store page identifies Chuck Missler.",
+      "original_medium": "Official product catalog for written study notes",
+      "access_attempts": [
+        {
+          "date": "2026-12-04",
+          "method": "Official-page web retrieval",
+          "result": "152-page handbook listed for purchase. Targeted official-domain checks found no retrievable free official Missler PDF; no purchase or handbook content review."
+        }
+      ],
+      "content_reviewed": false,
+      "actual_review_medium": "Metadata/index/access page only; no teaching content",
+      "reviewed_scope": "Discovery and access assessment only",
+      "reviewed_locators": [],
+      "unavailable_or_unreviewed": [
+        "No teaching position inferred from catalog or access metadata."
+      ]
+    }
+  ],
+  "source_inventory_counts": {
+    "total": 9,
+    "content_reviewed": 2,
+    "access_or_discovery_only": 7
+  },
+  "comparisons": [
+    {
+      "comparison_id": "NUM-COMP-001",
+      "source_ids": [
+        "NUM-01-04-BREAKER-PRIESTHOODS"
+      ],
+      "source_locators": [
+        "13:02–14:40: Aaronic appointment and Levitical service"
+      ],
+      "teacher_claim": "The selected captions distinguish Aaron’s priestly family while describing Levi’s tabernacle service.",
+      "kjv_basis": [
+        "Exodus 28:1-3",
+        "Numbers 3:1-10"
+      ],
+      "manuscript_path": "source/numbers-chapters/03.md",
+      "manuscript_locator": "Service begins with holiness, not family privilege alone; Is every Levite a priest?",
+      "assessment": "Agreement with the existing distinction.",
+      "guide_conclusion": "Retain the explicit appointment of Aaron and his sons and the broader Levites’ assistance; a tribal service assignment does not make each Levite a priest.",
+      "classification": "explicit-text",
+      "correction_required": false
+    },
+    {
+      "comparison_id": "NUM-COMP-002",
+      "source_ids": [
+        "NUM-01-04-BREAKER-PRIESTHOODS"
+      ],
+      "source_locators": [
+        "14:40–14:57: broad personal aside"
+      ],
+      "teacher_claim": "A nearby hypothetical speaks broadly of Levitical birth and entering priesthood.",
+      "kjv_basis": [
+        "Exodus 28:1",
+        "Numbers 3:6-10"
+      ],
+      "manuscript_path": "source/numbers-chapters/03.md",
+      "manuscript_locator": "Is every Levite a priest?",
+      "assessment": "Less precise aside in captions; not evidence for a settled contrary doctrine when read beside the preceding family distinction.",
+      "guide_conclusion": "Do not replace the KJV-grounded statement or quote/criticize the aside as an exact spoken claim without audio and context corroboration.",
+      "classification": "caption-qualified-comparison",
+      "correction_required": false
+    },
+    {
+      "comparison_id": "NUM-COMP-003",
+      "source_ids": [
+        "NUM-01-04-MISSLER-CAMP"
+      ],
+      "source_locators": [
+        "The Camp of Israel, HTML text paragraphs 2–5",
+        "Embedded bigcamp_400x369.jpg"
+      ],
+      "teacher_claim": "The article assumes camp frontages limited by the Levite camp and proportional lengths; its illustration forms a cross.",
+      "kjv_basis": [
+        "Numbers 2:1-34"
+      ],
+      "manuscript_path": "source/numbers-chapters/02.md",
+      "manuscript_locator": "Judah’s prominence and the limits of a visual reconstruction",
+      "assessment": "The article itself signals assumptions and inference. It adopts a width constraint inferred from the cardinal directions; the guide does not treat that constraint as established by Numbers 2 and retains a schematic layout.",
+      "guide_conclusion": "Directions and military totals do not fix tent density, dependent population, frontage or outside boundary. Retain the qualified exposition and equal schematic boxes in the unproduced visual plan.",
+      "classification": "geometrical-and-typological-inference",
+      "correction_required": false
+    },
+    {
+      "comparison_id": "NUM-COMP-004",
+      "source_ids": [
+        "NUM-01-04-MISSLER-CAMP"
+      ],
+      "source_locators": [
+        "The Camp of Israel, HTML text paragraph 1"
+      ],
+      "teacher_claim": "The article assigns lion/man/ox/eagle standards and connects them with heavenly creatures, citing Isaiah 6, Ezekiel 1/10 and Revelation 4.",
+      "kjv_basis": [
+        "Numbers 2:1-34",
+        "Isaiah 6:1-13",
+        "Ezekiel 1:10",
+        "Ezekiel 10:14",
+        "Revelation 4:6-8"
+      ],
+      "manuscript_path": "source/numbers-chapters/02.md",
+      "manuscript_locator": "Judah’s prominence and the limits of a visual reconstruction — banner qualification",
+      "assessment": "Numbers 2 does not name the emblems. Isaiah 6 names seraphim and six wings without the four-face list; the other cited visions need their own exact wording.",
+      "guide_conclusion": "Retain plain standards. Do not repeat Isaiah 6 as proof of animal-face emblems or treat an article’s cross-reference as an explicit Numbers statement. No claim is made about unseen Missler sessions.",
+      "classification": "typological-inference-with-citation-limit",
+      "correction_required": false
+    },
+    {
+      "comparison_id": "NUM-COMP-005",
+      "source_ids": [
+        "NUM-01-04-MISSLER-CAMP"
+      ],
+      "source_locators": [
+        "The Camp of Israel, HTML text paragraph 1",
+        "Embedded bigcamp_400x369.jpg"
+      ],
+      "teacher_claim": "The prose rounds Reuben’s group to about 151,000; the illustration labels 151,450.",
+      "kjv_basis": [
+        "Numbers 2:16"
+      ],
+      "manuscript_path": "source/numbers-chapters/02.md",
+      "manuscript_locator": "Four groups, twelve contingents — camp-total table",
+      "assessment": "Approximation in teacher prose does not require a change to the correct exact manuscript figure.",
+      "guide_conclusion": "Keep 151,450 and all other KJV totals unchanged.",
+      "classification": "explicit-text-and-arithmetic",
+      "correction_required": false
+    }
+  ],
+  "finding_dispositions": [
+    {
+      "finding_id": "NUM-REV-006",
+      "prior_status": "deferred",
+      "prior_severity": "major",
+      "status": "deferred",
+      "reference": "Numbers 3:22; Numbers 3:28; Numbers 3:34; Numbers 3:39; Numbers 3:46-50",
+      "source_ids_considered": [
+        "NUM-01-04-BREAKER-PRIESTHOODS",
+        "NUM-01-04-MISSLER-CAMP"
+      ],
+      "source_treatment": "Neither selected content span supplies a specific explanation of this question. Missler Sessions 1–2/handbook remain unaccessed; no claim about their contents or about a teacher’s full corpus follows.",
+      "conclusion": "7,500 + 8,600 + 6,200 = 22,300; verse 39 gives 22,000. The text does not identify 300 excluded firstborn Levites. Preserve the discrepancy and the clear 22,273 − 22,000 = 273; 273 × 5 = 1,365 redemption arithmetic.",
+      "classification": "text-preserved-reconciliation-unresolved",
+      "next_action": "When authorized Session 2 or handbook treatment of Numbers 3 is available, capture the exact explanation for the 300-person difference and test whether its firstborn-Levite exclusion is stated or inferred. The proposed category must not be treated as an explicitly recorded count."
+    },
+    {
+      "finding_id": "NUM-REV-007",
+      "prior_status": "deferred",
+      "prior_severity": "minor",
+      "status": "deferred",
+      "reference": "Numbers 1:2-3; Numbers 1:46; Numbers 3:12; Numbers 3:40-43",
+      "source_ids_considered": [
+        "NUM-01-04-BREAKER-PRIESTHOODS",
+        "NUM-01-04-MISSLER-CAMP"
+      ],
+      "source_treatment": "Neither selected content span supplies a specific explanation of this question. Missler Sessions 1–2/handbook remain unaccessed; no claim about their contents or about a teacher’s full corpus follows.",
+      "conclusion": "The womb-opening firstborn definition and one-month minimum are explicit; no demographic model is supplied. The existing manuscript correctly declines to assert a household multiplier or post-exodus-only births.",
+      "classification": "text-preserved-reconciliation-unresolved",
+      "next_action": "Review a specifically identified treatment of Numbers 3:40–43, recording its assumed maternal-firstborn population, birth window, survival and census eligibility. Seek any needed demographic evidence before adopting a multiplier or births-since-exodus restriction."
+    },
+    {
+      "finding_id": "NUM-REV-008",
+      "prior_status": "deferred",
+      "prior_severity": "minor",
+      "status": "deferred",
+      "reference": "Numbers 1:14; Numbers 2:14; Numbers 10:20",
+      "source_ids_considered": [
+        "NUM-01-04-BREAKER-PRIESTHOODS",
+        "NUM-01-04-MISSLER-CAMP"
+      ],
+      "source_treatment": "Neither selected content span supplies a specific explanation of this question. Missler Sessions 1–2/handbook remain unaccessed; no claim about their contents or about a teacher’s full corpus follows.",
+      "conclusion": "Deuel appears in Numbers 1:14 and 10:20; Reuel in 2:14. The shared Eliasaph/Gad context is explicit, but a reason for the difference remains unestablished.",
+      "classification": "text-preserved-reconciliation-unresolved",
+      "next_action": "Review a precise explanation at Numbers 1:14/2:14 and compare Numbers 10:20. If it depends on spelling or textual witnesses, verify those witnesses separately; preserve both KJV readings."
+    },
+    {
+      "finding_id": "NUM-REV-009",
+      "prior_status": "deferred",
+      "prior_severity": "minor",
+      "status": "deferred",
+      "reference": "Numbers 4:3; Numbers 4:23; Numbers 4:30; Numbers 8:23-26",
+      "source_ids_considered": [
+        "NUM-01-04-BREAKER-PRIESTHOODS",
+        "NUM-01-04-MISSLER-CAMP"
+      ],
+      "source_treatment": "Neither selected content span supplies a specific explanation of this question. Missler Sessions 1–2/handbook remain unaccessed; no claim about their contents or about a teacher’s full corpus follows.",
+      "conclusion": "Numbers 4 uses thirty-to-fifty; Numbers 8 gives twenty-five entry and post-fifty assistance. A five-year apprenticeship remains an inference, not an explicit rule in these texts.",
+      "classification": "text-preserved-reconciliation-unresolved",
+      "next_action": "Review a specific source treatment of Numbers 4’s age limits beside Numbers 8:23–26. Record whether an apprenticeship or different task assignment is an inferred harmonization and what evidence supports it."
+    },
+    {
+      "finding_id": "NUM-REV-010",
+      "prior_status": "deferred",
+      "prior_severity": "minor",
+      "status": "deferred",
+      "reference": "Exodus 30:11-16; Exodus 38:25-28; Numbers 1:1-3; Numbers 1:44-46",
+      "source_ids_considered": [
+        "NUM-01-04-BREAKER-PRIESTHOODS",
+        "NUM-01-04-MISSLER-CAMP"
+      ],
+      "source_treatment": "Neither selected content span supplies a specific explanation of this question. Missler Sessions 1–2/handbook remain unaccessed; no claim about their contents or about a teacher’s full corpus follows.",
+      "conclusion": "The two 603,550 statements are explicit; Exodus records silver accounting and Numbers a dated military registration. Their precise administrative relationship remains unstated.",
+      "classification": "text-preserved-reconciliation-unresolved",
+      "next_action": "Review Session 1 or authorized notes on Numbers 1 with Exodus 30:11–16/38:25–28. Identify the evidence for separate counting, reused registration or another mechanism; do not invent a new collection or dated administrative process."
+    },
+    {
+      "finding_id": "NUM-REV-011",
+      "prior_status": "deferred",
+      "prior_severity": "minor",
+      "status": "deferred",
+      "reference": "Numbers 2:17; Numbers 10:21; Numbers 10:33-36",
+      "source_ids_considered": [
+        "NUM-01-04-BREAKER-PRIESTHOODS",
+        "NUM-01-04-MISSLER-CAMP"
+      ],
+      "source_treatment": "Neither selected content span supplies a specific explanation of this question. Missler Sessions 1–2/handbook remain unaccessed; no claim about their contents or about a teacher’s full corpus follows.",
+      "conclusion": "General departure ranks and the ark-leading notice are both retained. No unique reconstructed procession, second ark or measured distance is established by the reviewed material.",
+      "classification": "text-preserved-reconciliation-unresolved",
+      "next_action": "Review a specific treatment of Numbers 2:17 and 10:17–21,33–36 as context for this pilot. Preserve both notices and distinguish a sequence proposal from an explicit location/distance or a second-ark claim."
+    }
+  ],
+  "historical_review": {
+    "path": "source/data/review-numbers-01-04.json",
+    "published_commit": "7a2c94b1e6a283eee390b2faea5bc377c37c6baf",
+    "sha256": "2289482e1f2b1a4e2bf92a9a8b0c489302e3295d6a46575d1f0232ba0569debc",
+    "unchanged": true,
+    "later_dispositions": "Only the six finding_dispositions below; original findings and review provenance remain byte-identical."
+  },
+  "changes": {
+    "manuscripts": "Source notes only in all four chapters; exposition, reading maps, tables, numbers, names, questions and cross-reference sections retained byte-for-byte.",
+    "research": "Two actually reviewed-source entries appended; original four records retained.",
+    "audit": "Original author fields and independent-review pointer retained; prior teacher-scope prose preserved separately, and current selected comparison/source IDs added.",
+    "new_record": "This record, with exact access results, five comparisons, six later deferred dispositions and limitations.",
+    "handoff": "All six current continuity fields updated at completion.",
+    "substantive_exposition_corrections": 0,
+    "historical_review_rewritten": false,
+    "proposal_and_visual_plan_changes": [],
+    "paths": [
+      "docs/handoffs/04-numbers.md",
+      "source/data/comparison-numbers-01-04.json",
+      "source/data/numbers-audit-01-04.json",
+      "source/data/research-numbers-01-04.json",
+      "source/numbers-chapters/01.md",
+      "source/numbers-chapters/02.md",
+      "source/numbers-chapters/03.md",
+      "source/numbers-chapters/04.md"
+    ]
+  },
+  "tool_usage": {
+    "available_and_used": [
+      "Hosted execution and Git fetch",
+      "Connected GitHub repository/PR reads and exact-tree Numbers publication with expected prior head and no force; fetched remote commit/tree verified",
+      "Web official-source research",
+      "vidIQ channel-scoped searches and caption retrieval",
+      "Private Library saving/restore capability; actual result in preservation"
+    ],
+    "macbook_access_assumed_or_used": false,
+    "researchers": {
+      "breaker": [
+        {
+          "tool": "youtube_search",
+          "query": "Numbers",
+          "observed_credits_used": 5
+        },
+        {
+          "tool": "youtube_search",
+          "query": "The 7 Priesthoods in the Bible",
+          "observed_credits_used": 5
+        },
+        {
+          "tool": "video_transcript",
+          "video_id": "JNv12sj9gXE",
+          "observed_credits_used": 5
+        },
+        {
+          "tool": "youtube_search",
+          "query": "\"Numbers 3\" Levites",
+          "observed_credits_used": 5
+        }
+      ],
+      "missler": [
+        {
+          "tool": "vidiq_youtube_search",
+          "query": "Numbers Chuck Missler",
+          "channelId": "@koinoniahouse",
+          "limit": 8,
+          "returned_results": 8,
+          "observed_credits_used": 5,
+          "content_result": "No relevant Missler Numbers commentary session among returned results; Ron Matsen Numbers 1–6 overview excluded as different teacher."
+        }
+      ]
+    },
+    "vidiq_observed_total_credits_used": 25,
+    "vidiq_total_search_calls": 4,
+    "vidiq_total_transcript_calls": 1,
+    "vidiq_video_watch_calls": 0,
+    "credit_evidence": "Each of five successful responses explicitly returned _credits.used=5; raw receipts preserved privately. No remaining balance or credit budget asserted.",
+    "other_teachers_consulted": [],
+    "publication_timing_note": "The book comparison captured planned publication before its own commit. This coordinator record updates that one capability entry after actual verified book publication; research calls and observed consumption are unchanged."
+  },
+  "validation": {
+    "command": "node source/scripts/validate-pilot.mjs --book Numbers --chapters 1-4 --report-dir <outside-repository>/qa/numbers-comparison-final",
+    "exit_code": 0,
+    "report_filename": "pilot-numbers-1-4.json",
+    "report_sha256": "08e1a819bbba538b84950b50b756dace8fc022a9e49e666e50934edccbadf570",
+    "status": "PASS",
+    "expected_verses": 188,
+    "mapped_verses": 188,
+    "audited_verses": 188,
+    "reference_strings_checked": 534,
+    "issues": [],
+    "checked_inputs": [
+      {
+        "path": "assets/kjv-data.js",
+        "bytes": 4409101,
+        "sha256": "bb35796b232a41e23c8e323092873a45889063383ce5d44ebc70a34d4b20e26d"
+      },
+      {
+        "path": "source/data/artwork-plan-numbers-01-04.json",
+        "bytes": 10672,
+        "sha256": "f65363ac161f3720c35c6ea456248d69227327b59e7be2abf4b61ddeefc1cd35"
+      },
+      {
+        "path": "source/data/artwork-plan.json",
+        "bytes": 239558,
+        "sha256": "8687f3670baa028c4d5020f2a1ba8153bd6ec785e0e05000d0d58a344f850267"
+      },
+      {
+        "path": "source/data/numbers-audit-01-04.json",
+        "bytes": 30185,
+        "sha256": "71954de82b9e6e09017b643ded838f0340bf1dd95211008185ca52e545fa30bc"
+      },
+      {
+        "path": "source/data/prophecy-numbers-01-04.json",
+        "bytes": 6742,
+        "sha256": "3de1231d64d17e78170a18f70db288e9ed022de2832f26b451b4ac3d04cdf7f4"
+      },
+      {
+        "path": "source/data/prophecy-register.json",
+        "bytes": 723860,
+        "sha256": "8957f1ad1c238a739ace157d789e3fb7c3d1f96beb53439584f3f0b8c80695c6"
+      },
+      {
+        "path": "source/data/research-numbers-01-04.json",
+        "bytes": 10869,
+        "sha256": "832e3d305ed02e982f67b83c78bf0bcec7d6642af29bdfb32adc83a77b74c46a"
+      },
+      {
+        "path": "source/data/TEXT-PCE.txt",
+        "bytes": 4492936,
+        "sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5"
+      },
+      {
+        "path": "source/data/visuals-numbers-01-04.json",
+        "bytes": 3832,
+        "sha256": "1287e6badf0dd4ec5fbb49dabf529853ce72fd8f8b1704c4a972ec1bd44936fb"
+      },
+      {
+        "path": "source/numbers-chapters/01.md",
+        "bytes": 11632,
+        "sha256": "b4a4af921ccdca9b81c9eb2435c2d739606863e5c0dc5c175e4c055b37313457"
+      },
+      {
+        "path": "source/numbers-chapters/02.md",
+        "bytes": 12476,
+        "sha256": "63e7a6c0fa4d7bad0666ef5e8192ebf25d73ef4a18bad92f7c70dcd2ca3d6731"
+      },
+      {
+        "path": "source/numbers-chapters/03.md",
+        "bytes": 13146,
+        "sha256": "633c64e2e1381d9e3dc23d007ba3712512231318fad5747f5de8336ec389a4db"
+      },
+      {
+        "path": "source/numbers-chapters/04.md",
+        "bytes": 12998,
+        "sha256": "5b414801b74a305f0f2d5d6dd620c46aa9e90c67e8913014f199ddc46b76060a"
+      },
+      {
+        "path": "validator:assets/app.js",
+        "bytes": 7180,
+        "sha256": "d1272a6f1bf2013af78d3c5514268b4c5cac4285f84e3f878beb4ae9e731068c"
+      }
+    ],
+    "implementation_inputs": [
+      {
+        "path": "source/scripts/validate-pilot.mjs",
+        "bytes": 35160,
+        "sha256": "7570968a9635ed95c0386bcca1116672a3a670a9329fc4019c3267b072928c62"
+      },
+      {
+        "path": "source/scripts/scripture.mjs",
+        "bytes": 1112,
+        "sha256": "d090114eecbec53138aaa3924ea74702c20856df59f349ff10689c2d0e6cf6b9"
+      },
+      {
+        "path": "source/scripts/edition-config.mjs",
+        "bytes": 5956,
+        "sha256": "98800ac7dd63434f43b84983fe100eca4cde5f82bbe580ec9ddb8e604a3ca711"
+      }
+    ],
+    "complete_book": false,
+    "release_ready": false,
+    "scope_boundary": "Generic pending labels remain unchanged. This PASS does not inspect comparison or historical editorial-review records and does not certify source reading/interpretation.",
+    "reason_for_fresh_check": "Reexecuted after correcting actual HTML paragraph locators and current source notes; prior PASS not reused for changed inputs."
+  },
+  "evidence_review": {
+    "status": "PASS with explicit independent-copy gap",
+    "reviewer": "/root/comparison_evidence_review",
+    "pre_preservation_report": {
+      "bundle_path": "qa/comparison-pre-preservation-review.json",
+      "sha256": "4a63c3b55070ae55483e3d77015fe85017367ce0754e9762880bdccf42d19579",
+      "result": "PASS-with-pending-preservation-and-publication"
+    },
+    "nonrecursive_content_identity": {
+      "excluded_top_level_fields": [
+        "preservation",
+        "evidence_review",
+        "acceptance_status"
+      ],
+      "method": "SHA-256 of UTF-8 json.dumps(document with excluded keys removed,sort_keys=True,separators=(comma,colon),ensure_ascii=False)",
+      "sha256": "7fed65ff7841b12299b57d1dfcb1163de572f97b15bcb4fb9b0cd00a1776896d"
+    },
+    "source_attribution_reviews": [
+      {
+        "reviewer": "/root/breaker_sources",
+        "bundle_path": "qa/breaker-attribution-review.json",
+        "sha256": "b881f4903bdf475d32e3181ded703699a6c0e3c5103c18f09e540b5ddcd35f03",
+        "result": "PASS",
+        "scope": "Breaker source/locator/qualification/usage subset only"
+      },
+      {
+        "reviewer": "/root/missler_sources",
+        "bundle_path": "qa/missler-attribution-review-final.json",
+        "sha256": "5799bc592a260dc743e5c9a685b49c28da2ee5986ea63462d632ce1c9f84d4c0",
+        "result": "PASS",
+        "scope": "Missler source/HTML paragraph/image/interpretive qualification/usage subset only"
+      }
+    ],
+    "pilot_validator_limit": "The range validator does not validate this new comparison record or certify interpretation. Separate manual/structural source-evidence review applies only to the documented selected scope.",
+    "final_review": {
+      "reviewer": "/root/comparison_evidence_review",
+      "date": "2026-12-04",
+      "report_filename": "comparison-final-review.json",
+      "report_sha256": "147827675eb6abcf267faccc5eda7ff814192bfb9166020adc596652b97f7904",
+      "result": "PASS-with-explicit-independent-copy-gap",
+      "issues": [],
+      "scope": "Final Numbers evidence/preservation/handoff acceptance before Git publication; independently checks actual retained-save/restore receipts and local restored bytes, declared copy limitation, eight-path diff, stable source evidence and immutable historical inputs. No pilot suite rerun and no independent remote publication claim.",
+      "nonrecursive_comparison_identity": {
+        "excluded_top_level_fields": [
+          "evidence_review"
+        ],
+        "method": "SHA-256 of UTF-8 json.dumps(document with evidence_review removed,sort_keys=True,separators=(comma,colon),ensure_ascii=False)",
+        "sha256": "8f6474cc3b254418b6e8026b947c23445ea216b971c5aee945f47e2595147955"
+      },
+      "private_public_boundary": {
+        "status": "PASS",
+        "findings": [],
+        "raw_source_or_private_receipt_files_in_changed_git_paths": false,
+        "private_ids_personal_paths_signed_links_in_changed_text": false,
+        "public_inventory_contains_only_relative_paths_and_non_sensitive_metadata": true
+      },
+      "verification_summary": "18 pre-edit identities, all 14 final pilot inputs and 3 implementation inputs; exact eight-path diff; four unchanged exposition bodies; historical review immutable; 9 source entries, 2 content sources, 5 comparisons, 6 deferred findings; five actual vidIQ receipts; saved-version restore and sanitized inventory; all six handoff fields. No complete teacher-series or theological certification."
+    }
+  },
+  "preservation": {
+    "status": "one durable private copy saved and restored; second independent copy pending",
+    "fully_preserved": false,
+    "private_material_in_public_git": false,
+    "bundle_id": "BSG-NUM-01-04-SOURCES-2026-12-04",
+    "filename": "Bible-Study-Guide-Numbers-01-04-private-sources-2026-12-04.zip",
+    "bytes": 229048,
+    "sha256": "ef61d8613bc533b0af965241a5efe023aef90e3d15cb2128a02e0e9a6809825d",
+    "manifest_sha256": "0c1ba7095b5c7311f0e6cba91f056ee2ae58150fd567955c0751b4baf0f7cc87",
+    "payload_file_count": 34,
+    "payload_bytes": 584897,
+    "zip_members": 37,
+    "permissions": "Private research preservation. Third-party text/captions/image are not licensed here for public redistribution. Keep raw copies out of public Git and release packages.",
+    "actual_copies": [
+      {
+        "kind": "original working bundle and local test extraction",
+        "durable": false,
+        "independently_durable": false,
+        "status": "local ZIP CRC, exact membership, byte sizes and hashes verified; transient workspace only"
+      },
+      {
+        "kind": "private ChatGPT Library retained file",
+        "durable": true,
+        "independently_durable": true,
+        "status": "create succeeded; returned size and local version identity verified; same saved file/version restored to a separate directory"
+      },
+      {
+        "kind": "saved-version restore and extraction",
+        "durable": false,
+        "independently_durable": false,
+        "status": "verification copy in transient workspace; not a second backup"
+      }
+    ],
+    "saved_version_restore": {
+      "status": "PASS",
+      "same_file_id_and_version": true,
+      "zip_bytes_and_sha256_match": true,
+      "zip_crc_check": "PASS",
+      "exact_membership": true,
+      "zip_members": 37,
+      "payload_files_verified": 34,
+      "payload_bytes": 584897,
+      "sha256sum_entries_verified": 36,
+      "manifest_sha256": "0c1ba7095b5c7311f0e6cba91f056ee2ae58150fd567955c0751b4baf0f7cc87",
+      "all_payload_bytes_and_sha256_match": true,
+      "library_identity_xattrs_verified": true
+    },
+    "independent_durable_copies_verified": 1,
+    "required_independent_durable_copies": 2,
+    "gap": "A second independent durable destination/copy was not available and verified in this session. Source and restored workspace copies do not satisfy it. The milestone is not fully preserved.",
+    "private_receipts": "Retained privately outside Git; public evidence omits personal paths, Library IDs, transfer tokens and private access links.",
+    "association": "This bundle is associated with the book commit that publishes this record; current main records its actual published commit/tree.",
+    "next_action": "Make and restore-verify a second independent durable private copy of the exact bundle, then record the result against the published Numbers checkpoint."
+  },
+  "private_inventory_location": {
+    "published_book_record": "source/data/comparison-numbers-01-04.json#preservation.private_payload_inventory",
+    "bundle_manifest": "MANIFEST.json",
+    "scope": "34 payload entries with original relative paths, bytes, SHA-256 and source/generation provenance; no private IDs, raw source bytes or personal paths in Git"
+  },
+  "limits": [
+    "Selected source topics address parts of Numbers 2 and 3 only. Chapters 1 and 4 have discovery/access assessment, not teacher-content coverage.",
+    "Caption review is not audio/video review. Missler’s static article illustration is not a new project painting/diagram or a session visual review.",
+    "All six deferred historical findings remain open, including major NUM-REV-006. No new textual witness or demographic authority was consulted.",
+    "Henry M. Morris/CMI were not consulted: the accessible comparisons supplied no specific creation/historical question requiring them. No agreement with those teachers is inferred.",
+    "Full interpretation, every cross-reference in the unchanged exposition, and human theological approval are not certified by this bounded comparison.",
+    "The pilot validator does not inspect this added record; separate evidence review is required."
+  ],
+  "preserved_boundaries": [
+    "Historical independent review remains byte-identical",
+    "All four manuscript bodies before Source notes remain byte-identical",
+    "Original four research objects and author audit history retained",
+    "Book changes confined to eight owned paths; coordinator changes confined to ten documented paths",
+    "No other book content comparison, later chapter, new art, offline pilot rendering, full-book integration or release",
+    "Partial books remain outside edition configuration and canonical aggregates; P0674/P0687/P0688 preserved",
+    "Immutable KJV, completed source/assets/fonts/diagrams, shared generated output, historical reports/tags/archives unchanged"
+  ],
+  "prior_validation_reuse": "Existing edition/tooling/browser/PDF/archive checks reused only for unchanged historical scope. Current changed Numbers inputs received fresh explicit range validation; later evidence/handoff bookkeeping did not change checked inputs.",
+  "coordinator_document_review": {
+    "status": "PASS-with-explicit-independent-copy-gap",
+    "reviewer": "/root/comparison_evidence_review",
+    "date": "2026-12-04",
+    "report_filename": "coordinator-documents-review.json",
+    "report_sha256": "3b143d3755b35ddd43e73550b2815d324926a15745874c5ef833c9d6a0816709",
+    "scope": "Independent final remote Numbers publication and coordinator-document evidence review; complete ten-path coordinator diff, source/scope continuity, all six handoff fields, input identities, local links, private/public boundary and old-worktree preservation. No new theological, audiovisual, full-series, render/release or pilot-suite run.",
+    "issues": [],
+    "nonrecursive_coordinator_evidence_identity": {
+      "path": "docs/qa/numbers-teacher-comparison-2026-12-04.json",
+      "excluded_top_level_fields": [
+        "coordinator_document_review"
+      ],
+      "method": "SHA-256 of UTF-8 json.dumps(document with coordinator_document_review removed,sort_keys=True,separators=(comma,colon),ensure_ascii=False)",
+      "sha256": "0163de5a9e8c77fb013c6e7cbebf15bbe3708141f0ec932b1095ef3017e44f71"
+    },
+    "actual_remote_refs_at_review": {
+      "book/04-numbers": "5b49a18f680658a2082c7ce98318732f427e5160",
+      "book/05-deuteronomy": "c7b2d8335dc837dfba27bc617a2217b57e1feb24",
+      "book/06-joshua": "c1fb0bbf03ac0bc816afce50332bc98be47ef970",
+      "main": "c25d53e085a1cb465805452925093fce971c1dd3"
+    },
+    "published_numbers_verified": {
+      "commit": "5b49a18f680658a2082c7ce98318732f427e5160",
+      "tree": "87c40432245201ad49fa50b8bd960e690d24af88",
+      "parent": "7a2c94b1e6a283eee390b2faea5bc377c37c6baf",
+      "fetched_objects_verified": true,
+      "local_head_and_clean_state_verified": true,
+      "comparison_bytes": 63605,
+      "comparison_sha256": "e8d05a5a3ea07093bd8b1caef8d7ed75568b470f811d5e92dc79bf6255668086",
+      "nonrecursive_comparison_sha256": "8f6474cc3b254418b6e8026b947c23445ea216b971c5aee945f47e2595147955",
+      "prior_acceptance_identity_matches": true,
+      "seven_other_accepted_files_match": true,
+      "published_changed_paths": [
+        "docs/handoffs/04-numbers.md",
+        "source/data/comparison-numbers-01-04.json",
+        "source/data/numbers-audit-01-04.json",
+        "source/data/research-numbers-01-04.json",
+        "source/numbers-chapters/01.md",
+        "source/numbers-chapters/02.md",
+        "source/numbers-chapters/03.md",
+        "source/numbers-chapters/04.md"
+      ]
+    },
+    "reviewed_document_identities": [
+      {
+        "path": "docs/BUILD-VALIDATION.md",
+        "bytes": 40783,
+        "sha256": "a47ca50a9163837f3cbce3f645f54f2771da73079f3b7678b8b2de99e3b42045"
+      },
+      {
+        "path": "docs/PILOT-READINESS.md",
+        "bytes": 14344,
+        "sha256": "662dd59d9f59675f998595839c041fe07584ab65f1b1a77140e101da3348ee9b"
+      },
+      {
+        "path": "docs/PILOT-TEACHER-COMPARISON.md",
+        "bytes": 14723,
+        "sha256": "58abb725673aa6cbded38b3c5d58b00fe16872d5949ae1c60b898b9a98d3bcb4"
+      },
+      {
+        "path": "docs/PROJECT-CONTEXT.md",
+        "bytes": 18270,
+        "sha256": "ebcd02b89b881b1654f68e36dfd47aa3665de4fe857403cac651eba8a7f24f78"
+      },
+      {
+        "path": "docs/STATUS.md",
+        "bytes": 18252,
+        "sha256": "fb9b6f20c21194fbbf8343bdb11ac15675567551cf0cc6cfc0a4a77bcc174a9c"
+      },
+      {
+        "path": "docs/WORKFLOW.md",
+        "bytes": 14564,
+        "sha256": "175ed394bd0b41ed5df74ec7ad44162c3c701f8b41fcf1c74a59071279e4fa0a"
+      },
+      {
+        "path": "docs/handoffs/00-coordination.md",
+        "bytes": 47673,
+        "sha256": "0cd1aec64bf9990783097b914c8a3f60533e5e3cf1798b1def81055f6753dd83"
+      },
+      {
+        "path": "docs/handoffs/04-numbers.md",
+        "bytes": 18441,
+        "sha256": "6c06c8e7bff79e34898a09f646c3524be4f5e072feac2adfe736d303f73b40c6"
+      },
+      {
+        "path": "source/PROJECT-PLAN.md",
+        "bytes": 8382,
+        "sha256": "42b415fa455bb04817687b1ca0fa94996d42fb29d64a012e5991e0ab3bdb0caa"
+      }
+    ],
+    "local_markdown_targets_checked": 143,
+    "broken_local_targets": [],
+    "both_handoffs_six_fields_verified": true,
+    "main_numbers_handoff_exact_snapshot_plus_publication_note": true,
+    "older_worktree_summary": {
+      "available_preserved": 7,
+      "preexisting_dirty_files_exact": 4,
+      "missing_registrations_preserved": 7
+    },
+    "private_public_boundary": {
+      "result": "PASS",
+      "pattern_hits": [],
+      "raw_research_or_receipt_files_committed": false,
+      "private_preservation_reused_from_exact_accepted_evidence": true
+    },
+    "review_corrections": [
+      "WORKFLOW current new-chat starter updated from stale Numbers start/next-action to actual published checkpoint and separately pending Deuteronomy task.",
+      "BUILD-VALIDATION distinguishes unaccessed session instructional media/handbook contents from inspected listing/access pages.",
+      "PROJECT-CONTEXT continuity navigation restored by coordinator during complete-diff inspection."
+    ],
+    "remaining_requirement": "Second independent durable private source-bundle copy; fully_preserved remains false.",
+    "publication_boundary": "Review precedes this coordinator commit; exact remote main commit/tree must be verified after publication and reported in the user handoff."
+  },
+  "remaining_work": [
+    "Six Numbers deferred questions with exact next actions above",
+    "Unaccessed Missler Numbers Sessions 1–2/handbook and any genuinely located dedicated Breaker material",
+    "Actual audio/video corroboration where needed; complete chapter/session/series comparisons not performed",
+    "Second independent durable private copy and restore verification as recorded in preservation",
+    "Deuteronomy then Joshua initial comparison in separately assigned canonical order",
+    "Later visuals, offline rendering, later chapters and complete-book integration remain separate"
+  ],
+  "next_action": "After this checkpoint is published, preserve the Numbers source-access backlog and six open findings. The next separately bounded editorial comparison is Deuteronomy 1–4; do not begin it in this Numbers session. If authorized Numbers session material is supplied first, prioritize that targeted follow-up without redrafting later chapters.",
+  "publication_boundary": "This coordinator document follows the verified book checkpoint. Its own eventual main commit/tree cannot be embedded self-referentially; final live remote verification is reported at handoff.",
+  "frozen_rebuild": {
+    "filename": "Bible-Study-Guide-1.3.0-rebuild-2026-12-04.zip",
+    "sha256": "279b4829b4152bf74f20f9888222ae44b87b1e2f3d4498a8cfd4e3493097728d",
+    "source_commit": "9de1d979154857b741279bcd55511ee9fa8fd272",
+    "retrieved_or_modified": false
+  },
+  "next_chat_prompt_required": true
+}

@@ -7,7 +7,7 @@ through [PR #2](https://github.com/bentlema/bible-study-guide/pull/2) at
 were established from that reviewed main descendant and their actual workers
 completed read-only launch checks. The first chapter drafts are now published; actual artwork remains pending.
 [First-draft evidence](qa/pilot-drafts-2026-12-04.json) and the handoffs record
-the successor authors and exact draft commits. [Independent review](PILOT-REVIEW.md) is now complete with explicit deferred findings; [review evidence](qa/pilot-review-2026-12-04.json) supplies the subsequent published commits. [Numbers source comparison](PILOT-TEACHER-COMPARISON.md) is next. Inspect live history before choosing the next branch; preserve later
+the successor authors and exact draft commits. [Independent review](PILOT-REVIEW.md) is now complete with explicit deferred findings; [review evidence](qa/pilot-review-2026-12-04.json) supplies the subsequent published commits. [Numbers initial source comparison](PILOT-TEACHER-COMPARISON.md) is now published with limited content coverage, six retained findings and one verified durable copy; the second independent copy remains pending. [Current evidence](qa/numbers-teacher-comparison-2026-12-04.json) records the actual result. Deuteronomy 1–4 is the next separately bounded source assignment. Inspect live history before choosing the next branch; preserve later
 commits and any launch-documentation fast-forwards.
 
 Read [AGENTS.md](../AGENTS.md), [WORKFLOW.md](WORKFLOW.md),
@@ -33,8 +33,8 @@ commission/crossing narrative without waiting for a complete book.
 
 The first drafting checkpoint now comprises manuscripts, an initial verse
 audit, accurately scoped research records, register proposals and a visual
-plan on each isolated book branch. Actual paintings, independent review, full teacher comparison and an
-integrated release are separate milestones. Keep their status explicit.
+plan on each isolated book branch. Actual paintings, full teacher comparison and an
+integrated release are separate milestones. The subsequent independent reviews are complete with open findings; keep every stage’s status explicit.
 
 ## Verified readiness and next manuscript milestone
 
@@ -63,9 +63,8 @@ integrated release are separate milestones. Keep their status explicit.
    explanations and next actions. One major Numbers subtotal question remains;
    no blocking finding was recorded. Exact scope and hashes are in
    [review evidence](qa/pilot-review-2026-12-04.json).
-6. **Next:** [Numbers 1–4 official teacher-source access and initial comparison](PILOT-TEACHER-COMPARISON.md). Teacher work, generated/reviewed visuals, offline
-   chapter rendering, private backup/restore and full-book integration remain
-   separately pending. No later chapter expansion has begun.
+6. **Numbers initial comparison published:** two specific content sources, seven access-only entries and five comparisons; no complete chapter/session/series review. All six findings remain deferred. Fresh Numbers validation passes 188 verses and 534 references with zero issues; separate evidence review checks the additional record. One private bundle was saved and restored, but the second independent durable copy remains pending.
+7. **Next:** [Deuteronomy 1–4 official source access and initial comparison](PILOT-TEACHER-COMPARISON.md), with targeted Numbers follow-up first if authorized missing content becomes available. Joshua comparison, generated/reviewed visuals, offline chapter rendering, later chapters and full-book integration remain separate. No work on that next assignment has begun.
 
 
 The current `validate.mjs --source` run checks the configured expanded books,

@@ -604,13 +604,27 @@ or registered in the edition; all existing shared reading inputs and outputs,
 canonical IDs, finished assets, original KJV, QA history and frozen tags remain
 unchanged. No browser/PDF/archive rerun was needed or claimed.
 
+## Checkpoint 11 — Numbers initial official-source comparison, 2026-12-04
+
+Live coordination began at `c25d53e085a1cb465805452925093fce971c1dd3`; live Numbers began at `7a2c94b1e6a283eee390b2faea5bc377c37c6baf`. PR discovery found no open PR. Actual successor `/root` recorded exact ownership before edits in freshly isolated worktrees, preserving all available older worktrees, preexisting dirty changes and missing registrations.
+
+Published Numbers commit: [`5b49a18f680658a2082c7ce98318732f427e5160`](https://github.com/bentlema/bible-study-guide/commit/5b49a18f680658a2082c7ce98318732f427e5160); tree `87c40432245201ad49fa50b8bd960e690d24af88`. Eight owned paths changed. Manuscript edits are confined to Source notes; all four exposition bodies and the historical independent review are byte-identical to the inspected start. Two research records were appended and current audit comparison metadata added with prior author scope preserved. The new comparison record was separately accepted against its established evidence contract.
+
+| Executed check | Result |
+|---|---|
+| Explicit `validate-pilot.mjs --book Numbers --chapters 1-4` | PASS; 188 expected/mapped/audited verses, 534 reference strings, zero issues |
+| Final report | `pilot-numbers-1-4.json`, SHA-256 `08e1a819bbba538b84950b50b756dace8fc022a9e49e666e50934edccbadf570`; report outside repository |
+| Final input identity review | All 14 checked inputs and 3 implementation identities match; no checked input changed after this run |
+| Separate comparison review | Actual reviewer `/root/comparison_evidence_review`; two reviewed content sources, seven access-only entries, five comparisons, six retained deferred findings; accurate source locators, caption/image limits and private/public boundary |
+| Private bundle verification | Saved version restored; 229,048 ZIP bytes, exact 37 members, all 34 payload files and 36 checksum entries verified |
+| Remaining preservation requirement | One independently durable copy verified; two required; `fully_preserved: false` |
+
+The selected Breaker captions cover 11:41–14:57; the selected Missler article covers “The Camp of Israel,” HTML text paragraphs 1–5 and the bigcamp static image. No audio/video, complete chapter/session or full-series comparison occurred. Missler Sessions 1–2 instructional media and handbook contents remain unaccessed; their official listings/access pages were inspected. Five vidIQ receipts report 25 credits total; no budget/balance is inferred. All six Numbers findings remain deferred, including major NUM-REV-006.
+
+The comparison JSON and handoff are not pilot-validator inputs. Separate source attribution/contract/preservation review establishes this bounded acceptance, without certifying interpretation. Publication used an exactly matching GitHub tree and expected prior head with no force; fetched remote parent/tree and clean local state were verified. Other book branches, existing edition inputs, shared implementation, immutable KJV, finished assets, canonical IDs, tags and frozen archives are unchanged. Previous source/browser/PDF/archive results were reused only for their unchanged historical scope; no rendering or release check was newly claimed.
+
+Evidence: [Numbers source-comparison checkpoint](qa/numbers-teacher-comparison-2026-12-04.json), [book record](https://github.com/bentlema/bible-study-guide/blob/5b49a18f680658a2082c7ce98318732f427e5160/source/data/comparison-numbers-01-04.json), and [Numbers handoff](handoffs/04-numbers.md).
+
 ## Next coordinator checkpoint
 
-Follow [PILOT-TEACHER-COMPARISON.md](PILOT-TEACHER-COMPARISON.md) for **Numbers
-1–4 official teacher-source access and initial comparison only**. Preserve all
-six deferred Numbers questions and distinguish exact reviewed material from
-catalog discovery or unavailable content. Deuteronomy/Joshua comparisons,
-paintings/diagrams, private-source/master preservation, offline rendering and
-complete-book integration remain separate. No new chapter expansion belongs to
-that next checkpoint. Automatically provide the next-chat prompt with the
-actual latest published coordinator/book commits.
+Follow [PILOT-TEACHER-COMPARISON.md](PILOT-TEACHER-COMPARISON.md) for **Deuteronomy 1–4 official teacher-source access and initial comparison**, as a separately bounded future assignment. Numbers’ six findings and missing-source backlog remain visible; authorized new Numbers content can receive targeted follow-up first. Its second independent durable private copy must be verified when an authorized destination is available. Joshua comparison, later chapters, paintings/diagrams, offline rendering and complete-book integration remain separate. Automatically provide a next-chat prompt with the actual latest coordinator/book commits and preservation gap after each completed milestone.
