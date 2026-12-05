@@ -1,0 +1,246 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-04",
+  "timezone": "America/Boise",
+  "scope": "Published pilot tooling followed by isolated branch/worktree creation, actual read-only worker acknowledgment, and concrete first-draft handoffs.",
+  "tooling": {
+    "published_source_commit": "2234e00ec48c9dd77e051ad3bc826fce22748272",
+    "pr": 2,
+    "pr_url": "https://github.com/bentlema/bible-study-guide/pull/2",
+    "pr_merged": true,
+    "main_merge_commit": "954519ecdcd92d25eb2121eedff5fa07a17d6e98",
+    "reviewed_source_tree": "8ee76b8c71eb378f1a9c940140baca7bad9fe9b9",
+    "remote_source_tree_matches_tested_local_tree": true,
+    "merge_tree_matches_reviewed_source": true,
+    "required_checks_or_requested_reviews_observed": [],
+    "formal_human_approval_claimed": false,
+    "evidence": "docs/qa/pilot-tooling-2026-12-04.json",
+    "local_assembly_commit": "e7c5b84e2037416499ed69f1bdb4ae1b79306f14",
+    "publication_method": "Connected GitHub Git-data operations created the published commit from the exact local reviewed tree; local assembly commits/worktrees remain preserved."
+  },
+  "launch_observation": "Branch creation and worker preflight observed at the common start SHA before publication of this launch documentation. Later documentation fast-forwards preserve that creation base; inspect live refs before content work.",
+  "all_pilot_branches_absent_before_creation": true,
+  "all_pilot_branches_published": true,
+  "all_pilot_worktrees_separate": true,
+  "all_worker_acknowledgments_complete": true,
+  "independent_chapter_edits_before_published_ownership": 0,
+  "workers": [
+    {
+      "book": "Numbers",
+      "branch": "book/04-numbers",
+      "worker": "/root/numbers_pilot",
+      "worktree": "/workspace/scratch/6b3ec4fc30aa/book-04-numbers",
+      "task_start_commit": "954519ecdcd92d25eb2121eedff5fa07a17d6e98",
+      "branch_creation_commit": "954519ecdcd92d25eb2121eedff5fa07a17d6e98",
+      "local_and_remote_head_at_preflight": "954519ecdcd92d25eb2121eedff5fa07a17d6e98",
+      "worktree_clean_before_after": true,
+      "chapter_range": [
+        1,
+        4
+      ],
+      "verses_per_chapter": [
+        54,
+        34,
+        51,
+        49
+      ],
+      "total_verses": 188,
+      "acknowledgment": "Read-only launch acknowledgment complete; stopped before manuscript work.",
+      "owned_first_draft_paths": [
+        "source/numbers-chapters/01.md",
+        "source/numbers-chapters/02.md",
+        "source/numbers-chapters/03.md",
+        "source/numbers-chapters/04.md",
+        "source/data/numbers-audit-01-04.json",
+        "source/data/research-numbers-01-04.json",
+        "source/data/prophecy-numbers-01-04.json",
+        "source/data/artwork-plan-numbers-01-04.json",
+        "source/data/visuals-numbers-01-04.json",
+        "docs/handoffs/04-numbers.md"
+      ],
+      "conditional_later_visual_paths": [
+        "source/data/artwork-validation-numbers-01-04.json",
+        "assets/paintings/numbers-01.jpg",
+        "assets/paintings/numbers-02.jpg",
+        "assets/paintings/numbers-03.jpg",
+        "assets/paintings/numbers-04.jpg"
+      ],
+      "specific_svg_paths_assigned": [],
+      "preflight_validation": {
+        "command": "node source/scripts/validate-pilot.mjs --book Numbers --chapters 1-4",
+        "exit": 1,
+        "status": "FAIL",
+        "expected_reason": "Assigned manuscript and fragment files absent; a correct readiness negative check.",
+        "expected_verses": 188,
+        "reading_map_verses": 0,
+        "reviewed_verses": 0,
+        "diagnostics": 23,
+        "complete_book": false,
+        "release_ready": false,
+        "report_file_written": false
+      },
+      "next_command": "node source/scripts/validate-pilot.mjs --book Numbers --chapters 1-4 --report-dir /tmp/bsg-numbers-pilot-01-04",
+      "content_started": false
+    },
+    {
+      "book": "Deuteronomy",
+      "branch": "book/05-deuteronomy",
+      "worker": "/root/deuteronomy_pilot",
+      "worktree": "/workspace/scratch/6b3ec4fc30aa/book-05-deuteronomy",
+      "task_start_commit": "954519ecdcd92d25eb2121eedff5fa07a17d6e98",
+      "branch_creation_commit": "954519ecdcd92d25eb2121eedff5fa07a17d6e98",
+      "local_and_remote_head_at_preflight": "954519ecdcd92d25eb2121eedff5fa07a17d6e98",
+      "worktree_clean_before_after": true,
+      "chapter_range": [
+        1,
+        4
+      ],
+      "verses_per_chapter": [
+        46,
+        37,
+        29,
+        49
+      ],
+      "total_verses": 161,
+      "acknowledgment": "Read-only launch acknowledgment complete; stopped before manuscript work.",
+      "owned_first_draft_paths": [
+        "source/deuteronomy-chapters/01.md",
+        "source/deuteronomy-chapters/02.md",
+        "source/deuteronomy-chapters/03.md",
+        "source/deuteronomy-chapters/04.md",
+        "source/data/deuteronomy-audit-01-04.json",
+        "source/data/research-deuteronomy-01-04.json",
+        "source/data/prophecy-deuteronomy-01-04.json",
+        "source/data/artwork-plan-deuteronomy-01-04.json",
+        "source/data/visuals-deuteronomy-01-04.json",
+        "docs/handoffs/05-deuteronomy.md"
+      ],
+      "conditional_later_visual_paths": [
+        "source/data/artwork-validation-deuteronomy-01-04.json",
+        "assets/paintings/deuteronomy-01.jpg",
+        "assets/paintings/deuteronomy-02.jpg",
+        "assets/paintings/deuteronomy-03.jpg",
+        "assets/paintings/deuteronomy-04.jpg"
+      ],
+      "specific_svg_paths_assigned": [],
+      "preflight_validation": {
+        "command": "node source/scripts/validate-pilot.mjs --book Deuteronomy --chapters 1-4",
+        "exit": 1,
+        "status": "FAIL",
+        "expected_reason": "Assigned manuscript and fragment files absent; a correct readiness negative check.",
+        "expected_verses": 161,
+        "reading_map_verses": 0,
+        "reviewed_verses": 0,
+        "diagnostics": 23,
+        "complete_book": false,
+        "release_ready": false,
+        "report_file_written": false
+      },
+      "next_command": "node source/scripts/validate-pilot.mjs --book Deuteronomy --chapters 1-4 --report-dir /tmp/bsg-deuteronomy-pilot-01-04",
+      "content_started": false
+    },
+    {
+      "book": "Joshua",
+      "branch": "book/06-joshua",
+      "worker": "/root/joshua_pilot",
+      "worktree": "/workspace/scratch/6b3ec4fc30aa/book-06-joshua",
+      "task_start_commit": "954519ecdcd92d25eb2121eedff5fa07a17d6e98",
+      "branch_creation_commit": "954519ecdcd92d25eb2121eedff5fa07a17d6e98",
+      "local_and_remote_head_at_preflight": "954519ecdcd92d25eb2121eedff5fa07a17d6e98",
+      "worktree_clean_before_after": true,
+      "chapter_range": [
+        1,
+        4
+      ],
+      "verses_per_chapter": [
+        18,
+        24,
+        17,
+        24
+      ],
+      "total_verses": 83,
+      "acknowledgment": "Read-only launch acknowledgment complete; stopped before manuscript work.",
+      "owned_first_draft_paths": [
+        "source/joshua-chapters/01.md",
+        "source/joshua-chapters/02.md",
+        "source/joshua-chapters/03.md",
+        "source/joshua-chapters/04.md",
+        "source/data/joshua-audit-01-04.json",
+        "source/data/research-joshua-01-04.json",
+        "source/data/prophecy-joshua-01-04.json",
+        "source/data/artwork-plan-joshua-01-04.json",
+        "source/data/visuals-joshua-01-04.json",
+        "docs/handoffs/06-joshua.md"
+      ],
+      "conditional_later_visual_paths": [
+        "source/data/artwork-validation-joshua-01-04.json",
+        "assets/paintings/joshua-01.jpg",
+        "assets/paintings/joshua-02.jpg",
+        "assets/paintings/joshua-03.jpg",
+        "assets/paintings/joshua-04.jpg"
+      ],
+      "specific_svg_paths_assigned": [],
+      "preflight_validation": {
+        "command": "node source/scripts/validate-pilot.mjs --book Joshua --chapters 1-4",
+        "exit": 1,
+        "status": "FAIL",
+        "expected_reason": "Assigned manuscript and fragment files absent; a correct readiness negative check.",
+        "expected_verses": 83,
+        "reading_map_verses": 0,
+        "reviewed_verses": 0,
+        "diagnostics": 23,
+        "complete_book": false,
+        "release_ready": false,
+        "report_file_written": false
+      },
+      "next_command": "node source/scripts/validate-pilot.mjs --book Joshua --chapters 1-4 --report-dir /tmp/bsg-joshua-pilot-01-04",
+      "content_started": false
+    }
+  ],
+  "open_task_prs_at_launch_verification": [],
+  "source_input_sha256": {
+    "source/scripts/validate-pilot.mjs": "7570968a9635ed95c0386bcca1116672a3a670a9329fc4019c3267b072928c62",
+    "source/scripts/build.mjs": "1819560d21cb8ac278d0b73f678144aff45016b5c051a29b4c7dae6679fdba21",
+    "source/scripts/edition-fragments.mjs": "b9e5ab5d5e62e1fa73f4bf99b228703aa9a3cc8045d1a7e350325ccf6f45530e",
+    "source/data/TEXT-PCE.txt": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5",
+    "source/data/edition-config.json": "68d000e54c83dc58f4219a4c4b92bb157054e69f014a5107a68a1f1a43971054",
+    "docs/qa/pilot-tooling-2026-12-04.json": "ffbc0b8200c31725a17ba1d9c7a64798691852235423853b275895c5f0fb9de1"
+  },
+  "tags_verified_unchanged": {
+    "v1.3.0": "56433c805834a151bf970dae9e9d2596bd91df5a",
+    "v1.3.0-rebuild-2026-12-04": "9de1d979154857b741279bcd55511ee9fa8fd272"
+  },
+  "frozen_rebuild": {
+    "filename": "Bible-Study-Guide-1.3.0-rebuild-2026-12-04.zip",
+    "sha256": "279b4829b4152bf74f20f9888222ae44b87b1e2f3d4498a8cfd4e3493097728d",
+    "source": "9de1d979154857b741279bcd55511ee9fa8fd272",
+    "retrieved_modified_or_rebuilt": false
+  },
+  "review_and_preservation_state": {
+    "new_manuscripts": 0,
+    "new_initial_editorial_audits": 0,
+    "new_reviewed_teacher_sources": 0,
+    "new_paintings_or_diagrams": 0,
+    "new_private_dependencies": 0,
+    "new_private_bundle": false,
+    "independent_editorial_review": "pending",
+    "teacher_comparisons": "pending",
+    "painting_generation_and_visual_review": "pending",
+    "private_asset_backup_and_restore": "pending for the first applicable new-private-asset milestone",
+    "offline_pilot_chapter_rendering": "pending",
+    "partial_books_registered_in_edition": false
+  },
+  "next_milestone": "First bounded chapters 1\u20134 manuscripts, initial audits, actual reviewed-source records, register proposals and planned visuals on each isolated branch; preserve canonical priority for Numbers.",
+  "session_continuity": "These actual workers finished preflight and are not executing in the background. A later session records resumed/successor ownership and live content-starting HEAD before edits; prior scratch paths may be recreated safely from published branches.",
+  "documentation_verification": {
+    "changed_files": 10,
+    "local_markdown_links_checked": 142,
+    "broken_links": 0,
+    "six_field_handoffs": 4,
+    "disjoint_first_draft_owned_path_sets": 3,
+    "code_source_assets_outputs_diff": "empty",
+    "independent_reviewer": "/root/preservation_review",
+    "independent_result": "No concrete launch documentation blocker; actual source hashes/owners/start paths and clean pilots independently verified.",
+    "publication_requirement": "Fast-forward and verify main plus all three clean pilot refs to the published launch documentation before final completion claim."
+  }
+}

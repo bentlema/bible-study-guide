@@ -1,6 +1,6 @@
 # Project coordination — handoff
 
-Last updated: 2026-12-04. Scope: migration, durable context, shared integration and release coordination. Source validation, shared assembly, locked installation, offline interaction, all six PDF renders/reviews and checked rebuild delivery are verified. Migration integration and separate original/rebuild baseline tags are complete. Explicit pilot-range validation and edition isolation are verified. Next: isolated branch/worktree launch. Detailed work on the next three books has not started.
+Last updated: 2026-12-04. Scope: migration, durable context, shared integration and release coordination. Source validation, shared assembly, locked installation, offline interaction, all six PDF renders/reviews and checked rebuild delivery are verified. Migration integration and separate original/rebuild baseline tags are complete. Pilot readiness is complete: explicit range tooling is merged, the three isolated pilot branches/worktrees are published, and actual workers completed read-only acknowledgments. Next: first four-chapter draft milestones. Detailed manuscript work has not started.
 
 ## 1. Starting version
 
@@ -19,6 +19,9 @@ Last updated: 2026-12-04. Scope: migration, durable context, shared integration 
 - Published lightweight source tags: `v1.3.0` → `56433c805834a151bf970dae9e9d2596bd91df5a`; `v1.3.0-rebuild-2026-12-04` → `9de1d979154857b741279bcd55511ee9fa8fd272`. [Baseline provenance](../BASELINE-PROVENANCE.md) records the distinct archives, remote ref types and GitHub release records.
 - Pilot-readiness task baseline: published `main` at `b4778c0d1ba9b0c906697cc5321ade9ace6b03b9`; live main and the local checkout matched, with no open task PRs. Older dirty worktree files were compared with main and preserved untouched; their relevant changes were already incorporated.
 - Coordinator tooling worktree: `/workspace/scratch/6b3ec4fc30aa/bible-study-guide`, branch `coordinator/pilot-readiness`. Separate validator/test worktrees isolated implementation from behavioral verification.
+- Published pilot-tooling source: `2234e00ec48c9dd77e051ad3bc826fce22748272`; reviewed tree `8ee76b8c71eb378f1a9c940140baca7bad9fe9b9`. PR #2 merged it at `954519ecdcd92d25eb2121eedff5fa07a17d6e98`; the merge tree equals the reviewed tree.
+- Pilot branch/task creation base: `954519ecdcd92d25eb2121eedff5fa07a17d6e98`, the latest reviewed main descendant at launch. All three remote branches and clean worktrees matched it before worker acknowledgments. Preserve later documentation/content commits.
+- Coordinator launch worktree: `/workspace/scratch/6b3ec4fc30aa/bible-study-guide-launch`, local branch `coordinator/pilot-launch`. This documentation checkpoint follows the verified tooling merge on main.
 - Coordinator ownership: shared scripts/configuration, artwork registration, aggregate records/indexes, common HTML/CSS/navigation, edition/release metadata and project-wide documents.
 
 Read [AGENTS.md](../../AGENTS.md), [PROJECT-CONTEXT.md](../PROJECT-CONTEXT.md), [STATUS.md](../STATUS.md), [WORKFLOW.md](../WORKFLOW.md), [CONTINUITY-PLAN.md](../CONTINUITY-PLAN.md) and [source/PROJECT-PLAN.md](../../source/PROJECT-PLAN.md). Inspect branch, commit and outstanding changes before edits.
@@ -143,9 +146,36 @@ Evidence: [pilot tooling](../qa/pilot-tooling-2026-12-04.json) and
 [validator contract](../PILOT-VALIDATION.md). No PDF/browser/archive checks were
 repeated because their inputs and outputs are unchanged.
 
+### Verified checkpoint: isolated pilot launch and ownership
+
+- Published tooling source `2234e00ec48c9dd77e051ad3bc826fce22748272` through
+  PR #2, after confirming its remote tree exactly matched tested local source.
+  No required checks/reviews were present; independent implementation and
+  preservation review found no remaining concrete blocker. Main merge
+  `954519ecdcd92d25eb2121eedff5fa07a17d6e98` retains exactly that reviewed tree.
+- Reinspected remote/local branches before creating all three pilots from that
+  reviewed main. Published each branch, created its own worktree and verified
+  local/remote HEAD equality and clean state. Older worktrees were untouched.
+- Actual session workers `/root/numbers_pilot`, `/root/deuteronomy_pilot` and
+  `/root/joshua_pilot` separately acknowledged ownership, read current contracts
+  and overviews, checked canonical counts and the immutable hash, and executed
+  stdout-only missing-draft checks. All returned the expected FAIL with zero
+  mapped/audited verses, without creating or modifying files.
+- Their six-field handoffs now give exact paths, creation/start SHA, worker
+  identity, validation commands and the next bounded draft acceptance target.
+  They stopped after acknowledgment; no background manuscript task is implied.
+- Counts remain 188 Numbers verses, 161 Deuteronomy verses and 83 Joshua verses.
+  Existing register overlaps P0674, P0687 and P0688 remain recorded for careful
+  proposal handling. No new teaching/interpretation or private backup is claimed.
+
+Evidence: [pilot launch](../qa/pilot-launch-2026-12-04.json),
+[Numbers](04-numbers.md), [Deuteronomy](05-deuteronomy.md) and
+[Joshua](06-joshua.md). The launch changes are documentation only; the already
+verified tooling and preserved edition inputs need no repeated release checks.
+
 ## 3. Outstanding work
 
-- Separate pilot branches/worktrees and actual worker/start records from a reviewed descendant of the recorded integration commit. First assigned scopes are Numbers 1–4, Deuteronomy 1–4 and Joshua 1–4; ownership roles are reserved, workers have not started.
+- First isolated manuscript/audit/source-record/register-proposal/visual-plan checkpoints for Numbers 1–4, Deuteronomy 1–4 and Joshua 1–4. Actual owners and creation SHAs are recorded; read-only preflight is complete and content remains unstarted.
 - Ongoing teacher comparisons and other editorial gaps recorded in STATUS.md and source/PROJECT-PLAN.md.
 - First new milestone's incremental private asset backup and restore test.
 
@@ -195,24 +225,39 @@ historical asset bundle was retrieved.
 
 ## 6. Next action
 
-Inspect live `main`, open task PRs and existing changes. PR #1 is already merged
-at `2d580dc`; later documentation is on main. Preserve newer work. The completed
-rebuild and both baseline tags are frozen and require no routine regeneration.
+Inspect live `main`, open task PRs, pilot branches/worktrees and local changes.
+PR #1 and tooling PR #2 are merged. The recorded start SHAs are historical
+checkpoints, never reset targets. The frozen rebuild, original tags, completed
+manuscripts/assets and immutable KJV remain preserved.
 
-Complete the launch portion of **pilot readiness** in
-[PILOT-READINESS.md](../PILOT-READINESS.md). The explicit pilot validator and
-edition isolation are verified; see [PILOT-VALIDATION.md](../PILOT-VALIDATION.md).
-Establish the three separate pilot branches/worktrees from the latest reviewed
-main descendant containing that support. Inspect any existing branches before
-creating or resuming them. Record actual owner, starting SHA and exact paths in
-each handoff; publish the setup and leave a ready-to-paste prompt.
+Begin the first **manuscript/audit/source-record/register-proposal/visual-plan**
+checkpoint on each assigned pilot branch:
 
-The first following content milestones are Numbers 1–4 (188 verses),
-Deuteronomy 1–4 (161) and Joshua 1–4 (83): manuscripts, initial audits, actual
-source records, register proposals and visual plans. Keep teacher comparisons,
-generated/visually reviewed paintings, independent review and private bundle
-restoration separate. No book worker should edit shared outputs or register a
-partial book as complete. No prior-chat filesystem recovery is required.
+| Book | Branch | Scope | Verses | Actual launch owner |
+|---|---|---|---:|---|
+| Numbers | `book/04-numbers` | 1–4 | 188 | `/root/numbers_pilot` |
+| Deuteronomy | `book/05-deuteronomy` | 1–4 | 161 | `/root/deuteronomy_pilot` |
+| Joshua | `book/06-joshua` | 1–4 | 83 | `/root/joshua_pilot` |
+
+Read the corresponding handoff and [PILOT-VALIDATION.md](../PILOT-VALIDATION.md).
+Resume the actual owner or record an explicit successor and live starting SHA
+before independent edits. Inspect/recreate worktrees safely if session paths are
+unavailable; do not depend on a previous chat's filesystem. Numbers keeps
+canonical priority, with the disjoint scopes available for parallel work.
+
+Read every assigned verse. Produce four substantial manuscripts, exact-once
+reading maps and initial audits, honestly scoped research records, register
+proposals and planned opening paintings/diagrams. Validate each explicit range,
+inspect the diff, update all six handoff fields and commit/push the coherent
+book draft. Reports must remain outside source/historical records. Keep partial
+books outside edition configuration and shared generated output.
+
+Stop at those bounded draft checkpoints. Teacher comparisons, generated and
+visually reviewed paintings, independent editorial review, offline chapter
+rendering, complete-book integration and private-asset backup/restore remain
+separate. Record actual preservation of new private dependencies and any gaps.
+After each completed milestone, automatically provide a ready-to-paste next-chat
+prompt with the latest published SHA, live-state inspection and next action.
 
 ## Preservation and checkpoint references
 
@@ -225,6 +270,6 @@ partial book as complete. No prior-chat filesystem recovery is required.
 | New deliverables | Six PDFs and verified versioned rebuild ZIP; exact hashes and saved artifact IDs in `docs/qa/artifact-delivery-2026-12-04.json` |
 | New private research/artwork masters from this checkpoint | None |
 | New backup automation or incremental bundle | None; use existing owner-controlled backup and authorized transfers |
-| Immediate resume dependency | Current repository/main and pilot-readiness records; existing KJV/source/examples suffice for range-check preparation; no need to retrieve PDFs/private historical bundles or recover the previous chat's filesystem |
+| Immediate resume dependency | Current main/pilot branches, actual book handoffs and validator contract. Immutable KJV/source/examples are available in Git; no PDF/private historical bundle or previous-chat filesystem is needed to begin the first draft |
 
 Future milestones must push source/documentation and save new non-Git dependencies. Update this record with actual tests, source commits, archive references and remaining gaps.

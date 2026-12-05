@@ -489,15 +489,35 @@ editorial acceptance, private master bundle, PDF or release ZIP. The existing
 PDF/offline/archive evidence is reused because protected reading inputs and
 output are unchanged; no rerender, browser run or repackaging was needed.
 
+## Checkpoint 8 — isolated pilot launch, 2026-12-04
+
+Tooling source `2234e00ec48c9dd77e051ad3bc826fce22748272` was published and
+merged through PR #2 at `954519ecdcd92d25eb2121eedff5fa07a17d6e98`. Both remote
+source and merge trees equal the tested tree
+`8ee76b8c71eb378f1a9c940140baca7bad9fe9b9`.
+
+The three pilot branches were absent at the fresh pre-launch inspection. Each
+was then published from that reviewed main descendant, given its own worktree,
+and checked for local/remote HEAD equality and clean state. Three actual workers
+read the current contracts and existing overviews, independently checked the
+188/161/83 canonical totals and immutable hash, and ran stdout-only missing-draft
+checks. Each correctly returned FAIL, zero mapped/audited verses and false
+book/release readiness; no source/report file changed.
+
+Actual owner IDs, exact worktree/source paths, creation/start SHAs, acceptance
+commands and bounded next actions are in the book handoffs and
+[qa/pilot-launch-2026-12-04.json](qa/pilot-launch-2026-12-04.json). Read-only worker
+acknowledgments are complete; manuscripts and independent editorial review have
+not begun. This documentation-only launch preserves the tooling code and all
+existing edition inputs; no repeated PDF/browser/archive check was needed.
+
 ## Next coordinator checkpoint
 
-1. Publish the verified tooling checkpoint above and use its reviewed main
-   descendant for launch. The explicit pilot command remains separate from
-   the established edition validator.
-2. Establish the three isolated pilot branches/worktrees and actual worker/start
-   records from the latest reviewed main descendant of integration base
-   `2d580dc`. Preserve newer work. First manuscript/audit/visual-plan scopes are
-   chapters 1–4 each; the current handoffs record exact paths and acceptance.
-3. Keep outstanding teacher comparisons, artwork/independent review and the
-   first new private asset backup/restore test explicit. Pilot readiness does
-   not complete those later content milestones.
+Coordinate the first Numbers, Deuteronomy and Joshua chapters 1–4 draft
+milestones using their isolated branches and current handoffs. Record successor
+ownership if needed, inspect live state and preserve newer work. Read every
+assigned verse, produce manuscripts/audits/source records/register proposals/
+visual plans, and validate each exact range. Keep chapter painting production,
+teacher comparisons, independent review, private backup/restore and complete-book
+integration separate. Commit/push verified bounded milestones and provide the
+next-chat continuation prompt automatically.

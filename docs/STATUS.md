@@ -1,6 +1,6 @@
 # Project status
 
-As of 2026-12-04. Edition 1.3.0 source and fresh rebuild verified; migration merged into main and original/rebuild baseline tags published. Range validation and edition isolation are verified; isolated pilot launch is next. Six prior-chat screenshots have been reconciled into [CONTINUITY-PLAN.md](CONTINUITY-PLAN.md); current coordinator work is in [handoffs/00-coordination.md](handoffs/00-coordination.md). Detailed survey and historical status: [source/PROJECT-PLAN.md](../source/PROJECT-PLAN.md). A survey, chapter manuscript, verse audit, independent review, teacher comparison, illustration review and integrated release are distinct statuses.
+As of 2026-12-04. Edition 1.3.0 source and fresh rebuild verified; migration merged into main and original/rebuild baseline tags published. Pilot readiness is complete: verified tooling, three published isolated branches/worktrees and actual worker handoffs. First four-chapter drafts are next. Six prior-chat screenshots have been reconciled into [CONTINUITY-PLAN.md](CONTINUITY-PLAN.md); current coordinator work is in [handoffs/00-coordination.md](handoffs/00-coordination.md). Detailed survey and historical status: [source/PROJECT-PLAN.md](../source/PROJECT-PLAN.md). A survey, chapter manuscript, verse audit, independent review, teacher comparison, illustration review and integrated release are distinct statuses.
 
 | Scope | Survey | Expanded chapters | Initial verse review | Further review |
 |---|---|---:|---|---|
@@ -33,11 +33,12 @@ Totals: 66/66 surveys; 117/1,189 expanded chapters; 63 books and 1,072 chapters 
 - [x] Complete migration review and merge PR #1 into main at `2d580dc1f0c2f819d7e196d1d40e283d6363155e`; publish separate original/rebuild tags and record [baseline provenance](BASELINE-PROVENANCE.md).
 - [x] Record bounded chapters 1–4 scopes, exact ownership proposals and acceptance criteria for the three pilots; [readiness requirements](PILOT-READINESS.md) remain distinct from started work.
 - [x] Supply range-scoped pilot validation with meaningful success/failure checks and isolate unfinished research/prophecy fragments from normal edition assembly. See [PILOT-VALIDATION.md](PILOT-VALIDATION.md).
-- [ ] Establish separate branches/worktrees for the three pilot books from a recorded integration commit.
-- [ ] Begin the first parallel batch: Numbers (canonical priority), Deuteronomy and Joshua; assign bounded chapter milestones.
+- [x] Establish/publish all three isolated pilot branches/worktrees from reviewed tooling merge `954519ecdcd92d25eb2121eedff5fa07a17d6e98`; record actual worker/start/path acknowledgments.
+- [x] Assign actual workers and bounded first-draft handoffs for Numbers (canonical priority), Deuteronomy and Joshua, chapters 1–4 each.
+- [ ] Complete the first manuscript/audit/source-record/register-proposal/visual-plan checkpoint on each isolated pilot branch.
 - [ ] Test incremental private asset backup and restore for the first new book milestone.
 
-Current coordinator documentation follows the migration merge on `main`; [PR #1](https://github.com/bentlema/bible-study-guide/pull/1) is closed and merged. The migration branch is retained as historical work. No pilot branch/worktree, manuscript expansion, new artwork or new private research/masters backup is claimed. Clean dependency installation, offline browser checks, a complete fresh six-PDF render and a verified rebuild ZIP are complete. All seven deliverables have confirmed saved artifact IDs. Original release verification results remain historical results from the migration session; this rebuild has its own provenance and hashes.
+Current coordinator documentation follows the migration merge on `main`; [PR #1](https://github.com/bentlema/bible-study-guide/pull/1) is closed and merged. The migration branch is retained as historical work. Pilot branches/worktrees are published and their actual workers completed read-only preflight. No new chapter manuscript, initial editorial audit, artwork or private research/master backup is claimed. The workers have stopped at the readiness handoff; no background content execution is implied. Clean dependency installation, offline browser checks, a complete fresh six-PDF render and a verified rebuild ZIP are complete. All seven deliverables have confirmed saved artifact IDs. Original release verification results remain historical results from the migration session; this rebuild has its own provenance and hashes.
 
 The source-validation checkpoint was published as `b03ff5aea21c500b63c047a7ac7f7f81b249ad3f`. The subsequent shared-refactor checkpoint retains the historical release report and adds generic per-book reporting. The current strict release check includes all six PDFs and passes 10,807 references, all 117 existing expanded chapters, 183 paintings, 609 file links, 3,576 fragments and five CSS asset links. Its `release_ready` flag concerns structural checks; visual and editorial scope are recorded separately. See [BUILD-VALIDATION.md](BUILD-VALIDATION.md) for exact environment, commands and evidence.
 
@@ -70,9 +71,16 @@ Existing full-edition validation and all 18 source regression tests passed; the
 builder retained byte-identical output with all three pilot fragment pairs.
 See [pilot tooling evidence](qa/pilot-tooling-2026-12-04.json).
 
-Next: establish the three isolated pilot branches/worktrees and actual
-owner/start records from the latest reviewed main descendant containing the
-verified tooling. First intended drafting scopes are Numbers
+Tooling PR #2 merged at `954519ecdcd92d25eb2121eedff5fa07a17d6e98`, and its
+tree exactly matches reviewed source `2234e00ec48c9dd77e051ad3bc826fce22748272`.
+All three pilot branches were created from that main descendant. Their assigned
+workers verified clean local/remote starts, exact canonical counts and expected
+missing-draft failures. See [launch evidence](qa/pilot-launch-2026-12-04.json)
+and the book handoffs for actual ownership and paths.
+
+Next: first manuscript/audit/source-record/register-proposal/visual-plan
+checkpoints on the three isolated branches. Resume or record successor ownership
+before independent edits; inspect live state and preserve newer work. First intended drafting scopes are Numbers
 1–4 (188 verses), Deuteronomy 1–4 (161) and Joshua 1–4 (83). Partial books remain
 outside edition configuration. Drafting, artwork production, independent review
 and private backup/restore verification remain separate milestones.

@@ -1,20 +1,25 @@
 # Deuteronomy — book handoff
 
-Last updated: 2026-12-04. Status: original overview complete; detailed expansion not started. Full book: 34 chapters. Reserved first scope: **chapters 1–4**. The Deuteronomy pilot worker role is reserved, not running or assigned to an actual worker. This handoff follows [TEMPLATE.md](TEMPLATE.md).
+Last updated: 2026-12-04. Status: original overview complete; detailed expansion not started. Full book: 34 chapters. Assigned first scope: **chapters 1–4**. Actual session owner: `/root/deuteronomy_pilot`. Read-only launch acknowledgment is complete; the first manuscript milestone has not started and no worker is continuing in the background. This handoff follows [TEMPLATE.md](TEMPLATE.md).
 
 ## 1. Starting version
 
 - Historical source baseline: edition 1.3.0, commit `56433c805834a151bf970dae9e9d2596bd91df5a`.
 - Integrated source baseline: `main`, merge commit `2d580dc1f0c2f819d7e196d1d40e283d6363155e`; [PR #1](https://github.com/bentlema/bible-study-guide/pull/1) is merged. Inspect live history and preserve newer work.
-- Planned pilot branch/worktree: `book/05-deuteronomy`; **not established or published** at this checkpoint.
-- Actual worker, task starting SHA and worktree: **unassigned**. After the preparation milestone, the coordinator records these from the latest reviewed `main` descendant before independent edits. The integration baseline above does not authorize resetting later work.
+- Published pilot branch: `book/05-deuteronomy`. It was created from reviewed tooling merge `954519ecdcd92d25eb2121eedff5fa07a17d6e98` on `main`, after [PR #2](https://github.com/bentlema/bible-study-guide/pull/2) merged.
+- Actual assigned worker: `/root/deuteronomy_pilot`; completed read-only launch acknowledgment and stopped before content work.
+- Actual worktree: `/workspace/scratch/6b3ec4fc30aa/book-05-deuteronomy`.
+- Actual task/branch starting SHA: `954519ecdcd92d25eb2121eedff5fa07a17d6e98`. Local HEAD and the remote pilot branch matched this SHA and were clean at preflight. The subsequent launch documentation may advance the branch by fast-forward; record its live content-starting HEAD when drafting begins. No recorded SHA authorizes resetting newer work.
+- A new session must inspect live state and explicitly resume or transfer this ownership in the handoff before independent chapter edits. Recreate the worktree from the inspected branch if this session path is unavailable; its filesystem location is not a recovery dependency.
 
-Read [AGENTS.md](../../AGENTS.md), [PROJECT-CONTEXT.md](../PROJECT-CONTEXT.md), [STATUS.md](../STATUS.md), [WORKFLOW.md](../WORKFLOW.md), [CONTINUITY-PLAN.md](../CONTINUITY-PLAN.md), [PILOT-READINESS.md](../PILOT-READINESS.md) and [source/PROJECT-PLAN.md](../../source/PROJECT-PLAN.md). Before drafting, read `source/books/05-deuteronomy.md`, the Leviticus manuscript/audit examples identified in readiness, and every assigned verse in the immutable KJV.
+Read [AGENTS.md](../../AGENTS.md), [PROJECT-CONTEXT.md](../PROJECT-CONTEXT.md), [STATUS.md](../STATUS.md), [WORKFLOW.md](../WORKFLOW.md), [CONTINUITY-PLAN.md](../CONTINUITY-PLAN.md), [PILOT-READINESS.md](../PILOT-READINESS.md), [PILOT-VALIDATION.md](../PILOT-VALIDATION.md) and [source/PROJECT-PLAN.md](../../source/PROJECT-PLAN.md). Before drafting, read `source/books/05-deuteronomy.md`, the Leviticus manuscript/audit examples identified in readiness, and every assigned verse in the immutable KJV.
 
 ## 2. Completed work
 
 - The original Deuteronomy overview, source records and book-opening painting are preserved in the integrated edition.
-- The integration base, reserved role, first chapter scope and owned-path contract are recorded here. Branch creation, worker assignment and range-scoped verification tooling remain pending.
+- The pilot branch is published, its separate worktree exists, and actual worker/start/path ownership is recorded above. The worker independently acknowledged its assignment after reading the repository instructions, validator contract and existing overview.
+- Verified pilot tooling is available. The stdout-only `Deuteronomy` 1–4 check returned the expected exit 1 / FAIL for absent drafts: 161 expected verses, 0 mapped, 0 audited, 23 missing-material/related diagnostics, `complete_book: false` and `release_ready: false`. This is an expected negative preflight, not a failed manuscript milestone.
+- The immutable KJV checksum matched. The worktree stayed clean before/after acknowledgment; no manuscript or fragment was written. [Launch evidence](../qa/pilot-launch-2026-12-04.json) records the actual observations.
 - Canonical verse counts for chapters 1–4 were checked against the bundled KJV: **46, 37, 29, 49**, totaling **161 verses**. This count check is not an initial editorial audit of those verses.
 - No expanded chapter, new painting/diagram, teacher-series comparison or new private bundle was produced by this preparation.
 
@@ -22,7 +27,7 @@ Preserve `source/books/05-deuteronomy.md` and `assets/paintings/book-05-deuteron
 
 ## 3. Outstanding work
 
-- [ ] Coordinator implements and verifies checks for partial pilot ranges, then establishes/publishes the pilot branch and records an actual worker/start SHA.
+- [x] Coordinator publishes verified partial-range checks and establishes the isolated pilot branch/worktree; actual worker/start/path acknowledgment is recorded.
 - [ ] First drafting checkpoint: four manuscripts (1–4), complete reading maps and initial verse audit, reviewed-source records, passage proposals and visual plan.
 - [ ] Remaining chapter manuscripts 5–34 and their audits, in later bounded assignments.
 - [ ] Matching original chapter paintings, useful diagrams, provenance, visual review and private master preservation.
@@ -48,13 +53,36 @@ Use `source/data/research-deuteronomy-01-04.json` for sources actually reviewed.
 
 ## 6. Next action
 
-The **coordinator** first implements and verifies meaningful range-scoped pilot checks in shared scripts, without changing `edition-config.json`. Ordinary `validate.mjs --source` currently validates only the integrated books and cannot establish that these unregistered drafts passed. See the specific checks and failure cases in [PILOT-READINESS.md](../PILOT-READINESS.md).
+The next task is the **first Deuteronomy 1–4 draft checkpoint**, owned by the
+worker recorded above (or an explicitly recorded successor). Inspect live
+branch/PR/worktree state and preserve newer changes. Read every assigned verse
+in the immutable KJV and the existing Leviticus manuscript/audit examples, then
+produce the four substantive manuscripts, complete reading maps and initial
+audit, actual reviewed-source records, register proposals and planned visuals.
+Use the exact paths below and the concrete fields in
+[PILOT-VALIDATION.md](../PILOT-VALIDATION.md).
 
-After publishing that preparation, inspect the latest reviewed `main` descendant, establish/publish the three pilot branches/worktrees, and record this book’s actual worker and starting SHA. Only then begin Deuteronomy 1–4 manuscripts, audit, reviewed-source records, passage proposals and visual plan. Stop at a verified, pushed four-chapter draft checkpoint; keep artwork, independent review, teacher comparisons and preservation gaps explicit. Provide the required ready-to-paste continuation prompt with the latest published SHA and next action.
+Run from this book's worktree:
+
+```bash
+node source/scripts/validate-pilot.mjs --book Deuteronomy --chapters 1-4 --report-dir /tmp/bsg-deuteronomy-pilot-01-04
+```
+
+The first acceptance target is a structural PASS covering all **161 verses**,
+with a checked diff and honest source scope, committed and pushed to
+`book/05-deuteronomy`. Update all six handoff fields and record the live starting and
+published draft SHAs. Keep this partial book outside edition configuration;
+submit integration proposals without modifying shared generated outputs.
+
+Stop at that bounded draft milestone. Painting generation/visual review,
+independent editorial review, teacher comparisons and private bundle/restore
+verification remain separately pending. Preserve any newly collected private
+research or masters according to the asset policy and report actual gaps.
+Provide the ready-to-paste next-chat continuation prompt after the checkpoint.
 
 ## Ownership and preservation record
 
-Once assigned, this role owns only the following first-batch paths; subsequent chapter ranges need an updated assignment:
+The assigned worker owns only the following first-batch paths; subsequent chapter ranges need an updated assignment:
 
 | Deliverable | Owned path |
 |---|---|
@@ -73,9 +101,10 @@ Record exact proposed `assets/deuteronomy-*.svg` names before creating diagrams.
 | Checkpoint field | Current state |
 |---|---|
 | Integrated baseline | `2d580dc1f0c2f819d7e196d1d40e283d6363155e` on `main` |
-| Actual pilot branch/worktree/worker | Not established; reserved role only |
-| Last tested chapter milestone / commit | None; drafting awaits preparation |
-| Publication of this handoff | Part of the coordinator documentation checkpoint after integration; inspect live history for its actual published SHA |
+| Actual pilot branch/worktree/worker | `book/05-deuteronomy`; `/workspace/scratch/6b3ec4fc30aa/book-05-deuteronomy`; `/root/deuteronomy_pilot` |
+| Actual task starting SHA | `954519ecdcd92d25eb2121eedff5fa07a17d6e98` (reviewed tooling merge; preserve later fast-forwards) |
+| Last tested chapter milestone / commit | No manuscript yet; read-only launch check at `954519ecdcd92d25eb2121eedff5fa07a17d6e98` correctly rejects missing drafts |
+| Publication of this handoff | Pilot-launch documentation checkpoint on main, also fast-forwarded into the clean pilot branches; inspect live history for its actual published SHA |
 | New asset/master inventory | None |
 | Private incremental bundle / checksum / restore test | None; first new-asset milestone must record actual preservation and any gaps |
-| Integration notes | Book-specific fragments only; no shared output or new release generated |
+| Integration notes | Book-specific fragments only; shared range tooling is merged in PR #2. No partial edition registration, shared output or new release generated |

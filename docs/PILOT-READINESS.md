@@ -1,10 +1,13 @@
 # Numbers, Deuteronomy and Joshua — pilot readiness
 
 Recorded: 2026-12-04. Migration PR #1 was merged into `main` at
-`2d580dc1f0c2f819d7e196d1d40e283d6363155e`. This is the integrated source
-baseline, not a claim that pilot branches, workers, chapter drafts or new
-artwork exist. Inspect live history before choosing the next working branch;
-preserve later commits.
+`2d580dc1f0c2f819d7e196d1d40e283d6363155e`. That historical integration baseline is preserved. Pilot tooling is now merged
+through [PR #2](https://github.com/bentlema/bible-study-guide/pull/2) at
+`954519ecdcd92d25eb2121eedff5fa07a17d6e98`; all three pilot branches/worktrees
+were established from that reviewed main descendant and their actual workers
+completed read-only launch checks. First chapter drafts and new artwork remain
+pending. Inspect live history before choosing the next branch; preserve later
+commits and any launch-documentation fast-forwards.
 
 Read [AGENTS.md](../AGENTS.md), [WORKFLOW.md](WORKFLOW.md),
 [PROJECT-CONTEXT.md](PROJECT-CONTEXT.md), [STATUS.md](STATUS.md),
@@ -15,11 +18,11 @@ validator schema is documented in [PILOT-VALIDATION.md](PILOT-VALIDATION.md).
 
 ## First bounded scope
 
-| Reserved worker role | Planned branch, not yet created | First chapter scope | Verses by chapter | Total | Handoff |
+| Actual session worker (preflight complete) | Published pilot branch | First chapter scope | Verses by chapter | Total | Handoff |
 |---|---|---|---|---:|---|
-| Numbers pilot worker | `book/04-numbers` | 1–4 | 54, 34, 51, 49 | 188 | [Numbers](handoffs/04-numbers.md) |
-| Deuteronomy pilot worker | `book/05-deuteronomy` | 1–4 | 46, 37, 29, 49 | 161 | [Deuteronomy](handoffs/05-deuteronomy.md) |
-| Joshua pilot worker | `book/06-joshua` | 1–4 | 18, 24, 17, 24 | 83 | [Joshua](handoffs/06-joshua.md) |
+| `/root/numbers_pilot` | `book/04-numbers` | 1–4 | 54, 34, 51, 49 | 188 | [Numbers](handoffs/04-numbers.md) |
+| `/root/deuteronomy_pilot` | `book/05-deuteronomy` | 1–4 | 46, 37, 29, 49 | 161 | [Deuteronomy](handoffs/05-deuteronomy.md) |
+| `/root/joshua_pilot` | `book/06-joshua` | 1–4 | 18, 24, 17, 24 | 83 | [Joshua](handoffs/06-joshua.md) |
 
 The counts were checked against the bundled KJV data at the integrated
 baseline. Numbers remains first in canonical priority. These four-chapter
@@ -32,7 +35,7 @@ audit, accurately scoped research records, register proposals and a visual
 plan. Actual paintings, independent review, full teacher comparison and an
 integrated release are separate milestones. Keep their status explicit.
 
-## Tooling checkpoint and next coordinator action
+## Verified readiness and next manuscript milestone
 
 1. **Implemented and verified:** `source/scripts/validate-pilot.mjs` checks an
    explicit book/range using the existing resolver and immutable canonical data.
@@ -43,12 +46,18 @@ integrated release are separate milestones. Keep their status explicit.
    and prophecy fragments stay out of normal assembly. Existing output is
    byte-identical; `edition-config.json`, canonical chapter counts and historical
    reports remain unchanged. A pilot PASS never completes a book or release.
-3. Inspect the latest reviewed `main` descendant and record the actual shared
-   starting SHA. Establish and publish the three pilot branches, create
-   separate worktrees, and assign one actual worker to each reserved role.
-   Update each handoff with its actual branch/start SHA and ownership before
-   independent chapter edits. Inspect any existing branches before reuse;
-   never reset or overwrite newer work.
+3. **Launch verified:** the three remote branches and separate worktrees were
+   created from `954519ecdcd92d25eb2121eedff5fa07a17d6e98`. Each assigned worker
+   checked its branch/HEAD, canonical counts, immutable hash and clean state,
+   then stopped after a stdout-only expected missing-draft FAIL. Actual paths,
+   owners and start SHAs are in the book handoffs and
+   [launch evidence](qa/pilot-launch-2026-12-04.json). No content work occurred
+   before publication of ownership.
+4. **Next:** resume or explicitly transfer the recorded worker ownership, read
+   each assigned verse, and complete the first four-chapter manuscript/audit/
+   source-record/register-proposal/visual-plan milestone on each isolated branch.
+   Numbers retains canonical priority; the three assigned scopes may proceed
+   concurrently. The launch acknowledgments are finished, not background tasks.
 
 The current `validate.mjs --source` run checks the configured expanded books,
 which are Genesis, Exodus and Leviticus. A pass does **not** check unregistered
