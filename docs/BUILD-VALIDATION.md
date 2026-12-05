@@ -438,11 +438,62 @@ Their automatic Git source downloads are separate from the checked full
 distribution archive. See [BASELINE-PROVENANCE.md](BASELINE-PROVENANCE.md) and
 [integration evidence](qa/integration-2026-12-04.json).
 
+## Checkpoint 7 — explicit pilot validation and edition isolation, 2026-12-04
+
+Task baseline: live `main` at `b4778c0d1ba9b0c906697cc5321ade9ace6b03b9`.
+No task PR was open at inspection. Existing older worktrees were inspected and
+preserved; their relevant local changes already matched published main.
+
+The dedicated `validate-pilot.mjs` command checks an explicitly selected book
+and chapter range without adding partial books to the edition configuration.
+It verifies the original KJV bytes and the derived verse data, then reuses the
+existing Scripture resolver. It checks assigned filenames/titles, manuscript
+sections, exact-once reading maps and initial audit declarations, reference
+bounds, reviewed-source fields/IDs, register proposals, and artwork/diagram
+fragment contracts. Reports identify checked input hashes and stay outside
+historical reports/coverage ledgers. A structural PASS always remains
+`pilot-draft`, `complete_book: false`, and `release_ready: false`.
+
+The builder previously discovered every research/prophecy fragment, including
+unregistered pilot ranges. `edition-fragments.mjs` now excludes canonical
+book/range fragments until their complete book is explicitly integrated. Broad
+survey segments and historical registered-book inputs preserve their behavior
+and order. No edition count, manuscript, finished asset or historical report
+was changed to make the new checks pass.
+
+| Verification | Observed result |
+|---|---|
+| Independent pilot validator tests | 25 behavioral groups passed; all three initial scopes, later range, long-book width and meaningful failure cases |
+| Build isolation | 2 tests passed; real baseline and pilot-populated rebuilds byte-identical across all 24 inspected output/protected-data files |
+| Existing source regression tests | 18 passed |
+| Existing edition source validation | PASS; 10,807 references, 117 chapter studies, 3,605 mapped/reviewed verses, 183 paintings; release readiness remains false |
+| Actual untouched pilot inputs | All three FAIL as expected for missing manuscripts/fragments; expected canonical totals 188/161/83, zero mapped/audited verses |
+| Independent review | No remaining concrete tooling blocker; exact implementation hash in machine evidence |
+
+Failure cases include missing or malformed fragments, filename aliases, wrong
+titles, map gaps/overlaps and compound duplicates, audit duplicates including
+records concealed under another range filename, invalid Scripture bounds,
+inconsistent KJV provenance, unknown source IDs, unjustified empty proposals,
+false artwork-completion claims, review records including planned/unknown art,
+and direct/symlink report-path writes into protected source. Valid controls
+retain genuinely unrelated later-range audits and legitimate partial artwork
+review records. Synthetic fixtures were never published as chapter content.
+
+The documentation [PILOT-VALIDATION.md](PILOT-VALIDATION.md) defines exact worker
+commands and fragment fields. Machine evidence is recorded separately in
+[qa/pilot-tooling-2026-12-04.json](qa/pilot-tooling-2026-12-04.json), including
+script/input identities, source preservation and actual empty-pilot failures.
+
+This checkpoint creates no manuscript, artwork, teacher comparison, independent
+editorial acceptance, private master bundle, PDF or release ZIP. The existing
+PDF/offline/archive evidence is reused because protected reading inputs and
+output are unchanged; no rerender, browser run or repackaging was needed.
+
 ## Next coordinator checkpoint
 
-1. Implement and verify explicit partial-range checks for the first three
-   pilots, following [PILOT-READINESS.md](PILOT-READINESS.md). The established
-   edition validator alone does not validate unregistered pilot drafts.
+1. Publish the verified tooling checkpoint above and use its reviewed main
+   descendant for launch. The explicit pilot command remains separate from
+   the established edition validator.
 2. Establish the three isolated pilot branches/worktrees and actual worker/start
    records from the latest reviewed main descendant of integration base
    `2d580dc`. Preserve newer work. First manuscript/audit/visual-plan scopes are

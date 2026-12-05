@@ -1,6 +1,6 @@
 # Project coordination — handoff
 
-Last updated: 2026-12-04. Scope: migration, durable context, shared integration and release coordination. Source validation, shared assembly, locked installation, offline interaction, all six PDF renders/reviews and checked rebuild delivery are verified. Migration integration and separate original/rebuild baseline tags are complete. Next: bounded pilot validation and branch/worktree readiness. Detailed work on the next three books has not started.
+Last updated: 2026-12-04. Scope: migration, durable context, shared integration and release coordination. Source validation, shared assembly, locked installation, offline interaction, all six PDF renders/reviews and checked rebuild delivery are verified. Migration integration and separate original/rebuild baseline tags are complete. Explicit pilot-range validation and edition isolation are verified. Next: isolated branch/worktree launch. Detailed work on the next three books has not started.
 
 ## 1. Starting version
 
@@ -17,6 +17,8 @@ Last updated: 2026-12-04. Scope: migration, durable context, shared integration 
 - Published continuation-prompt checkpoint and integration-review task baseline: `fc485cb97771868731d108150aee085178c0468a`. The live draft PR matched this head; the new checkout was clean and there was no newer work to reconcile.
 - Verified migration integration commit: `2d580dc1f0c2f819d7e196d1d40e283d6363155e`, tree `fa68f7314cfdda13d723013be5b2b8ed0a0110d2`. PR #1 is closed/merged; the merge tree equals reviewed `fc485cb`. This subsequent documentation checkpoint is on main. Inspect its live head; do not reset to the historical merge.
 - Published lightweight source tags: `v1.3.0` → `56433c805834a151bf970dae9e9d2596bd91df5a`; `v1.3.0-rebuild-2026-12-04` → `9de1d979154857b741279bcd55511ee9fa8fd272`. [Baseline provenance](../BASELINE-PROVENANCE.md) records the distinct archives, remote ref types and GitHub release records.
+- Pilot-readiness task baseline: published `main` at `b4778c0d1ba9b0c906697cc5321ade9ace6b03b9`; live main and the local checkout matched, with no open task PRs. Older dirty worktree files were compared with main and preserved untouched; their relevant changes were already incorporated.
+- Coordinator tooling worktree: `/workspace/scratch/6b3ec4fc30aa/bible-study-guide`, branch `coordinator/pilot-readiness`. Separate validator/test worktrees isolated implementation from behavioral verification.
 - Coordinator ownership: shared scripts/configuration, artwork registration, aggregate records/indexes, common HTML/CSS/navigation, edition/release metadata and project-wide documents.
 
 Read [AGENTS.md](../../AGENTS.md), [PROJECT-CONTEXT.md](../PROJECT-CONTEXT.md), [STATUS.md](../STATUS.md), [WORKFLOW.md](../WORKFLOW.md), [CONTINUITY-PLAN.md](../CONTINUITY-PLAN.md) and [source/PROJECT-PLAN.md](../../source/PROJECT-PLAN.md). Inspect branch, commit and outstanding changes before edits.
@@ -110,9 +112,39 @@ Evidence: [BASELINE-PROVENANCE.md](../BASELINE-PROVENANCE.md), checkpoint 6 in
 [integration record](../qa/integration-2026-12-04.json) and
 [PILOT-READINESS.md](../PILOT-READINESS.md).
 
+### Verified checkpoint: pilot range tooling and edition isolation
+
+- Added a dedicated explicit book/range command using the existing Scripture
+  resolver and immutable canonical bytes. It checks manuscript names/titles,
+  exact-once reading maps and audit coverage, passage bounds, reviewed-source
+  identities and references, artwork plans and diagram fragments.
+- Reports identify checked paths/hashes, remain outside historical records and
+  always declare draft scope, `complete_book: false` and `release_ready: false`.
+  Derived Scripture is compared with the immutable corpus, not merely its
+  self-reported hash.
+- Independent synthetic success/failure probes cover the three initial ranges,
+  a later range and three-digit Psalms filenames, malformed/missing data,
+  duplicate and overlapping audits/maps, source/artwork claims and confined
+  report writes. Exact counts and results are in the tooling evidence.
+- Corrected two concrete false-PASS risks found during review: assigned audits
+  hidden under another range filename, and painting-review rows that included
+  planned/unknown images. Both have regression probes and independent rechecks.
+- Normal assembly excludes unregistered canonical research/prophecy range
+  fragments. A real disposable rebuild retained all 24 checked output and
+  protected-data identities, both with and without all three pilot pairs.
+- Existing source validation and all 18 original regression tests passed. The
+  immutable corpus, edition configuration, source data/reviews, finished assets,
+  HTML, historical evidence and frozen archives remain unchanged.
+- This tooling does not create book manuscripts, paintings, independent editorial
+  reviews, teacher comparisons or a private preservation bundle. Branch/worker
+  setup follows publication of this checkpoint.
+
+Evidence: [pilot tooling](../qa/pilot-tooling-2026-12-04.json) and
+[validator contract](../PILOT-VALIDATION.md). No PDF/browser/archive checks were
+repeated because their inputs and outputs are unchanged.
+
 ## 3. Outstanding work
 
-- Coordinator-owned partial-range validator and meaningful failure checks for unregistered pilot drafts; an ordinary source-mode PASS covers only the existing edition.
 - Separate pilot branches/worktrees and actual worker/start records from a reviewed descendant of the recorded integration commit. First assigned scopes are Numbers 1–4, Deuteronomy 1–4 and Joshua 1–4; ownership roles are reserved, workers have not started.
 - Ongoing teacher comparisons and other editorial gaps recorded in STATUS.md and source/PROJECT-PLAN.md.
 - First new milestone's incremental private asset backup and restore test.
@@ -154,18 +186,24 @@ and canonical first-four-chapter verse counts; it did not review new teacher
 material or constitute a chapter manuscript/audit. No historical/private archive
 was retrieved and no PDF/ZIP was rebuilt.
 
+The pilot-tooling checkpoint consulted the current repository/handoffs, actual
+manuscript/audit/source/artwork schemas, immutable KJV data and the shared
+resolver. Separate implementation, behavioral-test and preservation reviewers
+checked the tooling. Synthetic text was used only in disposable test fixtures.
+No new teacher material or chapter commentary was reviewed, and no private
+historical asset bundle was retrieved.
+
 ## 6. Next action
 
 Inspect live `main`, open task PRs and existing changes. PR #1 is already merged
 at `2d580dc`; later documentation is on main. Preserve newer work. The completed
 rebuild and both baseline tags are frozen and require no routine regeneration.
 
-Complete the bounded **pilot readiness** milestone in
-[PILOT-READINESS.md](../PILOT-READINESS.md): implement explicit range checks for
-unregistered chapter manuscripts/audits/references/artwork plans, verify useful
-success/failure cases without changing `edition-config.json`, and then establish
-the three separate pilot branches/worktrees from the latest reviewed main
-descendant containing that support. Inspect any existing branches before
+Complete the launch portion of **pilot readiness** in
+[PILOT-READINESS.md](../PILOT-READINESS.md). The explicit pilot validator and
+edition isolation are verified; see [PILOT-VALIDATION.md](../PILOT-VALIDATION.md).
+Establish the three separate pilot branches/worktrees from the latest reviewed
+main descendant containing that support. Inspect any existing branches before
 creating or resuming them. Record actual owner, starting SHA and exact paths in
 each handoff; publish the setup and leave a ready-to-paste prompt.
 

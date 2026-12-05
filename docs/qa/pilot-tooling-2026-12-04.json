@@ -1,0 +1,133 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-04",
+  "timezone": "America/Boise",
+  "scope": "Explicit pilot-range tooling, meaningful failure probes, edition-fragment isolation and preserved existing source. No pilot manuscripts or launch ownership yet.",
+  "task_start_commit": "b4778c0d1ba9b0c906697cc5321ade9ace6b03b9",
+  "inspected_live_main_at_start": "b4778c0d1ba9b0c906697cc5321ade9ace6b03b9",
+  "initial_open_task_prs": [],
+  "tool_availability": {
+    "hosted_shell": true,
+    "github_read_write_connector": true,
+    "direct_git_push_authenticated": false,
+    "publication_method": "Connected GitHub Git-data/ref operations; exact tree verification after publication.",
+    "macbook_execution_required": false
+  },
+  "worktrees": {
+    "coordinator": "/workspace/scratch/6b3ec4fc30aa/bible-study-guide",
+    "validator": "/workspace/scratch/6b3ec4fc30aa/pilot-validator",
+    "tests": "/workspace/scratch/6b3ec4fc30aa/pilot-tests",
+    "older_worktrees": "Inspected and untouched; relevant dirty implementation/readiness files already incorporated in main."
+  },
+  "implementation_sha256": {
+    "source/scripts/validate-pilot.mjs": "7570968a9635ed95c0386bcca1116672a3a670a9329fc4019c3267b072928c62",
+    "source/scripts/tests/validate-pilot.test.mjs": "497e57f1bd9b079ccd096f28f17f0a2046b685dd367edde7403fad3a40f5cfd1",
+    "source/scripts/edition-fragments.mjs": "b9e5ab5d5e62e1fa73f4bf99b228703aa9a3cc8045d1a7e350325ccf6f45530e",
+    "source/scripts/tests/build-pilot-isolation.test.mjs": "a45b1c162fb1302a2b818a15508c5dcc0d53fac826109e562b7522c85784022d",
+    "source/scripts/build.mjs": "1819560d21cb8ac278d0b73f678144aff45016b5c051a29b4c7dae6679fdba21",
+    "source/scripts/scripture.mjs": "d090114eecbec53138aaa3924ea74702c20856df59f349ff10689c2d0e6cf6b9",
+    "assets/app.js": "d1272a6f1bf2013af78d3c5514268b4c5cac4285f84e3f878beb4ae9e731068c"
+  },
+  "checks": {
+    "pilot_regressions": {
+      "command": "node --test --test-reporter=tap source/scripts/tests/validate-pilot.test.mjs",
+      "passed": 25,
+      "failed": 0,
+      "duration_ms": 34640.217267,
+      "independent_agent_run_passed": 25,
+      "default_integrated_invocation_passed": true,
+      "synthetic_fixtures_are_manuscript_progress": false
+    },
+    "build_isolation": {
+      "command": "node --test source/scripts/tests/build-pilot-isolation.test.mjs",
+      "passed": 2,
+      "failed": 0,
+      "real_build_output_and_protected_identities": 24,
+      "baseline_byte_identical": true,
+      "three_unregistered_pilot_fragment_pairs_byte_identical": true,
+      "malformed_unregistered_fragments_not_consumed": true,
+      "marked_version": "17.0.5"
+    },
+    "existing_source_regressions": {
+      "command": "node --test --test-reporter=tap source/scripts/tests/validate-source.test.mjs",
+      "passed": 18,
+      "failed": 0
+    },
+    "existing_source_validation": {
+      "command": "node source/scripts/validate.mjs --source --report-dir <outside checkout>",
+      "status": "PASS",
+      "release_ready": false,
+      "references": 10807,
+      "expanded_chapters": 117,
+      "mapped_and_reviewed_verses": 3605,
+      "opening_paintings": 183,
+      "file_links": 609,
+      "fragments": 3576,
+      "css_links": 5
+    },
+    "actual_unstarted_pilots": {
+      "Numbers": {
+        "exit": 1,
+        "status": "FAIL",
+        "expected_verses": 188,
+        "reading_map_verses": 0,
+        "reviewed_verses": 0,
+        "errors": 23,
+        "reason": "Assigned manuscripts and data fragments have not yet been created."
+      },
+      "Deuteronomy": {
+        "exit": 1,
+        "status": "FAIL",
+        "expected_verses": 161,
+        "reading_map_verses": 0,
+        "reviewed_verses": 0,
+        "errors": 23,
+        "reason": "Assigned manuscripts and data fragments have not yet been created."
+      },
+      "Joshua": {
+        "exit": 1,
+        "status": "FAIL",
+        "expected_verses": 83,
+        "reading_map_verses": 0,
+        "reviewed_verses": 0,
+        "errors": 23,
+        "reason": "Assigned manuscripts and data fragments have not yet been created."
+      }
+    },
+    "independent_review": {
+      "reviewer": "/root/preservation_review",
+      "status": "No remaining concrete tooling blocker",
+      "validated_implementation_sha256": "7570968a9635ed95c0386bcca1116672a3a670a9329fc4019c3267b072928c62",
+      "resolved_findings": [
+        "Assigned audit hidden under a nonoverlapping filename",
+        "Artwork review evidence including planned or unknown images"
+      ],
+      "additional_executed_checks": [
+        "Mixed reviewed/planned painting review now FAIL",
+        "Lowercase and uppercase fully named invalid references FAIL",
+        "Dangling report symlink rejects write without creating target"
+      ]
+    }
+  },
+  "preservation": {
+    "protected_source_asset_output_files": 558,
+    "all_byte_identical_to_task_start": true,
+    "changed_protected_paths": [],
+    "historical_qa_records_unchanged": 10,
+    "kjv_sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5",
+    "edition_config_unchanged": true,
+    "legacy_validator_unchanged": true,
+    "frozen_rebuild_source": "9de1d979154857b741279bcd55511ee9fa8fd272",
+    "frozen_archive_sha256": "279b4829b4152bf74f20f9888222ae44b87b1e2f3d4498a8cfd4e3493097728d",
+    "archives_retrieved_or_rebuilt": false
+  },
+  "review_limits": [
+    "Structural declarations do not prove sources were read, interpretive accuracy or independent editorial review.",
+    "Fully named references and numeric continuations are scanned; ambiguous shorthand requires human review.",
+    "Generated asset signatures/hashes and declared review metadata do not establish image rendering or visual accuracy.",
+    "Pilot branches/workers are the following launch milestone; this record does not claim they already exist.",
+    "Teacher comparisons, original paintings, independent editorial review, offline chapter rendering and private-asset backup/restore remain pending.",
+    "Earlier PDF/browser/package evidence reused because existing reading inputs and outputs remain unchanged."
+  ],
+  "next_action": "Publish reviewed tooling on main, then establish isolated Numbers/Deuteronomy/Joshua branches/worktrees and record actual owners, start SHAs and exact paths before independent chapter edits."
+}

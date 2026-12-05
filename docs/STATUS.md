@@ -1,6 +1,6 @@
 # Project status
 
-As of 2026-12-04. Edition 1.3.0 source and fresh rebuild verified; migration merged into main and original/rebuild baseline tags published. Bounded pilot preparation is next. Six prior-chat screenshots have been reconciled into [CONTINUITY-PLAN.md](CONTINUITY-PLAN.md); current coordinator work is in [handoffs/00-coordination.md](handoffs/00-coordination.md). Detailed survey and historical status: [source/PROJECT-PLAN.md](../source/PROJECT-PLAN.md). A survey, chapter manuscript, verse audit, independent review, teacher comparison, illustration review and integrated release are distinct statuses.
+As of 2026-12-04. Edition 1.3.0 source and fresh rebuild verified; migration merged into main and original/rebuild baseline tags published. Range validation and edition isolation are verified; isolated pilot launch is next. Six prior-chat screenshots have been reconciled into [CONTINUITY-PLAN.md](CONTINUITY-PLAN.md); current coordinator work is in [handoffs/00-coordination.md](handoffs/00-coordination.md). Detailed survey and historical status: [source/PROJECT-PLAN.md](../source/PROJECT-PLAN.md). A survey, chapter manuscript, verse audit, independent review, teacher comparison, illustration review and integrated release are distinct statuses.
 
 | Scope | Survey | Expanded chapters | Initial verse review | Further review |
 |---|---|---:|---|---|
@@ -32,7 +32,7 @@ Totals: 66/66 surveys; 117/1,189 expanded chapters; 63 books and 1,072 chapters 
 - [x] Produce and preserve a checked rebuild package from a clean published source checkpoint; verify the extracted archive and all checksums, repeatable real packaging and relocated offline interaction.
 - [x] Complete migration review and merge PR #1 into main at `2d580dc1f0c2f819d7e196d1d40e283d6363155e`; publish separate original/rebuild tags and record [baseline provenance](BASELINE-PROVENANCE.md).
 - [x] Record bounded chapters 1–4 scopes, exact ownership proposals and acceptance criteria for the three pilots; [readiness requirements](PILOT-READINESS.md) remain distinct from started work.
-- [ ] Supply range-scoped pilot validation with meaningful success/failure checks; the existing edition validator does not cover partial unregistered books.
+- [x] Supply range-scoped pilot validation with meaningful success/failure checks and isolate unfinished research/prophecy fragments from normal edition assembly. See [PILOT-VALIDATION.md](PILOT-VALIDATION.md).
 - [ ] Establish separate branches/worktrees for the three pilot books from a recorded integration commit.
 - [ ] Begin the first parallel batch: Numbers (canonical priority), Deuteronomy and Joshua; assign bounded chapter milestones.
 - [ ] Test incremental private asset backup and restore for the first new book milestone.
@@ -63,9 +63,16 @@ downloads differ from the retained full distribution archives. Original
 manuscripts, source data/reviews, artwork, diagrams, fonts/notices and KJV bytes
 remain unchanged; no teacher comparison was advanced by this milestone.
 
-Next: implement explicit partial-range validation, then establish the three
-isolated pilot branches/worktrees and actual owner/start records from a reviewed
-descendant of the integration base. First intended drafting scopes are Numbers
+The explicit pilot validator now checks assigned manuscripts, reading maps,
+audits, source identities, passage references and visual-plan fragments. Its
+PASS remains a draft structural result, never complete-book or release approval.
+Existing full-edition validation and all 18 source regression tests passed; the
+builder retained byte-identical output with all three pilot fragment pairs.
+See [pilot tooling evidence](qa/pilot-tooling-2026-12-04.json).
+
+Next: establish the three isolated pilot branches/worktrees and actual
+owner/start records from the latest reviewed main descendant containing the
+verified tooling. First intended drafting scopes are Numbers
 1–4 (188 verses), Deuteronomy 1–4 (161) and Joshua 1–4 (83). Partial books remain
 outside edition configuration. Drafting, artwork production, independent review
 and private backup/restore verification remain separate milestones.
