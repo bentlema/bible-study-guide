@@ -1,3 +1,96 @@
+# Deuteronomy — chapters 1–4 visual checkpoint
+
+Last updated: 2026-12-05 (America/Boise). **Four final reader JPEGs and the one deterministic covenant/journey SVG are produced and independently accepted.** Reviewer `/root/visual_reviewer` actually inspected the four JPEGs and the complete Inkscape render against Scripture, the actual plans and all four manuscripts. Zero new independent visual/textual defects were found. Three diagram production corrections and one generator guard correction are separately attributed; they do not change historical editorial findings. Both **DEU-REV-005** and **DEU-REV-006** remain **minor/deferred**. One new private visual bundle was saved and its exact version restored; a second independently durable copy remains pending, so **`fully_preserved: false`**.
+
+Read current shared instructions from live main, especially AGENTS, PROJECT-CONTEXT, STATUS, WORKFLOW, PROJECT-PLAN, coordinator handoff, PILOT-TEACHER-COMPARISON, PILOT-VALIDATION and ASSET-INVENTORY. Read actual book manuscripts/review/comparison/visual records from live `book/05-deuteronomy`. Older shared documents on this isolated branch do not override main. Inspect live refs, PRs, worktrees, commits and changes; preserve newer work. Every recorded SHA is a reference, never a reset instruction.
+
+## 1. Starting version
+
+- Actual successor and book owner: `/root`. Painting producer: `/root`; delegated diagram producer: `/root/diagram_producer`; independent visual reviewer: `/root/visual_reviewer`; independent generator/evidence/preservation reviewer: `/root/evidence_reviewer`. No prior worker was assumed active.
+- Inspected live coordination/main: `d90bc449a996a2abf1e4208e87f3e9b176002585`. Live book content start: `811a67ea0af78399434df9b20944bf410816e4c7`, tree `bc45eb8b213f49c52eb84c3cb443036bb5422fc9`. All four live refs matched the supplied references and no task PR was open before selecting worktrees.
+- Fresh isolated branches/worktrees began on `visual/deuteronomy-01-04` and `coordinator/deuteronomy-visuals-01-04`. All 22 prior registrations were retained: ten available, twelve unavailable; four preexisting changed files were recorded with exact bytes/hashes. Two additions brought the total to 24. No unavailable registration was pruned and no old local head was moved.
+- Exact ownership and the acceptance contract were recorded before project edits. Root explicitly owned the new shared `source/scripts/generate-deuteronomy-01-04-visuals.mjs` on the coordinator branch before delegating only that script and the one book SVG. It belongs to main, not this isolated book's shared scripts.
+- Historical review remains read-only: `source/data/review-deuteronomy-01-04.json`, 26,315 bytes, SHA-256 `68e6475af4ac162586dc63eb1da88f88b64d5fa92a4e5b65b806857b1b13e11d`. Historical comparison: 94,767 bytes, SHA-256 `42c57e7beca0d1248eeba6695a5a106d6fbd30699f1004eb15fc6d514e8df142`. All four entire manuscripts, audits, source records, proposals and unowned paths remain unchanged.
+
+Exact owned book paths:
+
+- `assets/paintings/deuteronomy-01.jpg`
+- `assets/paintings/deuteronomy-02.jpg`
+- `assets/paintings/deuteronomy-03.jpg`
+- `assets/paintings/deuteronomy-04.jpg`
+- `assets/deuteronomy-01-04-covenant-journey.svg`
+- `source/data/artwork-plan-deuteronomy-01-04.json`
+- `source/data/visuals-deuteronomy-01-04.json`
+- `source/data/artwork-validation-deuteronomy-01-04.json`
+- `docs/handoffs/05-deuteronomy.md`
+
+Publication target is `book/05-deuteronomy`. Main's `docs/qa/deuteronomy-visuals-2026-12-05.json` records the actual published commit/parent/tree; this handoff does not try to embed its own final commit hash. Original historical heads/tags/PR refs and other remote heads remain protected.
+
+## 2. Completed work
+
+| Deliverable | Actual scope | Evidence |
+|---|---|---|
+| Four paintings | One built-in image-generation call per chapter; **four generations, zero edits**. All four original PNGs preserved; reader JPEGs are 1672 × 941 RGB encodings at quality 95, no resize/crop/retouch. | `artwork-plan-deuteronomy-01-04.json`, exact master and reader hashes, private generation records |
+| One diagram | Deterministic textual sequence, 1560 × 2730; one actual Inkscape PNG render independently inspected. | `assets/deuteronomy-01-04-covenant-journey.svg`, `visuals-deuteronomy-01-04.json` |
+| Independent visual review | Four exact JPEGs and the rendered SVG accepted; reviewer read 161 assigned plus 71 supporting KJV verses, **232 unique verses**. Zero new independent defects. | `artwork-validation-deuteronomy-01-04.json`; separately hashed private reports |
+| Production corrections | Three producer findings: card padding, sidebar wrapping, explicit seeking/finding wording. One independent generator finding: dangling-symlink guard. All corrected; not historical editorial dispositions. | Producer evidence and independent generator report |
+| Generator review | **13 checks passed**, zero failed; exact repeat SVG bytes; fixed output boundary; nonregular outputs rejected; no external SVG resources. | Coordinator-owned generator and separate review |
+| Book input evidence review | **25 checks passed**, zero failed; exact original-PNG/JPEG conversion chains, unchanged captions/limits, final review identities, protected bytes and public privacy. | Independent book-input report retained in private bundle |
+| Explicit pilot validation | **PASS: 161 expected/mapped/audited verses, 430 reference strings, 20 checked input identities, zero issues**; exit 0. | Raw report SHA-256 `07d8031fdee23028752f45ff5426ba64c5bed99042329333d6f6d24031cd562b`; exact report in private bundle |
+| Private preservation | One retained private copy saved; exact backing file/version restored. ZIP CRC, exact inventory, payload sizes/hashes, checksum list and every extracted member verified. | Separate bundle and results below |
+
+The prior selected-source milestone remains exactly three reviewed teaching-content sources, seven discovery/access-only entries and six comparisons. Its earlier validation result was 161/429/14/0. The new 430-reference result follows an added supporting Numbers 20:14–21 anchor in the diagram fragment; no manuscript or source-comparison content changed.
+
+## 3. Outstanding work
+
+- **DEU-REV-005 — minor/deferred:** the supplies-based reconciliation remains possible/plausible beside Deuteronomy 2:28–29 and Numbers 20:14–21. The selected Missler article treats supplies but does not settle refused passage. When an authorized Session 1 excerpt, relevant handbook pages or another specific official treatment becomes available, compare its exact supplies-versus-passage argument beside both KJV accounts with locators. Retain the qualification unless evidence establishes more; do not repeat failed access without a new route. No treaty, sale or precise itinerary is invented by these visuals.
+- **DEU-REV-006 — minor/deferred:** retain the explicit prohibition on worshiping heavenly lights and the unresolved distribution nuance in 4:19. Inspect an authorized Session 2 excerpt, relevant handbook pages or another accessible official treatment of that verse. If still disputed, separately scope actual primary Hebrew lexical/contextual resources. No teacher position or lexical result is inferred here.
+- Missler instructional Sessions 1–2 and handbook contents remain unaccessed for all three source milestones. Deuteronomy chapter 3 still has no actual teacher-content comparison. No new source evidence was supplied or failed search repeated in this visual task.
+- Each of five distinct private bundles now has one saved/restored copy and needs a second independently durable copy. No authorized independent destination was available. Temporary original/restored files, worktrees, caches and public Git do not count as additional private backups.
+- Chapters 5–34, complete teacher-series comparison, offline chapter HTML/PDF, complete-book integration and release remain separate. Partial Deuteronomy stays outside `edition-config.json`, canonical aggregates and shared generated outputs. All six Numbers and both Joshua findings remain deferred.
+
+## 4. Editorial decisions
+
+- Preserve the exact existing watercolor/engraved-pen style, scene plans, captions, alt text and limits. Crowd, clothing, terrain, posture and viewpoint are illustrative; no divine body, lettering, modern object or image offered for worship is claimed.
+- Chapter 2 depicts movement and restraint without a treaty, battle or completed trade. Chapter 3 visualizes the **command** in 3:23–28; those verses do not narrate its execution. Chapter 4 evokes teaching descendants without a divine form.
+- The SVG is a textual reading sequence. It separates the eleven-day Horeb–Kadesh route, thirty-eight-year Kadesh–Zered interval ending at the crossing and wider forty-year summary. It preserves Seir/Moab before Zered, protected Ammon beyond it, Sihon/Og, eastern allotments and duty to help the brethren.
+- The prospective 4:25–31 panel is visually separate, retaining all-heart/all-soul seeking, finding, conditional turning and obedience, mercy and the covenant sworn to the fathers. No seven-year duration, rapture date, modern event or automatic historical correspondence is added.
+- Historical manuscript/review/comparison bytes remain intact. Their older pending-art statements describe the earlier source task; these later visual records establish actual production and acceptance. The historical 13 resolved / ten deferred / zero blocking totals across 432 verses remain unchanged.
+- Preserve canonical P0674/P0687/P0688, immutable KJV and all completed manuscripts/assets/fonts, historical evidence/tags/archives and frozen rebuild. Register refinements remain proposals.
+
+## 5. Source records
+
+Primary visual references were the actual live manuscripts and plans, the immutable KJV and established local artwork style. Root read all 161 assigned verses plus Exodus 20:4–6, Numbers 20:14–21, Numbers 32:20–33 and Deuteronomy 34:1–8: **194 unique verses**. The diagram producer read 161 plus Numbers 20:14–21: **169 unique verses**. The independent visual reviewer read **232 unique verses**, with exact ranges in the review record. These scopes are separate, not cumulative unique totals.
+
+No new teacher article, caption, media, source image, session or series was accessed or compared. Existing source-specific coverage remains: Breaker's five caption-entry starts **27:58, 28:14, 28:30, 28:45 and 29:01** (next entry 29:19; endpoints not verified); Missler's *The Value of Trust* body **p46–49** and *The Source of Our Confidence* **p50–56**. These are selected captions and article passages, not complete sources. The preserved comparison gives exact paragraph-counting rules, uncertainties and next actions. Actual vidIQ calls in this visual milestone: **zero**. Image model identity, cost and credit consumption were not reported or inferred.
+
+New private bundle: **BSG-DEU-01-04-VISUALS-2026-12-05**, filename `Bible-Study-Guide-Deuteronomy-01-04-private-visuals-2026-12-05.zip`; **15,368,432 bytes**, SHA-256 **`ce5b0c0d7c9f60025f319bf8dfa0be3e8137b6de963acbea342e235d56d7fd3c`**. It contains four unchanged original PNG masters, exact generation requests/return provenance, conversion identities, final independent review reports, diagram render/generator/diagnostics, generator and book-input reviews, ownership/baseline evidence and the explicit validator report. Payloads have exact byte sizes/SHA-256 and provenance. The frozen manifest describes the subject inputs for `validation/implementation-identities.json` in its original-path field; the actual originating path was `private-deuteronomy-visuals/validation/implementation-identities.json`. This later clarification supplements that one provenance field without changing the saved ZIP or payload bytes; it is also recorded in main’s visual preservation evidence. The original source bundle remains separate; no older bundle was retrieved or modified.
+
+## 6. Next action
+
+The bounded Deuteronomy visual work is complete. Verify the actual book publication receipt and coordinator checkpoint, then **stop**. The next separately bounded assignment is **Joshua 1–4 visual production and independent visual review**, governed by current main's next-assignment contract. No Joshua visual production, chapter 5+, offline pilot edition, complete-book integration or release was begun here.
+
+Newly supplied authorized missing teacher evidence takes canonical priority for a specifically bounded source follow-up: Numbers, then Deuteronomy, then Joshua. When an authorized independent private destination is available, copy and restore-verify each needed exact existing bundle without substituting temporary copies or changing its identity.
+
+The next worker must inspect live main/PRs/branches/worktrees/commits/changes, read current main instructions and actual book-branch records, check available tools, and record actual successor, content start, exact ownership and acceptance before edits. Never assume a MacBook, earlier filesystem/cache/private bundle or active worker. Automatically provide the ready-to-paste next-chat prompt after every completed milestone.
+
+## Verification and preservation checkpoint
+
+- Actual command: `node source/scripts/validate-pilot.mjs --book Deuteronomy --chapters 1-4 --report-dir <outside-repository>`.
+- Exact final inputs: 161 verses / 430 references / 20 identities / zero issues. All three implementation identities match. Generic pending labels remain unchanged; separate actual review establishes visual acceptance. `complete_book` and `release_ready` remain false.
+- Inkscape 1.4 rendered only the standalone SVG. No browser or offline chapter-edition rendering was attempted or claimed; no full-edition build, PDF or frozen release ZIP was rebuilt.
+- Private bundle manifest SHA-256: `31f39504a55f0d30cce14ee37e7adb35e27c8885cc5deac18346410cea364350`. Verified exact retained version: **28 ZIP members**, **25 payload files / 15,804,344 bytes**, **27 checksum entries**, all **28 extracted members** byte-matched; returned identity attributes also verified.
+- Actual independently durable copies: **one**; required: **two**. Second copy pending and **`fully_preserved: false`**. Private save/restore identities and transfer receipts remain outside public Git.
+- Earlier Deuteronomy source bundle: `BSG-DEU-01-04-SOURCES-2026-12-05`, 249,361 bytes, SHA-256 `7cb5a0f9ddea30deecaff990ac7dd3851ff602dca2ea5f27b163c179d7547bce`; one previously saved/restored copy, second pending. Main's ASSET-INVENTORY retains the separate Numbers/Joshua source and Numbers visual bundle identities and gaps.
+- Immutable KJV SHA-256: `ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5`.
+- Frozen rebuild remains `Bible-Study-Guide-1.3.0-rebuild-2026-12-04.zip`, SHA-256 `279b4829b4152bf74f20f9888222ae44b87b1e2f3d4498a8cfd4e3493097728d`, source `9de1d979154857b741279bcd55511ee9fa8fd272`.
+
+---
+
+# Historical Deuteronomy handoff at the content-starting commit
+
+The following source-comparison handoff is preserved as historical text. Its no-art restriction and pending-art statements describe that completed source task; current main explicitly assigned the later visual work above. Its older next-Joshua-source assignment has already been completed in a subsequent recorded milestone.
+
 # Deuteronomy — book handoff
 
 Last updated: 2026-12-05 (America/Boise). Status: **Deuteronomy 1–4 initial official-source access and selected comparison complete with two deferred findings**. Three teaching-content sources were compared in six specific comparisons; seven additional inventory entries record discovery/access only. No evidence-supported exposition correction was needed. Every manuscript byte before `## Source notes` and the historical independent-review JSON remain unchanged. The added evidence record requires separate acceptance; current review status is recorded there. One private bundle has been saved and its exact retained version restored; a second independent durable copy remains pending, so `fully_preserved: false`.

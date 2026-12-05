@@ -6,11 +6,12 @@
       "title": "Remember the journey: promise, boundaries, inheritance and return",
       "caption": "A textual sequence joins the remembered journey in Deuteronomy 1-3 with the covenant warning and mercy in Deuteronomy 4. Historical events and prospective conditional teaching use visibly different sections.",
       "scripture_basis": [
-        "Deuteronomy 1:6-8",
+        "Deuteronomy 1:1-8",
         "Deuteronomy 1:19-46",
         "Deuteronomy 2:1-37",
         "Deuteronomy 3:1-29",
-        "Deuteronomy 4:25-31"
+        "Deuteronomy 4:1-31",
+        "Numbers 20:14-21"
       ],
       "chapter_placements": [
         1,
@@ -19,7 +20,7 @@
         4
       ],
       "type": "Text-based journey and covenant sequence with a distinct future-warning branch",
-      "status": "planned",
+      "status": "reviewed",
       "source_ids": [
         "DEU-01-04-KJV"
       ],
@@ -28,7 +29,7 @@
         "Eleven days describes the stated Horeb-Kadesh route; thirty-eight years measures Kadesh-Zered; the forty-year summary has a wider scope.",
         "The future idolatry/scattering/return sequence is visually separated from narrated past events and retains the seeking/turning conditions.",
         "No seven-year duration, rapture date, modern political event or automatic one-to-one correspondence is drawn.",
-        "No diagram file, generation or visual review exists at this checkpoint."
+        "The single SVG was generated deterministically and its actual Inkscape render independently inspected. This is not an offline chapter-edition render, complete route or historical reconstruction."
       ],
       "design_plan": {
         "historical_sections": [
@@ -48,6 +49,78 @@
           "Mercy and remembered oath"
         ],
         "layout": "Vertical textual sequence with a separate, clearly labeled conditional future panel; short Scripture anchors and a legend distinguishing command, past event, promise and warning."
+      },
+      "sha256": "4f2e7c11e0972b9215e1d0355da9fb0221a3f63beead588ccec9534177e5ac45",
+      "asset_bytes": 29196,
+      "provenance": "Deterministic original SVG from coordinator-owned source/scripts/generate-deuteronomy-01-04-visuals.mjs on main, produced by /root/diagram_producer on 2026-12-05 from the actual book plans/manuscripts and cited immutable KJV passages. Generator SHA-256 3473e3901b1beeedb7c8cd7dc98819226414ee33c5cc81d07b4bb70e29e85e83. No image-generation tool, external resource or teacher diagram was used.",
+      "production_validation": {
+        "generator": {
+          "path": "source/scripts/generate-deuteronomy-01-04-visuals.mjs",
+          "bytes": 11313,
+          "sha256": "3473e3901b1beeedb7c8cd7dc98819226414ee33c5cc81d07b4bb70e29e85e83"
+        },
+        "repeat_byte_identical": true,
+        "svg_dimensions": [
+          1560,
+          2730
+        ],
+        "render": {
+          "filename": "deuteronomy-01-04-covenant-journey.png",
+          "bytes": 1039257,
+          "sha256": "282c600f446e6776dee45bdb926b796dd86879ac11cf900009b19f9e2d45b7c1",
+          "dimensions": [
+            1560,
+            2730
+          ],
+          "renderer": "Inkscape 1.4 (e7c3feb100, 2024-10-09)"
+        },
+        "text_elements": 118,
+        "nonempty_text_bounds_checked": 117,
+        "external_resources": 0,
+        "generator_review_passed": 13,
+        "scope": "Standalone SVG generation/render and targeted generator checks. No offline chapter edition, HTML/PDF or release rendering."
+      },
+      "review": {
+        "reviewer": "/root/visual_reviewer",
+        "reviewed": "2026-12-05",
+        "scope": "Actual independent visual inspection of the complete Inkscape-rendered SVG at readable native resolution, plus reading of all SVG labels/accessibility text against the actual diagram plan, four complete manuscripts and declared KJV reading.",
+        "findings": [
+          "Eight historical/teaching cards in a vertical reading sequence, with left-side interval annotations, and a separately bordered warm prospective panel. No geographical image, coordinates, scale or site marker is present. Header limits arrows to selected passages rather than a complete route or scaled chronology.",
+          "Command, narrated past, promise and warning are labeled and color-differentiated; future seeking/turning is explicitly labeled CONDITION. Textual labels preserve meaning independent of color.",
+          "The prospective panel is clearly labeled conditional teaching distinct from narrated past, with substantial spacing, separate border/palette and no connecting arrow from the historical section. Its internal arrows do not date or guarantee a modern event.",
+          "Sidebar explicitly keeps the supplies/passage question qualified with Deuteronomy 2:28–29 and Numbers 20:14–21 and denies an extra treaty/sale/itinerary. Footer leaves the 4:19 distribution nuance unresolved while forbidding worship of heavenly lights.",
+          "All titles, body lines, Scripture anchors, sidebar lines, future conditions and footer text were readable in the actual native render. No observed overlap, truncation, clipped glyphs or off-canvas text. Arrows and interval brackets are visually distinguishable.",
+          "SVG title and description summarize the textual sequence and its limits; no external image is required for the diagram’s information.",
+          "Command to leave, possess the land and remember the oath to Abraham, Isaac, Jacob and their seed is retained.",
+          "Good report, refusal, exclusion of the condemned generation, entry assurances for Caleb/Joshua/children, and defeat of the presumptuous attack are stated.",
+          "Turn north, do not seize Esau’s land or fight Moab; Seir/Esau and Ar/Lot’s children are correctly paired. Purchase of food/water is identified as command, not a completed pictured sale.",
+          "The Kadesh–Zered interval closes at the crossing; completion of the sentence concerns the sentenced generation of men of war.",
+          "Placed after Zered; Ammon remains protected, with possession given to Lot’s children. No unauthorized conquest is implied.",
+          "Named kings and commissioned battle remain distinct from protected neighboring possessions; no giant height, speculative ancestry or extra biography is added.",
+          "Reuben, Gad and half Manasseh receive eastern land; their fighting men must help until brethren also receive rest/possession before returning. This retains the historical distinction corrected by DEU-REV-002.",
+          "Teaching, descendants, the command to view from Pisgah, and strengthening Joshua are retained. Explicit sentence says Deuteronomy 3:23–28 does not narrate execution.",
+          "Blue bracket links Horeb and Kadesh; sidebar says by the way of mount Seir, route statement, not every journey stage. It does not measure the full wandering.",
+          "Ochre bracket begins at the Kadesh card and ends at Zered, enclosing Seir/Moab. Sidebar explicitly says departure to crossing, includes intervening years, not an added stage after Seir/Moab.",
+          "Detached green sidebar identifies the LORD’s wilderness presence/provision and says wider summary, not a third travel leg. No bracket equates it with either other interval.",
+          "Prospective later-generation corruption and doing evil is conditional; long residence offers no exemption.",
+          "Removal, scattering, reduction and service of powerless handmade gods appear as warning consequences.",
+          "Explicitly retains all heart and all soul, finding the LORD, distress/latter days, and if-turning plus obedience to his voice.",
+          "The LORD’s mercy, not forsaking/destroying and not forgetting the sworn fathers’ covenant are retained in the national/covenant context."
+        ],
+        "resolution": "Accepted at the exact SVG and inspected-render hashes. Zero new independent visual/textual defects found. Three producer corrections were inspected in their final state and remain separately attributed.",
+        "asset_sha256": "4f2e7c11e0972b9215e1d0355da9fb0221a3f63beead588ccec9534177e5ac45",
+        "render": {
+          "path": "diagram/deuteronomy-01-04-covenant-journey.png",
+          "bytes": 1039257,
+          "sha256": "282c600f446e6776dee45bdb926b796dd86879ac11cf900009b19f9e2d45b7c1",
+          "dimensions": [
+            1560,
+            2730
+          ],
+          "renderer_reported_by_producer": "Inkscape 1.4 (e7c3feb100, 2024-10-09)"
+        },
+        "private_review_record": "BSG-DEU-01-04-VISUALS-2026-12-05:visual-review/diagram-review.json",
+        "private_review_sha256": "eaaf6948d79f7abd13eff5656cb35292362dd0e00fb8c2343ad2611310a7ba34"
       }
     }
   ]
