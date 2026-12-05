@@ -1,0 +1,68 @@
+{
+  "book": "Numbers",
+  "visuals": [
+    {
+      "filename": "numbers-camp-and-departure-order.svg",
+      "title": "Camp sides and the order of departure",
+      "caption": "The four groups surround the tabernacle; a separate sequence panel distinguishes the broad order in Numbers 2 from the more detailed sanctuary movement in Numbers 10.",
+      "scripture_basis": [
+        "Numbers 2:1-34",
+        "Numbers 3:21-38",
+        "Numbers 10:17-21"
+      ],
+      "chapter_placements": [
+        2,
+        3
+      ],
+      "type": "Deterministic schematic of compass relationships with a separate departure sequence",
+      "limits": [
+        "Not to scale; no measured outer boundary or cross-shaped footprint is asserted.",
+        "Use neutral equal-sized group boxes rather than inferring area from military totals.",
+        "Plain standards only; banner pictures are not specified by the assigned text.",
+        "Label Gershon/Merari and Kohath movement separately when using Numbers 10; do not imply that every Levite marches as one block."
+      ],
+      "source_ids": [
+        "NUM-01-04-KJV"
+      ],
+      "status": "planned",
+      "design_notes": [
+        "Show east Judah/Issachar/Zebulun 186,400; south Reuben/Simeon/Gad 151,450; west Ephraim/Manasseh/Benjamin 108,100; north Dan/Asher/Naphtali 157,600.",
+        "Show the closer Levitical assignments west Gershon, south Kohath, north Merari, east Moses/Aaron/sons, clearly distinguished from the outer military camps.",
+        "Use labels, accessible text and caption; no image-generation tool for these exact data."
+      ]
+    },
+    {
+      "filename": "numbers-levitical-service-and-counts.svg",
+      "title": "Three censuses, three purposes; assigned Levitical burdens",
+      "caption": "Compare military eligibility, firstborn-related Levitical counting, and the service census, then show which family carries which assigned burdens.",
+      "scripture_basis": [
+        "Numbers 1:2-3",
+        "Numbers 1:46-50",
+        "Numbers 3:14-51",
+        "Numbers 4:1-49",
+        "Numbers 8:23-26"
+      ],
+      "chapter_placements": [
+        1,
+        3,
+        4
+      ],
+      "type": "Deterministic comparison table and responsibility chart",
+      "limits": [
+        "Keep the explicit 22,300 sum of family figures and the stated 22,000 total visibly distinct; do not silently reconcile or change either.",
+        "Show redemption arithmetic as 22,273 minus 22,000 equals 273 and 273 times five equals 1,365, separately from the unresolved subtotal issue.",
+        "Show thirty-to-fifty service census separately from Numbers 8’s twenty-five threshold; a five-year apprenticeship is not stated.",
+        "Do not imply that all Levites are priests or that infants counted in chapter 3 carry burdens."
+      ],
+      "source_ids": [
+        "NUM-01-04-KJV"
+      ],
+      "status": "planned",
+      "design_notes": [
+        "Use separate columns for census purpose, eligible group, chapter, and stated total.",
+        "For the service census show Kohath 2,750, Gershon 2,630, Merari 3,200, total 8,580.",
+        "Distinguish priestly covering/appointment, Kohathite carrying, Eleazar’s overall oversight, and Ithamar’s supervision of Gershon/Merari."
+      ]
+    }
+  ]
+}
