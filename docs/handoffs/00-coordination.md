@@ -1,3 +1,97 @@
+# Project coordination — pilot-readiness and next-assignment checkpoint
+
+Last updated: 2026-12-05 (America/Boise). Status: **read-only assessment complete; next implementation contract established; implementation not begun**. Actual coordinator `/root`; package assessors `/root/numbers_readiness` and `/root/deut_josh_readiness`; build-contract and documentation reviewer `/root/implementation_contract_review`.
+
+## 1. Starting version
+
+Actual inspected live starts:
+
+- Main `23982e4bc230ff6d4012480b74a80610a121f6d7`, parent `f0b92e6ecaf165c137433f49262f3109c2aa2350`, tree `8656837467212a3eae584367e5bcf7a7eb99849e`.
+- Numbers `26bc82b0fc09135e85557f21bd5e6f650559f686`.
+- Deuteronomy `13771f2371a65e302b4430899739d676a854b6c8`.
+- Joshua `a0fb8b249a2bc5c49d1815b0112e6611de164475`.
+
+The actual initial remote advertisement, branch pagination and open-PR query are recorded in [readiness QA](../qa/pilot-readiness-review-2026-12-05.json). Six remote branches and no open PRs were observed. Recent commits, every local head/tag, sixteen existing worktree registrations and available changes were inspected before a fresh coordinator branch/worktree was created at the live main tip: `coordinator/pilot-readiness-next-assignment-2026-12-05`. No original branch was reset or unavailable worktree pruned.
+
+The session observed four available/twelve unavailable preceding registrations and four preexisting changed files. One addition gives seventeen registrations, five available/twelve unavailable. Earlier session counts are not reconstructed. Supplied local siblings `2e5d0cefb6e558760932a4faa8feca4e5a357780`, `06bd4ed1309c1d9478e6c7c647e7fedcffdfa2e8`, `af52c864e17ac028819681ef93e07c2292306c1c` and `834c3737b41ba23e50cf24960d1b2ec086f2a10e` were absent from the available object database; no restoration is claimed. Preserve them if a future environment exposes them.
+
+The successor, starting commits, twelve exact owned paths and acceptance contract were recorded before repository edits:
+
+```text
+docs/PROJECT-CONTEXT.md
+docs/STATUS.md
+docs/WORKFLOW.md
+source/PROJECT-PLAN.md
+docs/handoffs/00-coordination.md
+docs/PILOT-TEACHER-COMPARISON.md
+docs/PILOT-READINESS.md
+docs/BUILD-VALIDATION.md
+docs/PILOT-REVIEW.md
+docs/PILOT-READINESS-REVIEW.md
+docs/NUMBERS-PILOT-EDITION-CONTRACT.md
+docs/qa/pilot-readiness-review-2026-12-05.json
+```
+
+All book content/assets/handoffs, historical reviews/comparisons/QA, canonical aggregates, edition configuration, existing implementation and generated outputs were excluded. Current authority came from live main; actual book source came from its live branch. No MacBook, private source cache or historical worker was assumed available.
+
+## 2. Completed work
+
+The [readiness assessment](../PILOT-READINESS-REVIEW.md) distinguishes manuscript/audit, historical editorial review, selected-source comparison, actual visual acceptance, structural validation, offline-edition readiness, independent private preservation and full integration/release gates. All twelve complete manuscripts and actual record sets were assessed without editing them.
+
+| Package | Assigned verses | Historical resolved / deferred / blocking | Accepted JPEGs / SVGs | Reused final validation |
+|---|---:|---:|---:|---|
+| Numbers 1–4 | 188 | 5 / 6 / 0 | 4 / 2 | 534 reference strings; 21 matching inputs; zero issues |
+| Deuteronomy 1–4 | 161 | 4 / 2 / 0 | 4 / 1 | 430 reference strings; 20 matching inputs; zero issues |
+| Joshua 1–4 | 83 | 4 / 2 / 0 | 4 / 1 | 398 reference strings; 20 matching inputs; zero issues |
+
+All **61 per-pilot input records** match. Each pilot's three validation implementation files match both main and that book: **18 successful comparisons**, with repeated shared files counted explicitly. All sixteen accepted assets match their recorded identities; protected manuscripts, historical review/comparison records and publication snapshots are consistent. No blocking identity discrepancy was found. No unchanged validation suite, new theological/pixel review, source access, image generation, edition rendering or release suite was repeated.
+
+The [next implementation contract](../NUMBERS-PILOT-EDITION-CONTRACT.md) assigns Numbers first: five additive code/config/style paths and ten coordinator documentation/evidence paths; pinned shared/Numbers inputs; a separate nineteen-file HTML folder and exact-member transport ZIP; static local Scripture/source appendices; retained reader limitations; fresh implementation, offline, layout, relocation and delivery checks. This contract does not start implementation.
+
+The current environment has working Git reads/fetch and connected GitHub tools, Node v24.22.3, Python and Inkscape 1.4. Research and private-storage tools are exposed but were not used for new content or copies. Chromium's discovered wrapper lacks its executable; no browser acceptance is established. Exact capability checks and independent final documentation/preservation results are recorded in readiness QA. Publication uses the connected Git-data API with an expected-head check and no force; no command-line push failure is claimed for this session.
+
+## 3. Outstanding work
+
+- Implement and actually accept the isolated Numbers HTML pilot under its fifteen-path contract. A functioning permitted browser and exact durable artifact delivery are real future gates. Existing art acceptance does not certify new page layout.
+- Preserve all ten historical deferred findings, including major NUM-REV-006. The six Numbers, two Deuteronomy and two Joshua findings remain unresolved; later dispositions require separate evidence.
+- Preserve source-specific coverage/locators. No complete chapter/session/series or audiovisual comparison exists for these pilot comparisons. Missler Sessions 1–2 instructional media/handbook contents remain unaccessed for all three.
+- Each of six distinct private bundles still needs a second independent durable copy. Every `fully_preserved` remains false. No bundle was retrieved, freshly restored or rewritten; no authorized independent destination was supplied or confirmed.
+- Later chapters, PDFs, other-book pilot implementation, complete-book integration and releases are unassigned. The integrated edition remains 117 expanded chapters, 183 opening paintings and 1,313 canonical register entries; pilot manuscripts/assets remain intentionally unmerged.
+
+## 4. Editorial and implementation decisions
+
+The future pilot uses a new isolated builder because the existing assembler expects complete canonical books and writes shared outputs. Reuse the existing Scripture parser at build time; produce static local anchors/appendices instead of embedding a full-guide runtime that requires absent controls. The future transport ZIP contains only the nineteen public reading files, keeps their dependencies together and does not invoke the full-release packager.
+
+Preserve manuscript bytes, including historical source-stage pending-art statements, and show a separate current-status explanation to readers. Preserve all accepted captions, alt text, artistic/scale/chronology qualifications and numerical uncertainties. Numbers 4's accepted image is 1671 × 941; the other three are 1672 × 941. Do not normalize or regenerate them. Keep exact diagram placements and readable local full-size access.
+
+For JOS-REVIEW-005 retain specifically commended reception/sending versus broader moral approval. For 006 retain dispatch/overlap/counting uncertainty. New source work must use actual locators and qualified evidence, not infer a teacher's position or chronology from a title. Canonical P0674/P0687/P0688 and immutable KJV remain unchanged; partial books stay outside normal edition configuration and aggregates.
+
+## 5. Source and preservation records
+
+This milestone assessed existing public Git manuscript/evidence records and their exact identities. It acquired no new original teacher material, audio/video, captions, handbook or private archive. **Zero image-generation/edit calls and zero vidIQ calls** occurred. No image-model identity, cost, credits, budget or balance was inferred. Generic validator pending labels are unchanged; separately recorded editorial/visual acceptance remains the evidence for those completed stages.
+
+Numbers retains **2 reviewed content / 7 access-only / 5 comparisons**: selected Breaker captions 11:41–14:57 and Missler's “The Camp of Israel,” HTML text p1–5 plus the selected static image. Chapters 1/4 lack chapter-specific teacher comparison. Deuteronomy retains **3/7/6**, five selected Breaker entry starts and Missler p46–49/p50–56; no chapter 3 or 4:19 treatment was compared. Joshua retains **3/10/5**, four selected Breaker entries plus fourteen context entries and bounded Missler paragraphs/notes; no chapter 1 teacher exposition and only limited related chapter 3 crossing/memorial treatment. Exact starts, paragraph-numbering methods and limitations are in the unchanged comparison records and the new readiness assessment. Caption starts are not utterance endpoints; bounded passages are not complete articles.
+
+JOS-REVIEW-005's future route must audibly verify selected Breaker entries with immediate qualifications and inspect actual Missler Session 2/handbook discussion at exact locators. For 006, any actual source chronology must specify dispatch, overlap and inclusive-counting assumptions and be checked against the KJV. Newly supplied authorized missing evidence retains bounded Numbers → Deuteronomy → Joshua priority; no unchanged failed-search loop was performed.
+
+[ASSET-INVENTORY.md](../ASSET-INVENTORY.md), readiness QA and the assessment preserve the six separate exact filenames, byte counts, SHA-256 values and one-copy gaps. Keep frozen Deuteronomy manifest provenance clarification separate from Joshua's pre-freeze superseded-path/reconstructed-record clarifications. Public Git, caches, worktrees, temporary restores and duplicate retention in one backend are not independent private backups.
+
+Immutable KJV: `ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5`. Frozen rebuild `Bible-Study-Guide-1.3.0-rebuild-2026-12-04.zip`: `279b4829b4152bf74f20f9888222ae44b87b1e2f3d4498a8cfd4e3493097728d`, source `9de1d979154857b741279bcd55511ee9fa8fd272`. No new backup, restore, edition build or release is claimed.
+
+## 6. Next action and stopping point
+
+Complete the allowed-path documentation/evidence review and verify the actual expected-head/no-force coordinator publication, remote commit/parent/tree and preservation results, then **stop this readiness/assignment milestone**. The containing commit cannot embed its own SHA; record the actual published identity and any retained reviewed sibling in the final continuation prompt.
+
+Next session resumes only [Numbers 1–4 offline HTML review pilot](../NUMBERS-PILOT-EDITION-CONTRACT.md), unless newly supplied authorized missing evidence changes the bounded priority. Inspect live state/tools, read current main authority and actual pinned book source, record successor/start/ownership/acceptance, then implement only that contract. Its stopping point is accepted offline HTML, verified transport delivery and a published additive checkpoint. No book production, chapter 5+, PDF, canonical registration, complete-book integration or guide release is authorized implicitly.
+
+Automatically provide a ready-to-paste next-chat prompt after every completed milestone, with actual latest coordinator/book checkpoints, live-state inspection, preservation requirements and the concrete next recorded action. Historical SHAs never authorize resets.
+
+---
+
+# Historical coordinator handoff at the readiness-review starting commit
+
+The complete preceding handoff is retained verbatim below. Its then-current scheduling, worker identities, worktree counts and local availability describe those earlier milestones; the six current fields above govern continuation.
+
 # Project coordination — Joshua 1–4 visual checkpoint
 
 Last updated: 2026-12-05 (America/Boise). **Joshua 1–4 visuals are complete and published at `a0fb8b249a2bc5c49d1815b0112e6611de164475`:** four accepted JPEGs and one accepted rendered deterministic SVG. One independent minor visual finding resolved; no open visual defects. Historical editorial totals remain 13 resolved / ten deferred / zero blocking across 432 verses. All six private bundles retain one saved/restored copy and pending second independent copies. Edition 1.3.0 and its frozen rebuild remain unchanged.

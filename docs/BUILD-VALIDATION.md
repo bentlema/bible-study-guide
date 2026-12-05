@@ -1,5 +1,13 @@
 # Build and validation checkpoints
 
+## Current pilot readiness decision — 2026-12-05
+
+The [coordinator readiness review](PILOT-READINESS-REVIEW.md) verifies all 61 per-pilot final input identities and all 18 book/main comparisons of the three validation implementations. Existing Numbers 188/534, Deuteronomy 161/430 and Joshua 83/398 verse/reference results remain applicable, with zero historical validation issues. No unchanged suite, image generation, pilot HTML/browser/PDF build or release run was repeated. Generic pending labels remain unchanged; independent review/visual acceptance are separate evidence.
+
+The next [Numbers 1–4 HTML contract](NUMBERS-PILOT-EDITION-CONTRACT.md) assigns additive isolated tooling and a nineteen-file folder/transport ZIP with new offline, layout, membership/hash and relocation checks. No implementation began here. Existing full-edition assembly assumes complete books and remains unchanged. Current Chromium launcher discovery did not establish a runnable browser; its underlying executable is absent. Actual browser execution is a future acceptance gate. See [readiness evidence](qa/pilot-readiness-review-2026-12-05.json).
+
+The following historical checkpoints retain their then-current scopes and scheduling; the current decision above governs continuation.
+
 This record distinguishes checks of the preserved 1.3.0 outputs from a new build.
 The historical release result in `source/data/validation-report.json` remains
 unchanged in Git. New full-release evidence is recorded separately below;

@@ -1,5 +1,15 @@
 # Official teacher-source comparison — evidence contract and checkpoints
 
+## Current continuation — coordinator readiness review complete
+
+The [read-only readiness assessment](PILOT-READINESS-REVIEW.md) is complete. All three accepted chapters 1–4 packages have consistent identities; their existing validation and actual visual acceptance remain applicable within the recorded limits. Source coverage, all ten deferred findings and all six independent-copy gaps remain open as recorded. No new teacher source, image generation, vidIQ call or offline edition was made in that assessment.
+
+The next separately bounded assignment is the [Numbers 1–4 offline HTML review pilot](NUMBERS-PILOT-EDITION-CONTRACT.md). Follow its exact pinned inputs, fifteen owned paths, isolated nineteen-file output/transport boundary and fresh offline/layout acceptance contract. Implementation has not begun. Newly supplied authorized missing evidence retains bounded Numbers → Deuteronomy → Joshua priority. See [readiness QA](qa/pilot-readiness-review-2026-12-05.json) and the current coordinator handoff.
+
+## Historical Joshua visual checkpoint and readiness-assignment contract
+
+The following Joshua checkpoint, original readiness assignment and older contracts retain their exact historical text and then-current scheduling. They do not supersede the completed assessment or the current Numbers HTML contract above.
+
 ## Joshua 1–4 visual production and review checkpoint — 2026-12-05
 
 Published book checkpoint: [`a0fb8b249a2bc5c49d1815b0112e6611de164475`](https://github.com/bentlema/bible-study-guide/commit/a0fb8b249a2bc5c49d1815b0112e6611de164475), parent `ac5e0f417804639c94a287b6aad365c18f0657b8`, tree `434c32dc89d8875411b06d4e08d03445ddbae9eb`. The exact reviewed tree was published through connected GitHub Git-data with the expected prior head and no force after ordinary HTTPS lacked credentials. The live ref, fetched commit/parent/tree and all nine blobs match. Local reviewed sibling `06bd4ed1309c1d9478e6c7c647e7fedcffdfa2e8` is retained; the current published Joshua worktree is clean. Read [actual Joshua visual QA](qa/joshua-visuals-2026-12-05.json) and [the book handoff](handoffs/06-joshua.md).
