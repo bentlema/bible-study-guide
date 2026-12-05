@@ -1,0 +1,382 @@
+{
+  "schema_version": 1,
+  "milestone": "Numbers 1-4 offline HTML review pilot",
+  "status": "implementation-in-progress",
+  "pre_edit_contract": {
+    "date": "2026-12-05",
+    "timezone": "America/Boise",
+    "actual_successor": "/root",
+    "coordinator_start": "c840acc3ffc82875e8981fc4401b95998cd29e31",
+    "book_start": "26bc82b0fc09135e85557f21bd5e6f650559f686",
+    "branch": "tooling/numbers-html-pilot-01-04",
+    "owned_paths": [
+      "source/scripts/build-pilot.mjs",
+      "source/scripts/check-pilot-offline.mjs",
+      "source/scripts/tests/build-pilot.test.mjs",
+      "source/pilots/numbers-01-04.json",
+      "source/pilots/pilot.css",
+      "docs/NUMBERS-PILOT-EDITION.md",
+      "docs/qa/numbers-01-04-pilot-html.json",
+      "docs/PROJECT-CONTEXT.md",
+      "docs/STATUS.md",
+      "docs/WORKFLOW.md",
+      "source/PROJECT-PLAN.md",
+      "docs/handoffs/00-coordination.md",
+      "docs/PILOT-READINESS.md",
+      "docs/PILOT-TEACHER-COMPARISON.md",
+      "docs/BUILD-VALIDATION.md"
+    ],
+    "acceptance_contract": "docs/NUMBERS-PILOT-EDITION-CONTRACT.md",
+    "acceptance_contract_sha256": "19b9507d903f0306b199015e47c03ed8a9f3b47cfda1eb2ae7477752fc79d16c",
+    "acceptance_gates": [
+      "Input identities and untouched protected scope",
+      "Isolation/failure behavior",
+      "Faithful full four-chapter composition and local links",
+      "Actual network-blocked desktop/mobile reading",
+      "Separate actual layout inspection",
+      "Exact-member/hash transport extraction and relocated offline check with postcheck hashes",
+      "Independent source/evidence review, expected-head/no-force publication and exact durable delivery"
+    ],
+    "inputs": [
+      {
+        "group": "numbers",
+        "path": "source/numbers-chapters/01.md",
+        "commit": "26bc82b0fc09135e85557f21bd5e6f650559f686",
+        "bytes": 11632,
+        "sha256": "b4a4af921ccdca9b81c9eb2435c2d739606863e5c0dc5c175e4c055b37313457",
+        "matched": true
+      },
+      {
+        "group": "numbers",
+        "path": "source/numbers-chapters/02.md",
+        "commit": "26bc82b0fc09135e85557f21bd5e6f650559f686",
+        "bytes": 12476,
+        "sha256": "63e7a6c0fa4d7bad0666ef5e8192ebf25d73ef4a18bad92f7c70dcd2ca3d6731",
+        "matched": true
+      },
+      {
+        "group": "numbers",
+        "path": "source/numbers-chapters/03.md",
+        "commit": "26bc82b0fc09135e85557f21bd5e6f650559f686",
+        "bytes": 13146,
+        "sha256": "633c64e2e1381d9e3dc23d007ba3712512231318fad5747f5de8336ec389a4db",
+        "matched": true
+      },
+      {
+        "group": "numbers",
+        "path": "source/numbers-chapters/04.md",
+        "commit": "26bc82b0fc09135e85557f21bd5e6f650559f686",
+        "bytes": 12998,
+        "sha256": "5b414801b74a305f0f2d5d6dd620c46aa9e90c67e8913014f199ddc46b76060a",
+        "matched": true
+      },
+      {
+        "group": "numbers",
+        "path": "source/data/numbers-audit-01-04.json",
+        "commit": "26bc82b0fc09135e85557f21bd5e6f650559f686",
+        "bytes": 30185,
+        "sha256": "71954de82b9e6e09017b643ded838f0340bf1dd95211008185ca52e545fa30bc",
+        "matched": true
+      },
+      {
+        "group": "numbers",
+        "path": "source/data/research-numbers-01-04.json",
+        "commit": "26bc82b0fc09135e85557f21bd5e6f650559f686",
+        "bytes": 10869,
+        "sha256": "832e3d305ed02e982f67b83c78bf0bcec7d6642af29bdfb32adc83a77b74c46a",
+        "matched": true
+      },
+      {
+        "group": "numbers",
+        "path": "source/data/prophecy-numbers-01-04.json",
+        "commit": "26bc82b0fc09135e85557f21bd5e6f650559f686",
+        "bytes": 6742,
+        "sha256": "3de1231d64d17e78170a18f70db288e9ed022de2832f26b451b4ac3d04cdf7f4",
+        "matched": true
+      },
+      {
+        "group": "numbers",
+        "path": "source/data/review-numbers-01-04.json",
+        "commit": "26bc82b0fc09135e85557f21bd5e6f650559f686",
+        "bytes": 25865,
+        "sha256": "2289482e1f2b1a4e2bf92a9a8b0c489302e3295d6a46575d1f0232ba0569debc",
+        "matched": true
+      },
+      {
+        "group": "numbers",
+        "path": "source/data/comparison-numbers-01-04.json",
+        "commit": "26bc82b0fc09135e85557f21bd5e6f650559f686",
+        "bytes": 63605,
+        "sha256": "e8d05a5a3ea07093bd8b1caef8d7ed75568b470f811d5e92dc79bf6255668086",
+        "matched": true
+      },
+      {
+        "group": "numbers",
+        "path": "source/data/artwork-plan-numbers-01-04.json",
+        "commit": "26bc82b0fc09135e85557f21bd5e6f650559f686",
+        "bytes": 21907,
+        "sha256": "502394f61809312b71996afdea9e60e83ed8361b43fcfa3a2eaf35cc6bfd8620",
+        "matched": true
+      },
+      {
+        "group": "numbers",
+        "path": "source/data/artwork-validation-numbers-01-04.json",
+        "commit": "26bc82b0fc09135e85557f21bd5e6f650559f686",
+        "bytes": 27546,
+        "sha256": "5eb1b164f6ae7ca7292e5fcda0eaff52dfc9f09825cdf0126f881ed668ecab58",
+        "matched": true
+      },
+      {
+        "group": "numbers",
+        "path": "source/data/visuals-numbers-01-04.json",
+        "commit": "26bc82b0fc09135e85557f21bd5e6f650559f686",
+        "bytes": 11073,
+        "sha256": "2277900cbe45d29c5ff18d3aa3d467a24fae7eea96b8c81214285edee5f61089",
+        "matched": true
+      },
+      {
+        "group": "numbers",
+        "path": "docs/handoffs/04-numbers.md",
+        "commit": "26bc82b0fc09135e85557f21bd5e6f650559f686",
+        "bytes": 34123,
+        "sha256": "8bc7c2a1d93daf185f32ecd6483a2e0429a70911eb0a91b1438ac0881c93ddb8",
+        "matched": true
+      },
+      {
+        "group": "numbers",
+        "path": "assets/paintings/numbers-01.jpg",
+        "commit": "26bc82b0fc09135e85557f21bd5e6f650559f686",
+        "bytes": 1016652,
+        "sha256": "4d913b11e64f99bd5505f747d75f36781b0baabd503f01cb0017471afad6b43e",
+        "matched": true
+      },
+      {
+        "group": "numbers",
+        "path": "assets/paintings/numbers-02.jpg",
+        "commit": "26bc82b0fc09135e85557f21bd5e6f650559f686",
+        "bytes": 1142034,
+        "sha256": "03f719ef8da617ec9b1f72299f7d520f252f6125fe1808b4c8deb42611196cc2",
+        "matched": true
+      },
+      {
+        "group": "numbers",
+        "path": "assets/paintings/numbers-03.jpg",
+        "commit": "26bc82b0fc09135e85557f21bd5e6f650559f686",
+        "bytes": 943029,
+        "sha256": "61d7ef60140d4eb04eed68c299ae58a16ed03dc697ba95f998ba27e76ebcd7d0",
+        "matched": true
+      },
+      {
+        "group": "numbers",
+        "path": "assets/paintings/numbers-04.jpg",
+        "commit": "26bc82b0fc09135e85557f21bd5e6f650559f686",
+        "bytes": 995214,
+        "sha256": "ba8d6ba1372069800b60074cd39fa82e14c9dcd38f15d9de03e1c77dd9218d06",
+        "matched": true
+      },
+      {
+        "group": "numbers",
+        "path": "assets/numbers-camp-and-departure-order.svg",
+        "commit": "26bc82b0fc09135e85557f21bd5e6f650559f686",
+        "bytes": 19400,
+        "sha256": "9272b3dd7e5496ee3609a2a42dc497ddbc9ff7a3d6749183a6ae0d77db0348bf",
+        "matched": true
+      },
+      {
+        "group": "numbers",
+        "path": "assets/numbers-levitical-service-and-counts.svg",
+        "commit": "26bc82b0fc09135e85557f21bd5e6f650559f686",
+        "bytes": 20627,
+        "sha256": "758b5fc28e78d2ff1e023a9a0343f6bf20b02a2cd21f17c60656840b6e0ee71b",
+        "matched": true
+      },
+      {
+        "group": "shared",
+        "path": "source/data/TEXT-PCE.txt",
+        "commit": "23982e4bc230ff6d4012480b74a80610a121f6d7",
+        "bytes": 4492936,
+        "sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5",
+        "identical_on_numbers_branch": true,
+        "matched": true
+      },
+      {
+        "group": "shared",
+        "path": "assets/kjv-data.js",
+        "commit": "23982e4bc230ff6d4012480b74a80610a121f6d7",
+        "bytes": 4409101,
+        "sha256": "bb35796b232a41e23c8e323092873a45889063383ce5d44ebc70a34d4b20e26d",
+        "identical_on_numbers_branch": true,
+        "matched": true
+      },
+      {
+        "group": "shared",
+        "path": "source/data/artwork-plan.json",
+        "commit": "23982e4bc230ff6d4012480b74a80610a121f6d7",
+        "bytes": 239558,
+        "sha256": "8687f3670baa028c4d5020f2a1ba8153bd6ec785e0e05000d0d58a344f850267",
+        "identical_on_numbers_branch": true,
+        "matched": true
+      },
+      {
+        "group": "shared",
+        "path": "source/data/prophecy-register.json",
+        "commit": "23982e4bc230ff6d4012480b74a80610a121f6d7",
+        "bytes": 723860,
+        "sha256": "8957f1ad1c238a739ace157d789e3fb7c3d1f96beb53439584f3f0b8c80695c6",
+        "identical_on_numbers_branch": true,
+        "matched": true
+      },
+      {
+        "group": "shared",
+        "path": "source/scripts/validate-pilot.mjs",
+        "commit": "23982e4bc230ff6d4012480b74a80610a121f6d7",
+        "bytes": 35160,
+        "sha256": "7570968a9635ed95c0386bcca1116672a3a670a9329fc4019c3267b072928c62",
+        "identical_on_numbers_branch": true,
+        "matched": true
+      },
+      {
+        "group": "shared",
+        "path": "source/scripts/scripture.mjs",
+        "commit": "23982e4bc230ff6d4012480b74a80610a121f6d7",
+        "bytes": 1112,
+        "sha256": "d090114eecbec53138aaa3924ea74702c20856df59f349ff10689c2d0e6cf6b9",
+        "identical_on_numbers_branch": true,
+        "matched": true
+      },
+      {
+        "group": "shared",
+        "path": "assets/app.js",
+        "commit": "23982e4bc230ff6d4012480b74a80610a121f6d7",
+        "bytes": 7180,
+        "sha256": "d1272a6f1bf2013af78d3c5514268b4c5cac4285f84e3f878beb4ae9e731068c",
+        "identical_on_numbers_branch": true,
+        "matched": true
+      },
+      {
+        "group": "shared",
+        "path": "assets/style.css",
+        "commit": "23982e4bc230ff6d4012480b74a80610a121f6d7",
+        "bytes": 14602,
+        "sha256": "e41c8cf708f0b1b7af4d8cbc1e9b07ef5afad0773a64dcdb7eeed825bb7960f8",
+        "identical_on_numbers_branch": true,
+        "matched": true
+      },
+      {
+        "group": "shared",
+        "path": "assets/fonts/DejaVuSerif.ttf",
+        "commit": "23982e4bc230ff6d4012480b74a80610a121f6d7",
+        "bytes": 380660,
+        "sha256": "8cb29f7db250ebb2551a6ce2c1e0bfd5a0eb520e9e233370db0493e82e1f36f7",
+        "identical_on_numbers_branch": true,
+        "matched": true
+      },
+      {
+        "group": "shared",
+        "path": "assets/fonts/DejaVuSerif-Bold.ttf",
+        "commit": "23982e4bc230ff6d4012480b74a80610a121f6d7",
+        "bytes": 356668,
+        "sha256": "aac3f559445d23f0f567a243f91f3f6ad6cb4b5cafa1521a3479fffe0637f0bd",
+        "identical_on_numbers_branch": true,
+        "matched": true
+      },
+      {
+        "group": "shared",
+        "path": "assets/fonts/DejaVuSerif-Italic.ttf",
+        "commit": "23982e4bc230ff6d4012480b74a80610a121f6d7",
+        "bytes": 346544,
+        "sha256": "d843bf414381dd64b89e6c7c954075657b74168521f02b30e11d308558eda1d2",
+        "identical_on_numbers_branch": true,
+        "matched": true
+      },
+      {
+        "group": "shared",
+        "path": "assets/fonts/DejaVuSans.ttf",
+        "commit": "23982e4bc230ff6d4012480b74a80610a121f6d7",
+        "bytes": 759720,
+        "sha256": "57f73e11f51999432bf7ab22ce55b6f945d5eca1bf824404cfa9ec2e3718c84e",
+        "identical_on_numbers_branch": true,
+        "matched": true
+      },
+      {
+        "group": "shared",
+        "path": "assets/fonts/DejaVuSans-Bold.ttf",
+        "commit": "23982e4bc230ff6d4012480b74a80610a121f6d7",
+        "bytes": 708920,
+        "sha256": "a4c5bc453ca281d90ea079e596da7ae0dfeb5777497c29ec254e76d97ff6f890",
+        "identical_on_numbers_branch": true,
+        "matched": true
+      },
+      {
+        "group": "shared",
+        "path": "assets/fonts/LICENSE.txt",
+        "commit": "23982e4bc230ff6d4012480b74a80610a121f6d7",
+        "bytes": 3859,
+        "sha256": "63d3ba759d12804c5b31a9d5940d855c1820d1f5999e6b0872eb1c7ff045fbc9",
+        "identical_on_numbers_branch": true,
+        "matched": true
+      },
+      {
+        "group": "shared",
+        "path": "source/ASSET-CREDITS.md",
+        "commit": "23982e4bc230ff6d4012480b74a80610a121f6d7",
+        "bytes": 4881,
+        "sha256": "427518df65d4a914cc23e5f0354a72bfccf795fa551e46d38e2b39a0a47092ec",
+        "identical_on_numbers_branch": true,
+        "matched": true
+      },
+      {
+        "group": "shared",
+        "path": "source/package.json",
+        "commit": "23982e4bc230ff6d4012480b74a80610a121f6d7",
+        "bytes": 958,
+        "sha256": "b9defe1ee5c67aeca2ad88b497af0fe4b8eaf6df8662774225eabdde90a8dbb2",
+        "identical_on_numbers_branch": true,
+        "matched": true
+      },
+      {
+        "group": "shared",
+        "path": "source/package-lock.json",
+        "commit": "23982e4bc230ff6d4012480b74a80610a121f6d7",
+        "bytes": 22038,
+        "sha256": "258eb16f60ed6343a6ff61dbb13d15228d48550136e5d0680c3721316779dccf",
+        "identical_on_numbers_branch": true,
+        "matched": true
+      },
+      {
+        "group": "runtime_and_optional_browser_fallback",
+        "path": ".nvmrc",
+        "commit": "23982e4bc230ff6d4012480b74a80610a121f6d7",
+        "bytes": 8,
+        "sha256": "584f19ccde29925286e32f566a2aa06c89efb4e2eb2bb2fc9ea5d56e2d190ac4",
+        "matched": true
+      },
+      {
+        "group": "runtime_and_optional_browser_fallback",
+        "path": "source/browser-fallback/package.json",
+        "commit": "23982e4bc230ff6d4012480b74a80610a121f6d7",
+        "bytes": 280,
+        "sha256": "af6ab3519454d5f6498415b90b1cd39bc4371ab339b86d8d765f28988f455f31",
+        "matched": true
+      },
+      {
+        "group": "runtime_and_optional_browser_fallback",
+        "path": "source/browser-fallback/package-lock.json",
+        "commit": "23982e4bc230ff6d4012480b74a80610a121f6d7",
+        "bytes": 1099,
+        "sha256": "d3550ddb735821d929625064b92d4d1eb4463e8292199e24d2678c339a7ccb10",
+        "matched": true
+      },
+      {
+        "group": "runtime_and_optional_browser_fallback",
+        "path": "source/browser-fallback/executable.mjs",
+        "commit": "23982e4bc230ff6d4012480b74a80610a121f6d7",
+        "bytes": 176,
+        "sha256": "9df37a99872cd3dd500613dfa15ab6df04a43cae9a6680f856e0550a4d4f85bc",
+        "matched": true
+      }
+    ],
+    "scope_changes": [],
+    "recorded_before_implementation": true
+  }
+}

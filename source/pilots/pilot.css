@@ -1,0 +1,125 @@
+/* Additive pilot presentation; the parent edition stylesheet is copied unchanged. */
+html { scroll-behavior: auto; }
+body.numbers-pilot { margin: 0; background: #f5f2e9; color: #263e49; font-size: 18px; line-height: 1.8; }
+.numbers-pilot * { box-sizing: border-box; }
+.numbers-pilot a { text-underline-offset: .2em; }
+.numbers-pilot a:focus-visible, .numbers-pilot summary:focus-visible, .numbers-pilot [tabindex]:focus-visible { outline: 3px solid #b96b30; outline-offset: 4px; }
+.pilot-topbar { display: flex; justify-content: space-between; align-items: center; gap: 20px; padding: 20px max(24px, calc((100vw - 1060px)/2)); background: #153943; color: #fff8e7; font: 700 12px/1.5 GuideSans, sans-serif; letter-spacing: .13em; }
+.pilot-topbar a { color: inherit; text-decoration: none; }
+.pilot-topbar span { color: #d4c5a0; font-size: 10px; text-align: right; }
+main.pilot-main { width: 100%; max-width: 1060px; margin: 0 auto; padding: 0 44px 44px; }
+.pilot-hero { padding: 64px 0 36px; }
+.numbers-pilot .eyebrow { color: #7e5b2d; font-size: 11px; letter-spacing: .16em; }
+.pilot-hero h1 { margin: 16px 0 4px; font-size: clamp(48px, 7vw, 78px); line-height: 1.1; letter-spacing: -.045em; }
+.pilot-hero h1 span { color: #8b693d; }
+.hero-subtitle { font-size: 23px; line-height: 1.55; margin: 18px 0; }
+.status-badge { display: inline-block; margin: 8px 0 22px; border: 1px solid #baad8d; padding: 6px 12px; color: #4a5f57; background: #ebe9d9; border-radius: 3px; font: 700 12px/1.6 GuideSans, sans-serif; }
+.hero-description { max-width: 760px; }
+.pilot-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; padding: 22px 0 30px; }
+.pilot-stats div { padding-top: 14px; border-top: 2px solid #aa874d; }
+.pilot-stats strong { display: block; font: 700 30px/1.25 GuideSerif, serif; }
+.pilot-stats span { display: block; margin-top: 7px; font: 12px/1.6 GuideSans, sans-serif; color: #5c6e70; }
+.important-question { padding: 22px 26px; background: #f0e4cc; border-left: 4px solid #a36a2e; }
+.important-question h2 { margin: 0 0 12px; font-size: 21px; }
+.important-question p { margin: 0; font-size: 15px; line-height: 1.8; }
+.pilot-contents { padding: 30px 0 42px; border-top: 1px solid #c7c9bd; }
+.pilot-contents h2 { margin: 0 0 24px; font-size: 29px; }
+.chapter-cards { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.chapter-cards a { display: block; padding: 20px 22px; background: #fffdf7; border: 1px solid #d6d4c6; border-radius: 4px; text-decoration: none; }
+.chapter-cards a:hover { border-color: #90764c; background: #f0ede1; }
+.chapter-cards span { display: block; font: 700 10px/1.6 GuideSans, sans-serif; color: #8b693d; letter-spacing: .11em; }
+.chapter-cards strong { display: block; margin-top: 7px; font: 700 18px/1.6 GuideSerif, serif; }
+.appendix-links { display: flex; flex-wrap: wrap; gap: 10px 24px; margin: 25px 0 18px; font: 13px/1.7 GuideSans, sans-serif; }
+.reading-help { font: 13px/1.9 GuideSans, sans-serif; color: #52676b; }
+.pilot-chapter, .pilot-section { border-top: 2px solid #c9b88e; padding: 48px 0; }
+.chapter-opening { margin: 18px 0 32px; }
+.chapter-opening img { width: 100%; height: auto; border-radius: 4px; }
+.numbers-pilot .opening-art figcaption { font: 13px/1.8 GuideSans, sans-serif; color: #566b71; margin-top: 14px; }
+.manuscript h1 { font-size: 37px; line-height: 1.3; margin: 24px 0 36px; }
+.manuscript h2, .pilot-section > h2 { font-size: 28px; line-height: 1.35; margin: 34px 0 20px; }
+.manuscript h3 { font-size: 23px; line-height: 1.5; margin: 32px 0 16px; }
+.manuscript p { margin: 0 0 19px; }
+.numbers-pilot table { width: 100%; table-layout: fixed; border-collapse: collapse; font-size: 14px; line-height: 1.75; margin: 24px 0 30px; }
+.numbers-pilot th, .numbers-pilot td { padding: 13px 14px; vertical-align: top; overflow-wrap: anywhere; hyphens: none; }
+.numbers-pilot th { background: #dfe6df; color: #263e49; }
+.numbers-pilot td { border-bottom: 1px solid #d8dbd0; }
+.numbers-pilot tr:nth-child(even) td { background: #efeee5; }
+.numbers-pilot .manuscript table:first-of-type th:first-child { width: 27%; }
+.numbers-pilot code, .source-id, .corpus-identity { overflow-wrap: anywhere; }
+.source-link { font: 11px/1.8 GuideSans, sans-serif; overflow-wrap: anywhere; }
+.current-status { padding: 17px 21px; margin: 18px 0 24px; background: #e7ede5; border-left: 3px solid #6f8b76; font: 13px/1.9 GuideSans, sans-serif; }
+.chapter-navigation { border-top: 1px solid #cbd2c8; padding-top: 22px; flex-wrap: wrap; line-height: 1.8; }
+.pilot-diagram { margin: 44px 0; }
+.pilot-diagram h3 { font-size: 24px; line-height: 1.45; margin-bottom: 12px; }
+.diagram-help { font: 13px/1.8 GuideSans, sans-serif; }
+.diagram-frame { width: 100%; overflow-x: auto; border: 1px solid #c9c8bb; border-radius: 4px; background: #faf7ed; }
+.diagram-frame img { display: block; width: 100%; min-width: 940px; height: auto; max-width: none; }
+.pilot-diagram figcaption { margin-top: 20px; font: 13px/1.85 GuideSans, sans-serif; }
+.pilot-diagram figcaption ul { padding-left: 22px; }
+.finding { margin: 22px 0; padding: 24px 27px; border: 1px solid #cbd1c4; background: #fffdf7; border-radius: 3px; }
+.finding.major { border-left: 5px solid #a3662a; background: #f2e7d2; }
+.finding-label, .source-id { font: 700 11px/1.7 GuideSans, sans-serif; color: #75562f; letter-spacing: .045em; margin: 0 0 10px; }
+.finding h3 { margin: 8px 0 17px; font-size: 24px; }
+.finding p { font-size: 15px; line-height: 1.85; }
+.source-summary { padding: 24px 27px; background: #e7ece4; border-left: 3px solid #75877a; }
+.source-summary p { font-size: 15px; line-height: 1.85; }
+.group-title { font-size: 24px; margin: 42px 0 18px; }
+.source-record { padding: 27px 0; border-top: 1px solid #cbd1c4; font-size: 15px; line-height: 1.85; overflow-wrap: anywhere; }
+.source-record h3 { font-size: 22px; line-height: 1.5; margin: 12px 0 18px; }
+.source-record h4 { font-size: 16px; line-height: 1.6; margin: 20px 0 12px; }
+.source-record li { margin-bottom: 10px; }
+.source-returns { margin-top: 18px; font: 11px/1.9 GuideSans, sans-serif; }
+.source-local-note { color: #5b6c6c; font-size: 13px; }
+.back-to-top { display: inline-block; margin-top: 22px; font: 13px/1.8 GuideSans, sans-serif; }
+.scripture-chapter { padding-top: 25px; border-top: 1px solid #c7cfc4; font-size: 25px; margin: 36px 0 18px; }
+.scripture-verse { padding: 12px 0; border-bottom: 1px solid #e0e2d7; }
+.scripture-verse p { margin: 0 0 5px; line-height: 1.9; }
+.verse-label { display: inline-block; color: #6f602e; font: 700 11px/1.6 GuideSans, sans-serif; margin-right: 10px; }
+.verse-text em { font-family: GuideSerif, serif; font-style: italic; }
+.return-links { font: 11px/1.9 GuideSans, sans-serif; color: #526970; }
+.return-links summary { cursor: pointer; padding: 7px 0; }
+.return-links ul { margin: 10px 0 14px; padding-left: 24px; }
+.return-links a { display: inline-block; padding: 4px 0; }
+.numbers-pilot :target { scroll-margin-top: 24px; }
+.scripture-verse:target { border-left: 4px solid #a97d3c; padding-left: 16px; background: #f0e7ce; }
+.source-record:target, .finding:target { outline: 2px solid #a97d3c; outline-offset: 6px; }
+.corpus-identity { font: 11px/1.8 GuideSans, sans-serif; }
+.pilot-footer { padding: 28px 0; border-top: 1px solid #c7cfc4; font: 11px/1.9 GuideSans, sans-serif; color: #617375; }
+@media (max-width: 700px) {
+  body.numbers-pilot { font-size: 17px; line-height: 1.85; }
+  main.pilot-main { padding: 0 20px 24px; }
+  .pilot-topbar { padding: 17px 20px; font-size: 10px; gap: 12px; }
+  .pilot-topbar span { font-size: 8px; max-width: 125px; }
+  .pilot-hero { padding: 38px 0 30px; }
+  .hero-subtitle { font-size: 20px; }
+  .status-badge { font-size: 11px; }
+  .pilot-stats { gap: 12px; }
+  .pilot-stats strong { font-size: 27px; }
+  .pilot-stats span { font-size: 10px; }
+  .important-question, .source-summary { padding: 19px 20px; }
+  .important-question h2 { font-size: 19px; line-height: 1.5; }
+  .chapter-cards { grid-template-columns: 1fr; gap: 12px; }
+  .chapter-cards a { padding: 17px 20px; }
+  .chapter-cards strong { font-size: 17px; }
+  .pilot-chapter, .pilot-section { padding: 32px 0; }
+  .manuscript h1 { font-size: 29px; line-height: 1.35; }
+  .manuscript h2, .pilot-section > h2 { font-size: 25px; }
+  .manuscript h3 { font-size: 21px; }
+  .numbers-pilot table { font-size: 12px; line-height: 1.75; }
+  .numbers-pilot th, .numbers-pilot td { padding: 10px 7px; }
+  .numbers-pilot table.wide-table, .numbers-pilot .wide-table tbody, .numbers-pilot .wide-table tr, .numbers-pilot .wide-table td { display: block; width: 100%; }
+  .numbers-pilot .wide-table thead { display: none; }
+  .numbers-pilot .wide-table tr { margin: 0 0 16px; border: 1px solid #cdd2c5; border-radius: 3px; background: #fffdf7; }
+  .numbers-pilot .wide-table td { padding: 11px 14px; font-size: 14px; line-height: 1.85; border: 0; }
+  .numbers-pilot .wide-table td + td { border-top: 1px solid #e1e3d7; }
+  .numbers-pilot .wide-table td::before { content: attr(data-label); display: block; margin-bottom: 5px; font: 700 10px/1.7 GuideSans, sans-serif; color: #65725f; letter-spacing: .04em; }
+  .numbers-pilot .wide-table tr:nth-child(even) td { background: #efeee5; }
+  .numbers-pilot .opening-art figcaption { font-size: 12px; }
+  .current-status { font-size: 12px; padding: 17px; }
+  .finding { padding: 19px; }
+  .finding h3 { font-size: 21px; }
+  .finding p, .source-record, .source-summary p { font-size: 14px; }
+  .source-record h3 { font-size: 21px; }
+  .chapter-navigation { font-size: 12px; gap: 12px; }
+  .source-link { font-size: 10px; }
+}
