@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Release checks for the offline guide. These verify structural completeness,
+// Source/release checks for the offline guide. These verify structural completeness,
 // reference bounds, and asset integrity; they do not certify interpretation.
 import fs from 'node:fs';
 import path from 'node:path';
@@ -10,6 +10,22 @@ import {createResolver} from './scripture.mjs';
 
 const ROOT=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'../..');
 const DATA=path.join(ROOT,'source/data');
+const usage='Usage: node source/scripts/validate.mjs [--source | --release] [--report-dir DIRECTORY]';
+let mode='release',selectedMode=false,reportDir=DATA;
+for(let i=2;i<process.argv.length;i++){
+  const arg=process.argv[i];
+  if(arg==='--help'){console.log(usage);process.exit(0);}
+  if(arg==='--source'||arg==='--release'){
+    if(selectedMode){console.error('Choose one validation mode.\n'+usage);process.exit(2);}
+    mode=arg.slice(2);selectedMode=true;
+  }else if(arg==='--report-dir'&&process.argv[i+1]&&!process.argv[i+1].startsWith('--')){
+    reportDir=path.resolve(process.argv[++i]);
+  }else{console.error('Unknown or incomplete option: '+arg+'\n'+usage);process.exit(2);}
+}
+// Exact release-root paths only: source mode never ignores arbitrary PDFs.
+const requiredPDFs=['Bible-Study-Guide.pdf','Genesis-Study.pdf','Exodus-Study.pdf','Leviticus-Study.pdf','Leviticus-Visual-Atlas.pdf','KJV-Prophecy-Passages.pdf'];
+const allowedMissingPDFs=new Set(requiredPDFs.map(name=>path.join(ROOT,name)));
+const omittedPDFs=[];
 const issues=[];
 const requireThat=(condition,message,category='integrity')=>{
   if(!condition)issues.push({category,message});
@@ -18,6 +34,16 @@ const requireThat=(condition,message,category='integrity')=>{
 function readJSON(file,fallback=null){
   try{return JSON.parse(fs.readFileSync(file,'utf8'));}
   catch(error){issues.push({category:'input',message:path.relative(ROOT,file)+': '+error.message});return fallback;}
+}
+for(const name of requiredPDFs){
+  const file=path.join(ROOT,name);
+  if(!fs.existsSync(file)){
+    omittedPDFs.push(name);
+    requireThat(mode==='source','Missing required release PDF '+name+'.','pdf');
+  }else{
+    requireThat(fs.statSync(file).isFile()&&fs.readFileSync(file).subarray(0,5).toString('ascii')==='%PDF-',
+      'Invalid or empty release PDF '+name+'.','pdf');
+  }
 }
 const context={window:{}};
 vm.createContext(context);
@@ -598,7 +624,10 @@ function checkURL(raw,baseFile,label){
   requireThat(target===ROOT||target.startsWith(ROOT+path.sep),'Local reference escapes the release folder: '+value+' in '+label,'html');
   if(decodedPath){
     localReferences++;
-    if(!fs.existsSync(target)){missingLocalFiles.add(path.relative(ROOT,target));return;}
+    if(!fs.existsSync(target)){
+      if(mode!=='source'||!allowedMissingPDFs.has(target))missingLocalFiles.add(path.relative(ROOT,target));
+      return;
+    }
     if(/\.css$/i.test(target))linkedCSS.add(target);
   }
   if(decodedFragment&&/\.html$/i.test(target)){
@@ -672,14 +701,16 @@ for(const book of companion.books||[])for(const chapter of book.chapters||[])for
     'Companion text mismatch '+book.book+' '+chapter.chapter+':'+verse.verse,'companion');
 }
 
-fs.writeFileSync(path.join(DATA,'chapter-coverage.json'),JSON.stringify(ledger,null,2));
+fs.mkdirSync(reportDir,{recursive:true});
+fs.writeFileSync(path.join(reportDir,'chapter-coverage.json'),JSON.stringify(ledger,null,2));
 const columns=['book','chapter','covered_by_survey_outline','primary_register_entries','initial_chapter_review','chapter_commentary_complete','reviewed_verse_count','exhaustive_verse_audit','teacher_verse_by_verse_comparison','chapter_source','audit_source'];
 const csv=value=>'"'+String(Array.isArray(value)?value.join('; '):value??'').replaceAll('"','""')+'"';
-fs.writeFileSync(path.join(DATA,'chapter-coverage.csv'),[columns.join(','),...ledger.map(row=>columns.map(key=>csv(row[key])).join(','))].join('\n')+'\n');
+fs.writeFileSync(path.join(reportDir,'chapter-coverage.csv'),[columns.join(','),...ledger.map(row=>columns.map(key=>csv(row[key])).join(','))].join('\n')+'\n');
 const errors=issues.map(issue=>issue.message),errorCounts={};
 for(const issue of issues)errorCounts[issue.category]=(errorCounts[issue.category]||0)+1;
 const completedGenesis=ledger.filter(row=>row.book==='Genesis'&&row.initial_chapter_review==='Complete').length;
 const report={date:'2026-12-04',edition:'1.3.0',books:books.length,chapters:ledger.length,register_entries:entries.length,
+  validation_mode:mode,required_pdf_files:requiredPDFs,omitted_generated_pdfs:omittedPDFs,
   reference_strings_checked:Object.values(referenceCounts).reduce((a,b)=>a+b,0),reference_counts:referenceCounts,
   genesis_audit_files:auditFiles,genesis_audit_records:audits.length,genesis_initial_chapters_reviewed:completedGenesis,
   genesis_declared_reviewed_verses:auditedVerseCount,genesis_reading_map_verses:readingMapVerseCount,genesis_audit_passages:auditPassageCount,
@@ -698,8 +729,9 @@ const report={date:'2026-12-04',edition:'1.3.0',books:books.length,chapters:ledg
   planned_opening_illustrations:artwork.length,opening_illustrations_present:artwork.length-missingArtwork.length,
   opening_artwork_missing_files:missingArtwork,html_illustration_counts:illustrationCounts,
   local_html_asset_links_checked:localReferences,local_html_fragment_links_checked:fragmentReferences,css_asset_links_checked:cssReferences,
-  companion_unique_verses:companion.unique_verse_count,error_counts:errorCounts,errors,status:errors.length?'FAIL':'PASS',release_ready:errors.length===0,
+  companion_unique_verses:companion.unique_verse_count,error_counts:errorCounts,errors,status:errors.length?'FAIL':'PASS',release_ready:mode==='release'&&errors.length===0,
   scope:'Checks KJV source checksum, reference bounds, 66 survey outlines, one initial review record and complete verse reading map for all 50 Genesis, 40 Exodus, and 27 Leviticus chapters, 183 JPEG opening assets, figure placement, local file/anchor links, and companion text equality. Initial editorial review declarations do not certify an exhaustive inventory of all possible prophetic or typological interpretations. All 34 Breaker available-caption review declarations, source URLs, timestamp locators, and chapter mappings are checked for consistency; this does not verify the accuracy or audiovisual completeness of captions. Full Missler comparison remains pending. PDF layout and image accuracy require separate visual review.'};
-fs.writeFileSync(path.join(DATA,'validation-report.json'),JSON.stringify(report,null,2)+'\n');
-console.log(JSON.stringify({...report,opening_artwork_missing_files:missingArtwork.length>12?[...missingArtwork.slice(0,12),'... see validation-report.json for the full list']:missingArtwork,errors:errors.length>30?[...errors.slice(0,30),'... see validation-report.json for all '+errors.length+' issues']:errors},null,2));
+const reportName=mode==='source'?'validation-source-report.json':'validation-report.json';
+fs.writeFileSync(path.join(reportDir,reportName),JSON.stringify(report,null,2)+'\n');
+console.log(JSON.stringify({...report,opening_artwork_missing_files:missingArtwork.length>12?[...missingArtwork.slice(0,12),'... see '+reportName+' for the full list']:missingArtwork,errors:errors.length>30?[...errors.slice(0,30),'... see '+reportName+' for all '+errors.length+' issues']:errors},null,2));
 if(errors.length)process.exitCode=1;

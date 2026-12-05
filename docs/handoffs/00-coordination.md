@@ -1,6 +1,6 @@
 # Project coordination — handoff
 
-Last updated: 2026-12-04. Scope: migration, durable context, shared integration and release coordination. The six prior-chat screenshots have been reconciled; detailed work on the next three books has not started.
+Last updated: 2026-12-04. Scope: migration, durable context, shared integration and release coordination. Source-only validation is verified; detailed work on the next three books has not started.
 
 ## 1. Starting version
 
@@ -8,6 +8,7 @@ Last updated: 2026-12-04. Scope: migration, durable context, shared integration 
 - Working branch: `migration/v1.3.0`, [draft PR #1](https://github.com/bentlema/bible-study-guide/pull/1).
 - Documentation head before this screenshot-reconciliation checkpoint: `04109150421d247a28bf44af1d74d727d58f8a64`. Read the live branch head for the next task; this field intentionally refers to an already existing commit.
 - Last inspected `main`: `7e3ff89bea71abc5f227aa39898169e9be7b6197`, containing the initial AGENTS.md; migration source/documents not merged.
+- Source-validation task baseline: `ebdb812542381b80903bcc4705ad4b0ae5e6ad1e`. PR #1 remains open, draft and unmerged; checkout was clean before this task.
 - Coordinator ownership: shared scripts/configuration, artwork registration, aggregate records/indexes, common HTML/CSS/navigation, edition/release metadata and project-wide documents.
 
 Read [AGENTS.md](../../AGENTS.md), [PROJECT-CONTEXT.md](../PROJECT-CONTEXT.md), [STATUS.md](../STATUS.md), [WORKFLOW.md](../WORKFLOW.md), [CONTINUITY-PLAN.md](../CONTINUITY-PLAN.md) and [source/PROJECT-PLAN.md](../../source/PROJECT-PLAN.md). Inspect branch, commit and outstanding changes before edits.
@@ -23,11 +24,19 @@ Read [AGENTS.md](../../AGENTS.md), [PROJECT-CONTEXT.md](../PROJECT-CONTEXT.md), 
 
 See [MIGRATION-VERIFICATION.md](../MIGRATION-VERIFICATION.md) for exact historical hashes and validation scope. No new manuscript, asset, clean build or private bundle was produced by the screenshot-documentation update.
 
+### Verified checkpoint: source validation
+
+- Added explicit source/release modes and a six-file required PDF inventory. Source mode permits only the intentionally omitted root PDFs, keeps required reading assets strict and always reports `release_ready: false`.
+- Added an isolated report-directory option and a separate source report, preserving the historical full-release report.
+- Source validation passed with 10,807 references, all 117 expanded chapter reading maps and audits, and 183 paintings. The immutable KJV hash, existing manuscript/assets, historical validation report and coverage ledgers remain unchanged.
+- Ten isolated integration probes passed, including missing HTML/painting/font failures, unrelated/nested PDFs, strict release requirements without links, present empty PDFs and invalid flags. Independent review found no blocking issue.
+- See [BUILD-VALIDATION.md](../BUILD-VALIDATION.md) and `source/data/validation-source-report.json` for the exact scope and results. This is verification of preserved output, not a fresh HTML/PDF build.
+
 ## 3. Outstanding work
 
-- Source-only validation that accepts deliberately excluded generated PDFs while still detecting broken required asset links.
 - Generalized expanded-book configuration, assembly and validation, currently specific to Genesis/Exodus/Leviticus.
 - Reproducible dependency resolution and fresh HTML/PDF builds with recorded environment and results.
+- Packaging must independently exclude private/cache locations before it is run in a workspace containing them; the current recursive inclusion is broader than the documented asset policy.
 - Migration review/merge and a baseline tag with clear provenance. Do not describe a validated existing release as a fresh rebuild.
 - Separate pilot branches/worktrees from a recorded integration commit; assign Numbers, Deuteronomy and Joshua bounded chapter milestones.
 - Ongoing teacher comparisons and other editorial gaps recorded in STATUS.md and source/PROJECT-PLAN.md.
@@ -49,9 +58,11 @@ This checkpoint consulted the owner's six screenshots, current GitHub instructio
 
 Historical verification relied on the original edition ZIP, tracked Git tree, source corpus and user-reported preservation command output. Those results remain labeled with their original scope.
 
+The source-validation checkpoint consulted the live PR/branch, all required continuity documents, the existing validator, build/expansion scripts, package metadata, manifests, artwork records and local source/assets. It reviewed no new teacher or biblical commentary sources.
+
 ## 6. Next action
 
-Continue the shared build/validation migration from the current `migration/v1.3.0` head, after inspecting any subsequent changes. First implement and run source-only validation against the tracked checkout, preserving strict full-release checks for all six required PDFs. Record exactly which checks run and preserve the immutable KJV hash. Then generalize expanded-book configuration and verify the established three-book baseline before integrating new expanded books.
+Continue the shared build/validation migration from the current `migration/v1.3.0` head, after inspecting any subsequent changes. Source-only validation is complete. Next generalize expanded-book configuration, assembly and validation; retain all established three-book checks, specific teacher-review provenance and the immutable KJV hash. Verify baseline output in a disposable build before integrating new expanded books.
 
 After the shared integration base is ready, record the actual base SHA and establish the three pilot branches/worktrees and owners. Update each book handoff before its first chapter milestone. No need to recover completed source from the old chat.
 

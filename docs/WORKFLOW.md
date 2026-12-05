@@ -45,7 +45,7 @@ The coordinator owns shared `source/scripts/*`; `assets/style.css`, `app.js`, `g
 
 Coordinate shared changes with book workers. Collect chapter studies, passage audits, reviewed-source records, diagrams, artwork/provenance fragments and handoffs; review and integrate them into one consistent guide. Separate worktrees do not themselves combine independent outputs.
 
-The baseline build lists only Genesis, Exodus and Leviticus in `EXPANDED_BOOKS` and contains book-specific assembly/manifest logic. `validate.mjs` has separate audit functions and hard-coded volume/artwork counts. Generalize these through common configuration before integrating further expanded books. Preserve existing 1.3.0 checks. Source-only validation must distinguish intentionally excluded PDFs from genuinely missing HTML/images/fonts; full-release validation must still require PDFs. Full teacher comparison remains a separate editorial milestone.
+The baseline build lists only Genesis, Exodus and Leviticus in `EXPANDED_BOOKS` and contains book-specific assembly/manifest logic. `validate.mjs` has separate audit functions and hard-coded volume/artwork counts. Generalize these through common configuration before integrating further expanded books. Preserve existing 1.3.0 checks. Run `node source/scripts/validate.mjs --source` for the tracked checkout; it permits only the six configured release-root PDFs to be absent and writes a separate source report. Full-release validation is the default and requires every PDF. Use `--report-dir DIRECTORY` for exploratory results. See [BUILD-VALIDATION.md](BUILD-VALIDATION.md) for commands, scope and verified checkpoints. Full teacher comparison remains a separate editorial milestone.
 
 ## Release verification
 

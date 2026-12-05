@@ -7,7 +7,9 @@
   "scripts": {
     "build": "python3 scripts/make_assets.py && node scripts/build.mjs",
     "pdf": "python3 scripts/render_pdf.py",
-    "validate": "node scripts/validate.mjs"
+    "validate": "node scripts/validate.mjs",
+    "validate:source": "node scripts/validate.mjs --source",
+    "test:validation": "node --test scripts/tests/validate-source.test.mjs"
   },
   "dependencies": {
     "marked": "17.0.5",

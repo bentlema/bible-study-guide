@@ -1,6 +1,6 @@
 # Bible Study Guide — durable project context
 
-Last updated: 2026-12-04 (prior-chat plan reconciled; source-use policy confirmed).
+Last updated: 2026-12-04 (source-only validation verified; shared build generalization next).
 Start with [AGENTS.md](../AGENTS.md), then [STATUS.md](STATUS.md), [WORKFLOW.md](WORKFLOW.md), the [continuing editorial plan](../source/PROJECT-PLAN.md), and the assigned book handoff. The [continuity plan](CONTINUITY-PLAN.md) preserves the six screenshots of the earlier conversation; [coordinator handoff](handoffs/00-coordination.md) records the current integration task. These files, the actual source and reviewed records, rather than any particular conversation, are the durable context for continuing work.
 
 ## Purpose and editorial standards
@@ -33,7 +33,7 @@ The owner confirmed continued public development and the use of third-party rese
 
 ## Coordination and next work
 
-The current working branch is `migration/v1.3.0`, in [draft PR #1](https://github.com/bentlema/bible-study-guide/pull/1); `main` does not yet contain the migrated source or these documents. Inspect the current remote head when resuming. Complete source-only validation and shared build/validation generalization before integrating new expanded books; reproduce HTML/PDF builds before claiming a freshly built release. Migration review/merge and baseline tagging are still pending.
+The current working branch is `migration/v1.3.0`, in [draft PR #1](https://github.com/bentlema/bible-study-guide/pull/1); `main` does not yet contain the migrated source or these documents. PR status was rechecked at source-validation baseline `ebdb812542381b80903bcc4705ad4b0ae5e6ad1e`. Source-only validation now passes with 10,807 references and all existing artwork; ten isolated regression probes verify that only the six intentionally omitted PDFs are waived. The historical full-release report is preserved. See [BUILD-VALIDATION.md](BUILD-VALIDATION.md). Complete shared build/validation generalization before integrating new expanded books; reproduce HTML/PDF builds before claiming a freshly built release. Migration review/merge and baseline tagging are still pending.
 
 The first production batch is Numbers (36 chapters), Deuteronomy (34) and Joshua (24), with Numbers first in canonical priority. Use separate branches/worktrees and handoffs from a recorded integration commit. These tasks have not started. A coordinator owns shared configuration, edition numbering, navigation, combined indexes/prophecy register, builds and release packaging. Maintain the backlog for all remaining books; expand concurrency only after the pilot process and review capacity support it.
 

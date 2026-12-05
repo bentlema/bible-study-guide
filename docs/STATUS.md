@@ -23,7 +23,8 @@ Totals: 66/66 surveys; 117/1,189 expanded chapters; 63 books and 1,072 chapters 
 - [x] Durable context, workflow, decisions, asset policy, migration verification and pilot handoffs recorded.
 - [x] Preserve the six-screenshot operating plan, explicit coordinator handoff and reusable six-field book handoff template.
 - [x] Record the owner's source-use decision: continue public development, consult third-party work for original synthesis, and cite direct quotations. The earlier blanket visibility/publication-rights prerequisite is superseded.
-- [ ] Generalize shared assembly and validation from three hard-coded expanded books; distinguish source-only validation from strict full-release validation.
+- [x] Distinguish source-only validation from strict full-release validation; 10 isolated regression probes passed, with 10,807 references and all existing artwork checked. See [BUILD-VALIDATION.md](BUILD-VALIDATION.md).
+- [ ] Generalize shared assembly and validation from three hard-coded expanded books.
 - [ ] Establish pinned dependency installation and reproduce HTML/PDF builds from source. Existing generated output validation is not a clean rebuild.
 - [ ] Complete migration review and merge into main; record provenance for a baseline v1.3.0 tag.
 - [ ] Establish separate branches/worktrees for the three pilot books from a recorded integration commit.
@@ -31,3 +32,5 @@ Totals: 66/66 surveys; 117/1,189 expanded chapters; 63 books and 1,072 chapters 
 - [ ] Test incremental private asset backup and restore for the first new book milestone.
 
 Current documentation is on `migration/v1.3.0` in [draft PR #1](https://github.com/bentlema/bible-study-guide/pull/1); it has not been merged into `main`. No pilot branch, manuscript expansion, new artwork, new private backup, clean build or new release is claimed by this documentation checkpoint. Original release verification results remain historical results from the migration session.
+
+The source-validation checkpoint adds a separate current source report and retains the historical release report. It confirms the tracked reading edition with six expected PDFs omitted; full-release validation still requires those PDFs. Packaging's private/cache exclusions need tightening before the next release package is built.
