@@ -75,17 +75,12 @@ python -m pip install --only-binary=:all: -r source/requirements.txt
 python -m pip check
 npm run build --prefix source
 node source/scripts/validate.mjs --source
-python source/scripts/render_pdf.py
-python source/scripts/render_pdf.py Genesis-Study.html Genesis-Study.pdf
-python source/scripts/render_pdf.py Exodus-Study.html Exodus-Study.pdf
-python source/scripts/render_pdf.py Leviticus-Study.html Leviticus-Study.pdf
-python source/scripts/render_pdf.py Leviticus-Visual-Atlas.html Leviticus-Visual-Atlas.pdf
-python source/scripts/render_pdf.py KJV-Prophecy-Passages.html KJV-Prophecy-Passages.pdf
+python source/scripts/render_pdf.py --all
 node source/scripts/validate.mjs --release
 python source/scripts/package_release.py
 ```
 
-The normal HTML/PDF build consumes finished artwork, SVG diagrams and bundled fonts. Intentional diagram changes are separate from rebuilding the reading edition. The optional `render_pdf.mjs` uses Playwright/Chromium; install the corresponding browser before using it. Source validation permits only the configured generated PDFs to be absent; a complete release requires them and separate offline interaction/PDF layout review.
+The normal HTML/PDF build consumes finished artwork, SVG diagrams and bundled fonts. Intentional diagram changes are separate from rebuilding the reading edition. The optional `render_pdf.mjs` is a legacy full-guide browser renderer; the verified release path uses WeasyPrint. See [Release packaging](docs/RELEASE-PACKAGING.md) for the shared inventory, private/cache exclusions and fresh archive checksums. Source validation permits only the configured generated PDFs to be absent; a complete release requires them and separate offline interaction/PDF layout review.
 
 The opening paintings are finished assets, so rebuilding the HTML/PDF does not call an image service. To add new paintings, generate them from the recorded prompts, place PNG outputs in `assets/paintings`, then use `node source/scripts/prepare_art.mjs` to encode release JPEGs. The original generated PNGs are retained outside the release folder by that helper. A repeated image-generation prompt may produce a different painting.
 

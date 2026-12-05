@@ -14,3 +14,6 @@
 
 /* Keep long hashes and copyable build commands inside narrow reading screens. */
 @media screen{code{overflow-wrap:anywhere}pre{max-width:100%;overflow-x:auto}}
+
+/* Preserve whole words in printed tables and reserve room for status labels. */
+@media print{th,td{overflow-wrap:normal}td a{overflow-wrap:anywhere}.plan-table th:nth-child(1){width:22%}.plan-table th:nth-child(2){width:15%}.plan-table th:nth-child(3){width:63%}}

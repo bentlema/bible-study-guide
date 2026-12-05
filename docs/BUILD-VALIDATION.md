@@ -2,7 +2,8 @@
 
 This record distinguishes checks of the preserved 1.3.0 outputs from a new build.
 The historical release result in `source/data/validation-report.json` remains
-unchanged until a separately recorded full-release validation is performed.
+unchanged in Git. New full-release evidence is recorded separately below;
+packaging refreshes release/coverage records only inside its staged payload.
 
 ## Commands
 
@@ -159,6 +160,8 @@ checkpoint. No newer work was discarded. This checkpoint consists of the
 lockfiles/runtime pins, build/import changes, dependency instructions, README
 rebuild, screen-only code overflow fix, browser checker and recorded QA report.
 
+Published checkpoint: `dc84cacb4d627c796457eebfbeb0f58d0f42c40d`.
+
 - Clean npm installation succeeded with package integrity checks; the Python
   virtual environment was cleared and installed from all 15 exact, hashed pins.
   `pip check` passed. See [BUILD-DEPENDENCIES.md](BUILD-DEPENDENCIES.md) for exact
@@ -199,18 +202,140 @@ CHROMIUM_PATH=/path/to/installed/chromium node source/scripts/check_offline.mjs
 The six-PDF render, PDF visual review and production package are separate,
 subsequent checkpoints. No complete fresh PDF distribution is claimed here.
 
-## Next coordinator checkpoint
-
-1. Complete all six PDFs with the locked WeasyPrint environment, using the
-   shared inventory and retaining finished artwork/fonts. Check internal and
-   cross-file PDF links, page layout, font embedding and representative pages.
-2. Integrate and execute shared-inventory packaging with independent private,
-   artwork-master, dependency and cache exclusions. Verify the complete staged
-   release and all archive checksums; preserve a distinctly named rebuild.
-3. Record the render/package source commit, output hashes and exact review scope.
-   Migration review/integration and baseline-tag provenance remain separate.
-4. Establish the three book pilots only from a recorded integration base.
-
 No private research or new artwork masters were created by checkpoint 3.
 Temporary dependency environments and screenshots are reproducible from the
 committed locks/scripts. The historical private preservation archive is unchanged.
+
+## Checkpoint 4 — six-PDF render and release preparation, 2026-12-04
+
+Starting published checkpoint: `dc84cacb4d627c796457eebfbeb0f58d0f42c40d`.
+This milestone includes the renderer, print CSS, PDF checker, packaging code,
+README render instructions and final QA records. The six PDFs have confirmed saved artifact IDs in
+[the delivery record](qa/artifact-delivery-2026-12-04.json). The real archive and
+its verification/delivery are the next checkpoint; passing packager tests is
+not a claim that a release ZIP exists.
+
+### Rendering and repairs
+
+The supported renderer now uses `release-inventory.mjs`, derived from the shared
+edition configuration. WeasyPrint 70.0 uses its `URLFetcher` API; the local
+fetcher permits local/data resources, rejects missing or out-of-tree files and
+blocks network acquisition. A resource/render error or missing ordinary printed
+anchor fails the build. A completed PDF replaces the target only after a
+successful write. Four isolated missing-image, missing-font, remote-resource and
+out-of-tree-resource probes failed as expected and retained an existing PDF.
+
+The screen-only Scripture reader is intentionally absent in print. Its lookup
+links formerly triggered missing-anchor errors; only those unavailable
+`#scripture` actions are removed from annotations, retaining printed register
+text. Other missing internal targets still fail. Cross-file links become
+relative paths instead of referring to the build machine. Five targeted link
+tests cover these distinctions. The optional JavaScript browser renderer now
+uses local dependencies and shared edition metadata; it remains a legacy
+main-volume alternative and was syntax-checked, not used for this PDF release.
+
+Visual review found arbitrary splitting of `Complete` and `unblemished` in
+printed tables. A print-only whole-word rule and explicit reading-plan column
+widths corrected it. All six final PDFs were rendered again after that change.
+The six reading HTML files remained byte-identical; README instructions and
+shared screen/print CSS account for the delivery changes.
+
+### Final outputs
+
+| PDF | Pages | Bytes | SHA-256 |
+|---|---:|---:|---|
+| Bible-Study-Guide.pdf | 1,221 | 108,854,602 | `76f11962068d8e0b430502a245c63e87d40846c783e42090ffbf0b72031d0037` |
+| Genesis-Study.pdf | 340 | 30,104,614 | `096d6d93bea9ac949c7935cc4489492a7a71d05b783178d6efb05ef25c228997` |
+| Exodus-Study.pdf | 266 | 22,865,692 | `927c7579b6fbec99b3e4115aed1e9318dd2ec9c19f13f37e409512a8858c70cf` |
+| Leviticus-Study.pdf | 248 | 16,288,068 | `e56ae9ff1eb32c45b23a945b4f4d0d7c051722264df83274a0ca13bb652b7690` |
+| Leviticus-Visual-Atlas.pdf | 21 | 763,455 | `e4ecc101bddfa0f0fd08ee9251fd17febd20931f9a4e3c6824eb7f5957b5a23a` |
+| KJV-Prophecy-Passages.pdf | 501 | 2,441,646 | `33c57d7462737e47d499d6df0106920ef3d657b13874db59e57b5e94e3ec6806` |
+
+All 2,597 pages open in both PyMuPDF 1.26.6 and pypdf 6.21.4, use Letter page
+dimensions and have embedded fonts. The complete-page checks found no near-blank
+pages, replacement/NUL characters or text outside physical page bounds. All
+5,943 expected source headings were found; body chapter destinations are checked
+separately from contents entries. All 1,067 internal links and 17 relative file
+links passed. The 1,158 external web links were counted, not fetched.
+
+Forty selected final pages were visually inspected across all six PDFs, including
+opening artwork, chapter bodies, dense prose, charts, corrected tables and final
+pages. Exact page numbers and file hashes are in the visual review record.
+All 66 `Complete` cells in each of the four reading-plan tables retain whole
+words; Leviticus page 18 also retains both `unblemished` occurrences. Two nominal
+content-margin warnings (main page 25 / Genesis page 24, the same long index
+title) were visually inspected: the text remains inside the physical page and
+is not clipped. Atlas and companion final hashes equal their initial renders,
+so their earlier inspected images apply to the identical final bytes.
+
+Machine checks cannot prove every page or table cell looks correct, every glyph
+is painted correctly, or that source teaching is accurate. Forty selected pages
+are not exhaustive visual reading of 2,597 pages. Tags are present, but no
+accessibility-conformance certification is claimed. Editorial comparisons in
+STATUS.md remain pending.
+
+### Browser, source and packaging checks
+
+Final offline checks passed all seven documents again in actual Chromium
+158.0.8127.0 / Playwright 1.62.1 at 1440×1000 and 390×844: 517 image placements,
+five font faces per document, zero network attempts/failed resources/JavaScript
+errors, and all navigation/lookup/filter/progress/import/export interactions.
+The final README mobile image was inspected. Firefox/Safari remain untested.
+
+Strict release validation passed with all six real PDFs: 10,807 references,
+117 expanded chapters / 3,605 mapped and reviewed verses, 183 opening paintings,
+609 local file links, 3,576 fragment links and five CSS asset links. The two added
+README documentation links explain the file-count increase from checkpoint 2.
+The validator's `release_ready: true` describes structural checks; PDF/browser
+review and editorial completion are distinct evidence.
+
+All 18 Node source probes and 27 Python tests pass (13 packaging boundaries,
+nine PDF QA failure cases and five renderer link cases). Packaging now stages
+indexed public source plus configured outputs, independently excludes private
+research, masters, dependencies and caches, validates in staging, records source
+provenance/output hashes and verifies exact ZIP membership, CRCs and all SHA-256
+entries. No-clobber creation, extracted-ZIP membership and repeatable archives
+are covered by synthetic tests. See [RELEASE-PACKAGING.md](RELEASE-PACKAGING.md).
+
+The 543 protected manuscript/source-data/artwork/font/diagram files checked
+against the task's starting checkpoint remain byte-identical. The six reading
+HTML documents, historical validation/coverage records and manifest are also
+unchanged. KJV checksum remains
+`ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5`.
+No new teacher research or artwork was created; the private archive was neither
+retrieved nor modified.
+
+### Evidence and reproduction
+
+- [Render report and input hashes](qa/pdf-render-2026-12-04.json)
+- [Complete-page PDF machine checks](qa/pdf-2026-12-04.json)
+- [Exact visual sample and table regression scope](qa/pdf-visual-review-2026-12-04.json)
+- [Final offline report and input hashes](qa/offline-release-2026-12-04.json)
+- [Strict structural release result](qa/structural-release-2026-12-04.json)
+
+Run from the root after the locked installation (activate `.venv` first):
+
+```bash
+python source/scripts/render_pdf.py --all --report /tmp/bible-pdf-render.json
+python source/scripts/check_pdfs.py --report /tmp/bible-pdf-qa.json --samples /tmp/bible-pdf-samples
+CHROMIUM_PATH=/path/to/installed/chromium node source/scripts/check_offline.mjs --report-dir /tmp/bible-offline-qa
+node source/scripts/validate.mjs --release --report-dir /tmp/bible-release-validation
+python -m unittest discover -s source/scripts/tests -p 'test_*.py' -v
+node --test source/scripts/tests/validate-source.test.mjs
+```
+
+The six final pairs were actually rendered in separate invocations through the
+same renderer; `--all` runs the configured pairs sequentially. Page images are
+temporary reproducible inspection aids, not new artistic source dependencies.
+Commit/push the verified source before packaging so the archive can identify a
+published source revision.
+
+## Next coordinator checkpoint
+
+1. Produce the real rebuild ZIP from the clean published checkpoint 4, verify
+   all archive members/hashes and strict validation after extraction, and check
+   its `REBUILD-PROVENANCE.json` source identity.
+2. Preserve the six PDFs and distinct rebuild ZIP; record confirmed artifact
+   references, exact archive hash and source commit in a documentation checkpoint.
+3. Complete migration review/integration and record baseline-tag provenance as
+   separate work. Establish book pilots only from a recorded integration base.

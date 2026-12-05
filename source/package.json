@@ -11,7 +11,9 @@
     "validate": "node scripts/validate.mjs",
     "validate:source": "node scripts/validate.mjs --source",
     "test:validation": "node --test scripts/tests/validate-source.test.mjs",
-    "test:offline": "node scripts/check_offline.mjs"
+    "test:offline": "node scripts/check_offline.mjs",
+    "pdf:all": "python3 scripts/render_pdf.py --all",
+    "test:pdf": "python3 scripts/check_pdfs.py"
   },
   "engines": {
     "node": ">=24.0.0 <25"
