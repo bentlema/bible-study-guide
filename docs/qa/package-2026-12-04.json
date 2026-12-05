@@ -1,0 +1,51 @@
+{
+  "complete": true,
+  "archive_filename": "Bible-Study-Guide-1.3.0-rebuild-2026-12-04.zip",
+  "archive_sha256": "279b4829b4152bf74f20f9888222ae44b87b1e2f3d4498a8cfd4e3493097728d",
+  "archive_bytes": 292022482,
+  "members": 628,
+  "uncompressed_bytes": 313260885,
+  "checksum_records_verified": 627,
+  "extracted_checksums_verified": 627,
+  "zip_crc_check": "passed",
+  "membership_matches_git_plus_generated_outputs": true,
+  "private_cache_symlink_unsafe_members": 0,
+  "deterministic_metadata": "sorted names; 2026-12-04 00:00:00; regular 0644 files",
+  "source_commit": "9de1d979154857b741279bcd55511ee9fa8fd272",
+  "source_tree": "63f3c0ab5059e343cef918657a97d353f464edd7",
+  "source_revision_verified": true,
+  "source_files_matching_git_blobs": 617,
+  "staged_validation_records": [
+    "source/data/chapter-coverage.csv",
+    "source/data/chapter-coverage.json",
+    "source/data/validation-report.json"
+  ],
+  "provenance_output_hashes_verified": 13,
+  "kjv_sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5",
+  "extracted_folder": "extracted-rebuild-2026-12-04/Bible-Study-Guide",
+  "strict_extracted_release_validation": {
+    "result": "passed",
+    "mode": "release",
+    "release_ready": true,
+    "reference_strings_checked": 10807,
+    "required_pdf_count": 6,
+    "omitted_generated_pdfs": [],
+    "report_written_outside_extracted_payload": true
+  },
+  "second_pack_reproducibility": {
+    "result": "byte-identical",
+    "archive_bytes": 292022482,
+    "sha256": "279b4829b4152bf74f20f9888222ae44b87b1e2f3d4498a8cfd4e3493097728d",
+    "direct_stream_comparison": "passed"
+  },
+  "post_validation_extracted_checksums_verified": 627,
+  "staged_record_comparison_with_source": {
+    "source/data/chapter-coverage.csv": "unchanged",
+    "source/data/chapter-coverage.json": "unchanged",
+    "source/data/validation-report.json": "refreshed in staged release"
+  },
+  "date": "2026-12-04",
+  "post_browser_extracted_checksums_verified": 627,
+  "relocated_offline_report": "docs/qa/offline-extracted-2026-12-04.json",
+  "delivery_record": "docs/qa/artifact-delivery-2026-12-04.json"
+}

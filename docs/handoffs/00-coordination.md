@@ -1,6 +1,6 @@
 # Project coordination — handoff
 
-Last updated: 2026-12-04. Scope: migration, durable context, shared integration and release coordination. Source validation, shared assembly, locked installation, offline interaction and all six PDF renders/reviews are verified; real rebuild packaging is next. Detailed work on the next three books has not started.
+Last updated: 2026-12-04. Scope: migration, durable context, shared integration and release coordination. Source validation, shared assembly, locked installation, offline interaction, all six PDF renders/reviews and checked rebuild delivery are verified. Migration integration review is next. Detailed work on the next three books has not started.
 
 ## 1. Starting version
 
@@ -12,6 +12,7 @@ Last updated: 2026-12-04. Scope: migration, durable context, shared integration 
 - Published source-validation checkpoint and shared-refactor baseline: `b03ff5aea21c500b63c047a7ac7f7f81b249ad3f`. The shared-refactor checkpoint was published as `16aff04adba6a7f643363555a854c72c94b54d12`; later coordinator checkpoints follow below.
 - Resumed dependency/browser checkpoint baseline: `16aff04adba6a7f643363555a854c72c94b54d12`; live PR #1 was still open/draft/unmerged, and the checkout was clean.
 - Published dependency/browser checkpoint and six-PDF/package preparation baseline: `dc84cacb4d627c796457eebfbeb0f58d0f42c40d`.
+- Published six-PDF/packaging source and exact rebuild archive source: `9de1d979154857b741279bcd55511ee9fa8fd272`, tree `63f3c0ab5059e343cef918657a97d353f464edd7`. The later documentation checkpoint records completed archive verification and delivery without changing this frozen snapshot.
 - Coordinator ownership: shared scripts/configuration, artwork registration, aggregate records/indexes, common HTML/CSS/navigation, edition/release metadata and project-wide documents.
 
 Read [AGENTS.md](../../AGENTS.md), [PROJECT-CONTEXT.md](../PROJECT-CONTEXT.md), [STATUS.md](../STATUS.md), [WORKFLOW.md](../WORKFLOW.md), [CONTINUITY-PLAN.md](../CONTINUITY-PLAN.md) and [source/PROJECT-PLAN.md](../../source/PROJECT-PLAN.md). Inspect branch, commit and outstanding changes before edits.
@@ -50,7 +51,7 @@ See [MIGRATION-VERIFICATION.md](../MIGRATION-VERIFICATION.md) for exact historic
 - The normal build assembles HTML without regenerating diagrams or replacing completed artwork/fonts. Existing font/license files are retained by the optional asset generator.
 - All seven HTML documents rebuilt; the six reading documents stayed byte-identical. README installation instructions changed and its long-code/hash overflow was fixed with screen-only CSS.
 - All 18 source tests passed. A new browser harness passed all seven local documents offline at 1440px and 390px widths, with 517 image placements, five loaded font faces per document, zero network/resource/JavaScript failures, and actual navigation/Scripture/filter/progress/export/import interactions in the four readers.
-- Actual Chromium version: 158.0.8127.0; Playwright 1.62.1. Selected screenshots were visually reviewed. Firefox/Safari and a complete fresh PDF distribution are not claimed.
+- Actual Chromium version: 158.0.8127.0; Playwright 1.62.1. Selected screenshots were visually reviewed. Firefox/Safari were not tested; a complete fresh PDF distribution was not claimed at that checkpoint.
 - Machine results and input hashes: `docs/qa/offline-2026-12-04.json`; commands and limitations: `docs/BUILD-DEPENDENCIES.md` and checkpoint 3 in `docs/BUILD-VALIDATION.md`.
 
 ### Verified checkpoint: six PDFs, final offline review and packaging preparation
@@ -61,11 +62,19 @@ See [MIGRATION-VERIFICATION.md](../MIGRATION-VERIFICATION.md) for exact historic
 - Final offline Chromium checks again passed all seven documents, with 517 loaded image placements, five font faces per document, no network/resource/JavaScript errors, desktop/mobile fit and all interaction checks.
 - Added shared-inventory staging/packaging, independent private/master/cache exclusions, fresh checksums, source provenance, exact ZIP membership/CRC/hash checks and atomic no-clobber output. Thirteen packaging tests, nine PDF checker tests and five renderer tests pass; the existing 18 Node source probes also pass. Four isolated renderer resource-failure probes preserved prior PDFs.
 - Strict real-output validation passes 10,807 references, 609 local files, 3,576 fragments and five CSS URLs, with all six PDFs present. Historical source reports/coverage/manifest and all 543 protected source/assets checked against the starting checkpoint remain unchanged; the six reading HTML documents are also unchanged.
-- Evidence: `docs/qa/pdf-render-2026-12-04.json`, `pdf-2026-12-04.json`, `pdf-visual-review-2026-12-04.json`, `offline-release-2026-12-04.json` and `structural-release-2026-12-04.json`. See checkpoint 4 in [BUILD-VALIDATION.md](../BUILD-VALIDATION.md). The six individual PDFs have confirmed saved artifact IDs in `docs/qa/artifact-delivery-2026-12-04.json`. Real ZIP creation/extraction and archive delivery remain the next checkpoint.
+- Evidence: `docs/qa/pdf-render-2026-12-04.json`, `pdf-2026-12-04.json`, `pdf-visual-review-2026-12-04.json`, `offline-release-2026-12-04.json` and `structural-release-2026-12-04.json`. See checkpoint 4 in [BUILD-VALIDATION.md](../BUILD-VALIDATION.md). The six individual PDFs have confirmed saved artifact IDs in `docs/qa/artifact-delivery-2026-12-04.json`. At checkpoint 4, real ZIP creation/extraction and archive delivery were next; checkpoint 5 below completes them.
+
+### Verified checkpoint: reproducible real package, extraction and delivery
+
+- Packaged clean published source `9de1d979154857b741279bcd55511ee9fa8fd272` as `Bible-Study-Guide-1.3.0-rebuild-2026-12-04.zip`: 628 files, 292,022,482 bytes, SHA-256 `279b4829b4152bf74f20f9888222ae44b87b1e2f3d4498a8cfd4e3493097728d`.
+- Independent inspection verified exact membership, safe regular files, normalized metadata, no private/cache/master/source-PDF payloads, CRCs and all 627 manifest entries. All 13 HTML/PDF output hashes and the immutable KJV match. Provenance identifies the exact Git commit/tree with all source-difference flags false.
+- A second real ZIP produced from the same checkpoint/toolchain is byte-identical by both SHA-256 and direct comparison. Source membership contains 620 files; only the staged release validation report changed from Git. Both coverage ledgers and all source files in the checkout remain unchanged.
+- Strict validation passed from a safe extraction, with all six PDFs and 10,807 checked references. All seven relocated HTML documents then passed the offline browser suite, including all four interactive readers, 517 image placements, five fonts per document and desktop/mobile fit. Development tooling and test reports stayed outside the payload. All 627 extracted hashes still matched after both checks.
+- All six PDFs and the rebuild ZIP have confirmed saved artifact IDs in `docs/qa/artifact-delivery-2026-12-04.json`. The ZIP artifact ID is `libfile_47c32e662c588191abd0e7e527d99c9a`. The historical edition archive and private preservation snapshot remain untouched; no new private research or artwork masters required backup.
+- Final evidence: `docs/qa/package-2026-12-04.json`, `docs/qa/offline-extracted-2026-12-04.json` and checkpoint 5 of [BUILD-VALIDATION.md](../BUILD-VALIDATION.md). Source `9de1d97` inside the archive intentionally predates the documentation recording its subsequent verification; do not rewrite the archive to chase its own checksum.
 
 ## 3. Outstanding work
 
-- Produce the real rebuild ZIP from a clean published source checkpoint, verify its extraction/checksums and preserve all six PDFs plus the archive. Rendering, visual/portable-link checks and packaging implementation/tests are complete; no real ZIP is claimed at checkpoint 4.
 - Migration review/merge and a baseline tag with clear provenance. Do not describe a validated existing release as a fresh rebuild.
 - Separate pilot branches/worktrees from a recorded integration commit; assign Numbers, Deuteronomy and Joshua bounded chapter milestones.
 - Ongoing teacher comparisons and other editorial gaps recorded in STATUS.md and source/PROJECT-PLAN.md.
@@ -95,9 +104,11 @@ The dependency/browser checkpoint consulted package lock metadata, the installed
 
 The six-PDF/package preparation checkpoint consulted the installed WeasyPrint 70 API, actual PDF objects/text/links and rendered page images, final offline browser results, Git source membership and the existing asset policy. It used separate worktrees for offline, PDF and packaging review. No new teacher research, original artwork or private source archive was created or consulted.
 
+The delivery checkpoint consulted the actual newly generated ZIP and extracted bytes, its checksum/provenance records, a second independent package, relocated browser output and confirmed artifact-save receipts. These establish this rebuild's delivery; they are not evidence of a new theological or teacher-series review.
+
 ## 6. Next action
 
-Continue from the current `migration/v1.3.0` head, after checking PR #1 and any subsequent changes. Commit/push the verified six-PDF/package preparation checkpoint, then package that clean published tree with the six final PDFs. Use a distinct `Bible-Study-Guide-1.3.0-rebuild-2026-12-04.zip` filename outside the source directory. Verify exact archive membership, all payload hashes, extracted strict validation and provenance; preserve the ZIP and individual PDFs, then record actual artifact identifiers/checksums in the next documentation checkpoint. Do not claim successful durable delivery until it is confirmed.
+Check the live state of PR #1 and any newer commits before selecting the next branch. The complete rebuild milestone is finished and preserved. Next review the migration integration diff and merge through the repository's applicable review process, then record baseline-tag provenance explicitly: original imported edition, rebuilt source and rebuilt archive have distinct identities. Do not attach the historical archive hash to this rebuild. PR #1 remains draft/open/unmerged at this checkpoint; no tag or merge is claimed.
 
 After the shared integration base is ready, record the actual base SHA and establish the three pilot branches/worktrees and owners. Update each book handoff before its first chapter milestone. No need to recover completed source from the old chat.
 
@@ -108,8 +119,9 @@ After the shared integration base is ready, record the actual base SHA and estab
 | Historical source/assets | Verified 1.3.0 Git import and immutable private preservation snapshot |
 | Current branch/history | [migration/v1.3.0 history](https://github.com/bentlema/bible-study-guide/commits/migration/v1.3.0) |
 | Current integration review | [PR #1](https://github.com/bentlema/bible-study-guide/pull/1), draft and unmerged at inspection |
-| New private assets from this checkpoint | None |
+| New deliverables | Six PDFs and verified versioned rebuild ZIP; exact hashes and saved artifact IDs in `docs/qa/artifact-delivery-2026-12-04.json` |
+| New private research/artwork masters from this checkpoint | None |
 | New backup automation or incremental bundle | None; use existing owner-controlled backup and authorized transfers |
-| Immediate resume dependency | Current repository access and the verified locked installation; six final PDFs have saved artifact IDs in the committed delivery record; the complete archive remains pending at checkpoint 4; historical private PDFs are needed only for original-release comparison |
+| Immediate resume dependency | Current repository and live PR state for migration review; saved rebuild ZIP/PDFs or the committed locked build process if output is needed; no need to recover the previous chat's filesystem |
 
 Future milestones must push source/documentation and save new non-Git dependencies. Update this record with actual tests, source commits, archive references and remaining gaps.

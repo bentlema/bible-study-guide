@@ -113,3 +113,11 @@ python3 -m unittest discover -s source/scripts/tests -p 'test_package_release.py
 
 These tests use synthetic PDF-header fixtures to exercise packaging boundaries.
 They do not establish successful rendering of the real six-volume edition.
+
+The actual 2026-12-04 rebuild was subsequently packaged twice from published
+source `9de1d979154857b741279bcd55511ee9fa8fd272`; both archives were byte-identical.
+All 627 payload checksums, extracted strict validation and relocated offline
+browser checks passed. See checkpoint 5 in [BUILD-VALIDATION.md](BUILD-VALIDATION.md)
+and its linked evidence for the frozen archive hash, review scope and delivery
+references. Later documentation records verification without changing that
+archive's source snapshot.

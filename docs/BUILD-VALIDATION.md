@@ -209,6 +209,7 @@ committed locks/scripts. The historical private preservation archive is unchange
 ## Checkpoint 4 — six-PDF render and release preparation, 2026-12-04
 
 Starting published checkpoint: `dc84cacb4d627c796457eebfbeb0f58d0f42c40d`.
+Published rendering/packaging source: `9de1d979154857b741279bcd55511ee9fa8fd272`.
 This milestone includes the renderer, print CSS, PDF checker, packaging code,
 README render instructions and final QA records. The six PDFs have confirmed saved artifact IDs in
 [the delivery record](qa/artifact-delivery-2026-12-04.json). The real archive and
@@ -330,12 +331,74 @@ temporary reproducible inspection aids, not new artistic source dependencies.
 Commit/push the verified source before packaging so the archive can identify a
 published source revision.
 
+## Checkpoint 5 — real package, extracted verification and delivery, 2026-12-04
+
+Archive source: clean published commit
+`9de1d979154857b741279bcd55511ee9fa8fd272`, tree
+`63f3c0ab5059e343cef918657a97d353f464edd7`.
+
+| Item | Verified result |
+|---|---|
+| Archive | `Bible-Study-Guide-1.3.0-rebuild-2026-12-04.zip` |
+| Size | 292,022,482 bytes (313,260,885 uncompressed) |
+| Membership | 628 files: 620 indexed source files, six PDFs, provenance and checksum manifests |
+| SHA-256 | `279b4829b4152bf74f20f9888222ae44b87b1e2f3d4498a8cfd4e3493097728d` |
+| Checksum manifest | All 627 payload entries verified in the ZIP and after extraction |
+| ZIP structure | Exact membership, no duplicates/unsafe paths/symlinks, CRCs passed |
+| Exclusions | No private research, masters, downloaded source PDFs, installed dependencies or caches |
+| Source identity | Exact commit/tree; `source_revision_verified: true`; all source-difference flags false |
+| Output identity | All 13 configured HTML/PDF hashes and the immutable KJV match |
+| Repeated real packaging | Second ZIP byte-identical by SHA-256 and direct byte-stream comparison |
+| Extracted strict validation | PASS; all six PDFs; 10,807 references; no errors or omitted PDFs |
+| Extracted offline interaction | All seven documents and four interactive readers passed |
+| Post-validation/browser integrity | All 627 extracted payload checksums still match |
+| Delivery | ZIP and all six PDFs saved successfully; confirmed artifact IDs recorded |
+
+Independent archive review checked the actual payload against Git membership,
+the shared inventory and exclusion rules. Of the 620 source members, 617 were
+compared directly with Git blob identities. Both coverage ledgers are also
+unchanged; only the release validation report is refreshed in the staged ZIP,
+as the provenance record documents. No tracked source report was overwritten.
+No private historical archive was accessed or modified.
+
+The second package used the same source, PDFs, Python/zlib environment, sorted
+membership, regular `0644` permissions and edition-date timestamps. This is
+observed repeatability of the complete real ZIP in the recorded environment,
+not a promise of identical PDF rendering across different operating systems.
+
+The extracted browser check used the main checkout's installed Playwright via
+`NODE_PATH`, with the target root set to the separately extracted edition.
+Development dependencies, browser binaries, reports and screenshots stayed
+outside the payload. Actual Chromium 158.0.8127.0 / Playwright 1.62.1 again
+loaded all 517 images and five font faces per document, with zero network,
+resource, JavaScript or console failures at both recorded viewport sizes.
+The extracted README's mobile commands were visually spot-checked; this adds no
+claim of exhaustive visual review. All payload checksums were verified again
+after browser execution.
+
+The ZIP is deliberately frozen at the clean source checkpoint above. This later
+documentation commit records completed verification and delivery; those later
+records are not retroactively part of that ZIP. `SHA256SUMS.txt` covers payload
+files, not itself or the enclosing archive. Keep the archive's own checksum in
+these external records to avoid a circular checksum dependency.
+
+Evidence:
+
+- [Independent archive/extraction/repeatability results](qa/package-2026-12-04.json)
+- [Relocated offline-browser results](qa/offline-extracted-2026-12-04.json)
+- [Confirmed output hashes and saved artifact references](qa/artifact-delivery-2026-12-04.json)
+
+The ZIP includes the complete editable public source, seven offline HTML files,
+six PDFs, finished paintings/diagrams/fonts, notices and build locks. It does not
+replace the separate historical private research/masters preservation snapshot.
+No new private research or original artwork was produced in this milestone.
+
 ## Next coordinator checkpoint
 
-1. Produce the real rebuild ZIP from the clean published checkpoint 4, verify
-   all archive members/hashes and strict validation after extraction, and check
-   its `REBUILD-PROVENANCE.json` source identity.
-2. Preserve the six PDFs and distinct rebuild ZIP; record confirmed artifact
-   references, exact archive hash and source commit in a documentation checkpoint.
-3. Complete migration review/integration and record baseline-tag provenance as
-   separate work. Establish book pilots only from a recorded integration base.
+1. Inspect the current live PR/branch, complete migration review/integration and
+   record baseline-tag provenance. The historical import and newly rebuilt
+   archive have distinct checksums and source identities.
+2. Establish the three pilot book branches/worktrees and owners only from a
+   recorded integration base; update each bounded chapter handoff first.
+3. Keep outstanding teacher-series comparisons and the first new private asset
+   backup/restore test explicit. The completed rebuild does not finish them.
