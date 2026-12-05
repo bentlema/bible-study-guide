@@ -1,0 +1,27 @@
+{
+  "name": "bible-study-guide",
+  "version": "1.3.0",
+  "private": true,
+  "type": "module",
+  "description": "Rebuildable offline KJV Bible Study Guide",
+  "scripts": {
+    "build": "node scripts/build.mjs && node scripts/make_companion.mjs && node scripts/make_leviticus_atlas.mjs",
+    "assets:diagrams": "python3 scripts/make_assets.py && python3 scripts/make_leviticus_visuals.py",
+    "pdf": "python3 scripts/render_pdf.py",
+    "validate": "node scripts/validate.mjs",
+    "validate:source": "node scripts/validate.mjs --source",
+    "test:validation": "node --test scripts/tests/validate-source.test.mjs",
+    "test:offline": "node scripts/check_offline.mjs",
+    "pdf:all": "python3 scripts/render_pdf.py --all",
+    "test:pdf": "python3 scripts/check_pdfs.py"
+  },
+  "engines": {
+    "node": ">=24.0.0 <25"
+  },
+  "packageManager": "npm@11.19.1",
+  "dependencies": {
+    "marked": "17.0.5",
+    "playwright": "1.62.1",
+    "sharp": "0.35.5"
+  }
+}

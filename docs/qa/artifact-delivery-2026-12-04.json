@@ -1,0 +1,82 @@
+{
+  "date": "2026-12-04",
+  "scope": "All six final PDFs and the independently verified rebuild ZIP saved successfully.",
+  "source_checkpoint_baseline": "dc84cacb4d627c796457eebfbeb0f58d0f42c40d",
+  "pdfs": [
+    {
+      "filename": "Bible-Study-Guide.pdf",
+      "artifact_id": "libfile_50b383d80a588191895a3f61ddca9bf5",
+      "saved_filename": "Bible-Study-Guide(1).pdf",
+      "saved_version": 0,
+      "status": "succeeded",
+      "sha256": "76f11962068d8e0b430502a245c63e87d40846c783e42090ffbf0b72031d0037",
+      "bytes": 108854602,
+      "pages": 1221
+    },
+    {
+      "filename": "Genesis-Study.pdf",
+      "artifact_id": "libfile_45f3c84805888191a1801533d34653cd",
+      "saved_filename": "Genesis-Study(1).pdf",
+      "saved_version": 0,
+      "status": "succeeded",
+      "sha256": "096d6d93bea9ac949c7935cc4489492a7a71d05b783178d6efb05ef25c228997",
+      "bytes": 30104614,
+      "pages": 340
+    },
+    {
+      "filename": "Exodus-Study.pdf",
+      "artifact_id": "libfile_cdf99223b674819199a21c692024b602",
+      "saved_filename": "Exodus-Study(1).pdf",
+      "saved_version": 0,
+      "status": "succeeded",
+      "sha256": "927c7579b6fbec99b3e4115aed1e9318dd2ec9c19f13f37e409512a8858c70cf",
+      "bytes": 22865692,
+      "pages": 266
+    },
+    {
+      "filename": "Leviticus-Study.pdf",
+      "artifact_id": "libfile_525999875f8c81918c69275c2eda7658",
+      "saved_filename": "Leviticus-Study(1).pdf",
+      "saved_version": 0,
+      "status": "succeeded",
+      "sha256": "e56ae9ff1eb32c45b23a945b4f4d0d7c051722264df83274a0ca13bb652b7690",
+      "bytes": 16288068,
+      "pages": 248
+    },
+    {
+      "filename": "Leviticus-Visual-Atlas.pdf",
+      "artifact_id": "libfile_b0837e26d40081918ca6ae5ac41610af",
+      "saved_filename": "Leviticus-Visual-Atlas(1).pdf",
+      "saved_version": 0,
+      "status": "succeeded",
+      "sha256": "e4ecc101bddfa0f0fd08ee9251fd17febd20931f9a4e3c6824eb7f5957b5a23a",
+      "bytes": 763455,
+      "pages": 21
+    },
+    {
+      "filename": "KJV-Prophecy-Passages.pdf",
+      "artifact_id": "libfile_774750aee2fc8191b2ee3abc0ea0da6e",
+      "saved_filename": "KJV-Prophecy-Passages(1).pdf",
+      "saved_version": 0,
+      "status": "succeeded",
+      "sha256": "33c57d7462737e47d499d6df0106920ef3d657b13874db59e57b5e94e3ec6806",
+      "bytes": 2441646,
+      "pages": 501
+    }
+  ],
+  "archive": {
+    "filename": "Bible-Study-Guide-1.3.0-rebuild-2026-12-04.zip",
+    "artifact_id": "libfile_47c32e662c588191abd0e7e527d99c9a",
+    "saved_filename": "Bible-Study-Guide-1.3.0-rebuild-2026-12-04.zip",
+    "saved_version": 0,
+    "status": "succeeded",
+    "sha256": "279b4829b4152bf74f20f9888222ae44b87b1e2f3d4498a8cfd4e3493097728d",
+    "bytes": 292022482,
+    "members": 628,
+    "source_commit": "9de1d979154857b741279bcd55511ee9fa8fd272"
+  },
+  "source_commit": "9de1d979154857b741279bcd55511ee9fa8fd272",
+  "source_tree": "63f3c0ab5059e343cef918657a97d353f464edd7",
+  "verification_record": "docs/qa/package-2026-12-04.json",
+  "archive_snapshot_note": "Archive contains the clean source checkpoint above. Subsequent Git documentation records completed archive/delivery verification; it is not retroactively part of the frozen archive."
+}

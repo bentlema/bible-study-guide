@@ -1,0 +1,360 @@
+{
+  "edition": "1.3.0",
+  "source": "source/data/TEXT-PCE.txt (KJV Pure Cambridge Edition)",
+  "generator": "source/scripts/make_leviticus_visuals.py",
+  "palette": {
+    "ink": "#163346",
+    "gold": "#b0823d",
+    "blue": "#39728b",
+    "green": "#5d7955",
+    "paper": "#fbf7ed"
+  },
+  "visuals": [
+    {
+      "filename": "leviticus-book-map.svg",
+      "title": "Leviticus: the shape of the book",
+      "caption": "Eight reading units cover all twenty-seven chapters; chapter 16 brings the sanctuary-cleansing rites into focus.",
+      "scripture_basis": [
+        "Leviticus 1–27"
+      ],
+      "chapter_placements": [],
+      "type": "structure map",
+      "limits": [
+        "This is an editorial reading outline, not an inspired division, dated timeline, or travel map."
+      ],
+      "width": 960,
+      "height": 956,
+      "text_lines": 66
+    },
+    {
+      "filename": "leviticus-five-offerings.svg",
+      "title": "The five principal offerings",
+      "caption": "The five familiar offering categories differ in their materials, purposes, and treatment; the text also provides specific alternatives.",
+      "scripture_basis": [
+        "Leviticus 1–7"
+      ],
+      "chapter_placements": [
+        1,
+        2,
+        3
+      ],
+      "type": "comparison table",
+      "limits": [
+        "The table is a guide to the principal laws, not a complete list of every occasion or exception.",
+        "Leviticus 4:31 describes sin-offering fat as a sweet savour; the usual sweet/non-sweet shorthand is not an absolute textual division.",
+        "Leviticus 5:1–13 uses trespass language while prescribing sin offerings, including a flour alternative."
+      ],
+      "width": 960,
+      "height": 966,
+      "text_lines": 69
+    },
+    {
+      "filename": "leviticus-blood-and-portions.svg",
+      "title": "Where do the blood and portions go?",
+      "caption": "A ritual comparison distinguishes blood at the outer altar, blood brought toward the sanctuary, altar burning, outside-camp burning, and priestly or shared food.",
+      "scripture_basis": [
+        "Leviticus 1–7"
+      ],
+      "chapter_placements": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "type": "ritual comparison table",
+      "limits": [
+        "This summarizes representative rites; the bird burnt offering and the poor person’s flour sin offering have distinct procedures.",
+        "A sin offering whose blood is brought into the sanctuary is not eaten (Leviticus 6:30)."
+      ],
+      "width": 960,
+      "height": 949,
+      "text_lines": 70
+    },
+    {
+      "filename": "leviticus-ritual-roles.svg",
+      "title": "Who does what in a burnt offering?",
+      "caption": "Two lanes distinguish the worshipper’s stated actions from the priests’ handling of blood, altar preparation, and altar burning.",
+      "scripture_basis": [
+        "Leviticus 1:3–9",
+        "Leviticus 1:14–17",
+        "Leviticus 2:1–3"
+      ],
+      "chapter_placements": [
+        1,
+        6
+      ],
+      "type": "two-lane ritual sequence",
+      "limits": [
+        "This cattle procedure is not a universal template for every offering.",
+        "The hand on the head is stated with acceptance and atonement in 1:4; the diagram does not assume that every hand-laying text explicitly describes transfer of sins."
+      ],
+      "width": 960,
+      "height": 1023,
+      "text_lines": 30
+    },
+    {
+      "filename": "leviticus-holiness-and-cleanness.svg",
+      "title": "Two distinctions, not one scale",
+      "caption": "Consecration and ritual cleanness answer different questions. Ordinary bodily events may require purification without implying a personal moral offense.",
+      "scripture_basis": [
+        "Leviticus 10:10–11",
+        "Leviticus 11:24–28",
+        "Leviticus 12",
+        "Leviticus 15:31",
+        "Leviticus 16:16",
+        "Leviticus 21:22",
+        "Leviticus 22:1–9"
+      ],
+      "chapter_placements": [
+        10,
+        11,
+        12,
+        15
+      ],
+      "type": "conceptual distinction diagram",
+      "limits": [
+        "Common here explains the KJV contrast unholy; it does not mean morally evil in every use.",
+        "The chart does not portray defiled holy things as an acceptable condition; sanctuary defilement requires cleansing.",
+        "Ritual classification is not a modern medical diagnosis or a measure of a person’s dignity."
+      ],
+      "width": 960,
+      "height": 942,
+      "text_lines": 37
+    },
+    {
+      "filename": "leviticus-priestly-service.svg",
+      "title": "Priestly service: preparation and boundaries",
+      "caption": "A three-stage inauguration sequence is paired with a conceptual diagram of access to the tabernacle and the inner sanctuary.",
+      "scripture_basis": [
+        "Leviticus 8–10",
+        "Leviticus 16:2–4, 12–17, 34",
+        "Leviticus 21:17–23",
+        "Hebrews 9:6–7"
+      ],
+      "chapter_placements": [
+        8,
+        9,
+        10,
+        21
+      ],
+      "type": "sequence and access schematic",
+      "limits": [
+        "Access bands are conceptual, not an architectural plan or scale drawing.",
+        "Once yearly describes the annual inner-sanctuary rite, not a claim of exactly one physical entry during that day.",
+        "The warning about wine in Leviticus 10:8–11 does not prove intoxication caused Nadab and Abihu’s deaths."
+      ],
+      "width": 960,
+      "height": 885,
+      "text_lines": 35
+    },
+    {
+      "filename": "leviticus-examination.svg",
+      "title": "Examination and re-examination",
+      "caption": "The diagram follows the initial white-spot case, including seven-day observation, a second seven-day period, and later re-examination if spreading occurs.",
+      "scripture_basis": [
+        "Leviticus 13:1–8",
+        "Leviticus 13:9–44",
+        "Leviticus 13:47–59"
+      ],
+      "chapter_placements": [
+        13
+      ],
+      "type": "branching decision flow",
+      "limits": [
+        "This diagram covers only Leviticus 13:1–8, not every skin, hair, burn, garment, or house case.",
+        "KJV leprosy here must not be automatically equated with a single modern disease.",
+        "This is an ancient priestly classification diagram, not modern medical advice."
+      ],
+      "width": 960,
+      "height": 1026,
+      "text_lines": 32
+    },
+    {
+      "filename": "leviticus-restoration.svg",
+      "title": "From healing to restored worship",
+      "caption": "The rite moves from examination outside the camp to the bird ceremony, washing and waiting, and the eighth-day offerings.",
+      "scripture_basis": [
+        "Leviticus 14:1–32",
+        "Leviticus 14:33–57"
+      ],
+      "chapter_placements": [
+        14
+      ],
+      "type": "staged restoration flow",
+      "limits": [
+        "Healing precedes the cleansing rite; the ceremony is not presented as a modern medical treatment.",
+        "The house laws in 14:33–57 are a separate case.",
+        "The released live bird is part of the purification rite; detailed Christological assignments beyond explicit New Testament teaching are typological inference."
+      ],
+      "width": 960,
+      "height": 1068,
+      "text_lines": 29
+    },
+    {
+      "filename": "leviticus-day-of-atonement.svg",
+      "title": "The Day of Atonement: one rite, two goats",
+      "caption": "The two goats have complementary roles within the people’s sin-offering provision: blood for sanctuary cleansing and a living goat bearing confessed iniquities away.",
+      "scripture_basis": [
+        "Leviticus 16:1–34",
+        "Hebrews 9:7–14, 24–28",
+        "Hebrews 13:11–12"
+      ],
+      "chapter_placements": [
+        16
+      ],
+      "type": "ritual sequence with parallel roles",
+      "limits": [
+        "This is a selective ritual sequence, not a count of physical entries into the inner sanctuary.",
+        "Leviticus 16 does not identify the scapegoat as Satan.",
+        "The Christological comparison rests on Hebrews; the diagram does not treat every ritual detail as independently decoded prophecy."
+      ],
+      "width": 960,
+      "height": 916,
+      "text_lines": 28
+    },
+    {
+      "filename": "leviticus-feast-calendar.svg",
+      "title": "The appointed times in Leviticus 23",
+      "caption": "Seven annual observances are arranged by their stated dates or counting basis; the weekly Sabbath is shown separately.",
+      "scripture_basis": [
+        "Leviticus 23:1–44"
+      ],
+      "chapter_placements": [
+        23
+      ],
+      "type": "calendar comparison table",
+      "limits": [
+        "The wave-sheaf date is stated relative to the Sabbath; the chart does not silently choose among disputed calendar interpretations.",
+        "This is not a conversion to Gregorian dates, a rapture timetable, or a prediction for a modern year.",
+        "The eighth-day assembly is distinguished from the seven days of Tabernacles."
+      ],
+      "width": 960,
+      "height": 1082,
+      "text_lines": 58
+    },
+    {
+      "filename": "leviticus-feasts-and-fulfillment.svg",
+      "title": "Feasts and fulfillment: weigh each connection",
+      "caption": "The chart identifies direct New Testament Christology and future prophetic statements while distinguishing the guide’s dispensational synthesis from explicit feast identifications.",
+      "scripture_basis": [
+        "Leviticus 23",
+        "1 Corinthians 5:7–8",
+        "1 Corinthians 15:20–23",
+        "Acts 2:1–4",
+        "1 Thessalonians 4:16–17",
+        "Hebrews 9:7–14",
+        "Romans 11:25–29",
+        "Zechariah 12:10",
+        "Zechariah 14:16–19"
+      ],
+      "chapter_placements": [
+        23
+      ],
+      "type": "evidence comparison table",
+      "limits": [
+        "The preferred pretribulational, premillennial reading is a synthesis, not a claim that Leviticus 23 explicitly dates the rapture.",
+        "An explicit resurrection firstfruits image does not, by itself, settle all ancient calendar questions.",
+        "The future significance of Atonement for Israel is an association across passages, distinct from Hebrews’ direct explanation of Christ’s sacrifice."
+      ],
+      "width": 960,
+      "height": 1094,
+      "text_lines": 54
+    },
+    {
+      "filename": "leviticus-sabbath-and-jubilee.svg",
+      "title": "Sabbath rhythms and the Jubilee",
+      "caption": "Nested counting diagrams show six-and-one rhythms and seven sabbaths of years followed by the sanctified fiftieth year, with the stated agricultural provision.",
+      "scripture_basis": [
+        "Leviticus 23:3",
+        "Leviticus 25:1–22",
+        "Deuteronomy 15:1–3"
+      ],
+      "chapter_placements": [
+        25
+      ],
+      "type": "counting and cycle diagram",
+      "limits": [
+        "This displays the stated forty-nine-year count and fiftieth-year Jubilee; it does not settle disputed reconstructions of how subsequent cycles were counted.",
+        "No historical starting date or modern Jubilee date is asserted.",
+        "The seventh-year debt release in Deuteronomy 15 is distinct from Leviticus 25’s Jubilee laws."
+      ],
+      "width": 960,
+      "height": 1142,
+      "text_lines": 68
+    },
+    {
+      "filename": "leviticus-redemption.svg",
+      "title": "Redemption: what returns, and on what terms?",
+      "caption": "A comparison of land, houses, and service shows why the Jubilee is not a blanket rule that every possession, every servant, and every debt is released in the same way.",
+      "scripture_basis": [
+        "Leviticus 25:23–55",
+        "Leviticus 27:16–25",
+        "Ruth 4:3–17",
+        "Hebrews 2:14–17",
+        "1 Peter 1:18–19",
+        "Galatians 3:13–14"
+      ],
+      "chapter_placements": [
+        25,
+        27
+      ],
+      "type": "legal distinctions and typology table",
+      "limits": [
+        "The chart describes ancient Israelite covenant law; it does not endorse the institution of slavery.",
+        "Foreign bondservants in 25:44–46 are not included in the same Israelite Jubilee-release rule.",
+        "Vowed fields in Leviticus 27 have additional rules and must not be treated as ordinary land sales.",
+        "The Christ connection is theological typology supported by the cited New Testament texts, not an exact identity of every civil provision."
+      ],
+      "width": 960,
+      "height": 898,
+      "text_lines": 50
+    },
+    {
+      "filename": "leviticus-covenant-outcomes.svg",
+      "title": "Leviticus 26: covenant outcomes",
+      "caption": "A branching comparison follows blessings for obedience, increasingly severe covenant discipline after repeated refusal, and the promises of covenant remembrance.",
+      "scripture_basis": [
+        "Leviticus 26:1–46",
+        "2 Chronicles 36:20–21",
+        "Romans 11:25–29"
+      ],
+      "chapter_placements": [
+        26
+      ],
+      "type": "branching covenant sequence",
+      "limits": [
+        "The sanctions address Israel under the covenant; the chart does not turn them into a mechanical promise of wealth or health to every believer.",
+        "The repeated sevenfold language is not, by itself, a formula for assigning modern prophetic dates.",
+        "The future national-restoration connection is the guide’s dispensational reading in conversation with Romans 11; it is distinguished from the direct statements of Leviticus 26."
+      ],
+      "width": 960,
+      "height": 977,
+      "text_lines": 46
+    },
+    {
+      "filename": "leviticus-and-hebrews.svg",
+      "title": "Leviticus and the better work of Christ",
+      "caption": "Six explicit comparisons in Hebrews connect Levitical priesthood and sacrifice to the living High Priest, His own blood, heavenly access, and His once-for-all offering.",
+      "scripture_basis": [
+        "Leviticus 4:11–12",
+        "Leviticus 16",
+        "Hebrews 7:23–28",
+        "Hebrews 9:1–14, 24–28",
+        "Hebrews 10:1–22",
+        "Hebrews 13:11–13"
+      ],
+      "chapter_placements": [
+        16,
+        17
+      ],
+      "type": "canonical comparison table",
+      "limits": [
+        "The comparisons are anchored in Hebrews; they do not license an invented prophetic meaning for every material, number, or movement.",
+        "The Levitical rites had their commanded covenant function, while Hebrews distinguishes that function from Christ’s completed work."
+      ],
+      "width": 960,
+      "height": 1106,
+      "text_lines": 57
+    }
+  ]
+}

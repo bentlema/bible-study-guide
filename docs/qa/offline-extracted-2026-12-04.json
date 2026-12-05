@@ -1,0 +1,534 @@
+{
+  "edition": "1.3.0",
+  "method": "Fresh browser contexts; file:// documents; browser network offline; actual UI controls; desktop and mobile geometry. Screenshots require separate visual review.",
+  "playwright_version": "1.62.1",
+  "html_inventory": [
+    "index.html",
+    "Genesis-Study.html",
+    "Exodus-Study.html",
+    "Leviticus-Study.html",
+    "Leviticus-Visual-Atlas.html",
+    "KJV-Prophecy-Passages.html",
+    "README.html"
+  ],
+  "viewports": [
+    {
+      "width": 1440,
+      "height": 1000
+    },
+    {
+      "width": 390,
+      "height": 844
+    }
+  ],
+  "documents": [
+    {
+      "file": "index.html",
+      "stem": "index",
+      "sha256": "c03c8e1a2d6bbdcc301ec877c618ad81226cbe65fecd42b7660064f3a3dc9975",
+      "checks": [
+        "file:// loading with network offline, all local images and five bundled fonts",
+        "book navigation and search",
+        "offline Scripture ranges, invalid-range message, chapter selector, final canonical chapter",
+        "Scripture modal content and keyboard/button dismissal",
+        "passage-register combined filters, no-result state, clear and count",
+        "local reading-progress persistence and JSON export/import",
+        "mobile Scripture modal fits viewport",
+        "desktop and mobile document widths fit viewport"
+      ],
+      "errors": [],
+      "network_attempts": [],
+      "failed_requests": [],
+      "console_errors": [],
+      "resources": {
+        "online": false,
+        "image_count": 302,
+        "missing_images": [],
+        "font_faces": [
+          {
+            "family": "GuideSerif",
+            "style": "normal",
+            "weight": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "GuideSerif",
+            "style": "normal",
+            "weight": "700",
+            "status": "loaded"
+          },
+          {
+            "family": "GuideSerif",
+            "style": "italic",
+            "weight": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "GuideSans",
+            "style": "normal",
+            "weight": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "GuideSans",
+            "style": "normal",
+            "weight": "700",
+            "status": "loaded"
+          }
+        ],
+        "loaded_stylesheets": [
+          "assets/style.css"
+        ]
+      },
+      "desktop": {
+        "viewport_width": 1440,
+        "document_width": 1440,
+        "horizontal_overflow": false,
+        "overflowing_elements": []
+      },
+      "register_entries": 1313,
+      "mobile": {
+        "viewport_width": 390,
+        "document_width": 390,
+        "horizontal_overflow": false,
+        "overflowing_elements": []
+      },
+      "status": "PASS"
+    },
+    {
+      "file": "Genesis-Study.html",
+      "stem": "Genesis-Study",
+      "sha256": "fadbcb46528dbffb34ece49e2243ac55c95acc7f97fbd5343cb3e369d85a7085",
+      "checks": [
+        "file:// loading with network offline, all local images and five bundled fonts",
+        "book navigation and search",
+        "offline Scripture ranges, invalid-range message, chapter selector, final canonical chapter",
+        "Scripture modal content and keyboard/button dismissal",
+        "passage-register combined filters, no-result state, clear and count",
+        "local reading-progress persistence and JSON export/import",
+        "mobile Scripture modal fits viewport",
+        "desktop and mobile document widths fit viewport"
+      ],
+      "errors": [],
+      "network_attempts": [],
+      "failed_requests": [],
+      "console_errors": [],
+      "resources": {
+        "online": false,
+        "image_count": 75,
+        "missing_images": [],
+        "font_faces": [
+          {
+            "family": "GuideSerif",
+            "style": "normal",
+            "weight": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "GuideSerif",
+            "style": "normal",
+            "weight": "700",
+            "status": "loaded"
+          },
+          {
+            "family": "GuideSerif",
+            "style": "italic",
+            "weight": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "GuideSans",
+            "style": "normal",
+            "weight": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "GuideSans",
+            "style": "normal",
+            "weight": "700",
+            "status": "loaded"
+          }
+        ],
+        "loaded_stylesheets": [
+          "assets/style.css"
+        ]
+      },
+      "desktop": {
+        "viewport_width": 1440,
+        "document_width": 1440,
+        "horizontal_overflow": false,
+        "overflowing_elements": []
+      },
+      "register_entries": 271,
+      "mobile": {
+        "viewport_width": 390,
+        "document_width": 390,
+        "horizontal_overflow": false,
+        "overflowing_elements": []
+      },
+      "status": "PASS"
+    },
+    {
+      "file": "Exodus-Study.html",
+      "stem": "Exodus-Study",
+      "sha256": "186e5d22a3ce00e0200a2a89d355e4f70cfff9c68718c05fd7a1d38f1a5b4829",
+      "checks": [
+        "file:// loading with network offline, all local images and five bundled fonts",
+        "book navigation and search",
+        "offline Scripture ranges, invalid-range message, chapter selector, final canonical chapter",
+        "Scripture modal content and keyboard/button dismissal",
+        "passage-register combined filters, no-result state, clear and count",
+        "local reading-progress persistence and JSON export/import",
+        "mobile Scripture modal fits viewport",
+        "desktop and mobile document widths fit viewport"
+      ],
+      "errors": [],
+      "network_attempts": [],
+      "failed_requests": [],
+      "console_errors": [],
+      "resources": {
+        "online": false,
+        "image_count": 63,
+        "missing_images": [],
+        "font_faces": [
+          {
+            "family": "GuideSerif",
+            "style": "normal",
+            "weight": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "GuideSerif",
+            "style": "normal",
+            "weight": "700",
+            "status": "loaded"
+          },
+          {
+            "family": "GuideSerif",
+            "style": "italic",
+            "weight": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "GuideSans",
+            "style": "normal",
+            "weight": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "GuideSans",
+            "style": "normal",
+            "weight": "700",
+            "status": "loaded"
+          }
+        ],
+        "loaded_stylesheets": [
+          "assets/style.css"
+        ]
+      },
+      "desktop": {
+        "viewport_width": 1440,
+        "document_width": 1440,
+        "horizontal_overflow": false,
+        "overflowing_elements": []
+      },
+      "register_entries": 210,
+      "mobile": {
+        "viewport_width": 390,
+        "document_width": 390,
+        "horizontal_overflow": false,
+        "overflowing_elements": []
+      },
+      "status": "PASS"
+    },
+    {
+      "file": "Leviticus-Study.html",
+      "stem": "Leviticus-Study",
+      "sha256": "6b84a1860fecca8fc3e1c1481b2a87dc812522f4315a4df1bddda52862dc1207",
+      "checks": [
+        "file:// loading with network offline, all local images and five bundled fonts",
+        "book navigation and search",
+        "offline Scripture ranges, invalid-range message, chapter selector, final canonical chapter",
+        "Scripture modal content and keyboard/button dismissal",
+        "passage-register combined filters, no-result state, clear and count",
+        "local reading-progress persistence and JSON export/import",
+        "mobile Scripture modal fits viewport",
+        "desktop and mobile document widths fit viewport"
+      ],
+      "errors": [],
+      "network_attempts": [],
+      "failed_requests": [],
+      "console_errors": [],
+      "resources": {
+        "online": false,
+        "image_count": 61,
+        "missing_images": [],
+        "font_faces": [
+          {
+            "family": "GuideSerif",
+            "style": "normal",
+            "weight": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "GuideSerif",
+            "style": "normal",
+            "weight": "700",
+            "status": "loaded"
+          },
+          {
+            "family": "GuideSerif",
+            "style": "italic",
+            "weight": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "GuideSans",
+            "style": "normal",
+            "weight": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "GuideSans",
+            "style": "normal",
+            "weight": "700",
+            "status": "loaded"
+          }
+        ],
+        "loaded_stylesheets": [
+          "assets/style.css"
+        ]
+      },
+      "desktop": {
+        "viewport_width": 1440,
+        "document_width": 1440,
+        "horizontal_overflow": false,
+        "overflowing_elements": []
+      },
+      "register_entries": 179,
+      "mobile": {
+        "viewport_width": 390,
+        "document_width": 390,
+        "horizontal_overflow": false,
+        "overflowing_elements": []
+      },
+      "status": "PASS"
+    },
+    {
+      "file": "Leviticus-Visual-Atlas.html",
+      "stem": "Leviticus-Visual-Atlas",
+      "sha256": "acaeeb94693edc6419cc73935cddf084ef55531af66850e59d4fb799541a270e",
+      "checks": [
+        "file:// loading with network offline, all local images and five bundled fonts",
+        "desktop and mobile document widths fit viewport"
+      ],
+      "errors": [],
+      "network_attempts": [],
+      "failed_requests": [],
+      "console_errors": [],
+      "resources": {
+        "online": false,
+        "image_count": 16,
+        "missing_images": [],
+        "font_faces": [
+          {
+            "family": "GuideSerif",
+            "style": "normal",
+            "weight": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "GuideSerif",
+            "style": "normal",
+            "weight": "700",
+            "status": "loaded"
+          },
+          {
+            "family": "GuideSerif",
+            "style": "italic",
+            "weight": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "GuideSans",
+            "style": "normal",
+            "weight": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "GuideSans",
+            "style": "normal",
+            "weight": "700",
+            "status": "loaded"
+          }
+        ],
+        "loaded_stylesheets": [
+          "assets/style.css"
+        ]
+      },
+      "desktop": {
+        "viewport_width": 1440,
+        "document_width": 1440,
+        "horizontal_overflow": false,
+        "overflowing_elements": []
+      },
+      "mobile": {
+        "viewport_width": 390,
+        "document_width": 390,
+        "horizontal_overflow": false,
+        "overflowing_elements": []
+      },
+      "status": "PASS"
+    },
+    {
+      "file": "KJV-Prophecy-Passages.html",
+      "stem": "KJV-Prophecy-Passages",
+      "sha256": "0e496cf4cb8033c244cf1c3e32708f7ecbd56003293a85d0e41728b10cf9aefe",
+      "checks": [
+        "file:// loading with network offline, all local images and five bundled fonts",
+        "desktop and mobile document widths fit viewport"
+      ],
+      "errors": [],
+      "network_attempts": [],
+      "failed_requests": [],
+      "console_errors": [],
+      "resources": {
+        "online": false,
+        "image_count": 0,
+        "missing_images": [],
+        "font_faces": [
+          {
+            "family": "GuideSerif",
+            "style": "normal",
+            "weight": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "GuideSerif",
+            "style": "normal",
+            "weight": "700",
+            "status": "loaded"
+          },
+          {
+            "family": "GuideSerif",
+            "style": "italic",
+            "weight": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "GuideSans",
+            "style": "normal",
+            "weight": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "GuideSans",
+            "style": "normal",
+            "weight": "700",
+            "status": "loaded"
+          }
+        ],
+        "loaded_stylesheets": [
+          "assets/style.css"
+        ]
+      },
+      "desktop": {
+        "viewport_width": 1440,
+        "document_width": 1440,
+        "horizontal_overflow": false,
+        "overflowing_elements": []
+      },
+      "mobile": {
+        "viewport_width": 390,
+        "document_width": 390,
+        "horizontal_overflow": false,
+        "overflowing_elements": []
+      },
+      "status": "PASS"
+    },
+    {
+      "file": "README.html",
+      "stem": "README",
+      "sha256": "e99ad62c40133a9738770bb4b56e2f96576a34f7e7c4b6e0e6d613aaa2de951c",
+      "checks": [
+        "file:// loading with network offline, all local images and five bundled fonts",
+        "desktop and mobile document widths fit viewport"
+      ],
+      "errors": [],
+      "network_attempts": [],
+      "failed_requests": [],
+      "console_errors": [],
+      "resources": {
+        "online": false,
+        "image_count": 0,
+        "missing_images": [],
+        "font_faces": [
+          {
+            "family": "GuideSerif",
+            "style": "normal",
+            "weight": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "GuideSerif",
+            "style": "normal",
+            "weight": "700",
+            "status": "loaded"
+          },
+          {
+            "family": "GuideSerif",
+            "style": "italic",
+            "weight": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "GuideSans",
+            "style": "normal",
+            "weight": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "GuideSans",
+            "style": "normal",
+            "weight": "700",
+            "status": "loaded"
+          }
+        ],
+        "loaded_stylesheets": [
+          "assets/style.css"
+        ]
+      },
+      "desktop": {
+        "viewport_width": 1440,
+        "document_width": 1440,
+        "horizontal_overflow": false,
+        "overflowing_elements": []
+      },
+      "mobile": {
+        "viewport_width": 390,
+        "document_width": 390,
+        "horizontal_overflow": false,
+        "overflowing_elements": []
+      },
+      "status": "PASS"
+    }
+  ],
+  "limitations": [
+    "Chromium only; no claim of Safari or Firefox verification.",
+    "Geometry and loaded-resource checks do not replace visual review of screenshots or PDFs."
+  ],
+  "reading_asset_sha256": {
+    "assets/app.js": "d1272a6f1bf2013af78d3c5514268b4c5cac4285f84e3f878beb4ae9e731068c",
+    "assets/style.css": "e41c8cf708f0b1b7af4d8cbc1e9b07ef5afad0773a64dcdb7eeed825bb7960f8",
+    "assets/guide-data.js": "c7d43aa49d50a16aebcbd49896b4b723de14dea0f9e08c30f65a6eb5d6024b01",
+    "assets/kjv-data.js": "bb35796b232a41e23c8e323092873a45889063383ce5d44ebc70a34d4b20e26d"
+  },
+  "browser_version": "158.0.8127.0",
+  "status": "PASS",
+  "verification_date": "2026-12-04",
+  "scope": "Relocated extraction of the verified rebuild ZIP; development tools remained outside the payload.",
+  "archive_sha256": "279b4829b4152bf74f20f9888222ae44b87b1e2f3d4498a8cfd4e3493097728d",
+  "source_commit": "9de1d979154857b741279bcd55511ee9fa8fd272",
+  "post_browser_payload_checksums_verified": 627,
+  "visual_spot_check": "Extracted README commands at mobile width; same readable --all command/link and contained scrolling. This does not add exhaustive visual page coverage."
+}

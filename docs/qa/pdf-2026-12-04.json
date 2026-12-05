@@ -1,0 +1,789 @@
+{
+  "schema_version": 1,
+  "edition": "1.3.0",
+  "scope": "all configured PDFs",
+  "environment": {
+    "PyMuPDF": "1.26.6",
+    "pypdf": "6.21.4"
+  },
+  "limitations": [
+    "Machine checks do not establish visual correctness; inspect sample PNGs separately.",
+    "Heading presence is an extracted-text check, not an independent full-content editorial audit.",
+    "Physical text bounds can expose clipping but do not detect every overlap or hidden element.",
+    "Embedded fonts and absence of replacement characters do not prove every painted glyph is correct.",
+    "External source links are recorded but never fetched; accessibility tags are not certified.",
+    "Selected samples do not constitute visual inspection of every page."
+  ],
+  "visual_review": "pending; inspect selected PNGs separately",
+  "volumes": [
+    {
+      "pdf": "Bible-Study-Guide.pdf",
+      "html": "index.html",
+      "label": "Bible Study Guide",
+      "errors": {},
+      "warnings": {
+        "content_margin_candidates": {
+          "count": 1,
+          "examples": [
+            {
+              "page": 25,
+              "words": 1
+            }
+          ]
+        }
+      },
+      "bytes": 108854602,
+      "sha256": "76f11962068d8e0b430502a245c63e87d40846c783e42090ffbf0b72031d0037",
+      "pages": 1221,
+      "tag_tree_present": true,
+      "outline_entries": 3238,
+      "named_destinations": 2042,
+      "source_heading_count": 3238,
+      "source_headings_found": 3238,
+      "expanded_chapter_headings": 117,
+      "atlas_chart_headings": 0,
+      "scripture_chapter_headings": 0,
+      "fonts": [
+        {
+          "name": "QMDWHU+GuideSans",
+          "type": "Type0",
+          "format": "ttf",
+          "embedded_bytes": 38204
+        },
+        {
+          "name": "YTOYVU+GuideSerif-Bold",
+          "type": "Type0",
+          "format": "ttf",
+          "embedded_bytes": 27272
+        },
+        {
+          "name": "FXYJHF+GuideSans-Bold",
+          "type": "Type0",
+          "format": "ttf",
+          "embedded_bytes": 37676
+        },
+        {
+          "name": "MQMPWZ+GuideSerif",
+          "type": "Type0",
+          "format": "ttf",
+          "embedded_bytes": 28556
+        },
+        {
+          "name": "CSFDJY+GuideSerif-Italic",
+          "type": "Type0",
+          "format": "ttf",
+          "embedded_bytes": 24428
+        },
+        {
+          "name": "IKCJUC+DejaVu-Sans-Mono",
+          "type": "Type0",
+          "format": "ttf",
+          "embedded_bytes": 3660
+        }
+      ],
+      "links": {
+        "internal": 623,
+        "external_web": 495,
+        "relative_file": 6,
+        "other": 0
+      },
+      "samples": [
+        {
+          "page": 1,
+          "reasons": [
+            "image placement",
+            "opening"
+          ],
+          "png": "Bible-Study-Guide/page-0001.png"
+        },
+        {
+          "page": 2,
+          "reasons": [
+            "opening transition"
+          ],
+          "png": "Bible-Study-Guide/page-0002.png"
+        },
+        {
+          "page": 25,
+          "reasons": [
+            "text near or outside content margins"
+          ],
+          "png": "Bible-Study-Guide/page-0025.png"
+        },
+        {
+          "page": 27,
+          "reasons": [
+            "expanded_chapter: Genesis 1: The Creator, His Word, and His World"
+          ],
+          "png": "Bible-Study-Guide/page-0027.png"
+        },
+        {
+          "page": 28,
+          "reasons": [
+            "chapter or chart continuation"
+          ],
+          "png": "Bible-Study-Guide/page-0028.png"
+        },
+        {
+          "page": 285,
+          "reasons": [
+            "expanded_chapter: Exodus 9: Judgment, mercy, and the purpose of Pharaoh's resistance"
+          ],
+          "png": "Bible-Study-Guide/page-0285.png"
+        },
+        {
+          "page": 569,
+          "reasons": [
+            "expanded_chapter: Leviticus 27: Vows, Redemption, and What Belongs to the LORD"
+          ],
+          "png": "Bible-Study-Guide/page-0569.png"
+        },
+        {
+          "page": 1212,
+          "reasons": [
+            "dense vector/table geometry"
+          ],
+          "png": "Bible-Study-Guide/page-1212.png"
+        },
+        {
+          "page": 1218,
+          "reasons": [
+            "dense text"
+          ],
+          "png": "Bible-Study-Guide/page-1218.png"
+        },
+        {
+          "page": 1221,
+          "reasons": [
+            "final page"
+          ],
+          "png": "Bible-Study-Guide/page-1221.png"
+        }
+      ],
+      "machine_checks_passed": true
+    },
+    {
+      "pdf": "Genesis-Study.pdf",
+      "html": "Genesis-Study.html",
+      "label": "Genesis study",
+      "errors": {},
+      "warnings": {
+        "content_margin_candidates": {
+          "count": 1,
+          "examples": [
+            {
+              "page": 24,
+              "words": 1
+            }
+          ]
+        }
+      },
+      "bytes": 30104614,
+      "sha256": "096d6d93bea9ac949c7935cc4489492a7a71d05b783178d6efb05ef25c228997",
+      "pages": 340,
+      "tag_tree_present": true,
+      "outline_entries": 766,
+      "named_destinations": 544,
+      "source_heading_count": 766,
+      "source_headings_found": 766,
+      "expanded_chapter_headings": 50,
+      "atlas_chart_headings": 0,
+      "scripture_chapter_headings": 0,
+      "fonts": [
+        {
+          "name": "QMDWHU+GuideSans",
+          "type": "Type0",
+          "format": "ttf",
+          "embedded_bytes": 38204
+        },
+        {
+          "name": "YTOYVU+GuideSerif-Bold",
+          "type": "Type0",
+          "format": "ttf",
+          "embedded_bytes": 26720
+        },
+        {
+          "name": "FXYJHF+GuideSans-Bold",
+          "type": "Type0",
+          "format": "ttf",
+          "embedded_bytes": 37264
+        },
+        {
+          "name": "MQMPWZ+GuideSerif",
+          "type": "Type0",
+          "format": "ttf",
+          "embedded_bytes": 28280
+        },
+        {
+          "name": "CSFDJY+GuideSerif-Italic",
+          "type": "Type0",
+          "format": "ttf",
+          "embedded_bytes": 4436
+        },
+        {
+          "name": "IKCJUC+DejaVu-Sans-Mono",
+          "type": "Type0",
+          "format": "ttf",
+          "embedded_bytes": 3660
+        }
+      ],
+      "links": {
+        "internal": 156,
+        "external_web": 444,
+        "relative_file": 3,
+        "other": 0
+      },
+      "samples": [
+        {
+          "page": 1,
+          "reasons": [
+            "image placement",
+            "opening"
+          ],
+          "png": "Genesis-Study/page-0001.png"
+        },
+        {
+          "page": 2,
+          "reasons": [
+            "opening transition"
+          ],
+          "png": "Genesis-Study/page-0002.png"
+        },
+        {
+          "page": 24,
+          "reasons": [
+            "text near or outside content margins"
+          ],
+          "png": "Genesis-Study/page-0024.png"
+        },
+        {
+          "page": 26,
+          "reasons": [
+            "expanded_chapter: Genesis 1: The Creator, His Word, and His World"
+          ],
+          "png": "Genesis-Study/page-0026.png"
+        },
+        {
+          "page": 27,
+          "reasons": [
+            "chapter or chart continuation"
+          ],
+          "png": "Genesis-Study/page-0027.png"
+        },
+        {
+          "page": 126,
+          "reasons": [
+            "expanded_chapter: Genesis 26: Isaac receives the covenant and finds room to dwell"
+          ],
+          "png": "Genesis-Study/page-0126.png"
+        },
+        {
+          "page": 223,
+          "reasons": [
+            "expanded_chapter: Genesis 50: God\u2019s good purpose and the promise of visitation"
+          ],
+          "png": "Genesis-Study/page-0223.png"
+        },
+        {
+          "page": 331,
+          "reasons": [
+            "dense vector/table geometry"
+          ],
+          "png": "Genesis-Study/page-0331.png"
+        },
+        {
+          "page": 337,
+          "reasons": [
+            "dense text"
+          ],
+          "png": "Genesis-Study/page-0337.png"
+        },
+        {
+          "page": 340,
+          "reasons": [
+            "final page"
+          ],
+          "png": "Genesis-Study/page-0340.png"
+        }
+      ],
+      "machine_checks_passed": true
+    },
+    {
+      "pdf": "Exodus-Study.pdf",
+      "html": "Exodus-Study.html",
+      "label": "Exodus study",
+      "errors": {},
+      "warnings": {},
+      "bytes": 22865692,
+      "sha256": "927c7579b6fbec99b3e4115aed1e9318dd2ec9c19f13f37e409512a8858c70cf",
+      "pages": 266,
+      "tag_tree_present": true,
+      "outline_entries": 700,
+      "named_destinations": 528,
+      "source_heading_count": 700,
+      "source_headings_found": 700,
+      "expanded_chapter_headings": 40,
+      "atlas_chart_headings": 0,
+      "scripture_chapter_headings": 0,
+      "fonts": [
+        {
+          "name": "QMDWHU+GuideSans",
+          "type": "Type0",
+          "format": "ttf",
+          "embedded_bytes": 38204
+        },
+        {
+          "name": "YTOYVU+GuideSerif-Bold",
+          "type": "Type0",
+          "format": "ttf",
+          "embedded_bytes": 27048
+        },
+        {
+          "name": "FXYJHF+GuideSans-Bold",
+          "type": "Type0",
+          "format": "ttf",
+          "embedded_bytes": 36856
+        },
+        {
+          "name": "MQMPWZ+GuideSerif",
+          "type": "Type0",
+          "format": "ttf",
+          "embedded_bytes": 28268
+        },
+        {
+          "name": "CSFDJY+GuideSerif-Italic",
+          "type": "Type0",
+          "format": "ttf",
+          "embedded_bytes": 23512
+        },
+        {
+          "name": "IKCJUC+DejaVu-Sans-Mono",
+          "type": "Type0",
+          "format": "ttf",
+          "embedded_bytes": 3660
+        }
+      ],
+      "links": {
+        "internal": 123,
+        "external_web": 103,
+        "relative_file": 3,
+        "other": 0
+      },
+      "samples": [
+        {
+          "page": 1,
+          "reasons": [
+            "image placement",
+            "opening"
+          ],
+          "png": "Exodus-Study/page-0001.png"
+        },
+        {
+          "page": 2,
+          "reasons": [
+            "opening transition"
+          ],
+          "png": "Exodus-Study/page-0002.png"
+        },
+        {
+          "page": 18,
+          "reasons": [
+            "expanded_chapter: Exodus 1: The promised family under Pharaoh's oppression"
+          ],
+          "png": "Exodus-Study/page-0018.png"
+        },
+        {
+          "page": 19,
+          "reasons": [
+            "chapter or chart continuation"
+          ],
+          "png": "Exodus-Study/page-0019.png"
+        },
+        {
+          "page": 99,
+          "reasons": [
+            "expanded_chapter: Exodus 21: Justice, servants, injury, and responsibility"
+          ],
+          "png": "Exodus-Study/page-0099.png"
+        },
+        {
+          "page": 177,
+          "reasons": [
+            "expanded_chapter: Exodus 40: The glory fills the dwelling and leads the redeemed people"
+          ],
+          "png": "Exodus-Study/page-0177.png"
+        },
+        {
+          "page": 257,
+          "reasons": [
+            "dense vector/table geometry"
+          ],
+          "png": "Exodus-Study/page-0257.png"
+        },
+        {
+          "page": 263,
+          "reasons": [
+            "dense text"
+          ],
+          "png": "Exodus-Study/page-0263.png"
+        },
+        {
+          "page": 266,
+          "reasons": [
+            "final page"
+          ],
+          "png": "Exodus-Study/page-0266.png"
+        }
+      ],
+      "machine_checks_passed": true
+    },
+    {
+      "pdf": "Leviticus-Study.pdf",
+      "html": "Leviticus-Study.html",
+      "label": "Leviticus study",
+      "errors": {},
+      "warnings": {},
+      "bytes": 16288068,
+      "sha256": "e56ae9ff1eb32c45b23a945b4f4d0d7c051722264df83274a0ca13bb652b7690",
+      "pages": 248,
+      "tag_tree_present": true,
+      "outline_entries": 541,
+      "named_destinations": 388,
+      "source_heading_count": 541,
+      "source_headings_found": 541,
+      "expanded_chapter_headings": 27,
+      "atlas_chart_headings": 0,
+      "scripture_chapter_headings": 0,
+      "fonts": [
+        {
+          "name": "QMDWHU+GuideSans",
+          "type": "Type0",
+          "format": "ttf",
+          "embedded_bytes": 38204
+        },
+        {
+          "name": "YTOYVU+GuideSerif-Bold",
+          "type": "Type0",
+          "format": "ttf",
+          "embedded_bytes": 26488
+        },
+        {
+          "name": "FXYJHF+GuideSans-Bold",
+          "type": "Type0",
+          "format": "ttf",
+          "embedded_bytes": 37448
+        },
+        {
+          "name": "MQMPWZ+GuideSerif",
+          "type": "Type0",
+          "format": "ttf",
+          "embedded_bytes": 28396
+        },
+        {
+          "name": "CSFDJY+GuideSerif-Italic",
+          "type": "Type0",
+          "format": "ttf",
+          "embedded_bytes": 3948
+        },
+        {
+          "name": "IKCJUC+DejaVu-Sans-Mono",
+          "type": "Type0",
+          "format": "ttf",
+          "embedded_bytes": 3660
+        }
+      ],
+      "links": {
+        "internal": 84,
+        "external_web": 116,
+        "relative_file": 5,
+        "other": 0
+      },
+      "samples": [
+        {
+          "page": 1,
+          "reasons": [
+            "image placement",
+            "opening"
+          ],
+          "png": "Leviticus-Study/page-0001.png"
+        },
+        {
+          "page": 2,
+          "reasons": [
+            "opening transition"
+          ],
+          "png": "Leviticus-Study/page-0002.png"
+        },
+        {
+          "page": 17,
+          "reasons": [
+            "expanded_chapter: Leviticus 1: An accepted offering before a holy God"
+          ],
+          "png": "Leviticus-Study/page-0017.png"
+        },
+        {
+          "page": 18,
+          "reasons": [
+            "chapter or chart continuation"
+          ],
+          "png": "Leviticus-Study/page-0018.png"
+        },
+        {
+          "page": 83,
+          "reasons": [
+            "expanded_chapter: Leviticus 14: The way back into the camp"
+          ],
+          "png": "Leviticus-Study/page-0083.png"
+        },
+        {
+          "page": 162,
+          "reasons": [
+            "expanded_chapter: Leviticus 27: Vows, Redemption, and What Belongs to the LORD"
+          ],
+          "png": "Leviticus-Study/page-0162.png"
+        },
+        {
+          "page": 239,
+          "reasons": [
+            "dense vector/table geometry"
+          ],
+          "png": "Leviticus-Study/page-0239.png"
+        },
+        {
+          "page": 245,
+          "reasons": [
+            "dense text"
+          ],
+          "png": "Leviticus-Study/page-0245.png"
+        },
+        {
+          "page": 248,
+          "reasons": [
+            "final page"
+          ],
+          "png": "Leviticus-Study/page-0248.png"
+        }
+      ],
+      "machine_checks_passed": true
+    },
+    {
+      "pdf": "Leviticus-Visual-Atlas.pdf",
+      "html": "Leviticus-Visual-Atlas.html",
+      "label": "Leviticus visual atlas",
+      "errors": {},
+      "warnings": {},
+      "bytes": 763455,
+      "sha256": "e4ecc101bddfa0f0fd08ee9251fd17febd20931f9a4e3c6824eb7f5957b5a23a",
+      "pages": 21,
+      "tag_tree_present": true,
+      "outline_entries": 33,
+      "named_destinations": 32,
+      "source_heading_count": 33,
+      "source_headings_found": 33,
+      "expanded_chapter_headings": 0,
+      "atlas_chart_headings": 15,
+      "scripture_chapter_headings": 0,
+      "fonts": [
+        {
+          "name": "FXYJHF+GuideSans-Bold",
+          "type": "Type0",
+          "format": "ttf",
+          "embedded_bytes": 25020
+        },
+        {
+          "name": "MQMPWZ+GuideSerif",
+          "type": "Type0",
+          "format": "ttf",
+          "embedded_bytes": 27768
+        },
+        {
+          "name": "QMDWHU+GuideSans",
+          "type": "Type0",
+          "format": "ttf",
+          "embedded_bytes": 23964
+        },
+        {
+          "name": "YTOYVU+GuideSerif-Bold",
+          "type": "Type0",
+          "format": "ttf",
+          "embedded_bytes": 2104
+        }
+      ],
+      "links": {
+        "internal": 15,
+        "external_web": 0,
+        "relative_file": 0,
+        "other": 0
+      },
+      "samples": [
+        {
+          "page": 1,
+          "reasons": [
+            "image placement",
+            "opening"
+          ],
+          "png": "Leviticus-Visual-Atlas/page-0001.png"
+        },
+        {
+          "page": 2,
+          "reasons": [
+            "atlas_chart: Leviticus: the shape of the book",
+            "dense vector/table geometry",
+            "opening transition"
+          ],
+          "png": "Leviticus-Visual-Atlas/page-0002.png"
+        },
+        {
+          "page": 3,
+          "reasons": [
+            "chapter or chart continuation"
+          ],
+          "png": "Leviticus-Visual-Atlas/page-0003.png"
+        },
+        {
+          "page": 9,
+          "reasons": [
+            "atlas_chart: From healing to restored worship"
+          ],
+          "png": "Leviticus-Visual-Atlas/page-0009.png"
+        },
+        {
+          "page": 16,
+          "reasons": [
+            "atlas_chart: Leviticus and the better work of Christ"
+          ],
+          "png": "Leviticus-Visual-Atlas/page-0016.png"
+        },
+        {
+          "page": 19,
+          "reasons": [
+            "dense text"
+          ],
+          "png": "Leviticus-Visual-Atlas/page-0019.png"
+        },
+        {
+          "page": 21,
+          "reasons": [
+            "final page"
+          ],
+          "png": "Leviticus-Visual-Atlas/page-0021.png"
+        }
+      ],
+      "machine_checks_passed": true
+    },
+    {
+      "pdf": "KJV-Prophecy-Passages.pdf",
+      "html": "KJV-Prophecy-Passages.html",
+      "label": "Scripture companion",
+      "errors": {},
+      "warnings": {},
+      "bytes": 2441646,
+      "sha256": "33c57d7462737e47d499d6df0106920ef3d657b13874db59e57b5e94e3ec6806",
+      "pages": 501,
+      "tag_tree_present": true,
+      "outline_entries": 665,
+      "named_destinations": 8439,
+      "source_heading_count": 665,
+      "source_headings_found": 665,
+      "expanded_chapter_headings": 0,
+      "atlas_chart_headings": 0,
+      "scripture_chapter_headings": 598,
+      "fonts": [
+        {
+          "name": "FXYJHF+GuideSans-Bold",
+          "type": "Type0",
+          "format": "ttf",
+          "embedded_bytes": 6336
+        },
+        {
+          "name": "MQMPWZ+GuideSerif",
+          "type": "Type0",
+          "format": "ttf",
+          "embedded_bytes": 27316
+        },
+        {
+          "name": "YTOYVU+GuideSerif-Bold",
+          "type": "Type0",
+          "format": "ttf",
+          "embedded_bytes": 3468
+        },
+        {
+          "name": "QMDWHU+GuideSans",
+          "type": "Type0",
+          "format": "ttf",
+          "embedded_bytes": 36084
+        },
+        {
+          "name": "CSFDJY+GuideSerif-Italic",
+          "type": "Type0",
+          "format": "ttf",
+          "embedded_bytes": 26204
+        }
+      ],
+      "links": {
+        "internal": 66,
+        "external_web": 0,
+        "relative_file": 0,
+        "other": 0
+      },
+      "samples": [
+        {
+          "page": 1,
+          "reasons": [
+            "image placement",
+            "opening"
+          ],
+          "png": "KJV-Prophecy-Passages/page-0001.png"
+        },
+        {
+          "page": 2,
+          "reasons": [
+            "opening transition",
+            "scripture_chapter: Genesis 1"
+          ],
+          "png": "KJV-Prophecy-Passages/page-0002.png"
+        },
+        {
+          "page": 3,
+          "reasons": [
+            "chapter or chart continuation"
+          ],
+          "png": "KJV-Prophecy-Passages/page-0003.png"
+        },
+        {
+          "page": 135,
+          "reasons": [
+            "dense text"
+          ],
+          "png": "KJV-Prophecy-Passages/page-0135.png"
+        },
+        {
+          "page": 258,
+          "reasons": [
+            "scripture_chapter: Isaiah 50"
+          ],
+          "png": "KJV-Prophecy-Passages/page-0258.png"
+        },
+        {
+          "page": 500,
+          "reasons": [
+            "scripture_chapter: Revelation 22"
+          ],
+          "png": "KJV-Prophecy-Passages/page-0500.png"
+        },
+        {
+          "page": 501,
+          "reasons": [
+            "dense vector/table geometry",
+            "final page"
+          ],
+          "png": "KJV-Prophecy-Passages/page-0501.png"
+        }
+      ],
+      "machine_checks_passed": true
+    }
+  ],
+  "machine_checks_passed": true,
+  "sample_image_storage": "Reproducible temporary QA images; regenerate with check_pdfs.py --samples. These image paths are relative to that samples directory and are not packaged files.",
+  "visual_review_record": "docs/qa/pdf-visual-review-2026-12-04.json"
+}

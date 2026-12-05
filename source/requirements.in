@@ -1,0 +1,6 @@
+# Direct build/inspection dependencies. Regenerate requirements.lock as documented
+# in docs/BUILD-DEPENDENCIES.md; do not broaden these pins during routine builds.
+weasyprint==70.0
+pypdf==6.21.4
+PyMuPDF==1.26.6
+Pillow==13.0.0

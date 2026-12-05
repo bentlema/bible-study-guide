@@ -2,7 +2,9 @@
 
 ## Start here
 
-Read `docs/PROJECT-CONTEXT.md`, `source/PROJECT-PLAN.md`, and the handoff for the assigned book before changing files. Confirm the current Git branch/commit and inspect existing changes. Treat source files, reviewed records, and explicit user instructions as authoritative; do not rely on a previous chat being available. Update the task's handoff at each completed milestone and before ending a turn that leaves work unfinished.
+Read `docs/PROJECT-CONTEXT.md`, `source/PROJECT-PLAN.md`, and the handoff for the assigned book before changing files. Confirm the current Git branch/commit and inspect existing changes. Treat source files, reviewed records, and explicit user instructions as authoritative; do not rely on a previous chat being available. Update the task's handoff at each completed milestone and before ending a turn that leaves work unfinished. Use `docs/handoffs/TEMPLATE.md` for the six required continuity fields. The accepted ChatGPT/Git/optional-Codex plan and prior-chat provenance are in `docs/CONTINUITY-PLAN.md`.
+
+At every completed-milestone handoff, include a ready-to-paste next-chat prompt in the final response without waiting for the user to ask. Include the repository, latest published checkpoint SHA, last inspected branch/PR, required continuity documents, and the concrete next milestone. Tell the next session to inspect live PR/branch state and preserve newer work; the recorded SHA is a reference, not an instruction to reset. Carry this prompt-at-completion instruction into the next-chat prompt.
 
 ## Editorial requirements
 
@@ -12,7 +14,7 @@ Read `docs/PROJECT-CONTEXT.md`, `source/PROJECT-PLAN.md`, and the handoff for th
 - Distinguish the biblical text, explicit New Testament interpretation/fulfillment, direct prediction, covenant promise, warning, type, and further interpretive inference. Do not present conjectural chronology, geography, numerology, or typology as explicit prophecy.
 - Read each assigned chapter and account for every verse range. A complete survey, a chapter draft, an initial verse audit, an independent review, and a complete teacher-series comparison are separate milestones.
 - Cite the specific source actually reviewed. A catalog entry is not evidence of a recording's contents. Caption review is not audio/video review. Preserve timestamps/page numbers and document unavailable materials and uncertain captions.
-- Prefer primary biblical and teacher/ministry sources. Retain research provenance and record where a conclusion is the guide's synthesis. Quote third-party sources sparingly and respect the source's reuse terms.
+- Prefer primary biblical and teacher/ministry sources. Consult third-party material to inform original interpretations and opinions; retain research provenance and identify the guide's own synthesis. Cite every direct quotation and any specific teacher attribution with the reviewed source and an appropriate page, section or timestamp. Quote sparingly and respect applicable reuse terms or legal exceptions; citation alone does not authorize unrestricted reproduction. The owner has accepted continued public repository development; ordinary research and original synthesis do not require a blanket publication-rights approval step. Preserve existing license notices and keep private source copies in the supplementary archive.
 
 ## Visual and delivery requirements
 

@@ -1,0 +1,140 @@
+{
+  "date": "2026-12-04",
+  "edition": "1.3.0",
+  "method": "All-page PDF text bounds and empty-page checks, embedded-image and chapter-heading counts; selected-page visual review recorded separately below.",
+  "pdfs": [
+    {
+      "file": "Bible-Study-Guide.pdf",
+      "pages": 1223,
+      "bookmarks": 3238,
+      "unique_embedded_raster_images": 184,
+      "genesis_chapter_study_bookmarks": 50,
+      "exodus_chapter_study_bookmarks": 40,
+      "leviticus_chapter_study_bookmarks": 27,
+      "text_outside_page": [],
+      "nearly_empty_pages": [],
+      "bytes": 108862937,
+      "sha256": "e13a1e4dfbfd57e0e7f7e72b726a90fba44b598be9a58979312be2589dde79e4",
+      "current_edition_visible": true,
+      "all_50_genesis_chapter_study_bookmarks_present": true,
+      "all_40_exodus_chapter_study_bookmarks_present": true,
+      "all_27_leviticus_chapter_study_bookmarks_present": true,
+      "expected_raster_image_count_matches": true
+    },
+    {
+      "file": "Genesis-Study.pdf",
+      "pages": 343,
+      "bookmarks": 766,
+      "unique_embedded_raster_images": 51,
+      "genesis_chapter_study_bookmarks": 50,
+      "exodus_chapter_study_bookmarks": 0,
+      "leviticus_chapter_study_bookmarks": 0,
+      "text_outside_page": [],
+      "nearly_empty_pages": [],
+      "bytes": 30110824,
+      "sha256": "cb9961be6631110d396fa8ed39d7bb3c1a9fc6b2cd5e269361257633943eade1",
+      "current_edition_visible": true,
+      "all_50_genesis_chapter_study_bookmarks_present": true,
+      "no_exodus_chapter_study_bookmarks": true,
+      "expected_raster_image_count_matches": true
+    },
+    {
+      "file": "Exodus-Study.pdf",
+      "pages": 268,
+      "bookmarks": 700,
+      "unique_embedded_raster_images": 41,
+      "genesis_chapter_study_bookmarks": 0,
+      "exodus_chapter_study_bookmarks": 40,
+      "leviticus_chapter_study_bookmarks": 0,
+      "text_outside_page": [],
+      "nearly_empty_pages": [],
+      "bytes": 22870571,
+      "sha256": "0675a0d72d3cdc8a9b196d344f1f7e64013e4c7ff170684fa28c88fb992ae2c5",
+      "current_edition_visible": true,
+      "all_40_exodus_chapter_study_bookmarks_present": true,
+      "no_genesis_chapter_study_bookmarks": true,
+      "expected_raster_image_count_matches": true
+    },
+    {
+      "file": "Leviticus-Study.pdf",
+      "pages": 250,
+      "bookmarks": 541,
+      "unique_embedded_raster_images": 28,
+      "genesis_chapter_study_bookmarks": 0,
+      "exodus_chapter_study_bookmarks": 0,
+      "leviticus_chapter_study_bookmarks": 27,
+      "text_outside_page": [],
+      "nearly_empty_pages": [],
+      "bytes": 16293853,
+      "sha256": "0832dca476c1b0f9b696582d8d8dfd16e63c425ea9cb0c2a00bc940667c76527",
+      "current_edition_visible": true,
+      "all_27_leviticus_chapter_study_bookmarks_present": true,
+      "no_other_chapter_study_bookmarks": true,
+      "expected_raster_image_count_matches": true
+    },
+    {
+      "file": "Leviticus-Visual-Atlas.pdf",
+      "pages": 21,
+      "bookmarks": 33,
+      "unique_embedded_raster_images": 1,
+      "genesis_chapter_study_bookmarks": 0,
+      "exodus_chapter_study_bookmarks": 0,
+      "leviticus_chapter_study_bookmarks": 0,
+      "text_outside_page": [],
+      "nearly_empty_pages": [],
+      "bytes": 763451,
+      "sha256": "2424fb7ee9f6b720f8a77a0843948ede1b640ed20a17930d876e808e5c54b80c",
+      "current_edition_visible": true,
+      "expected_raster_image_count_matches": true
+    },
+    {
+      "file": "KJV-Prophecy-Passages.pdf",
+      "pages": 501,
+      "bookmarks": 665,
+      "unique_embedded_raster_images": 0,
+      "genesis_chapter_study_bookmarks": 0,
+      "exodus_chapter_study_bookmarks": 0,
+      "leviticus_chapter_study_bookmarks": 0,
+      "text_outside_page": [],
+      "nearly_empty_pages": [],
+      "bytes": 2441646,
+      "sha256": "33c57d7462737e47d499d6df0106920ef3d657b13874db59e57b5e94e3ec6806",
+      "current_edition_visible": true,
+      "expected_raster_image_count_matches": true
+    }
+  ],
+  "status": "PASS",
+  "mechanical_errors": [],
+  "mechanical_status": "PASS",
+  "visual_review_scope": {
+    "leviticus_volume": {
+      "report": "source/data/leviticus-volume-pdf-review.json",
+      "pages_inspected": 67,
+      "all_chapter_openings": 27,
+      "all_new_diagrams": 15
+    },
+    "leviticus_atlas": {
+      "report": "source/data/leviticus-atlas-pdf-review.json",
+      "pages_inspected": 21,
+      "all_chart_pages": 15
+    },
+    "root_spot_checks": {
+      "Bible-Study-Guide.pdf": [
+        502
+      ],
+      "Genesis-Study.pdf": [
+        1,
+        343
+      ],
+      "Exodus-Study.pdf": [
+        1,
+        268
+      ],
+      "KJV-Prophecy-Passages.pdf": [
+        1,
+        501
+      ]
+    },
+    "limits": "All-page text-bound, image-count, bookmark and empty-page checks passed. Human-style visual inspection was scoped to the pages listed here and in the linked ledgers; no claim of visually reading all1223full-guide pages."
+  }
+}

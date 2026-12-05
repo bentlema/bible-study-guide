@@ -1,0 +1,1536 @@
+{
+  "document": "Bible Study Guide — Exodus independent editorial spot-review",
+  "reviewed_at": "2026-12-04",
+  "reviewer_role": "Independent reviewer, separate from the chapter authors",
+  "status": "PASS_WITH_LIMITED_SCOPE",
+  "scope_statement": "Independent reading of 24 complete chapter manuscripts, selected prophecy and source-note sections in 8 more chapters, and a structural reading-map check across all 40 chapters. This is not a complete second verse-by-verse exegesis audit or full teacher-series comparison.",
+  "full_manuscript_chapters": [
+    3,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    14,
+    17,
+    19,
+    20,
+    21,
+    24,
+    25,
+    28,
+    29,
+    30,
+    32,
+    33,
+    34,
+    38,
+    39,
+    40
+  ],
+  "prophecy_and_source_sections_only": [
+    22,
+    23,
+    26,
+    27,
+    31,
+    35,
+    36,
+    37
+  ],
+  "reading_map_only_chapters": [
+    1,
+    2,
+    4,
+    5,
+    13,
+    15,
+    16,
+    18
+  ],
+  "counts": {
+    "full_manuscripts_read": 24,
+    "selected_sections_read": 8,
+    "chapters_with_some_substantive_review": 32,
+    "chapters_without_substantive_rereading": 8,
+    "reading_maps_checked": 40,
+    "reading_maps_passed": 40,
+    "mapped_exodus_verses": 1213,
+    "material_errors_found": 0,
+    "nonblocking_clarifications_implemented_and_verified": 1,
+    "unresolved_material_issues": 0
+  },
+  "reading_map_method": {
+    "method": "Parsed each manuscript's Reading map verse intervals, compared the resulting ordered verse sequence to chapter counts in the supplied KJV PCE text, and rejected any gap, duplication, wrong chapter, reversed range, or out-of-bounds interval. Full-manuscript chapters were also read for agreement between the map's movements and the exposition.",
+    "primary_text": "source/data/TEXT-PCE.txt",
+    "primary_text_encoding": "Windows-1252",
+    "primary_text_sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5",
+    "result": "All 40 reading maps cover their full chapters exactly once; 1213 Exodus verses in total. Numerical coverage alone does not prove exhaustive commentary."
+  },
+  "source_checks": [
+    {
+      "author": "Robert Breaker / The Cloud Church",
+      "title": "Doctrinal Statement",
+      "url": "https://thecloudchurch.org/doctrinal-statement",
+      "source_status": "official_primary_text_consulted",
+      "consulted_scope": "Salvation and Christ's once-for-all sacrifice / heavenly-mercy-seat assertions relevant to Exodus 29 attribution.",
+      "result": "Attribution supported; the statement was not treated as a full Exodus commentary."
+    },
+    {
+      "author": "Chuck Missler / Koinonia House",
+      "title": "Exodus",
+      "published": "1999-06-01",
+      "url": "https://www.khouse.org/personal_update/articles/1999/exodus",
+      "source_status": "official_primary_article_consulted",
+      "consulted_scope": "Moses as a proposed Revelation witness and the broad redemption/tabernacle theme relevant to Exodus 7 and 25.",
+      "result": "Attributions supported; the witness identity remains a proposal."
+    },
+    {
+      "author": "Chuck Missler / Koinonia House",
+      "title": "The Book of Exodus",
+      "published": "1999-08-01",
+      "url": "https://www.khouse.org/personal_update/articles/1999/book-exodus",
+      "source_status": "official_primary_article_consulted",
+      "consulted_scope": "The Strange Burning and The Two Rock Fountains sections relevant to Exodus 3 and 17.",
+      "result": "Bush illustration and two-rock/two-coming possibility accurately identified as interpretive proposals."
+    },
+    {
+      "author": "Chuck Missler / Koinonia House",
+      "title": "Passover",
+      "published": "2018-04-01",
+      "url": "https://www.khouse.org/personal_update/articles/2018/passover",
+      "source_status": "official_primary_article_sections_consulted",
+      "consulted_scope": "Opening blood-marked household discussion and the explicit Christ-Passover emphasis relevant to Exodus 12.",
+      "result": "The limited redemptive attribution is supported; historical anecdotes and later ritual reconstructions are not imported as Exodus facts."
+    },
+    {
+      "author": "Chuck Missler / Koinonia House",
+      "title": "Christ in the Passover",
+      "published": "2008-04-01",
+      "url": "https://www.khouse.org/personal_update/articles/2008/christ-passover",
+      "source_status": "official_primary_article_consulted",
+      "consulted_scope": "Is Passover for Christians? section relevant to Exodus 12.",
+      "result": "The statement that Christian observance is optional while study may be beneficial is supported."
+    }
+  ],
+  "clarifications": [
+    {
+      "id": "EX40_PRIESTHOOD_CONTINUITY",
+      "severity": "nonblocking_clarification",
+      "chapter": 40,
+      "passage": "Exodus 40:15",
+      "recommendation": "Retain the KJV everlasting-priesthood wording and explain the dispensational relation to future Israelite service alongside Christ's superior priesthood.",
+      "implemented_by": "Chapter author",
+      "verification": "Current manuscript includes Jeremiah 33:18–22, Ezekiel 44:15–16, and Hebrews 7, with future service under Christ distinguished from competing atonement.",
+      "status": "IMPLEMENTED_AND_VERIFIED"
+    }
+  ],
+  "chapter_records": [
+    {
+      "chapter": 1,
+      "source_file": "source/exodus-chapters/01.md",
+      "reviewed_file_sha256": "a26c56cec050c8995c351627a8c0ee6365ad3a36d5f9e09bf0b3fb3b91b6a68b",
+      "substantive_review_scope": "reading_map_structure_only",
+      "reading_map_structure": "PASS",
+      "verse_count": 22,
+      "map_ranges": [
+        [
+          1,
+          7
+        ],
+        [
+          8,
+          14
+        ],
+        [
+          15,
+          19
+        ],
+        [
+          20,
+          22
+        ]
+      ],
+      "substantive_outcome": "NOT_REVIEWED_IN_THIS_PASS",
+      "findings": "Automated range-continuity check only; no claim of independent substantive chapter review."
+    },
+    {
+      "chapter": 2,
+      "source_file": "source/exodus-chapters/02.md",
+      "reviewed_file_sha256": "669485a8a6acf1421f1c39654369315dd09a02f7013f9c0ac50a0265e3f6d0c2",
+      "substantive_review_scope": "reading_map_structure_only",
+      "reading_map_structure": "PASS",
+      "verse_count": 25,
+      "map_ranges": [
+        [
+          1,
+          4
+        ],
+        [
+          5,
+          10
+        ],
+        [
+          11,
+          15
+        ],
+        [
+          16,
+          22
+        ],
+        [
+          23,
+          25
+        ]
+      ],
+      "substantive_outcome": "NOT_REVIEWED_IN_THIS_PASS",
+      "findings": "Automated range-continuity check only; no claim of independent substantive chapter review."
+    },
+    {
+      "chapter": 3,
+      "source_file": "source/exodus-chapters/03.md",
+      "reviewed_file_sha256": "8f32635fb78b2edfdc88ed267257d7811a275623e3feb7f36dbec59aa2dfce13",
+      "substantive_review_scope": "full_manuscript_read",
+      "reading_map_structure": "PASS",
+      "verse_count": 22,
+      "map_ranges": [
+        [
+          1,
+          6
+        ],
+        [
+          7,
+          10
+        ],
+        [
+          11,
+          15
+        ],
+        [
+          16,
+          18
+        ],
+        [
+          19,
+          22
+        ]
+      ],
+      "substantive_outcome": "PASS",
+      "findings": "Reading map and exposition agree. Immediate forecasts are traced; preincarnate-Son identification is stated as a theological conclusion. The bush symbolism attributed to Missler is separated from explicit text."
+    },
+    {
+      "chapter": 4,
+      "source_file": "source/exodus-chapters/04.md",
+      "reviewed_file_sha256": "890393e16b12940c3417694cb93c1c6eb2ab432b9d3fa545f1fc14c2966958f7",
+      "substantive_review_scope": "reading_map_structure_only",
+      "reading_map_structure": "PASS",
+      "verse_count": 31,
+      "map_ranges": [
+        [
+          1,
+          9
+        ],
+        [
+          10,
+          17
+        ],
+        [
+          18,
+          23
+        ],
+        [
+          24,
+          26
+        ],
+        [
+          27,
+          31
+        ]
+      ],
+      "substantive_outcome": "NOT_REVIEWED_IN_THIS_PASS",
+      "findings": "Automated range-continuity check only; no claim of independent substantive chapter review."
+    },
+    {
+      "chapter": 5,
+      "source_file": "source/exodus-chapters/05.md",
+      "reviewed_file_sha256": "4ac7c58c0cbbefafa4206ffb1f1d1c1dcac05290691019e84252f15cd88d6811",
+      "substantive_review_scope": "reading_map_structure_only",
+      "reading_map_structure": "PASS",
+      "verse_count": 23,
+      "map_ranges": [
+        [
+          1,
+          5
+        ],
+        [
+          6,
+          14
+        ],
+        [
+          15,
+          19
+        ],
+        [
+          20,
+          21
+        ],
+        [
+          22,
+          23
+        ]
+      ],
+      "substantive_outcome": "NOT_REVIEWED_IN_THIS_PASS",
+      "findings": "Automated range-continuity check only; no claim of independent substantive chapter review."
+    },
+    {
+      "chapter": 6,
+      "source_file": "source/exodus-chapters/06.md",
+      "reviewed_file_sha256": "a32b32856f35f4ddb0e135b8984f99f442eec57969bc1cedd2e6656348693ac5",
+      "substantive_review_scope": "full_manuscript_read",
+      "reading_map_structure": "PASS",
+      "verse_count": 30,
+      "map_ranges": [
+        [
+          1,
+          8
+        ],
+        [
+          9,
+          13
+        ],
+        [
+          14,
+          25
+        ],
+        [
+          26,
+          30
+        ]
+      ],
+      "substantive_outcome": "PASS",
+      "findings": "Reading map and exposition agree. Seven I-will declarations are accurate. Prior Genesis uses of the divine name are acknowledged; national covenant promise is distinguished from the wilderness generation's individual entry into Canaan."
+    },
+    {
+      "chapter": 7,
+      "source_file": "source/exodus-chapters/07.md",
+      "reviewed_file_sha256": "decf46f14adfc0168356329b08321f32ab1fa4674aa6e6fb6b8ffa4530e0879b",
+      "substantive_review_scope": "full_manuscript_read",
+      "reading_map_structure": "PASS",
+      "verse_count": 25,
+      "map_ranges": [
+        [
+          1,
+          7
+        ],
+        [
+          8,
+          13
+        ],
+        [
+          14,
+          18
+        ],
+        [
+          19,
+          25
+        ]
+      ],
+      "substantive_outcome": "PASS",
+      "findings": "Reading map and exposition agree. Divine hardening, Pharaoh's responsibility, and limits of the magicians are retained. Moses as a Revelation witness is attributed as a proposal, not a name supplied in Revelation 11."
+    },
+    {
+      "chapter": 8,
+      "source_file": "source/exodus-chapters/08.md",
+      "reviewed_file_sha256": "477c26bafbba8f05d9eeed73b782fd3cbaa9d79c6b4c9110a3ff4198e0b427e5",
+      "substantive_review_scope": "full_manuscript_read",
+      "reading_map_structure": "PASS",
+      "verse_count": 32,
+      "map_ranges": [
+        [
+          1,
+          7
+        ],
+        [
+          8,
+          15
+        ],
+        [
+          16,
+          19
+        ],
+        [
+          20,
+          24
+        ],
+        [
+          25,
+          32
+        ]
+      ],
+      "substantive_outcome": "PASS",
+      "findings": "Reading map and exposition agree. Warnings, divine relief promises, and Pharaoh's broken commitments are classified separately. Goshen's protection is not confused with the later household blood instruction."
+    },
+    {
+      "chapter": 9,
+      "source_file": "source/exodus-chapters/09.md",
+      "reviewed_file_sha256": "d20bb4762f7e73814c93d8123225cead4d14034e33a3ef4cf528f903d4f4877a",
+      "substantive_review_scope": "full_manuscript_read",
+      "reading_map_structure": "PASS",
+      "verse_count": 35,
+      "map_ranges": [
+        [
+          1,
+          7
+        ],
+        [
+          8,
+          12
+        ],
+        [
+          13,
+          21
+        ],
+        [
+          22,
+          26
+        ],
+        [
+          27,
+          35
+        ]
+      ],
+      "substantive_outcome": "PASS",
+      "findings": "Reading map and exposition agree. Field exposure qualifies the livestock discussion; remaining crops are consistent with the locust narrative. Shelter offered before hail and Romans 9's use of Pharaoh remain in context."
+    },
+    {
+      "chapter": 10,
+      "source_file": "source/exodus-chapters/10.md",
+      "reviewed_file_sha256": "adad959131ceb4d330a91fb98ec2a7e8c654d3fc7b127b5d1e5ac12d2cde4832",
+      "substantive_review_scope": "full_manuscript_read",
+      "reading_map_structure": "PASS",
+      "verse_count": 29,
+      "map_ranges": [
+        [
+          1,
+          6
+        ],
+        [
+          7,
+          11
+        ],
+        [
+          12,
+          20
+        ],
+        [
+          21,
+          23
+        ],
+        [
+          24,
+          29
+        ]
+      ],
+      "substantive_outcome": "PASS",
+      "findings": "Reading map and exposition agree. Restrictions on departure, locusts, darkness, and the final audience are distinguished. Later prophetic parallels are not collapsed into one event or a timetable."
+    },
+    {
+      "chapter": 11,
+      "source_file": "source/exodus-chapters/11.md",
+      "reviewed_file_sha256": "86293b7c36634e050a9d0f9982532b2d120f544e17e0e034e1b5c4ee80455ce8",
+      "substantive_review_scope": "full_manuscript_read",
+      "reading_map_structure": "PASS",
+      "verse_count": 10,
+      "map_ranges": [
+        [
+          1,
+          3
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          9,
+          10
+        ]
+      ],
+      "substantive_outcome": "PASS",
+      "findings": "Reading map and exposition agree. Prior firstborn warning, midnight judgment, distinction, and departure forecasts are identified. Israel's protected status is read with the following Passover instructions."
+    },
+    {
+      "chapter": 12,
+      "source_file": "source/exodus-chapters/12.md",
+      "reviewed_file_sha256": "0306bd89f47319637bbfab4a69e76e059e2cb90cfbd56b199b51ac77b2c2b379",
+      "substantive_review_scope": "full_manuscript_read",
+      "reading_map_structure": "PASS",
+      "verse_count": 51,
+      "map_ranges": [
+        [
+          1,
+          14
+        ],
+        [
+          15,
+          20
+        ],
+        [
+          21,
+          28
+        ],
+        [
+          29,
+          36
+        ],
+        [
+          37,
+          42
+        ],
+        [
+          43,
+          51
+        ]
+      ],
+      "substantive_outcome": "PASS",
+      "findings": "Reading map and exposition agree. Household blood, lamb/sheep-or-goat wording, feast, mixed multitude, and native/stranger conditions are accurately distinguished. The Christ-Passover identification is grounded in 1 Corinthians 5:7; later Seder details and proposed chronology are not asserted as Exodus facts."
+    },
+    {
+      "chapter": 13,
+      "source_file": "source/exodus-chapters/13.md",
+      "reviewed_file_sha256": "f62274ff2c1b18b730ab5817e1525ad600968d85dd3dc8018a4572fb8da9b10c",
+      "substantive_review_scope": "reading_map_structure_only",
+      "reading_map_structure": "PASS",
+      "verse_count": 22,
+      "map_ranges": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          10
+        ],
+        [
+          11,
+          16
+        ],
+        [
+          17,
+          19
+        ],
+        [
+          20,
+          22
+        ]
+      ],
+      "substantive_outcome": "NOT_REVIEWED_IN_THIS_PASS",
+      "findings": "Automated range-continuity check only; no claim of independent substantive chapter review."
+    },
+    {
+      "chapter": 14,
+      "source_file": "source/exodus-chapters/14.md",
+      "reviewed_file_sha256": "0851b89eb6eebcafdc6b33edf2122e9a562ba7a539fa3ed67a75d685ad8904ba",
+      "substantive_review_scope": "full_manuscript_read",
+      "reading_map_structure": "PASS",
+      "verse_count": 31,
+      "map_ranges": [
+        [
+          1,
+          4
+        ],
+        [
+          5,
+          9
+        ],
+        [
+          10,
+          14
+        ],
+        [
+          15,
+          20
+        ],
+        [
+          21,
+          25
+        ],
+        [
+          26,
+          31
+        ]
+      ],
+      "substantive_outcome": "PASS",
+      "findings": "Reading map and exposition agree. Dry ground and two water walls are retained; destruction is scoped to the pursuing host. Hebrews 11 and 1 Corinthians 10 supply explicit applications without identifying every participant as finally faithful."
+    },
+    {
+      "chapter": 15,
+      "source_file": "source/exodus-chapters/15.md",
+      "reviewed_file_sha256": "1d6655b2169aa35b479131cb6f0cfaf6991aad947e142b8cad31b6b99e8176e4",
+      "substantive_review_scope": "reading_map_structure_only",
+      "reading_map_structure": "PASS",
+      "verse_count": 27,
+      "map_ranges": [
+        [
+          1,
+          12
+        ],
+        [
+          13,
+          18
+        ],
+        [
+          19,
+          21
+        ],
+        [
+          22,
+          26
+        ],
+        [
+          27,
+          27
+        ]
+      ],
+      "substantive_outcome": "NOT_REVIEWED_IN_THIS_PASS",
+      "findings": "Automated range-continuity check only; no claim of independent substantive chapter review."
+    },
+    {
+      "chapter": 16,
+      "source_file": "source/exodus-chapters/16.md",
+      "reviewed_file_sha256": "67eee54e7f8903b7ed955b55028c38a2a1b1d2d020001595f0d76c6bdc2f3e16",
+      "substantive_review_scope": "reading_map_structure_only",
+      "reading_map_structure": "PASS",
+      "verse_count": 36,
+      "map_ranges": [
+        [
+          1,
+          3
+        ],
+        [
+          4,
+          12
+        ],
+        [
+          13,
+          21
+        ],
+        [
+          22,
+          30
+        ],
+        [
+          31,
+          36
+        ]
+      ],
+      "substantive_outcome": "NOT_REVIEWED_IN_THIS_PASS",
+      "findings": "Automated range-continuity check only; no claim of independent substantive chapter review."
+    },
+    {
+      "chapter": 17,
+      "source_file": "source/exodus-chapters/17.md",
+      "reviewed_file_sha256": "c8af79d07ed5ee3ce53723f2cbb821edd1b40cb89e69af3fe585d16f122d4e86",
+      "substantive_review_scope": "full_manuscript_read",
+      "reading_map_structure": "PASS",
+      "verse_count": 16,
+      "map_ranges": [
+        [
+          1,
+          4
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          8,
+          13
+        ],
+        [
+          14,
+          16
+        ]
+      ],
+      "substantive_outcome": "PASS",
+      "findings": "Reading map and exposition agree. Exodus 17 and Numbers 20 are kept as separate episodes with different instructions. The Rock-Christ connection is explicit; Missler's two-coming pattern is labeled a possibility. Historical Amalek is not assigned to contemporary peoples."
+    },
+    {
+      "chapter": 18,
+      "source_file": "source/exodus-chapters/18.md",
+      "reviewed_file_sha256": "250144807764b63ed86aa78de7bc92eba57cab8f4d0965edc2d74d0e4b343a14",
+      "substantive_review_scope": "reading_map_structure_only",
+      "reading_map_structure": "PASS",
+      "verse_count": 27,
+      "map_ranges": [
+        [
+          1,
+          6
+        ],
+        [
+          7,
+          12
+        ],
+        [
+          13,
+          18
+        ],
+        [
+          19,
+          23
+        ],
+        [
+          24,
+          27
+        ]
+      ],
+      "substantive_outcome": "NOT_REVIEWED_IN_THIS_PASS",
+      "findings": "Automated range-continuity check only; no claim of independent substantive chapter review."
+    },
+    {
+      "chapter": 19,
+      "source_file": "source/exodus-chapters/19.md",
+      "reviewed_file_sha256": "eb7124e3f7486cb84564b719033a38ab42796a4cf5d689ad18cc5852b595153a",
+      "substantive_review_scope": "full_manuscript_read",
+      "reading_map_structure": "PASS",
+      "verse_count": 25,
+      "map_ranges": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          7,
+          9
+        ],
+        [
+          10,
+          15
+        ],
+        [
+          16,
+          20
+        ],
+        [
+          21,
+          25
+        ]
+      ],
+      "substantive_outcome": "PASS",
+      "findings": "Reading map and exposition agree. National audience, conditional covenant vocation, and human promise are kept distinct. Hebrews 12 and New Testament priestly language are used without canceling Israel's national promises."
+    },
+    {
+      "chapter": 20,
+      "source_file": "source/exodus-chapters/20.md",
+      "reviewed_file_sha256": "4de7a779e39543b0bc7d148ffa0ea68aebe16449b1c60fd7bd925e2ea8583afb",
+      "substantive_review_scope": "full_manuscript_read",
+      "reading_map_structure": "PASS",
+      "verse_count": 26,
+      "map_ranges": [
+        [
+          1,
+          7
+        ],
+        [
+          8,
+          11
+        ],
+        [
+          12,
+          17
+        ],
+        [
+          18,
+          21
+        ],
+        [
+          22,
+          26
+        ]
+      ],
+      "substantive_outcome": "PASS",
+      "findings": "Reading map and exposition agree. Covenant sanctions, personal responsibility, Sabbath sign, mediation, and Christian justification are distinguished. Tablets are correctly placed in Exodus 31:18, not received here."
+    },
+    {
+      "chapter": 21,
+      "source_file": "source/exodus-chapters/21.md",
+      "reviewed_file_sha256": "7bfd12faf8bf7531574b4a3fe97cf682fb7b4ee6524e436cca7e02450d683cc3",
+      "substantive_review_scope": "full_manuscript_read",
+      "reading_map_structure": "PASS",
+      "verse_count": 36,
+      "map_ranges": [
+        [
+          1,
+          6
+        ],
+        [
+          7,
+          11
+        ],
+        [
+          12,
+          17
+        ],
+        [
+          18,
+          21
+        ],
+        [
+          22,
+          27
+        ],
+        [
+          28,
+          32
+        ],
+        [
+          33,
+          36
+        ]
+      ],
+      "substantive_outcome": "PASS",
+      "findings": "Servitude is not reduced to modern voluntary employment; unequal arrangements and the kidnapping prohibition are acknowledged. Disputed pregnancy-injury interpretation is identified. Judicial sanctions are not made church instructions; thirty shekels is treated as later correspondence, not a direct Judas prediction."
+    },
+    {
+      "chapter": 22,
+      "source_file": "source/exodus-chapters/22.md",
+      "reviewed_file_sha256": "c4ca83943f1fedc97fdfcf6a21b40a37a3bd9c1377d78c4fad19966b2cff64b3",
+      "substantive_review_scope": "prophecy_and_source_sections_only",
+      "reading_map_structure": "PASS",
+      "verse_count": 31,
+      "map_ranges": [
+        [
+          1,
+          4
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          7,
+          15
+        ],
+        [
+          16,
+          17
+        ],
+        [
+          18,
+          20
+        ],
+        [
+          21,
+          24
+        ],
+        [
+          25,
+          27
+        ],
+        [
+          28,
+          31
+        ]
+      ],
+      "substantive_outcome": "PASS_FOR_REVIEWED_SECTIONS",
+      "findings": "Prophecy/Messianic connections and source notes inspected. No material misclassification or unsupported teacher attribution found in those sections. The rest of the exposition was not independently reread in this pass."
+    },
+    {
+      "chapter": 23,
+      "source_file": "source/exodus-chapters/23.md",
+      "reviewed_file_sha256": "bee23f92bf2fb1edcf2ed41f0bcc36c5de900a4316b41f2d94f15e8604158121",
+      "substantive_review_scope": "prophecy_and_source_sections_only",
+      "reading_map_structure": "PASS",
+      "verse_count": 33,
+      "map_ranges": [
+        [
+          1,
+          9
+        ],
+        [
+          10,
+          13
+        ],
+        [
+          14,
+          19
+        ],
+        [
+          20,
+          23
+        ],
+        [
+          24,
+          26
+        ],
+        [
+          27,
+          30
+        ],
+        [
+          31,
+          33
+        ]
+      ],
+      "substantive_outcome": "PASS_FOR_REVIEWED_SECTIONS",
+      "findings": "Prophecy/Messianic connections and source notes inspected. No material misclassification or unsupported teacher attribution found in those sections. The rest of the exposition was not independently reread in this pass."
+    },
+    {
+      "chapter": 24,
+      "source_file": "source/exodus-chapters/24.md",
+      "reviewed_file_sha256": "717ed5b734acdca0b7a6ae9a171ceb3d0e6545b793486cb61d7ebef4c309b13b",
+      "substantive_review_scope": "full_manuscript_read",
+      "reading_map_structure": "PASS",
+      "verse_count": 18,
+      "map_ranges": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          5,
+          8
+        ],
+        [
+          9,
+          11
+        ],
+        [
+          12,
+          14
+        ],
+        [
+          15,
+          18
+        ]
+      ],
+      "substantive_outcome": "PASS",
+      "findings": "Hebrews 9 details are distinguished from what Exodus expressly narrates. Covenant blood, Israel/Judah in Jeremiah 31, and Christ's mediation are retained. The vision is not described as unrestricted sight of the divine essence."
+    },
+    {
+      "chapter": 25,
+      "source_file": "source/exodus-chapters/25.md",
+      "reviewed_file_sha256": "af45b1f1547f65c2334ab24492f315039b355d06aaa6b35876977ac7ff771c23",
+      "substantive_review_scope": "full_manuscript_read",
+      "reading_map_structure": "PASS",
+      "verse_count": 40,
+      "map_ranges": [
+        [
+          1,
+          9
+        ],
+        [
+          10,
+          16
+        ],
+        [
+          17,
+          22
+        ],
+        [
+          23,
+          30
+        ],
+        [
+          31,
+          40
+        ]
+      ],
+      "substantive_outcome": "PASS",
+      "findings": "Furniture dimensions, two cherubim, and seven lamps are consistent with the chapter. Hebrews' pattern language is explicit; wood/gold and other detailed symbolic readings are distinguished as further analogy."
+    },
+    {
+      "chapter": 26,
+      "source_file": "source/exodus-chapters/26.md",
+      "reviewed_file_sha256": "38f30e5a5f3f926fe3838f36396e0653527fddc93d951829828915c0579ba7f3",
+      "substantive_review_scope": "prophecy_and_source_sections_only",
+      "reading_map_structure": "PASS",
+      "verse_count": 37,
+      "map_ranges": [
+        [
+          1,
+          6
+        ],
+        [
+          7,
+          14
+        ],
+        [
+          15,
+          25
+        ],
+        [
+          26,
+          30
+        ],
+        [
+          31,
+          35
+        ],
+        [
+          36,
+          37
+        ]
+      ],
+      "substantive_outcome": "PASS_FOR_REVIEWED_SECTIONS",
+      "findings": "Prophecy/Messianic connections and source notes inspected. No material misclassification or unsupported teacher attribution found in those sections. The rest of the exposition was not independently reread in this pass."
+    },
+    {
+      "chapter": 27,
+      "source_file": "source/exodus-chapters/27.md",
+      "reviewed_file_sha256": "6e4076311d67a91f2f1f31d44c3919a2ea88bb49fb70b5056bb0831bf2dcbfa2",
+      "substantive_review_scope": "prophecy_and_source_sections_only",
+      "reading_map_structure": "PASS",
+      "verse_count": 21,
+      "map_ranges": [
+        [
+          1,
+          8
+        ],
+        [
+          9,
+          15
+        ],
+        [
+          16,
+          19
+        ],
+        [
+          20,
+          21
+        ]
+      ],
+      "substantive_outcome": "PASS_FOR_REVIEWED_SECTIONS",
+      "findings": "Prophecy/Messianic connections and source notes inspected. No material misclassification or unsupported teacher attribution found in those sections. The rest of the exposition was not independently reread in this pass."
+    },
+    {
+      "chapter": 28,
+      "source_file": "source/exodus-chapters/28.md",
+      "reviewed_file_sha256": "2a9caed922e9d9c0701578666d1077a22d0d6838685279eabfb5b38c14d1c7b6",
+      "substantive_review_scope": "full_manuscript_read",
+      "reading_map_structure": "PASS",
+      "verse_count": 43,
+      "map_ranges": [
+        [
+          1,
+          5
+        ],
+        [
+          6,
+          14
+        ],
+        [
+          15,
+          28
+        ],
+        [
+          29,
+          30
+        ],
+        [
+          31,
+          35
+        ],
+        [
+          36,
+          39
+        ],
+        [
+          40,
+          43
+        ]
+      ],
+      "substantive_outcome": "PASS",
+      "findings": "Priestly representation is related to Hebrews without making Aaron sinless. Twelve breastplate stones in four rows of three are accurate. Modern mineral identifications and Urim mechanism remain qualified; the popular rope legend is not inserted."
+    },
+    {
+      "chapter": 29,
+      "source_file": "source/exodus-chapters/29.md",
+      "reviewed_file_sha256": "125f7a108ea9ed1a7c64d13720043d1779117a2c7279085daae21353277f3655",
+      "substantive_review_scope": "full_manuscript_read",
+      "reading_map_structure": "PASS",
+      "verse_count": 46,
+      "map_ranges": [
+        [
+          1,
+          9
+        ],
+        [
+          10,
+          14
+        ],
+        [
+          15,
+          18
+        ],
+        [
+          19,
+          28
+        ],
+        [
+          29,
+          30
+        ],
+        [
+          31,
+          37
+        ],
+        [
+          38,
+          42
+        ],
+        [
+          43,
+          46
+        ]
+      ],
+      "substantive_outcome": "PASS",
+      "findings": "Seven-day consecration and repeated offerings are distinguished from Christ's sinless, once-for-all sacrifice. The dwelling promise is linked to Exodus 40. Breaker's heavenly-mercy-seat position is accurately attributed to his consulted doctrinal statement."
+    },
+    {
+      "chapter": 30,
+      "source_file": "source/exodus-chapters/30.md",
+      "reviewed_file_sha256": "2ce64733c953f8e3ecab40da94a69f9c2145d939baa77ab736e4a2cc19ea18d7",
+      "substantive_review_scope": "full_manuscript_read",
+      "reading_map_structure": "PASS",
+      "verse_count": 38,
+      "map_ranges": [
+        [
+          1,
+          6
+        ],
+        [
+          7,
+          10
+        ],
+        [
+          11,
+          16
+        ],
+        [
+          17,
+          21
+        ],
+        [
+          22,
+          30
+        ],
+        [
+          31,
+          33
+        ],
+        [
+          34,
+          38
+        ]
+      ],
+      "substantive_outcome": "PASS",
+      "findings": "Incense altar and laver placement are accurate. Census money is not equated with eternal salvation; devotional washing and incense analogies are distinguished from explicit biblical links. No dimensions for the laver are invented."
+    },
+    {
+      "chapter": 31,
+      "source_file": "source/exodus-chapters/31.md",
+      "reviewed_file_sha256": "866d3e4c3c06c63eb15fe6a49e7af2cc7826fd48b5d2dd2515d818d1a7cbed59",
+      "substantive_review_scope": "prophecy_and_source_sections_only",
+      "reading_map_structure": "PASS",
+      "verse_count": 18,
+      "map_ranges": [
+        [
+          1,
+          5
+        ],
+        [
+          6,
+          11
+        ],
+        [
+          12,
+          17
+        ],
+        [
+          18,
+          18
+        ]
+      ],
+      "substantive_outcome": "PASS_FOR_REVIEWED_SECTIONS",
+      "findings": "Prophecy/Messianic connections and source notes inspected. No material misclassification or unsupported teacher attribution found in those sections. The rest of the exposition was not independently reread in this pass."
+    },
+    {
+      "chapter": 32,
+      "source_file": "source/exodus-chapters/32.md",
+      "reviewed_file_sha256": "ec1a4793bee2309fd165918e258780e09eb56da15b24adfc544836b27d49a228",
+      "substantive_review_scope": "full_manuscript_read",
+      "reading_map_structure": "PASS",
+      "verse_count": 35,
+      "map_ranges": [
+        [
+          1,
+          6
+        ],
+        [
+          7,
+          10
+        ],
+        [
+          11,
+          14
+        ],
+        [
+          15,
+          20
+        ],
+        [
+          21,
+          24
+        ],
+        [
+          25,
+          29
+        ],
+        [
+          30,
+          32
+        ],
+        [
+          33,
+          35
+        ]
+      ],
+      "substantive_outcome": "PASS",
+      "findings": "Conditional announced judgment and intercession are not treated as failed unconditional prophecy. Aaron's explanation is distinguished from the narrator's account. Moses' offer is not equated with Christ's completed sinless substitution; covenant sanctions are not authorization for church violence."
+    },
+    {
+      "chapter": 33,
+      "source_file": "source/exodus-chapters/33.md",
+      "reviewed_file_sha256": "b1b997eff2d17d34087924eb72a844191877e98072ba5e99d6ba2cea6ef6435b",
+      "substantive_review_scope": "full_manuscript_read",
+      "reading_map_structure": "PASS",
+      "verse_count": 23,
+      "map_ranges": [
+        [
+          1,
+          3
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          7,
+          11
+        ],
+        [
+          12,
+          17
+        ],
+        [
+          18,
+          20
+        ],
+        [
+          21,
+          23
+        ]
+      ],
+      "substantive_outcome": "PASS",
+      "findings": "The temporary meeting tent is distinguished from the later completed sanctuary. Face-to-face communion is distinguished from unrestricted divine vision. The cleft-rock application is marked as devotional rather than an explicit identification in this chapter."
+    },
+    {
+      "chapter": 34,
+      "source_file": "source/exodus-chapters/34.md",
+      "reviewed_file_sha256": "711f84cd47b35a2a44c08519238db879cbd3bdbe416c6ad0efbd7e258e4811f3",
+      "substantive_review_scope": "full_manuscript_read",
+      "reading_map_structure": "PASS",
+      "verse_count": 35,
+      "map_ranges": [
+        [
+          1,
+          4
+        ],
+        [
+          5,
+          9
+        ],
+        [
+          10,
+          17
+        ],
+        [
+          18,
+          20
+        ],
+        [
+          21,
+          24
+        ],
+        [
+          25,
+          28
+        ],
+        [
+          29,
+          35
+        ]
+      ],
+      "substantive_outcome": "PASS",
+      "findings": "The replacement-tablet writing discussion is read with Deuteronomy 10. Mercy and judgment, covenant conditions, and generational consequences retain their contexts. The veil/glory connection is anchored in 2 Corinthians 3."
+    },
+    {
+      "chapter": 35,
+      "source_file": "source/exodus-chapters/35.md",
+      "reviewed_file_sha256": "25aaffa6f77dda8cce06b5c60ebe02bec4a7610fc5e3ad062770a9803a59e642",
+      "substantive_review_scope": "prophecy_and_source_sections_only",
+      "reading_map_structure": "PASS",
+      "verse_count": 35,
+      "map_ranges": [
+        [
+          1,
+          3
+        ],
+        [
+          4,
+          9
+        ],
+        [
+          10,
+          19
+        ],
+        [
+          20,
+          24
+        ],
+        [
+          25,
+          29
+        ],
+        [
+          30,
+          35
+        ]
+      ],
+      "substantive_outcome": "PASS_FOR_REVIEWED_SECTIONS",
+      "findings": "Prophecy/Messianic connections and source notes inspected. No material misclassification or unsupported teacher attribution found in those sections. The rest of the exposition was not independently reread in this pass."
+    },
+    {
+      "chapter": 36,
+      "source_file": "source/exodus-chapters/36.md",
+      "reviewed_file_sha256": "0c6e26f6b5c08c6597e4c2a710b2af489039ec1e2acb0b797a20b2defddaa34e",
+      "substantive_review_scope": "prophecy_and_source_sections_only",
+      "reading_map_structure": "PASS",
+      "verse_count": 38,
+      "map_ranges": [
+        [
+          1,
+          7
+        ],
+        [
+          8,
+          13
+        ],
+        [
+          14,
+          19
+        ],
+        [
+          20,
+          30
+        ],
+        [
+          31,
+          34
+        ],
+        [
+          35,
+          38
+        ]
+      ],
+      "substantive_outcome": "PASS_FOR_REVIEWED_SECTIONS",
+      "findings": "Prophecy/Messianic connections and source notes inspected. No material misclassification or unsupported teacher attribution found in those sections. The rest of the exposition was not independently reread in this pass."
+    },
+    {
+      "chapter": 37,
+      "source_file": "source/exodus-chapters/37.md",
+      "reviewed_file_sha256": "1d73a0bdd95c7485b6b59f425894db07bc78ac9879f50cd747073c291b8de4fd",
+      "substantive_review_scope": "prophecy_and_source_sections_only",
+      "reading_map_structure": "PASS",
+      "verse_count": 29,
+      "map_ranges": [
+        [
+          1,
+          5
+        ],
+        [
+          6,
+          9
+        ],
+        [
+          10,
+          16
+        ],
+        [
+          17,
+          24
+        ],
+        [
+          25,
+          28
+        ],
+        [
+          29,
+          29
+        ]
+      ],
+      "substantive_outcome": "PASS_FOR_REVIEWED_SECTIONS",
+      "findings": "Prophecy/Messianic connections and source notes inspected. No material misclassification or unsupported teacher attribution found in those sections. The rest of the exposition was not independently reread in this pass."
+    },
+    {
+      "chapter": 38,
+      "source_file": "source/exodus-chapters/38.md",
+      "reviewed_file_sha256": "330e47b543b74c091de0f8701d14342a45cc29bbbe54391c0e259f63a7daddb9",
+      "substantive_review_scope": "full_manuscript_read",
+      "reading_map_structure": "PASS",
+      "verse_count": 31,
+      "map_ranges": [
+        [
+          1,
+          7
+        ],
+        [
+          8,
+          8
+        ],
+        [
+          9,
+          20
+        ],
+        [
+          21,
+          23
+        ],
+        [
+          24,
+          24
+        ],
+        [
+          25,
+          28
+        ],
+        [
+          29,
+          31
+        ]
+      ],
+      "substantive_outcome": "PASS",
+      "findings": "Census arithmetic independently checked: 603550 half-shekels = 301775 shekels = 100 talents plus 1775 at the implied 3000 shekels per talent. Gold and brass totals, courtyard measures, gate, and silver socket allocation agree with the stated quantities. No modern metric equivalent or laver dimension is invented."
+    },
+    {
+      "chapter": 39,
+      "source_file": "source/exodus-chapters/39.md",
+      "reviewed_file_sha256": "5fb0c99b38e89894627c83007aa190dc8c4847c056c5ab0a3a41f26904b2a6b9",
+      "substantive_review_scope": "full_manuscript_read",
+      "reading_map_structure": "PASS",
+      "verse_count": 43,
+      "map_ranges": [
+        [
+          1,
+          7
+        ],
+        [
+          8,
+          21
+        ],
+        [
+          22,
+          26
+        ],
+        [
+          27,
+          29
+        ],
+        [
+          30,
+          31
+        ],
+        [
+          32,
+          41
+        ],
+        [
+          42,
+          43
+        ]
+      ],
+      "substantive_outcome": "PASS",
+      "findings": "Garments and twelve-stone breastplate agree with the chapter; gemstone certainty is qualified. Aaron's office does not imply personal sinlessness. Glory is correctly reserved for the following chapter."
+    },
+    {
+      "chapter": 40,
+      "source_file": "source/exodus-chapters/40.md",
+      "reviewed_file_sha256": "5e7ea342c923dc970198bf82e307a8dc684f5167d06e4f64b116c20011750f5b",
+      "substantive_review_scope": "full_manuscript_read",
+      "reading_map_structure": "PASS",
+      "verse_count": 38,
+      "map_ranges": [
+        [
+          1,
+          8
+        ],
+        [
+          9,
+          11
+        ],
+        [
+          12,
+          15
+        ],
+        [
+          16,
+          19
+        ],
+        [
+          20,
+          21
+        ],
+        [
+          22,
+          28
+        ],
+        [
+          29,
+          33
+        ],
+        [
+          34,
+          35
+        ],
+        [
+          36,
+          38
+        ]
+      ],
+      "substantive_outcome": "PASS",
+      "findings": "Date and furnishing placement agree with the chapter. Detailed consecration is related to Leviticus 8 without claiming every action is narrated here. The added everlasting-priesthood clarification is verified; future Israelite service is distinguished from competing atonement. Cloud guidance is not made an independent rapture prediction."
+    }
+  ],
+  "unresolved_material_issues": [],
+  "limits": [
+    "Eight chapters received a reading-map structure check only; their substantive quality is not certified by this independent review.",
+    "Eight additional chapters received selected prophecy and source-note review rather than a complete independent manuscript rereading.",
+    "Full-manuscript review means the entire commentary manuscript was read; it does not mean every cited original-language, historical, or biblical-reference claim received an independent exhaustive research audit.",
+    "Teacher source checks cover the listed accessible written material only. No complete Breaker or Missler Exodus recording series, full transcript series, or paid handbook was reviewed for this report.",
+    "No agreement between the teachers is inferred on questions where neither consulted passage establishes it.",
+    "Image review and its single corrected twelve-stone breastplate issue are recorded separately in source/data/artwork-validation-exodus.json.",
+    "Hashes identify manuscript bytes at the completion of this review; later editorial changes require their own assessment."
+  ],
+  "full_teacher_series_comparison_complete": false,
+  "full_second_verse_by_verse_biblical_audit_complete": false
+}

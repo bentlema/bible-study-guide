@@ -1,0 +1,143 @@
+{
+  "date": "2026-12-04",
+  "edition": "1.3.0",
+  "books": 66,
+  "chapters": 1189,
+  "register_entries": 1313,
+  "validation_mode": "source",
+  "required_pdf_files": [
+    "Bible-Study-Guide.pdf",
+    "Genesis-Study.pdf",
+    "Exodus-Study.pdf",
+    "Leviticus-Study.pdf",
+    "Leviticus-Visual-Atlas.pdf",
+    "KJV-Prophecy-Passages.pdf"
+  ],
+  "omitted_generated_pdfs": [
+    "Bible-Study-Guide.pdf",
+    "Genesis-Study.pdf",
+    "Exodus-Study.pdf",
+    "Leviticus-Study.pdf",
+    "Leviticus-Visual-Atlas.pdf",
+    "KJV-Prophecy-Passages.pdf"
+  ],
+  "reference_strings_checked": 10807,
+  "reference_counts": {
+    "register": 3603,
+    "audit": 5608,
+    "reading_map": 666,
+    "outline": 377,
+    "teacher_review": 553
+  },
+  "expanded_books": {
+    "Genesis": {
+      "audit_files": [
+        "genesis-audit-01-17.json",
+        "genesis-audit-18-34.json",
+        "genesis-audit-35-50.json"
+      ],
+      "audit_records": 50,
+      "initial_chapters_reviewed": 50,
+      "declared_reviewed_verses": 1533,
+      "reading_map_verses": 1533,
+      "audit_passages": 244,
+      "missing_audit_chapters": [],
+      "missing_source_files": []
+    },
+    "Exodus": {
+      "audit_files": [
+        "exodus-audit-01-20.json",
+        "exodus-audit-21-40.json"
+      ],
+      "audit_records": 40,
+      "initial_chapters_reviewed": 40,
+      "declared_reviewed_verses": 1213,
+      "reading_map_verses": 1213,
+      "audit_passages": 199,
+      "missing_audit_chapters": [],
+      "missing_source_files": []
+    },
+    "Leviticus": {
+      "audit_files": [
+        "leviticus-audit-01-14.json",
+        "leviticus-audit-15-27.json"
+      ],
+      "audit_records": 27,
+      "initial_chapters_reviewed": 27,
+      "declared_reviewed_verses": 859,
+      "reading_map_verses": 859,
+      "audit_passages": 170,
+      "missing_audit_chapters": [],
+      "missing_source_files": []
+    }
+  },
+  "genesis_audit_files": [
+    "genesis-audit-01-17.json",
+    "genesis-audit-18-34.json",
+    "genesis-audit-35-50.json"
+  ],
+  "genesis_audit_records": 50,
+  "genesis_initial_chapters_reviewed": 50,
+  "genesis_declared_reviewed_verses": 1533,
+  "genesis_reading_map_verses": 1533,
+  "genesis_audit_passages": 244,
+  "genesis_missing_audit_chapters": [],
+  "genesis_missing_source_files": [],
+  "exodus_audit_files": [
+    "exodus-audit-01-20.json",
+    "exodus-audit-21-40.json"
+  ],
+  "exodus_audit_records": 40,
+  "exodus_initial_chapters_reviewed": 40,
+  "exodus_declared_reviewed_verses": 1213,
+  "exodus_reading_map_verses": 1213,
+  "exodus_audit_passages": 199,
+  "exodus_missing_audit_chapters": [],
+  "exodus_missing_source_files": [],
+  "leviticus_audit_files": [
+    "leviticus-audit-01-14.json",
+    "leviticus-audit-15-27.json"
+  ],
+  "leviticus_audit_records": 27,
+  "leviticus_initial_chapters_reviewed": 27,
+  "leviticus_declared_reviewed_verses": 859,
+  "leviticus_reading_map_verses": 859,
+  "leviticus_audit_passages": 170,
+  "leviticus_missing_audit_chapters": [],
+  "leviticus_missing_source_files": [],
+  "genesis_manuscript_claim_reviews": 50,
+  "genesis_full_recorded_series_comparison_complete": false,
+  "genesis_breaker_transcripts_fully_read": 34,
+  "genesis_breaker_transcript_comparison_complete": true,
+  "visual_reviewed_opening_illustrations": 183,
+  "planned_opening_illustrations": 183,
+  "opening_illustrations_present": 183,
+  "opening_artwork_missing_files": [],
+  "html_illustration_counts": {
+    "index.html": {
+      "book_opening_figures": 66,
+      "chapter_opening_figures": 117
+    },
+    "Genesis-Study.html": {
+      "book_opening_figures": 1,
+      "chapter_opening_figures": 50
+    },
+    "Exodus-Study.html": {
+      "book_opening_figures": 1,
+      "chapter_opening_figures": 40
+    },
+    "Leviticus-Study.html": {
+      "book_opening_figures": 1,
+      "chapter_opening_figures": 27
+    }
+  },
+  "local_html_asset_links_checked": 607,
+  "local_html_fragment_links_checked": 3576,
+  "css_asset_links_checked": 5,
+  "companion_unique_verses": 7775,
+  "error_counts": {},
+  "errors": [],
+  "status": "PASS",
+  "release_ready": false,
+  "scope": "Checks KJV source checksum, reference bounds, 66 survey outlines, one initial review record and complete verse reading map for every configured expanded-book chapter (Genesis 50, Exodus 40, Leviticus 27), 183 JPEG opening assets, figure placement, local file/anchor links, and companion text equality. Only the configured generated root PDFs may be omitted; no release readiness is claimed. Initial editorial review declarations do not certify an exhaustive inventory of all possible prophetic or typological interpretations. All 34 Breaker available-caption review declarations, source URLs, timestamp locators, and chapter mappings are checked for consistency; this does not verify the accuracy or audiovisual completeness of captions. Full Missler comparison remains pending. PDF layout and image accuracy require separate visual review."
+}

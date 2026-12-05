@@ -1,0 +1,3 @@
+# Install the complete hashed dependency set, not a newly resolved range.
+--require-hashes
+-r requirements.lock
