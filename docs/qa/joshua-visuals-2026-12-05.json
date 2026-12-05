@@ -1,0 +1,3399 @@
+{
+  "schema_version": 1,
+  "milestone": "Joshua 1–4 visual production and independent visual review",
+  "date": "2026-12-05",
+  "timezone": "America/Boise",
+  "status": "visuals-complete-with-preservation-gaps",
+  "coordinator_start_commit": "f0b92e6ecaf165c137433f49262f3109c2aa2350",
+  "book_content_start_commit": "ac5e0f417804639c94a287b6aad365c18f0657b8",
+  "actual_workers": {
+    "coordinator_and_painting_producer": "/root",
+    "diagram_author": "/root/diagram_author",
+    "independent_visual_reviewer": "/root/visual_reviewer",
+    "independent_evidence_reviewer": "/root/evidence_reviewer"
+  },
+  "ownership": {
+    "book_paths": [
+      "assets/paintings/joshua-01.jpg",
+      "assets/paintings/joshua-02.jpg",
+      "assets/paintings/joshua-03.jpg",
+      "assets/paintings/joshua-04.jpg",
+      "assets/joshua-jordan-memorial-sequence.svg",
+      "source/data/artwork-plan-joshua-01-04.json",
+      "source/data/visuals-joshua-01-04.json",
+      "source/data/artwork-validation-joshua-01-04.json",
+      "docs/handoffs/06-joshua.md"
+    ],
+    "coordinator_paths": [
+      "docs/PROJECT-CONTEXT.md",
+      "docs/STATUS.md",
+      "docs/WORKFLOW.md",
+      "source/PROJECT-PLAN.md",
+      "docs/handoffs/00-coordination.md",
+      "docs/BUILD-VALIDATION.md",
+      "docs/PILOT-TEACHER-COMPARISON.md",
+      "docs/ASSET-INVENTORY.md",
+      "docs/qa/joshua-visuals-2026-12-05.json",
+      "docs/handoffs/06-joshua.md",
+      "docs/PILOT-READINESS.md",
+      "source/scripts/generate-joshua-01-04-visuals.mjs",
+      "docs/PILOT-REVIEW.md"
+    ],
+    "recorded_before_edits": true,
+    "shared_generator_explicitly_delegated": true,
+    "later_coordinator_extension": "docs/PILOT-REVIEW.md current pointer only; recorded before editing."
+  },
+  "initial_live_refs": {
+    "main": "f0b92e6ecaf165c137433f49262f3109c2aa2350",
+    "book/04-numbers": "26bc82b0fc09135e85557f21bd5e6f650559f686",
+    "book/05-deuteronomy": "13771f2371a65e302b4430899739d676a854b6c8",
+    "book/06-joshua": "ac5e0f417804639c94a287b6aad365c18f0657b8"
+  },
+  "initial_open_prs": [],
+  "environment_continuity": {
+    "observed_preceding_worktrees": 16,
+    "observed_preceding_available": 4,
+    "observed_preceding_unavailable": 12,
+    "preceding_changed_files": 4,
+    "added_worktrees": 2,
+    "current_total": 18,
+    "current_available": 6,
+    "current_unavailable": 12,
+    "pruned_registrations": 0,
+    "previous_session_reported_total": 24,
+    "scope_limit": "This environment exposed 16 preceding worktree registrations, while the prior checkpoint reported 24. Identities of any unobserved registrations were not reconstructed. The two named preceding local Deuteronomy/coordinator sibling objects were unavailable here; no presence, recreation or restoration is claimed. Every actually observed registration and original ref is preserved.",
+    "previous_sibling_objects_available": {
+      "af52c864e17ac028819681ef93e07c2292306c1c": false,
+      "834c3737b41ba23e50cf24960d1b2ec086f2a10e": false
+    }
+  },
+  "production": {
+    "accepted_jpegs": 4,
+    "accepted_deterministic_svgs": 1,
+    "new_image_generations": 4,
+    "image_edits": 1,
+    "total_image_tool_calls": 5,
+    "selected_png_masters": 4,
+    "superseded_png_masters": 1,
+    "superseded_jpeg_candidates": 1,
+    "image_dimensions": [
+      1672,
+      941
+    ],
+    "jpeg_conversion": "ImageMagick quality94 sampling4:4:4; no resizing/cropping; targeted edit occurred in image tool before final conversion.",
+    "diagram_generator": "source/scripts/generate-joshua-01-04-visuals.mjs",
+    "generator_sha256": "6bd04b2d87ec34d58c61a83a360c419ec2790981f31dca905a957cc22cf5f4f9",
+    "producer_generator_invocations": 3,
+    "producer_inkscape_exports": 3,
+    "independent_generator_probes": "Separately recorded in generator review, not included in producer invocation count.",
+    "offline_chapter_edition_rendering": false
+  },
+  "independent_visual_review": {
+    "schema_version": 1,
+    "book": "Joshua",
+    "chapters": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "status": "PASS",
+    "reviewer": "/root/visual_reviewer",
+    "reviewed": "2026-12-05",
+    "reviewed_at": "2026-12-05T08:40:41.184873-07:00",
+    "timezone": "America/Boise",
+    "role": "Separately named independent visual reviewer; not the painting producer or diagram author.",
+    "coordination_start_commit": "f0b92e6ecaf165c137433f49262f3109c2aa2350",
+    "content_start_commit": "ac5e0f417804639c94a287b6aad365c18f0657b8",
+    "scope": "Actually read all four complete Joshua manuscripts, historical independent review, actual source-comparison record, actual painting/diagram plans and book handoff under current-main instructions. Actually read83 assigned and89 supporting immutable KJV verses. Inspected all four final JPEGs and the rendered SVG against those materials; independently counted twelve final Gilgal stones and both symbolic diagram sets. One rejected chapter4 candidate was also inspected and one resulting minor visual finding resolved by actual revised-image reinspection. Final captions/alts/limits read and accepted.",
+    "scripture_read": {
+      "reviewer": "/root/visual_reviewer",
+      "timezone": "America/Boise",
+      "corpus_path": "source/data/TEXT-PCE.txt",
+      "corpus_sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5",
+      "method": "Immutable original corpus decoded Windows-1252; all listed verses emitted in tool output and actually read by this reviewer. This scope is separate from producer, diagram author, historical reviewers and earlier source researchers.",
+      "ranges": [
+        "Joshua 1:1-18",
+        "Joshua 2:1-24",
+        "Joshua 3:1-17",
+        "Joshua 4:1-24",
+        "Numbers 4:5-15",
+        "Exodus 14:13-31",
+        "Deuteronomy 34:5-12",
+        "Hebrews 11:30-31",
+        "James 2:14-26",
+        "Exodus 20:16",
+        "Romans 3:5-8",
+        "Deuteronomy 31:1-8",
+        "Deuteronomy 31:23",
+        "Joshua 6:17",
+        "Joshua 6:22-25",
+        "Luke 22:19-20",
+        "Matthew 1:1-6",
+        "Exodus 12:1-6",
+        "Joshua 5:10-12"
+      ],
+      "assigned_verses": 83,
+      "supporting_verses": 89,
+      "total_unique_verses": 172,
+      "scope_limit": "Scripture reading for bounded visual review; not a fresh complete audit of every manuscript cross-reference or teacher-source comparison."
+    },
+    "artworks": [
+      {
+        "id": "joshua-01",
+        "path": "assets/paintings/joshua-01.jpg",
+        "bytes": 1143166,
+        "sha256": "deb7211e2ea67c2674f5eb6f7679eb0e153cb665bfe291927345e80a2b1355ed",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "status": "PASS",
+        "findings": [
+          "Joshua is a human leader among officers at an evocative Jordan-side camp; no living Moses is identified or depicted by a distinguishing prophetic role.",
+          "A closed law scroll lies beside him without visible text. No bodily depiction of God or modern object, lettering, number or watermark observed.",
+          "Traditional watercolor/engraved-pen texture, restrained warm ochre/olive/dusty-blue palette and wide format match the plan.",
+          "Final caption, alt text, scriptural anchor and limits were read and agree with the actual inspected image; artistic qualifications retained."
+        ],
+        "resolution": "Accepted exact final image and metadata; no correction required.",
+        "caption": "Courage under the word (Joshua 1:7-11). Joshua stands among Israel's officers east of the Jordan after Moses' death. The closed law scroll, camp, faces, dress and terrain are artistic choices; no legible scroll text or bodily depiction of God is shown.",
+        "alt_text": "Joshua stands among attentive officers beside a closed rolled law scroll in an evocative camp overlooking the Jordan valley; no writing is visible.",
+        "biblical_basis": "Joshua 1:7-11"
+      },
+      {
+        "id": "joshua-02",
+        "path": "assets/paintings/joshua-02.jpg",
+        "bytes": 1040867,
+        "sha256": "5fb05294f13b2481e1379dfd986b8720d3ced00565d8874a8e110013eb17b711",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "status": "PASS",
+        "findings": [
+          "Modestly clothed Rahab secures a small scarlet sign in the window; no departing/descending spies or descent rope appears.",
+          "No cross or blood symbolism is imported. The wall-house and distant hills remain evocative, without site labels.",
+          "Style and wide format match the plan; no lettering, number, watermark or modern object observed.",
+          "Final caption, alt text, scriptural anchor and limits were read and agree with the actual inspected image; artistic qualifications retained."
+        ],
+        "resolution": "Accepted exact final image and metadata; no correction required.",
+        "caption": "The scarlet rescue sign (Joshua 2:15-21). Modestly clothed Rahab secures the agreed sign after the spies have departed. The descent cord is not pictured or identified with this line; no cross or blood symbolism is implied. Architecture and hills are evocative.",
+        "alt_text": "Rahab alone at a wall-house window ties a short slender scarlet sign-line after the spies' departure, with hills beyond the city and no descending men or climbing rope.",
+        "biblical_basis": "Joshua 2:15-21"
+      },
+      {
+        "id": "joshua-03",
+        "path": "assets/paintings/joshua-03.jpg",
+        "bytes": 1128877,
+        "sha256": "a7c374622330ebea988de9d6f667a1cb7f56377d8379312071b039159515a491",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "status": "PASS",
+        "findings": [
+          "Robed priestly bearers support the ark on poles and remain on dry ground while families pass toward the far bank.",
+          "The ark is fully covered, with no exposed contents. No divine body is shown. Numbers-informed covering remains an artistic choice rather than an explicit repeated Joshua procedure.",
+          "No towering sea walls or water heap beside the crossing; the view does not prescribe a mechanism or surveyed site. Distant walled settlement and landscape require the existing evocation qualification.",
+          "Style and wide format match the plan; no lettering, number, watermark or modern object observed.",
+          "Final caption, alt text, scriptural anchor and limits were read and agree with the actual inspected image; artistic qualifications retained."
+        ],
+        "resolution": "Accepted exact final image and metadata; no correction required.",
+        "caption": "Dry passage through the Jordan (Joshua 3:14-17). Priests bearing a covered ark stand on dry ground while Israel crosses. Covering is an artistic continuity choice informed by Numbers 4:5-6,15; Joshua does not repeat that procedure. The upstream interruption is outside the pictured view; no mechanism, measured distance or exact site is asserted.",
+        "alt_text": "Linen-clothed priestly bearers stand with a fully covered ark on shoulder poles in a dry riverbed while families cross in the distance. The stopping of upstream water lies outside the scene; no water walls or exposed ark contents appear.",
+        "biblical_basis": "Joshua 3:14-17"
+      },
+      {
+        "id": "joshua-04",
+        "path": "assets/paintings/joshua-04.jpg",
+        "bytes": 895505,
+        "sha256": "9caa51e49cfbe632eb672aefd2f6fe7a644ba2a2f839d8293249c2e7ec6a9169",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "status": "PASS",
+        "findings": [
+          "Exactly twelve independently identifiable stones counted in the actual final JPEG: three rows of four, each complete silhouette separated by open ground.",
+          "The revised stones are visibly smaller than the rejected boulders and manageable in relation to nearby adults, consistent with each representative carrying a stone on his shoulder (Joshua 4:5). No exact biblical stone dimension or mass is inferred.",
+          "Joshua addresses representatives and families beside the completed Gilgal memorial, matching the final scene/caption and Joshua 4:20-24.",
+          "The Gilgal stones remain distinct from the separate Jordan setting in Joshua 4:9; no second memorial appears in the distant river. Arrangement, sizes and landscape are identified as artistic choices.",
+          "No lettering, number, watermark, modern object, bodily depiction of God or archaeological site identification observed. Watercolor/engraved-pen style and wide format remain consistent.",
+          "Final caption, alt text, scriptural anchor and limits were read and agree with the actual inspected image; artistic qualifications retained."
+        ],
+        "resolution": "JOS-VIS-001 resolved by the targeted stone-scale image edit and actual independent reinspection/recount of this final JPEG.",
+        "caption": "The twelve stones at Gilgal (Joshua 4:19-24; carried out in Joshua 4:1-8). Joshua addresses witnesses beside the completed memorial. These stones are distinct from Joshua's separate river setting in Joshua 4:9. The arrangement, individual sizes and scenery are artistic choices, with no archaeological identification.",
+        "alt_text": "Joshua addresses representatives and families beside twelve separate manageable stones at Gilgal, arranged illustratively in three rows of four on open ground; the Jordan lies in the distance without a second visible memorial.",
+        "biblical_basis": "Joshua 4:19-24",
+        "stone_count": {
+          "count": 12,
+          "method": "Actual visual count on final1672×941 JPEG: four in rear row, four in middle row, four in foreground row; all twelve silhouettes distinct with no extra memorial stones.",
+          "approximate_centers_px": [
+            [
+              349,
+              506
+            ],
+            [
+              655,
+              506
+            ],
+            [
+              953,
+              506
+            ],
+            [
+              1267,
+              505
+            ],
+            [
+              304,
+              634
+            ],
+            [
+              645,
+              635
+            ],
+            [
+              988,
+              634
+            ],
+            [
+              1325,
+              635
+            ],
+            [
+              256,
+              796
+            ],
+            [
+              638,
+              795
+            ],
+            [
+              1014,
+              795
+            ],
+            [
+              1392,
+              795
+            ]
+          ],
+          "coordinates_note": "Approximate viewer locators document the manual count; they are not archaeological placement coordinates or an image-analysis detection claim."
+        }
+      }
+    ],
+    "diagram": {
+      "filename": "joshua-jordan-memorial-sequence.svg",
+      "path": "assets/joshua-jordan-memorial-sequence.svg",
+      "bytes": 22210,
+      "sha256": "cf472fe08b7cfdbbb04a578b709d8137aa1295a8f031cf0f55bc2719e3da23a5",
+      "status": "PASS",
+      "render": {
+        "path": "diagram/joshua-jordan-memorial-sequence.png",
+        "bytes": 667200,
+        "sha256": "bc7ad97ee68f13bbac6ea5e40c8398fa70659bfcee79c53c7f2ce59e933c8c3c",
+        "width": 1600,
+        "height": 1880
+      },
+      "scope": "Actual independent inspection of full rendered PNG and entire SVG source against Scripture, complete manuscripts and actual planned panels/inset; final fragment caption/alt/limits inspected afterward and agree.",
+      "findings": [
+        "No new diagram visual/textual defect found.",
+        "All five panels follow the selected passages with accurate priestly bearing, dry passage, upstream cessation, carried stones, commanded priest departure/returning waters and Gilgal teaching.",
+        "The unconnected river-stone inset distinguishes Joshua4:9 from stones carried out4:8 and placed at Gilgal4:20. No separate divine command for4:9 is invented.",
+        "Top notes visibly explain chapter4 repeats/expands, same national crossing, reading aid not continuous diary, no spy-dispatch or harmonized three-day timetable.",
+        "Symbol count physically inspected:12 Gilgal stones left-to-right and12 river stones in three rows of four. Both arrangements expressly count symbols rather than reconstruction.",
+        "No observed label/body text clipping or overlap at rendered1600×1880; readable hierarchy and whitespace.",
+        "No exact coordinates, mechanism, archaeological identification or end-times date inferred; first-month tenth-day note explicitly bounded.",
+        "Final diagram fragment caption and alt text accurately describe the actual five panels, two distinct sets of twelve symbols, unconnected river inset and visible interpretive limits."
+      ],
+      "resolution": "Accepted exact SVG/render and final explanatory metadata; no independent diagram defect or correction request.",
+      "visual_counts": {
+        "gilgal": 12,
+        "gilgal_method": "One row; independently counted left-to-right",
+        "jordan": 12,
+        "jordan_method": "Three rows of four; independently counted"
+      },
+      "caption": "Selected reading stages in Joshua 3-4 follow the announced sign, dry passage, stones carried out, priests' departure and returning waters, and testimony at Gilgal. A separate inset distinguishes Joshua's twelve stones in the Jordan. Joshua 4 repeats and expands the same crossing; the panel order is a reading aid, not a continuous diary chronology. Stone symbols indicate counts, not a specified physical arrangement.",
+      "alt_text": "Five numbered reading panels describe the Jordan sign, dry passage with priestly ark bearers, twelve stones carried out, the priests leaving and waters returning, and teaching at Gilgal. Twelve Gilgal stone symbols appear separately from twelve symbols in an unconnected Joshua 4:9 river inset. Visible notes retain unspecified arrangement, timing and later visibility and reject a reconstructed diary, scale map or archaeological identification."
+    },
+    "independent_visual_findings": [
+      {
+        "finding_id": "JOS-VIS-001",
+        "severity": "minor",
+        "status": "resolved",
+        "path": "assets/paintings/joshua-04.jpg",
+        "reference": "Joshua 4:5",
+        "rejected_asset_sha256": "0ab9ce4246f2f1d1caa9380f02c9771707e2c9e272bb4fa03f16e39145f0301a",
+        "issue": "Initial twelve stones read as large ground boulders, including the rear row beside adults. Perspective did not adequately support individual shoulder carrying.",
+        "resolution": "Producer performed one targeted edit reducing all twelve stones while preserving distinct silhouettes, composition and style. Reviewer actually inspected the revised final JPEG and manually recounted three rows of four; manageable scale now supports the textual carrying requirement.",
+        "accepted_asset_sha256": "9caa51e49cfbe632eb672aefd2f6fe7a644ba2a2f839d8293249c2e7ec6a9169"
+      }
+    ],
+    "finding_counts": {
+      "new_independent_visual_findings": 1,
+      "resolved": 1,
+      "open": 0,
+      "blocking": 0,
+      "new_diagram_findings": 0
+    },
+    "producer_corrections": "Diagram production history records its separate layout correction. It is not added to this reviewer’s independent finding count. This review inspects the final diagram, not its superseded producer previews.",
+    "metadata_review": {
+      "status": "PASS",
+      "identity_stage": "Actual proposed final captions/alts/limits and production metadata before mechanical changes from generated to reviewed and insertion of this review.",
+      "projection_method": "artwork records excluding status; diagram record excluding status and review; style included. Selected keys as captured in separate public-safe projection identity. UTF-8 JSON, keys sorted, compact separators, ensure_ascii false.",
+      "projection_bytes": 22834,
+      "projection_sha256": "2230be1ac491833c8021e77e4bdaf8855b274db46e9420467b8362f7206bda93",
+      "allowed_mechanical_updates": [
+        "Change painting and diagram status from generated to reviewed.",
+        "Insert this actual independent review in artwork-validation and diagram review object.",
+        "Add cross-references to completed validation/publication/preservation evidence without changing image content, captions/alts or interpretive claims."
+      ],
+      "scope_note": "Any asset change or substantive metadata change requires review of the affected content; file hashes before mechanical insertion are not final whole-record hashes."
+    },
+    "protected_inputs": [
+      {
+        "path": "source/joshua-chapters/01.md",
+        "bytes": 11363,
+        "sha256": "4c66efd922fa3b934c8fb486dc83606a4f0765bc479404d4b4e92ef0a9701089",
+        "unchanged_from_content_start": true
+      },
+      {
+        "path": "source/joshua-chapters/02.md",
+        "bytes": 12133,
+        "sha256": "76e9121822a0af51c28eba7d506707a910dd35f9e6b1e6d6a44e9f1ffce00af5",
+        "unchanged_from_content_start": true
+      },
+      {
+        "path": "source/joshua-chapters/03.md",
+        "bytes": 11951,
+        "sha256": "900be3188ddb742aecf0f1fe3cf62dee4020f0cd6fc13e30d7c0614b05058cd1",
+        "unchanged_from_content_start": true
+      },
+      {
+        "path": "source/joshua-chapters/04.md",
+        "bytes": 12309,
+        "sha256": "65bf4b567f5f2fbdb1d81faf0f12f0b6cce91d53046747aa9c7726b9179bc60c",
+        "unchanged_from_content_start": true
+      },
+      {
+        "path": "source/data/review-joshua-01-04.json",
+        "bytes": 22241,
+        "sha256": "9fd8b5ac918546d495eaad5b3797da4efed0520445d8fffd92fe13b25cf88b1f",
+        "unchanged_from_content_start": true
+      },
+      {
+        "path": "source/data/comparison-joshua-01-04.json",
+        "bytes": 119808,
+        "sha256": "af72c342ce19ddf84756b081a69437ff0e5c59001328aec87b6813b967097b1a",
+        "unchanged_from_content_start": true
+      },
+      {
+        "path": "source/data/TEXT-PCE.txt",
+        "bytes": 4492936,
+        "sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5",
+        "unchanged_from_content_start": true
+      }
+    ],
+    "historical_findings": {
+      "JOS-REVIEW-005": {
+        "severity": "minor",
+        "status": "deferred",
+        "qualification": "Hebrews 11:31 and James 2:25 commend reception/sending of messengers; this visual review does not confer broader moral approval or resolve wartime-deception comparison.",
+        "next_action": "Through a newly authorized route, audibly verify the selected Breaker entries with their qualifications and inspect actual Missler Session2 or supplied handbook treatment of Joshua2:4-7 at exact locators."
+      },
+      "JOS-REVIEW-006": {
+        "severity": "minor",
+        "status": "deferred",
+        "qualification": "No exact spy-dispatch time or harmonized three-day timetable established; visual panel sequence is expressly a reading aid.",
+        "next_action": "An actually accessible session/handbook chronology must state dispatch, overlap and counting assumptions tested against KJV; retain uncertainty if evidence does not decide."
+      },
+      "other_books": "All six Numbers and both Deuteronomy deferred findings are unaffected, including major NUM-REV-006."
+    },
+    "limitations": [
+      "Independent agent visual review, not human theological approval or exhaustive historical/archaeological reconstruction.",
+      "Only listed172 unique KJV verses were newly read by this reviewer; no fresh audit of every cited reference throughout manuscript source records.",
+      "No teacher source media, transcript or original article content was newly accessed; read existing comparison evidence only. Stored source-specific limitations remain unchanged.",
+      "No new image generation or image editing by this reviewer; producer provenance is recorded separately.",
+      "Actual SVG PNG rendering was inspected, but no offline chapter HTML/browser/PDF, complete-book integration or release rendering occurred.",
+      "This review establishes visual acceptance of exact bytes, not backup sufficiency, publication success or full preservation."
+    ],
+    "conclusion": "All four exact final JPEGs and the one rendered deterministic SVG accepted with one new minor visual finding resolved and zero open visual defects."
+  },
+  "separate_producer_correction": [
+    {
+      "id": "JOS-DIAGRAM-PROD-001",
+      "issue": "First render: Gilgal symbol row overlapped the final testimony line; its count label also had insufficient clearance.",
+      "resolution": "Expanded Gilgal card and canvas; lowered symbol row/caption and separated count label. Final second correction changed only symbol-row horizontal placement.",
+      "status": "resolved",
+      "initial_asset": {
+        "bytes": 22210,
+        "sha256": "ebc9fe5602025b9932562112993ed60fee6c3f2d649529acf67507cc3e4c28a8"
+      },
+      "initial_render": {
+        "bytes": 664422,
+        "sha256": "0483aad8099bb6111cfee8163b4880ffc4441f7d1a310f6a95542902b919c0c2"
+      }
+    }
+  ],
+  "separate_private_provenance_correction": {
+    "id": "JOS-EVID-001",
+    "status": "resolved",
+    "scope": "Added explicit retained paths to superseded conversion row before freeze; original path fields describe historical slots. Reconstructed initial receipt/conversion bytes exactly match independent pre-edit hashes, transparently labeled reconstructed."
+  },
+  "generator_and_initial_provenance_review": {
+    "schema_version": 1,
+    "reviewer": "/root/evidence_reviewer",
+    "reviewed": "2026-12-05",
+    "timezone": "America/Boise",
+    "scope": "Independent read-only generator implementation/guard/determinism review plus original generation/prompt/PNG/JPEG provenance verification. All probe writes were temporary and outside both repositories. No pixel inspection or visual acceptance is claimed.",
+    "status": "PASS",
+    "checks_passed": 21,
+    "checks_failed": 0,
+    "checks": [
+      {
+        "check": "Exact coordinator generator ownership and book asset delegation recorded",
+        "status": "PASS",
+        "evidence": {
+          "owner": "/root",
+          "delegate": "/root/diagram_author",
+          "book_start": "ac5e0f417804639c94a287b6aad365c18f0657b8",
+          "coordinator_start": "f0b92e6ecaf165c137433f49262f3109c2aa2350",
+          "chronology_limit": "Ownership declaration and producer confirmation establish the assignment; this reviewer does not infer unseen tool order from filesystem timestamps."
+        }
+      },
+      {
+        "check": "Script and SVG match producer identities",
+        "status": "PASS",
+        "evidence": {
+          "generator": {
+            "path": "source/scripts/generate-joshua-01-04-visuals.mjs",
+            "bytes": 8924,
+            "sha256": "6bd04b2d87ec34d58c61a83a360c419ec2790981f31dca905a957cc22cf5f4f9"
+          },
+          "asset": {
+            "path": "assets/joshua-jordan-memorial-sequence.svg",
+            "bytes": 22210,
+            "sha256": "cf472fe08b7cfdbbb04a578b709d8137aa1295a8f031cf0f55bc2719e3da23a5"
+          }
+        }
+      },
+      {
+        "check": "Help and invalid CLI arguments have bounded no-write behavior",
+        "status": "PASS",
+        "evidence": {
+          "help_exit": 0,
+          "invalid_case_exits": [
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "unexpected_created_entries": 0
+        }
+      },
+      {
+        "check": "Explicit absolute output creates only the selected SVG with truthful receipt",
+        "status": "PASS",
+        "evidence": {
+          "exit": 0,
+          "receipt": {
+            "generator": "generate-joshua-01-04-visuals.mjs",
+            "assets": [
+              {
+                "filename": "joshua-jordan-memorial-sequence.svg",
+                "bytes": 22210,
+                "sha256": "cf472fe08b7cfdbbb04a578b709d8137aa1295a8f031cf0f55bc2719e3da23a5"
+              }
+            ]
+          },
+          "equal_final_asset": true
+        }
+      },
+      {
+        "check": "Relative output and second independent invocation reproduce exact final bytes",
+        "status": "PASS",
+        "evidence": {
+          "exit": 0,
+          "sha256": "cf472fe08b7cfdbbb04a578b709d8137aa1295a8f031cf0f55bc2719e3da23a5",
+          "bytes": 22210
+        }
+      },
+      {
+        "check": "Own marked regular output is reproducibly replaced and other files retained",
+        "status": "PASS",
+        "evidence": {
+          "exit": 0,
+          "output_sha256": "cf472fe08b7cfdbbb04a578b709d8137aa1295a8f031cf0f55bc2719e3da23a5"
+        }
+      },
+      {
+        "check": "Unrelated existing regular target rejected without changing bytes",
+        "status": "PASS",
+        "evidence": {
+          "exit": 1
+        }
+      },
+      {
+        "check": "Directory target rejected without removing contents",
+        "status": "PASS",
+        "evidence": {
+          "exit": 1
+        }
+      },
+      {
+        "check": "Live output symlink rejected without following or changing its target",
+        "status": "PASS",
+        "evidence": {
+          "exit": 1
+        }
+      },
+      {
+        "check": "Dangling output symlink rejected without creating its outside target",
+        "status": "PASS",
+        "evidence": {
+          "exit": 1
+        }
+      },
+      {
+        "check": "Non-directory output root fails and preserves original file",
+        "status": "PASS",
+        "evidence": {
+          "exit": 1
+        }
+      },
+      {
+        "check": "Generated SVG is valid accessible XML without executable or external resources",
+        "status": "PASS",
+        "evidence": {
+          "dimensions": [
+            1600,
+            1880
+          ],
+          "external_or_executable_hits": [],
+          "text_elements": 66
+        }
+      },
+      {
+        "check": "Two distinct deterministic twelve-symbol groups exist",
+        "status": "PASS",
+        "evidence": {
+          "gilgal_symbols": 12,
+          "jordan_symbols": 12,
+          "limit": "This SVG structure count does not inspect or count chapter 4 painting pixels."
+        }
+      },
+      {
+        "check": "Required reading-order priestly and two-setting qualifications are present",
+        "status": "PASS",
+        "evidence": {
+          "required_text_checks": 9,
+          "limit": "Text-presence/implementation check; theological and rendered visual acceptance are separately attributed."
+        }
+      },
+      {
+        "check": "Implementation uses literal SVG data and local built-ins only",
+        "status": "PASS",
+        "evidence": {
+          "scope": "Complete source manually read; three Node built-ins, explicit destination, no network or subprocess implementation."
+        }
+      },
+      {
+        "check": "Recorded generation calls and no-edit scope are internally consistent",
+        "status": "PASS",
+        "evidence": {
+          "generation_calls": 4,
+          "edit_calls": 0,
+          "scope": "Independent inspection of coordinator-recorded four tool returns and their original generated files; reviewer made zero image-generation calls. No model or cost inferred."
+        }
+      },
+      {
+        "check": "Original PNG, prompt and exact JPEG conversion chain: joshua-01",
+        "status": "PASS",
+        "evidence": {
+          "id": "joshua-01",
+          "original_equals_master": true,
+          "master_identity_matches": true,
+          "jpeg_identity_matches": true,
+          "prompt_value_identity_matches": true,
+          "prompt_file_identity_matches": true,
+          "source_path_matches_receipt": true,
+          "dimensions_and_modes": true,
+          "exact_jpeg_encoding_reproduced": true,
+          "dimensions": [
+            1672,
+            941
+          ],
+          "master_sha256": "2a0feadc53eea13d7b1becdb9640387b0701166c1543185a67cc790ef86a614d",
+          "jpeg_sha256": "deb7211e2ea67c2674f5eb6f7679eb0e153cb665bfe291927345e80a2b1355ed"
+        }
+      },
+      {
+        "check": "Original PNG, prompt and exact JPEG conversion chain: joshua-02",
+        "status": "PASS",
+        "evidence": {
+          "id": "joshua-02",
+          "original_equals_master": true,
+          "master_identity_matches": true,
+          "jpeg_identity_matches": true,
+          "prompt_value_identity_matches": true,
+          "prompt_file_identity_matches": true,
+          "source_path_matches_receipt": true,
+          "dimensions_and_modes": true,
+          "exact_jpeg_encoding_reproduced": true,
+          "dimensions": [
+            1672,
+            941
+          ],
+          "master_sha256": "442ddfec9dde04067c41ff00d8957f070f49f455ba07344d25f0105c35c7068b",
+          "jpeg_sha256": "5fb05294f13b2481e1379dfd986b8720d3ced00565d8874a8e110013eb17b711"
+        }
+      },
+      {
+        "check": "Original PNG, prompt and exact JPEG conversion chain: joshua-03",
+        "status": "PASS",
+        "evidence": {
+          "id": "joshua-03",
+          "original_equals_master": true,
+          "master_identity_matches": true,
+          "jpeg_identity_matches": true,
+          "prompt_value_identity_matches": true,
+          "prompt_file_identity_matches": true,
+          "source_path_matches_receipt": true,
+          "dimensions_and_modes": true,
+          "exact_jpeg_encoding_reproduced": true,
+          "dimensions": [
+            1672,
+            941
+          ],
+          "master_sha256": "63a99159702e3d49ff9d6fca83f1aee8c5776888d3925505913d743720a807e0",
+          "jpeg_sha256": "a7c374622330ebea988de9d6f667a1cb7f56377d8379312071b039159515a491"
+        }
+      },
+      {
+        "check": "Original PNG, prompt and exact JPEG conversion chain: joshua-04",
+        "status": "PASS",
+        "evidence": {
+          "id": "joshua-04",
+          "original_equals_master": true,
+          "master_identity_matches": true,
+          "jpeg_identity_matches": true,
+          "prompt_value_identity_matches": true,
+          "prompt_file_identity_matches": true,
+          "source_path_matches_receipt": true,
+          "dimensions_and_modes": true,
+          "exact_jpeg_encoding_reproduced": true,
+          "dimensions": [
+            1672,
+            941
+          ],
+          "master_sha256": "eb7cb37112c73cbff42c57c89035cc727b925530449dff0ab64dc7920ddf6b11",
+          "jpeg_sha256": "0ab9ce4246f2f1d1caa9380f02c9771707e2c9e272bb4fa03f16e39145f0301a"
+        }
+      },
+      {
+        "check": "Reviewed generator and final asset bytes remained stable during probes",
+        "status": "PASS",
+        "evidence": {
+          "generator_sha256": "6bd04b2d87ec34d58c61a83a360c419ec2790981f31dca905a957cc22cf5f4f9",
+          "asset_sha256": "cf472fe08b7cfdbbb04a578b709d8137aa1295a8f031cf0f55bc2719e3da23a5"
+        }
+      }
+    ],
+    "findings": [],
+    "input_identities": [
+      {
+        "path": "source/scripts/generate-joshua-01-04-visuals.mjs",
+        "bytes": 8924,
+        "sha256": "6bd04b2d87ec34d58c61a83a360c419ec2790981f31dca905a957cc22cf5f4f9"
+      },
+      {
+        "path": "assets/joshua-jordan-memorial-sequence.svg",
+        "bytes": 22210,
+        "sha256": "cf472fe08b7cfdbbb04a578b709d8137aa1295a8f031cf0f55bc2719e3da23a5"
+      },
+      {
+        "path": "generation/call-receipts.json",
+        "bytes": 11897,
+        "sha256": "4f1301d5d6c10c90e63d4a94b2d05f9a7c775a3bbc8661fc7fd245049fcea0e6"
+      },
+      {
+        "path": "generation/conversion-identities.json",
+        "bytes": 3869,
+        "sha256": "4c9251f41b6be4c62f860ddf75a8b0e75cfde9a0950716d79180af0ffc3c577e"
+      }
+    ],
+    "limitations": [
+      "Actual JPEG/SVG rendered visual and Scripture acceptance belongs to the separately assigned visual reviewer.",
+      "Twelve SVG count symbols are not evidence of the twelve stones in the final chapter 4 painting.",
+      "One explicit output destination may be caller-selected; own marked regular SVG is intentionally replaced. Symlinks, directory targets and unrelated regular files are rejected.",
+      "Local master existence and exact re-encoding do not establish durable preservation or a saved-version restore.",
+      "No pilot validator, offline chapter edition, historical suite, source acquisition or release work was performed by this review."
+    ]
+  },
+  "final_book_input_review": {
+    "schema_version": 1,
+    "reviewer": "/root/evidence_reviewer",
+    "reviewed": "2026-12-05",
+    "reviewed_at": "2026-12-05T08:45:34.435567-07:00",
+    "timezone": "America/Boise",
+    "status": "PASS",
+    "scope": "Independent book-input/provenance/acceptance-record audit after the chapter 4 edit. Read-only repository inspection; new work is limited to the edited image/provenance and final metadata/review/validation contract. Previously exercised unchanged generator implementation is not rerun.",
+    "content_start_commit": "ac5e0f417804639c94a287b6aad365c18f0657b8",
+    "coordination_start_commit": "f0b92e6ecaf165c137433f49262f3109c2aa2350",
+    "checks_passed": 28,
+    "checks_failed": 0,
+    "checks": [
+      {
+        "check": "Only the nine explicitly owned book paths differ or are added",
+        "status": "PASS",
+        "evidence": {
+          "owned_path_count": 9,
+          "actual_changed_paths": [
+            "assets/joshua-jordan-memorial-sequence.svg",
+            "assets/paintings/joshua-01.jpg",
+            "assets/paintings/joshua-02.jpg",
+            "assets/paintings/joshua-03.jpg",
+            "assets/paintings/joshua-04.jpg",
+            "docs/handoffs/06-joshua.md",
+            "source/data/artwork-plan-joshua-01-04.json",
+            "source/data/artwork-validation-joshua-01-04.json",
+            "source/data/visuals-joshua-01-04.json"
+          ],
+          "unexpected_paths": []
+        }
+      },
+      {
+        "check": "Every existing unowned book file remains byte-identical and no tracked mode change occurs",
+        "status": "PASS",
+        "evidence": {
+          "baseline_file_count": 643,
+          "unowned_files_checked": 640,
+          "mismatches": [],
+          "mode_changes": []
+        }
+      },
+      {
+        "check": "Four entire manuscripts, historical review/comparison and immutable KJV match the content start",
+        "status": "PASS",
+        "evidence": {
+          "protected_inputs": [
+            {
+              "path": "source/joshua-chapters/01.md",
+              "bytes": 11363,
+              "sha256": "4c66efd922fa3b934c8fb486dc83606a4f0765bc479404d4b4e92ef0a9701089",
+              "unchanged_from_content_start": true
+            },
+            {
+              "path": "source/joshua-chapters/02.md",
+              "bytes": 12133,
+              "sha256": "76e9121822a0af51c28eba7d506707a910dd35f9e6b1e6d6a44e9f1ffce00af5",
+              "unchanged_from_content_start": true
+            },
+            {
+              "path": "source/joshua-chapters/03.md",
+              "bytes": 11951,
+              "sha256": "900be3188ddb742aecf0f1fe3cf62dee4020f0cd6fc13e30d7c0614b05058cd1",
+              "unchanged_from_content_start": true
+            },
+            {
+              "path": "source/joshua-chapters/04.md",
+              "bytes": 12309,
+              "sha256": "65bf4b567f5f2fbdb1d81faf0f12f0b6cce91d53046747aa9c7726b9179bc60c",
+              "unchanged_from_content_start": true
+            },
+            {
+              "path": "source/data/review-joshua-01-04.json",
+              "bytes": 22241,
+              "sha256": "9fd8b5ac918546d495eaad5b3797da4efed0520445d8fffd92fe13b25cf88b1f",
+              "unchanged_from_content_start": true
+            },
+            {
+              "path": "source/data/comparison-joshua-01-04.json",
+              "bytes": 119808,
+              "sha256": "af72c342ce19ddf84756b081a69437ff0e5c59001328aec87b6813b967097b1a",
+              "unchanged_from_content_start": true
+            },
+            {
+              "path": "source/data/TEXT-PCE.txt",
+              "bytes": 4492936,
+              "sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5",
+              "unchanged_from_content_start": true
+            }
+          ],
+          "content_start_commit": "ac5e0f417804639c94a287b6aad365c18f0657b8"
+        }
+      },
+      {
+        "check": "Painting style, source identities and bounded four-chapter schema remain explicit",
+        "status": "PASS",
+        "evidence": {
+          "artwork_count": 4,
+          "chapters": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "style_unchanged": true
+        }
+      },
+      {
+        "check": "Final content projection exactly matches independently reviewed metadata",
+        "status": "PASS",
+        "evidence": {
+          "projection_identity": {
+            "bytes": 22834,
+            "sha256": "2230be1ac491833c8021e77e4bdaf8855b274db46e9420467b8362f7206bda93"
+          },
+          "excluded_mechanical_fields": [
+            "artwork status",
+            "diagram status",
+            "diagram review"
+          ],
+          "top_level_scope_note": "The final top-level scopes accurately state actual acceptance; they are not part of the content projection."
+        }
+      },
+      {
+        "check": "Public artwork acceptance preserves every independent review field verbatim",
+        "status": "PASS",
+        "evidence": {
+          "independent_review_identity": {
+            "bytes": 19777,
+            "sha256": "b28dac2b095a5dd4b64b3ce97f176a0a3210684f918edd23ccd9d9be6b85c7c2"
+          },
+          "added_book_record_fields": [
+            "diagram_producer",
+            "preservation_note",
+            "private_review_reference",
+            "private_review_sha256",
+            "producer",
+            "production_call_scope"
+          ]
+        }
+      },
+      {
+        "check": "Every final JPEG matches accepted exact bytes, dimensions and explanatory metadata",
+        "status": "PASS",
+        "evidence": [
+          {
+            "id": "joshua-01",
+            "passed": true,
+            "identity": {
+              "bytes": 1143166,
+              "sha256": "deb7211e2ea67c2674f5eb6f7679eb0e153cb665bfe291927345e80a2b1355ed"
+            },
+            "dimensions": [
+              1672,
+              941
+            ],
+            "mode": "RGB",
+            "format": "JPEG"
+          },
+          {
+            "id": "joshua-02",
+            "passed": true,
+            "identity": {
+              "bytes": 1040867,
+              "sha256": "5fb05294f13b2481e1379dfd986b8720d3ced00565d8874a8e110013eb17b711"
+            },
+            "dimensions": [
+              1672,
+              941
+            ],
+            "mode": "RGB",
+            "format": "JPEG"
+          },
+          {
+            "id": "joshua-03",
+            "passed": true,
+            "identity": {
+              "bytes": 1128877,
+              "sha256": "a7c374622330ebea988de9d6f667a1cb7f56377d8379312071b039159515a491"
+            },
+            "dimensions": [
+              1672,
+              941
+            ],
+            "mode": "RGB",
+            "format": "JPEG"
+          },
+          {
+            "id": "joshua-04",
+            "passed": true,
+            "identity": {
+              "bytes": 895505,
+              "sha256": "9caa51e49cfbe632eb672aefd2f6fe7a644ba2a2f839d8293249c2e7ec6a9169"
+            },
+            "dimensions": [
+              1672,
+              941
+            ],
+            "mode": "RGB",
+            "format": "JPEG"
+          }
+        ]
+      },
+      {
+        "check": "Unchanged chapters 1–3 retain exact previously checked master/JPEG identities",
+        "status": "PASS",
+        "evidence": {
+          "reused_from": "review/generator-review.json",
+          "frozen_review_sha256": "a2fa925d8e021d3b1dcd109c04d64e425c9a17b6be81c1013dc4bef56799e481",
+          "assets": [
+            {
+              "id": "joshua-01",
+              "passed": true,
+              "master_sha256": "2a0feadc53eea13d7b1becdb9640387b0701166c1543185a67cc790ef86a614d",
+              "jpeg_sha256": "deb7211e2ea67c2674f5eb6f7679eb0e153cb665bfe291927345e80a2b1355ed"
+            },
+            {
+              "id": "joshua-02",
+              "passed": true,
+              "master_sha256": "442ddfec9dde04067c41ff00d8957f070f49f455ba07344d25f0105c35c7068b",
+              "jpeg_sha256": "5fb05294f13b2481e1379dfd986b8720d3ced00565d8874a8e110013eb17b711"
+            },
+            {
+              "id": "joshua-03",
+              "passed": true,
+              "master_sha256": "63a99159702e3d49ff9d6fca83f1aee8c5776888d3925505913d743720a807e0",
+              "jpeg_sha256": "a7c374622330ebea988de9d6f667a1cb7f56377d8379312071b039159515a491"
+            }
+          ],
+          "limit": "No repeat JPEG conversion or visual inspection was needed for identical bytes."
+        }
+      },
+      {
+        "check": "Current retained call records consistently report four generations plus one edit",
+        "status": "PASS",
+        "evidence": {
+          "generation_calls": 4,
+          "edit_calls": 1,
+          "total_image_tool_calls": 5,
+          "evidence_limit": "Counts are checked against producer-retained call records and outputs; this evidence reviewer did not initiate or observe tool execution firsthand."
+        }
+      },
+      {
+        "check": "All five exact prompts are retained and agree with their call records",
+        "status": "PASS",
+        "evidence": [
+          {
+            "call_id": "joshua-01",
+            "file_equals_prompt_plus_newline": true
+          },
+          {
+            "call_id": "joshua-02",
+            "file_equals_prompt_plus_newline": true
+          },
+          {
+            "call_id": "joshua-03",
+            "file_equals_prompt_plus_newline": true
+          },
+          {
+            "call_id": "joshua-04",
+            "file_equals_prompt_plus_newline": true
+          },
+          {
+            "call_id": "joshua-04-edit-01",
+            "file_equals_prompt_plus_newline": true
+          }
+        ]
+      },
+      {
+        "check": "Final artwork provenance maps to selected calls and exact private masters",
+        "status": "PASS",
+        "evidence": [
+          {
+            "id": "joshua-01",
+            "passed": true,
+            "selected_call_id": "joshua-01",
+            "master_sha256": "2a0feadc53eea13d7b1becdb9640387b0701166c1543185a67cc790ef86a614d"
+          },
+          {
+            "id": "joshua-02",
+            "passed": true,
+            "selected_call_id": "joshua-02",
+            "master_sha256": "442ddfec9dde04067c41ff00d8957f070f49f455ba07344d25f0105c35c7068b"
+          },
+          {
+            "id": "joshua-03",
+            "passed": true,
+            "selected_call_id": "joshua-03",
+            "master_sha256": "63a99159702e3d49ff9d6fca83f1aee8c5776888d3925505913d743720a807e0"
+          },
+          {
+            "id": "joshua-04",
+            "passed": true,
+            "selected_call_id": "joshua-04-edit-01",
+            "master_sha256": "dd79e3c5fe98c47b6d8c0b121c540ef6bd75f507a61dbeab460aae847adff214"
+          }
+        ]
+      },
+      {
+        "check": "Edited chapter 4 selected PNG and edit-input identities are exact",
+        "status": "PASS",
+        "evidence": {
+          "selected_master": {
+            "bytes": 3195217,
+            "sha256": "dd79e3c5fe98c47b6d8c0b121c540ef6bd75f507a61dbeab460aae847adff214"
+          },
+          "edit_input": {
+            "bytes": 3689200,
+            "sha256": "eb7cb37112c73cbff42c57c89035cc727b925530449dff0ab64dc7920ddf6b11"
+          },
+          "dimensions": [
+            1672,
+            941
+          ],
+          "mode": "RGB",
+          "mode_recorded": "edit",
+          "transparent_background": false
+        }
+      },
+      {
+        "check": "Edited chapter 4 final JPEG reproduces byte-for-byte from the retained PNG",
+        "status": "PASS",
+        "evidence": {
+          "conversion": "ImageMagick PNG to JPEG, sampling 4:4:4, quality 94; no crop, resize or retouch",
+          "jpeg_identity": {
+            "bytes": 895505,
+            "sha256": "9caa51e49cfbe632eb672aefd2f6fe7a644ba2a2f839d8293249c2e7ec6a9169"
+          },
+          "image_edit_note": "The prior image-tool edit is recorded separately from this deterministic format conversion."
+        }
+      },
+      {
+        "check": "Superseded chapter 4 PNG/JPEG and their historical originating paths are preserved clearly",
+        "status": "PASS",
+        "evidence": {
+          "retained_master_relative_path": "private-joshua-visuals/superseded/joshua-04-initial.png",
+          "retained_asset_relative_path": "private-joshua-visuals/superseded/joshua-04-initial.jpg",
+          "master": {
+            "bytes": 3689200,
+            "sha256": "eb7cb37112c73cbff42c57c89035cc727b925530449dff0ab64dc7920ddf6b11"
+          },
+          "jpeg": {
+            "bytes": 1056927,
+            "sha256": "0ab9ce4246f2f1d1caa9380f02c9771707e2c9e272bb4fa03f16e39145f0301a"
+          },
+          "clarification_fields": [
+            "path_note",
+            "retained_asset_relative_path",
+            "retained_master_relative_path"
+          ]
+        }
+      },
+      {
+        "check": "Independent chapter 4 finding and final twelve-stone count map to the final accepted bytes",
+        "status": "PASS",
+        "evidence": {
+          "reviewer": "/root/visual_reviewer",
+          "finding": {
+            "finding_id": "JOS-VIS-001",
+            "severity": "minor",
+            "status": "resolved",
+            "path": "assets/paintings/joshua-04.jpg",
+            "reference": "Joshua 4:5",
+            "rejected_asset_sha256": "0ab9ce4246f2f1d1caa9380f02c9771707e2c9e272bb4fa03f16e39145f0301a",
+            "issue": "Initial twelve stones read as large ground boulders, including the rear row beside adults. Perspective did not adequately support individual shoulder carrying.",
+            "resolution": "Producer performed one targeted edit reducing all twelve stones while preserving distinct silhouettes, composition and style. Reviewer actually inspected the revised final JPEG and manually recounted three rows of four; manageable scale now supports the textual carrying requirement.",
+            "accepted_asset_sha256": "9caa51e49cfbe632eb672aefd2f6fe7a644ba2a2f839d8293249c2e7ec6a9169"
+          },
+          "stone_count": {
+            "count": 12,
+            "method": "Actual visual count on final1672×941 JPEG: four in rear row, four in middle row, four in foreground row; all twelve silhouettes distinct with no extra memorial stones.",
+            "approximate_centers_px": [
+              [
+                349,
+                506
+              ],
+              [
+                655,
+                506
+              ],
+              [
+                953,
+                506
+              ],
+              [
+                1267,
+                505
+              ],
+              [
+                304,
+                634
+              ],
+              [
+                645,
+                635
+              ],
+              [
+                988,
+                634
+              ],
+              [
+                1325,
+                635
+              ],
+              [
+                256,
+                796
+              ],
+              [
+                638,
+                795
+              ],
+              [
+                1014,
+                795
+              ],
+              [
+                1392,
+                795
+              ]
+            ],
+            "coordinates_note": "Approximate viewer locators document the manual count; they are not archaeological placement coordinates or an image-analysis detection claim."
+          },
+          "limit": "Actual counting and pixel inspection were performed by the named visual reviewer, not inferred from this structural check."
+        }
+      },
+      {
+        "check": "Generator and SVG retain their exact independently exercised identities",
+        "status": "PASS",
+        "evidence": {
+          "generator": {
+            "bytes": 8924,
+            "sha256": "6bd04b2d87ec34d58c61a83a360c419ec2790981f31dca905a957cc22cf5f4f9"
+          },
+          "svg": {
+            "bytes": 22210,
+            "sha256": "cf472fe08b7cfdbbb04a578b709d8137aa1295a8f031cf0f55bc2719e3da23a5"
+          },
+          "frozen_report": {
+            "bytes": 10234,
+            "sha256": "a2fa925d8e021d3b1dcd109c04d64e425c9a17b6be81c1013dc4bef56799e481"
+          },
+          "reuse_limit": "Guard/determinism checks are reused for unchanged code and SVG only. Original chapter 4 and four-generation/zero-edit provenance in that report remain historical."
+        }
+      },
+      {
+        "check": "Single diagram fragment and accepted actual SVG render match the independent review",
+        "status": "PASS",
+        "evidence": {
+          "svg": {
+            "bytes": 22210,
+            "sha256": "cf472fe08b7cfdbbb04a578b709d8137aa1295a8f031cf0f55bc2719e3da23a5"
+          },
+          "render": {
+            "bytes": 667200,
+            "sha256": "bc7ad97ee68f13bbac6ea5e40c8398fa70659bfcee79c53c7f2ce59e933c8c3c"
+          },
+          "reviewer": "/root/visual_reviewer",
+          "visual_counts": {
+            "gilgal": 12,
+            "gilgal_method": "One row; independently counted left-to-right",
+            "jordan": 12,
+            "jordan_method": "Three rows of four; independently counted"
+          },
+          "scope": "Actual render acceptance belongs to the named visual reviewer. This audit does not represent offline chapter-edition rendering."
+        }
+      },
+      {
+        "check": "Diagram producer correction remains distinct from the independent visual finding",
+        "status": "PASS",
+        "evidence": {
+          "producer_corrections": [
+            {
+              "id": "JOS-DIAGRAM-PROD-001",
+              "issue": "First render: Gilgal symbol row overlapped the final testimony line; its count label also had insufficient clearance.",
+              "resolution": "Expanded Gilgal card and canvas; lowered symbol row/caption and separated count label. Final second correction changed only symbol-row horizontal placement.",
+              "status": "resolved",
+              "initial_asset": {
+                "bytes": 22210,
+                "sha256": "ebc9fe5602025b9932562112993ed60fee6c3f2d649529acf67507cc3e4c28a8"
+              },
+              "initial_render": {
+                "bytes": 664422,
+                "sha256": "0483aad8099bb6111cfee8163b4880ffc4441f7d1a310f6a95542902b919c0c2"
+              }
+            }
+          ],
+          "producer_generator_invocations": 3,
+          "producer_svg_export_calls": 3,
+          "limit": "Three is the recorded producer export count, not an inferred universal total across all agents or environments."
+        }
+      },
+      {
+        "check": "Independent Scripture inventory has eighty-three assigned plus eighty-nine supporting unique verses",
+        "status": "PASS",
+        "evidence": {
+          "reviewer": "/root/visual_reviewer",
+          "assigned_verses": 83,
+          "supporting_verses": 89,
+          "unique_total": 172,
+          "scope_limit": "Scripture reading for bounded visual review; not a fresh complete audit of every manuscript cross-reference or teacher-source comparison.",
+          "attribution_limit": "This verifies the named reviewer’s recorded scope arithmetic and corpus identity; it does not claim a second Scripture-reading pass by the evidence reviewer."
+        }
+      },
+      {
+        "check": "Historical deferred findings and source-access limitations are preserved separately",
+        "status": "PASS",
+        "evidence": {
+          "later_visual_record": {
+            "JOS-REVIEW-005": {
+              "severity": "minor",
+              "status": "deferred",
+              "qualification": "Hebrews 11:31 and James 2:25 commend reception/sending of messengers; this visual review does not confer broader moral approval or resolve wartime-deception comparison.",
+              "next_action": "Through a newly authorized route, audibly verify the selected Breaker entries with their qualifications and inspect actual Missler Session2 or supplied handbook treatment of Joshua2:4-7 at exact locators."
+            },
+            "JOS-REVIEW-006": {
+              "severity": "minor",
+              "status": "deferred",
+              "qualification": "No exact spy-dispatch time or harmonized three-day timetable established; visual panel sequence is expressly a reading aid.",
+              "next_action": "An actually accessible session/handbook chronology must state dispatch, overlap and counting assumptions tested against KJV; retain uncertainty if evidence does not decide."
+            },
+            "other_books": "All six Numbers and both Deuteronomy deferred findings are unaffected, including major NUM-REV-006."
+          },
+          "manual_read_result": "005 retains reception/sending versus broader moral approval and a new-route audible Breaker plus actual Missler Session 2/handbook follow-up. 006 requires dispatch, overlap and counting assumptions tested against KJV, retaining uncertainty. No source-comparison bytes or historical dispositions changed."
+        }
+      },
+      {
+        "check": "Every explicitly validated input still has the recorded exact bytes",
+        "status": "PASS",
+        "evidence": {
+          "input_count": 20,
+          "inputs": [
+            {
+              "path": "assets/joshua-jordan-memorial-sequence.svg",
+              "passed": true
+            },
+            {
+              "path": "assets/kjv-data.js",
+              "passed": true
+            },
+            {
+              "path": "assets/paintings/joshua-01.jpg",
+              "passed": true
+            },
+            {
+              "path": "assets/paintings/joshua-02.jpg",
+              "passed": true
+            },
+            {
+              "path": "assets/paintings/joshua-03.jpg",
+              "passed": true
+            },
+            {
+              "path": "assets/paintings/joshua-04.jpg",
+              "passed": true
+            },
+            {
+              "path": "source/data/artwork-plan-joshua-01-04.json",
+              "passed": true
+            },
+            {
+              "path": "source/data/artwork-plan.json",
+              "passed": true
+            },
+            {
+              "path": "source/data/artwork-validation-joshua-01-04.json",
+              "passed": true
+            },
+            {
+              "path": "source/data/joshua-audit-01-04.json",
+              "passed": true
+            },
+            {
+              "path": "source/data/prophecy-joshua-01-04.json",
+              "passed": true
+            },
+            {
+              "path": "source/data/prophecy-register.json",
+              "passed": true
+            },
+            {
+              "path": "source/data/research-joshua-01-04.json",
+              "passed": true
+            },
+            {
+              "path": "source/data/TEXT-PCE.txt",
+              "passed": true
+            },
+            {
+              "path": "source/data/visuals-joshua-01-04.json",
+              "passed": true
+            },
+            {
+              "path": "source/joshua-chapters/01.md",
+              "passed": true
+            },
+            {
+              "path": "source/joshua-chapters/02.md",
+              "passed": true
+            },
+            {
+              "path": "source/joshua-chapters/03.md",
+              "passed": true
+            },
+            {
+              "path": "source/joshua-chapters/04.md",
+              "passed": true
+            },
+            {
+              "path": "validator:assets/app.js",
+              "passed": true
+            }
+          ],
+          "raw_report_identity": {
+            "bytes": 5216,
+            "sha256": "02b5ea49000794f9e0b91175dfa3475123cd794062de2ea49ce234f3c245adc7"
+          }
+        }
+      },
+      {
+        "check": "Validator implementation identities match the unchanged local implementation",
+        "status": "PASS",
+        "evidence": {
+          "implementation_inputs": [
+            {
+              "path": "source/scripts/validate-pilot.mjs",
+              "passed": true
+            },
+            {
+              "path": "source/scripts/scripture.mjs",
+              "passed": true
+            },
+            {
+              "path": "assets/app.js",
+              "passed": true
+            }
+          ],
+          "identity_record": {
+            "bytes": 605,
+            "sha256": "fd38309860dc4de13c7456884a611a954087fbf82b26cb6fb76e9b12114cf770"
+          },
+          "reuse": "Raw validation is reused only because all twenty relevant input and three implementation identities match; no validator rerun was needed."
+        }
+      },
+      {
+        "check": "Explicit Joshua 1–4 structural PASS and generic pending labels are reported without overstating scope",
+        "status": "PASS",
+        "evidence": {
+          "command": "node source/scripts/validate-pilot.mjs --book Joshua --chapters 1-4 --report-dir <outside-repository>",
+          "verses": 83,
+          "reference_strings": 398,
+          "issues": 0,
+          "input_identities": 20,
+          "pending": [
+            "teacher_comparison",
+            "independent_editorial_review",
+            "chapter_edition_rendering",
+            "private_asset_backup_restore",
+            "artwork_generation_review"
+          ],
+          "limitation": "Generic pending labels are unchanged; actual visual acceptance is established separately by the independent review, not by this structural PASS."
+        }
+      },
+      {
+        "check": "Owned public additions contain no private machine paths, storage identifiers or embedded image payloads",
+        "status": "PASS",
+        "evidence": {
+          "text_files_checked": [
+            "assets/joshua-jordan-memorial-sequence.svg",
+            "source/data/artwork-plan-joshua-01-04.json",
+            "source/data/artwork-validation-joshua-01-04.json",
+            "source/data/visuals-joshua-01-04.json",
+            "docs/handoffs/06-joshua.md added text"
+          ],
+          "hits": [],
+          "permitted_references": "Public-safe bundle IDs, payload-relative paths and SHA-256 identities identify preserved material without exposing private storage access."
+        }
+      },
+      {
+        "check": "Generation records and public metadata do not infer model identity or cost/credit usage",
+        "status": "PASS",
+        "evidence": {
+          "reported_model_identity": null,
+          "reported_cost": null,
+          "reported_credit_consumption": null,
+          "inferred_budget_or_balance": false,
+          "vidiq_calls": 0
+        }
+      },
+      {
+        "check": "Reconstructed historical receipt snapshots exactly match independently recorded pre-edit bytes",
+        "status": "PASS",
+        "evidence": {
+          "snapshots": [
+            {
+              "path": "generation/call-receipts-before-edit.json",
+              "identity": {
+                "bytes": 11897,
+                "sha256": "4f1301d5d6c10c90e63d4a94b2d05f9a7c775a3bbc8661fc7fd245049fcea0e6"
+              },
+              "matches_original_independent_identity": true
+            },
+            {
+              "path": "generation/conversion-identities-before-edit.json",
+              "identity": {
+                "bytes": 3869,
+                "sha256": "4c9251f41b6be4c62f860ddf75a8b0e75cfde9a0950716d79180af0ffc3c577e"
+              },
+              "matches_original_independent_identity": true
+            }
+          ],
+          "origin_note": "These two historical JSON snapshots were reconstructed from retained original call data and the superseded conversion row after the current working records were updated for the image edit. Exact byte size and SHA-256 match the identities independently recorded before the edit in generator-review.json. This is byte-identical reconstruction, not a claim that original snapshot files had been retained earlier.",
+          "limit": "Byte-identical reconstruction is distinguished from continuous earlier retention; the frozen generator review is unchanged."
+        }
+      },
+      {
+        "check": "Metadata retains all assigned Scripture-specific visual qualifications",
+        "status": "PASS",
+        "evidence": {
+          "manual_read_result": "Chapter 1 keeps living Moses absent and unreadable law text; chapter 2 is after departure and separates rescue sign from descent cord or cross/blood symbolism; chapter 3 preserves priestly bearers and qualified Numbers-informed covering, with no water walls/site/mechanism; chapter 4 separates Gilgal from river stones and calls scale/arrangement artistic. The diagram distinguishes 4:9 without inventing a separate divine command, repeats/expands the same crossing, and disclaims diary harmonization, spy-dispatch timing and end-times scheduling.",
+          "basis": "Read all final painting captions/alts/limits, updated chapter 4 prompt/provenance and diagram fragment; content projection exactly matches the independent visual reviewer’s accepted metadata."
+        }
+      },
+      {
+        "check": "Eight content inputs remained stable throughout this audit",
+        "status": "PASS",
+        "evidence": {
+          "paths": [
+            "assets/joshua-jordan-memorial-sequence.svg",
+            "assets/paintings/joshua-01.jpg",
+            "assets/paintings/joshua-02.jpg",
+            "assets/paintings/joshua-03.jpg",
+            "assets/paintings/joshua-04.jpg",
+            "source/data/artwork-plan-joshua-01-04.json",
+            "source/data/artwork-validation-joshua-01-04.json",
+            "source/data/visuals-joshua-01-04.json"
+          ],
+          "handoff_exclusion": "Final handoff preservation/publication fields are intentionally deferred to the later full book/publication gate."
+        }
+      }
+    ],
+    "findings": [
+      {
+        "finding_id": "JOS-EVID-001",
+        "type": "private provenance clarification",
+        "severity": "minor",
+        "status": "resolved",
+        "issue": "The superseded conversion row retained historical original master/reader paths that now point to edited final files, without initially naming retained superseded copies.",
+        "resolution": "Before archive freeze, producer added explicit session-root-relative retained master/JPEG paths and a historical-path note. Both retained files match the independently recorded original hashes.",
+        "scope_limit": "This is a later private provenance clarification, separate from independent visual defect JOS-VIS-001, producer diagram correction and all historical editorial findings."
+      }
+    ],
+    "inputs": [
+      {
+        "path": "assets/joshua-jordan-memorial-sequence.svg",
+        "bytes": 22210,
+        "sha256": "cf472fe08b7cfdbbb04a578b709d8137aa1295a8f031cf0f55bc2719e3da23a5"
+      },
+      {
+        "path": "assets/paintings/joshua-01.jpg",
+        "bytes": 1143166,
+        "sha256": "deb7211e2ea67c2674f5eb6f7679eb0e153cb665bfe291927345e80a2b1355ed"
+      },
+      {
+        "path": "assets/paintings/joshua-02.jpg",
+        "bytes": 1040867,
+        "sha256": "5fb05294f13b2481e1379dfd986b8720d3ced00565d8874a8e110013eb17b711"
+      },
+      {
+        "path": "assets/paintings/joshua-03.jpg",
+        "bytes": 1128877,
+        "sha256": "a7c374622330ebea988de9d6f667a1cb7f56377d8379312071b039159515a491"
+      },
+      {
+        "path": "assets/paintings/joshua-04.jpg",
+        "bytes": 895505,
+        "sha256": "9caa51e49cfbe632eb672aefd2f6fe7a644ba2a2f839d8293249c2e7ec6a9169"
+      },
+      {
+        "path": "source/data/artwork-plan-joshua-01-04.json",
+        "bytes": 19532,
+        "sha256": "8887db521e6862fa83661cb261e88a230cf29e6cbea8b2e5c9fefcf030307594"
+      },
+      {
+        "path": "source/data/artwork-validation-joshua-01-04.json",
+        "bytes": 20531,
+        "sha256": "7dc927ec97da89775b434516dc7bfe13561e3dc2e418a0ab61faf3b184854ec5"
+      },
+      {
+        "path": "source/data/visuals-joshua-01-04.json",
+        "bytes": 8980,
+        "sha256": "0371ca560dff2dbde6462feaf31bc446f9fc0e185f9769ca1c0c496fc2dec4fd"
+      }
+    ],
+    "supporting_records": [
+      {
+        "path": "review/final-visual-review.json",
+        "bytes": 19777,
+        "sha256": "b28dac2b095a5dd4b64b3ce97f176a0a3210684f918edd23ccd9d9be6b85c7c2"
+      },
+      {
+        "path": "review/generator-review.json",
+        "bytes": 10234,
+        "sha256": "a2fa925d8e021d3b1dcd109c04d64e425c9a17b6be81c1013dc4bef56799e481"
+      },
+      {
+        "path": "generation/call-receipts.json",
+        "bytes": 14604,
+        "sha256": "b5d0b283e0981608f410f84cd55808b6a729849e7ec0e4b5bfab64e597723f53"
+      },
+      {
+        "path": "generation/conversion-identities.json",
+        "bytes": 5451,
+        "sha256": "b343577d747b33fbafe81a870b1fe83e5a6b79dcbfa0b1479e55c415455f9c5d"
+      },
+      {
+        "path": "validation/pilot-joshua-1-4.json",
+        "bytes": 5216,
+        "sha256": "02b5ea49000794f9e0b91175dfa3475123cd794062de2ea49ce234f3c245adc7"
+      },
+      {
+        "path": "validation/implementation-identities.json",
+        "bytes": 605,
+        "sha256": "fd38309860dc4de13c7456884a611a954087fbf82b26cb6fb76e9b12114cf770"
+      }
+    ],
+    "limitations": [
+      "This evidence reviewer does not claim actual pixel inspection or an independent stone count; those are explicitly attributed to /root/visual_reviewer and exact accepted asset identities.",
+      "The frozen generator report remains historical for the original chapter 4 candidate and four-generation/zero-edit provenance stage. This audit supplements the changed final stage: four generations plus one edit, five image-tool calls.",
+      "No new teacher source access, complete chapter/session/series comparison, audiovisual comparison, offline chapter-edition rendering, complete-book integration or release is established.",
+      "Final six-field handoff completion, saved private bundle/restore results, full publication diff, expected-head no-force mutation and remote commit/parent/tree verification require later separate gates.",
+      "No second independent durable copy or full preservation is established by this audit."
+    ]
+  },
+  "book_prepublication_preservation_review": {
+    "schema_version": 1,
+    "reviewer": "/root/evidence_reviewer",
+    "reviewed": "2026-12-05",
+    "reviewed_at": "2026-12-05T08:50:13.979655-07:00",
+    "timezone": "America/Boise",
+    "scope": "Independent prepublication book diff/handoff and private save/exact-version restore audit. Read all current handoff fields and verified the frozen restored ZIP, complete manifest/payload/checksum/extracted-member identities, actual original file origins and private save/restore receipt correspondence. Existing unchanged visual/generator/pilot evidence is reused by identity.",
+    "status": "PASS",
+    "checks_passed": 23,
+    "checks_failed": 0,
+    "checks": [
+      {
+        "check": "Frozen local ZIP and actual restored ZIP have the exact published bundle identity",
+        "status": "PASS",
+        "evidence": {
+          "bundle_id": "BSG-JOS-01-04-VISUALS-2026-12-05",
+          "filename": "Bible-Study-Guide-Joshua-01-04-private-visuals-2026-12-05.zip",
+          "archive": {
+            "bytes": 20354875,
+            "sha256": "c88c385f5d8c931005256454beb0f06615194cf7bed07a7de3f091b3f6adf726"
+          },
+          "restored": {
+            "bytes": 20354875,
+            "sha256": "c88c385f5d8c931005256454beb0f06615194cf7bed07a7de3f091b3f6adf726"
+          }
+        }
+      },
+      {
+        "check": "Private save receipt records a successful actual durable save of these exact-sized archive bytes",
+        "status": "PASS",
+        "evidence": {
+          "operation": "create_library_file",
+          "status": "succeeded",
+          "filename": "Bible-Study-Guide-Joshua-01-04-private-visuals-2026-12-05.zip",
+          "bytes": 20354875,
+          "saved_version_number": 0,
+          "private_record_identity": {
+            "bytes": 888,
+            "sha256": "13488fd5beab7f0b235bf917825236bf2fbd3b2ea798a78aec8ec6d9a2bc9080"
+          },
+          "privacy": "Backing-file and retention identifiers remain only in the private receipt."
+        }
+      },
+      {
+        "check": "Restore transfer identifies the same retained file and exact saved backing version",
+        "status": "PASS",
+        "evidence": {
+          "private_file_identity_matches": true,
+          "version_number": 0,
+          "filename": "Bible-Study-Guide-Joshua-01-04-private-visuals-2026-12-05.zip",
+          "bytes": 20354875,
+          "private_transfer_record_identity": {
+            "bytes": 779,
+            "sha256": "1632e7039e5f614a5aef90d9b7b0ba8be2718fbe50519c76e456ec48b621309e"
+          },
+          "limit": "No private identifiers, signed transfer URL or completion token are reproduced here."
+        }
+      },
+      {
+        "check": "Exact ZIP member set is unique, path-safe and entirely regular payloads/metadata",
+        "status": "PASS",
+        "evidence": {
+          "zip_members": 51,
+          "expected_member_count": 51,
+          "unsafe_paths": [],
+          "symlinks": [],
+          "unexpected_members": [],
+          "missing_members": []
+        }
+      },
+      {
+        "check": "Independent full ZIP CRC read succeeds for every restored member",
+        "status": "PASS",
+        "evidence": {
+          "members_checked": 51,
+          "first_bad_crc_member": null
+        }
+      },
+      {
+        "check": "Frozen manifest identity and pre-save state are retained without retrospective rewriting",
+        "status": "PASS",
+        "evidence": {
+          "manifest_identity": {
+            "bytes": 22020,
+            "sha256": "c00eb58ae5157351b975e2e6dcfadc694c7773bbb6a7b0fb7ea29ebbe4be0adc"
+          },
+          "at_packaging": {
+            "durable_save_pending": true,
+            "second_independent_copy_pending": true,
+            "fully_preserved": false,
+            "note": "Actual subsequent save/exact-version restore verification is separate evidence; temporary staging/restores are not independent backups."
+          },
+          "subsequent_evidence": "The later successful save and exact-version restore are recorded outside this immutable ZIP."
+        }
+      },
+      {
+        "check": "All forty-eight payload sizes and SHA-256 identities match the frozen manifest",
+        "status": "PASS",
+        "evidence": {
+          "payload_files": 48,
+          "payload_bytes": 21115529,
+          "mismatches": []
+        }
+      },
+      {
+        "check": "Every original-relative-path names the actual archived input file with matching bytes and provenance",
+        "status": "PASS",
+        "evidence": {
+          "origin_files_checked": 48,
+          "mismatches": [],
+          "implementation_record_origin": "private-joshua-visuals/validation/implementation-identities.json",
+          "origin_scope": "These are the actual files supplied to the archive, including preserved private copies. Generation/output origins and copied implementation subjects are separately identified within their provenance records."
+        }
+      },
+      {
+        "check": "All fifty checksum entries cover precisely every member except the checksum file",
+        "status": "PASS",
+        "evidence": {
+          "checksum_entries": 50,
+          "malformed_lines": [],
+          "coverage_excludes_only": "SHA256SUMS.txt"
+        }
+      },
+      {
+        "check": "Every one of the fifty-one actually extracted restored members matches its archived bytes",
+        "status": "PASS",
+        "evidence": {
+          "extracted_members_verified": 51,
+          "mismatches": [],
+          "extra_extracted_files": []
+        }
+      },
+      {
+        "check": "Separate Joshua increment includes the selected/superseded masters and unique production/review dependencies",
+        "status": "PASS",
+        "evidence": {
+          "selected_png_masters": 4,
+          "superseded_png_masters": 1,
+          "superseded_jpegs": 1,
+          "required_core_members_present": 19,
+          "scope": "Separate incremental Joshua 1–4 visual production and independent visual review. Four selected PNG masters, one superseded PNG/JPEG candidate, actual four generation plus one edit requests/receipts, one deterministic SVG and render, producer and independent-review diagnostics, explicit range validation and continuity evidence."
+        }
+      },
+      {
+        "check": "Archived current and reconstructed historical generation stages remain distinct and exact",
+        "status": "PASS",
+        "evidence": {
+          "current_generation_calls": 4,
+          "current_edit_calls": 1,
+          "current_total_calls": 5,
+          "historical_call_record": {
+            "bytes": 11897,
+            "sha256": "4f1301d5d6c10c90e63d4a94b2d05f9a7c775a3bbc8661fc7fd245049fcea0e6"
+          },
+          "historical_conversion_record": {
+            "bytes": 3869,
+            "sha256": "4c9251f41b6be4c62f860ddf75a8b0e75cfde9a0950716d79180af0ffc3c577e"
+          },
+          "historical_reconstruction_note": "These two historical JSON snapshots were reconstructed from retained original call data and the superseded conversion row after the current working records were updated for the image edit. Exact byte size and SHA-256 match the identities independently recorded before the edit in generator-review.json. This is byte-identical reconstruction, not a claim that original snapshot files had been retained earlier."
+        }
+      },
+      {
+        "check": "Frozen bundle retains the resolved superseded-path provenance clarification",
+        "status": "PASS",
+        "evidence": {
+          "finding_id": "JOS-EVID-001",
+          "status": "resolved before freeze",
+          "path_note": "Original master_relative_path and asset_path describe the superseded conversion stage; those working slots now contain the accepted edited final files. retained_* paths are the actual retained originals relative to the session root."
+        }
+      },
+      {
+        "check": "Actual preservation status claims exactly one retained copy and leaves the independent-copy gap open",
+        "status": "PASS",
+        "evidence": {
+          "retained_durable_copies": 1,
+          "exact_saved_backing_version_restored": true,
+          "second_independent_copy_pending": true,
+          "fully_preserved": false,
+          "scope": "One actual saved private copy and exact-version restore verified. Public Git, working files and this temporary restore are not independent second copies. Earlier five bundles were not retrieved or changed.",
+          "reviewer_limit": "This audit did not retrieve any of the five earlier bundles or count the local ZIP/restore/extraction as independent durable copies."
+        }
+      },
+      {
+        "check": "Full final book change set remains exactly the nine authorized paths",
+        "status": "PASS",
+        "evidence": {
+          "owned_paths": [
+            "assets/joshua-jordan-memorial-sequence.svg",
+            "assets/paintings/joshua-01.jpg",
+            "assets/paintings/joshua-02.jpg",
+            "assets/paintings/joshua-03.jpg",
+            "assets/paintings/joshua-04.jpg",
+            "docs/handoffs/06-joshua.md",
+            "source/data/artwork-plan-joshua-01-04.json",
+            "source/data/artwork-validation-joshua-01-04.json",
+            "source/data/visuals-joshua-01-04.json"
+          ],
+          "actual_changed_paths": [
+            "assets/joshua-jordan-memorial-sequence.svg",
+            "assets/paintings/joshua-01.jpg",
+            "assets/paintings/joshua-02.jpg",
+            "assets/paintings/joshua-03.jpg",
+            "assets/paintings/joshua-04.jpg",
+            "docs/handoffs/06-joshua.md",
+            "source/data/artwork-plan-joshua-01-04.json",
+            "source/data/artwork-validation-joshua-01-04.json",
+            "source/data/visuals-joshua-01-04.json"
+          ],
+          "unexpected_paths": []
+        }
+      },
+      {
+        "check": "All six hundred forty existing unowned files and tracked modes remain preserved",
+        "status": "PASS",
+        "evidence": {
+          "unowned_files_checked": 640,
+          "mismatches": [],
+          "mode_changes": [],
+          "scope": "Includes all complete Joshua manuscripts, historical review/comparison/source/audit/proposal records, KJV, existing assets/fonts, edition configuration, canonical aggregates and shared generated outputs in this book tree."
+        }
+      },
+      {
+        "check": "All eight content inputs are unchanged from the completed independent book-input gate",
+        "status": "PASS",
+        "evidence": {
+          "input_identities": [
+            {
+              "path": "assets/joshua-jordan-memorial-sequence.svg",
+              "matches": true
+            },
+            {
+              "path": "assets/paintings/joshua-01.jpg",
+              "matches": true
+            },
+            {
+              "path": "assets/paintings/joshua-02.jpg",
+              "matches": true
+            },
+            {
+              "path": "assets/paintings/joshua-03.jpg",
+              "matches": true
+            },
+            {
+              "path": "assets/paintings/joshua-04.jpg",
+              "matches": true
+            },
+            {
+              "path": "source/data/artwork-plan-joshua-01-04.json",
+              "matches": true
+            },
+            {
+              "path": "source/data/artwork-validation-joshua-01-04.json",
+              "matches": true
+            },
+            {
+              "path": "source/data/visuals-joshua-01-04.json",
+              "matches": true
+            }
+          ],
+          "book_input_review_identity": {
+            "bytes": 32361,
+            "sha256": "487c7932af32732963df88ff17793aa27532d665e2fcf44ed888d975afe4f005"
+          },
+          "reuse": "No generator guard suite, visual review, image conversion or pilot validator was rerun; their unchanged exact content identities retain existing evidence."
+        }
+      },
+      {
+        "check": "Entire original source-comparison handoff remains a verbatim historical suffix",
+        "status": "PASS",
+        "evidence": {
+          "historical_handoff_identity": {
+            "bytes": 14749,
+            "sha256": "aba905bd5dbe6cc71f50ec99c4e397326e27434f24678a04ff17b52658859d23"
+          },
+          "current_handoff_identity": {
+            "bytes": 29524,
+            "sha256": "ef26559dc2062fad1389b5d78d68b4be5e1d74b2e7a6581b585d68ae79f24ffb"
+          },
+          "scope": "Historical source-task dates, tool counts, source-specific limits and then-current no-art restriction remain unchanged under an explicit historical heading."
+        }
+      },
+      {
+        "check": "All six current handoff fields are completed and attributed to the current visual milestone",
+        "status": "PASS",
+        "evidence": {
+          "fields": [
+            "Starting version",
+            "Completed work",
+            "Outstanding work",
+            "Editorial decisions",
+            "Source records",
+            "Next action"
+          ],
+          "manual_read_result": "Read the full current handoff. It states inspected start commits/owners; actual four JPEG and one SVG scope; resolved independent and separate producer/evidence corrections; exact validation/preservation facts; deferred source findings; visual interpretive decisions; and publication plus the bounded next coordinator-readiness assignment."
+        }
+      },
+      {
+        "check": "Handoff bundle identity, call counts, review counts and one-copy limitations match verified evidence",
+        "status": "PASS",
+        "evidence": {
+          "bundle_id": "BSG-JOS-01-04-VISUALS-2026-12-05",
+          "zip_bytes": 20354875,
+          "zip_members": 51,
+          "payload_files": 48,
+          "checksum_entries": 50,
+          "new_image_generations": 4,
+          "image_edits": 1,
+          "independent_visual_unique_verses": 172,
+          "fully_preserved": false
+        }
+      },
+      {
+        "check": "Handoff preserves source-specific deferred findings and all milestone stopping boundaries",
+        "status": "PASS",
+        "evidence": {
+          "manual_read_result": "JOS-REVIEW-005/006 remain minor/deferred with reception/sending versus blanket approval and concrete new-route audible Breaker/Missler Session 2 treatment; chronology must state dispatch/overlap/counting assumptions and retain uncertainty. Joshua 3 teaching-source count, ten access-only entries, five comparisons, no chapter 1 exposition, limited chapter 3 comparison, caption-start and bounded-article qualifications remain. Missler Sessions 1–2 media/handbook stay unaccessed. Six Numbers and two Deuteronomy findings remain deferred including major NUM-REV-006; historical 13/10/0 totals remain. No later chapters, offline editions, integration or release begins. Next recorded action is bounded coordinator readiness/next-assignment review with newly supplied teacher evidence in canonical priority."
+        }
+      },
+      {
+        "check": "Full public book additions exclude private retention identifiers, transfer links and original masters",
+        "status": "PASS",
+        "evidence": {
+          "patterns_found": [],
+          "private_identifier_hit_paths": [],
+          "private_original_pngs_in_change_set": false,
+          "public_safe_bundle_references": true
+        }
+      },
+      {
+        "check": "Frozen archive and all nine final book files remain unchanged across this independent gate",
+        "status": "PASS",
+        "evidence": {
+          "book_files_checked": 9,
+          "archive_identity": {
+            "bytes": 20354875,
+            "sha256": "c88c385f5d8c931005256454beb0f06615194cf7bed07a7de3f091b3f6adf726"
+          },
+          "restored_archive_identity": {
+            "bytes": 20354875,
+            "sha256": "c88c385f5d8c931005256454beb0f06615194cf7bed07a7de3f091b3f6adf726"
+          }
+        }
+      }
+    ],
+    "findings": [],
+    "book_content_start_commit": "ac5e0f417804639c94a287b6aad365c18f0657b8",
+    "coordinator_start_commit": "f0b92e6ecaf165c137433f49262f3109c2aa2350",
+    "book_inputs": [
+      {
+        "path": "assets/joshua-jordan-memorial-sequence.svg",
+        "bytes": 22210,
+        "sha256": "cf472fe08b7cfdbbb04a578b709d8137aa1295a8f031cf0f55bc2719e3da23a5"
+      },
+      {
+        "path": "assets/paintings/joshua-01.jpg",
+        "bytes": 1143166,
+        "sha256": "deb7211e2ea67c2674f5eb6f7679eb0e153cb665bfe291927345e80a2b1355ed"
+      },
+      {
+        "path": "assets/paintings/joshua-02.jpg",
+        "bytes": 1040867,
+        "sha256": "5fb05294f13b2481e1379dfd986b8720d3ced00565d8874a8e110013eb17b711"
+      },
+      {
+        "path": "assets/paintings/joshua-03.jpg",
+        "bytes": 1128877,
+        "sha256": "a7c374622330ebea988de9d6f667a1cb7f56377d8379312071b039159515a491"
+      },
+      {
+        "path": "assets/paintings/joshua-04.jpg",
+        "bytes": 895505,
+        "sha256": "9caa51e49cfbe632eb672aefd2f6fe7a644ba2a2f839d8293249c2e7ec6a9169"
+      },
+      {
+        "path": "docs/handoffs/06-joshua.md",
+        "bytes": 29524,
+        "sha256": "ef26559dc2062fad1389b5d78d68b4be5e1d74b2e7a6581b585d68ae79f24ffb"
+      },
+      {
+        "path": "source/data/artwork-plan-joshua-01-04.json",
+        "bytes": 19532,
+        "sha256": "8887db521e6862fa83661cb261e88a230cf29e6cbea8b2e5c9fefcf030307594"
+      },
+      {
+        "path": "source/data/artwork-validation-joshua-01-04.json",
+        "bytes": 20531,
+        "sha256": "7dc927ec97da89775b434516dc7bfe13561e3dc2e418a0ab61faf3b184854ec5"
+      },
+      {
+        "path": "source/data/visuals-joshua-01-04.json",
+        "bytes": 8980,
+        "sha256": "0371ca560dff2dbde6462feaf31bc446f9fc0e185f9769ca1c0c496fc2dec4fd"
+      }
+    ],
+    "bundle": {
+      "bundle_id": "BSG-JOS-01-04-VISUALS-2026-12-05",
+      "filename": "Bible-Study-Guide-Joshua-01-04-private-visuals-2026-12-05.zip",
+      "bytes": 20354875,
+      "sha256": "c88c385f5d8c931005256454beb0f06615194cf7bed07a7de3f091b3f6adf726",
+      "manifest_sha256": "c00eb58ae5157351b975e2e6dcfadc694c7773bbb6a7b0fb7ea29ebbe4be0adc",
+      "zip_members": 51,
+      "payload_files": 48,
+      "payload_bytes": 21115529,
+      "checksum_entries": 50,
+      "retained_durable_copies": 1,
+      "second_independent_copy_pending": true,
+      "fully_preserved": false
+    },
+    "limitations": [
+      "This review is prepublication acceptance, not evidence of a completed GitHub ref update. Actual remote commit/parent/tree verification follows separately.",
+      "No independent image inspection or stone count is attributed to the evidence reviewer; exact accepted assets retain /root/visual_reviewer’s separately recorded inspection.",
+      "The private receipt/transfer correspondence and actual downloaded bytes establish one saved exact-version restore. They do not establish an independent second durable copy.",
+      "All five earlier private bundles remain outside this audit; no unchanged prior bundle was retrieved or repacked.",
+      "The later save/restore evidence and this post-freeze audit remain separate from the immutable archive rather than rewriting it."
+    ]
+  },
+  "validation": {
+    "command": "node source/scripts/validate-pilot.mjs --book Joshua --chapters 1-4 --report-dir <outside-repository>",
+    "exit_code": 0,
+    "raw_report_bytes": 5216,
+    "raw_report_sha256": "02b5ea49000794f9e0b91175dfa3475123cd794062de2ea49ce234f3c245adc7",
+    "report": {
+      "validation_mode": "pilot-draft",
+      "status": "PASS",
+      "book": "Joshua",
+      "input_root": "isolated Joshua book worktree (private path omitted)",
+      "chapters": {
+        "start": 1,
+        "end": 4
+      },
+      "expected_verses": 83,
+      "reading_map_verses": 83,
+      "reviewed_verses": 83,
+      "complete_book": false,
+      "release_ready": false,
+      "reference_strings_checked": 398,
+      "kjv_sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5",
+      "files_checked": [
+        {
+          "path": "assets/joshua-jordan-memorial-sequence.svg",
+          "bytes": 22210,
+          "sha256": "cf472fe08b7cfdbbb04a578b709d8137aa1295a8f031cf0f55bc2719e3da23a5"
+        },
+        {
+          "path": "assets/kjv-data.js",
+          "bytes": 4409101,
+          "sha256": "bb35796b232a41e23c8e323092873a45889063383ce5d44ebc70a34d4b20e26d"
+        },
+        {
+          "path": "assets/paintings/joshua-01.jpg",
+          "bytes": 1143166,
+          "sha256": "deb7211e2ea67c2674f5eb6f7679eb0e153cb665bfe291927345e80a2b1355ed"
+        },
+        {
+          "path": "assets/paintings/joshua-02.jpg",
+          "bytes": 1040867,
+          "sha256": "5fb05294f13b2481e1379dfd986b8720d3ced00565d8874a8e110013eb17b711"
+        },
+        {
+          "path": "assets/paintings/joshua-03.jpg",
+          "bytes": 1128877,
+          "sha256": "a7c374622330ebea988de9d6f667a1cb7f56377d8379312071b039159515a491"
+        },
+        {
+          "path": "assets/paintings/joshua-04.jpg",
+          "bytes": 895505,
+          "sha256": "9caa51e49cfbe632eb672aefd2f6fe7a644ba2a2f839d8293249c2e7ec6a9169"
+        },
+        {
+          "path": "source/data/artwork-plan-joshua-01-04.json",
+          "bytes": 19532,
+          "sha256": "8887db521e6862fa83661cb261e88a230cf29e6cbea8b2e5c9fefcf030307594"
+        },
+        {
+          "path": "source/data/artwork-plan.json",
+          "bytes": 239558,
+          "sha256": "8687f3670baa028c4d5020f2a1ba8153bd6ec785e0e05000d0d58a344f850267"
+        },
+        {
+          "path": "source/data/artwork-validation-joshua-01-04.json",
+          "bytes": 20531,
+          "sha256": "7dc927ec97da89775b434516dc7bfe13561e3dc2e418a0ab61faf3b184854ec5"
+        },
+        {
+          "path": "source/data/joshua-audit-01-04.json",
+          "bytes": 24785,
+          "sha256": "7df40ae9ee18297f913b3cf6a02f8b56f37e1dd5da631e60e000579ada93fe52"
+        },
+        {
+          "path": "source/data/prophecy-joshua-01-04.json",
+          "bytes": 5896,
+          "sha256": "32bd7e20f70ab020cd1834bbaa159ded967b5ea5a255b70e9f5c396673a96357"
+        },
+        {
+          "path": "source/data/prophecy-register.json",
+          "bytes": 723860,
+          "sha256": "8957f1ad1c238a739ace157d789e3fb7c3d1f96beb53439584f3f0b8c80695c6"
+        },
+        {
+          "path": "source/data/research-joshua-01-04.json",
+          "bytes": 11882,
+          "sha256": "dad8a83e85d1fd7c7c9223c46581de7f78b1617e39629693960a1a9b23d36718"
+        },
+        {
+          "path": "source/data/TEXT-PCE.txt",
+          "bytes": 4492936,
+          "sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5"
+        },
+        {
+          "path": "source/data/visuals-joshua-01-04.json",
+          "bytes": 8980,
+          "sha256": "0371ca560dff2dbde6462feaf31bc446f9fc0e185f9769ca1c0c496fc2dec4fd"
+        },
+        {
+          "path": "source/joshua-chapters/01.md",
+          "bytes": 11363,
+          "sha256": "4c66efd922fa3b934c8fb486dc83606a4f0765bc479404d4b4e92ef0a9701089"
+        },
+        {
+          "path": "source/joshua-chapters/02.md",
+          "bytes": 12133,
+          "sha256": "76e9121822a0af51c28eba7d506707a910dd35f9e6b1e6d6a44e9f1ffce00af5"
+        },
+        {
+          "path": "source/joshua-chapters/03.md",
+          "bytes": 11951,
+          "sha256": "900be3188ddb742aecf0f1fe3cf62dee4020f0cd6fc13e30d7c0614b05058cd1"
+        },
+        {
+          "path": "source/joshua-chapters/04.md",
+          "bytes": 12309,
+          "sha256": "65bf4b567f5f2fbdb1d81faf0f12f0b6cce91d53046747aa9c7726b9179bc60c"
+        },
+        {
+          "path": "validator:assets/app.js",
+          "bytes": 7180,
+          "sha256": "d1272a6f1bf2013af78d3c5514268b4c5cac4285f84e3f878beb4ae9e731068c"
+        }
+      ],
+      "pending": [
+        "teacher_comparison",
+        "independent_editorial_review",
+        "chapter_edition_rendering",
+        "private_asset_backup_restore",
+        "artwork_generation_review"
+      ],
+      "scope": "Structural validation of only the selected manuscript, initial audit, source records, register proposals and visual plans. An initial author audit is not independent editorial review. Source metadata cannot prove a source was read or that an attribution is accurate. Reference scanning covers fully named citations and their numeric continuations; ambiguous shorthand still needs human review. Asset metadata does not certify visual accuracy, backup copies or restoration. No edition, release or completed book is asserted.",
+      "issues": [],
+      "errors": [],
+      "assigned_chapters": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "valid_reading_maps": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "valid_audits": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "draft_fragments": {
+        "audit": "source/data/joshua-audit-01-04.json",
+        "research": "source/data/research-joshua-01-04.json",
+        "prophecy": "source/data/prophecy-joshua-01-04.json",
+        "art": "source/data/artwork-plan-joshua-01-04.json",
+        "visuals": "source/data/visuals-joshua-01-04.json",
+        "review": "source/data/artwork-validation-joshua-01-04.json"
+      },
+      "artwork_status_counts": {
+        "planned": 0,
+        "generated": 0,
+        "reviewed": 4
+      }
+    },
+    "implementation_identities": [
+      {
+        "path": "source/scripts/validate-pilot.mjs",
+        "bytes": 35160,
+        "sha256": "7570968a9635ed95c0386bcca1116672a3a670a9329fc4019c3267b072928c62"
+      },
+      {
+        "path": "source/scripts/scripture.mjs",
+        "bytes": 1112,
+        "sha256": "d090114eecbec53138aaa3924ea74702c20856df59f349ff10689c2d0e6cf6b9"
+      },
+      {
+        "path": "assets/app.js",
+        "bytes": 7180,
+        "sha256": "d1272a6f1bf2013af78d3c5514268b4c5cac4285f84e3f878beb4ae9e731068c"
+      }
+    ],
+    "reused_only_while_exact_inputs_and_implementation_match": true,
+    "visual_acceptance_separate_from_generic_pending_labels": true
+  },
+  "historical_editorial_state": {
+    "assigned_verses": 432,
+    "resolved": 13,
+    "deferred": 10,
+    "blocking": 0,
+    "numbers_six_findings_deferred": true,
+    "NUM-REV-006": "major/deferred",
+    "deuteronomy_two_findings": "minor/deferred",
+    "joshua_two_findings": "minor/deferred",
+    "all_historical_review_comparison_and_manuscript_bytes_preserved": true,
+    "joshua_dispositions": [
+      {
+        "finding_id": "JOS-REVIEW-005",
+        "prior_status": "deferred",
+        "prior_severity": "minor",
+        "status": "deferred",
+        "reference": "Joshua 2:4-7; Hebrews 11:31; James 2:14-26; Exodus 20:16; Romans 3:5-8",
+        "source_ids_considered": [
+          "JOS-SRC-BREAKER-JAMES-2-21-26",
+          "JOS-SRC-MISSLER-HERO",
+          "JOS-SRC-MISSLER-SCRIPTURES"
+        ],
+        "source_treatment": "The selected Breaker captions directly address deception with a qualified ethical aside. The Missler selections discuss rescue, genealogy and typology without a developed moral argument. His Session 2 and handbook contents were not accessed; their silence is not inferred.",
+        "conclusion": "A real interpretive difference is now documented, but the bounded selection does not complete comparative ethics or remove caption uncertainty. Preserve the distinction between specifically commended reception/action and broader moral approval.",
+        "classification": "Text retained; broader comparative ethics remains open",
+        "next_action": "In a separately bounded follow-up using a new authorized access route, verify the Breaker entries audibly, retaining the immediate qualifications; inspect Missler Session 2 or supplied handbook discussion of Joshua 2:4–7 at exact locators. Compare the actual ethical premises. Do not substitute another unchanged search or infer arguments from a title."
+      },
+      {
+        "finding_id": "JOS-REVIEW-006",
+        "prior_status": "deferred",
+        "prior_severity": "minor",
+        "status": "deferred",
+        "reference": "Joshua 1:11; Joshua 2:16-23; Joshua 3:1-5",
+        "source_ids_considered": [
+          "JOS-SRC-BREAKER-JAMES-2-21-26",
+          "JOS-SRC-MISSLER-SCRIPTURES"
+        ],
+        "source_treatment": "The Breaker selection supplies no timetable. Missler’s three-day wordplay is an allusion rather than a schedule linking the notices. Sessions 1–2/handbook remain unaccessed.",
+        "conclusion": "Retain all individual notices and the non-diary qualification. No exact dispatch time, overlap or total sequence is established by the compared content.",
+        "classification": "Historical notices retained; chronology unestablished",
+        "next_action": "When authorized Session 1/2 or handbook content explicitly comparing the three notices is supplied or newly accessible, record its exact locator, proposed dispatch time, inclusive-counting assumptions and overlaps. Test those assumptions against the KJV; retain uncertainty if evidence does not decide."
+      }
+    ]
+  },
+  "source_scope": {
+    "new_teacher_access_or_comparison": false,
+    "vidiq_calls": 0,
+    "model_identity_reported": false,
+    "cost_credit_budget_or_balance_reported_or_inferred": false,
+    "numbers": "two teaching-content sources / seven access-only / five comparisons; unchanged",
+    "deuteronomy": "three teaching-content sources / seven access-only / six comparisons; unchanged",
+    "joshua": "three teaching-content sources / ten access-only / five comparisons; unchanged",
+    "limits": [
+      "Joshua selected caption starts are not verified utterance endpoints.",
+      "Missler selections are bounded article passages, not complete-article theological comparisons.",
+      "No actual Joshua chapter1 teacher exposition was compared; chapter3 coverage is limited to related crossing/memorial interpretation.",
+      "Missler Sessions1–2 media/handbook instructional contents remain unaccessed for all three source milestones.",
+      "No full chapter/session/series or audiovisual comparison established."
+    ]
+  },
+  "preservation": {
+    "new_bundle": {
+      "bundle_id": "BSG-JOS-01-04-VISUALS-2026-12-05",
+      "filename": "Bible-Study-Guide-Joshua-01-04-private-visuals-2026-12-05.zip",
+      "bytes": 20354875,
+      "sha256": "c88c385f5d8c931005256454beb0f06615194cf7bed07a7de3f091b3f6adf726",
+      "manifest_sha256": "c00eb58ae5157351b975e2e6dcfadc694c7773bbb6a7b0fb7ea29ebbe4be0adc",
+      "zip_members": 51,
+      "payload_files": 48,
+      "payload_bytes": 21115529,
+      "checksum_entries": 50,
+      "local_crc_and_payload_identity_passed": true,
+      "durable_save_pending": false,
+      "second_independent_copy_pending": true,
+      "fully_preserved": false,
+      "retained_durable_copies": 1,
+      "exact_saved_backing_version_restored": true,
+      "restored_version_number": 0,
+      "archive_identity_verified": true,
+      "crc_verified": true,
+      "manifest_identity_verified": true,
+      "all_payloads_and_actual_originating_files_verified": true,
+      "all_checksum_entries_verified": true,
+      "extracted_members_verified": 51,
+      "scope": "One actual saved private copy and exact-version restore verified. Public Git, working files and this temporary restore are not independent second copies. Earlier five bundles were not retrieved or changed."
+    },
+    "earlier_bundles": [
+      {
+        "bundle_id": "BSG-NUM-01-04-SOURCES-2026-12-04",
+        "filename": "Bible-Study-Guide-Numbers-01-04-private-sources-2026-12-04.zip",
+        "bytes": 229048,
+        "sha256": "ef61d8613bc533b0af965241a5efe023aef90e3d15cb2128a02e0e9a6809825d",
+        "retained_durable_copies": 1,
+        "exact_version_restored_at_prior_checkpoint": true,
+        "second_independent_copy_pending": true,
+        "fully_preserved": false,
+        "retrieved_or_modified_in_this_milestone": false,
+        "evidence_scope": "Carried forward from published inventory/QA; not a fresh restore or second-copy verification."
+      },
+      {
+        "bundle_id": "BSG-DEU-01-04-SOURCES-2026-12-05",
+        "filename": "Bible-Study-Guide-Deuteronomy-01-04-private-sources-2026-12-05.zip",
+        "bytes": 249361,
+        "sha256": "7cb5a0f9ddea30deecaff990ac7dd3851ff602dca2ea5f27b163c179d7547bce",
+        "retained_durable_copies": 1,
+        "exact_version_restored_at_prior_checkpoint": true,
+        "second_independent_copy_pending": true,
+        "fully_preserved": false,
+        "retrieved_or_modified_in_this_milestone": false,
+        "evidence_scope": "Carried forward from published inventory/QA; not a fresh restore or second-copy verification."
+      },
+      {
+        "bundle_id": "BSG-JOS-01-04-SOURCES-2026-12-05",
+        "filename": "Bible-Study-Guide-Joshua-01-04-private-sources-2026-12-05.zip",
+        "bytes": 541470,
+        "sha256": "00f9e300b0e344696482fc8bded8b3b7f736fda6023bdfd54908cdf6c0fb82d8",
+        "retained_durable_copies": 1,
+        "exact_version_restored_at_prior_checkpoint": true,
+        "second_independent_copy_pending": true,
+        "fully_preserved": false,
+        "retrieved_or_modified_in_this_milestone": false,
+        "evidence_scope": "Carried forward from published inventory/QA; not a fresh restore or second-copy verification."
+      },
+      {
+        "bundle_id": "BSG-NUM-01-04-VISUALS-2026-12-05",
+        "filename": "Bible-Study-Guide-Numbers-01-04-private-visuals-2026-12-05.zip",
+        "bytes": 34376963,
+        "sha256": "9daadfbc871da67908cd960d5e19ff46a08b6dd88ed26f6c90a5fdde937fb274",
+        "retained_durable_copies": 1,
+        "exact_version_restored_at_prior_checkpoint": true,
+        "second_independent_copy_pending": true,
+        "fully_preserved": false,
+        "retrieved_or_modified_in_this_milestone": false,
+        "evidence_scope": "Carried forward from published inventory/QA; not a fresh restore or second-copy verification."
+      },
+      {
+        "bundle_id": "BSG-DEU-01-04-VISUALS-2026-12-05",
+        "filename": "Bible-Study-Guide-Deuteronomy-01-04-private-visuals-2026-12-05.zip",
+        "bytes": 15368432,
+        "sha256": "ce5b0c0d7c9f60025f319bf8dfa0be3e8137b6de963acbea342e235d56d7fd3c",
+        "retained_durable_copies": 1,
+        "exact_version_restored_at_prior_checkpoint": true,
+        "second_independent_copy_pending": true,
+        "fully_preserved": false,
+        "retrieved_or_modified_in_this_milestone": false,
+        "evidence_scope": "Carried forward from published inventory/QA; not a fresh restore or second-copy verification."
+      }
+    ],
+    "total_distinct_bundles": 6,
+    "all_second_independent_copies_pending": true,
+    "private_retention_ids_and_transfer_receipts_excluded": true,
+    "new_bundle_unchanged_after_save": true
+  },
+  "book_publication": {
+    "local_candidate": "06bd4ed1309c1d9478e6c7c647e7fedcffdfa2e8",
+    "parent": "ac5e0f417804639c94a287b6aad365c18f0657b8",
+    "tree": "434c32dc89d8875411b06d4e08d03445ddbae9eb",
+    "commit": "a0fb8b249a2bc5c49d1815b0112e6611de164475",
+    "base_tree": "06c83273ace4d2af15b5787f44d936faf7703f5a",
+    "branch": "book/06-joshua",
+    "method": "Connected GitHub Git-data API after actual HTTPS credential failure",
+    "expected_head": "ac5e0f417804639c94a287b6aad365c18f0657b8",
+    "force": false,
+    "files": [
+      {
+        "path": "assets/paintings/joshua-01.jpg",
+        "bytes": 1143166,
+        "sha256": "deb7211e2ea67c2674f5eb6f7679eb0e153cb665bfe291927345e80a2b1355ed",
+        "blob_sha": "452b31cb040fc1445d08dab91d067610ff0cecb5"
+      },
+      {
+        "path": "assets/paintings/joshua-02.jpg",
+        "bytes": 1040867,
+        "sha256": "5fb05294f13b2481e1379dfd986b8720d3ced00565d8874a8e110013eb17b711",
+        "blob_sha": "0913b54247712320255eab5c4e4f727edcf347ed"
+      },
+      {
+        "path": "assets/paintings/joshua-03.jpg",
+        "bytes": 1128877,
+        "sha256": "a7c374622330ebea988de9d6f667a1cb7f56377d8379312071b039159515a491",
+        "blob_sha": "65760806e207c333c9577a1503dfa490c6f610f3"
+      },
+      {
+        "path": "assets/paintings/joshua-04.jpg",
+        "bytes": 895505,
+        "sha256": "9caa51e49cfbe632eb672aefd2f6fe7a644ba2a2f839d8293249c2e7ec6a9169",
+        "blob_sha": "e80611d33cf311da0ec19da5759525f6564ef750"
+      },
+      {
+        "path": "assets/joshua-jordan-memorial-sequence.svg",
+        "bytes": 22210,
+        "sha256": "cf472fe08b7cfdbbb04a578b709d8137aa1295a8f031cf0f55bc2719e3da23a5",
+        "blob_sha": "5b79dc35581aee168f8524af5336f97e4cd50ba3"
+      },
+      {
+        "path": "source/data/artwork-plan-joshua-01-04.json",
+        "bytes": 19532,
+        "sha256": "8887db521e6862fa83661cb261e88a230cf29e6cbea8b2e5c9fefcf030307594",
+        "blob_sha": "0d6f997f317dc26d448d79d080e0f56176b5d5bf"
+      },
+      {
+        "path": "source/data/visuals-joshua-01-04.json",
+        "bytes": 8980,
+        "sha256": "0371ca560dff2dbde6462feaf31bc446f9fc0e185f9769ca1c0c496fc2dec4fd",
+        "blob_sha": "abe41ef43e44a1762b6533a4f6c6f3ba212826df"
+      },
+      {
+        "path": "source/data/artwork-validation-joshua-01-04.json",
+        "bytes": 20531,
+        "sha256": "7dc927ec97da89775b434516dc7bfe13561e3dc2e418a0ab61faf3b184854ec5",
+        "blob_sha": "6759c6b64b42e679c37cb45fc35ca4557cdebc05"
+      },
+      {
+        "path": "docs/handoffs/06-joshua.md",
+        "bytes": 29524,
+        "sha256": "ef26559dc2062fad1389b5d78d68b4be5e1d74b2e7a6581b585d68ae79f24ffb",
+        "blob_sha": "62a9bd8d7bdbe310185a78f2ba8558b283e739dd"
+      }
+    ],
+    "tree_creation_correction": "Initial API tree request mistakenly supplied the unpublished candidate tree as base_tree; rejected422 with no ref mutation. Corrected to the actual published parent tree, yielding exact reviewed tree.",
+    "remote_verified": true,
+    "verified_remote_commit_parent_tree": [
+      "a0fb8b249a2bc5c49d1815b0112e6611de164475",
+      "ac5e0f417804639c94a287b6aad365c18f0657b8",
+      "434c32dc89d8875411b06d4e08d03445ddbae9eb"
+    ],
+    "all_nine_published_blobs_match": true,
+    "local_sibling_retained": true
+  },
+  "protected_scope": {
+    "all_four_entire_joshua_manuscripts_unchanged": true,
+    "unowned_book_baseline_files_unchanged": 640,
+    "canonical_ids": [
+      "P0674",
+      "P0687",
+      "P0688"
+    ],
+    "partial_books_registered": false,
+    "pilot_assets_merged_into_main": false,
+    "kjv_sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5",
+    "frozen_rebuild_sha256": "279b4829b4152bf74f20f9888222ae44b87b1e2f3d4498a8cfd4e3493097728d",
+    "frozen_rebuild_source": "9de1d979154857b741279bcd55511ee9fa8fd272"
+  },
+  "coordinator_publication_contract": {
+    "expected_parent": "f0b92e6ecaf165c137433f49262f3109c2aa2350",
+    "force": false,
+    "identity": "Containing published commit, verified after publication and supplied in final continuation prompt; no self-referential SHA inserted."
+  },
+  "next_assignment": {
+    "name": "Coordinator pilot-readiness and next-assignment review",
+    "started_here": false,
+    "scope": "Read-only readiness review of the three published visual pilots, open source/preservation gates and scoped validation evidence; record the exact next bounded implementation contract without starting it.",
+    "priority": "Newly supplied authorized missing teacher evidence: bounded Numbers, then Deuteronomy, then Joshua follow-up.",
+    "prohibited_this_milestone": [
+      "another book production",
+      "chapter5 or later",
+      "offline pilot editions",
+      "complete-book integration",
+      "new release"
+    ]
+  },
+  "book_remote_publication_review": {
+    "schema_version": 1,
+    "reviewer": "/root/evidence_reviewer",
+    "reviewed": "2026-12-05",
+    "reviewed_at": "2026-12-05T08:53:59.066378-07:00",
+    "timezone": "America/Boise",
+    "scope": "Independent remote Joshua publication verification using a fresh read-only remote ref advertisement, actual content-addressed commit/tree/blob objects, retained sibling/worktree state and publisher receipts. No mutation or unchanged visual/generator/pilot test was repeated.",
+    "status": "PASS",
+    "checks_passed": 10,
+    "checks_failed": 0,
+    "checks": [
+      {
+        "check": "Fresh independent remote ref advertisement matches the reported published Joshua commit",
+        "status": "PASS",
+        "evidence": {
+          "remote_ref": "refs/heads/book/06-joshua",
+          "observed_commit": "a0fb8b249a2bc5c49d1815b0112e6611de164475",
+          "observed_at": "2026-12-05T08:53:59.004065-07:00",
+          "method": "Independent read-only git ls-remote origin refs/heads/book/06-joshua"
+        }
+      },
+      {
+        "check": "Published commit object has the exact expected parent and accepted tree",
+        "status": "PASS",
+        "evidence": {
+          "commit": "a0fb8b249a2bc5c49d1815b0112e6611de164475",
+          "parents": [
+            "ac5e0f417804639c94a287b6aad365c18f0657b8"
+          ],
+          "tree": "434c32dc89d8875411b06d4e08d03445ddbae9eb",
+          "commit_content_oid_verified": true,
+          "basis": "Fresh remote advertisement identifies this content-addressed Git commit object; its parsed content establishes parent and tree."
+        }
+      },
+      {
+        "check": "Published full-tree difference is exactly the nine authorized paths with regular blob modes",
+        "status": "PASS",
+        "evidence": {
+          "changed_paths": [
+            "assets/joshua-jordan-memorial-sequence.svg",
+            "assets/paintings/joshua-01.jpg",
+            "assets/paintings/joshua-02.jpg",
+            "assets/paintings/joshua-03.jpg",
+            "assets/paintings/joshua-04.jpg",
+            "docs/handoffs/06-joshua.md",
+            "source/data/artwork-plan-joshua-01-04.json",
+            "source/data/artwork-validation-joshua-01-04.json",
+            "source/data/visuals-joshua-01-04.json"
+          ],
+          "owned_path_count": 9,
+          "unexpected_paths": [],
+          "published_file_count": 649
+        }
+      },
+      {
+        "check": "All nine actual published blobs exactly match the independently accepted final book files",
+        "status": "PASS",
+        "evidence": [
+          {
+            "path": "assets/joshua-jordan-memorial-sequence.svg",
+            "passed": true,
+            "bytes": 22210,
+            "sha256": "cf472fe08b7cfdbbb04a578b709d8137aa1295a8f031cf0f55bc2719e3da23a5",
+            "blob_sha": "5b79dc35581aee168f8524af5336f97e4cd50ba3"
+          },
+          {
+            "path": "assets/paintings/joshua-01.jpg",
+            "passed": true,
+            "bytes": 1143166,
+            "sha256": "deb7211e2ea67c2674f5eb6f7679eb0e153cb665bfe291927345e80a2b1355ed",
+            "blob_sha": "452b31cb040fc1445d08dab91d067610ff0cecb5"
+          },
+          {
+            "path": "assets/paintings/joshua-02.jpg",
+            "passed": true,
+            "bytes": 1040867,
+            "sha256": "5fb05294f13b2481e1379dfd986b8720d3ced00565d8874a8e110013eb17b711",
+            "blob_sha": "0913b54247712320255eab5c4e4f727edcf347ed"
+          },
+          {
+            "path": "assets/paintings/joshua-03.jpg",
+            "passed": true,
+            "bytes": 1128877,
+            "sha256": "a7c374622330ebea988de9d6f667a1cb7f56377d8379312071b039159515a491",
+            "blob_sha": "65760806e207c333c9577a1503dfa490c6f610f3"
+          },
+          {
+            "path": "assets/paintings/joshua-04.jpg",
+            "passed": true,
+            "bytes": 895505,
+            "sha256": "9caa51e49cfbe632eb672aefd2f6fe7a644ba2a2f839d8293249c2e7ec6a9169",
+            "blob_sha": "e80611d33cf311da0ec19da5759525f6564ef750"
+          },
+          {
+            "path": "docs/handoffs/06-joshua.md",
+            "passed": true,
+            "bytes": 29524,
+            "sha256": "ef26559dc2062fad1389b5d78d68b4be5e1d74b2e7a6581b585d68ae79f24ffb",
+            "blob_sha": "62a9bd8d7bdbe310185a78f2ba8558b283e739dd"
+          },
+          {
+            "path": "source/data/artwork-plan-joshua-01-04.json",
+            "passed": true,
+            "bytes": 19532,
+            "sha256": "8887db521e6862fa83661cb261e88a230cf29e6cbea8b2e5c9fefcf030307594",
+            "blob_sha": "0d6f997f317dc26d448d79d080e0f56176b5d5bf"
+          },
+          {
+            "path": "source/data/artwork-validation-joshua-01-04.json",
+            "passed": true,
+            "bytes": 20531,
+            "sha256": "7dc927ec97da89775b434516dc7bfe13561e3dc2e418a0ab61faf3b184854ec5",
+            "blob_sha": "6759c6b64b42e679c37cb45fc35ca4557cdebc05"
+          },
+          {
+            "path": "source/data/visuals-joshua-01-04.json",
+            "passed": true,
+            "bytes": 8980,
+            "sha256": "0371ca560dff2dbde6462feaf31bc446f9fc0e185f9769ca1c0c496fc2dec4fd",
+            "blob_sha": "abe41ef43e44a1762b6533a4f6c6f3ba212826df"
+          }
+        ]
+      },
+      {
+        "check": "All six hundred forty unowned published tree entries retain their parent identities",
+        "status": "PASS",
+        "evidence": {
+          "unowned_tree_entries_checked": 640,
+          "unchanged_blob_identity_and_mode": true,
+          "scope": "Includes manuscript/historical review/comparison/KJV, previous assets/fonts, edition configuration, canonical registers and shared generated outputs in this tree."
+        }
+      },
+      {
+        "check": "Reviewed local sibling commit remains retained on its original local branch with the same tree",
+        "status": "PASS",
+        "evidence": {
+          "local_branch": "visuals/joshua-01-04",
+          "retained_commit": "06bd4ed1309c1d9478e6c7c647e7fedcffdfa2e8",
+          "tree": "434c32dc89d8875411b06d4e08d03445ddbae9eb",
+          "parents": [
+            "ac5e0f417804639c94a287b6aad365c18f0657b8"
+          ],
+          "relationship": "Distinct local/API sibling commits preserve the exact same reviewed tree and inspected parent."
+        }
+      },
+      {
+        "check": "Current published Joshua worktree and fetched tracking ref are clean and match the live commit",
+        "status": "PASS",
+        "evidence": {
+          "local_published_branch": "published/joshua-visuals-01-04",
+          "head": "a0fb8b249a2bc5c49d1815b0112e6611de164475",
+          "tracking_ref": "refs/remotes/origin/book/06-joshua",
+          "tracking_commit": "a0fb8b249a2bc5c49d1815b0112e6611de164475",
+          "tracked_and_untracked_status_empty": true
+        }
+      },
+      {
+        "check": "Successful Git-data receipts agree with the actual published tree, commit and ref update",
+        "status": "PASS",
+        "evidence": {
+          "tree_receipt": "434c32dc89d8875411b06d4e08d03445ddbae9eb",
+          "commit_receipt": "a0fb8b249a2bc5c49d1815b0112e6611de164475",
+          "ref_update_success": true,
+          "receipt_identity": {
+            "bytes": 1418,
+            "sha256": "cd5c88239afd613e6f5560245e912286578bb73d08e57063b8ab0105878bec39"
+          }
+        }
+      },
+      {
+        "check": "Expected-head/no-force publisher record agrees with the observed fast-forward commit relationship",
+        "status": "PASS",
+        "evidence": {
+          "recorded_expected_head": "ac5e0f417804639c94a287b6aad365c18f0657b8",
+          "recorded_force": false,
+          "actual_single_parent": "ac5e0f417804639c94a287b6aad365c18f0657b8",
+          "publisher_record": "book-publication.json and book-push-attempt.json",
+          "scope_limit": "The evidence reviewer did not issue the mutation. The retained publisher record states the expected-head/no-force request; the actual commit directly descends from that expected head."
+        }
+      },
+      {
+        "check": "HTTPS credential failure and rejected tree-creation attempt remain distinct from successful publication",
+        "status": "PASS",
+        "evidence": {
+          "https_push_exit_code": 128,
+          "https_failure": "Unable to get password from user",
+          "initial_tree_http_status": 422,
+          "initial_tree_error": "base_tree is not a valid tree oid",
+          "corrected_base_tree": "06c83273ace4d2af15b5787f44d936faf7703f5a",
+          "resulting_accepted_tree": "434c32dc89d8875411b06d4e08d03445ddbae9eb",
+          "publisher_recorded_correction": "Initial API tree request mistakenly supplied the unpublished candidate tree as base_tree; rejected422 with no ref mutation. Corrected to the actual published parent tree, yielding exact reviewed tree.",
+          "scope": "A rejected tree-creation operation does not update a branch ref. The later successful ref update is separately recorded and independently verified above."
+        }
+      }
+    ],
+    "findings": [],
+    "published": {
+      "branch": "book/06-joshua",
+      "commit": "a0fb8b249a2bc5c49d1815b0112e6611de164475",
+      "parent": "ac5e0f417804639c94a287b6aad365c18f0657b8",
+      "tree": "434c32dc89d8875411b06d4e08d03445ddbae9eb"
+    },
+    "retained_local_sibling": "06bd4ed1309c1d9478e6c7c647e7fedcffdfa2e8",
+    "limitations": [
+      "This is a time-bounded verification of the observed live Joshua ref; later remote movement requires inspection, not reset.",
+      "Expected-head/no-force request details are attributed to the retained publisher record; actual commit ancestry/tree/blob identity and live ref were checked independently.",
+      "Coordinator/main publication, the final all-refs/worktree preservation audit and final continuation prompt remain separate work.",
+      "Private bundle preservation remains one retained saved/restored copy with an independent second durable copy pending; publication does not alter that status."
+    ]
+  },
+  "coordinator_candidate_review": {
+    "schema_version": 1,
+    "reviewer": "/root/evidence_reviewer",
+    "reviewed": "2026-12-05",
+    "reviewed_at": "2026-12-05T09:01:52.330344-07:00",
+    "timezone": "America/Boise",
+    "scope": "Independent full thirteen-path coordinator candidate review, including complete changed documentation, new QA narrative and exact equality of its embedded prior review records. Checked preserved historical text, actual book publication identities, source/bundle limitations, ownership, unchanged inputs, local links/anchors and public privacy. No new visual production, source research, offline edition or readiness implementation began.",
+    "status": "PASS",
+    "checks_passed": 34,
+    "checks_failed": 0,
+    "checks": [
+      {
+        "check": "Exact coordinator ownership covers the initial twelve paths and one recorded extension",
+        "status": "PASS",
+        "evidence": {
+          "coordinator_owned_paths": [
+            "docs/ASSET-INVENTORY.md",
+            "docs/BUILD-VALIDATION.md",
+            "docs/PILOT-READINESS.md",
+            "docs/PILOT-REVIEW.md",
+            "docs/PILOT-TEACHER-COMPARISON.md",
+            "docs/PROJECT-CONTEXT.md",
+            "docs/STATUS.md",
+            "docs/WORKFLOW.md",
+            "docs/handoffs/00-coordination.md",
+            "docs/handoffs/06-joshua.md",
+            "docs/qa/joshua-visuals-2026-12-05.json",
+            "source/PROJECT-PLAN.md",
+            "source/scripts/generate-joshua-01-04-visuals.mjs"
+          ],
+          "extension_identity": {
+            "bytes": 373,
+            "sha256": "931e36e22c51867615ca17a93e382d04afd89b34aa2df30e0d294b3420ebd373"
+          },
+          "ownership_recorded_before_edits": true,
+          "shared_generator_explicitly_delegated": true
+        }
+      },
+      {
+        "check": "Full coordinator diff is restricted to thirteen owned paths and has no whitespace errors",
+        "status": "PASS",
+        "evidence": {
+          "actual_changed_paths": [
+            "docs/ASSET-INVENTORY.md",
+            "docs/BUILD-VALIDATION.md",
+            "docs/PILOT-READINESS.md",
+            "docs/PILOT-REVIEW.md",
+            "docs/PILOT-TEACHER-COMPARISON.md",
+            "docs/PROJECT-CONTEXT.md",
+            "docs/STATUS.md",
+            "docs/WORKFLOW.md",
+            "docs/handoffs/00-coordination.md",
+            "docs/handoffs/06-joshua.md",
+            "docs/qa/joshua-visuals-2026-12-05.json",
+            "source/PROJECT-PLAN.md",
+            "source/scripts/generate-joshua-01-04-visuals.mjs"
+          ],
+          "unexpected_paths": [],
+          "git_diff_check_exit_code": 0,
+          "git_diff_check_output": ""
+        }
+      },
+      {
+        "check": "All six hundred thirty-two unowned coordinator baseline files and tracked modes are unchanged",
+        "status": "PASS",
+        "evidence": {
+          "baseline_files": 643,
+          "unowned_files_checked": 632,
+          "mismatches": [],
+          "mode_changes": []
+        }
+      },
+      {
+        "check": "Only the explicitly owned deterministic generator is added and its reviewed identity is unchanged",
+        "status": "PASS",
+        "evidence": {
+          "generator_identity": {
+            "bytes": 8924,
+            "sha256": "6bd04b2d87ec34d58c61a83a360c419ec2790981f31dca905a957cc22cf5f4f9"
+          },
+          "reused_review": "generator-review.json: 21 passed checks on these identical bytes",
+          "scope": "No unchanged guard/determinism test or render export is repeated in this coordinator audit."
+        }
+      },
+      {
+        "check": "Main Joshua handoff is an exact snapshot of the actual published book handoff",
+        "status": "PASS",
+        "evidence": {
+          "published_book_commit": "a0fb8b249a2bc5c49d1815b0112e6611de164475",
+          "handoff_identity": {
+            "bytes": 29524,
+            "sha256": "ef26559dc2062fad1389b5d78d68b4be5e1d74b2e7a6581b585d68ae79f24ffb"
+          }
+        }
+      },
+      {
+        "check": "Entire earlier coordinator handoff is preserved byte-for-byte under a historical heading",
+        "status": "PASS",
+        "evidence": {
+          "historical_handoff_identity": {
+            "bytes": 86115,
+            "sha256": "b86880a956bf7a75ff09a24bb5b31e47693a77984ca83486ebb02c5282081112"
+          },
+          "preserved_as_exact_suffix": true
+        }
+      },
+      {
+        "check": "Prior main-only Joshua source-publication receipt remains verbatim in the coordinator handoff",
+        "status": "PASS",
+        "evidence": {
+          "receipt_identity": {
+            "bytes": 982,
+            "sha256": "6e05d1acd064d03233a97b6feec057bcabfb0d818e9ed4234c1529eac784d00b"
+          },
+          "historical_checkpoint": "ac5e0f417804639c94a287b6aad365c18f0657b8",
+          "relocation": "From the preceding main Joshua handoff to the current coordinator handoff, explicitly historical."
+        }
+      },
+      {
+        "check": "Earlier shared checkpoint narratives remain exact historical regions",
+        "status": "PASS",
+        "evidence": [
+          {
+            "path": "docs/BUILD-VALIDATION.md",
+            "preserved": true,
+            "region_identity": {
+              "bytes": 52914,
+              "sha256": "d77e1fd21f712c5c2361a9f18604a477d4ba21d991d1718746d5cddd15ba7d99"
+            }
+          },
+          {
+            "path": "docs/PILOT-TEACHER-COMPARISON.md",
+            "preserved": true,
+            "region_identity": {
+              "bytes": 68164,
+              "sha256": "d54fbd448083c672dec81cc03c7c632162b175189bc5eeb603e8f70b594824af"
+            }
+          },
+          {
+            "path": "docs/STATUS.md",
+            "preserved": true,
+            "region_identity": {
+              "bytes": 25083,
+              "sha256": "8af67f987d36a4d844a2e8452e3d94270139eb973791d6c6fb8d6c81ba575a40"
+            }
+          },
+          {
+            "path": "docs/PROJECT-CONTEXT.md",
+            "preserved": true,
+            "region_identity": {
+              "bytes": 24222,
+              "sha256": "559f1322dabd0a2eca614033768ab60b79bacdfe4527177b6ab973afda50127b"
+            }
+          }
+        ]
+      },
+      {
+        "check": "All nine preceding QA records and the Numbers/Deuteronomy handoffs remain untouched",
+        "status": "PASS",
+        "evidence": {
+          "unchanged_paths": [
+            "docs/qa/pilot-tooling-2026-12-04.json",
+            "docs/qa/pilot-launch-2026-12-04.json",
+            "docs/qa/pilot-drafts-2026-12-04.json",
+            "docs/qa/pilot-review-2026-12-04.json",
+            "docs/qa/numbers-teacher-comparison-2026-12-04.json",
+            "docs/qa/deuteronomy-teacher-comparison-2026-12-05.json",
+            "docs/qa/joshua-teacher-comparison-2026-12-05.json",
+            "docs/qa/numbers-visuals-2026-12-05.json",
+            "docs/qa/deuteronomy-visuals-2026-12-05.json",
+            "docs/handoffs/04-numbers.md",
+            "docs/handoffs/05-deuteronomy.md"
+          ],
+          "scope": "Historical evidence and prior completed visual acceptance are preserved; later Joshua dispositions are separate."
+        }
+      },
+      {
+        "check": "All five embedded independent review records exactly preserve their frozen source data",
+        "status": "PASS",
+        "evidence": [
+          {
+            "field": "independent_visual_review",
+            "source_identity": {
+              "bytes": 19777,
+              "sha256": "b28dac2b095a5dd4b64b3ce97f176a0a3210684f918edd23ccd9d9be6b85c7c2"
+            },
+            "exact_structured_equality": true,
+            "checks_passed": null,
+            "status": "PASS"
+          },
+          {
+            "field": "generator_and_initial_provenance_review",
+            "source_identity": {
+              "bytes": 10234,
+              "sha256": "a2fa925d8e021d3b1dcd109c04d64e425c9a17b6be81c1013dc4bef56799e481"
+            },
+            "exact_structured_equality": true,
+            "checks_passed": 21,
+            "status": "PASS"
+          },
+          {
+            "field": "final_book_input_review",
+            "source_identity": {
+              "bytes": 32361,
+              "sha256": "487c7932af32732963df88ff17793aa27532d665e2fcf44ed888d975afe4f005"
+            },
+            "exact_structured_equality": true,
+            "checks_passed": 28,
+            "status": "PASS"
+          },
+          {
+            "field": "book_prepublication_preservation_review",
+            "source_identity": {
+              "bytes": 18269,
+              "sha256": "6adcd05cb7b1dedad1107a793dd28d762989fe3a874ad8066781367cd411cf17"
+            },
+            "exact_structured_equality": true,
+            "checks_passed": 23,
+            "status": "PASS"
+          },
+          {
+            "field": "book_remote_publication_review",
+            "source_identity": {
+              "bytes": 9587,
+              "sha256": "0f715c37ce67868f8f3bcccd4c2002e519cc403b4dc3a014454a3f451df03161"
+            },
+            "exact_structured_equality": true,
+            "checks_passed": 10,
+            "status": "PASS"
+          }
+        ]
+      },
+      {
+        "check": "Current checkpoint and named workers match actual ownership and review provenance",
+        "status": "PASS",
+        "evidence": {
+          "coordinator_start_commit": "f0b92e6ecaf165c137433f49262f3109c2aa2350",
+          "book_content_start_commit": "ac5e0f417804639c94a287b6aad365c18f0657b8",
+          "actual_workers": {
+            "coordinator_and_painting_producer": "/root",
+            "diagram_author": "/root/diagram_author",
+            "independent_visual_reviewer": "/root/visual_reviewer",
+            "independent_evidence_reviewer": "/root/evidence_reviewer"
+          },
+          "date": "2026-12-05",
+          "timezone": "America/Boise"
+        }
+      },
+      {
+        "check": "Current production counts distinguish four generations, one edit, four selected masters and one diagram",
+        "status": "PASS",
+        "evidence": {
+          "production": {
+            "accepted_jpegs": 4,
+            "accepted_deterministic_svgs": 1,
+            "new_image_generations": 4,
+            "image_edits": 1,
+            "total_image_tool_calls": 5,
+            "selected_png_masters": 4,
+            "superseded_png_masters": 1,
+            "superseded_jpeg_candidates": 1,
+            "image_dimensions": [
+              1672,
+              941
+            ],
+            "jpeg_conversion": "ImageMagick quality94 sampling4:4:4; no resizing/cropping; targeted edit occurred in image tool before final conversion.",
+            "diagram_generator": "source/scripts/generate-joshua-01-04-visuals.mjs",
+            "generator_sha256": "6bd04b2d87ec34d58c61a83a360c419ec2790981f31dca905a957cc22cf5f4f9",
+            "producer_generator_invocations": 3,
+            "producer_inkscape_exports": 3,
+            "independent_generator_probes": "Separately recorded in generator review, not included in producer invocation count.",
+            "offline_chapter_edition_rendering": false
+          },
+          "scope": "Original four-generation/zero-edit records remain explicitly the earlier provenance stage inside the frozen generator report."
+        }
+      },
+      {
+        "check": "Actual visual acceptance and Scripture-reading scope are attributed separately from structural checks",
+        "status": "PASS",
+        "evidence": {
+          "reviewer": "/root/visual_reviewer",
+          "unique_verses": 172,
+          "assigned": 83,
+          "supporting": 89,
+          "accepted_final_jpegs": 4,
+          "accepted_rendered_svgs": 1,
+          "final_gilgal_stone_count": 12,
+          "limit": "This evidence audit verifies attribution/identities; it does not replace or claim the named reviewer’s actual image inspection."
+        }
+      },
+      {
+        "check": "Independent visual, producer diagram and private provenance corrections retain distinct identities",
+        "status": "PASS",
+        "evidence": {
+          "independent_visual_finding": "JOS-VIS-001: minor/resolved",
+          "producer_diagram_correction": "JOS-DIAGRAM-PROD-001: resolved",
+          "private_provenance_clarification": "JOS-EVID-001: resolved before archive freeze",
+          "scope": "None modifies the historical 13 resolved / 10 deferred editorial counts."
+        }
+      },
+      {
+        "check": "Public explicit validation is the exact raw report with only its private input-root value redacted",
+        "status": "PASS",
+        "evidence": {
+          "raw_report_identity": {
+            "bytes": 5216,
+            "sha256": "02b5ea49000794f9e0b91175dfa3475123cd794062de2ea49ce234f3c245adc7"
+          },
+          "redacted_field": "input_root",
+          "expected_mapped_audited_verses": 83,
+          "reference_strings": 398,
+          "input_identities": 20,
+          "issues": 0,
+          "generic_pending_labels": [
+            "teacher_comparison",
+            "independent_editorial_review",
+            "chapter_edition_rendering",
+            "private_asset_backup_restore",
+            "artwork_generation_review"
+          ],
+          "visual_acceptance_separate": true
+        }
+      },
+      {
+        "check": "Reused pilot evidence still applies to all twenty exact book inputs and three unchanged implementation files",
+        "status": "PASS",
+        "evidence": {
+          "book_input_identities_matched": 20,
+          "implementation_identities_matched": 3,
+          "scope": "Identity-only confirmation; no repeat validator, generator guard suite, image conversion or rendering was performed."
+        }
+      },
+      {
+        "check": "All ten historical deferred findings and exact Joshua later source dispositions remain intact",
+        "status": "PASS",
+        "evidence": {
+          "assigned_verses": 432,
+          "resolved": 13,
+          "deferred": 10,
+          "blocking": 0,
+          "major_open": "NUM-REV-006",
+          "joshua_dispositions_exact_copy": true,
+          "manual_read_result": "005 retains the distinction between reception/sending and broader moral approval with qualified audible Breaker and exact Missler Session 2/handbook follow-up. 006 requires actual dispatch, overlap and counting assumptions tested against KJV and retains uncertainty."
+        }
+      },
+      {
+        "check": "Teacher-source coverage counts match actual book-branch comparison records",
+        "status": "PASS",
+        "evidence": {
+          "book_records": [
+            {
+              "book": "Numbers",
+              "record_identity": {
+                "bytes": 63605,
+                "sha256": "e8d05a5a3ea07093bd8b1caef8d7ed75568b470f811d5e92dc79bf6255668086"
+              },
+              "teaching_content": 2,
+              "access_only": 7,
+              "comparisons": 5,
+              "matches": true
+            },
+            {
+              "book": "Deuteronomy",
+              "record_identity": {
+                "bytes": 94767,
+                "sha256": "42c57e7beca0d1248eeba6695a5a106d6fbd30699f1004eb15fc6d514e8df142"
+              },
+              "teaching_content": 3,
+              "access_only": 7,
+              "comparisons": 6,
+              "matches": true
+            },
+            {
+              "book": "Joshua",
+              "record_identity": {
+                "bytes": 119808,
+                "sha256": "af72c342ce19ddf84756b081a69437ff0e5c59001328aec87b6813b967097b1a"
+              },
+              "teaching_content": 3,
+              "access_only": 10,
+              "comparisons": 5,
+              "matches": true
+            }
+          ],
+          "manual_read_result": "New QA summaries match these exact counts and retain all stated bounded coverage limits. This is inspection of stored comparison records, not new access to teacher source content."
+        }
+      },
+      {
+        "check": "Source-access, audiovisual and model/consumption limitations are explicit and unchanged",
+        "status": "PASS",
+        "evidence": {
+          "limits": [
+            "Joshua selected caption starts are not verified utterance endpoints.",
+            "Missler selections are bounded article passages, not complete-article theological comparisons.",
+            "No actual Joshua chapter1 teacher exposition was compared; chapter3 coverage is limited to related crossing/memorial interpretation.",
+            "Missler Sessions1–2 media/handbook instructional contents remain unaccessed for all three source milestones.",
+            "No full chapter/session/series or audiovisual comparison established."
+          ],
+          "vidiq_calls": 0,
+          "manual_read_result": "Selected Joshua caption starts are not utterance endpoints; Missler article selections are bounded; no chapter 1 teacher exposition and only related chapter 3 crossing/memorial coverage are claimed. All three source milestones retain unaccessed Missler Sessions 1–2 media/handbook contents. No complete chapter/session/series or audiovisual comparison is asserted."
+        }
+      },
+      {
+        "check": "New private-bundle preservation facts exactly match the independently verified save/restore record",
+        "status": "PASS",
+        "evidence": {
+          "bundle_id": "BSG-JOS-01-04-VISUALS-2026-12-05",
+          "filename": "Bible-Study-Guide-Joshua-01-04-private-visuals-2026-12-05.zip",
+          "archive_identity": {
+            "bytes": 20354875,
+            "sha256": "c88c385f5d8c931005256454beb0f06615194cf7bed07a7de3f091b3f6adf726"
+          },
+          "manifest_sha256": "c00eb58ae5157351b975e2e6dcfadc694c7773bbb6a7b0fb7ea29ebbe4be0adc",
+          "members": 51,
+          "payloads": 48,
+          "payload_bytes": 21115529,
+          "checksum_entries": 50,
+          "extracted_members": 51,
+          "saved_and_restored_version": 0,
+          "retained_copies": 1,
+          "second_independent_copy_pending": true,
+          "fully_preserved": false,
+          "scope": "The previous 23-check gate established the actual exact-version restore; this gate confirms the preserved evidence and unchanged ZIP identity without repeating extraction."
+        }
+      },
+      {
+        "check": "All five earlier bundle identities/rows are preserved and all six independent-copy gaps stay open",
+        "status": "PASS",
+        "evidence": {
+          "earlier_bundle_identities": [
+            {
+              "bundle_id": "BSG-NUM-01-04-SOURCES-2026-12-04",
+              "filename": "Bible-Study-Guide-Numbers-01-04-private-sources-2026-12-04.zip",
+              "bytes": 229048,
+              "sha256": "ef61d8613bc533b0af965241a5efe023aef90e3d15cb2128a02e0e9a6809825d",
+              "retained_durable_copies": 1,
+              "second_independent_copy_pending": true,
+              "fully_preserved": false
+            },
+            {
+              "bundle_id": "BSG-DEU-01-04-SOURCES-2026-12-05",
+              "filename": "Bible-Study-Guide-Deuteronomy-01-04-private-sources-2026-12-05.zip",
+              "bytes": 249361,
+              "sha256": "7cb5a0f9ddea30deecaff990ac7dd3851ff602dca2ea5f27b163c179d7547bce",
+              "retained_durable_copies": 1,
+              "second_independent_copy_pending": true,
+              "fully_preserved": false
+            },
+            {
+              "bundle_id": "BSG-JOS-01-04-SOURCES-2026-12-05",
+              "filename": "Bible-Study-Guide-Joshua-01-04-private-sources-2026-12-05.zip",
+              "bytes": 541470,
+              "sha256": "00f9e300b0e344696482fc8bded8b3b7f736fda6023bdfd54908cdf6c0fb82d8",
+              "retained_durable_copies": 1,
+              "second_independent_copy_pending": true,
+              "fully_preserved": false
+            },
+            {
+              "bundle_id": "BSG-NUM-01-04-VISUALS-2026-12-05",
+              "filename": "Bible-Study-Guide-Numbers-01-04-private-visuals-2026-12-05.zip",
+              "bytes": 34376963,
+              "sha256": "9daadfbc871da67908cd960d5e19ff46a08b6dd88ed26f6c90a5fdde937fb274",
+              "retained_durable_copies": 1,
+              "second_independent_copy_pending": true,
+              "fully_preserved": false
+            },
+            {
+              "bundle_id": "BSG-DEU-01-04-VISUALS-2026-12-05",
+              "filename": "Bible-Study-Guide-Deuteronomy-01-04-private-visuals-2026-12-05.zip",
+              "bytes": 15368432,
+              "sha256": "ce5b0c0d7c9f60025f319bf8dfa0be3e8137b6de963acbea342e235d56d7fd3c",
+              "retained_durable_copies": 1,
+              "second_independent_copy_pending": true,
+              "fully_preserved": false
+            }
+          ],
+          "scope": "Earlier results are carried forward from published evidence; no fresh restore or second backup of those bundles is claimed."
+        }
+      },
+      {
+        "check": "Immutable Deuteronomy manifest clarification remains separate and unchanged",
+        "status": "PASS",
+        "evidence": {
+          "deuteronomy_manifest_sha256": "31f39504a55f0d30cce14ee37e7adb35e27c8885cc5deac18346410cea364350",
+          "clarified_origin": "private-deuteronomy-visuals/validation/implementation-identities.json",
+          "scope": "The old archive remains immutable; the new Joshua superseded-path clarification and historical reconstruction are separately attributed."
+        }
+      },
+      {
+        "check": "Coordinator evidence names the actual verified published Joshua commit, parent, tree and retained sibling",
+        "status": "PASS",
+        "evidence": {
+          "published": {
+            "branch": "book/06-joshua",
+            "commit": "a0fb8b249a2bc5c49d1815b0112e6611de164475",
+            "parent": "ac5e0f417804639c94a287b6aad365c18f0657b8",
+            "tree": "434c32dc89d8875411b06d4e08d03445ddbae9eb"
+          },
+          "retained_local_sibling": "06bd4ed1309c1d9478e6c7c647e7fedcffdfa2e8",
+          "evidence_limit": "Fresh remote observation is in the separate 10-check publication review. This gate compares its exact preserved result and actual Git tree identity."
+        }
+      },
+      {
+        "check": "Publication method and failed attempts are distinguished without inventing successful pushes",
+        "status": "PASS",
+        "evidence": {
+          "method": "Connected GitHub Git-data API after actual HTTPS credential failure",
+          "expected_head": "ac5e0f417804639c94a287b6aad365c18f0657b8",
+          "force": false,
+          "tree_creation_correction": "Initial API tree request mistakenly supplied the unpublished candidate tree as base_tree; rejected422 with no ref mutation. Corrected to the actual published parent tree, yielding exact reviewed tree.",
+          "scope": "Expected-head/no-force request details are attributed to retained publisher records; the direct-parent relationship and exact published objects were independently checked."
+        }
+      },
+      {
+        "check": "Current pilot totals are twelve accepted paintings/four SVGs and integrated edition totals are preserved",
+        "status": "PASS",
+        "evidence": {
+          "accepted_pilot_paintings": 12,
+          "accepted_pilot_svgs": 4,
+          "integrated_expanded_chapters": 117,
+          "integrated_opening_paintings": 183,
+          "canonical_passage_entries": 1313,
+          "scope": "Integrated counts are carried forward unchanged, not a new full-release test. Historical draft/source sections retain their original then-current statuses."
+        }
+      },
+      {
+        "check": "Partial books, canonical identifiers, immutable KJV and frozen rebuild remain outside this change",
+        "status": "PASS",
+        "evidence": {
+          "protected_scope": {
+            "all_four_entire_joshua_manuscripts_unchanged": true,
+            "unowned_book_baseline_files_unchanged": 640,
+            "canonical_ids": [
+              "P0674",
+              "P0687",
+              "P0688"
+            ],
+            "partial_books_registered": false,
+            "pilot_assets_merged_into_main": false,
+            "kjv_sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5",
+            "frozen_rebuild_sha256": "279b4829b4152bf74f20f9888222ae44b87b1e2f3d4498a8cfd4e3493097728d",
+            "frozen_rebuild_source": "9de1d979154857b741279bcd55511ee9fa8fd272"
+          },
+          "unowned_baseline_identity_gate": "632 files unchanged, including configuration, canonical registers, KJV, assets/fonts and shared outputs."
+        }
+      },
+      {
+        "check": "Environment continuity reports observed counts without reconstructing unobserved identities",
+        "status": "PASS",
+        "evidence": {
+          "observed_preceding": 16,
+          "available_preceding": 4,
+          "unavailable_preceding": 12,
+          "current_total": 18,
+          "previous_session_reported": 24,
+          "scope_limit": "This environment exposed 16 preceding worktree registrations, while the prior checkpoint reported 24. Identities of any unobserved registrations were not reconstructed. The two named preceding local Deuteronomy/coordinator sibling objects were unavailable here; no presence, recreation or restoration is claimed. Every actually observed registration and original ref is preserved.",
+          "named_sibling_availability_at_start": {
+            "af52c864e17ac028819681ef93e07c2292306c1c": false,
+            "834c3737b41ba23e50cf24960d1b2ec086f2a10e": false
+          },
+          "scope": "The final all-refs/worktree preservation check remains a separate postpublication gate; no initial historical PR-ref advertisement is inferred for the earlier session."
+        }
+      },
+      {
+        "check": "Next assignment is a bounded future coordinator-readiness checkpoint with a separate implementation contract",
+        "status": "PASS",
+        "evidence": {
+          "next_assignment": {
+            "name": "Coordinator pilot-readiness and next-assignment review",
+            "started_here": false,
+            "scope": "Read-only readiness review of the three published visual pilots, open source/preservation gates and scoped validation evidence; record the exact next bounded implementation contract without starting it.",
+            "priority": "Newly supplied authorized missing teacher evidence: bounded Numbers, then Deuteronomy, then Joshua follow-up.",
+            "prohibited_this_milestone": [
+              "another book production",
+              "chapter5 or later",
+              "offline pilot editions",
+              "complete-book integration",
+              "new release"
+            ]
+          },
+          "manual_read_result": "The contract requires live inspection, actual tools, exact documentation ownership and readiness distinctions; newly supplied authorized teacher evidence has bounded canonical priority. Potential Numbers pilot-edition planning is explicitly conditional, with no partial-book registration or implementation authorized during the planning milestone."
+        }
+      },
+      {
+        "check": "Coordinator handoff completes all six current fields and names the precise stopping point",
+        "status": "PASS",
+        "evidence": {
+          "fields": [
+            "Starting version",
+            "Completed work",
+            "Outstanding work",
+            "Editorial decisions",
+            "Source records",
+            "Next action"
+          ],
+          "manual_read_result": "Read every current field and its source/visual/preservation/publication qualifications. The following old handoffs and source publication receipt remain explicitly historical."
+        }
+      },
+      {
+        "check": "All local Markdown links and heading anchors in the changed coordinator documents resolve",
+        "status": "PASS",
+        "evidence": {
+          "links_checked": 220,
+          "failures": [],
+          "scope": "Candidate-tree relative paths and GitHub-style Markdown heading anchors, including historical handoff sections; not a new external source-access claim."
+        }
+      },
+      {
+        "check": "New GitHub repository links identify existing commit objects or paths in the publishable candidate",
+        "status": "PASS",
+        "evidence": {
+          "targets": [
+            {
+              "target": "https://github.com/bentlema/bible-study-guide/blob/main/docs/PILOT-TEACHER-COMPARISON.md",
+              "passed": true
+            },
+            {
+              "target": "https://github.com/bentlema/bible-study-guide/blob/main/docs/qa/joshua-visuals-2026-12-05.json",
+              "passed": true
+            },
+            {
+              "target": "https://github.com/bentlema/bible-study-guide/commit/a0fb8b249a2bc5c49d1815b0112e6611de164475",
+              "passed": true
+            },
+            {
+              "target": "https://github.com/bentlema/bible-study-guide/commit/ac5e0f417804639c94a287b6aad365c18f0657b8",
+              "passed": true
+            }
+          ],
+          "scope": "Links to main candidate paths become current public targets when this coordinator tree is published. No unverifiable new teacher-source URL was introduced."
+        }
+      },
+      {
+        "check": "Coordinator additions contain no private retention access, absolute workspace paths or unresolved SHA markers",
+        "status": "PASS",
+        "evidence": {
+          "privacy_pattern_hits": [],
+          "private_identifier_or_transfer_hit": false,
+          "unresolved_identity_markers": [],
+          "scope": "Public-safe bundle IDs, hashes, payload-relative paths and named reviewer identifiers are retained; private raw transfer records remain outside Git."
+        }
+      },
+      {
+        "check": "Coordinator publication contract is explicit and does not claim an unknown containing commit identity",
+        "status": "PASS",
+        "evidence": {
+          "candidate_status": "visuals-complete-book-published-coordinator-candidate",
+          "publication_contract": {
+            "expected_parent": "f0b92e6ecaf165c137433f49262f3109c2aa2350",
+            "force": false,
+            "identity": "Containing published commit, verified after publication and supplied in final continuation prompt; no self-referential SHA inserted."
+          },
+          "following_gate": "Only insertion of this exact coordinator review and top-level status change to visuals-complete-with-preservation-gaps are planned before commit/publication."
+        }
+      },
+      {
+        "check": "All thirteen coordinator candidate files remained stable during this review",
+        "status": "PASS",
+        "evidence": {
+          "candidate_files": 13,
+          "exception": "Subsequent exact-review insertion/status change requires its own narrow confirmation; any other content change requires affected-scope review."
+        }
+      }
+    ],
+    "findings": [
+      {
+        "finding_id": "JOS-COORD-001",
+        "type": "continuity qualification",
+        "severity": "minor",
+        "status": "resolved",
+        "issue": "The initial QA discrepancy wording described eight preceding registrations as absent, although this environment directly established only sixteen observed registrations versus twenty-four previously reported.",
+        "resolution": "Reworded before review freeze to state observed versus reported counts and explicitly say identities of unobserved registrations were not reconstructed. The two specifically checked unavailable sibling objects remain separately qualified.",
+        "scope_limit": "Coordinator documentation correction only; no worktree, ref, private bundle, visual asset or historical editorial finding was changed."
+      }
+    ],
+    "coordinator_start_commit": "f0b92e6ecaf165c137433f49262f3109c2aa2350",
+    "candidate_inputs_before_receipt_insertion": [
+      {
+        "path": "docs/ASSET-INVENTORY.md",
+        "bytes": 10871,
+        "sha256": "481c31e80d671fdc484d4259d572ce152bff62fb1a0ddd7b18c09aed2d8da231"
+      },
+      {
+        "path": "docs/BUILD-VALIDATION.md",
+        "bytes": 57604,
+        "sha256": "1673e276a635a816cf35a5f874281062bee74c20a0dd9abaf35ca872434b664f"
+      },
+      {
+        "path": "docs/PILOT-READINESS.md",
+        "bytes": 17289,
+        "sha256": "f0dfb778d8367b6f92d57e692ae8dc97a08574ac4b1ac71711f648e35e8c844e"
+      },
+      {
+        "path": "docs/PILOT-REVIEW.md",
+        "bytes": 9547,
+        "sha256": "1e45b6c17365adb50833069ec96814c55c00e4e405f2db87616971a38390d982"
+      },
+      {
+        "path": "docs/PILOT-TEACHER-COMPARISON.md",
+        "bytes": 77080,
+        "sha256": "7d6051e7dc3be71fb4ba7c0bd7ab9b9b2a627d06823e387b21b303b5b827cb94"
+      },
+      {
+        "path": "docs/PROJECT-CONTEXT.md",
+        "bytes": 42626,
+        "sha256": "81fb49bf15743661a9132a175b859ee33b0340b90836817a1164b40d3a8f43ab"
+      },
+      {
+        "path": "docs/STATUS.md",
+        "bytes": 44711,
+        "sha256": "86d5e025c843b97a95a3cfe0a90368ec310b8b182df920134fc0cf6f355008c3"
+      },
+      {
+        "path": "docs/WORKFLOW.md",
+        "bytes": 14343,
+        "sha256": "f402bc4c6a738117ed48f89ca929f285bc139c36fd2c214676738525708b5955"
+      },
+      {
+        "path": "docs/handoffs/00-coordination.md",
+        "bytes": 96512,
+        "sha256": "c8743dab6b0516a7014a60af5b385664ab38346e96f7f2c92ac6f2bb45fa8c6f"
+      },
+      {
+        "path": "docs/handoffs/06-joshua.md",
+        "bytes": 29524,
+        "sha256": "ef26559dc2062fad1389b5d78d68b4be5e1d74b2e7a6581b585d68ae79f24ffb"
+      },
+      {
+        "path": "docs/qa/joshua-visuals-2026-12-05.json",
+        "bytes": 119964,
+        "sha256": "2d55e54c5f8b1aaf1565cd6609b102396b20ac93a10fd47f0400203e254fe81e"
+      },
+      {
+        "path": "source/PROJECT-PLAN.md",
+        "bytes": 9291,
+        "sha256": "31b5daf41fcf838be4522316987cdc0d5d0d65126c1dc0417f9e5e68894cb284"
+      },
+      {
+        "path": "source/scripts/generate-joshua-01-04-visuals.mjs",
+        "bytes": 8924,
+        "sha256": "6bd04b2d87ec34d58c61a83a360c419ec2790981f31dca905a957cc22cf5f4f9"
+      }
+    ],
+    "qa_semantic_projection_before_insertion": {
+      "bytes": 92657,
+      "sha256": "5e09abff3a277d4b21ae086454960cbd4a1102a94dbf7c882a79da2555a8c367",
+      "method": "UTF-8 JSON with sorted keys, compact separators and ensure_ascii false; current top-level status omitted. Later exact inserted coordinator review must also be removed before comparison.",
+      "allowed_following_changes": [
+        "Insert this exact coordinator review object into QA.",
+        "Change QA top-level status to visuals-complete-with-preservation-gaps."
+      ]
+    },
+    "limitations": [
+      "This accepts the coordinator candidate before its own review receipt is inserted. The planned two mechanical QA changes require a narrow subsequent check.",
+      "Actual main publication and final live-ref/worktree/local-change preservation verification remain separate gates; no unknown containing commit SHA is invented here.",
+      "Earlier visual/source/backup evidence is carried forward with exact scope. No unchanged generator, image, full pilot validator, release or extraction test was repeated.",
+      "Every private bundle still has one retained saved/restored copy and a pending second independent durable copy; public Git publication does not change that status."
+    ]
+  }
+}

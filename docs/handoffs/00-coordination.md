@@ -1,3 +1,79 @@
+# Project coordination — Joshua 1–4 visual checkpoint
+
+Last updated: 2026-12-05 (America/Boise). **Joshua 1–4 visuals are complete and published at `a0fb8b249a2bc5c49d1815b0112e6611de164475`:** four accepted JPEGs and one accepted rendered deterministic SVG. One independent minor visual finding resolved; no open visual defects. Historical editorial totals remain 13 resolved / ten deferred / zero blocking across 432 verses. All six private bundles retain one saved/restored copy and pending second independent copies. Edition 1.3.0 and its frozen rebuild remain unchanged.
+
+## 1. Starting version
+
+Actual coordinator/painting producer `/root`; diagram author `/root/diagram_author`; independent visual reviewer `/root/visual_reviewer`; independent evidence reviewer `/root/evidence_reviewer`. Inspected main `f0b92e6ecaf165c137433f49262f3109c2aa2350` and Joshua `ac5e0f417804639c94a287b6aad365c18f0657b8`, with all four referenced live heads matching and no open PRs. Exact book ownership and acceptance were recorded before edits; the shared generator was explicitly delegated before addition. Separate local branches/worktrees began at those live tips. No prior worker, MacBook or cache was assumed.
+
+Observed initial state was sixteen preceding registrations, four available/twelve unavailable, and four changed files. All were preserved; two additions yield eighteen, six available/twelve unavailable. The prior session's twenty-four and absent local sibling objects cannot be reasserted here. Original heads/tags, other remote heads and recorded historical PR refs remain protected; no pruning or reset was performed.
+
+Exact coordinator ownership, including the later documented current-pointer extension:
+
+- `docs/PROJECT-CONTEXT.md`
+- `docs/STATUS.md`
+- `docs/WORKFLOW.md`
+- `source/PROJECT-PLAN.md`
+- `docs/handoffs/00-coordination.md`
+- `docs/BUILD-VALIDATION.md`
+- `docs/PILOT-TEACHER-COMPARISON.md`
+- `docs/ASSET-INVENTORY.md`
+- `docs/qa/joshua-visuals-2026-12-05.json`
+- `docs/handoffs/06-joshua.md`
+- `docs/PILOT-READINESS.md`
+- `source/scripts/generate-joshua-01-04-visuals.mjs`
+- `docs/PILOT-REVIEW.md`
+
+## 2. Completed work
+
+Four final paintings and the single deterministic Jordan/memorial SVG are independently accepted. Reviewer read 172 unique KJV verses and complete manuscripts/plans; counted exactly twelve final Gilgal stones, three rows of four, and both twelve-symbol diagram groups. Actual image usage was four generations and one edit; initial oversized Gilgal stones were corrected under new minor JOS-VIS-001 and actually reinspected. Separate producer diagram layout and private provenance findings were resolved without changing historical editorial findings.
+
+Explicit validation passed 83 verses, 398 reference strings, 20 input identities and zero issues, with all three implementation identities matching. Generator/initial-provenance review passed 21 checks, final book-input review 28, and prepublication book/preservation review 23. Read [Joshua QA](../qa/joshua-visuals-2026-12-05.json) for their distinct scopes and later remote/coordinator checks.
+
+Published book `a0fb8b249a2bc5c49d1815b0112e6611de164475`, parent `ac5e0f417804639c94a287b6aad365c18f0657b8`, tree `434c32dc89d8875411b06d4e08d03445ddbae9eb` matches the accepted tree and all nine blobs. Local reviewed sibling `06bd4ed1309c1d9478e6c7c647e7fedcffdfa2e8` is retained. The current published book worktree is clean. Publication used connected Git-data expected-head/no-force after actual HTTPS credential failure; one mistaken unpublished base-tree request was rejected before ref mutation and then corrected to the published parent tree.
+
+Bundle `BSG-JOS-01-04-VISUALS-2026-12-05` was saved and its exact version restored: 20,354,875 bytes; 51 members, 48 payloads / 21,115,529 bytes, 50 checksum entries and all 51 extracted members verified. One copy is retained; a second remains pending. The five earlier bundles were not retrieved or modified. Current main contains the exact new Joshua handoff snapshot and coordinator-owned generator/evidence, while actual manuscripts/assets remain intentionally unmerged.
+
+## 3. Outstanding work
+
+The next separately bounded task is **Coordinator pilot-readiness and next-assignment review**; it was not begun here. Preserve all ten historical deferred findings, including major NUM-REV-006, and Joshua 005/006 minor/deferred with their exact ethical/chronology qualifications and source-specific next actions. Missler Sessions 1–2 instructional media/handbook contents remain unaccessed for all three source milestones. No complete chapter/session/series or audiovisual comparison is established.
+
+All six distinct bundles need a second independently durable copy; no authorized independent second destination was available. Public Git, caches, worktrees and temporary restores do not count. Later chapters, offline pilot editions, full-book integration and a release remain separate. Keep partial books outside edition configuration, canonical aggregates and shared generated outputs.
+
+## 4. Editorial decisions
+
+Retain actual planned scenes and artistic qualifications: human Joshua/officers after Moses' death, Rahab's rescue sign after departure without cord-identity or cross/blood symbolism, expressly priestly bearers with the reverently covered ark, and the twelve carried Gilgal stones. Covering is a Numbers-informed artistic continuity choice; no water walls, geological mechanism, surveyed site, bodily divine depiction or archaeological identification is introduced. The corrected stone scale supports shoulder carrying without an asserted scriptural dimension or arrangement.
+
+The diagram distinguishes selected reading order from diary chronology, one national crossing from repeated completion wording, and the unconnected 4:9 river stones from the carried/Gilgal stones. No extra narrated divine command, spy-dispatch timing, three-day harmonization or eschatological schedule is invented. All manuscript/historical review/comparison bytes and canonical IDs P0674/P0687/P0688 are preserved.
+
+## 5. Source records
+
+Shared instructions came from live main, book content from live book branches. Producer read 93 unique KJV verses, diagram author 94 and independent reviewer 172; these are separately attributed scopes. No new original teacher source, audio/video, caption, article, session or handbook was accessed. Zero vidIQ calls. No model identity, cost, credits, budget or balance was reported or inferred. Existing comparisons remain Numbers two/seven/five, Deuteronomy three/seven/six, Joshua three/ten/five for teaching-content/access-only/comparisons respectively. Joshua caption starts remain unverified endpoints, article scope bounded, chapter1 exposition absent and chapter3 coverage limited to related crossing/memorial interpretation.
+
+Private bundle `Bible-Study-Guide-Joshua-01-04-private-visuals-2026-12-05.zip`, SHA-256 `c88c385f5d8c931005256454beb0f06615194cf7bed07a7de3f091b3f6adf726`, manifest `c00eb58ae5157351b975e2e6dcfadc694c7773bbb6a7b0fb7ea29ebbe4be0adc`, is associated with the published Joshua commit above. [Asset inventory](../ASSET-INVENTORY.md) carries all six exact identities/copy gaps. Private retention IDs and transfer receipts remain outside Git. The original rejected PNG/JPEG and exact byte-identical reconstruction explanation are retained; frozen archive bytes were not rewritten.
+
+Immutable KJV SHA-256 `ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5`; frozen rebuild SHA-256 `279b4829b4152bf74f20f9888222ae44b87b1e2f3d4498a8cfd4e3493097728d`, source `9de1d979154857b741279bcd55511ee9fa8fd272`. Completed assets/fonts and historical evidence/tags/archives are preserved. Standalone SVG/image checks are not offline chapter-edition rendering.
+
+## 6. Next action
+
+Complete coordinator candidate review/publication and verify the actual remote commit, parent and tree, then **stop at this Joshua visual milestone**. A containing commit cannot embed its own SHA; supply the actual coordinator identity in the final continuation prompt.
+
+Next session: [Coordinator pilot-readiness and next-assignment review](../PILOT-TEACHER-COMPARISON.md#next-separately-bounded-assignment-coordinator-pilot-readiness-and-next-assignment-review). Inspect live refs/PRs/worktrees/changes and available tools; read current main and actual book inputs. Produce a read-only readiness assessment and exact next bounded implementation contract, with newly supplied authorized missing teacher evidence taking canonical priority. Do not repeat unchanged failures or begin offline edition/later-chapter/integration/release work implicitly. After every completed milestone automatically supply the ready-to-paste next-chat prompt with latest verified checkpoints, preservation requirements and next action.
+
+## Historical Joshua source publication receipt — retained verbatim
+
+The following main-only receipt is preserved from `docs/handoffs/06-joshua.md` at the coordinator starting commit. Its working-state statements describe that source milestone. The current main Joshua handoff is an exact copy of the newly published book handoff.
+
+## Coordinator publication snapshot — 2026-12-05
+
+The bounded book checkpoint is published at [ac5e0f417804639c94a287b6aad365c18f0657b8](https://github.com/bentlema/bible-study-guide/commit/ac5e0f417804639c94a287b6aad365c18f0657b8); parent `c1fb0bbf03ac0bc816afce50332bc98be47ef970`, tree `06c83273ace4d2af15b5787f44d936faf7703f5a`. The actual remote branch and fetched commit/parent/tree match the separately reviewed local tree. The current Joshua worktree is clean and follows local `compare/joshua-01-04-published`; the earlier same-tree local commit remains preserved on `compare/joshua-01-04`. Publication used the connected GitHub tool after command-line Git lacked write authentication, with an exact expected prior head and no force. Main contains this publication snapshot; actual manuscript/data source remains intentionally unmerged on `book/06-joshua`. Read [coordinator QA](../qa/joshua-teacher-comparison-2026-12-05.json) for later publication/continuity evidence.
+
+---
+
+# Historical coordinator handoff at the Joshua visual starting commit
+
+Every following byte preserves the preceding checkpoints and their then-current next actions. The six fields above and current main's coordinator readiness assignment govern continuation.
+
 # Project coordination — Deuteronomy 1–4 visual checkpoint
 
 Last updated: 2026-12-05 (America/Boise). **Deuteronomy 1–4 visual production and independent visual review is complete and published at `13771f2371a65e302b4430899739d676a854b6c8`.** Four JPEGs and one rendered deterministic SVG were independently accepted; zero new independent visual defects were found. Three producer corrections and one generator correction are separately recorded. All ten historical deferred findings remain. The new private visual bundle has one saved/restored copy and a pending independent second copy; the four earlier bundles retain their separate gaps. Edition 1.3.0 and the frozen rebuild remain unchanged.

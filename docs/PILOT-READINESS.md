@@ -1,6 +1,6 @@
 # Numbers, Deuteronomy and Joshua — pilot readiness
 
-Last updated: 2026-12-05 (America/Boise). **Deuteronomy 1–4 now has four paintings and one deterministic SVG independently inspected and accepted**, published at `13771f2371a65e302b4430899739d676a854b6c8`. Numbers retains its accepted four paintings and two SVGs at `26bc82b0fc09135e85557f21bd5e6f650559f686`. The next separately bounded assignment is **Joshua 1–4 visual production and independent visual review**. All 432 assigned verses retain historical review totals of 13 resolved / ten deferred / zero blocking; all three selected-source comparisons remain unchanged. Each of five distinct private bundles has one saved/restored durable copy and a pending second independent copy. Edition 1.3.0 and the frozen rebuild are unchanged. See [current visual evidence](qa/deuteronomy-visuals-2026-12-05.json) and [the coordinator handoff](handoffs/00-coordination.md). Current main supersedes older scheduling on book branches without reopening historical reviews.
+Last updated: 2026-12-05 (America/Boise). **Joshua 1–4 now has four paintings and one deterministic SVG independently inspected and accepted**; its book publication checkpoint is `a0fb8b249a2bc5c49d1815b0112e6611de164475`. Numbers retains four accepted paintings and two SVGs at `26bc82b0fc09135e85557f21bd5e6f650559f686`; Deuteronomy retains four accepted paintings and one SVG at `13771f2371a65e302b4430899739d676a854b6c8`. The three isolated pilots therefore contain **twelve accepted paintings and four accepted SVGs**. The next separately bounded action is **Coordinator pilot-readiness and next-assignment review**: assess the three pilots without changing their content, document remaining blockers and define the next implementation contract. That next review has not begun. All 432 assigned verses retain historical review totals of 13 resolved / ten deferred / zero blocking; the three selected-source comparisons remain unchanged. Each of the six distinct private source/visual bundles has one retained copy saved and its exact version restore-verified; every second independent durable copy remains pending, so all six remain not fully preserved. Edition 1.3.0 and the frozen rebuild are unchanged. See [current Joshua visual evidence](qa/joshua-visuals-2026-12-05.json) and [the coordinator handoff](handoffs/00-coordination.md).
 
 Read [AGENTS.md](../AGENTS.md), [WORKFLOW.md](WORKFLOW.md),
 [PROJECT-CONTEXT.md](PROJECT-CONTEXT.md), [STATUS.md](STATUS.md),
@@ -23,10 +23,7 @@ batches replace the earlier tentative 1–6 scopes: they provide bounded tests
 of camp/service exposition, Deuteronomy's opening discourse, and Joshua's
 commission/crossing narrative without waiting for a complete book.
 
-The first drafting checkpoint now comprises manuscripts, an initial verse
-audit, accurately scoped research records, register proposals and a visual
-plan on each isolated book branch. Actual paintings, full teacher comparison and an
-integrated release are separate milestones. The subsequent independent reviews are complete with open findings; keep every stage’s status explicit.
+The first drafting checkpoint comprised manuscripts, an initial verse audit, accurately scoped research records, register proposals and a visual plan on each isolated book branch. Subsequent independent editorial reviews and selected-source comparisons are complete with open findings. All twelve paintings and four deterministic diagrams have now received separate actual independent visual acceptance. Fuller teacher comparison, offline chapter editions and an integrated release remain separate milestones; keep every stage’s status explicit.
 
 ## Verified readiness and next bounded milestone
 
@@ -59,7 +56,9 @@ integrated release are separate milestones. The subsequent independent reviews a
 7. **Deuteronomy initial comparison published:** three reviewed teaching sources, seven access-only entries and six comparisons; both findings deferred; validation 161 verses / 429 references / zero issues.
 8. **Joshua initial comparison published:** three reviewed teaching sources, ten access-only entries and five comparisons; both findings deferred; validation 83 verses / 398 references / zero issues. Separate evidence review passed 64 checks and final mechanical confirmation passed 7. Neither chapter/session/series nor audiovisual review is complete.
 9. **Numbers visuals published:** four reader JPEGs and two rendered SVGs accepted by `/root/visual_reviewer`; four actual painting findings resolved. Separate generator review passed 17 checks; evidence review passed 39; book publication/preservation review passed 13. Explicit pilot validation passed 188 verses / 534 references / 21 input identities / zero issues. Original manuscripts, historical review and comparison remain unchanged; all six Numbers findings remain deferred. The incremental private visual bundle was saved and exact-version restored; its second independent copy remains pending.
-10. **Next:** [Deuteronomy 1–4 visual production and independent visual review](PILOT-TEACHER-COMPARISON.md#next-separately-bounded-assignment-deuteronomy-14-visuals), beginning with actual live-book plans, ownership and acceptance. Targeted newly supplied authorized teacher evidence receives canonical priority. No Deuteronomy/Joshua production began in the Numbers visual milestone. Later chapters, offline chapter rendering, integration and release remain separate.
+10. **Deuteronomy visuals published:** four reader JPEGs and one rendered SVG accepted by `/root/visual_reviewer`; 232 unique KJV verses read, zero new independent visual defects. Producer/generator corrections are separately recorded. Explicit pilot validation passed 161 verses / 430 references / 20 input identities / zero issues. The separate private bundle has one saved/restored copy and a pending second independent copy.
+11. **Joshua visuals published:** four reader JPEGs and one rendered SVG accepted by `/root/visual_reviewer`; 172 unique KJV verses read, final Gilgal painting counted at exactly twelve stones. One independent minor image finding and one producer diagram layout finding were resolved separately. Five actual image calls comprised four new generations and one edit. Published book checkpoint: `a0fb8b249a2bc5c49d1815b0112e6611de164475`; explicit validation passed **83 verses / 398 references / 20 input identities / zero issues**. The separate private visual bundle has one retained copy saved and its exact version restore-verified, with a second independent copy pending. Exact publication, review and preservation results are recorded in [Joshua visual QA](qa/joshua-visuals-2026-12-05.json). Both historical findings remain minor/deferred; manuscripts and historical evidence are unchanged.
+12. **Next:** [Coordinator pilot-readiness and next-assignment review](PILOT-TEACHER-COMPARISON.md#next-separately-bounded-assignment-coordinator-pilot-readiness-and-next-assignment-review). Read the live three accepted visual pilots and assess readiness without altering book content; document blockers and an exact next implementation contract. Newly supplied authorized missing teacher evidence receives canonical priority. This review has not begun; no later chapters, offline chapter editions, integration or release are automatically started.
 
 
 The current `validate.mjs --source` run checks the configured expanded books,
@@ -169,8 +168,9 @@ backup. If a copy or restore test is incomplete, mark that gap explicitly.
 
 Review offline rendering for the actual deliverables a milestone creates.
 Draft Markdown and visual plans do not establish an offline chapter edition.
-Complete-book integration, finished paintings, HTML/PDF verification and a
-versioned release remain later coordinator milestones. Preserve the frozen
+Complete-book integration, offline chapter-edition HTML/PDF verification and a
+versioned release remain later coordinator milestones; the accepted paintings
+and standalone diagram renders retain their separately documented scope. Preserve the frozen
 1.3.0 rebuild and historical archives.
 
 ## Checkpoint and continuation
