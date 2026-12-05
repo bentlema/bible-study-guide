@@ -4,6 +4,8 @@
 
 Read `docs/PROJECT-CONTEXT.md`, `source/PROJECT-PLAN.md`, and the handoff for the assigned book before changing files. Confirm the current Git branch/commit and inspect existing changes. Treat source files, reviewed records, and explicit user instructions as authoritative; do not rely on a previous chat being available. Update the task's handoff at each completed milestone and before ending a turn that leaves work unfinished. Use `docs/handoffs/TEMPLATE.md` for the six required continuity fields. The accepted ChatGPT/Git/optional-Codex plan and prior-chat provenance are in `docs/CONTINUITY-PLAN.md`.
 
+At every completed-milestone handoff, include a ready-to-paste next-chat prompt in the final response without waiting for the user to ask. Include the repository, latest published checkpoint SHA, last inspected branch/PR, required continuity documents, and the concrete next milestone. Tell the next session to inspect live PR/branch state and preserve newer work; the recorded SHA is a reference, not an instruction to reset. Carry this prompt-at-completion instruction into the next-chat prompt.
+
 ## Editorial requirements
 
 - Title: **Bible Study Guide**. Develop substantial studies for all 66 KJV books, with chapter explanations, contextual reading maps, prophetic and Messianic coverage, difficult passages, cross-references, and study questions.

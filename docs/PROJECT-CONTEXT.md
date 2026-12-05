@@ -44,3 +44,5 @@ The clean published source produced `Bible-Study-Guide-1.3.0-rebuild-2026-12-04.
 The first production batch is Numbers (36 chapters), Deuteronomy (34) and Joshua (24), with Numbers first in canonical priority. Use separate branches/worktrees and handoffs from a recorded integration commit. These tasks have not started. A coordinator owns shared configuration, edition numbering, navigation, combined indexes/prophecy register, builds and release packaging. Maintain the backlog for all remaining books; expand concurrency only after the pilot process and review capacity support it.
 
 At each milestone update the assigned handoff; coordinator updates this context and STATUS.md when integrated state changes. No future work is assumed to occur outside an active session or separately configured execution task.
+
+Standing handoff preference: after completing a milestone, automatically provide a ready-to-paste next-chat prompt with the latest published checkpoint, live-state inspection instructions and the next recorded milestone. This requirement is also in AGENTS.md and WORKFLOW.md so it survives a new conversation.
