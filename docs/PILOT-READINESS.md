@@ -7,7 +7,7 @@ through [PR #2](https://github.com/bentlema/bible-study-guide/pull/2) at
 were established from that reviewed main descendant and their actual workers
 completed read-only launch checks. The first chapter drafts are now published; actual artwork remains pending.
 [First-draft evidence](qa/pilot-drafts-2026-12-04.json) and the handoffs record
-the successor authors and exact commits; [independent review](PILOT-REVIEW.md) is next. Inspect live history before choosing the next branch; preserve later
+the successor authors and exact draft commits. [Independent review](PILOT-REVIEW.md) is now complete with explicit deferred findings; [review evidence](qa/pilot-review-2026-12-04.json) supplies the subsequent published commits. [Numbers source comparison](PILOT-TEACHER-COMPARISON.md) is next. Inspect live history before choosing the next branch; preserve later
 commits and any launch-documentation fast-forwards.
 
 Read [AGENTS.md](../AGENTS.md), [WORKFLOW.md](WORKFLOW.md),
@@ -58,10 +58,14 @@ integrated release are separate milestones. Keep their status explicit.
    edits at live start `b95c1a6fd75c8ba461b06b26a108d60211a8baae`. All three
    explicit range checks passed with 432 verses mapped and initially audited.
    Actual remote commit/tree identities are in the handoffs and new evidence.
-5. **Next:** assign independent reviewers under [PILOT-REVIEW.md](PILOT-REVIEW.md)
-   for the same chapters 1–4. Numbers retains priority. These author drafts and
-   visual plans do not establish independent review, complete teacher comparison,
-   generated artwork, an offline chapter edition, or private backup/restore.
+5. **Independent reviews published:** actual separate reviewers completed
+   chapters 1–4, resolved 13 findings and retained 10 deferred questions with
+   explanations and next actions. One major Numbers subtotal question remains;
+   no blocking finding was recorded. Exact scope and hashes are in
+   [review evidence](qa/pilot-review-2026-12-04.json).
+6. **Next:** [Numbers 1–4 official teacher-source access and initial comparison](PILOT-TEACHER-COMPARISON.md). Teacher work, generated/reviewed visuals, offline
+   chapter rendering, private backup/restore and full-book integration remain
+   separately pending. No later chapter expansion has begun.
 
 
 The current `validate.mjs --source` run checks the configured expanded books,

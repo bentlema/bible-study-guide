@@ -1,0 +1,1262 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-04",
+  "timezone": "America/Boise",
+  "scope": "Completed independent agent editorial review of Numbers, Deuteronomy and Joshua 1–4; concrete scoped corrections, explicit deferred findings, separate structural verification and exact-tree publication on isolated book branches. Not complete-book or release approval.",
+  "coordinator_start_commit": "d2636bdcbcf59dac36cfda5d04237b04597222a3",
+  "initial_open_prs": [],
+  "environment": {
+    "hosted_execution": true,
+    "github_connector_publication": true,
+    "direct_git_push": "Not retried; existing authenticated connector used for publication. Read-only git fetch succeeded.",
+    "macbook_access_assumed_or_used": false,
+    "worktrees": "Safely recreated on fresh local review branches from inspected published book heads; older available worktrees and unavailable registrations preserved."
+  },
+  "books": [
+    {
+      "slug": "numbers",
+      "branch": "book/04-numbers",
+      "parent": "2517f233748c87eeb9a2ca908419875eb5d269bb",
+      "commit": "7a2c94b1e6a283eee390b2faea5bc377c37c6baf",
+      "tree": "ea773ce5dc0cbd6413512dc9033a5635ee3ae341",
+      "paths": [
+        "docs/handoffs/04-numbers.md",
+        "source/data/numbers-audit-01-04.json",
+        "source/data/prophecy-numbers-01-04.json",
+        "source/data/research-numbers-01-04.json",
+        "source/data/review-numbers-01-04.json",
+        "source/data/visuals-numbers-01-04.json",
+        "source/numbers-chapters/01.md",
+        "source/numbers-chapters/02.md",
+        "source/numbers-chapters/03.md",
+        "source/numbers-chapters/04.md"
+      ],
+      "method": "Connected GitHub Git-data operations with expected prior head and force=false",
+      "remote_tree_equals_staged_tree": true,
+      "remote_commit_fetched": true,
+      "local_branch": "refs/heads/review/numbers-01-04",
+      "local_fast_forward_expected_old_sha": "2517f233748c87eeb9a2ca908419875eb5d269bb",
+      "local_and_remote_head_equal": true,
+      "worktree_clean": true,
+      "book": "Numbers",
+      "chapters": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "reviewer": "/root/numbers_review",
+      "author_worker": "/root/numbers_draft",
+      "reviewed_source_commit": "2517f233748c87eeb9a2ca908419875eb5d269bb",
+      "review_record": "source/data/review-numbers-01-04.json",
+      "review_record_sha256": "2289482e1f2b1a4e2bf92a9a8b0c489302e3295d6a46575d1f0232ba0569debc",
+      "result": "complete-with-open-findings",
+      "findings_by_status": {
+        "resolved": 5,
+        "deferred": 6
+      },
+      "findings_by_severity": {
+        "minor": 9,
+        "major": 2
+      },
+      "deferred_findings": [
+        {
+          "finding_id": "NUM-REV-006",
+          "severity": "major",
+          "path": "source/numbers-chapters/03.md",
+          "locator": "Difficult passages / Why do the three family figures add to 22,300",
+          "reference": "Numbers 3:22; Numbers 3:28; Numbers 3:34; Numbers 3:39; Numbers 3:46-50",
+          "issue": "The stated family figures sum to 22,300 while the total used for redemption is 22,000. The chapter does not explicitly identify a 300-person exclusion; the proposed firstborn-Levite explanation remains an inference.",
+          "resolution": "Retained every KJV number and the accurate distinction between unresolved subtotal reconciliation and explicit 273 × 5 = 1,365 redemption arithmetic. Next: the bounded Numbers teacher-source comparison should record the exact source and reasoning for any proposed 300-firstborn explanation and distinguish textual evidence from harmonizing inference. If the source is unavailable, retain this finding rather than declare reconciliation.",
+          "status": "deferred"
+        },
+        {
+          "finding_id": "NUM-REV-007",
+          "severity": "minor",
+          "path": "source/numbers-chapters/03.md",
+          "locator": "Difficult passages / Why are there only 22,273 firstborn",
+          "reference": "Numbers 1:2-3; Numbers 1:46; Numbers 3:12; Numbers 3:40-43",
+          "issue": "The relation between the firstborn count and military count lacks a supplied demographic model; the clarified maternal-firstborn definition does not settle the historical counting circumstances.",
+          "resolution": "Kept the question explicit and rejected unproved household multipliers or an asserted births-since-exodus limitation. Next: during scoped source comparison, capture any teacher explanation with its actual premises and locators, and identify which additional historical/demographic evidence would be needed to evaluate it.",
+          "status": "deferred"
+        },
+        {
+          "finding_id": "NUM-REV-008",
+          "severity": "minor",
+          "path": "source/numbers-chapters/02.md",
+          "locator": "Difficult passages / Why is Gad’s leader called the son of Reuel here",
+          "reference": "Numbers 1:14; Numbers 2:14; Numbers 10:20",
+          "issue": "The parallel KJV lists give Deuel and Reuel. The shared Eliasaph/Gad setting and recurrence of Deuel in Numbers 10:20 are readable, but the reason for the naming difference is not supplied.",
+          "resolution": "Preserved both immutable readings and the manuscript’s qualified conclusion. Next: record a specifically reviewed teacher explanation and distinguish it from any claim about Hebrew spelling or textual witnesses; do not silently normalize either name or conflate this Gad family with other people called Reuel.",
+          "status": "deferred"
+        },
+        {
+          "finding_id": "NUM-REV-009",
+          "severity": "minor",
+          "path": "source/numbers-chapters/04.md",
+          "locator": "Difficult passages / Why does Numbers 8 begin service at twenty-five",
+          "reference": "Numbers 4:3; Numbers 4:23; Numbers 4:30; Numbers 8:23-26",
+          "issue": "The thirty-to-fifty service census and twenty-five entry threshold remain distinct, while a five-year apprenticeship is not explicitly stated in the consulted passages.",
+          "resolution": "Retained the proposed earlier participation/burden-service distinction as inference and the continued post-fifty charge in Numbers 8:26. Next: compare the precise explanations in accessible official Numbers teaching, with locators and stated textual basis; keep apprenticeship qualified unless further evidence warrants a stronger statement.",
+          "status": "deferred"
+        },
+        {
+          "finding_id": "NUM-REV-010",
+          "severity": "minor",
+          "path": "source/numbers-chapters/01.md",
+          "locator": "Difficult passages / Why does Exodus give the same total",
+          "reference": "Exodus 30:11-16; Exodus 38:25-28; Numbers 1:1-3; Numbers 1:44-46",
+          "issue": "The repeated 603,550 total is explicit, but the exact administrative relationship between sanctuary-silver accounting and the dated Numbers registration is not described.",
+          "resolution": "Kept the manuscript’s distinction between numerical agreement and an unestablished counting procedure. Next: the scoped teacher comparison should identify whether any explanation claims a new census, reuse/update of registration or another mechanism and provide the actual evidence; no new collection or chronology is adopted here.",
+          "status": "deferred"
+        },
+        {
+          "finding_id": "NUM-REV-011",
+          "severity": "minor",
+          "path": "source/numbers-chapters/02.md",
+          "locator": "The tabernacle remains in the midst / ark-leading callout",
+          "reference": "Numbers 2:17; Numbers 10:21; Numbers 10:33-36",
+          "issue": "After making the ark-leading notice visible, the precise relation of general marching ranks, Kohathite sanctuary transport and the ark’s stated leading role on the three-day journey remains unresolved.",
+          "resolution": "The manuscript and plan now preserve both statements without a forced physical reconstruction, second-ark claim or fixed-distance calculation. Next: in the same bounded Numbers source comparison, evaluate any proposed sequence explanation against both passages and record whether it is explicit text or an interpretive reconciliation.",
+          "status": "deferred"
+        }
+      ],
+      "scripture_read": [
+        "Numbers 1:1-54",
+        "Numbers 2:1-34",
+        "Numbers 3:1-51",
+        "Numbers 4:1-49",
+        "Genesis 12:1-3",
+        "Genesis 46:26-27",
+        "Genesis 48:5-6",
+        "Genesis 49:1-33",
+        "Exodus 1:5-7",
+        "Exodus 13:1-2",
+        "Exodus 13:11-16",
+        "Exodus 30:11-16",
+        "Exodus 38:25-28",
+        "Exodus 40:1-2",
+        "Exodus 40:17",
+        "Leviticus 2:1-3",
+        "Leviticus 10:1-7",
+        "Numbers 7:6-9",
+        "Numbers 8:1-26",
+        "Numbers 10:1-36",
+        "Numbers 14:26-35",
+        "2 Samuel 6:6-7",
+        "1 Chronicles 15:12-15",
+        "Luke 3:23",
+        "John 1:14",
+        "1 Corinthians 10:1-13",
+        "1 Corinthians 12:14-26",
+        "1 Corinthians 14:40",
+        "Ephesians 2:18-22",
+        "Hebrews 4:14-16",
+        "Hebrews 7:11-17",
+        "Hebrews 9:1-14",
+        "Hebrews 10:19-22",
+        "1 Peter 1:18-19",
+        "1 Peter 2:9-10"
+      ],
+      "assigned_verses": 188,
+      "pre_correction_input_identities": 18,
+      "validation": {
+        "command": "node source/scripts/validate-pilot.mjs --book Numbers --chapters 1-4 --report-dir /workspace/scratch/fb8f0fef7882/qa/numbers-review",
+        "status": "PASS",
+        "exit_status": 0,
+        "validation_mode": "pilot-draft",
+        "report_filename": "pilot-numbers-1-4.json",
+        "report_sha256": "22811617325e26198237b073f729e77af9c8ae046a5f2a3e457bd98c31570623",
+        "expected_verses": 188,
+        "reading_map_verses": 188,
+        "reviewed_verses": 188,
+        "reference_strings_checked": 531,
+        "issues": [],
+        "complete_book": false,
+        "release_ready": false,
+        "limits": "Structural PASS on changed inputs. The review record and handoff are not validator inputs; no modified validator or full-edition PASS is substituted for editorial review. The unchanged generic pending list is preserved in the raw external report and cannot decide whether a separate independent review occurred.",
+        "rerun_reason": "The independent-source reading inventory was expanded after reading all Genesis 49 context to cover a whole-chapter citation. Only the explicit Numbers 1–4 validator was rerun on that changed source-record input; manuscript contents and assigned scope remained unchanged.",
+        "files_checked": [
+          {
+            "path": "assets/kjv-data.js",
+            "bytes": 4409101,
+            "sha256": "bb35796b232a41e23c8e323092873a45889063383ce5d44ebc70a34d4b20e26d"
+          },
+          {
+            "path": "source/data/artwork-plan-numbers-01-04.json",
+            "bytes": 10672,
+            "sha256": "f65363ac161f3720c35c6ea456248d69227327b59e7be2abf4b61ddeefc1cd35"
+          },
+          {
+            "path": "source/data/artwork-plan.json",
+            "bytes": 239558,
+            "sha256": "8687f3670baa028c4d5020f2a1ba8153bd6ec785e0e05000d0d58a344f850267"
+          },
+          {
+            "path": "source/data/numbers-audit-01-04.json",
+            "bytes": 26595,
+            "sha256": "e02bdbb7e0cf6ea19764c7c1d9adfa25412a7904d174a2132334dab54b153728"
+          },
+          {
+            "path": "source/data/prophecy-numbers-01-04.json",
+            "bytes": 6742,
+            "sha256": "3de1231d64d17e78170a18f70db288e9ed022de2832f26b451b4ac3d04cdf7f4"
+          },
+          {
+            "path": "source/data/prophecy-register.json",
+            "bytes": 723860,
+            "sha256": "8957f1ad1c238a739ace157d789e3fb7c3d1f96beb53439584f3f0b8c80695c6"
+          },
+          {
+            "path": "source/data/research-numbers-01-04.json",
+            "bytes": 7206,
+            "sha256": "d24e7ed1d22ecb28e54ba0d705b3c0fb3501ad42aebb8ff39f15d7b98f277295"
+          },
+          {
+            "path": "source/data/TEXT-PCE.txt",
+            "bytes": 4492936,
+            "sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5"
+          },
+          {
+            "path": "source/data/visuals-numbers-01-04.json",
+            "bytes": 3832,
+            "sha256": "1287e6badf0dd4ec5fbb49dabf529853ce72fd8f8b1704c4a972ec1bd44936fb"
+          },
+          {
+            "path": "source/numbers-chapters/01.md",
+            "bytes": 11433,
+            "sha256": "35b749e0e853671c4f47ce6ca1834d8b0e0a743335b6092b52ac84a2f113905c"
+          },
+          {
+            "path": "source/numbers-chapters/02.md",
+            "bytes": 11990,
+            "sha256": "45eb169b712a8baa0ef74c40d9f3b4af0d168e74b21d85a0f875e971410d325e"
+          },
+          {
+            "path": "source/numbers-chapters/03.md",
+            "bytes": 12721,
+            "sha256": "30becd303553dfeb6aeee8bc480f89a4060e187cf20dc42e08c4ec1edb9b4442"
+          },
+          {
+            "path": "source/numbers-chapters/04.md",
+            "bytes": 12786,
+            "sha256": "cd050336763c3784e5c568ad50a29f0af50e37f1dd18035fc69d8033156d2ae3"
+          },
+          {
+            "path": "validator:assets/app.js",
+            "bytes": 7180,
+            "sha256": "d1272a6f1bf2013af78d3c5514268b4c5cac4285f84e3f878beb4ae9e731068c"
+          }
+        ],
+        "all_checked_hashes_match_published_tree": true
+      },
+      "changed_paths": [
+        "docs/handoffs/04-numbers.md",
+        "source/data/numbers-audit-01-04.json",
+        "source/data/prophecy-numbers-01-04.json",
+        "source/data/research-numbers-01-04.json",
+        "source/data/review-numbers-01-04.json",
+        "source/data/visuals-numbers-01-04.json",
+        "source/numbers-chapters/01.md",
+        "source/numbers-chapters/02.md",
+        "source/numbers-chapters/03.md",
+        "source/numbers-chapters/04.md"
+      ],
+      "unchanged_baseline_paths": 632,
+      "only_owned_paths_changed": true
+    },
+    {
+      "slug": "deuteronomy",
+      "branch": "book/05-deuteronomy",
+      "parent": "ea8c3065a2d0a72ff936414ea97db2086a57c382",
+      "commit": "c7b2d8335dc837dfba27bc617a2217b57e1feb24",
+      "tree": "2d82099bd981a989568b65a6339b3bdf1ad71d66",
+      "paths": [
+        "docs/handoffs/05-deuteronomy.md",
+        "source/data/artwork-plan-deuteronomy-01-04.json",
+        "source/data/deuteronomy-audit-01-04.json",
+        "source/data/review-deuteronomy-01-04.json",
+        "source/deuteronomy-chapters/01.md",
+        "source/deuteronomy-chapters/02.md",
+        "source/deuteronomy-chapters/03.md",
+        "source/deuteronomy-chapters/04.md"
+      ],
+      "method": "Connected GitHub Git-data operations with expected prior head and force=false",
+      "remote_tree_equals_staged_tree": true,
+      "remote_commit_fetched": true,
+      "local_branch": "refs/heads/review/deuteronomy-01-04",
+      "local_fast_forward_expected_old_sha": "ea8c3065a2d0a72ff936414ea97db2086a57c382",
+      "local_and_remote_head_equal": true,
+      "worktree_clean": true,
+      "book": "Deuteronomy",
+      "chapters": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "reviewer": "/root/deuteronomy_review",
+      "author_worker": "/root/deuteronomy_draft",
+      "reviewed_source_commit": "ea8c3065a2d0a72ff936414ea97db2086a57c382",
+      "review_record": "source/data/review-deuteronomy-01-04.json",
+      "review_record_sha256": "68e6475af4ac162586dc63eb1da88f88b64d5fa92a4e5b65b806857b1b13e11d",
+      "result": "complete-with-open-findings",
+      "findings_by_status": {
+        "resolved": 4,
+        "deferred": 2
+      },
+      "findings_by_severity": {
+        "minor": 6
+      },
+      "deferred_findings": [
+        {
+          "finding_id": "DEU-REV-005",
+          "severity": "minor",
+          "path": "source/deuteronomy-chapters/02.md",
+          "locator": "A new command changes the permitted action, discussion of verse 29",
+          "reference": "Deuteronomy 2:28-29; Numbers 20:14-21",
+          "issue": "The proposed supplies-based reconciliation of the Esau comparison with Edom’s refused passage is plausible but is not fully established by these passages; they do not narrate every encounter or transaction.",
+          "resolution": "Retained the existing explicit possible/plausible wording and its warning against claiming a proved treaty or itinerary. Next action: in the separately assigned Deuteronomy 1–4 official teacher-source comparison, inspect the exact treatment of these passages with locators, compare any materially different explanation, and retain uncertainty if the available evidence remains insufficient. No unreviewed teacher position is attributed.",
+          "status": "deferred"
+        },
+        {
+          "finding_id": "DEU-REV-006",
+          "severity": "minor",
+          "path": "source/deuteronomy-chapters/04.md",
+          "locator": "No image may be invented to stand in for the LORD, verse 19 paragraph",
+          "reference": "Deuteronomy 4:15-20; Deuteronomy 4:35-39",
+          "issue": "The precise sense of the heavenly lights being divided unto all nations is not settled by the reviewed English context alone, even though the prohibition on worshiping them is clear.",
+          "resolution": "Kept the distinction between the explicit prohibition and the unresolved distribution nuance. Next action: include Deuteronomy 4:19 in the later official teacher-source comparison and, if needed, a separately scoped Hebrew lexical comparison using sources actually accessed. Record competing readings and their evidence instead of retroactively claiming a source review or supplying an unsupported conclusion.",
+          "status": "deferred"
+        }
+      ],
+      "scripture_read": [
+        "Deuteronomy 1:1-46",
+        "Deuteronomy 2:1-37",
+        "Deuteronomy 3:1-29",
+        "Deuteronomy 4:1-49",
+        "Deuteronomy 5:1-5",
+        "Exodus 18:13-26",
+        "Numbers 13:1-3",
+        "Numbers 13:25-33",
+        "Numbers 14:20-45",
+        "Numbers 20:1-21",
+        "Numbers 21:21-35",
+        "Genesis 15:13-21",
+        "Genesis 18:25",
+        "Deuteronomy 9:4-6",
+        "Joshua 2:1-24",
+        "Numbers 32:20-33",
+        "Joshua 1:12-18",
+        "2 Corinthians 10:3-5",
+        "Matthew 5:43-48",
+        "Numbers 25:1-9",
+        "Deuteronomy 30:1-10",
+        "2 Kings 17:7-23",
+        "Romans 11:25-29",
+        "Hebrews 3:7-19",
+        "Hebrews 4:1-11",
+        "Hebrews 12:25-29",
+        "Exodus 20:4-6",
+        "John 1:14-18"
+      ],
+      "assigned_verses": 161,
+      "pre_correction_input_identities": 28,
+      "validation": {
+        "command": "node source/scripts/validate-pilot.mjs --book Deuteronomy --chapters 1-4 --report-dir /workspace/scratch/fb8f0fef7882/qa/deuteronomy",
+        "status": "PASS",
+        "exit_code": 0,
+        "validation_mode": "pilot-draft",
+        "expected_verses": 161,
+        "reading_map_verses": 161,
+        "reviewed_verses": 161,
+        "reference_strings_checked": 430,
+        "issues": [],
+        "report_sha256": "5f645aafdcede1f771ed6a8e0cc9bb3d04dcd356cc8ae0f048d52915897e7845",
+        "report_location": "External execution report pilot-deuteronomy-1-4.json; raw report is reproducible and outside the repository.",
+        "complete_book": false,
+        "release_ready": false,
+        "review_record_limit": "This record is outside validate-pilot.mjs input scope. Its human contract was separately checked by the reviewer; structural PASS does not certify its interpretation. The unchanged validator generic pending list includes independent_editorial_review because it does not inspect this record.",
+        "files_checked": [
+          {
+            "path": "assets/kjv-data.js",
+            "bytes": 4409101,
+            "sha256": "bb35796b232a41e23c8e323092873a45889063383ce5d44ebc70a34d4b20e26d"
+          },
+          {
+            "path": "source/data/artwork-plan-deuteronomy-01-04.json",
+            "bytes": 10408,
+            "sha256": "4eb2133849a234eba14a3eddfb239ceafc163bb628142ad86e594c4cac0e9323"
+          },
+          {
+            "path": "source/data/artwork-plan.json",
+            "bytes": 239558,
+            "sha256": "8687f3670baa028c4d5020f2a1ba8153bd6ec785e0e05000d0d58a344f850267"
+          },
+          {
+            "path": "source/data/deuteronomy-audit-01-04.json",
+            "bytes": 30572,
+            "sha256": "0de0291fe2ce09b6915c9bad1b78a04317af9fb2c14af5b822625153ed65e3ed"
+          },
+          {
+            "path": "source/data/prophecy-deuteronomy-01-04.json",
+            "bytes": 5804,
+            "sha256": "8604380e7b9b4336e2482a4a96178e6cac46f2d0a6747be7398449417f6a5e2f"
+          },
+          {
+            "path": "source/data/prophecy-register.json",
+            "bytes": 723860,
+            "sha256": "8957f1ad1c238a739ace157d789e3fb7c3d1f96beb53439584f3f0b8c80695c6"
+          },
+          {
+            "path": "source/data/research-deuteronomy-01-04.json",
+            "bytes": 4523,
+            "sha256": "7b7826d205f27da5480498a4487bd65c615ab9782016e7d50674834d4f5cdf8d"
+          },
+          {
+            "path": "source/data/TEXT-PCE.txt",
+            "bytes": 4492936,
+            "sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5"
+          },
+          {
+            "path": "source/data/visuals-deuteronomy-01-04.json",
+            "bytes": 2440,
+            "sha256": "5181f172441d76cd528c2dc79a57ab7fd39728475f579d9c93ae06cde6c6ecc5"
+          },
+          {
+            "path": "source/deuteronomy-chapters/01.md",
+            "bytes": 10959,
+            "sha256": "d8f9e2b122686c5ca8ba952c1adfb06e69b2c222ad0d0bd97a2e1d5bfc6e1eb4"
+          },
+          {
+            "path": "source/deuteronomy-chapters/02.md",
+            "bytes": 11630,
+            "sha256": "090dfef30d38be89d18cc77ead8bbeb1f40ddbebac58bb34868ed94740c23c77"
+          },
+          {
+            "path": "source/deuteronomy-chapters/03.md",
+            "bytes": 10791,
+            "sha256": "db077396b43a750cb96d9b14146803b2ac8776ec2a562aa6c3ac12998a562e6b"
+          },
+          {
+            "path": "source/deuteronomy-chapters/04.md",
+            "bytes": 15398,
+            "sha256": "2e2ebbfaacdcdba3d9c503df9d894b41186bb8b77c9db9db6401acca06f943d9"
+          },
+          {
+            "path": "validator:assets/app.js",
+            "bytes": 7180,
+            "sha256": "d1272a6f1bf2013af78d3c5514268b4c5cac4285f84e3f878beb4ae9e731068c"
+          }
+        ],
+        "all_checked_hashes_match_published_tree": true
+      },
+      "changed_paths": [
+        "docs/handoffs/05-deuteronomy.md",
+        "source/data/artwork-plan-deuteronomy-01-04.json",
+        "source/data/deuteronomy-audit-01-04.json",
+        "source/data/review-deuteronomy-01-04.json",
+        "source/deuteronomy-chapters/01.md",
+        "source/deuteronomy-chapters/02.md",
+        "source/deuteronomy-chapters/03.md",
+        "source/deuteronomy-chapters/04.md"
+      ],
+      "unchanged_baseline_paths": 634,
+      "only_owned_paths_changed": true
+    },
+    {
+      "slug": "joshua",
+      "branch": "book/06-joshua",
+      "parent": "5cc7db974e84d3ef628826316a72977967e1aba5",
+      "commit": "c1fb0bbf03ac0bc816afce50332bc98be47ef970",
+      "tree": "18f673742928cba1c8eaaa90f4f539331180e4b7",
+      "paths": [
+        "docs/handoffs/06-joshua.md",
+        "source/data/artwork-plan-joshua-01-04.json",
+        "source/data/joshua-audit-01-04.json",
+        "source/data/prophecy-joshua-01-04.json",
+        "source/data/research-joshua-01-04.json",
+        "source/data/review-joshua-01-04.json",
+        "source/joshua-chapters/01.md",
+        "source/joshua-chapters/02.md",
+        "source/joshua-chapters/03.md",
+        "source/joshua-chapters/04.md"
+      ],
+      "method": "Connected GitHub Git-data operations with expected prior head and force=false",
+      "remote_tree_equals_staged_tree": true,
+      "remote_commit_fetched": true,
+      "local_branch": "refs/heads/review/joshua-01-04",
+      "local_fast_forward_expected_old_sha": "5cc7db974e84d3ef628826316a72977967e1aba5",
+      "local_and_remote_head_equal": true,
+      "worktree_clean": true,
+      "book": "Joshua",
+      "chapters": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "reviewer": "/root/joshua_review",
+      "author_worker": "/root/joshua_draft",
+      "reviewed_source_commit": "5cc7db974e84d3ef628826316a72977967e1aba5",
+      "review_record": "source/data/review-joshua-01-04.json",
+      "review_record_sha256": "9fd8b5ac918546d495eaad5b3797da4efed0520445d8fffd92fe13b25cf88b1f",
+      "result": "complete-with-open-findings",
+      "findings_by_status": {
+        "resolved": 4,
+        "deferred": 2
+      },
+      "findings_by_severity": {
+        "minor": 6
+      },
+      "deferred_findings": [
+        {
+          "finding_id": "JOS-REVIEW-005",
+          "severity": "minor",
+          "path": "source/joshua-chapters/02.md",
+          "locator": "Difficult passages / Does Rahab's commendation approve her lie?",
+          "reference": "Joshua 2:4-7; Hebrews 11:31; James 2:14-26; Exodus 20:16; Romans 3:5-8",
+          "issue": "The draft correctly distinguishes the conduct explicitly commended from blanket moral approval, but its promised fuller comparison of views on wartime deception has not been researched. This review does not claim to settle that broader ethical debate.",
+          "resolution": "Retained the limited Scripture-grounded conclusion and explicit uncertainty. Next Joshua teacher-comparison task, after Numbers and Deuteronomy in canonical order, should review relevant official Breaker/Missler material at exact locators and compare any actual differing ethical arguments without inventing their positions.",
+          "status": "deferred"
+        },
+        {
+          "finding_id": "JOS-REVIEW-006",
+          "severity": "minor",
+          "path": "source/joshua-chapters/01.md",
+          "locator": "Exposition / Preparation expresses confidence in the gift; Difficult passages three-day notices",
+          "reference": "Joshua 1:11; Joshua 2:16-23; Joshua 3:1-5",
+          "issue": "The three-day notices and spy dispatch are not arranged into a precise harmonized timetable. Their individual statements were read and the manuscript responsibly marks the relationship as unestablished, but competing chronological proposals have not been compared.",
+          "resolution": "Preserved the textual notices and non-diary qualification; no unsupported exact dispatch or day count was inserted. The later Joshua source-comparison task should record any reviewed teacher chronology, its stated assumptions and source locator. Retain uncertainty if no evidence decides the sequence.",
+          "status": "deferred"
+        }
+      ],
+      "scripture_read": [
+        "Exodus 12:1-6",
+        "Exodus 13:8-10",
+        "Exodus 14:1-31",
+        "Exodus 15:14-16",
+        "Exodus 19:10-15",
+        "Exodus 20:16",
+        "Leviticus 1:1-17",
+        "Numbers 4:5-15",
+        "Numbers 32:16-27",
+        "Deuteronomy 3:18-22",
+        "Deuteronomy 6:20-25",
+        "Deuteronomy 31:1-8",
+        "Deuteronomy 31:23",
+        "Deuteronomy 34:5-12",
+        "Joshua 1:1-18",
+        "Joshua 2:1-24",
+        "Joshua 3:1-17",
+        "Joshua 4:1-24",
+        "Joshua 5:10-12",
+        "Joshua 6:1-27",
+        "Joshua 13:1-7",
+        "Joshua 21:43-45",
+        "Joshua 23:1-16",
+        "Psalms 114:1-8",
+        "Matthew 1:1-6",
+        "Matthew 28:18-20",
+        "Luke 22:19-20",
+        "Romans 3:5-8",
+        "1 Corinthians 10:1-4",
+        "Hebrews 4:1-16",
+        "Hebrews 11:30-31",
+        "Hebrews 13:1-25",
+        "James 2:14-26"
+      ],
+      "assigned_verses": 83,
+      "pre_correction_input_identities": 19,
+      "validation": {
+        "command": "node source/scripts/validate-pilot.mjs --book Joshua --chapters 1-4 --report-dir /workspace/scratch/fb8f0fef7882/qa/joshua-review/validation-complete-scope",
+        "status": "PASS",
+        "exit_code": 0,
+        "report_filename": "pilot-joshua-1-4.json",
+        "report_sha256": "2b105eff2a9756b69f3ee415dd7275d4aa6596f17e5e405078bd3990f6b23457",
+        "expected_verses": 83,
+        "reading_map_verses": 83,
+        "reviewed_verses": 83,
+        "reference_strings_checked": 398,
+        "issues": 0,
+        "complete_book": false,
+        "release_ready": false,
+        "scope_note": "Fresh run after all manuscript/audit/source/proposal/art-plan corrections and the completed Hebrews 13 context reading, which changed source metadata. Handoff and this extra review record are outside validator input scope; changing only those records does not invalidate these checked input hashes. The fixed machine pending list is not a review of this independent record.",
+        "files_checked": [
+          {
+            "path": "assets/kjv-data.js",
+            "bytes": 4409101,
+            "sha256": "bb35796b232a41e23c8e323092873a45889063383ce5d44ebc70a34d4b20e26d"
+          },
+          {
+            "path": "source/data/artwork-plan-joshua-01-04.json",
+            "bytes": 10610,
+            "sha256": "b869dc1806aba9ae5c4868f16e949ca6c5302a880155ed8c11068d0daa1760a4"
+          },
+          {
+            "path": "source/data/artwork-plan.json",
+            "bytes": 239558,
+            "sha256": "8687f3670baa028c4d5020f2a1ba8153bd6ec785e0e05000d0d58a344f850267"
+          },
+          {
+            "path": "source/data/joshua-audit-01-04.json",
+            "bytes": 22111,
+            "sha256": "61655a7b90ac42bba5bfd9da32cea408532116d969b3bf89c1656d6f12e514c5"
+          },
+          {
+            "path": "source/data/prophecy-joshua-01-04.json",
+            "bytes": 5896,
+            "sha256": "32bd7e20f70ab020cd1834bbaa159ded967b5ea5a255b70e9f5c396673a96357"
+          },
+          {
+            "path": "source/data/prophecy-register.json",
+            "bytes": 723860,
+            "sha256": "8957f1ad1c238a739ace157d789e3fb7c3d1f96beb53439584f3f0b8c80695c6"
+          },
+          {
+            "path": "source/data/research-joshua-01-04.json",
+            "bytes": 8310,
+            "sha256": "12f221e8c9229c87433fdd41e493a8c798b78ddca6c17bbfa987e4487331c21c"
+          },
+          {
+            "path": "source/data/TEXT-PCE.txt",
+            "bytes": 4492936,
+            "sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5"
+          },
+          {
+            "path": "source/data/visuals-joshua-01-04.json",
+            "bytes": 3490,
+            "sha256": "b0ed6aaada5e339f885413d84800d95705c1090980f36d48d88d4246c0925241"
+          },
+          {
+            "path": "source/joshua-chapters/01.md",
+            "bytes": 11102,
+            "sha256": "56cec32489dde40da4cf51568f6a79d024d4c6eddd1c464bf83cebe76aba4d08"
+          },
+          {
+            "path": "source/joshua-chapters/02.md",
+            "bytes": 11338,
+            "sha256": "e69be0b903a219ab405816c6b25a5ee6e96a9d13b318eabbf9961756f0d9602e"
+          },
+          {
+            "path": "source/joshua-chapters/03.md",
+            "bytes": 11636,
+            "sha256": "857e09ff28dd56cf176e16527d1955d9a86ad6af90e2d611d3f7c256c59dd1e8"
+          },
+          {
+            "path": "source/joshua-chapters/04.md",
+            "bytes": 12052,
+            "sha256": "b74a39293cbfd2ee2bfcee7711f86379d5d51011b46a45cd0e6c4ff96925bfb4"
+          },
+          {
+            "path": "validator:assets/app.js",
+            "bytes": 7180,
+            "sha256": "d1272a6f1bf2013af78d3c5514268b4c5cac4285f84e3f878beb4ae9e731068c"
+          }
+        ],
+        "all_checked_hashes_match_published_tree": true
+      },
+      "changed_paths": [
+        "docs/handoffs/06-joshua.md",
+        "source/data/artwork-plan-joshua-01-04.json",
+        "source/data/joshua-audit-01-04.json",
+        "source/data/prophecy-joshua-01-04.json",
+        "source/data/research-joshua-01-04.json",
+        "source/data/review-joshua-01-04.json",
+        "source/joshua-chapters/01.md",
+        "source/joshua-chapters/02.md",
+        "source/joshua-chapters/03.md",
+        "source/joshua-chapters/04.md"
+      ],
+      "unchanged_baseline_paths": 632,
+      "only_owned_paths_changed": true
+    }
+  ],
+  "totals": {
+    "chapters": 12,
+    "assigned_verses": 432,
+    "mapped_verses": 432,
+    "initially_audited_verses": 432,
+    "reference_strings_checked": 1359,
+    "editorial_findings": 23,
+    "resolved_findings": 13,
+    "deferred_findings": 10,
+    "blocking_findings": 0,
+    "deferred_major_findings": 1,
+    "pre_correction_input_identities_checked": 65,
+    "post_correction_validator_inputs_checked": 42,
+    "new_reviewed_teacher_sources": 0,
+    "new_generated_visual_assets": 0,
+    "new_private_dependencies": 0
+  },
+  "result": "complete-with-open-findings",
+  "remaining_major_finding": {
+    "id": "NUM-REV-006",
+    "reference": "Numbers 3:22, 28, 34, 39, 46–50",
+    "issue": "Family subtotal 22,300 versus stated total 22,000; text and accurate redemption arithmetic retained, proposed exclusion not presented as explicit Scripture.",
+    "next_action": "Record exact source and reasoning during bounded Numbers 1–4 official teacher-source comparison; retain unresolved status if evidence does not establish a reconciliation."
+  },
+  "coordinator_acceptance": {
+    "reviewer": "/root",
+    "scope": "Read each review record and substantive book diff, checked explicit contract metadata and pre-edit identities, verified all final report/input hashes, matched remote trees to tested staged trees and verified fetched commits and clean safe local fast-forwards. Independent full Scripture/exposition reading belongs to the three recorded book reviewers.",
+    "editorial_review_is_independent_agent_work": true,
+    "human_theological_approval_claimed": false
+  },
+  "independent_book_evidence_review": {
+    "phase": "Completed before remote publication and final coordinator documentation; subsequent publication and document verification are recorded separately.",
+    "report_sha256": "883889cf16684a737074ba9f6ca448de542b75b97baad3bc69833994480584dd",
+    "record": {
+      "schema_version": 1,
+      "reviewer": "/root/review_checkpoint_check",
+      "date": "2026-12-04",
+      "timezone": "America/Boise",
+      "scope": "Independent evidence-contract, exact-input hash and source-preservation inspection; not a second theological review. No validator/test suite rerun.",
+      "books": [
+        {
+          "book": "Numbers",
+          "status": "PASS",
+          "final_staging_complete": true,
+          "head": "2517f233748c87eeb9a2ca908419875eb5d269bb",
+          "reviewed_start": "2517f233748c87eeb9a2ca908419875eb5d269bb",
+          "index_tree": "ea773ce5dc0cbd6413512dc9033a5635ee3ae341",
+          "issues": [],
+          "changed_paths": [
+            "docs/handoffs/04-numbers.md",
+            "source/data/numbers-audit-01-04.json",
+            "source/data/prophecy-numbers-01-04.json",
+            "source/data/research-numbers-01-04.json",
+            "source/data/review-numbers-01-04.json",
+            "source/data/visuals-numbers-01-04.json",
+            "source/numbers-chapters/01.md",
+            "source/numbers-chapters/02.md",
+            "source/numbers-chapters/03.md",
+            "source/numbers-chapters/04.md"
+          ],
+          "staged_paths": [
+            "docs/handoffs/04-numbers.md",
+            "source/data/numbers-audit-01-04.json",
+            "source/data/prophecy-numbers-01-04.json",
+            "source/data/research-numbers-01-04.json",
+            "source/data/review-numbers-01-04.json",
+            "source/data/visuals-numbers-01-04.json",
+            "source/numbers-chapters/01.md",
+            "source/numbers-chapters/02.md",
+            "source/numbers-chapters/03.md",
+            "source/numbers-chapters/04.md"
+          ],
+          "baseline_paths": 641,
+          "unchanged_staged_baseline_paths": 632,
+          "pre_edit_input_identities": 18,
+          "review_record_sha256": "2289482e1f2b1a4e2bf92a9a8b0c489302e3295d6a46575d1f0232ba0569debc",
+          "validation_report": "/workspace/scratch/fb8f0fef7882/qa/numbers-review/pilot-numbers-1-4.json",
+          "validation_report_sha256": "22811617325e26198237b073f729e77af9c8ae046a5f2a3e457bd98c31570623",
+          "validator_checked_inputs": 14,
+          "all_final_checked_inputs_match": true,
+          "expected_mapped_audited_verses": 188,
+          "reference_strings_checked": 531,
+          "finding_status_counts": {
+            "resolved": 5,
+            "deferred": 6
+          },
+          "finding_severity_counts": {
+            "minor": 9,
+            "major": 2
+          },
+          "unresolved_major_findings": [
+            "NUM-REV-006"
+          ],
+          "six_handoff_fields": true,
+          "paintings_planned": 4,
+          "diagrams_planned": 2,
+          "protected_ids": [
+            "P0674",
+            "P0687",
+            "P0688"
+          ],
+          "supplemental_reading_scope": "Genesis 49:1-33 recorded; 410 unique verses including 188 assigned and 222 ancillary in 35 ranges",
+          "supplemental_scope_issues": [],
+          "all_pre_edit_identities_rechecked_after_scope_completion": true,
+          "original_source_assets_configuration_aggregates_and_outputs_unchanged": true,
+          "citation_inventory_scope": {
+            "slug": "numbers",
+            "declared_read_unique_verses": 410,
+            "declared_ranges": 35,
+            "primary_verses": 188,
+            "missing_or_unresolved_citations": []
+          }
+        },
+        {
+          "book": "Deuteronomy",
+          "status": "PASS",
+          "final_staging_complete": true,
+          "head": "ea8c3065a2d0a72ff936414ea97db2086a57c382",
+          "reviewed_start": "ea8c3065a2d0a72ff936414ea97db2086a57c382",
+          "index_tree": "2d82099bd981a989568b65a6339b3bdf1ad71d66",
+          "issues": [],
+          "changed_paths": [
+            "docs/handoffs/05-deuteronomy.md",
+            "source/data/artwork-plan-deuteronomy-01-04.json",
+            "source/data/deuteronomy-audit-01-04.json",
+            "source/data/review-deuteronomy-01-04.json",
+            "source/deuteronomy-chapters/01.md",
+            "source/deuteronomy-chapters/02.md",
+            "source/deuteronomy-chapters/03.md",
+            "source/deuteronomy-chapters/04.md"
+          ],
+          "staged_paths": [
+            "docs/handoffs/05-deuteronomy.md",
+            "source/data/artwork-plan-deuteronomy-01-04.json",
+            "source/data/deuteronomy-audit-01-04.json",
+            "source/data/review-deuteronomy-01-04.json",
+            "source/deuteronomy-chapters/01.md",
+            "source/deuteronomy-chapters/02.md",
+            "source/deuteronomy-chapters/03.md",
+            "source/deuteronomy-chapters/04.md"
+          ],
+          "baseline_paths": 641,
+          "unchanged_staged_baseline_paths": 634,
+          "pre_edit_input_identities": 28,
+          "review_record_sha256": "68e6475af4ac162586dc63eb1da88f88b64d5fa92a4e5b65b806857b1b13e11d",
+          "validation_report": "/workspace/scratch/fb8f0fef7882/qa/deuteronomy/pilot-deuteronomy-1-4.json",
+          "validation_report_sha256": "5f645aafdcede1f771ed6a8e0cc9bb3d04dcd356cc8ae0f048d52915897e7845",
+          "validator_checked_inputs": 14,
+          "all_final_checked_inputs_match": true,
+          "expected_mapped_audited_verses": 161,
+          "reference_strings_checked": 430,
+          "finding_status_counts": {
+            "resolved": 4,
+            "deferred": 2
+          },
+          "finding_severity_counts": {
+            "minor": 6
+          },
+          "unresolved_major_findings": [],
+          "six_handoff_fields": true,
+          "paintings_planned": 4,
+          "diagrams_planned": 1,
+          "protected_ids": [
+            "P0674",
+            "P0687",
+            "P0688"
+          ],
+          "all_pre_edit_identities_rechecked_after_scope_completion": true,
+          "original_source_assets_configuration_aggregates_and_outputs_unchanged": true,
+          "citation_inventory_scope": {
+            "slug": "deuteronomy",
+            "declared_read_unique_verses": 399,
+            "declared_ranges": 28,
+            "primary_verses": 161,
+            "missing_or_unresolved_citations": []
+          }
+        },
+        {
+          "book": "Joshua",
+          "status": "PASS",
+          "final_staging_complete": true,
+          "head": "5cc7db974e84d3ef628826316a72977967e1aba5",
+          "reviewed_start": "5cc7db974e84d3ef628826316a72977967e1aba5",
+          "index_tree": "18f673742928cba1c8eaaa90f4f539331180e4b7",
+          "issues": [],
+          "changed_paths": [
+            "docs/handoffs/06-joshua.md",
+            "source/data/artwork-plan-joshua-01-04.json",
+            "source/data/joshua-audit-01-04.json",
+            "source/data/prophecy-joshua-01-04.json",
+            "source/data/research-joshua-01-04.json",
+            "source/data/review-joshua-01-04.json",
+            "source/joshua-chapters/01.md",
+            "source/joshua-chapters/02.md",
+            "source/joshua-chapters/03.md",
+            "source/joshua-chapters/04.md"
+          ],
+          "staged_paths": [
+            "docs/handoffs/06-joshua.md",
+            "source/data/artwork-plan-joshua-01-04.json",
+            "source/data/joshua-audit-01-04.json",
+            "source/data/prophecy-joshua-01-04.json",
+            "source/data/research-joshua-01-04.json",
+            "source/data/review-joshua-01-04.json",
+            "source/joshua-chapters/01.md",
+            "source/joshua-chapters/02.md",
+            "source/joshua-chapters/03.md",
+            "source/joshua-chapters/04.md"
+          ],
+          "baseline_paths": 641,
+          "unchanged_staged_baseline_paths": 632,
+          "pre_edit_input_identities": 19,
+          "review_record_sha256": "9fd8b5ac918546d495eaad5b3797da4efed0520445d8fffd92fe13b25cf88b1f",
+          "validation_report": "/workspace/scratch/fb8f0fef7882/qa/joshua-review/validation-complete-scope/pilot-joshua-1-4.json",
+          "validation_report_sha256": "2b105eff2a9756b69f3ee415dd7275d4aa6596f17e5e405078bd3990f6b23457",
+          "validator_checked_inputs": 14,
+          "all_final_checked_inputs_match": true,
+          "expected_mapped_audited_verses": 83,
+          "reference_strings_checked": 398,
+          "finding_status_counts": {
+            "resolved": 4,
+            "deferred": 2
+          },
+          "finding_severity_counts": {
+            "minor": 6
+          },
+          "unresolved_major_findings": [],
+          "six_handoff_fields": true,
+          "paintings_planned": 4,
+          "diagrams_planned": 1,
+          "protected_ids": [
+            "P0674",
+            "P0687",
+            "P0688"
+          ],
+          "supplemental_reading_scope": "Hebrews 13:1-25 recorded; 340 unique verses including83 assigned and257 ancillary in33 ranges",
+          "supplemental_scope_issues": [],
+          "all_pre_edit_identities_rechecked_after_scope_completion": true,
+          "original_source_assets_configuration_aggregates_and_outputs_unchanged": true,
+          "citation_inventory_scope": {
+            "slug": "joshua",
+            "declared_read_unique_verses": 340,
+            "declared_ranges": 33,
+            "primary_verses": 83,
+            "missing_or_unresolved_citations": []
+          }
+        }
+      ],
+      "older_worktrees": [
+        {
+          "path": "/workspace/scratch/995a382f988f/bible-study-guide",
+          "available_at_start": true,
+          "still_available": true,
+          "issues": []
+        },
+        {
+          "path": "/workspace/scratch/52d6b2f661ce/bible-study-guide",
+          "available_at_start": true,
+          "still_available": true,
+          "issues": []
+        },
+        {
+          "path": "/workspace/scratch/6b3ec4fc30aa/bible-study-guide",
+          "available_at_start": false,
+          "still_available": false,
+          "issues": []
+        },
+        {
+          "path": "/workspace/scratch/6b3ec4fc30aa/bible-study-guide-launch",
+          "available_at_start": false,
+          "still_available": false,
+          "issues": []
+        },
+        {
+          "path": "/workspace/scratch/6b3ec4fc30aa/book-04-numbers",
+          "available_at_start": false,
+          "still_available": false,
+          "issues": []
+        },
+        {
+          "path": "/workspace/scratch/6b3ec4fc30aa/book-05-deuteronomy",
+          "available_at_start": false,
+          "still_available": false,
+          "issues": []
+        },
+        {
+          "path": "/workspace/scratch/6b3ec4fc30aa/book-06-joshua",
+          "available_at_start": false,
+          "still_available": false,
+          "issues": []
+        },
+        {
+          "path": "/workspace/scratch/6b3ec4fc30aa/pilot-tests",
+          "available_at_start": false,
+          "still_available": false,
+          "issues": []
+        },
+        {
+          "path": "/workspace/scratch/6b3ec4fc30aa/pilot-validator",
+          "available_at_start": false,
+          "still_available": false,
+          "issues": []
+        },
+        {
+          "path": "/workspace/scratch/995a382f988f/bible-study-guide-pilot-readiness",
+          "available_at_start": true,
+          "still_available": true,
+          "issues": []
+        }
+      ],
+      "coordinator_documentation": "pending final coordinator draft",
+      "limits": [
+        "No independent verification that every declared Scripture verse was read by another worker; declared inventories are checked for completeness separately.",
+        "No remote commit/ref publication certification yet; coordinator owns publication.",
+        "No teacher, generated visual, offline rendering or private backup/restore milestone performed."
+      ],
+      "citation_inventory_check": {
+        "scope": "Compared fully named explicit citations and chapter shorthand in original and revised manuscript/audit/proposal/painting/diagram inputs against declared scripture_read verse sets. Does not independently prove reading occurred.",
+        "results": [
+          {
+            "slug": "numbers",
+            "declared_read_unique_verses": 410,
+            "declared_ranges": 35,
+            "primary_verses": 188,
+            "missing_or_unresolved_citations": []
+          },
+          {
+            "slug": "deuteronomy",
+            "declared_read_unique_verses": 399,
+            "declared_ranges": 28,
+            "primary_verses": 161,
+            "missing_or_unresolved_citations": []
+          },
+          {
+            "slug": "joshua",
+            "declared_read_unique_verses": 340,
+            "declared_ranges": 33,
+            "primary_verses": 83,
+            "missing_or_unresolved_citations": []
+          }
+        ],
+        "status": "PASS after targeted reviewer reading completion",
+        "resolved_findings": [
+          {
+            "book": "Numbers",
+            "issue": "Whole-chapter Genesis49 shorthand exceeded original reading declaration of49:8-12.",
+            "resolution": "Original independent reviewer read all Genesis49, extended inventory/source scope/handoff, reran changed-input validation and restaged. Final declared410 verses cover the scanned citations."
+          },
+          {
+            "book": "Joshua",
+            "issue": "Whole-chapter Hebrews13 shorthand in audit/proposal exceeded original declaration of13:5-6.",
+            "resolution": "Original independent reviewer read all Hebrews13, extended inventory/source scope/handoff, reran changed-input validation and restaged. Final declared340 verses cover the scanned citations."
+          }
+        ]
+      },
+      "status": "PASS",
+      "issues": [],
+      "book_checkpoint_readiness": "No remaining concrete evidence-contract, preservation or cited-reading-inventory blocker. Numbers retains one major deferred interpretive finding; no blocking finding exists in the three editorial records.",
+      "preserved_local_tags": {
+        "v1.3.0": "56433c805834a151bf970dae9e9d2596bd91df5a",
+        "v1.3.0-rebuild-2026-12-04": "9de1d979154857b741279bcd55511ee9fa8fd272"
+      }
+    }
+  },
+  "preservation": {
+    "immutable_kjv_sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5",
+    "canonical_register_ids_unchanged": true,
+    "partial_books_registered_in_edition": false,
+    "shared_implementation_and_generated_outputs_unchanged": true,
+    "finished_manuscripts_assets_fonts_diagrams_preserved": true,
+    "original_overviews_unchanged": true,
+    "historical_qa_unchanged": true,
+    "older_worktrees_and_preexisting_changes_preserved": true,
+    "new_private_bundle_created": false,
+    "private_backup_restore": "Not performed; no new private dependency was created. Future applicable source/master work must record actual preservation results.",
+    "frozen_rebuild": {
+      "filename": "Bible-Study-Guide-1.3.0-rebuild-2026-12-04.zip",
+      "sha256": "279b4829b4152bf74f20f9888222ae44b87b1e2f3d4498a8cfd4e3493097728d",
+      "source": "9de1d979154857b741279bcd55511ee9fa8fd272",
+      "retrieved_modified_or_rebuilt": false
+    }
+  },
+  "historical_evidence_reused": {
+    "evidence": "docs/qa/pilot-tooling-2026-12-04.json",
+    "pilot_test_groups": 25,
+    "source_regression_tests": 18,
+    "build_isolation_tests": 2,
+    "rerun_in_this_milestone": false,
+    "reason": "Shared implementation and registered edition inputs/outputs unchanged. Explicit pilot commands were executed on changed draft inputs; no full-edition PASS was substituted. Earlier offline/PDF/archive evidence remains historical."
+  },
+  "validator_review_boundary": "validate-pilot.mjs does not read the three new editorial review records and retains a fixed independent_editorial_review pending label. Its structural PASS cannot certify interpretation. The separate actual review records and this evidence establish scope and findings.",
+  "remaining_milestones": [
+    "Numbers 1–4 official teacher-source access and initial comparison, then separately assigned Deuteronomy/Joshua comparison in canonical order",
+    "Resolve or retain all ten deferred questions with exact sources and reasons",
+    "Twelve paintings and four deterministic diagrams: production, provenance and actual visual review",
+    "Private-source/master inventory, independent copies and restore verification when applicable",
+    "Offline chapter rendering",
+    "Later bounded chapters and complete-book integration"
+  ],
+  "next_action": "Follow docs/PILOT-TEACHER-COMPARISON.md for Numbers 1–4 only; do not begin this future assignment in the completed review session.",
+  "coordinator_documentation_review": {
+    "reviewer": "/root/review_checkpoint_check",
+    "date": "2026-12-04",
+    "timezone": "America/Boise",
+    "scope": "Independent read-only coordinator documentation, publication-identity, local Markdown-link, handoff and preservation review after book publication; no second theological pass, validator rerun or external teacher review.",
+    "result": "PASS",
+    "issues": [],
+    "raw_report_path": "/workspace/scratch/fb8f0fef7882/qa/coordinator-doc-review.json",
+    "raw_report_sha256": "de0a8bda34fe50959f6b0b693d029bcc0a472b4069b54437dc5499370a4b551f",
+    "inspected_files": [
+      {
+        "path": "docs/BUILD-VALIDATION.md",
+        "bytes": 37162,
+        "sha256_at_inspection": "26e9de809cc1102895d76e687822a01b83d32c943f39eea40344f8b0341f3c84"
+      },
+      {
+        "path": "docs/PILOT-READINESS.md",
+        "bytes": 13476,
+        "sha256_at_inspection": "d4d20d3e5cf3072d161f549755998a2ab52fda79a2a204601809ff3a195be6ce"
+      },
+      {
+        "path": "docs/PILOT-REVIEW.md",
+        "bytes": 8552,
+        "sha256_at_inspection": "182e9a56c1bbd6164f2608ff9dd5a9f86ff897acc8294e3e2db07da782be35a7"
+      },
+      {
+        "path": "docs/PILOT-TEACHER-COMPARISON.md",
+        "bytes": 6621,
+        "sha256_at_inspection": "16ba400ebde33a93286bea7edec47507122a8461e0c3af6ab200d4a2be300f0a"
+      },
+      {
+        "path": "docs/PROJECT-CONTEXT.md",
+        "bytes": 15616,
+        "sha256_at_inspection": "a797e8111b46d493bf2edddd52a9c552a5b057886c0c23f76283530e95b32729"
+      },
+      {
+        "path": "docs/STATUS.md",
+        "bytes": 15451,
+        "sha256_at_inspection": "e197afdf79be1bf365522d6436646e02f7f3527aabf942987c86852a9bcfec0c"
+      },
+      {
+        "path": "docs/WORKFLOW.md",
+        "bytes": 12469,
+        "sha256_at_inspection": "1ae66ef324b0e3cca3a96f92c4c01d9c62d678181ba63204cbb8a662f2c3b362"
+      },
+      {
+        "path": "docs/handoffs/00-coordination.md",
+        "bytes": 40083,
+        "sha256_at_inspection": "0b3019eca213f9aaac35ada6075054d2a5f85a13bcd56ea2052ed9c37e6d125b"
+      },
+      {
+        "path": "docs/handoffs/04-numbers.md",
+        "bytes": 19817,
+        "sha256_at_inspection": "cbc3aee81a898881e08895897cb5113c69cc9b40be3f4bba060541a48121709d"
+      },
+      {
+        "path": "docs/handoffs/05-deuteronomy.md",
+        "bytes": 24489,
+        "sha256_at_inspection": "19ef6f4b230c2c5337c7d0abf3c3db4b823ae0c483d72034e0909f9c205939bd"
+      },
+      {
+        "path": "docs/handoffs/06-joshua.md",
+        "bytes": 16159,
+        "sha256_at_inspection": "6a8e34703e21edaacaa5059e26d480bf4e593f027737653d544a6d45048d1ed7"
+      },
+      {
+        "path": "docs/qa/pilot-review-2026-12-04.json",
+        "bytes": 50814,
+        "sha256_at_inspection": "774fdd8c15dc5a1c70b71c1b395fd5c7b44cb7d429c87f19fa654f27d7f1dd5e",
+        "nonrecursive_evidence_identity": {
+          "method": "SHA-256 of UTF-8 json.dumps(parsed_document_without_coordinator_documentation_review, sort_keys=True, separators=(comma, colon), ensure_ascii=False)",
+          "sha256": "4ed347f4548c2a43be77fa1320dbcc3d8ab9d46d59df0faa9ffd4b38d94f5a8f",
+          "excluded_key": "coordinator_documentation_review",
+          "reason": "Coordinator will replace the explicitly pending review placeholder after receiving this report; that completion entry is not included in this nonrecursive content identity."
+        }
+      },
+      {
+        "path": "source/PROJECT-PLAN.md",
+        "bytes": 7985,
+        "sha256_at_inspection": "9db1143e35b31c1cec27ee326ce591ea057720479ab482efa13b26064058552c"
+      }
+    ],
+    "changed_paths_within_exact_coordinator_scope": true,
+    "six_coordinator_handoff_fields": [
+      [
+        "1",
+        "Starting version"
+      ],
+      [
+        "2",
+        "Completed work"
+      ],
+      [
+        "3",
+        "Outstanding work"
+      ],
+      [
+        "4",
+        "Editorial and operating decisions"
+      ],
+      [
+        "5",
+        "Source records"
+      ],
+      [
+        "6",
+        "Next action"
+      ]
+    ],
+    "published_book_checks": [
+      {
+        "book": "Numbers",
+        "published_commit": "7a2c94b1e6a283eee390b2faea5bc377c37c6baf",
+        "published_tree": "ea773ce5dc0cbd6413512dc9033a5635ee3ae341",
+        "review_record_sha256": "2289482e1f2b1a4e2bf92a9a8b0c489302e3295d6a46575d1f0232ba0569debc",
+        "published_parent_matches_reviewed_start": true,
+        "local_and_fetched_remote_tracking_refs_match": true,
+        "worktree_clean": true,
+        "main_handoff_is_book_handoff_plus_publication_paragraph": true,
+        "validation_report_sha256": "22811617325e26198237b073f729e77af9c8ae046a5f2a3e457bd98c31570623",
+        "published_validation_input_identities_checked": 14,
+        "finding_dispositions": {
+          "resolved": 5,
+          "deferred": 6
+        },
+        "six_handoff_fields": true
+      },
+      {
+        "book": "Deuteronomy",
+        "published_commit": "c7b2d8335dc837dfba27bc617a2217b57e1feb24",
+        "published_tree": "2d82099bd981a989568b65a6339b3bdf1ad71d66",
+        "review_record_sha256": "68e6475af4ac162586dc63eb1da88f88b64d5fa92a4e5b65b806857b1b13e11d",
+        "published_parent_matches_reviewed_start": true,
+        "local_and_fetched_remote_tracking_refs_match": true,
+        "worktree_clean": true,
+        "main_handoff_is_book_handoff_plus_publication_paragraph": true,
+        "validation_report_sha256": "5f645aafdcede1f771ed6a8e0cc9bb3d04dcd356cc8ae0f048d52915897e7845",
+        "published_validation_input_identities_checked": 14,
+        "finding_dispositions": {
+          "resolved": 4,
+          "deferred": 2
+        },
+        "six_handoff_fields": true
+      },
+      {
+        "book": "Joshua",
+        "published_commit": "c1fb0bbf03ac0bc816afce50332bc98be47ef970",
+        "published_tree": "18f673742928cba1c8eaaa90f4f539331180e4b7",
+        "review_record_sha256": "9fd8b5ac918546d495eaad5b3797da4efed0520445d8fffd92fe13b25cf88b1f",
+        "published_parent_matches_reviewed_start": true,
+        "local_and_fetched_remote_tracking_refs_match": true,
+        "worktree_clean": true,
+        "main_handoff_is_book_handoff_plus_publication_paragraph": true,
+        "validation_report_sha256": "2b105eff2a9756b69f3ee415dd7275d4aa6596f17e5e405078bd3990f6b23457",
+        "published_validation_input_identities_checked": 14,
+        "finding_dispositions": {
+          "resolved": 4,
+          "deferred": 2
+        },
+        "six_handoff_fields": true
+      }
+    ],
+    "embedded_prepublication_report_matches_original": true,
+    "prepublication_report_sha256": "883889cf16684a737074ba9f6ca448de542b75b97baad3bc69833994480584dd",
+    "local_markdown_links": {
+      "checked": 154,
+      "all_valid": true
+    },
+    "external_links": "GitHub book commit and review-blob identities are checked against fetched Git objects. Other external historical links were not network-retrieved again.",
+    "manual_content_review": {
+      "counts": "13 resolved, 10 deferred, one major deferred NUM-REV-006, zero blocking; each current document agrees.",
+      "historical_vs_current": "First-draft/tooling/release evidence remains historical; new review status and additional review-record/validator boundary are explicit.",
+      "preservation": "All 13 coordinator edits are documentation/evidence; no implementation, edition configuration, aggregate, immutable KJV, finished manuscript/art/font/diagram, original overview or generated-output change. Book tree preservation reuses the exact independently reviewed prepublication evidence.",
+      "next_action": "Future Numbers 1–4 official teacher-source access and initial comparison only. Source discovery/access, actual review medium/locators, unavailable material and deferred findings remain distinct; no teacher comparison begun now.",
+      "stop_scope": "No chapters 5+, new visual production, offline rendering, private backup/restore verification or complete-book integration claimed.",
+      "handoff_snapshots": "All three main handoffs exactly preserve published book handoff bytes except a single explicit coordinator publication paragraph."
+    },
+    "suites_rerun": false,
+    "repository_mutations_by_reviewer": false,
+    "completion_entry_verification": {
+      "by": "/root",
+      "nonrecursive_qa_sha256": "4ed347f4548c2a43be77fa1320dbcc3d8ab9d46d59df0faa9ffd4b38d94f5a8f",
+      "method": "SHA-256 of UTF-8 json.dumps(parsed_document_without_coordinator_documentation_review, sort_keys=True, separators=(comma, colon), ensure_ascii=False)",
+      "other_12_reviewed_file_hashes_match": true,
+      "phase": "Independent review predates this completion entry and final coordinator publication. The coordinator verified that replacing only this entry preserved the nonrecursive QA identity and the other twelve file hashes. Final publication must match the prepared Git tree; this entry does not certify a future commit."
+    }
+  }
+}

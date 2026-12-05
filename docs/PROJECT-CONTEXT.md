@@ -1,6 +1,6 @@
 # Bible Study Guide — durable project context
 
-Last updated: 2026-12-04 (first Numbers/Deuteronomy/Joshua chapters 1–4 draft checkpoints published; independent editorial review is next).
+Last updated: 2026-12-04 (independent Numbers/Deuteronomy/Joshua chapters 1–4 reviews published with explicit deferred findings; Numbers source comparison is next).
 Start with [AGENTS.md](../AGENTS.md), then [STATUS.md](STATUS.md), [WORKFLOW.md](WORKFLOW.md), the [continuing editorial plan](../source/PROJECT-PLAN.md), and the assigned book handoff. The [continuity plan](CONTINUITY-PLAN.md) preserves the six screenshots of the earlier conversation; [coordinator handoff](handoffs/00-coordination.md) records the current integration task. These files, the actual source and reviewed records, rather than any particular conversation, are the durable context for continuing work.
 
 ## Purpose and editorial standards
@@ -55,9 +55,23 @@ The live content-starting SHA was `b95c1a6fd75c8ba461b06b26a108d60211a8baae` on 
 
 All three explicit `validate-pilot.mjs` checks passed with complete assigned coverage and zero issues. These are structural draft results, not complete-book or release approvals. Read [first-draft evidence](qa/pilot-drafts-2026-12-04.json), [PILOT-VALIDATION.md](PILOT-VALIDATION.md), and the book handoffs. Main contains current handoff/publication snapshots; chapter manuscripts and fragments remain on their book branches. No partial book is added to `edition-config.json`, and canonical register IDs, shared generated output, existing assets, historical QA and immutable KJV bytes remain unchanged.
 
-The next bounded milestone is independent editorial review of these same twelve chapters, with Numbers first in canonical priority. Follow [PILOT-REVIEW.md](PILOT-REVIEW.md): assign one actual independent reviewer per book in separate worktrees, record the live reviewed commit and exact paths, read the assigned KJV and cited passages, resolve or document findings, and publish the reviewed draft checkpoints. Teacher comparisons, generated/reviewed paintings and diagrams, offline chapter rendering, private-asset backup/restore and complete-book integration remain separate.
+## Published independent review checkpoint
 
-The three drafting workers completed this bounded assignment and stopped. No teacher recording/caption comparison, generated painting/SVG, offline chapter edition or private backup/restore is implied. No new private research or masters were created in this milestone. Future sessions must inspect live state, record actual reviewer ownership and preserve subsequent work; the SHAs above are checkpoints, never reset instructions.
+| Book | Published branch | Published reviewed checkpoint | Resolved / deferred |
+|---|---|---|---:|
+| Numbers | `book/04-numbers` | [`7a2c94b1e6a283eee390b2faea5bc377c37c6baf`](https://github.com/bentlema/bible-study-guide/commit/7a2c94b1e6a283eee390b2faea5bc377c37c6baf) | 5 / 6 |
+| Deuteronomy | `book/05-deuteronomy` | [`c7b2d8335dc837dfba27bc617a2217b57e1feb24`](https://github.com/bentlema/bible-study-guide/commit/c7b2d8335dc837dfba27bc617a2217b57e1feb24) | 4 / 2 |
+| Joshua | `book/06-joshua` | [`c1fb0bbf03ac0bc816afce50332bc98be47ef970`](https://github.com/bentlema/bible-study-guide/commit/c1fb0bbf03ac0bc816afce50332bc98be47ef970) | 4 / 2 |
+
+All three assigned independent agent reviews are complete with explicitly open findings. The reviewers read every assigned KJV verse, all four manuscripts per book and their actual cited supporting passages; inspected audits, source records, register proposals and visual plans; and recorded exact pre-correction input identities. Thirteen of 23 findings were resolved. Ten questions remain deferred, including major finding **NUM-REV-006**, the 22,300 family subtotal versus the stated 22,000 total. No blocking finding was recorded. This does not claim human theological approval or resolution of every question.
+
+Fresh explicit range validation passed after the final corrections: Numbers **188 verses / 531 reference strings**, Deuteronomy **161 / 430**, and Joshua **83 / 398**, all with zero issues. The validator does not inspect the additional editorial review JSON and retains its generic independent-review pending label; actual review status is documented separately. All 42 final checked-input hashes match the published trees.
+
+See [review evidence](qa/pilot-review-2026-12-04.json), the three book handoffs and the preserved [review contract](PILOT-REVIEW.md). Main contains publication snapshots; reviewed manuscript/data source remains on the book branches. Canonical IDs, partial-book isolation, immutable KJV, finished assets, shared generated output and the frozen rebuild are unchanged.
+
+The next bounded action is **official teacher-source access and initial comparison for Numbers 1–4 only**, following [PILOT-TEACHER-COMPARISON.md](PILOT-TEACHER-COMPARISON.md). Carry its six deferred questions forward and record exact material, medium, locators, comparison scope and unavailable sources. This future task has not begun. Deuteronomy/Joshua comparisons follow in separately assigned canonical order. Generated/reviewed paintings and diagrams, offline chapter rendering, private-source/master backup and restore, later chapters and complete-book integration remain separate.
+
+The three drafting workers completed their earlier assignment. Actual independent reviewers `/root/numbers_review`, `/root/deuteronomy_review` and `/root/joshua_review` then completed this review and stopped. A separate evidence reviewer checked the contracts, hashes, preservation and citation inventories; two broad citation-context gaps were corrected by actual additional reading before publication. No teacher recording/caption comparison, generated painting/SVG, offline chapter edition or private backup/restore is implied. No new private dependency was created. Future sessions inspect live state, record actual successor ownership and preserve subsequent work; every SHA is a reference checkpoint, never a reset instruction.
 
 At each milestone update the assigned handoff; coordinator updates this context and STATUS.md when integrated state changes. No future work is assumed to occur outside an active session or separately configured execution task.
 

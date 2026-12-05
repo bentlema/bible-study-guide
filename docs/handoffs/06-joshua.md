@@ -1,128 +1,108 @@
 # Joshua — book handoff
 
-Last updated: 2026-12-04 (America/Boise). Status: **first Joshua 1–4 manuscript/audit/source-record/register-proposal/visual-plan draft complete and structurally validated**. Full book: 24 chapters; this assignment covers 4 chapters and 83 verses. Actual successor owner: `/root/joshua_draft`. Independent editorial review, teacher comparisons, visual production and an offline chapter edition remain pending. No continuing background task is implied. This handoff follows [TEMPLATE.md](TEMPLATE.md).
+Last updated: 2026-12-04 (America/Boise). Status: **independent editorial review of Joshua 1–4 complete with two deferred comparative questions; four concrete minor findings resolved and no open major or blocking finding**. Full book: 24 chapters; this reviewed assignment covers four chapters and 83 verses. Actual independent reviewer: `/root/joshua_review`; original author: `/root/joshua_draft`. Teacher comparison, physical visual production/review, offline chapter rendering and complete-book integration remain separate. No continuing background task is implied.
 
-**Coordinator publication snapshot:** [`5cc7db974e84d3ef628826316a72977967e1aba5`](https://github.com/bentlema/bible-study-guide/commit/5cc7db974e84d3ef628826316a72977967e1aba5) on `book/06-joshua`; verified tree `e6fac9ccb82432c224a8ef735eb652e4839500ec`. The local branch and remote commit were equal and the book worktree was clean after publication. Manuscripts and data fragments named below are on that book branch; they are not integrated into main's edition. [First-draft evidence](../qa/pilot-drafts-2026-12-04.json) records the exact validated inputs. Follow [the independent-review assignment](../PILOT-REVIEW.md) next.
+**Coordinator publication snapshot:** [`c1fb0bbf03ac0bc816afce50332bc98be47ef970`](https://github.com/bentlema/bible-study-guide/commit/c1fb0bbf03ac0bc816afce50332bc98be47ef970) on `book/06-joshua`, verified tree `18f673742928cba1c8eaaa90f4f539331180e4b7`. Exact reviewed source and [independent review record](https://github.com/bentlema/bible-study-guide/blob/c1fb0bbf03ac0bc816afce50332bc98be47ef970/source/data/review-joshua-01-04.json) are on that book branch. The remote commit was fetched, its tree matched the tested tree, and the recreated local review branch was safely fast-forwarded and clean. [Review evidence](../qa/pilot-review-2026-12-04.json) records the published input identities; [the next bounded assignment](../PILOT-TEACHER-COMPARISON.md) begins with Numbers 1–4 source comparison.
 
-Read [AGENTS.md](../../AGENTS.md), [PROJECT-CONTEXT.md](../PROJECT-CONTEXT.md), [STATUS.md](../STATUS.md), [WORKFLOW.md](../WORKFLOW.md), [source/PROJECT-PLAN.md](../../source/PROJECT-PLAN.md), [PILOT-READINESS.md](../PILOT-READINESS.md) and [PILOT-VALIDATION.md](../PILOT-VALIDATION.md). Actual committed records and source, not a prior chat or filesystem path, carry this task forward.
+Read current shared instructions and coordination documents from **live main**, especially the [independent-review assignment](https://github.com/bentlema/bible-study-guide/blob/main/docs/PILOT-REVIEW.md). Read the actual manuscripts, fragments and this author/reviewer handoff from the live book branch. Shared status retained on this isolated branch describes an earlier baseline and does not supersede the current main assignment.
 
 ## 1. Starting version
 
-- Historical edition 1.3.0 source baseline: `56433c805834a151bf970dae9e9d2596bd91df5a`.
-- Migration integration: `2d580dc1f0c2f819d7e196d1d40e283d6363155e` on main through [PR #1](https://github.com/bentlema/bible-study-guide/pull/1).
-- Pilot branch creation baseline: reviewed tooling merge `954519ecdcd92d25eb2121eedff5fa07a17d6e98`, following [PR #2](https://github.com/bentlema/bible-study-guide/pull/2). Tooling source: `2234e00ec48c9dd77e051ad3bc826fce22748272`.
-- **Live content-starting commit:** `b95c1a6fd75c8ba461b06b26a108d60211a8baae`, the later published pilot-launch checkpoint. At this session's initial inspection, local `book/06-joshua` was clean at that commit; the coordinator independently confirmed the same remote main/pilot heads and no open PRs. These are historical references, never instructions to reset newer work.
-- Branch/worktree: `book/06-joshua`; `/workspace/scratch/6b3ec4fc30aa/book-06-joshua` was actually available in the hosted execution environment. This does not imply MacBook access or guarantee a future session's filesystem.
-- **Ownership transfer:** `/root/joshua_draft` explicitly succeeded the stopped launch worker `/root/joshua_pilot` for the same bounded scope. The handoff recorded the successor, clean live start, exact owned paths and planned SVG path **before any chapter or fragment edits**. The prior worker only completed read-only launch acknowledgment.
+- Historical edition 1.3.0 source baseline: `56433c805834a151bf970dae9e9d2596bd91df5a`; migration merge: `2d580dc1f0c2f819d7e196d1d40e283d6363155e`.
+- Reviewed pilot-tooling merge: `954519ecdcd92d25eb2121eedff5fa07a17d6e98`; tooling source: `2234e00ec48c9dd77e051ad3bc826fce22748272`.
+- Original author content start: `b95c1a6fd75c8ba461b06b26a108d60211a8baae`. Published first draft and **actually inspected independent-review starting commit**: `5cc7db974e84d3ef628826316a72977967e1aba5` on `book/06-joshua`.
+- Current review assignment read from main `d2636bdcbcf59dac36cfda5d04237b04597222a3`, verified by the coordinator against live GitHub; no open task PRs at initial inspection. Historical SHAs are references, never reset instructions.
+- **Ownership recorded before content corrections:** `/root/joshua_review` accepted the independent scope, verified clean HEAD at the published draft, captured pre-edit input hashes, and entered the live reviewed SHA and exact owned paths in this handoff before changing a chapter or fragment. The reviewer differs from completed author `/root/joshua_draft`.
+- Actual isolated local branch/worktree: `review/joshua-01-04` in the hosted `review-joshua` worktree; publication target remains `book/06-joshua`. The coordinator safely recreated it from the inspected remote branch, preserving older worktrees and their changes. No MacBook or prior-path availability is assumed.
 
-### Exact owned paths
+### Exact review-owned paths
 
-| Deliverable | Owned path / actual state |
-|---|---|
-| Four manuscripts | `source/joshua-chapters/01.md` through `04.md` — first drafts |
-| Initial author audit | `source/data/joshua-audit-01-04.json` |
-| Actual reviewed-source records | `source/data/research-joshua-01-04.json` |
-| Register proposals | `source/data/prophecy-joshua-01-04.json` — no canonical IDs assigned |
-| Four painting plans | `source/data/artwork-plan-joshua-01-04.json` — planned only |
-| Useful diagram plan | `source/data/visuals-joshua-01-04.json` — planned only |
-| This handoff | `docs/handoffs/06-joshua.md` |
-| Reserved deterministic SVG | `assets/joshua-jordan-memorial-sequence.svg` — exact path recorded before production; file not created |
-| Future chapter paintings | `assets/paintings/joshua-01.jpg` through `joshua-04.jpg` — not created |
-| Future painting review | `source/data/artwork-validation-joshua-01-04.json` — not created; no review PASS claimed |
-| **Reserved independent editorial review** | `source/data/review-joshua-01-04.json` — coordinator-assigned future review record; not created by the author |
+- `source/joshua-chapters/01.md`
+- `source/joshua-chapters/02.md`
+- `source/joshua-chapters/03.md`
+- `source/joshua-chapters/04.md`
+- `source/data/joshua-audit-01-04.json`
+- `source/data/research-joshua-01-04.json`
+- `source/data/prophecy-joshua-01-04.json`
+- `source/data/artwork-plan-joshua-01-04.json`
+- `source/data/visuals-joshua-01-04.json`
+- `source/data/review-joshua-01-04.json`
+- `docs/handoffs/06-joshua.md`
 
-The existing `source/books/06-joshua.md`, book-opening painting, immutable KJV and shared files remain unchanged. Shared scripts/configuration, global registrations and registers, navigation, edition metadata, historical evidence and generated/release outputs remain coordinator-owned. A later chapter range requires an explicit updated assignment.
+The review leaves the diagram-plan file unchanged after reading it. Original overview, canonical IDs/registers, edition configuration, immutable KJV, finished assets, shared scripts/outputs and chapter 5 or later are outside this assignment. Reserved future paths remain `assets/joshua-jordan-memorial-sequence.svg`, `assets/paintings/joshua-01.jpg` through `joshua-04.jpg`, and `source/data/artwork-validation-joshua-01-04.json`; none was created here.
 
 ## 2. Completed work
 
 | Deliverable | Exact completed scope | Evidence |
 |---|---|---|
-| Primary reading | All 83 verses of Joshua 1–4, plus the explicit cross-reference ranges in the KJV source record | Immutable PCE text; `JOS-01-04-KJV` |
-| Manuscripts | Four substantive chapters: commission and courage; Rahab; Jordan sign; memorial stones. Each contains a complete reading map, exposition, difficult passages, prophetic/Messianic distinctions, cross-references, study questions and scoped source notes | `source/joshua-chapters/01.md`–`04.md`; 7,212 whitespace-counted words in total |
-| Initial author audit | All verses explicitly listed once: chapter counts **18, 24, 17, 24**. Twenty passage findings account for the narrative units and distinguish prediction from other material | `source/data/joshua-audit-01-04.json`; not independent review |
-| Reviewed-source records | Four records: actual KJV reading; preserved Joshua overview; Leviticus/artwork format examples with exact scope; existing register rows P0687/P0688 | `source/data/research-joshua-01-04.json` |
-| Register proposals | Six local proposal records, including explicit refinements of P0687/P0688 and qualified adjacent/contextual entries | `source/data/prophecy-joshua-01-04.json`; canonical register untouched |
-| Visual plan | Four opening-painting plans in the exact established style and one sequence-diagram plan with a separate river-stone inset | Book-specific artwork/visual fragments; all statuses `planned` |
-| Structural validation | Explicit Joshua 1–4 validator PASS: **83 expected, 83 mapped, 83 audited, 398 reference strings, zero issues**, four planned paintings | External report and input hashes below; `complete_book: false`, `release_ready: false` |
-| Author inspection | Read authored manuscripts, verified reference scope, inspected JSON proposals and diff/path boundaries; fixed a repeated-book comma citation that the resolver rejected | No script or shared-schema change needed |
-| Coordinator acceptance inspection | Coordinator reported reading all four manuscripts and finding no concrete drafting blocker; scope was a limited acceptance inspection | Does **not** complete the separately pending independent editorial review |
+| Original draft | Four substantive manuscripts and full reading maps; original author audit of 83 verses and twenty passage findings | Published draft `5cc7db9`; author identity and scope retained in audit |
+| Independent primary reading | All 83 assigned KJV verses; 257 additional verses, including every manuscript/audit/proposal cross-reference and whole-chapter shorthand | 340 unique verses in 33 exact ranges in `review-joshua-01-04.json` |
+| Independent editorial review | All four complete manuscripts, maps/exposition, twenty audit findings, short quotations, four source records, six proposals, four painting plans and one diagram plan | Actual reviewer `/root/joshua_review`; result `complete-with-open-findings` |
+| Concrete corrections | Distinguish Rahab's urge to pursue from the narrator's Jordan-fords direction; leave physical cord identity undecided; cite and qualify covered-ark artistic continuity; update review status without changing author ownership | JOS-REVIEW-001 through JOS-REVIEW-004, all minor and resolved |
+| Recorded open research | Two minor deferred comparative questions: wartime-deception ethics and relationship of three-day notices | JOS-REVIEW-005 and JOS-REVIEW-006; explanations and next actions recorded; zero major/blocking findings |
+| Register review | Six proposals inspected against P0687/P0688, other Joshua rows and related Rahab mentions; no canonical ID assigned or changed | Review record's per-proposal disposition; canonical register preserved |
+| Visual-plan review | Four painting scenes/captions/alt descriptions and one sequence diagram checked as text; all remain planned | Cord and covered-ark refinements in the book-specific artwork plan; diagram plan unchanged |
+| Fresh structural validation | Joshua 1–4 PASS, 83 mapped/83 audited verses, 398 reference strings, zero issues, fourteen checked input identities | External report SHA below and full checked hashes in review record |
 
-The preserved launch evidence remains historical: the original missing-draft check correctly failed before these manuscripts existed. It is not replaced or relabeled by this first-draft PASS.
+The original manuscript/audit milestone and this independent review remain distinct. The immutable KJV hash is unchanged. This review does not establish a complete teacher comparison, finished painting/SVG, an offline chapter edition, private preservation or a complete book.
 
 ## 3. Outstanding work
 
-- **Next:** independent editorial review of Joshua 1–4 before further expansion, in `source/data/review-joshua-01-04.json`, under the coordinator's assignment. Check verse coverage, claims, cited passages, source scope and the specific questions below.
-- Review the ethical discussion of Rahab's deception alongside what Hebrews and James actually commend; compare alternatives without attributing an unreviewed teacher position.
-- Review the distinction between the river stones and Gilgal stones, the qualified narrative sequencing, and the limits imposed on map/artwork reconstruction.
-- Review land-promise scope, the obedience/success language and the use of Hebrews 4 and Hebrews 13 without transferring Israel's territorial commission to the church.
-- Resolve register proposals under coordinator policy: preserve P0687 and P0688; decide whether adjacent statements should become cross-links, refinements or distinct contextual rows. No new P-number has been assigned.
-- Assess access to and compare relevant Breaker/Missler teaching and Morris/CMI where relevant. No chapter-specific source from those teachers was accessed in this draft; no caption/audio/video review or usage credit expenditure is claimed.
-- Generate the four opening paintings and deterministic diagram, inspect visual accuracy against the stated passages, preserve original masters and record actual provenance/review evidence.
-- Produce and verify any required incremental private-master/research backup and restoration; two independent copies and a restore test are **not** established by this draft. No new such private dependency was created here.
-- Draft Joshua 5–24 in later bounded assignments after coordinator sequencing; they are unstarted in this branch.
-- Complete-book integration, shared registrations, offline HTML/PDF review and a versioned release remain later milestones. Partial Joshua stays outside `edition-config.json`.
+- **JOS-REVIEW-005 — deferred, minor:** compare actual reviewed teaching on Rahab's deception. The present chapter correctly distinguishes the New Testament's commendation of faith/action from blanket approval of her false report; the wider debate is not claimed settled.
+- **JOS-REVIEW-006 — deferred, minor:** compare exact source proposals for the three-day notices and spy dispatch. The manuscript retains all textual notices and does not invent an exact diary; no proposed harmonization is treated as established.
+- Assess official Breaker/Missler sources for Joshua 1–4 after Numbers and Deuteronomy in canonical order. Record actual access, reviewed medium and locators; no new teacher source or credit use is established here. Morris/CMI comparison remains applicable only where relevant and actually reviewed.
+- Coordinator decisions on six register proposals remain pending. Preserve P0687 and P0688; favor explicit fulfillment/adjacent cross-links over automatic duplicate predictions. The human oath and memorial-context candidates require inclusion-policy decisions.
+- Generate and visually inspect four opening paintings and the deterministic Jordan/memorial diagram. A textual plan review does not establish visual accuracy. Preserve masters and provenance when created.
+- Complete actual private-source/master inventory, independent-copy and restore verification if new non-Git dependencies are acquired. No new such dependency was created in this review.
+- Offline chapter rendering, all Joshua 5–24 expansion, complete-book integration, shared registrations, PDF review and a versioned release remain later bounded milestones. Partial Joshua stays outside `edition-config.json`.
 
 ## 4. Editorial decisions
 
 | Decision | Rationale and limits |
 |---|---|
-| Read Joshua 1 in its covenant commission | Named recipients, territory, the fathers' oath and Mosaic continuity govern the promise; courage is directed toward obedience to the law. Success is not an unrestricted wealth formula. |
-| Preserve real historical rest and later canonical comparison | Joshua's land-rest is affirmed; Hebrews 4 discusses the rest that still remains. Hebrews 13 supplies presence-language application without transferring a territorial grant. |
-| Separate Rahab's lie from the actions explicitly commended | Joshua reports her false statement; Hebrews 11:31 and James 2:25 commend faith expressed in receiving and protecting the messengers. A fuller ethical comparison remains pending. |
-| Keep the scarlet line's stated purpose distinct from further typology | Joshua identifies the rescue sign. The reviewed New Testament passages do not identify its color as a prediction of Christ's blood. Matthew 1:5 supplies the genealogical connection retained from the overview. |
-| Preserve P0687 and P0688 | These canonical entries already cover Joshua 1:1–9 and Joshua 3:7–13. Local proposals identify refinements and possible cross-links; they never overwrite or duplicate canonical IDs silently. |
-| Treat the Jordan announcement as actual prediction and narrated fulfillment | Joshua 3 states the sign and timing; Joshua 3:14–17 and Joshua 4:14, 18 record the crossing and leadership confirmation. No geological mechanism or precise modern site is supplied. |
-| Distinguish the two stone settings on the straightforward KJV reading | Joshua 4:8–9 and Joshua 4:20 distinguish carried stones from stones set in the river. Physical arrangement, continuing visibility and modern survival remain unspecified. |
-| Retain narrative/calendar limits | Three-day notices are not forced into an unsupported hourly chronology. The tenth-day crossing is read beside Passover dates without constructing an end-times timetable. |
-| Keep initial status honest | Manuscripts, initial author audit and planned art are complete only within this bounded draft. No teacher, independent-review, generated-image, offline-edition or release completion is inferred. |
+| Preserve the particular recipients of land/prosperity promises | Joshua 1 names Israel, Joshua, the fathers' oath and obedience to the law. Hebrews 13 supplies presence-language application without assigning Israel's territorial commission to the church. |
+| Keep historical rest and later canonical interpretation distinct | Joshua 21 affirms real fulfillment; Joshua 13 and 23 retain remaining territory and warning. Hebrews 4 explicitly develops the rest argument. |
+| Correct the route attribution | Joshua 2:5 urges pursuit but does not name the route; Joshua 2:7 is the narrator's direction statement. |
+| Keep Rahab's explicit commendation distinct from ethical inference | Hebrews 11:31 and James 2:25 name faith, reception and sending another way. A fuller comparison of the deception question remains deferred; no unreviewed teacher view is attributed. |
+| Do not identify the descent cord and scarlet sign beyond the text | The planned image needs only the sign after departure; its physical relationship to the descent cord is left undecided. Scarlet-blood typology remains an explicitly unestablished extension. |
+| Qualify the covered ark in the painting plan | Numbers 4:5–6 and 4:15 inform an artistic continuity choice. Joshua does not repeat the covering procedure and expressly names priestly bearers; neither a new procedural claim nor a near-crossing water heap is imposed. |
+| Retain explicit crossing forecast and fulfillment | Joshua 3 announces the sign and leadership confirmation; Joshua 3:14–17, Joshua 4:14 and Joshua 4:18 record outcomes. Further baptism/rapture analogies are not treated as direct predictions. |
+| Retain two stone settings with physical limits | Joshua 4:8–9 and 4:20 distinguish the carried-to-Gilgal stones from river stones. Arrangement, visibility and modern location are unspecified; narrative repetition need not describe multiple national crossings. |
+| Preserve canonical identities and scope boundaries | P0687/P0688 remain untouched; contextual candidates and refinements are submitted only. No chapter 5 or later work, edition registration or shared output is added. |
 
 ## 5. Source records
 
-| Reviewed source | Actual locator/scope | Medium/date | Use and limits |
+| Reviewed source | Actual locator and scope | Medium/date | Use and limitations |
 |---|---|---|---|
-| Supplied KJV PCE | Joshua 1:1–4:24, all 83 verses; 29 additional explicit reference ranges listed in `JOS-01-04-KJV` | Local Windows-1252 text read 2026-12-04 | Original exposition and cross-reference checks; not an audit of every chapter mentioned elsewhere |
-| Preserved Joshua overview | Entire `source/books/06-joshua.md` | Tracked Markdown, 2026-12-04 | Continuity; not a newly reviewed teacher source |
-| Leviticus and visual examples | Entire Leviticus 1 manuscript; first two audit chapter records and first two early research records; global artwork style/first entry; first Leviticus visual entry | Tracked Markdown/JSON, 2026-12-04 | Structural precedent only; no borrowed claim that its cited teacher notes were reopened |
-| Existing passage register | P0687 and P0688 only | Tracked JSON, 2026-12-04 | Identity/overlap preservation; not a fresh audit of the entire register |
+| Immutable KJV PCE | Joshua 1:1–4:24 and all thirty-three consolidated ranges in the independent review; 340 unique verses | Original Windows-1252 text, 2026-12-04 | Independent claims/quotation/reference checks; original bytes unchanged. Separate reviewer metadata extends the historical author scope without rewriting it. |
+| Joshua draft and fragments | All four manuscripts, twenty audit findings, four source records, six proposals, four painting plans and one diagram plan | Tracked Markdown/JSON, 2026-12-04 | Complete bounded editorial/plan review; no generated-image inspection |
+| Preserved overview | Entire `source/books/06-joshua.md` | Tracked Markdown, 2026-12-04 | Continuity; not a new audit of every broader overview citation or teacher claim |
+| Leviticus and visual precedents | Entire Leviticus 1 manuscript; audit chapter records 1 and 2; first two early research records; global artwork style/first artwork; first Leviticus visual record | Tracked Markdown/JSON, 2026-12-04 | Format/source-scope precedent only; underlying teacher notes were not reopened |
+| Existing passage register | Joshua P0687–P0696 and related Rahab mentions P0072/P0372 | Tracked JSON, 2026-12-04 | Identity/overlap inspection; no fresh full-register theological audit |
 
-Exact metadata, locators, source IDs and limitations are in `source/data/research-joshua-01-04.json`. Every manuscript cites the relevant stable records. No new external teacher material, archaeological report, private transcript, original artwork master or source PDF was retrieved. The source checksum remains `ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5`.
+Exact pre-correction input hashes, actual Scripture ranges, review scope and limitations are in `source/data/review-joshua-01-04.json`. An independent completion check found whole-chapter Hebrews 13 shorthand beyond the initial reading declaration; the reviewer then actually read the full chapter and added its twenty-three previously unread verses to the final inventory before publication. The historical source records are retained; no new third-party teacher, archaeological or geological source is invented. Original KJV SHA-256: `ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5`.
 
 ## 6. Next action
 
-The coordinator publishes the exact validated book checkpoint and records its actual remote SHA in coordinator evidence and status. A commit cannot contain its own final SHA; consult the [book branch history](https://github.com/bentlema/bible-study-guide/commits/book/06-joshua) and the latest [coordinator handoff](00-coordination.md) for publication confirmation rather than treating a local file or staged tree as proof of a push.
+The coordinator publishes this exact reviewed tree to `book/06-joshua` after live-head inspection and records the actual remote SHA in shared main evidence. Consult that later coordinator checkpoint and [book branch history](https://github.com/bentlema/bible-study-guide/commits/book/06-joshua) for final publication; this file cannot contain its own final commit hash. Do not treat a staged/local tree as proof of remote preservation.
 
-Then assign an **independent editorial review of Joshua 1–4**, with Numbers retaining canonical priority across the three pilots. Inspect live main, branch/PR state and local changes first; preserve anything newer. Read the four chapters and all 83 assigned verses, check the cited cross-reference/source scope and audit decisions, and create the reserved `source/data/review-joshua-01-04.json` only when that review actually occurs. Record findings, resolutions and remaining uncertainties; rerun the explicit pilot validator if edits change its inputs. Stop at the reviewed 1–4 checkpoint before starting chapters 5–24 or combining unrelated artwork/teacher milestones.
+After this review milestone, the next coordinated task is **official teacher-source access and initial comparison for Numbers 1–4 first**. Joshua's corresponding bounded task remains queued after Numbers and Deuteronomy: inspect live state, identify official sources covering Joshua 1–4, read/view the actually accessible material, record exact medium and locators, and compare its concrete claims with the reviewed manuscripts, especially JOS-REVIEW-005 and JOS-REVIEW-006. Record unavailable material instead of inferring contents. Stop at that source-comparison checkpoint; do not combine it with chapter 5+, painting/diagram production or offline rendering.
 
-At completion, provide a ready-to-paste continuation prompt with the latest **published** coordinator/book checkpoints, live-state inspection instructions, required records and next action. Preserve this convention in the prompt itself. Historical SHAs never authorize reset or force-push.
+At every completed milestone, update all six handoff fields and automatically provide a ready-to-paste next-chat prompt with latest **published** coordinator/book checkpoints, live-state inspection, preservation requirements and the next bounded action. Historical SHAs never authorize reset or force-push.
 
 ## Verification and preservation checkpoint
 
-Command actually run from this book worktree:
+Fresh command actually executed after manuscript/data corrections and the completed Hebrews 13 context reading:
 
 ```bash
-node source/scripts/validate-pilot.mjs --book Joshua --chapters 1-4 --report-dir /workspace/scratch/52d6b2f661ce/qa/joshua
+node source/scripts/validate-pilot.mjs --book Joshua --chapters 1-4 --report-dir /workspace/scratch/fb8f0fef7882/qa/joshua-review/validation-complete-scope
 ```
 
-- Result: PASS, exit 0; 83/83 mapped and initially audited verses; 398 checked reference strings; four valid reading maps and audits; zero errors; four planned paintings; no generated/reviewed images. `complete_book` and `release_ready` are false.
-- External report: `/workspace/scratch/52d6b2f661ce/qa/joshua/pilot-joshua-1-4.json`; SHA-256 `8e37a1aa040743ffe79f798a42c679424e3776f47600750463139b280b048efd`. This hosted scratch report is execution evidence, not a durable private-asset backup. The coordinator records the published summary and input identities.
-- The first run rejected one comma-separated citation with repeated full book names. The sentence was changed to separate references in prose and the actual range command rerun successfully. No tool/schema implementation change was made.
-- No full-edition rebuild, PDF/ZIP, browser, source regression or build-isolation rerun was needed: this task changes only its 10 owned draft/handoff paths. Existing verified tooling/release evidence remains historical and unchanged.
-- Independent editorial review, all teacher comparisons, generated/visually reviewed art, offline chapter rendering and private backup/restore remain unperformed here.
-- New finished reading assets and private dependencies: none. New durable work is the book-specific public source checkpoint. Do not claim that the private-asset milestone is complete merely because this source is published.
-- All completed manuscripts/assets/fonts, canonical register IDs, generated outputs, historical reports, frozen tags and immutable Scripture are preserved. The frozen rebuild remains `Bible-Study-Guide-1.3.0-rebuild-2026-12-04.zip`, SHA-256 `279b4829b4152bf74f20f9888222ae44b87b1e2f3d4498a8cfd4e3493097728d`, source `9de1d979154857b741279bcd55511ee9fa8fd272`.
-
-### Validated manuscript and fragment identities
-
-| Input path | SHA-256 at successful validation |
-|---|---|
-| `source/joshua-chapters/01.md` | `b260a1f7eb9d9ef0bf7b52be94e4c944e5aeb824c5a745708769392b068ebdbd` |
-| `source/joshua-chapters/02.md` | `7595b2a17f3282207dd26b2e84aac68afd7ef36bf8753fd43b29e264f2fb49c7` |
-| `source/joshua-chapters/03.md` | `4782632fc5eb10edbf90bf478fb347383d99e9d2af17b21690cc7a03434e8d98` |
-| `source/joshua-chapters/04.md` | `85d351bc3fd52fbd73d51e36c5a69d0d0f867f2cf9927d62f1ac890ec1d8fb91` |
-| `source/data/joshua-audit-01-04.json` | `cfbec139758cd6056545c4bdfa7a1cb631c5f59fab360daa48f0349785fcbcee` |
-| `source/data/research-joshua-01-04.json` | `3eb5a581a1b057b424aee82bbe7c1c92cbc273eae30a2aea04731bcbd22a3ccd` |
-| `source/data/prophecy-joshua-01-04.json` | `7c711283c3b4e5734d3337b736b93d0a20639442a6f33dd319f47d56b7cd5bfd` |
-| `source/data/artwork-plan-joshua-01-04.json` | `717a6e4138331026ad818a0609d9c0a97668456cec12a906c064327665385084` |
-| `source/data/visuals-joshua-01-04.json` | `b0ed6aaada5e339f885413d84800d95705c1090980f36d48d88d4246c0925241` |
-
-These identities plus the content-starting commit identify the checked scope without a self-referential commit hash. The handoff is the tenth owned path and records the validation; it is not itself a pilot-validator input.
+- Result: PASS, exit 0; all 83 assigned verses mapped and initially audited, 398 checked reference strings, zero issues, four paintings planned and none generated/reviewed. `complete_book: false`; `release_ready: false`.
+- External report: `pilot-joshua-1-4.json`; SHA-256 `2b105eff2a9756b69f3ee415dd7275d4aa6596f17e5e405078bd3990f6b23457`.
+- Exact fourteen checked-input identities are embedded in the review record. Later edits only to that additional review record and this handoff do not change validator inputs.
+- **Validator boundary:** its generic fixed `pending` list still includes `independent_editorial_review`. The code does not inspect this added review JSON. Preserve the report unchanged; the actual independent scope, findings and completion status are established by the separate review record, not a structural PASS.
+- Human-contract inspection of the new JSON checked required fields, actual reviewer/author distinction, reviewed start, pre-edit hashes, exact Scripture ranges, finding IDs/severities/dispositions, deferred next actions and validation identities. This is distinct from the existing pilot validator.
+- No full-edition rebuild/regression, browser, PDF or ZIP check was repeated because shared implementation and registered reading inputs were unchanged. Historical results are preserved, not relabeled as fresh review evidence.
+- New finished visual assets and new non-Git/private dependencies: none. Temporary reproducible reading inventories and QA reports are not master assets or proof of an incremental private backup.
+- Preserved: immutable KJV; original overview, canonical registers/IDs, all finished artwork/diagrams/fonts, edition configuration, shared generated outputs, historical reports/tags/archives. Frozen rebuild remains `Bible-Study-Guide-1.3.0-rebuild-2026-12-04.zip`, SHA-256 `279b4829b4152bf74f20f9888222ae44b87b1e2f3d4498a8cfd4e3493097728d`, source `9de1d979154857b741279bcd55511ee9fa8fd272`.

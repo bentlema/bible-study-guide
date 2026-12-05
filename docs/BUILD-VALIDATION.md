@@ -556,13 +556,61 @@ output, historical QA and older dirty worktrees are preserved. The verified
 because their code and existing edition inputs were unchanged. Earlier
 browser/PDF/archive evidence is reused; no release was rebuilt.
 
+## Checkpoint 10 — independent pilot editorial reviews, 2026-12-04
+
+Coordinator baseline: live main `d2636bdcbcf59dac36cfda5d04237b04597222a3`.
+All three live book starts matched the first-draft checkpoints above; no PR was
+open. Fresh isolated review worktrees preserved older local changes and missing
+historical worktree registrations. Actual reviewers differed from the authors
+and recorded ownership, starts and exact paths before corrections.
+
+| Book | Published branch | Published reviewed checkpoint | Resolved / deferred |
+|---|---|---|---:|
+| Numbers | `book/04-numbers` | [`7a2c94b1e6a283eee390b2faea5bc377c37c6baf`](https://github.com/bentlema/bible-study-guide/commit/7a2c94b1e6a283eee390b2faea5bc377c37c6baf) | 5 / 6 |
+| Deuteronomy | `book/05-deuteronomy` | [`c7b2d8335dc837dfba27bc617a2217b57e1feb24`](https://github.com/bentlema/bible-study-guide/commit/c7b2d8335dc837dfba27bc617a2217b57e1feb24) | 4 / 2 |
+| Joshua | `book/06-joshua` | [`c1fb0bbf03ac0bc816afce50332bc98be47ef970`](https://github.com/bentlema/bible-study-guide/commit/c1fb0bbf03ac0bc816afce50332bc98be47ef970) | 4 / 2 |
+
+| Explicit range validation | Expected / mapped / audited | Reference strings | Issues |
+|---|---:|---:|---:|
+| Numbers 1–4 | 188 / 188 / 188 | 531 | 0 |
+| Deuteronomy 1–4 | 161 / 161 / 161 | 430 | 0 |
+| Joshua 1–4 | 83 / 83 / 83 | 398 | 0 |
+
+The separate review records document complete assigned editorial reading and
+plan review. Thirteen findings were resolved; ten remain deferred, including
+major NUM-REV-006. No blocking finding was recorded. This is independent agent
+review, not human theological certification or a complete teacher comparison.
+
+A separate evidence reviewer checked all 65 pre-correction identities and all
+42 final validator input hashes, exact owned paths and preserved source/assets.
+The original/final citation inventory exposed two broad chapter-context gaps;
+the actual Numbers and Joshua reviewers read the remaining Genesis 49 and
+Hebrews 13 verses, updated their evidence and reran only their affected range
+validation. The final inventories cover all scanned cited passages. Actual
+reading scope remains the responsibility of the named editorial reviewers.
+
+The existing validator does not inspect these extra editorial JSON records. Its
+fixed independent-review pending label and structural scope were preserved; no
+code was changed to make it certify interpretation. Review contracts, findings,
+source scopes and checked identities were inspected separately. Exact executed
+commands, external report hashes and final inputs appear in
+[review evidence](qa/pilot-review-2026-12-04.json) and the book records.
+
+Publication used exact-tree GitHub operations, expected prior heads and no force.
+Fetched commits match the tested trees; clean recreated local review branches
+were advanced by verified expected-old-SHA fast-forwards. Historical local book
+branches/worktree registrations were left untouched. No partial book was merged
+or registered in the edition; all existing shared reading inputs and outputs,
+canonical IDs, finished assets, original KJV, QA history and frozen tags remain
+unchanged. No browser/PDF/archive rerun was needed or claimed.
+
 ## Next coordinator checkpoint
 
-Follow [PILOT-REVIEW.md](PILOT-REVIEW.md) to independently review these same
-three four-chapter drafts, with Numbers first. Assign actual reviewers and
-record live starting commits and exact review paths before corrections. Reuse
-identical-input evidence, and rerun explicit range validation when inputs
-change. Publish reviewed checkpoints and update all six handoff fields and the
-coordinator record. Teacher comparisons, artwork generation/review, private
-backup/restore, offline rendering and complete-book integration remain distinct.
-Automatically provide the next-chat prompt with the latest published commits.
+Follow [PILOT-TEACHER-COMPARISON.md](PILOT-TEACHER-COMPARISON.md) for **Numbers
+1–4 official teacher-source access and initial comparison only**. Preserve all
+six deferred Numbers questions and distinguish exact reviewed material from
+catalog discovery or unavailable content. Deuteronomy/Joshua comparisons,
+paintings/diagrams, private-source/master preservation, offline rendering and
+complete-book integration remain separate. No new chapter expansion belongs to
+that next checkpoint. Automatically provide the next-chat prompt with the
+actual latest published coordinator/book commits.

@@ -1,6 +1,6 @@
 # Project coordination — handoff
 
-Last updated: 2026-12-04 (America/Boise). Scope: shared integration, preservation and release coordination. The first Numbers, Deuteronomy and Joshua chapters 1–4 manuscript/audit/source-record/register-proposal/visual-plan checkpoints are **published and structurally verified** on their isolated book branches. All 432 assigned verses are mapped and initially audited. Independent editorial review is next. The existing edition 1.3.0 and frozen rebuild are unchanged.
+Last updated: 2026-12-04 (America/Boise). Scope: shared integration, preservation and release coordination. **Independent editorial review of Numbers, Deuteronomy and Joshua 1–4 is complete and published with open findings.** Thirteen findings were resolved; ten remain deferred, including major NUM-REV-006. No blocking finding was recorded. All 432 assigned verses have been reviewed. The existing edition 1.3.0 and frozen rebuild are unchanged.
 
 ## 1. Starting version
 
@@ -22,8 +22,12 @@ Last updated: 2026-12-04 (America/Boise). Scope: shared integration, preservatio
 - Published pilot-tooling source: `2234e00ec48c9dd77e051ad3bc826fce22748272`; reviewed tree `8ee76b8c71eb378f1a9c940140baca7bad9fe9b9`. PR #2 merged it at `954519ecdcd92d25eb2121eedff5fa07a17d6e98`; the merge tree equals the reviewed tree.
 - Pilot branch/task creation base: `954519ecdcd92d25eb2121eedff5fa07a17d6e98`, the latest reviewed main descendant at launch. All three remote branches and clean worktrees matched it before worker acknowledgments. Preserve later documentation/content commits.
 - Coordinator launch worktree: `/workspace/scratch/6b3ec4fc30aa/bible-study-guide-launch`, local branch `coordinator/pilot-launch`. This documentation checkpoint follows the verified tooling merge on main.
-- Current first-draft coordination baseline: live `main` and all three pilot branches at `b95c1a6fd75c8ba461b06b26a108d60211a8baae`; no open PRs at inspection. The existing clean pilot worktrees were found and reused after inspection. Older dirty worktrees remain untouched.
-- Current coordinator: `/root`, branch `coordinator/pilot-drafts-01-04`, worktree `/workspace/scratch/52d6b2f661ce/bible-study-guide`. Successor authors `/root/numbers_draft`, `/root/deuteronomy_draft` and `/root/joshua_draft` recorded ownership and this live content-starting SHA before editing chapters.
+- Historical first-draft coordination baseline: live `main` and all three pilot branches at `b95c1a6fd75c8ba461b06b26a108d60211a8baae`; no open PRs at inspection. The then-existing clean pilot worktrees were reused after inspection. Older dirty worktrees were preserved.
+- Previous drafting coordinator: `/root`, branch `coordinator/pilot-drafts-01-04`, worktree `/workspace/scratch/52d6b2f661ce/bible-study-guide`. Successor authors `/root/numbers_draft`, `/root/deuteronomy_draft` and `/root/joshua_draft` recorded ownership and that live content-starting SHA before editing chapters.
+- **Current review coordination baseline:** live main `d2636bdcbcf59dac36cfda5d04237b04597222a3`, with the three live book heads `2517f233748c87eeb9a2ca908419875eb5d269bb`, `ea8c3065a2d0a72ff936414ea97db2086a57c382`, and `5cc7db974e84d3ef628826316a72977967e1aba5`. GitHub and fetched Git refs agree; no open PRs were present. Historical SHAs are references, never reset instructions.
+- **Current coordinator:** `/root`, branch `coordinator/pilot-review-01-04`, separate hosted worktree `/workspace/scratch/fb8f0fef7882/bible-study-guide`, clean at the current main baseline before this ownership entry. Existing available worktrees and four preexisting dirty files remain untouched; missing historical registrations were not pruned or replaced.
+- **Actual independent reviewers:** `/root/numbers_review`, `/root/deuteronomy_review`, and `/root/joshua_review`, distinct from the corresponding draft authors. Separate clean worktrees were recreated from the inspected published branches on local `review/numbers-01-04`, `review/deuteronomy-01-04`, and `review/joshua-01-04`. Each reviewer records its start and eleven exact owned paths before content corrections. Publication targets remain the three existing `book/*` branches.
+- **Coordinator paths for this milestone:** `docs/PROJECT-CONTEXT.md`, `docs/STATUS.md`, `docs/WORKFLOW.md`, `source/PROJECT-PLAN.md`, `docs/handoffs/00-coordination.md`, publication snapshots in `docs/handoffs/04-numbers.md`, `05-deuteronomy.md`, and `06-joshua.md`, `docs/BUILD-VALIDATION.md`, `docs/PILOT-READINESS.md`, `docs/PILOT-REVIEW.md`, the new `docs/qa/pilot-review-2026-12-04.json`, and `docs/PILOT-TEACHER-COMPARISON.md`. No shared implementation, canonical aggregate, edition configuration, generated output or finished asset edit is assigned.
 - Coordinator ownership: shared scripts/configuration, artwork registration, aggregate records/indexes, common HTML/CSS/navigation, edition/release metadata and project-wide documents.
 
 Read [AGENTS.md](../../AGENTS.md), [PROJECT-CONTEXT.md](../PROJECT-CONTEXT.md), [STATUS.md](../STATUS.md), [WORKFLOW.md](../WORKFLOW.md), [CONTINUITY-PLAN.md](../CONTINUITY-PLAN.md) and [source/PROJECT-PLAN.md](../../source/PROJECT-PLAN.md). Inspect branch, commit and outstanding changes before edits.
@@ -212,12 +216,52 @@ book handoffs are publication snapshots; manuscript/data source stays on the
 book branches. Exact later review assignments are in
 [PILOT-REVIEW.md](../PILOT-REVIEW.md).
 
+### Verified checkpoint: independent editorial reviews
+
+| Book | Published branch | Published reviewed checkpoint | Resolved / deferred |
+|---|---|---|---:|
+| Numbers | `book/04-numbers` | [`7a2c94b1e6a283eee390b2faea5bc377c37c6baf`](https://github.com/bentlema/bible-study-guide/commit/7a2c94b1e6a283eee390b2faea5bc377c37c6baf) | 5 / 6 |
+| Deuteronomy | `book/05-deuteronomy` | [`c7b2d8335dc837dfba27bc617a2217b57e1feb24`](https://github.com/bentlema/bible-study-guide/commit/c7b2d8335dc837dfba27bc617a2217b57e1feb24) | 4 / 2 |
+| Joshua | `book/06-joshua` | [`c1fb0bbf03ac0bc816afce50332bc98be47ef970`](https://github.com/bentlema/bible-study-guide/commit/c1fb0bbf03ac0bc816afce50332bc98be47ef970) | 4 / 2 |
+
+- One actual independent reviewer per book read the entire assigned KJV scope,
+  four manuscripts and their actual supporting passages, source records,
+  register proposals and visual plans. They differ from the draft authors and
+  recorded ownership, live starts and exact paths before corrections.
+- Three new review records follow the human evidence contract and retain all
+  23 findings with dispositions: Numbers 5 resolved / 6 deferred; Deuteronomy
+  4 / 2; Joshua 4 / 2. The unresolved Numbers subtotal question is major;
+  no blocking finding exists. No blanket theological approval is claimed.
+- Concrete repairs cover tabernacle dating, firstborn scope, ark/departure
+  treatment and register links; rest versus continued troop duty, discourse
+  heading and commanded-view art; and Rahab route attribution plus bounded
+  cord/covered-ark visual choices. Original author audits remain identifiable.
+- Fresh range checks passed 188/161/83 mapped and audited verses, with
+  531/430/398 reference strings and zero issues. Reports stayed outside Git;
+  final input identities are retained in the review records and main evidence.
+- A separate evidence reviewer checked contracts, all 65 pre-correction
+  identities, all 42 final validator inputs, citation coverage and preservation.
+  Two broad chapter-citation scope gaps were closed by actual further reading
+  and targeted revalidation before publication.
+- Exact tested trees were committed through the connected GitHub tools and
+  advanced with expected prior heads and no force. Fetched remote commits
+  match the reviewed trees; all three recreated review worktrees are clean at
+  those commits. Older available worktrees and their dirty files are unchanged.
+- No teacher source, generated painting/SVG, private dependency, offline chapter
+  edition, later manuscript or shared edition output was created. The partial
+  books, aggregate registers, preserved IDs and frozen rebuild stay separate.
+
+Evidence: [independent review checkpoint](../qa/pilot-review-2026-12-04.json).
+Main holds publication handoff snapshots; the actual reviewed manuscripts and
+review JSON remain on their book branches. The reviewers completed and stopped.
+
 ## 3. Outstanding work
 
-- Independent editorial review and corrections of Numbers 1–4, Deuteronomy 1–4 and Joshua 1–4, beginning with Numbers. All first-draft checkpoints are published; no independent review is claimed yet.
+- Next: bounded official teacher-source access and initial comparison for Numbers 1–4. Carry all six deferred Numbers findings, especially major NUM-REV-006, into that comparison; retain uncertainty where evidence does not resolve it.
+- Four additional deferred questions remain in Deuteronomy/Joshua and follow in separately assigned canonical order. All three independent reviews are complete-with-open-findings; no complete teacher comparison is implied.
 - Ongoing teacher comparisons and other editorial gaps recorded in STATUS.md and source/PROJECT-PLAN.md.
 - Painting/diagram production and review, offline chapter rendering, and later chapter assignments.
-- Incremental private asset backup/two-copy/restore verification when new private material or masters are acquired. No such dependency was created in this draft milestone.
+- Incremental private asset backup/two-copy/restore verification when new private material or masters are acquired. No such dependency was created in this review milestone.
 
 No publication-rights/visibility approval is pending as a blanket prerequisite. Preserve existing source notices and address a concrete reuse issue if one is actually identified.
 
@@ -230,6 +274,8 @@ The ChatGPT Bible Study project remains the editorial home; Git is the canonical
 The owner confirmed that third-party research may inform original interpretation and opinions and that direct quotations receive citations. This supersedes the prior blanket rights/visibility blocker. Keep raw private materials outside public Git, preserve notices and use quotations within applicable permissions or legal exceptions. Existing theological and visual requirements remain as recorded in AGENTS.md.
 
 See [DECISIONS.md](../DECISIONS.md) for decision IDs and [CONTINUITY-PLAN.md](../CONTINUITY-PLAN.md) for screenshot provenance and session-dependent capability limits.
+
+The review checkpoint keeps author and independent-review provenance separate, preserves all KJV numbers/names, and records uncertainty rather than adopting an unreviewed reconciliation. A fixed validator pending label cannot supersede the separately inspected actual review record. Canonical refinements remain proposals; painting-plan review is distinct from inspection of produced artwork.
 
 ## 5. Source records
 
@@ -271,47 +317,46 @@ performed limited acceptance inspection; the separate preservation reviewer
 checked boundaries and evidence without certifying interpretation. No teacher
 recording, transcript or private archive was reviewed in this milestone.
 
+The independent-review checkpoint consulted current main instructions, actual book source and reviewer records, complete substantive diffs, exact range reports and checked input hashes, Git trees and remote publication receipts. The three reviewers record their own primary and cross-reference reading; the separate checkpoint reviewer verified contracts, citation inventory, preservation and document continuity without claiming another theological pass. No teacher recording, external commentary or private archive was newly reviewed.
+
 ## 6. Next action
 
-Begin the **independent editorial review of the three published chapters 1–4
-drafts**, using [PILOT-REVIEW.md](../PILOT-REVIEW.md). Numbers retains canonical
-priority; the disjoint assigned review scopes may proceed concurrently with
-one actual independent reviewer per book and separate worktrees.
+Begin **official teacher-source access and initial comparison for Numbers 1–4
+only**, following [PILOT-TEACHER-COMPARISON.md](../PILOT-TEACHER-COMPARISON.md).
+This is the next session's bounded task and has not begun in this review session.
 
-| Book | Published branch | Published draft checkpoint | Verses |
+| Book | Published branch | Published reviewed checkpoint | Resolved / deferred |
 |---|---|---|---:|
-| Numbers | `book/04-numbers` | [`2517f233748c87eeb9a2ca908419875eb5d269bb`](https://github.com/bentlema/bible-study-guide/commit/2517f233748c87eeb9a2ca908419875eb5d269bb) | 188 |
-| Deuteronomy | `book/05-deuteronomy` | [`ea8c3065a2d0a72ff936414ea97db2086a57c382`](https://github.com/bentlema/bible-study-guide/commit/ea8c3065a2d0a72ff936414ea97db2086a57c382) | 161 |
-| Joshua | `book/06-joshua` | [`5cc7db974e84d3ef628826316a72977967e1aba5`](https://github.com/bentlema/bible-study-guide/commit/5cc7db974e84d3ef628826316a72977967e1aba5) | 83 |
+| Numbers | `book/04-numbers` | [`7a2c94b1e6a283eee390b2faea5bc377c37c6baf`](https://github.com/bentlema/bible-study-guide/commit/7a2c94b1e6a283eee390b2faea5bc377c37c6baf) | 5 / 6 |
+| Deuteronomy | `book/05-deuteronomy` | [`c7b2d8335dc837dfba27bc617a2217b57e1feb24`](https://github.com/bentlema/bible-study-guide/commit/c7b2d8335dc837dfba27bc617a2217b57e1feb24) | 4 / 2 |
+| Joshua | `book/06-joshua` | [`c1fb0bbf03ac0bc816afce50332bc98be47ef970`](https://github.com/bentlema/bible-study-guide/commit/c1fb0bbf03ac0bc816afce50332bc98be47ef970) | 4 / 2 |
 
 Inspect live main, open PRs, book branches/worktrees, recent commits and local
-changes. Preserve newer work; historical SHAs are not reset instructions.
-Read shared coordination documents from live main and the actual draft source
-and author handoff from each book branch. Shared documents retained on the book
-branches describe their earlier baseline and do not override this new review
-assignment.
-Confirm available GitHub/execution tools and do not assume a prior filesystem
-or MacBook access. Drafting authors have stopped; record actual review ownership,
-live starting commits and exact paths before edits.
+changes. Preserve newer work; every SHA is a reference, never a reset target.
+Read current shared instructions from live main and the actual Numbers
+manuscripts, fragments, review record and handoff from its live book branch.
+Record a real successor, current start and exact owned paths before editing;
+prior review workers completed and are not assumed to remain active.
 
-The review records are reserved at `source/data/review-numbers-01-04.json`,
-`source/data/review-deuteronomy-01-04.json` and
-`source/data/review-joshua-01-04.json`; none exists yet. Read the full assigned
-Scripture, manuscripts and supporting passages, check all audit/source/proposal
-claims and visual plans, and record findings with dispositions. Correct concrete
-defects within the assigned book paths, validate the changed range and publish
-a coherent reviewed draft checkpoint. Retain unresolved questions and limits.
+Assess specific official Breaker/Missler source access, read the actual available
+material and record precise medium, scope and locators. Evaluate the six deferred
+Numbers questions where the reviewed sources address them. Source discovery,
+caption review, audiovisual review and a full-series comparison are distinct.
+If material is unavailable, record that result and the gap without inventing an
+attribution. Preserve any newly acquired private dependencies under the actual
+asset policy and record backup/restore results honestly.
 
-Stop at that review milestone. Teacher comparisons, generated and inspected
-artwork, offline rendering, private-source/master backup/restore, later chapters
-and complete-book integration remain separately recorded work. Keep partial
-books outside edition configuration and shared generated output. Preserve the
-canonical register IDs and submit integration proposals to the coordinator.
+Stop at that Numbers comparison/access checkpoint. Deuteronomy/Joshua teacher
+work follows separately in canonical order. Chapter 5 or later, generated and
+visually inspected art, offline rendering, private-source/master preservation,
+full-book integration and release work remain separately recorded milestones.
+Keep partial books outside edition configuration and shared generated output;
+preserve canonical IDs, finished assets and the frozen archive.
 
-After completing a milestone, automatically provide a ready-to-paste next-chat
-prompt with the latest published coordinator/book commits, required documents,
-live-state inspection and the next action. Update all six handoff fields and
-coordinator status with actual published evidence.
+After completion, update all six handoff fields and coordinator evidence,
+publish and verify the new checkpoints, and automatically provide a ready-to-paste
+next-chat prompt containing the actual latest coordinator/book commits,
+live-state inspection, required records, preservation limits and next action.
 
 ## Preservation and checkpoint references
 
@@ -324,6 +369,6 @@ coordinator status with actual published evidence.
 | New deliverables | Six PDFs and verified versioned rebuild ZIP; exact hashes and saved artifact IDs in `docs/qa/artifact-delivery-2026-12-04.json` |
 | New private research/artwork masters from this checkpoint | None |
 | New backup automation or incremental bundle | None; use existing owner-controlled backup and authorized transfers |
-| Immediate resume dependency | Current main publication snapshots, the three published book draft branches, exact review assignments and validator contract. Immutable KJV/source/examples are in Git; no prior-chat filesystem, PDF or private historical bundle is needed to begin independent draft review |
+| Immediate resume dependency | Current main publication snapshots, the three published reviewed book branches, review records and the bounded Numbers source-comparison assignment. Immutable KJV/source/examples are in Git; external teacher access and any private dependencies must be assessed in the next session without assuming a prior filesystem or MacBook |
 
 Future milestones must push source/documentation and save new non-Git dependencies. Update this record with actual tests, source commits, archive references and remaining gaps.

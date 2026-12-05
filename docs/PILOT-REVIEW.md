@@ -1,10 +1,18 @@
 # Independent review of the first chapter pilots
 
-The next bounded editorial milestone reviews Numbers 1–4, Deuteronomy 1–4 and
+This bounded editorial milestone reviewed Numbers 1–4, Deuteronomy 1–4 and
 Joshua 1–4 on their respective book branches. Numbers retains canonical
 priority. The draft checkpoints and exact published commits are recorded in
 [the coordinator handoff](handoffs/00-coordination.md) and the corresponding
 book handoffs. A structural validator PASS does not complete this review.
+
+**Completed checkpoint:** all three actual independent agent reviews are published
+with `complete-with-open-findings`: 13 findings resolved, 10 deferred, no blocking
+finding. NUM-REV-006 remains major and deferred. See
+[the review evidence](qa/pilot-review-2026-12-04.json) for exact commits, hashes
+and reviewer scope. The instructions below preserve the contract followed; they
+do not assign another review of unchanged inputs. The next separately bounded
+action is [Numbers 1–4 source comparison](PILOT-TEACHER-COMPARISON.md).
 
 Read current shared coordination documents from live `main`, then read each
 book's manuscript, data fragments and author handoff from its published book
