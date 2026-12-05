@@ -1,5 +1,23 @@
 # Session, branch and integration workflow
 
+## Current checkpoint — accepted Numbers 1–4 HTML pilot
+
+**Numbers 1–4 offline HTML review pilot accepted and delivered.** The exact nineteen-file partial reader contains all four frozen manuscripts, four accepted paintings, two accepted SVGs, five bundled fonts/license, local public source notes and **487 unique KJV verses: 188 assigned plus 299 supporting**. The actual desktop (1440 × 1000) and mobile (390 × 844) browser checks passed with networking disabled, no external requests, missing local resources, browser errors or page overflow. Separate named rendered-layout/content and implementation reviews passed. This is Chromium viewport testing, not a Safari/iPhone-device claim.
+
+Additive tooling is published at [`d38cb1cd5a2a70f4a9089702cfab9b67cdf1c30c`](https://github.com/bentlema/bible-study-guide/commit/d38cb1cd5a2a70f4a9089702cfab9b67cdf1c30c), parent `c840acc3ffc82875e8981fc4401b95998cd29e31`, tree `83f8238b0a394b2b2807856063bfb48aacfb3eb8`. The exact delivered ZIP is **5,529,960 bytes**, SHA-256 **`ac289a5c5e5cfdedfa1a1cba667feefadcdb2de9156cb8df93b7f08e6d202de6`**. Its saved version 0 was restored and all nineteen members verified. [Pilot documentation](NUMBERS-PILOT-EDITION.md) and [the scoped QA/delivery record](qa/numbers-01-04-pilot-html.json) distinguish source validation reuse, fresh implementation/layout/browser acceptance, actual published tooling and exact delivery. Final coordinator publication is verified after the containing commit is created; its actual SHA is carried by the next-chat prompt and separate publication receipt, avoiding self-reference.
+
+**Next bounded action:** Evaluate the actual delivered Numbers 1–4 pilot as a separately bounded coordinator review. Inspect its exact saved/extracted reading artifact, consider Mark’s reading feedback if supplied, and record usability/content-presentation findings and the exact scope of one proposed subsequent assignment. Do not begin PDF, another book, chapter 5+, artwork, complete-book integration or release production during that evaluation. A future implementation assignment needs its own explicit ownership and acceptance contract.
+
+Historical review across 432 verses retains 13 resolved findings, ten deferred findings, and zero blocking findings. Numbers NUM-REV-006–011 remain deferred (006 major), Deuteronomy DEU-REV-005/006 and Joshua JOS-REVIEW-005/006 remain minor/deferred. All six distinct private bundles retain one historically saved/restored copy; every second independent durable copy is pending and every fully_preserved flag remains false. The public pilot ZIP and its restored copy close none of those private-copy gaps.
+
+Numbers remains `26bc82b0fc09135e85557f21bd5e6f650559f686`, Deuteronomy `13771f2371a65e302b4430899739d676a854b6c8`, Joshua `a0fb8b249a2bc5c49d1815b0112e6611de164475`. Their source/assets remain isolated. The integrated 1.3.0 edition, canonical register, edition configuration, immutable KJV, completed assets, historical source/review/visual records and frozen rebuild remain unchanged. No PDF, later chapter, other-book production, new artwork, canonical integration or integrated release was made.
+
+For pilot replay, use only the additive commands and explicit metadata in NUMBERS-PILOT-EDITION.md. Keep all output/evidence outside inputs, the transport outside its payload, and exact-member checks, actual offline acceptance and separate rendered inspection distinct. Do not invoke normal assembly/release packaging for an unregistered partial book. Continue automatic next-chat prompts at completed milestones.
+
+## Historical checkpoint statements below
+
+The following prior records retain their original dates, limits and then-current next actions. The current summary above governs continuation.
+
 ## Start a session
 
 Read [AGENTS.md](../AGENTS.md), [PROJECT-CONTEXT.md](PROJECT-CONTEXT.md), [STATUS.md](STATUS.md), the [continuing editorial plan](../source/PROJECT-PLAN.md) and the assigned handoff. Inspect the actual branch/commit, prior diffs and current files. [PR #1](https://github.com/bentlema/bible-study-guide/pull/1) merged the migration into `main` at `2d580dc1f0c2f819d7e196d1d40e283d6363155e`. Inspect live main and any task PR before selecting the working branch; preserve newer commits and local changes. Historical source/rebuild tags are defined in [BASELINE-PROVENANCE.md](BASELINE-PROVENANCE.md).

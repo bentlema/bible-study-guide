@@ -1,3 +1,49 @@
+# Project coordination — accepted Numbers 1–4 HTML review pilot
+
+Updated 2026-12-05 (America/Boise). Actual successor `/root`. **Stop after this accepted partial pilot, publication verification and exact delivery.** Earlier schedules/worker identities below are historical.
+
+## 1. Starting version and ownership
+
+Live inspected main `c840acc3ffc82875e8981fc4401b95998cd29e31`, Numbers `26bc82b0fc09135e85557f21bd5e6f650559f686`, Deuteronomy `13771f2371a65e302b4430899739d676a854b6c8`, Joshua `a0fb8b249a2bc5c49d1815b0112e6611de164475`; open PR query returned none. All refs, recent commits, sixteen preceding registrations, nineteen original local head/tag refs and four preexisting changed files were recorded before edits. Shared content `23982e4bc230ff6d4012480b74a80610a121f6d7` and all forty assigned identity records matched. New coordinator branch/worktree `tooling/numbers-html-pilot-01-04`, clean detached Numbers input, and separate checker worker were added; older registrations/changes were preserved. Actual worker identities, exact fifteen owned paths and pre-edit acceptance are in [pilot documentation](../NUMBERS-PILOT-EDITION.md) and [QA](../qa/numbers-01-04-pilot-html.json).
+
+## 2. Completed work and evidence
+
+The nineteen-file static Numbers 1–4 HTML review pilot is accepted and delivered. Four faithful manuscripts, four unchanged paintings/two SVGs, local fonts/license, full public source appendix and 487 exact KJV verses (188 assigned/299 supporting) are included. Actual network-blocked desktop/mobile tests and separate named actual-layout inspection passed. Behavioral checks passed 26; independent implementation/composition review 27; transport/preservation/delivery audit 44, each with zero failures and separately scoped evidence. These figures overlap and are not a combined test count.
+
+Published tooling `d38cb1cd5a2a70f4a9089702cfab9b67cdf1c30c`, parent `c840acc3ffc82875e8981fc4401b95998cd29e31`, tree `83f8238b0a394b2b2807856063bfb48aacfb3eb8` has the same tree as tested local commit `624e6f764c0bbf411f08f2fc5c436f63b9b3e47a` and retained consolidated local sibling `0e636d68f5f30c043ae33b7f883ebd78fc7e17e5`. All seven published source/pre-edit blobs matched. Final coordinator evidence uses the same five implementation bytes; its containing commit/parent/tree is verified externally after creation and carried in the final continuation prompt.
+
+Transport `Bible-Study-Guide-Numbers-01-04-HTML-Pilot-2026-12-05.zip`: 5529960 bytes; SHA-256 `ac289a5c5e5cfdedfa1a1cba667feefadcdb2de9156cb8df93b7f08e6d202de6`. Exactly nineteen regular members/no enclosing folder; eighteen checksum entries. Repeat payload and ZIP were identical. Fresh extraction passed both offline viewports; all nineteen hashes still matched. Saved `libfile_2a025976e85c8191b450d41459f288fe`, backing `file_0000000089a881fdb56c96c80e0bb0cc`, version 0; exact version restored and all members verified. The actual artifact and source identities, not the current branch label alone, define this delivery.
+
+## 3. Outstanding work
+
+Historical review across 432 verses retains 13 resolved findings, ten deferred findings, and zero blocking findings. Numbers NUM-REV-006–011 remain deferred (006 major), Deuteronomy DEU-REV-005/006 and Joshua JOS-REVIEW-005/006 remain minor/deferred. All six distinct private bundles retain one historically saved/restored copy; every second independent durable copy is pending and every fully_preserved flag remains false. The public pilot ZIP and its restored copy close none of those private-copy gaps.
+
+Complete teacher comparisons, all source-specific gaps, other-book offline editions, PDF, later chapters, complete-book integration and integrated release remain separate. This milestone does not supply Safari/device testing, human theological certification or an independent private backup. The frozen rebuild and historical archives were not retrieved or altered. Five earlier supplied local sibling objects were absent; preserve them if accessible later, without claiming recovery here.
+
+## 4. Editorial and implementation decisions
+
+Keep frozen manuscript notes verbatim and explain current visual/layout status separately. Major NUM-REV-006 remains prominent; preserve every numerical, demographic, name, age and marching/ark qualification. Only additive compiler/checker/tests/config/CSS were made. Reuse the authoritative resolver at build time; use static local links/Scripture and public source appendices with no full-guide runtime. Decode literal JSON punctuation for display, normalize named-book comma separators only, and label the extra whole-Ezekiel context separately from historical comparison scope. Source/data/assets are immutable inputs; mobile tables and diagram panning alter presentation only.
+
+Keep build-time provenance, later acceptance, source publication and durable delivery distinct. A metadata-only coordinator successor does not require rebuilding the accepted artifact. Current main governs authority; book-branch shared documents remain older snapshots. No registration of partial Numbers or canonical proposal merge is authorized.
+
+## 5. Sources actually consulted and limits
+
+Read current main’s full instruction/continuity/readiness/validation/source/visual/provenance records and actual Numbers manuscripts/audit/research/review/comparison/artwork plans/acceptance/assets/handoff. Verify pins against Git objects, complete local KJV data, actual generated DOM/resources, rendered screenshots, transport bytes and saved-version restoration. Numbers retains two reviewed content sources / seven access-only entries / five comparisons: Breaker selected English captions 11:41–14:57; Missler “The Camp of Israel,” actual HTML text paragraphs 1–5 and the selected static source image. No chapter-specific teacher comparison exists for Numbers 1 or 4. Caption starts are not verified utterance endpoints. No complete chapter/session/series, full-article or audiovisual comparison is established; Missler Sessions 1–2 media and handbook contents remain unaccessed. Deuteronomy’s three/seven/six and Joshua’s three/ten/five source scopes and their exact locators/gaps remain unchanged in the historical comparison records. No new teacher-source access occurred.
+
+No new teacher source, private bundle, audio/video, Morris/CMI material, image generation or vidIQ call occurred. Existing source counts/locators and all ten historical findings remain unchanged. Preserve the exact six bundle identities and separate Deuteronomy/Joshua provenance qualifications in the unchanged asset inventory/readiness QA.
+
+The public raw review evidence is retained separately: `Bible-Study-Guide-Numbers-01-04-HTML-Pilot-review-evidence-2026-12-05.zip`, SHA-256 `316ca6cfa968f6b2e93bfd8dafeb61de01af20257157813e3837195c74143be3`, saved item `libfile_11476a72c2008191bb936eede4193b22`, version 0. Its exact screenshot-path index and raw reports are separate from the nineteen-file reader and all six private bundles.
+
+## 6. Next action and stopping point
+
+Evaluate the actual delivered Numbers 1–4 pilot as a separately bounded coordinator review. Inspect its exact saved/extracted reading artifact, consider Mark’s reading feedback if supplied, and record usability/content-presentation findings and the exact scope of one proposed subsequent assignment. Do not begin PDF, another book, chapter 5+, artwork, complete-book integration or release production during that evaluation. A future implementation assignment needs its own explicit ownership and acceptance contract.
+
+Inspect live main, all branches/open PRs, recent commits, all actual worktree registrations and changes before selecting next work. Preserve newer work, all observed local/remote heads/tags/PR refs, current and unavailable registrations and retained siblings. Never prune or fabricate unavailable worktrees. Read current shared authority from main and actual pinned Numbers book inputs. No MacBook/cache/old worker is assumed. Newly supplied authorized missing teaching evidence takes separately bounded canonical priority, and a newly available independent backup destination needs its own exact-copy scope.
+
+Stop this milestone after actual final coordinator publication/preservation verification. Automatically provide the ready-to-paste next-chat prompt at completion and retain that convention. Checkpoints are references, never reset instructions.
+
+# Historical coordinator handoff at this pilot’s starting checkpoint
+
 # Project coordination — pilot-readiness and next-assignment checkpoint
 
 Last updated: 2026-12-05 (America/Boise). Status: **read-only assessment complete; next implementation contract established; implementation not begun**. Actual coordinator `/root`; package assessors `/root/numbers_readiness` and `/root/deut_josh_readiness`; build-contract and documentation reviewer `/root/implementation_contract_review`.
