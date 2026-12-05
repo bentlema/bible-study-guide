@@ -1,11 +1,11 @@
 {
   "book": "Joshua",
-  "scope": "First draft explanatory plan; no SVG created",
+  "scope": "One deterministic selected-reading SVG produced, rendered and actually independently inspected and accepted; no offline chapter-edition rendering.",
   "visuals": [
     {
       "filename": "joshua-jordan-memorial-sequence.svg",
-      "title": "The Jordan crossing and its two stone settings",
-      "caption": "A reading sequence follows the announced sign, dry crossing, carried memorial stones, priests' departure and Gilgal instruction. A separate inset distinguishes Joshua's stones set in the river from the stones carried out.",
+      "title": "Across the Jordan: one crossing, two stone settings",
+      "caption": "Selected reading stages in Joshua 3-4 follow the announced sign, dry passage, stones carried out, priests' departure and returning waters, and testimony at Gilgal. A separate inset distinguishes Joshua's twelve stones in the Jordan. Joshua 4 repeats and expands the same crossing; the panel order is a reading aid, not a continuous diary chronology. Stone symbols indicate counts, not a specified physical arrangement.",
       "scripture_basis": [
         "Joshua 3:5-17",
         "Joshua 4:1-24"
@@ -20,13 +20,15 @@
         "Joshua 4 repeats and expands parts of the crossing; panel order does not claim that every verse is the next event in a continuous diary.",
         "The river-stone inset follows the straightforward distinction in Joshua 4:8-9, 20; the exact placement, arrangement and later visibility are not supplied.",
         "The two-thousand-cubit spacing, if shown, retains the biblical unit and is not used to infer timing, modern survey distance or prophecy.",
-        "Dry ground and an upstream heap follow Joshua 3; do not copy two symmetrical walls of sea water from Exodus illustrations."
+        "Dry ground and an upstream heap follow Joshua 3; do not copy two symmetrical walls of sea water from Exodus illustrations.",
+        "The unconnected river-stone inset does not invent a separately narrated divine command for Joshua 4:9 or locate that action within every carrying step.",
+        "No spy-dispatch time, harmonized three-day notices, additional national crossing or eschatological schedule is inferred."
       ],
       "source_ids": [
         "JOS-01-04-KJV"
       ],
-      "status": "planned",
-      "alt_text": "Labeled stages connect the Jordan forecast, crossing, removal of twelve memorial stones, return of the waters and teaching at Gilgal; a separate inset marks twelve stones set in the river.",
+      "status": "reviewed",
+      "alt_text": "Five numbered reading panels describe the Jordan sign, dry passage with priestly ark bearers, twelve stones carried out, the priests leaving and waters returning, and teaching at Gilgal. Twelve Gilgal stone symbols appear separately from twelve symbols in an unconnected Joshua 4:9 river inset. Visible notes retain unspecified arrangement, timing and later visibility and reject a reconstructed diary, scale map or archaeological identification.",
       "proposed_asset_path": "assets/joshua-jordan-memorial-sequence.svg",
       "planned_panels": [
         {
@@ -73,7 +75,76 @@
         ],
         "content": "A distinct setting, without an invented physical arrangement or precise sequence relative to all carrying actions."
       },
-      "production_note": "Coordinate any reusable generator with the coordinator. Generate a deterministic SVG, inspect labels/anchors/stone counts and text fit, then record asset hash and review; no production or review is claimed now."
+      "production_note": "Standalone deterministic SVG generated and rendered; independent actual inspection recorded separately. No offline chapter edition rendering.",
+      "sha256": "cf472fe08b7cfdbbb04a578b709d8137aa1295a8f031cf0f55bc2719e3da23a5",
+      "asset_bytes": 22210,
+      "provenance": "Original deterministic SVG by /root/diagram_author on 2026-12-05 from actual Joshua manuscripts, plans and cited immutable KJV; coordinator-owned source/scripts/generate-joshua-01-04-visuals.mjs, SHA-256 6bd04b2d87ec34d58c61a83a360c419ec2790981f31dca905a957cc22cf5f4f9. No image-generation tool, external resource or teacher diagram used.",
+      "production_validation": {
+        "generator": {
+          "path": "source/scripts/generate-joshua-01-04-visuals.mjs",
+          "bytes": 8924,
+          "sha256": "6bd04b2d87ec34d58c61a83a360c419ec2790981f31dca905a957cc22cf5f4f9"
+        },
+        "render": {
+          "path": "diagram/joshua-jordan-memorial-sequence.png",
+          "bytes": 667200,
+          "sha256": "bc7ad97ee68f13bbac6ea5e40c8398fa70659bfcee79c53c7f2ce59e933c8c3c",
+          "renderer": "Inkscape 1.4 (e7c3feb100, 2024-10-09)",
+          "width": 1600,
+          "height": 1880
+        },
+        "generator_production_invocations": 3,
+        "svg_export_calls_by_producer": 3,
+        "producer_corrections": [
+          {
+            "id": "JOS-DIAGRAM-PROD-001",
+            "issue": "First render: Gilgal symbol row overlapped the final testimony line; its count label also had insufficient clearance.",
+            "resolution": "Expanded Gilgal card and canvas; lowered symbol row/caption and separated count label. Final second correction changed only symbol-row horizontal placement.",
+            "status": "resolved",
+            "initial_asset": {
+              "bytes": 22210,
+              "sha256": "ebc9fe5602025b9932562112993ed60fee6c3f2d649529acf67507cc3e4c28a8"
+            },
+            "initial_render": {
+              "bytes": 664422,
+              "sha256": "0483aad8099bb6111cfee8163b4880ffc4441f7d1a310f6a95542902b919c0c2"
+            }
+          }
+        ],
+        "scope": "One selected-reading sequence SVG and actual standalone PNG render; no chapter-edition rendering, book integration, teacher-source access or historical finding disposition."
+      },
+      "review": {
+        "reviewer": "/root/visual_reviewer",
+        "reviewed": "2026-12-05",
+        "scope": "Actual independent inspection of full rendered PNG and entire SVG source against Scripture, complete manuscripts and actual planned panels/inset; final fragment caption/alt/limits inspected afterward and agree.",
+        "findings": [
+          "No new diagram visual/textual defect found.",
+          "All five panels follow the selected passages with accurate priestly bearing, dry passage, upstream cessation, carried stones, commanded priest departure/returning waters and Gilgal teaching.",
+          "The unconnected river-stone inset distinguishes Joshua4:9 from stones carried out4:8 and placed at Gilgal4:20. No separate divine command for4:9 is invented.",
+          "Top notes visibly explain chapter4 repeats/expands, same national crossing, reading aid not continuous diary, no spy-dispatch or harmonized three-day timetable.",
+          "Symbol count physically inspected:12 Gilgal stones left-to-right and12 river stones in three rows of four. Both arrangements expressly count symbols rather than reconstruction.",
+          "No observed label/body text clipping or overlap at rendered1600×1880; readable hierarchy and whitespace.",
+          "No exact coordinates, mechanism, archaeological identification or end-times date inferred; first-month tenth-day note explicitly bounded.",
+          "Final diagram fragment caption and alt text accurately describe the actual five panels, two distinct sets of twelve symbols, unconnected river inset and visible interpretive limits."
+        ],
+        "resolution": "Accepted exact SVG/render and final explanatory metadata; no independent diagram defect or correction request.",
+        "asset_sha256": "cf472fe08b7cfdbbb04a578b709d8137aa1295a8f031cf0f55bc2719e3da23a5",
+        "render": {
+          "path": "diagram/joshua-jordan-memorial-sequence.png",
+          "bytes": 667200,
+          "sha256": "bc7ad97ee68f13bbac6ea5e40c8398fa70659bfcee79c53c7f2ce59e933c8c3c",
+          "width": 1600,
+          "height": 1880
+        },
+        "visual_counts": {
+          "gilgal": 12,
+          "gilgal_method": "One row; independently counted left-to-right",
+          "jordan": 12,
+          "jordan_method": "Three rows of four; independently counted"
+        },
+        "private_review_reference": "BSG-JOS-01-04-VISUALS-2026-12-05:review/final-visual-review.json",
+        "private_review_sha256": "b28dac2b095a5dd4b64b3ce97f176a0a3210684f918edd23ccd9d9be6b85c7c2"
+      }
     }
   ]
 }
