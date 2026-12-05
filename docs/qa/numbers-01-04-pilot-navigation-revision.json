@@ -1,0 +1,3865 @@
+{
+  "schema_version": 1,
+  "scope": "Numbers 1–4 static Scripture navigation refinement; incomplete implementation checkpoint",
+  "status": "IMPLEMENTED-STATICALLY-REVIEWED-RUNTIME-LAYOUT-ACCEPTANCE-INCOMPLETE",
+  "date": "2026-12-05",
+  "timezone": "America/Boise",
+  "actual_successor": "/root",
+  "implementation_worker": "/root/navigation_implementation",
+  "pre_edit_records": [
+    {
+      "path": "navigation-work/assignment-preedit.json",
+      "bytes": 7343,
+      "sha256": "9dee67bfe44b308825ee3460b503ddacfd3ab53e7a3c9b1a9203a5a49d52f656"
+    },
+    {
+      "path": "navigation-work/coordinator-preedit.json",
+      "bytes": 1458,
+      "sha256": "b991099e2dea7597cc8c10728056015fa081be47e0d691b166bbd9bca9079adc"
+    }
+  ],
+  "starting_commits": {
+    "main": "245a0244fffffa51588e99605d53156429cf9b88",
+    "tooling/numbers-html-pilot-01-04": "d38cb1cd5a2a70f4a9089702cfab9b67cdf1c30c",
+    "book/04-numbers": "26bc82b0fc09135e85557f21bd5e6f650559f686",
+    "book/05-deuteronomy": "13771f2371a65e302b4430899739d676a854b6c8",
+    "book/06-joshua": "a0fb8b249a2bc5c49d1815b0112e6611de164475",
+    "shared_content": "23982e4bc230ff6d4012480b74a80610a121f6d7"
+  },
+  "initial_open_prs": [],
+  "actual_branches_worktrees": [
+    {
+      "branch": "tooling/numbers-pilot-scripture-navigation-01-04",
+      "worktree": "navigation",
+      "owned_paths": [
+        "source/scripts/build-pilot.mjs",
+        "source/scripts/check-pilot-offline.mjs",
+        "source/scripts/tests/build-pilot.test.mjs",
+        "source/pilots/pilot.css"
+      ]
+    },
+    {
+      "branch": "coordinator/numbers-navigation-incomplete-01-04",
+      "worktree": "coordinator",
+      "owned_paths": [
+        "docs/NUMBERS-PILOT-NAVIGATION-REVISION.md",
+        "docs/qa/numbers-01-04-pilot-navigation-revision.json",
+        "docs/PROJECT-CONTEXT.md",
+        "docs/STATUS.md",
+        "docs/WORKFLOW.md",
+        "source/PROJECT-PLAN.md",
+        "docs/handoffs/00-coordination.md",
+        "docs/NUMBERS-PILOT-EDITION.md"
+      ]
+    }
+  ],
+  "owned_paths": [
+    "source/scripts/build-pilot.mjs",
+    "source/scripts/check-pilot-offline.mjs",
+    "source/scripts/tests/build-pilot.test.mjs",
+    "source/pilots/pilot.css",
+    "docs/NUMBERS-PILOT-NAVIGATION-REVISION.md",
+    "docs/qa/numbers-01-04-pilot-navigation-revision.json",
+    "docs/PROJECT-CONTEXT.md",
+    "docs/STATUS.md",
+    "docs/WORKFLOW.md",
+    "source/PROJECT-PLAN.md",
+    "docs/handoffs/00-coordination.md",
+    "docs/NUMBERS-PILOT-EDITION.md"
+  ],
+  "contract": {
+    "path": "docs/NUMBERS-PILOT-FOLLOWUP-CONTRACT.md",
+    "bytes": 14020,
+    "sha256": "2924b63092f2406db0b3e995d214b106e0101da0b97d3bd842806b23faa5483e",
+    "modified": false
+  },
+  "original_artifact": {
+    "zip": {
+      "bytes": 5529960,
+      "sha256": "ac289a5c5e5cfdedfa1a1cba667feefadcdb2de9156cb8df93b7f08e6d202de6"
+    },
+    "html": {
+      "bytes": 367075,
+      "sha256": "cf3eeec5134825e87b9789db569be540a96e89600298ad8d5535f2e726c6ace2"
+    },
+    "payload": [
+      {
+        "path": "ASSET-CREDITS.md",
+        "bytes": 4881,
+        "sha256": "427518df65d4a914cc23e5f0354a72bfccf795fa551e46d38e2b39a0a47092ec"
+      },
+      {
+        "path": "Numbers-01-04-Pilot.html",
+        "bytes": 367075,
+        "sha256": "cf3eeec5134825e87b9789db569be540a96e89600298ad8d5535f2e726c6ace2"
+      },
+      {
+        "path": "PILOT-PROVENANCE.json",
+        "bytes": 25694,
+        "sha256": "e06d060fb2a94ce30db5cde139522a2fa64d9206ac14f6edc29500153205ee81"
+      },
+      {
+        "path": "README.txt",
+        "bytes": 2276,
+        "sha256": "a9fd324ce208b2f4378bb609c822ed352d9604af28ca1bfdb713df66c888ad21"
+      },
+      {
+        "path": "SHA256SUMS.txt",
+        "bytes": 1702,
+        "sha256": "044fde399c0e13f50f8c29ebb5e3e095e5206b30d073d6264cb19cb446887ce7"
+      },
+      {
+        "path": "assets/fonts/DejaVuSans-Bold.ttf",
+        "bytes": 708920,
+        "sha256": "a4c5bc453ca281d90ea079e596da7ae0dfeb5777497c29ec254e76d97ff6f890"
+      },
+      {
+        "path": "assets/fonts/DejaVuSans.ttf",
+        "bytes": 759720,
+        "sha256": "57f73e11f51999432bf7ab22ce55b6f945d5eca1bf824404cfa9ec2e3718c84e"
+      },
+      {
+        "path": "assets/fonts/DejaVuSerif-Bold.ttf",
+        "bytes": 356668,
+        "sha256": "aac3f559445d23f0f567a243f91f3f6ad6cb4b5cafa1521a3479fffe0637f0bd"
+      },
+      {
+        "path": "assets/fonts/DejaVuSerif-Italic.ttf",
+        "bytes": 346544,
+        "sha256": "d843bf414381dd64b89e6c7c954075657b74168521f02b30e11d308558eda1d2"
+      },
+      {
+        "path": "assets/fonts/DejaVuSerif.ttf",
+        "bytes": 380660,
+        "sha256": "8cb29f7db250ebb2551a6ce2c1e0bfd5a0eb520e9e233370db0493e82e1f36f7"
+      },
+      {
+        "path": "assets/fonts/LICENSE.txt",
+        "bytes": 3859,
+        "sha256": "63d3ba759d12804c5b31a9d5940d855c1820d1f5999e6b0872eb1c7ff045fbc9"
+      },
+      {
+        "path": "assets/numbers-camp-and-departure-order.svg",
+        "bytes": 19400,
+        "sha256": "9272b3dd7e5496ee3609a2a42dc497ddbc9ff7a3d6749183a6ae0d77db0348bf"
+      },
+      {
+        "path": "assets/numbers-levitical-service-and-counts.svg",
+        "bytes": 20627,
+        "sha256": "758b5fc28e78d2ff1e023a9a0343f6bf20b02a2cd21f17c60656840b6e0ee71b"
+      },
+      {
+        "path": "assets/paintings/numbers-01.jpg",
+        "bytes": 1016652,
+        "sha256": "4d913b11e64f99bd5505f747d75f36781b0baabd503f01cb0017471afad6b43e"
+      },
+      {
+        "path": "assets/paintings/numbers-02.jpg",
+        "bytes": 1142034,
+        "sha256": "03f719ef8da617ec9b1f72299f7d520f252f6125fe1808b4c8deb42611196cc2"
+      },
+      {
+        "path": "assets/paintings/numbers-03.jpg",
+        "bytes": 943029,
+        "sha256": "61d7ef60140d4eb04eed68c299ae58a16ed03dc697ba95f998ba27e76ebcd7d0"
+      },
+      {
+        "path": "assets/paintings/numbers-04.jpg",
+        "bytes": 995214,
+        "sha256": "ba8d6ba1372069800b60074cd39fa82e14c9dcd38f15d9de03e1c77dd9218d06"
+      },
+      {
+        "path": "assets/pilot.css",
+        "bytes": 9603,
+        "sha256": "ae86bece6ff4984935a029e851e6c0978f4d2024ce09efa273dac87fdb6f3d71"
+      },
+      {
+        "path": "assets/style.css",
+        "bytes": 14602,
+        "sha256": "e41c8cf708f0b1b7af4d8cbc1e9b07ef5afad0773a64dcdb7eeed825bb7960f8"
+      }
+    ],
+    "library_file_id": "libfile_2a025976e85c8191b450d41459f288fe",
+    "version": 0,
+    "rebuilt": false,
+    "repackaged": false,
+    "overwritten": false,
+    "local_exact_copies_rehashed": true,
+    "fresh_durable_restore_this_turn": false
+  },
+  "original_public_deliveries": [
+    {
+      "name": "Bible-Study-Guide-Numbers-01-04-HTML-Pilot-2026-12-05.zip",
+      "path": "/workspace/scratch/a58244533172/delivered/Bible-Study-Guide-Numbers-01-04-HTML-Pilot-2026-12-05.zip",
+      "bytes": 5529960,
+      "sha256": "ac289a5c5e5cfdedfa1a1cba667feefadcdb2de9156cb8df93b7f08e6d202de6",
+      "scope": "Existing exact local prior restored/delivered copy; not a fresh durable restore this turn."
+    },
+    {
+      "name": "Bible-Study-Guide-Numbers-01-04-HTML-Pilot-review-evidence-2026-12-05.zip",
+      "path": "/workspace/scratch/a58244533172/delivered/Bible-Study-Guide-Numbers-01-04-HTML-Pilot-review-evidence-2026-12-05.zip",
+      "bytes": 10066147,
+      "sha256": "316ca6cfa968f6b2e93bfd8dafeb61de01af20257157813e3837195c74143be3",
+      "scope": "Existing exact local prior restored/delivered copy; not a fresh durable restore this turn."
+    },
+    {
+      "name": "Bible-Study-Guide-Numbers-01-04-Pilot-Evaluation-publication-receipt-2026-12-05.json",
+      "path": "/workspace/scratch/a58244533172/deliverables/Bible-Study-Guide-Numbers-01-04-Pilot-Evaluation-publication-receipt-2026-12-05.json",
+      "bytes": 121188,
+      "sha256": "747f0258b77156d275c80c3501a6d9c2c9d3fb08987b9309b0050c9afd9ad04c",
+      "scope": "Existing exact local prior restored/delivered copy; not a fresh durable restore this turn."
+    }
+  ],
+  "input_identities": [
+    {
+      "group": "numbers",
+      "path": "source/numbers-chapters/01.md",
+      "commit": "26bc82b0fc09135e85557f21bd5e6f650559f686",
+      "bytes": 11632,
+      "sha256": "b4a4af921ccdca9b81c9eb2435c2d739606863e5c0dc5c175e4c055b37313457",
+      "git_blob": "9cda7f47caff4beb66f33430dba1b00bec567d9a"
+    },
+    {
+      "group": "numbers",
+      "path": "source/numbers-chapters/02.md",
+      "commit": "26bc82b0fc09135e85557f21bd5e6f650559f686",
+      "bytes": 12476,
+      "sha256": "63e7a6c0fa4d7bad0666ef5e8192ebf25d73ef4a18bad92f7c70dcd2ca3d6731",
+      "git_blob": "ba0e7d43f0ed1c929fb4526ef1c75cc8cd32a7a8"
+    },
+    {
+      "group": "numbers",
+      "path": "source/numbers-chapters/03.md",
+      "commit": "26bc82b0fc09135e85557f21bd5e6f650559f686",
+      "bytes": 13146,
+      "sha256": "633c64e2e1381d9e3dc23d007ba3712512231318fad5747f5de8336ec389a4db",
+      "git_blob": "7e526d605c13b71ada9dbead979b503f18e47955"
+    },
+    {
+      "group": "numbers",
+      "path": "source/numbers-chapters/04.md",
+      "commit": "26bc82b0fc09135e85557f21bd5e6f650559f686",
+      "bytes": 12998,
+      "sha256": "5b414801b74a305f0f2d5d6dd620c46aa9e90c67e8913014f199ddc46b76060a",
+      "git_blob": "283d8b341b7befbf9c6e281310899a02d84475ed"
+    },
+    {
+      "group": "numbers",
+      "path": "source/data/numbers-audit-01-04.json",
+      "commit": "26bc82b0fc09135e85557f21bd5e6f650559f686",
+      "bytes": 30185,
+      "sha256": "71954de82b9e6e09017b643ded838f0340bf1dd95211008185ca52e545fa30bc",
+      "git_blob": "92f63ffbac57cbc0c47a9ded7fd31da3219c1b6e"
+    },
+    {
+      "group": "numbers",
+      "path": "source/data/research-numbers-01-04.json",
+      "commit": "26bc82b0fc09135e85557f21bd5e6f650559f686",
+      "bytes": 10869,
+      "sha256": "832e3d305ed02e982f67b83c78bf0bcec7d6642af29bdfb32adc83a77b74c46a",
+      "git_blob": "335393e39831670fe73efac2e9af45b7ce0b9770"
+    },
+    {
+      "group": "numbers",
+      "path": "source/data/prophecy-numbers-01-04.json",
+      "commit": "26bc82b0fc09135e85557f21bd5e6f650559f686",
+      "bytes": 6742,
+      "sha256": "3de1231d64d17e78170a18f70db288e9ed022de2832f26b451b4ac3d04cdf7f4",
+      "git_blob": "9c47470983434dc9bc2c15fb035e6e8a94410ca6"
+    },
+    {
+      "group": "numbers",
+      "path": "source/data/review-numbers-01-04.json",
+      "commit": "26bc82b0fc09135e85557f21bd5e6f650559f686",
+      "bytes": 25865,
+      "sha256": "2289482e1f2b1a4e2bf92a9a8b0c489302e3295d6a46575d1f0232ba0569debc",
+      "git_blob": "2598ef7481f1648c60bea3a79731db285ef4eb4b"
+    },
+    {
+      "group": "numbers",
+      "path": "source/data/comparison-numbers-01-04.json",
+      "commit": "26bc82b0fc09135e85557f21bd5e6f650559f686",
+      "bytes": 63605,
+      "sha256": "e8d05a5a3ea07093bd8b1caef8d7ed75568b470f811d5e92dc79bf6255668086",
+      "git_blob": "a071e11bf976898c4c9bb76b2ba63acbaa46ec5c"
+    },
+    {
+      "group": "numbers",
+      "path": "source/data/artwork-plan-numbers-01-04.json",
+      "commit": "26bc82b0fc09135e85557f21bd5e6f650559f686",
+      "bytes": 21907,
+      "sha256": "502394f61809312b71996afdea9e60e83ed8361b43fcfa3a2eaf35cc6bfd8620",
+      "git_blob": "196935d62be78a8f7f2bd564aa8425a192393d4b"
+    },
+    {
+      "group": "numbers",
+      "path": "source/data/artwork-validation-numbers-01-04.json",
+      "commit": "26bc82b0fc09135e85557f21bd5e6f650559f686",
+      "bytes": 27546,
+      "sha256": "5eb1b164f6ae7ca7292e5fcda0eaff52dfc9f09825cdf0126f881ed668ecab58",
+      "git_blob": "e5c2d4535e4ca685598f7204eb4ae4c37be0e784"
+    },
+    {
+      "group": "numbers",
+      "path": "source/data/visuals-numbers-01-04.json",
+      "commit": "26bc82b0fc09135e85557f21bd5e6f650559f686",
+      "bytes": 11073,
+      "sha256": "2277900cbe45d29c5ff18d3aa3d467a24fae7eea96b8c81214285edee5f61089",
+      "git_blob": "6fa267694c354d0dfc57fd6b27c377b19c637e09"
+    },
+    {
+      "group": "numbers",
+      "path": "docs/handoffs/04-numbers.md",
+      "commit": "26bc82b0fc09135e85557f21bd5e6f650559f686",
+      "bytes": 34123,
+      "sha256": "8bc7c2a1d93daf185f32ecd6483a2e0429a70911eb0a91b1438ac0881c93ddb8",
+      "git_blob": "cc22ba840066ede1bfaae1e1400d891f6a497090"
+    },
+    {
+      "group": "numbers",
+      "path": "assets/paintings/numbers-01.jpg",
+      "commit": "26bc82b0fc09135e85557f21bd5e6f650559f686",
+      "bytes": 1016652,
+      "sha256": "4d913b11e64f99bd5505f747d75f36781b0baabd503f01cb0017471afad6b43e",
+      "git_blob": "38da4e549753f51764c95d4f644330511e8cda47"
+    },
+    {
+      "group": "numbers",
+      "path": "assets/paintings/numbers-02.jpg",
+      "commit": "26bc82b0fc09135e85557f21bd5e6f650559f686",
+      "bytes": 1142034,
+      "sha256": "03f719ef8da617ec9b1f72299f7d520f252f6125fe1808b4c8deb42611196cc2",
+      "git_blob": "496d907c7bc2421f689067dfc45550dab3a05be0"
+    },
+    {
+      "group": "numbers",
+      "path": "assets/paintings/numbers-03.jpg",
+      "commit": "26bc82b0fc09135e85557f21bd5e6f650559f686",
+      "bytes": 943029,
+      "sha256": "61d7ef60140d4eb04eed68c299ae58a16ed03dc697ba95f998ba27e76ebcd7d0",
+      "git_blob": "c022dbf1217e38aa1207ab97c8374e43d51de66a"
+    },
+    {
+      "group": "numbers",
+      "path": "assets/paintings/numbers-04.jpg",
+      "commit": "26bc82b0fc09135e85557f21bd5e6f650559f686",
+      "bytes": 995214,
+      "sha256": "ba8d6ba1372069800b60074cd39fa82e14c9dcd38f15d9de03e1c77dd9218d06",
+      "git_blob": "5ccbe37b23d098201f84b81c89ea3ef101a0dc85"
+    },
+    {
+      "group": "numbers",
+      "path": "assets/numbers-camp-and-departure-order.svg",
+      "commit": "26bc82b0fc09135e85557f21bd5e6f650559f686",
+      "bytes": 19400,
+      "sha256": "9272b3dd7e5496ee3609a2a42dc497ddbc9ff7a3d6749183a6ae0d77db0348bf",
+      "git_blob": "2e56aaf41e9b57e32a138e1c2eee5064175e8f56"
+    },
+    {
+      "group": "numbers",
+      "path": "assets/numbers-levitical-service-and-counts.svg",
+      "commit": "26bc82b0fc09135e85557f21bd5e6f650559f686",
+      "bytes": 20627,
+      "sha256": "758b5fc28e78d2ff1e023a9a0343f6bf20b02a2cd21f17c60656840b6e0ee71b",
+      "git_blob": "11344b34e1e8b4cf4b6c548d790cda7e5ee7ff56"
+    },
+    {
+      "group": "shared",
+      "path": "source/data/TEXT-PCE.txt",
+      "commit": "23982e4bc230ff6d4012480b74a80610a121f6d7",
+      "bytes": 4492936,
+      "sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5",
+      "identical_on_numbers_branch": true,
+      "git_blob": "6d599524ddd617893056b37e66894ac87430d06d"
+    },
+    {
+      "group": "shared",
+      "path": "assets/kjv-data.js",
+      "commit": "23982e4bc230ff6d4012480b74a80610a121f6d7",
+      "bytes": 4409101,
+      "sha256": "bb35796b232a41e23c8e323092873a45889063383ce5d44ebc70a34d4b20e26d",
+      "identical_on_numbers_branch": true,
+      "git_blob": "f64f7f1f820dc53816ebc4fac3afe47feb983f76"
+    },
+    {
+      "group": "shared",
+      "path": "source/data/artwork-plan.json",
+      "commit": "23982e4bc230ff6d4012480b74a80610a121f6d7",
+      "bytes": 239558,
+      "sha256": "8687f3670baa028c4d5020f2a1ba8153bd6ec785e0e05000d0d58a344f850267",
+      "identical_on_numbers_branch": true,
+      "git_blob": "0d4e28f211dbb1edbda361673bb42d2b7f0e9523"
+    },
+    {
+      "group": "shared",
+      "path": "source/data/prophecy-register.json",
+      "commit": "23982e4bc230ff6d4012480b74a80610a121f6d7",
+      "bytes": 723860,
+      "sha256": "8957f1ad1c238a739ace157d789e3fb7c3d1f96beb53439584f3f0b8c80695c6",
+      "identical_on_numbers_branch": true,
+      "git_blob": "f2ce41d1778178ac3d50294585836f0dabde0ec1"
+    },
+    {
+      "group": "shared",
+      "path": "source/scripts/validate-pilot.mjs",
+      "commit": "23982e4bc230ff6d4012480b74a80610a121f6d7",
+      "bytes": 35160,
+      "sha256": "7570968a9635ed95c0386bcca1116672a3a670a9329fc4019c3267b072928c62",
+      "identical_on_numbers_branch": true,
+      "git_blob": "875d460d2803f919effd137461c8fbdabeea4268"
+    },
+    {
+      "group": "shared",
+      "path": "source/scripts/scripture.mjs",
+      "commit": "23982e4bc230ff6d4012480b74a80610a121f6d7",
+      "bytes": 1112,
+      "sha256": "d090114eecbec53138aaa3924ea74702c20856df59f349ff10689c2d0e6cf6b9",
+      "identical_on_numbers_branch": true,
+      "git_blob": "3b4d40cb71f3a3a05ebf796de0b67da5c027a8c8"
+    },
+    {
+      "group": "shared",
+      "path": "assets/app.js",
+      "commit": "23982e4bc230ff6d4012480b74a80610a121f6d7",
+      "bytes": 7180,
+      "sha256": "d1272a6f1bf2013af78d3c5514268b4c5cac4285f84e3f878beb4ae9e731068c",
+      "identical_on_numbers_branch": true,
+      "git_blob": "adbae2eb7d8abdfea4e4ebff378ba5e64a3ed3cb"
+    },
+    {
+      "group": "shared",
+      "path": "assets/style.css",
+      "commit": "23982e4bc230ff6d4012480b74a80610a121f6d7",
+      "bytes": 14602,
+      "sha256": "e41c8cf708f0b1b7af4d8cbc1e9b07ef5afad0773a64dcdb7eeed825bb7960f8",
+      "identical_on_numbers_branch": true,
+      "git_blob": "37e292cf6432721d5c374560595a53aeea18b9fe"
+    },
+    {
+      "group": "shared",
+      "path": "assets/fonts/DejaVuSerif.ttf",
+      "commit": "23982e4bc230ff6d4012480b74a80610a121f6d7",
+      "bytes": 380660,
+      "sha256": "8cb29f7db250ebb2551a6ce2c1e0bfd5a0eb520e9e233370db0493e82e1f36f7",
+      "identical_on_numbers_branch": true,
+      "git_blob": "05f29f400671680a041f69a10d5bf88385e2a83b"
+    },
+    {
+      "group": "shared",
+      "path": "assets/fonts/DejaVuSerif-Bold.ttf",
+      "commit": "23982e4bc230ff6d4012480b74a80610a121f6d7",
+      "bytes": 356668,
+      "sha256": "aac3f559445d23f0f567a243f91f3f6ad6cb4b5cafa1521a3479fffe0637f0bd",
+      "identical_on_numbers_branch": true,
+      "git_blob": "1bc4de42d7e6d4740666fc519395c9053940ba7f"
+    },
+    {
+      "group": "shared",
+      "path": "assets/fonts/DejaVuSerif-Italic.ttf",
+      "commit": "23982e4bc230ff6d4012480b74a80610a121f6d7",
+      "bytes": 346544,
+      "sha256": "d843bf414381dd64b89e6c7c954075657b74168521f02b30e11d308558eda1d2",
+      "identical_on_numbers_branch": true,
+      "git_blob": "90ba0385547b281db721f546671948ae3d453a62"
+    },
+    {
+      "group": "shared",
+      "path": "assets/fonts/DejaVuSans.ttf",
+      "commit": "23982e4bc230ff6d4012480b74a80610a121f6d7",
+      "bytes": 759720,
+      "sha256": "57f73e11f51999432bf7ab22ce55b6f945d5eca1bf824404cfa9ec2e3718c84e",
+      "identical_on_numbers_branch": true,
+      "git_blob": "1728e9ec32bad1522771b4e5d3d05149e7b06a88"
+    },
+    {
+      "group": "shared",
+      "path": "assets/fonts/DejaVuSans-Bold.ttf",
+      "commit": "23982e4bc230ff6d4012480b74a80610a121f6d7",
+      "bytes": 708920,
+      "sha256": "a4c5bc453ca281d90ea079e596da7ae0dfeb5777497c29ec254e76d97ff6f890",
+      "identical_on_numbers_branch": true,
+      "git_blob": "0a7fb3f0407f69c14369e71baeb43e8d0e3a5138"
+    },
+    {
+      "group": "shared",
+      "path": "assets/fonts/LICENSE.txt",
+      "commit": "23982e4bc230ff6d4012480b74a80610a121f6d7",
+      "bytes": 3859,
+      "sha256": "63d3ba759d12804c5b31a9d5940d855c1820d1f5999e6b0872eb1c7ff045fbc9",
+      "identical_on_numbers_branch": true,
+      "git_blob": "b3d93a1235a82213fbc451853317c40e62ed9272"
+    },
+    {
+      "group": "shared",
+      "path": "source/ASSET-CREDITS.md",
+      "commit": "23982e4bc230ff6d4012480b74a80610a121f6d7",
+      "bytes": 4881,
+      "sha256": "427518df65d4a914cc23e5f0354a72bfccf795fa551e46d38e2b39a0a47092ec",
+      "identical_on_numbers_branch": true,
+      "git_blob": "46d039a9c17f97445d570a36fefadca381b09221"
+    },
+    {
+      "group": "shared",
+      "path": "source/package.json",
+      "commit": "23982e4bc230ff6d4012480b74a80610a121f6d7",
+      "bytes": 958,
+      "sha256": "b9defe1ee5c67aeca2ad88b497af0fe4b8eaf6df8662774225eabdde90a8dbb2",
+      "identical_on_numbers_branch": true,
+      "git_blob": "a22ede1e504368123a4d41e70345efdb4e3b6aa3"
+    },
+    {
+      "group": "shared",
+      "path": "source/package-lock.json",
+      "commit": "23982e4bc230ff6d4012480b74a80610a121f6d7",
+      "bytes": 22038,
+      "sha256": "258eb16f60ed6343a6ff61dbb13d15228d48550136e5d0680c3721316779dccf",
+      "identical_on_numbers_branch": true,
+      "git_blob": "7baf2971d68755f2042864082763c79e1492e32f"
+    },
+    {
+      "group": "runtime_and_optional_browser_fallback",
+      "path": ".nvmrc",
+      "commit": "23982e4bc230ff6d4012480b74a80610a121f6d7",
+      "bytes": 8,
+      "sha256": "584f19ccde29925286e32f566a2aa06c89efb4e2eb2bb2fc9ea5d56e2d190ac4",
+      "git_blob": "229b3ce85a631ccd5991b25f75f414171ccc7942"
+    },
+    {
+      "group": "runtime_and_optional_browser_fallback",
+      "path": "source/browser-fallback/package.json",
+      "commit": "23982e4bc230ff6d4012480b74a80610a121f6d7",
+      "bytes": 280,
+      "sha256": "af6ab3519454d5f6498415b90b1cd39bc4371ab339b86d8d765f28988f455f31",
+      "git_blob": "752f81c216a8b4bcc0963fa48447d12d7112acf3"
+    },
+    {
+      "group": "runtime_and_optional_browser_fallback",
+      "path": "source/browser-fallback/package-lock.json",
+      "commit": "23982e4bc230ff6d4012480b74a80610a121f6d7",
+      "bytes": 1099,
+      "sha256": "d3550ddb735821d929625064b92d4d1eb4463e8292199e24d2678c339a7ccb10",
+      "git_blob": "e1f0f8315aff198973ca902f0070c0b7a8336e38"
+    },
+    {
+      "group": "runtime_and_optional_browser_fallback",
+      "path": "source/browser-fallback/executable.mjs",
+      "commit": "23982e4bc230ff6d4012480b74a80610a121f6d7",
+      "bytes": 176,
+      "sha256": "9df37a99872cd3dd500613dfa15ab6df04a43cae9a6680f856e0550a4d4f85bc",
+      "git_blob": "edf109f4c6ef0e51341189d297fb0d4bdfa6f7ce"
+    }
+  ],
+  "historical_validation": {
+    "rerun": false,
+    "statement": "Existing source/visual/production/evaluation evidence retains its historical scope. All 40 configured input identities matched before new build. No unchanged full-guide or integrated-release suite was run; no historical runtime/render is counted as fresh."
+  },
+  "tooling_publication": {
+    "status": "PUBLISHED-INCOMPLETE-CODE-CHECKPOINT",
+    "repository": "bentlema/bible-study-guide",
+    "branch": "tooling/numbers-pilot-scripture-navigation-01-04",
+    "commit": "65dd1aba10f92d595a2d646888fa03f2b0986c16",
+    "parent": "245a0244fffffa51588e99605d53156429cf9b88",
+    "tree": "a3faa11ba48b5ef77a4a30347f93c9c97647af2c",
+    "local_reviewed_sibling": "1685d238de13bcc4144016a0d6ac2cb18b7edf0f",
+    "same_parent_and_tree": true,
+    "expected_absence_verified": true,
+    "expected_head": "245a0244fffffa51588e99605d53156429cf9b88",
+    "force": false,
+    "files": [
+      {
+        "path": "source/scripts/build-pilot.mjs",
+        "bytes": 48507,
+        "sha256": "ed8936127dfc89c503a853e306f8dab433ffeeda5f864b6f7ce66b1ab179c4f0",
+        "git_blob": "c486a0471e6cfc79d93b44af9384bee83c7196ab",
+        "remote_bytes_equal_reviewed": true
+      },
+      {
+        "path": "source/scripts/check-pilot-offline.mjs",
+        "bytes": 33307,
+        "sha256": "b4992a3a032b08afa83b05d07acd7a80394990509c67a2dfbac5db9a9c5f6727",
+        "git_blob": "109ec4996b7f4cf4b7d4bd6e43f424f88f4ad0ed",
+        "remote_bytes_equal_reviewed": true
+      },
+      {
+        "path": "source/scripts/tests/build-pilot.test.mjs",
+        "bytes": 26158,
+        "sha256": "76f6106fd414bdc05d1e498c8245e508a15c6f0e8217f30a26b94e3bb6097c5d",
+        "git_blob": "f7fd53e162422e373ef4bb06b4bde00d812378db",
+        "remote_bytes_equal_reviewed": true
+      },
+      {
+        "path": "source/pilots/pilot.css",
+        "bytes": 10671,
+        "sha256": "bf120008a37128545a29e80b398f790d91e9caa838fa817aa31023b6036d96b8",
+        "git_blob": "19a1f7fe3c447d4c8bae83c54452edc69c01d536",
+        "remote_bytes_equal_reviewed": true
+      }
+    ],
+    "published_ref": {
+      "ref": "refs/heads/tooling/numbers-pilot-scripture-navigation-01-04",
+      "node_id": "REF_kwDOWHWUZtoAO3JlZnMvaGVhZHMvdG9vbGluZy9udW1iZXJzLXBpbG90LXNjcmlwdHVyZS1uYXZpZ2F0aW9uLTAxLTA0",
+      "url": "https://api.github.com/repos/bentlema/bible-study-guide/git/refs/heads/tooling/numbers-pilot-scripture-navigation-01-04",
+      "object": {
+        "sha": "65dd1aba10f92d595a2d646888fa03f2b0986c16",
+        "type": "commit",
+        "url": "https://api.github.com/repos/bentlema/bible-study-guide/git/commits/65dd1aba10f92d595a2d646888fa03f2b0986c16"
+      }
+    },
+    "main_still_at": "245a0244fffffa51588e99605d53156429cf9b88",
+    "reader_accepted": false,
+    "reader_delivered": false
+  },
+  "independent_tooling_publication_review": {
+    "schema_version": 1,
+    "reviewer": "/root/preservation_audit",
+    "observed_at_utc": "2026-12-05T23:46:41.689839+00:00",
+    "status": "PASS-published-incomplete-code-checkpoint",
+    "branch": "tooling/numbers-pilot-scripture-navigation-01-04",
+    "published_commit": "65dd1aba10f92d595a2d646888fa03f2b0986c16",
+    "parent": "245a0244fffffa51588e99605d53156429cf9b88",
+    "tree": "a3faa11ba48b5ef77a4a30347f93c9c97647af2c",
+    "retained_local_sibling": "1685d238de13bcc4144016a0d6ac2cb18b7edf0f",
+    "checks": [
+      {
+        "name": "Live GitHub tooling ref names the actual published checkpoint",
+        "passed": true,
+        "detail": null
+      },
+      {
+        "name": "Live GitHub commit has exact expected parent and reviewed tree",
+        "passed": true,
+        "detail": null
+      },
+      {
+        "name": "Live GitHub tree is complete and matches the reviewed tree",
+        "passed": true,
+        "detail": null
+      },
+      {
+        "name": "Local retained and published commits remain distinct same-parent same-tree siblings",
+        "passed": true,
+        "detail": null
+      },
+      {
+        "name": "Published change contains exactly the four implementation paths",
+        "passed": true,
+        "detail": null
+      },
+      {
+        "name": "Each actual published blob is byte-identical to independently reviewed local source and live API identity",
+        "passed": true,
+        "detail": [
+          {
+            "path": "source/scripts/build-pilot.mjs",
+            "bytes": 48507,
+            "sha256": "ed8936127dfc89c503a853e306f8dab433ffeeda5f864b6f7ce66b1ab179c4f0",
+            "git_blob": "c486a0471e6cfc79d93b44af9384bee83c7196ab",
+            "matches_reviewed": true,
+            "matches_live_api_blob": true,
+            "matches_publisher_receipt": true
+          },
+          {
+            "path": "source/scripts/check-pilot-offline.mjs",
+            "bytes": 33307,
+            "sha256": "b4992a3a032b08afa83b05d07acd7a80394990509c67a2dfbac5db9a9c5f6727",
+            "git_blob": "109ec4996b7f4cf4b7d4bd6e43f424f88f4ad0ed",
+            "matches_reviewed": true,
+            "matches_live_api_blob": true,
+            "matches_publisher_receipt": true
+          },
+          {
+            "path": "source/scripts/tests/build-pilot.test.mjs",
+            "bytes": 26158,
+            "sha256": "76f6106fd414bdc05d1e498c8245e508a15c6f0e8217f30a26b94e3bb6097c5d",
+            "git_blob": "f7fd53e162422e373ef4bb06b4bde00d812378db",
+            "matches_reviewed": true,
+            "matches_live_api_blob": true,
+            "matches_publisher_receipt": true
+          },
+          {
+            "path": "source/pilots/pilot.css",
+            "bytes": 10671,
+            "sha256": "bf120008a37128545a29e80b398f790d91e9caa838fa817aa31023b6036d96b8",
+            "git_blob": "19a1f7fe3c447d4c8bae83c54452edc69c01d536",
+            "matches_reviewed": true,
+            "matches_live_api_blob": true,
+            "matches_publisher_receipt": true
+          }
+        ]
+      },
+      {
+        "name": "Publisher byte-verification receipt is consistent with independent blob checks",
+        "passed": true,
+        "detail": null
+      },
+      {
+        "name": "Independent post-tooling preservation audit has zero failures and only the new authorized remote head",
+        "passed": true,
+        "detail": {
+          "report": "post-tooling-preservation-comparison.json",
+          "sha256": "bffe6b721acccf9f567bd52ee7b431e40d975e0c01e384ece588049f9f6242b6",
+          "scope_checks": 59,
+          "not_added_to_publication_count": true
+        }
+      }
+    ],
+    "passed": 8,
+    "failed": 0,
+    "publication_method_record": {
+      "source": "Coordinator published-tooling.json receipt; independently checked resulting state and file identities, not a second publication attempt.",
+      "expected_absence_verified": true,
+      "expected_head": "245a0244fffffa51588e99605d53156429cf9b88",
+      "force": false
+    },
+    "limits": [
+      "Main remains at 245a0244fffffa51588e99605d53156429cf9b88 at this inspection; documentation checkpoint is pending.",
+      "Publication of this incomplete code branch does not accept or deliver a revised reader. All runtime/rendered-layout gates remain unmet.",
+      "Static content tests were not rerun for this publication check; exact tree equality establishes implementation identity with the reviewed local sibling."
+    ]
+  },
+  "post_tooling_preservation": {
+    "record": {
+      "path": "preservation/post-tooling-preservation-comparison.json",
+      "bytes": 24882,
+      "sha256": "bffe6b721acccf9f567bd52ee7b431e40d975e0c01e384ece588049f9f6242b6"
+    },
+    "passed": 59,
+    "failed": 0,
+    "scope": "After candidate tooling publication; before coordinator documentation publication"
+  },
+  "local_candidate": {
+    "commit": "1685d238de13bcc4144016a0d6ac2cb18b7edf0f",
+    "tree": "a3faa11ba48b5ef77a4a30347f93c9c97647af2c",
+    "metadata": {
+      "build_date": "2026-12-05",
+      "tooling_commit": "1685d238de13bcc4144016a0d6ac2cb18b7edf0f",
+      "tooling_tree": "a3faa11ba48b5ef77a4a30347f93c9c97647af2c",
+      "tooling_status": "local-reviewed-candidate",
+      "unresolved_gates": [
+        "Fresh network-blocked browser behavior/focus/resources/errors/overflow/Back at 1440x1000 and 390x844: UNMET (permitted runtime unavailable; no bypass).",
+        "Separately named independent rendered-layout inspection of changed controls at both sizes: UNMET.",
+        "Fresh relocated-output offline browser checks: UNMET.",
+        "Revised-reader acceptance and verified durable delivery: NOT PERFORMED."
+      ]
+    },
+    "html": {
+      "bytes": 880333,
+      "sha256": "d32f01ac10d72a8924babcf85430aa8fae7f0d0a64ad073c36bf232eda7332ab"
+    },
+    "payload": [
+      {
+        "path": "ASSET-CREDITS.md",
+        "bytes": 4881,
+        "sha256": "427518df65d4a914cc23e5f0354a72bfccf795fa551e46d38e2b39a0a47092ec"
+      },
+      {
+        "path": "Numbers-01-04-Pilot.html",
+        "bytes": 880333,
+        "sha256": "d32f01ac10d72a8924babcf85430aa8fae7f0d0a64ad073c36bf232eda7332ab"
+      },
+      {
+        "path": "PILOT-PROVENANCE.json",
+        "bytes": 30950,
+        "sha256": "c09353a98e1c9cc1ecf5feff57225b77fa165550ce8d360976629458a998fafe"
+      },
+      {
+        "path": "README.txt",
+        "bytes": 2914,
+        "sha256": "433a25edd6d053f5a3962b72a96a4106ce390c2752639d55a768cbc0e11b0389"
+      },
+      {
+        "path": "SHA256SUMS.txt",
+        "bytes": 1702,
+        "sha256": "5e7b9279cf28b3ccc111e3b1067dc72befdbebb9f446ab621e3625c71498c8d6"
+      },
+      {
+        "path": "assets/fonts/DejaVuSans-Bold.ttf",
+        "bytes": 708920,
+        "sha256": "a4c5bc453ca281d90ea079e596da7ae0dfeb5777497c29ec254e76d97ff6f890"
+      },
+      {
+        "path": "assets/fonts/DejaVuSans.ttf",
+        "bytes": 759720,
+        "sha256": "57f73e11f51999432bf7ab22ce55b6f945d5eca1bf824404cfa9ec2e3718c84e"
+      },
+      {
+        "path": "assets/fonts/DejaVuSerif-Bold.ttf",
+        "bytes": 356668,
+        "sha256": "aac3f559445d23f0f567a243f91f3f6ad6cb4b5cafa1521a3479fffe0637f0bd"
+      },
+      {
+        "path": "assets/fonts/DejaVuSerif-Italic.ttf",
+        "bytes": 346544,
+        "sha256": "d843bf414381dd64b89e6c7c954075657b74168521f02b30e11d308558eda1d2"
+      },
+      {
+        "path": "assets/fonts/DejaVuSerif.ttf",
+        "bytes": 380660,
+        "sha256": "8cb29f7db250ebb2551a6ce2c1e0bfd5a0eb520e9e233370db0493e82e1f36f7"
+      },
+      {
+        "path": "assets/fonts/LICENSE.txt",
+        "bytes": 3859,
+        "sha256": "63d3ba759d12804c5b31a9d5940d855c1820d1f5999e6b0872eb1c7ff045fbc9"
+      },
+      {
+        "path": "assets/numbers-camp-and-departure-order.svg",
+        "bytes": 19400,
+        "sha256": "9272b3dd7e5496ee3609a2a42dc497ddbc9ff7a3d6749183a6ae0d77db0348bf"
+      },
+      {
+        "path": "assets/numbers-levitical-service-and-counts.svg",
+        "bytes": 20627,
+        "sha256": "758b5fc28e78d2ff1e023a9a0343f6bf20b02a2cd21f17c60656840b6e0ee71b"
+      },
+      {
+        "path": "assets/paintings/numbers-01.jpg",
+        "bytes": 1016652,
+        "sha256": "4d913b11e64f99bd5505f747d75f36781b0baabd503f01cb0017471afad6b43e"
+      },
+      {
+        "path": "assets/paintings/numbers-02.jpg",
+        "bytes": 1142034,
+        "sha256": "03f719ef8da617ec9b1f72299f7d520f252f6125fe1808b4c8deb42611196cc2"
+      },
+      {
+        "path": "assets/paintings/numbers-03.jpg",
+        "bytes": 943029,
+        "sha256": "61d7ef60140d4eb04eed68c299ae58a16ed03dc697ba95f998ba27e76ebcd7d0"
+      },
+      {
+        "path": "assets/paintings/numbers-04.jpg",
+        "bytes": 995214,
+        "sha256": "ba8d6ba1372069800b60074cd39fa82e14c9dcd38f15d9de03e1c77dd9218d06"
+      },
+      {
+        "path": "assets/pilot.css",
+        "bytes": 10671,
+        "sha256": "bf120008a37128545a29e80b398f790d91e9caa838fa817aa31023b6036d96b8"
+      },
+      {
+        "path": "assets/style.css",
+        "bytes": 14602,
+        "sha256": "e41c8cf708f0b1b7af4d8cbc1e9b07ef5afad0773a64dcdb7eeed825bb7960f8"
+      }
+    ],
+    "accepted": false,
+    "uploaded": false,
+    "delivered": false,
+    "same_tree_as_published_tooling": true,
+    "not_silently_relabelled_as_published_commit": true
+  },
+  "navigation": {
+    "original_occurrences": 306,
+    "punctuation_inventory": {
+      "semicolon": 28,
+      "same_chapter_comma": 7,
+      "named_book_comma": 1,
+      "total": 36,
+      "exhaustive_semantic_classification": false
+    },
+    "multi_group_occurrences": 37,
+    "additional_non_inventory_case": "reference-250: Numbers 1:1-4:49",
+    "total_resolved_passage_groups": 367,
+    "added_passage_links": 98,
+    "citation_verse_returns_checked": 4132,
+    "original_fragment_ids": 937,
+    "candidate_unique_fragment_ids": 1036,
+    "original_ambiguous_menus": 33,
+    "remaining_ambiguous_menus_static": 0,
+    "chapter_index_groups": 38,
+    "complete_assigned_index_groups": 4,
+    "supporting_index_groups": 34,
+    "reference_grammar_changed": false,
+    "original_configuration_changed": false,
+    "NUM-PRES-001": "implemented/static checks pass; runtime acceptance pending",
+    "NUM-PRES-002": "implemented/static checks pass; runtime acceptance pending",
+    "NUM-PRES-003": "excluded/unassigned"
+  },
+  "fresh_focused_tests": {
+    "scope": "Changed compiler and affected isolation/navigation tests; no browser launched",
+    "passed": 28,
+    "failed": 0,
+    "skipped": 0,
+    "log": {
+      "bytes": 2506,
+      "sha256": "ac6740146ae2034568d038c96e0424c4c98a29344f559152fd17788f1a2b9f2c"
+    }
+  },
+  "fresh_coordinator_static_comparison": {
+    "scope": "Fresh independent static output/content comparison; no browser or layout acceptance",
+    "status": "PASS",
+    "checks_passed": 35,
+    "checks_failed": 0,
+    "baseline_html": {
+      "bytes": 367075,
+      "sha256": "cf3eeec5134825e87b9789db569be540a96e89600298ad8d5535f2e726c6ace2"
+    },
+    "candidate_html": {
+      "bytes": 880333,
+      "sha256": "d32f01ac10d72a8924babcf85430aa8fae7f0d0a64ad073c36bf232eda7332ab"
+    },
+    "candidate_payload": [
+      {
+        "path": "ASSET-CREDITS.md",
+        "bytes": 4881,
+        "sha256": "427518df65d4a914cc23e5f0354a72bfccf795fa551e46d38e2b39a0a47092ec"
+      },
+      {
+        "path": "Numbers-01-04-Pilot.html",
+        "bytes": 880333,
+        "sha256": "d32f01ac10d72a8924babcf85430aa8fae7f0d0a64ad073c36bf232eda7332ab"
+      },
+      {
+        "path": "PILOT-PROVENANCE.json",
+        "bytes": 30950,
+        "sha256": "c09353a98e1c9cc1ecf5feff57225b77fa165550ce8d360976629458a998fafe"
+      },
+      {
+        "path": "README.txt",
+        "bytes": 2914,
+        "sha256": "433a25edd6d053f5a3962b72a96a4106ce390c2752639d55a768cbc0e11b0389"
+      },
+      {
+        "path": "SHA256SUMS.txt",
+        "bytes": 1702,
+        "sha256": "5e7b9279cf28b3ccc111e3b1067dc72befdbebb9f446ab621e3625c71498c8d6"
+      },
+      {
+        "path": "assets/fonts/DejaVuSans-Bold.ttf",
+        "bytes": 708920,
+        "sha256": "a4c5bc453ca281d90ea079e596da7ae0dfeb5777497c29ec254e76d97ff6f890"
+      },
+      {
+        "path": "assets/fonts/DejaVuSans.ttf",
+        "bytes": 759720,
+        "sha256": "57f73e11f51999432bf7ab22ce55b6f945d5eca1bf824404cfa9ec2e3718c84e"
+      },
+      {
+        "path": "assets/fonts/DejaVuSerif-Bold.ttf",
+        "bytes": 356668,
+        "sha256": "aac3f559445d23f0f567a243f91f3f6ad6cb4b5cafa1521a3479fffe0637f0bd"
+      },
+      {
+        "path": "assets/fonts/DejaVuSerif-Italic.ttf",
+        "bytes": 346544,
+        "sha256": "d843bf414381dd64b89e6c7c954075657b74168521f02b30e11d308558eda1d2"
+      },
+      {
+        "path": "assets/fonts/DejaVuSerif.ttf",
+        "bytes": 380660,
+        "sha256": "8cb29f7db250ebb2551a6ce2c1e0bfd5a0eb520e9e233370db0493e82e1f36f7"
+      },
+      {
+        "path": "assets/fonts/LICENSE.txt",
+        "bytes": 3859,
+        "sha256": "63d3ba759d12804c5b31a9d5940d855c1820d1f5999e6b0872eb1c7ff045fbc9"
+      },
+      {
+        "path": "assets/numbers-camp-and-departure-order.svg",
+        "bytes": 19400,
+        "sha256": "9272b3dd7e5496ee3609a2a42dc497ddbc9ff7a3d6749183a6ae0d77db0348bf"
+      },
+      {
+        "path": "assets/numbers-levitical-service-and-counts.svg",
+        "bytes": 20627,
+        "sha256": "758b5fc28e78d2ff1e023a9a0343f6bf20b02a2cd21f17c60656840b6e0ee71b"
+      },
+      {
+        "path": "assets/paintings/numbers-01.jpg",
+        "bytes": 1016652,
+        "sha256": "4d913b11e64f99bd5505f747d75f36781b0baabd503f01cb0017471afad6b43e"
+      },
+      {
+        "path": "assets/paintings/numbers-02.jpg",
+        "bytes": 1142034,
+        "sha256": "03f719ef8da617ec9b1f72299f7d520f252f6125fe1808b4c8deb42611196cc2"
+      },
+      {
+        "path": "assets/paintings/numbers-03.jpg",
+        "bytes": 943029,
+        "sha256": "61d7ef60140d4eb04eed68c299ae58a16ed03dc697ba95f998ba27e76ebcd7d0"
+      },
+      {
+        "path": "assets/paintings/numbers-04.jpg",
+        "bytes": 995214,
+        "sha256": "ba8d6ba1372069800b60074cd39fa82e14c9dcd38f15d9de03e1c77dd9218d06"
+      },
+      {
+        "path": "assets/pilot.css",
+        "bytes": 10671,
+        "sha256": "bf120008a37128545a29e80b398f790d91e9caa838fa817aa31023b6036d96b8"
+      },
+      {
+        "path": "assets/style.css",
+        "bytes": 14602,
+        "sha256": "e41c8cf708f0b1b7af4d8cbc1e9b07ef5afad0773a64dcdb7eeed825bb7960f8"
+      }
+    ],
+    "reference_passage_groups": {
+      "reference-1": 1,
+      "reference-2": 1,
+      "reference-3": 1,
+      "reference-4": 1,
+      "reference-5": 1,
+      "reference-6": 1,
+      "reference-7": 1,
+      "reference-8": 1,
+      "reference-9": 1,
+      "reference-10": 1,
+      "reference-11": 1,
+      "reference-12": 1,
+      "reference-13": 1,
+      "reference-14": 2,
+      "reference-15": 1,
+      "reference-16": 1,
+      "reference-17": 1,
+      "reference-18": 1,
+      "reference-19": 1,
+      "reference-20": 1,
+      "reference-21": 1,
+      "reference-22": 1,
+      "reference-23": 1,
+      "reference-24": 1,
+      "reference-25": 1,
+      "reference-26": 1,
+      "reference-27": 1,
+      "reference-28": 1,
+      "reference-29": 1,
+      "reference-30": 1,
+      "reference-31": 1,
+      "reference-32": 1,
+      "reference-33": 1,
+      "reference-34": 1,
+      "reference-35": 1,
+      "reference-36": 2,
+      "reference-37": 1,
+      "reference-38": 1,
+      "reference-39": 1,
+      "reference-40": 1,
+      "reference-41": 1,
+      "reference-42": 1,
+      "reference-43": 1,
+      "reference-44": 1,
+      "reference-45": 1,
+      "reference-46": 1,
+      "reference-47": 2,
+      "reference-48": 1,
+      "reference-49": 4,
+      "reference-50": 4,
+      "reference-51": 2,
+      "reference-52": 2,
+      "reference-53": 1,
+      "reference-54": 1,
+      "reference-55": 1,
+      "reference-56": 1,
+      "reference-57": 1,
+      "reference-58": 1,
+      "reference-59": 1,
+      "reference-60": 1,
+      "reference-61": 1,
+      "reference-62": 1,
+      "reference-63": 1,
+      "reference-64": 1,
+      "reference-65": 1,
+      "reference-66": 1,
+      "reference-67": 1,
+      "reference-68": 1,
+      "reference-69": 1,
+      "reference-70": 1,
+      "reference-71": 1,
+      "reference-72": 1,
+      "reference-73": 1,
+      "reference-74": 1,
+      "reference-75": 1,
+      "reference-76": 1,
+      "reference-77": 1,
+      "reference-78": 1,
+      "reference-79": 1,
+      "reference-80": 2,
+      "reference-81": 2,
+      "reference-82": 1,
+      "reference-83": 1,
+      "reference-84": 1,
+      "reference-85": 1,
+      "reference-86": 1,
+      "reference-87": 1,
+      "reference-88": 2,
+      "reference-89": 1,
+      "reference-90": 1,
+      "reference-91": 1,
+      "reference-92": 1,
+      "reference-93": 1,
+      "reference-94": 1,
+      "reference-95": 1,
+      "reference-96": 2,
+      "reference-97": 2,
+      "reference-98": 2,
+      "reference-99": 2,
+      "reference-100": 3,
+      "reference-101": 1,
+      "reference-102": 1,
+      "reference-103": 1,
+      "reference-104": 1,
+      "reference-105": 1,
+      "reference-106": 1,
+      "reference-107": 1,
+      "reference-108": 1,
+      "reference-109": 1,
+      "reference-110": 1,
+      "reference-111": 1,
+      "reference-112": 1,
+      "reference-113": 1,
+      "reference-114": 1,
+      "reference-115": 1,
+      "reference-116": 1,
+      "reference-117": 1,
+      "reference-118": 1,
+      "reference-119": 1,
+      "reference-120": 1,
+      "reference-121": 1,
+      "reference-122": 1,
+      "reference-123": 1,
+      "reference-124": 1,
+      "reference-125": 1,
+      "reference-126": 1,
+      "reference-127": 1,
+      "reference-128": 1,
+      "reference-129": 1,
+      "reference-130": 1,
+      "reference-131": 1,
+      "reference-132": 1,
+      "reference-133": 1,
+      "reference-134": 1,
+      "reference-135": 1,
+      "reference-136": 1,
+      "reference-137": 1,
+      "reference-138": 1,
+      "reference-139": 1,
+      "reference-140": 1,
+      "reference-141": 2,
+      "reference-142": 1,
+      "reference-143": 1,
+      "reference-144": 1,
+      "reference-145": 1,
+      "reference-146": 1,
+      "reference-147": 1,
+      "reference-148": 1,
+      "reference-149": 2,
+      "reference-150": 2,
+      "reference-151": 1,
+      "reference-152": 1,
+      "reference-153": 1,
+      "reference-154": 1,
+      "reference-155": 3,
+      "reference-156": 1,
+      "reference-157": 2,
+      "reference-158": 1,
+      "reference-159": 3,
+      "reference-160": 1,
+      "reference-161": 1,
+      "reference-162": 1,
+      "reference-163": 1,
+      "reference-164": 1,
+      "reference-165": 1,
+      "reference-166": 1,
+      "reference-167": 1,
+      "reference-168": 1,
+      "reference-169": 1,
+      "reference-170": 1,
+      "reference-171": 1,
+      "reference-172": 1,
+      "reference-173": 1,
+      "reference-174": 1,
+      "reference-175": 1,
+      "reference-176": 1,
+      "reference-177": 1,
+      "reference-178": 1,
+      "reference-179": 1,
+      "reference-180": 1,
+      "reference-181": 1,
+      "reference-182": 1,
+      "reference-183": 1,
+      "reference-184": 1,
+      "reference-185": 1,
+      "reference-186": 1,
+      "reference-187": 1,
+      "reference-188": 1,
+      "reference-189": 1,
+      "reference-190": 1,
+      "reference-191": 1,
+      "reference-192": 1,
+      "reference-193": 1,
+      "reference-194": 1,
+      "reference-195": 2,
+      "reference-196": 2,
+      "reference-197": 1,
+      "reference-198": 1,
+      "reference-199": 1,
+      "reference-200": 1,
+      "reference-201": 1,
+      "reference-202": 1,
+      "reference-203": 1,
+      "reference-204": 1,
+      "reference-205": 1,
+      "reference-206": 1,
+      "reference-207": 1,
+      "reference-208": 1,
+      "reference-209": 2,
+      "reference-210": 1,
+      "reference-211": 1,
+      "reference-212": 1,
+      "reference-213": 1,
+      "reference-214": 1,
+      "reference-215": 2,
+      "reference-216": 3,
+      "reference-217": 2,
+      "reference-218": 1,
+      "reference-219": 5,
+      "reference-220": 1,
+      "reference-221": 1,
+      "reference-222": 1,
+      "reference-223": 1,
+      "reference-224": 1,
+      "reference-225": 1,
+      "reference-226": 1,
+      "reference-227": 1,
+      "reference-228": 1,
+      "reference-229": 1,
+      "reference-230": 1,
+      "reference-231": 5,
+      "reference-232": 1,
+      "reference-233": 4,
+      "reference-234": 1,
+      "reference-235": 3,
+      "reference-236": 1,
+      "reference-237": 1,
+      "reference-238": 1,
+      "reference-239": 1,
+      "reference-240": 4,
+      "reference-241": 1,
+      "reference-242": 1,
+      "reference-243": 1,
+      "reference-244": 1,
+      "reference-245": 4,
+      "reference-246": 1,
+      "reference-247": 1,
+      "reference-248": 3,
+      "reference-249": 1,
+      "reference-250": 4,
+      "reference-251": 1,
+      "reference-252": 1,
+      "reference-253": 1,
+      "reference-254": 1,
+      "reference-255": 1,
+      "reference-256": 1,
+      "reference-257": 1,
+      "reference-258": 1,
+      "reference-259": 1,
+      "reference-260": 1,
+      "reference-261": 1,
+      "reference-262": 1,
+      "reference-263": 1,
+      "reference-264": 1,
+      "reference-265": 1,
+      "reference-266": 1,
+      "reference-267": 1,
+      "reference-268": 1,
+      "reference-269": 1,
+      "reference-270": 1,
+      "reference-271": 1,
+      "reference-272": 1,
+      "reference-273": 1,
+      "reference-274": 1,
+      "reference-275": 1,
+      "reference-276": 1,
+      "reference-277": 1,
+      "reference-278": 1,
+      "reference-279": 1,
+      "reference-280": 1,
+      "reference-281": 1,
+      "reference-282": 1,
+      "reference-283": 1,
+      "reference-284": 1,
+      "reference-285": 1,
+      "reference-286": 1,
+      "reference-287": 1,
+      "reference-288": 1,
+      "reference-289": 1,
+      "reference-290": 1,
+      "reference-291": 1,
+      "reference-292": 1,
+      "reference-293": 1,
+      "reference-294": 1,
+      "reference-295": 1,
+      "reference-296": 1,
+      "reference-297": 2,
+      "reference-298": 1,
+      "reference-299": 2,
+      "reference-300": 1,
+      "reference-301": 1,
+      "reference-302": 1,
+      "reference-303": 1,
+      "reference-304": 1,
+      "reference-305": 1,
+      "reference-306": 1
+    },
+    "checks": [
+      {
+        "check": "Raw generated anchors are non-nested and balanced",
+        "status": "PASS",
+        "evidence": []
+      },
+      {
+        "check": "Every original fragment ID remains present",
+        "status": "PASS",
+        "evidence": {
+          "original": 937,
+          "missing": []
+        }
+      },
+      {
+        "check": "All candidate IDs are unique",
+        "status": "PASS",
+        "evidence": {
+          "candidate": 1036
+        }
+      },
+      {
+        "check": "All local fragment destinations exist",
+        "status": "PASS",
+        "evidence": []
+      },
+      {
+        "check": "All 306 original citations retain exact wording, destinations and ordered resolved coverage",
+        "status": "PASS",
+        "evidence": []
+      },
+      {
+        "check": "Passage choices exactly partition baseline resolved coverage in original citation order",
+        "status": "PASS",
+        "evidence": {
+          "multiple_group_citations": 37,
+          "passage_groups": 367,
+          "errors": []
+        }
+      },
+      {
+        "check": "All 36 delimiter-bearing occurrences receive their complete passage choices",
+        "status": "PASS",
+        "evidence": [
+          "reference-14",
+          "reference-36",
+          "reference-47",
+          "reference-49",
+          "reference-50",
+          "reference-51",
+          "reference-52",
+          "reference-80",
+          "reference-81",
+          "reference-88",
+          "reference-96",
+          "reference-97",
+          "reference-98",
+          "reference-99",
+          "reference-100",
+          "reference-141",
+          "reference-149",
+          "reference-150",
+          "reference-155",
+          "reference-157",
+          "reference-159",
+          "reference-195",
+          "reference-196",
+          "reference-209",
+          "reference-215",
+          "reference-216",
+          "reference-217",
+          "reference-219",
+          "reference-231",
+          "reference-233",
+          "reference-235",
+          "reference-240",
+          "reference-245",
+          "reference-248",
+          "reference-297",
+          "reference-299"
+        ]
+      },
+      {
+        "check": "Every verse in every original citation returns to its exact occurrence",
+        "status": "PASS",
+        "evidence": {
+          "checked_citation_verse_pairs": 4132,
+          "errors": []
+        }
+      },
+      {
+        "check": "All 33 originally ambiguous menus corrected; no visible or accessible label ambiguities anywhere",
+        "status": "PASS",
+        "evidence": {
+          "original_ambiguous_ids": [
+            "verse-3-10-1",
+            "verse-4-1-1",
+            "verse-4-1-5",
+            "verse-4-1-14",
+            "verse-4-1-17",
+            "verse-4-1-20",
+            "verse-4-1-44",
+            "verse-4-1-47",
+            "verse-4-1-54",
+            "verse-4-2-1",
+            "verse-4-2-3",
+            "verse-4-2-10",
+            "verse-4-2-17",
+            "verse-4-2-32",
+            "verse-4-3-1",
+            "verse-4-3-5",
+            "verse-4-3-11",
+            "verse-4-3-14",
+            "verse-4-3-21",
+            "verse-4-3-33",
+            "verse-4-3-49",
+            "verse-4-4-1",
+            "verse-4-4-5",
+            "verse-4-4-15",
+            "verse-4-4-21",
+            "verse-4-4-29",
+            "verse-4-8-1",
+            "verse-4-10-17",
+            "verse-4-10-20",
+            "verse-4-14-26",
+            "verse-10-6-6",
+            "verse-46-12-14",
+            "verse-58-9-1"
+          ],
+          "candidate_ambiguous_ids": []
+        }
+      },
+      {
+        "check": "Contextual stable occurrence labels at Numbers 1:1",
+        "status": "PASS",
+        "evidence": [
+          {
+            "href": "#reference-1",
+            "label": "Chapter 1 painting · citation 1 — Numbers 1:1-19"
+          },
+          {
+            "href": "#reference-2",
+            "label": "Chapter 1 — Numbers 1: Counted for service before the LORD · citation 2 — Numbers 1"
+          },
+          {
+            "href": "#reference-3",
+            "label": "Chapter 1 — Reading map · citation 3 — Numbers 1:1–4"
+          },
+          {
+            "href": "#reference-12",
+            "label": "Chapter 1 — A redeemed people prepares to move · citation 12 — Numbers 1:1"
+          },
+          {
+            "href": "#reference-41",
+            "label": "Chapter 1 — Difficult passages and questions · citation 41 — Numbers 1"
+          },
+          {
+            "href": "#reference-44",
+            "label": "Chapter 1 — Prophecy and Messianic connections · citation 44 — Numbers 1:1–46"
+          },
+          {
+            "href": "#reference-54",
+            "label": "Chapter 1 — Source notes · citation 54 — Numbers 1"
+          },
+          {
+            "href": "#reference-55",
+            "label": "Chapter 1 — Source notes · citation 55 — Numbers 1"
+          },
+          {
+            "href": "#reference-245",
+            "label": "NUM-REV-010 · citation 245 — Exodus 30:11-16; Exodus 38:25-28; Numbers 1:1-3; Numbers 1:44-46"
+          },
+          {
+            "href": "#reference-246",
+            "label": "NUM-REV-010 · citation 246 — Numbers 1"
+          },
+          {
+            "href": "#reference-250",
+            "label": "NUM-01-04-KJV · citation 250 — Numbers 1:1-4:49"
+          },
+          {
+            "href": "#reference-251",
+            "label": "NUM-01-04-KJV · citation 251 — Numbers 1:1-54"
+          }
+        ]
+      },
+      {
+        "check": "Contextual stable occurrence labels at Numbers 2:1",
+        "status": "PASS",
+        "evidence": [
+          {
+            "href": "#reference-62",
+            "label": "Chapter 2 painting · citation 62 — Numbers 2:1-34"
+          },
+          {
+            "href": "#reference-63",
+            "label": "Chapter 2 — Numbers 2: A people ordered around God's dwelling · citation 63 — Numbers 2"
+          },
+          {
+            "href": "#reference-64",
+            "label": "Chapter 2 — Reading map · citation 64 — Numbers 2:1–2"
+          },
+          {
+            "href": "#reference-71",
+            "label": "Chapter 2 — The center determines the arrangement · citation 71 — Numbers 2:1–2"
+          },
+          {
+            "href": "#reference-82",
+            "label": "Chapter 2 — Judah's prominence and the limits of a visual reconstruction · citation 82 — Numbers 2"
+          },
+          {
+            "href": "#reference-83",
+            "label": "Chapter 2 — Judah's prominence and the limits of a visual reconstruction · citation 83 — Numbers 2"
+          },
+          {
+            "href": "#reference-88",
+            "label": "Chapter 2 — Prophecy and Messianic connections · citation 88 — Numbers 2:1–2, 17"
+          },
+          {
+            "href": "#reference-103",
+            "label": "Chapter 2 — Source notes · citation 103 — Numbers 2"
+          },
+          {
+            "href": "#reference-105",
+            "label": "Chapter 2 — Source notes · citation 105 — Numbers 2"
+          },
+          {
+            "href": "#reference-106",
+            "label": "Chapter 2 diagram · citation 106 — Numbers 2"
+          },
+          {
+            "href": "#reference-108",
+            "label": "Chapter 2 diagram · citation 108 — Numbers 2:1-34"
+          },
+          {
+            "href": "#reference-160",
+            "label": "Chapter 3 diagram · citation 160 — Numbers 2"
+          },
+          {
+            "href": "#reference-162",
+            "label": "Chapter 3 diagram · citation 162 — Numbers 2:1-34"
+          },
+          {
+            "href": "#reference-250",
+            "label": "NUM-01-04-KJV · citation 250 — Numbers 1:1-4:49"
+          },
+          {
+            "href": "#reference-252",
+            "label": "NUM-01-04-KJV · citation 252 — Numbers 2:1-34"
+          },
+          {
+            "href": "#reference-290",
+            "label": "NUM-01-04-MISSLER-CAMP · citation 290 — Numbers 2"
+          },
+          {
+            "href": "#reference-291",
+            "label": "NUM-01-04-MISSLER-CAMP · citation 291 — Numbers 2"
+          },
+          {
+            "href": "#reference-296",
+            "label": "NUM-COMP-003 · citation 296 — Numbers 2:1-34"
+          },
+          {
+            "href": "#reference-300",
+            "label": "NUM-COMP-004 · citation 300 — Numbers 2:1-34"
+          }
+        ]
+      },
+      {
+        "check": "Contextual stable occurrence labels at Numbers 4:1",
+        "status": "PASS",
+        "evidence": [
+          {
+            "href": "#reference-59",
+            "label": "Chapter 1 diagram · citation 59 — Numbers 4:1-49"
+          },
+          {
+            "href": "#reference-171",
+            "label": "Chapter 3 diagram · citation 171 — Numbers 4:1-49"
+          },
+          {
+            "href": "#reference-175",
+            "label": "Chapter 4 — Numbers 4: Every servant and every burden appointed · citation 175 — Numbers 4"
+          },
+          {
+            "href": "#reference-176",
+            "label": "Chapter 4 — Reading map · citation 176 — Numbers 4:1–4"
+          },
+          {
+            "href": "#reference-185",
+            "label": "Chapter 4 — The service census answers a different question · citation 185 — Numbers 4:1–4"
+          },
+          {
+            "href": "#reference-203",
+            "label": "Chapter 4 — Difficult passages and questions · citation 203 — Numbers 4"
+          },
+          {
+            "href": "#reference-207",
+            "label": "Chapter 4 — Difficult passages and questions · citation 207 — Numbers 4"
+          },
+          {
+            "href": "#reference-209",
+            "label": "Chapter 4 — Prophecy and Messianic connections · citation 209 — Numbers 4:1–4, 21–49"
+          },
+          {
+            "href": "#reference-221",
+            "label": "Chapter 4 — Study questions · citation 221 — Numbers 4"
+          },
+          {
+            "href": "#reference-222",
+            "label": "Chapter 4 — Study questions · citation 222 — Numbers 4"
+          },
+          {
+            "href": "#reference-224",
+            "label": "Chapter 4 — Source notes · citation 224 — Numbers 4"
+          },
+          {
+            "href": "#reference-228",
+            "label": "Chapter 4 diagram · citation 228 — Numbers 4:1-49"
+          },
+          {
+            "href": "#reference-241",
+            "label": "NUM-REV-009 · citation 241 — Numbers 4"
+          },
+          {
+            "href": "#reference-243",
+            "label": "NUM-REV-009 · citation 243 — Numbers 4"
+          },
+          {
+            "href": "#reference-250",
+            "label": "NUM-01-04-KJV · citation 250 — Numbers 1:1-4:49"
+          },
+          {
+            "href": "#reference-254",
+            "label": "NUM-01-04-KJV · citation 254 — Numbers 4:1-49"
+          }
+        ]
+      },
+      {
+        "check": "Compact local Scripture index contains exactly original 38 chapter groups",
+        "status": "PASS",
+        "evidence": [
+          [
+            "scripture-1-12",
+            "Genesis 12"
+          ],
+          [
+            "scripture-1-46",
+            "Genesis 46"
+          ],
+          [
+            "scripture-1-48",
+            "Genesis 48"
+          ],
+          [
+            "scripture-1-49",
+            "Genesis 49"
+          ],
+          [
+            "scripture-2-1",
+            "Exodus 1"
+          ],
+          [
+            "scripture-2-13",
+            "Exodus 13"
+          ],
+          [
+            "scripture-2-28",
+            "Exodus 28"
+          ],
+          [
+            "scripture-2-30",
+            "Exodus 30"
+          ],
+          [
+            "scripture-2-38",
+            "Exodus 38"
+          ],
+          [
+            "scripture-2-40",
+            "Exodus 40"
+          ],
+          [
+            "scripture-3-2",
+            "Leviticus 2"
+          ],
+          [
+            "scripture-3-10",
+            "Leviticus 10"
+          ],
+          [
+            "scripture-4-1",
+            "Numbers 1"
+          ],
+          [
+            "scripture-4-2",
+            "Numbers 2"
+          ],
+          [
+            "scripture-4-3",
+            "Numbers 3"
+          ],
+          [
+            "scripture-4-4",
+            "Numbers 4"
+          ],
+          [
+            "scripture-4-7",
+            "Numbers 7"
+          ],
+          [
+            "scripture-4-8",
+            "Numbers 8"
+          ],
+          [
+            "scripture-4-10",
+            "Numbers 10"
+          ],
+          [
+            "scripture-4-14",
+            "Numbers 14"
+          ],
+          [
+            "scripture-10-6",
+            "2 Samuel 6"
+          ],
+          [
+            "scripture-13-15",
+            "1 Chronicles 15"
+          ],
+          [
+            "scripture-23-6",
+            "Isaiah 6"
+          ],
+          [
+            "scripture-26-1",
+            "Ezekiel 1"
+          ],
+          [
+            "scripture-26-10",
+            "Ezekiel 10"
+          ],
+          [
+            "scripture-42-3",
+            "Luke 3"
+          ],
+          [
+            "scripture-43-1",
+            "John 1"
+          ],
+          [
+            "scripture-46-10",
+            "1 Corinthians 10"
+          ],
+          [
+            "scripture-46-12",
+            "1 Corinthians 12"
+          ],
+          [
+            "scripture-46-14",
+            "1 Corinthians 14"
+          ],
+          [
+            "scripture-49-2",
+            "Ephesians 2"
+          ],
+          [
+            "scripture-58-4",
+            "Hebrews 4"
+          ],
+          [
+            "scripture-58-7",
+            "Hebrews 7"
+          ],
+          [
+            "scripture-58-9",
+            "Hebrews 9"
+          ],
+          [
+            "scripture-58-10",
+            "Hebrews 10"
+          ],
+          [
+            "scripture-60-1",
+            "1 Peter 1"
+          ],
+          [
+            "scripture-60-2",
+            "1 Peter 2"
+          ],
+          [
+            "scripture-66-4",
+            "Revelation 4"
+          ]
+        ]
+      },
+      {
+        "check": "Index distinguishes four complete assigned chapters from 34 supporting groups",
+        "status": "PASS",
+        "evidence": {
+          "assigned": 4,
+          "supporting": 34
+        }
+      },
+      {
+        "check": "Complete chapter 1 DOM/content, paintings, captions, tables, questions, notes and diagram placement preserved after removing only new navigation",
+        "status": "PASS",
+        "evidence": {
+          "original_ordered_questions": 6,
+          "candidate_ordered_questions": 6
+        }
+      },
+      {
+        "check": "Complete chapter 2 DOM/content, paintings, captions, tables, questions, notes and diagram placement preserved after removing only new navigation",
+        "status": "PASS",
+        "evidence": {
+          "original_ordered_questions": 6,
+          "candidate_ordered_questions": 6
+        }
+      },
+      {
+        "check": "Complete chapter 3 DOM/content, paintings, captions, tables, questions, notes and diagram placement preserved after removing only new navigation",
+        "status": "PASS",
+        "evidence": {
+          "original_ordered_questions": 6,
+          "candidate_ordered_questions": 6
+        }
+      },
+      {
+        "check": "Complete chapter 4 DOM/content, paintings, captions, tables, questions, notes and diagram placement preserved after removing only new navigation",
+        "status": "PASS",
+        "evidence": {
+          "original_ordered_questions": 6,
+          "candidate_ordered_questions": 6
+        }
+      },
+      {
+        "check": "All 24 original study questions retained",
+        "status": "PASS",
+        "evidence": null
+      },
+      {
+        "check": "pilot-status protected content and structure preserved",
+        "status": "PASS",
+        "evidence": null
+      },
+      {
+        "check": "contents protected content and structure preserved",
+        "status": "PASS",
+        "evidence": null
+      },
+      {
+        "check": "deferred-findings protected content and structure preserved",
+        "status": "PASS",
+        "evidence": null
+      },
+      {
+        "check": "sources protected content and structure preserved",
+        "status": "PASS",
+        "evidence": null
+      },
+      {
+        "check": "pilot-credits protected content and structure preserved",
+        "status": "PASS",
+        "evidence": null
+      },
+      {
+        "check": "Exactly all original 487 displayed verse keys retained",
+        "status": "PASS",
+        "evidence": null
+      },
+      {
+        "check": "All displayed KJV text and supplied-word italics exactly equal original",
+        "status": "PASS",
+        "evidence": []
+      },
+      {
+        "check": "Immutable corpus hash verified",
+        "status": "PASS",
+        "evidence": null
+      },
+      {
+        "check": "All 487 texts/italics independently match immutable corpus",
+        "status": "PASS",
+        "evidence": []
+      },
+      {
+        "check": "188 assigned and 299 supporting verses retained",
+        "status": "PASS",
+        "evidence": null
+      },
+      {
+        "check": "Exactly nineteen original payload filenames retained",
+        "status": "PASS",
+        "evidence": null
+      },
+      {
+        "check": "All fourteen protected payload files (artwork, fonts, shared CSS and credits) byte-identical",
+        "status": "PASS",
+        "evidence": {
+          "checked": [
+            "ASSET-CREDITS.md",
+            "assets/fonts/DejaVuSans-Bold.ttf",
+            "assets/fonts/DejaVuSans.ttf",
+            "assets/fonts/DejaVuSerif-Bold.ttf",
+            "assets/fonts/DejaVuSerif-Italic.ttf",
+            "assets/fonts/DejaVuSerif.ttf",
+            "assets/fonts/LICENSE.txt",
+            "assets/numbers-camp-and-departure-order.svg",
+            "assets/numbers-levitical-service-and-counts.svg",
+            "assets/paintings/numbers-01.jpg",
+            "assets/paintings/numbers-02.jpg",
+            "assets/paintings/numbers-03.jpg",
+            "assets/paintings/numbers-04.jpg",
+            "assets/style.css"
+          ],
+          "changed": []
+        }
+      },
+      {
+        "check": "Four JPEG dimensions retain accepted asymmetric chapter 4 size",
+        "status": "PASS",
+        "evidence": null
+      },
+      {
+        "check": "All eighteen listed payload hashes match",
+        "status": "PASS",
+        "evidence": []
+      },
+      {
+        "check": "Static-only HTML preserves original CSP with no scripts",
+        "status": "PASS",
+        "evidence": null
+      },
+      {
+        "check": "All declared runtime resources are local payload members",
+        "status": "PASS",
+        "evidence": [
+          "assets/style.css",
+          "assets/pilot.css",
+          "assets/paintings/numbers-01.jpg",
+          "assets/numbers-levitical-service-and-counts.svg",
+          "assets/paintings/numbers-02.jpg",
+          "assets/numbers-camp-and-departure-order.svg",
+          "assets/paintings/numbers-03.jpg",
+          "assets/numbers-camp-and-departure-order.svg",
+          "assets/numbers-levitical-service-and-counts.svg",
+          "assets/paintings/numbers-04.jpg",
+          "assets/numbers-levitical-service-and-counts.svg"
+        ]
+      }
+    ],
+    "unmet_gates": [
+      "fresh network-blocked browser behavior/focus/resource/error/overflow/Back at 1440x1000 and 390x844",
+      "separately named independent rendered-layout inspection",
+      "relocated offline browser checks",
+      "revised-reader acceptance and verified delivery"
+    ]
+  },
+  "independent_implementation_review": {
+    "schema_version": 1,
+    "reviewer": "/root/authority_review",
+    "reviewed_at_utc": "2026-12-05T23:42:09.122684+00:00",
+    "date": "2026-12-05",
+    "timezone": "America/Boise",
+    "scope": "Independent implementation and targeted static-output review of incomplete Numbers1–4 navigation candidate; no runtime/layout acceptance",
+    "status": "PASS-FOR-INCOMPLETE-CODE-CHECKPOINT",
+    "candidate_commit": "1685d238de13bcc4144016a0d6ac2cb18b7edf0f",
+    "parent": "245a0244fffffa51588e99605d53156429cf9b88",
+    "tree": "a3faa11ba48b5ef77a4a30347f93c9c97647af2c",
+    "implementation_files": [
+      {
+        "path": "source/scripts/build-pilot.mjs",
+        "bytes": 48507,
+        "sha256": "ed8936127dfc89c503a853e306f8dab433ffeeda5f864b6f7ce66b1ab179c4f0",
+        "git_blob": "c486a0471e6cfc79d93b44af9384bee83c7196ab",
+        "working_blob": "c486a0471e6cfc79d93b44af9384bee83c7196ab"
+      },
+      {
+        "path": "source/scripts/check-pilot-offline.mjs",
+        "bytes": 33307,
+        "sha256": "b4992a3a032b08afa83b05d07acd7a80394990509c67a2dfbac5db9a9c5f6727",
+        "git_blob": "109ec4996b7f4cf4b7d4bd6e43f424f88f4ad0ed",
+        "working_blob": "109ec4996b7f4cf4b7d4bd6e43f424f88f4ad0ed"
+      },
+      {
+        "path": "source/scripts/tests/build-pilot.test.mjs",
+        "bytes": 26158,
+        "sha256": "76f6106fd414bdc05d1e498c8245e508a15c6f0e8217f30a26b94e3bb6097c5d",
+        "git_blob": "f7fd53e162422e373ef4bb06b4bde00d812378db",
+        "working_blob": "f7fd53e162422e373ef4bb06b4bde00d812378db"
+      },
+      {
+        "path": "source/pilots/pilot.css",
+        "bytes": 10671,
+        "sha256": "bf120008a37128545a29e80b398f790d91e9caa838fa817aa31023b6036d96b8",
+        "git_blob": "19a1f7fe3c447d4c8bae83c54452edc69c01d536",
+        "working_blob": "19a1f7fe3c447d4c8bae83c54452edc69c01d536"
+      }
+    ],
+    "original_html": {
+      "bytes": 367075,
+      "sha256": "cf3eeec5134825e87b9789db569be540a96e89600298ad8d5535f2e726c6ace2"
+    },
+    "candidate_html": {
+      "bytes": 880333,
+      "sha256": "d32f01ac10d72a8924babcf85430aa8fae7f0d0a64ad073c36bf232eda7332ab"
+    },
+    "checks": [
+      {
+        "id": "IMPL-01",
+        "status": "PASS",
+        "check": "Exact reviewed candidate commit parent and four-file ownership",
+        "details": null
+      },
+      {
+        "id": "IMPL-02",
+        "status": "PASS",
+        "check": "Four working implementation byte identities equal reviewed commit",
+        "details": null
+      },
+      {
+        "id": "IMPL-03",
+        "status": "PASS",
+        "check": "Configuration and shared parser unchanged",
+        "details": null
+      },
+      {
+        "id": "IMPL-04",
+        "status": "PASS",
+        "check": "Original delivered HTML baseline is exact",
+        "details": null
+      },
+      {
+        "id": "IMPL-05",
+        "status": "PASS",
+        "check": "All306 citation occurrence IDs/text/first targets/coverage preserved",
+        "details": null
+      },
+      {
+        "id": "IMPL-06",
+        "status": "PASS",
+        "check": "Every original fragment retained; all new IDs unique",
+        "details": {
+          "original": 937,
+          "new": 1036
+        }
+      },
+      {
+        "id": "IMPL-07",
+        "status": "PASS",
+        "check": "Raw markup contains no nested/unbalanced anchors",
+        "details": null
+      },
+      {
+        "id": "IMPL-08",
+        "status": "PASS",
+        "check": "All306 actual citations and367 groups match authoritative resolved ordered rows",
+        "details": {
+          "scope": "Independent static check of all306 actual output citations against unchanged authoritative resolver; not browser",
+          "citations": 306,
+          "groups": 367,
+          "choiceCitations": 37,
+          "choices": 98,
+          "status": "PASS"
+        }
+      },
+      {
+        "id": "IMPL-09",
+        "status": "PASS",
+        "check": "All36 delimiter-inventory citations and additional cross-chapter case expose choices",
+        "details": null
+      },
+      {
+        "id": "IMPL-10",
+        "status": "PASS",
+        "check": "Every487 verse has exactly the returns belonging to actual citations",
+        "details": null
+      },
+      {
+        "id": "IMPL-11",
+        "status": "PASS",
+        "check": "Every return menu has unique visible and accessible labels",
+        "details": null
+      },
+      {
+        "id": "IMPL-12",
+        "status": "PASS",
+        "check": "All33 originally ambiguous menus retained with distinguishable returns",
+        "details": null
+      },
+      {
+        "id": "IMPL-13",
+        "status": "PASS",
+        "check": "Index reaches exactly original38 groups and four complete assigned chapters",
+        "details": null
+      },
+      {
+        "id": "IMPL-14",
+        "status": "PASS",
+        "check": "Original487 verse texts and supplied-word emphasis preserved",
+        "details": null
+      },
+      {
+        "id": "IMPL-15",
+        "status": "PASS",
+        "check": "All four complete manuscript DOMs unchanged after removing only new navigation annotations",
+        "details": null
+      },
+      {
+        "id": "IMPL-16",
+        "status": "PASS",
+        "check": "Every source-return menu is byte-equivalent in parsed DOM",
+        "details": null
+      },
+      {
+        "id": "IMPL-17",
+        "status": "PASS",
+        "check": "All source records/findings preserved except navigation annotations",
+        "details": null
+      },
+      {
+        "id": "IMPL-18",
+        "status": "PASS",
+        "check": "Image metadata and all full-size local diagram links preserved",
+        "details": null
+      },
+      {
+        "id": "IMPL-19",
+        "status": "PASS",
+        "check": "All14 copied assets/fonts/credits unchanged and exactly19 payload files",
+        "details": null
+      },
+      {
+        "id": "IMPL-20",
+        "status": "PASS",
+        "check": "Static CSP and runtime-free local payload boundary preserved",
+        "details": null
+      },
+      {
+        "id": "IMPL-21",
+        "status": "PASS",
+        "check": "No competing reference grammar: unchanged resolver and named-book-comma normalization feed verified rows; groups assert exact flattened ordered keys.",
+        "details": "Manual static source review only; no browser execution."
+      },
+      {
+        "id": "IMPL-22",
+        "status": "PASS",
+        "check": "Context labels derive from original Markdown headings, actual source/finding identifiers and stable occurrence IDs; source-marker context stays unchanged.",
+        "details": "Manual static source review only; no browser execution."
+      },
+      {
+        "id": "IMPL-23",
+        "status": "PASS",
+        "check": "External dependency root is explicit and optional; both packages must exist inside that installation, real resolved entry paths are contained, versions remain Marked17.0.5/Playwright1.62.1; lockfiles unchanged.",
+        "details": "Manual static source review only; no browser execution."
+      },
+      {
+        "id": "IMPL-24",
+        "status": "PASS",
+        "check": "New tests independently bind to original HTML hash and verify every baseline citation/ID, punctuation inventory, required examples, all return menus, index identity, plus focused grouping cases and existing isolation failures.",
+        "details": "Manual static source review only; no browser execution."
+      },
+      {
+        "id": "IMPL-25",
+        "status": "PASS",
+        "check": "Changed checker adds six required native passage round trips, all38 index targets, Tab/Shift+Tab/Enter focus-visible and target checks, browser Back, expanded-menu geometry and screenshots without weakening network/resource/error gates.",
+        "details": "Manual static source review only; no browser execution."
+      },
+      {
+        "id": "IMPL-26",
+        "status": "PASS",
+        "check": "New CSS is scoped to assigned navigation; existing table/diagram rules and focus indicator remain unchanged. Usability and rendering remain pending.",
+        "details": "Manual static source review only; no browser execution."
+      },
+      {
+        "id": "IMPL-27",
+        "status": "PASS",
+        "check": "Builder returns built-not-yet-browser-accepted; README explicitly requires separate exact-byte acceptance receipt and lists unmet gates; checker begins FAIL and only reaches PASS after actual complete runtime.",
+        "details": "Manual static source review only; no browser execution."
+      }
+    ],
+    "summary": {
+      "passed": 27,
+      "failed": 0,
+      "browser_executions": 0,
+      "rendered_layout_inspections": 0
+    },
+    "findings": [],
+    "observations": [
+      {
+        "id": "IMPL-OBS-01",
+        "status": "pending-required-gate",
+        "observation": "New passage chips and expanded return menus have not been rendered in this environment; dynamic focus checks and future checker execution remain unverified."
+      },
+      {
+        "id": "IMPL-OBS-02",
+        "status": "scope-confirmed",
+        "observation": "37 citations have98 added passage links. The36 punctuation inventory plus reference250 (Numbers1:1–4:49) accounts for37; punctuation was never exhaustive semantic classification."
+      }
+    ],
+    "test_evidence_inspected": {
+      "path": "navigation-work/build-pilot-tests.tap",
+      "bytes": 2506,
+      "sha256": "ac6740146ae2034568d038c96e0424c4c98a29344f559152fd17788f1a2b9f2c",
+      "reported_execution_owner": "/root",
+      "tests": 28,
+      "passed": 28,
+      "failed": 0,
+      "skipped": 0,
+      "rerun_by_this_reviewer": false
+    },
+    "limitations": [
+      "No browser tool, local browser runtime, screenshot or alternative route used; security denial respected.",
+      "No complete revised-reader acceptance, physical-device/Safari/accessibility certification, transport/delivery acceptance or new teacher/artwork review.",
+      "This code-review result permits only an honestly incomplete source checkpoint. Fresh network-blocked desktop/mobile checks, separately named rendered-layout review, exact relocated transport and delivery remain required."
+    ],
+    "repository_mutations": 0
+  },
+  "separate_independent_static_content_review": {
+    "schema_version": 1,
+    "reviewer": "/root/preservation_audit",
+    "observed_at_utc": "2026-12-05T23:43:40.671705+00:00",
+    "review_name": "Independent changed-output static content, asset and navigation-structure review",
+    "status": "PASS-static-scope-only",
+    "original": {
+      "directory": "/workspace/scratch/a58244533172/delivered/extracted",
+      "html": {
+        "bytes": 367075,
+        "sha256": "cf3eeec5134825e87b9789db569be540a96e89600298ad8d5535f2e726c6ace2"
+      }
+    },
+    "candidate": {
+      "directory": "/workspace/scratch/09212c4b0b9a/navigation-work/candidate-local-1",
+      "tooling_commit": "1685d238de13bcc4144016a0d6ac2cb18b7edf0f",
+      "tooling_tree": "a3faa11ba48b5ef77a4a30347f93c9c97647af2c",
+      "html": {
+        "bytes": 880333,
+        "sha256": "d32f01ac10d72a8924babcf85430aa8fae7f0d0a64ad073c36bf232eda7332ab"
+      },
+      "payload_files": [
+        {
+          "path": "ASSET-CREDITS.md",
+          "bytes": 4881,
+          "sha256": "427518df65d4a914cc23e5f0354a72bfccf795fa551e46d38e2b39a0a47092ec"
+        },
+        {
+          "path": "Numbers-01-04-Pilot.html",
+          "bytes": 880333,
+          "sha256": "d32f01ac10d72a8924babcf85430aa8fae7f0d0a64ad073c36bf232eda7332ab"
+        },
+        {
+          "path": "PILOT-PROVENANCE.json",
+          "bytes": 30950,
+          "sha256": "c09353a98e1c9cc1ecf5feff57225b77fa165550ce8d360976629458a998fafe"
+        },
+        {
+          "path": "README.txt",
+          "bytes": 2914,
+          "sha256": "433a25edd6d053f5a3962b72a96a4106ce390c2752639d55a768cbc0e11b0389"
+        },
+        {
+          "path": "SHA256SUMS.txt",
+          "bytes": 1702,
+          "sha256": "5e7b9279cf28b3ccc111e3b1067dc72befdbebb9f446ab621e3625c71498c8d6"
+        },
+        {
+          "path": "assets/fonts/DejaVuSans-Bold.ttf",
+          "bytes": 708920,
+          "sha256": "a4c5bc453ca281d90ea079e596da7ae0dfeb5777497c29ec254e76d97ff6f890"
+        },
+        {
+          "path": "assets/fonts/DejaVuSans.ttf",
+          "bytes": 759720,
+          "sha256": "57f73e11f51999432bf7ab22ce55b6f945d5eca1bf824404cfa9ec2e3718c84e"
+        },
+        {
+          "path": "assets/fonts/DejaVuSerif-Bold.ttf",
+          "bytes": 356668,
+          "sha256": "aac3f559445d23f0f567a243f91f3f6ad6cb4b5cafa1521a3479fffe0637f0bd"
+        },
+        {
+          "path": "assets/fonts/DejaVuSerif-Italic.ttf",
+          "bytes": 346544,
+          "sha256": "d843bf414381dd64b89e6c7c954075657b74168521f02b30e11d308558eda1d2"
+        },
+        {
+          "path": "assets/fonts/DejaVuSerif.ttf",
+          "bytes": 380660,
+          "sha256": "8cb29f7db250ebb2551a6ce2c1e0bfd5a0eb520e9e233370db0493e82e1f36f7"
+        },
+        {
+          "path": "assets/fonts/LICENSE.txt",
+          "bytes": 3859,
+          "sha256": "63d3ba759d12804c5b31a9d5940d855c1820d1f5999e6b0872eb1c7ff045fbc9"
+        },
+        {
+          "path": "assets/numbers-camp-and-departure-order.svg",
+          "bytes": 19400,
+          "sha256": "9272b3dd7e5496ee3609a2a42dc497ddbc9ff7a3d6749183a6ae0d77db0348bf"
+        },
+        {
+          "path": "assets/numbers-levitical-service-and-counts.svg",
+          "bytes": 20627,
+          "sha256": "758b5fc28e78d2ff1e023a9a0343f6bf20b02a2cd21f17c60656840b6e0ee71b"
+        },
+        {
+          "path": "assets/paintings/numbers-01.jpg",
+          "bytes": 1016652,
+          "sha256": "4d913b11e64f99bd5505f747d75f36781b0baabd503f01cb0017471afad6b43e"
+        },
+        {
+          "path": "assets/paintings/numbers-02.jpg",
+          "bytes": 1142034,
+          "sha256": "03f719ef8da617ec9b1f72299f7d520f252f6125fe1808b4c8deb42611196cc2"
+        },
+        {
+          "path": "assets/paintings/numbers-03.jpg",
+          "bytes": 943029,
+          "sha256": "61d7ef60140d4eb04eed68c299ae58a16ed03dc697ba95f998ba27e76ebcd7d0"
+        },
+        {
+          "path": "assets/paintings/numbers-04.jpg",
+          "bytes": 995214,
+          "sha256": "ba8d6ba1372069800b60074cd39fa82e14c9dcd38f15d9de03e1c77dd9218d06"
+        },
+        {
+          "path": "assets/pilot.css",
+          "bytes": 10671,
+          "sha256": "bf120008a37128545a29e80b398f790d91e9caa838fa817aa31023b6036d96b8"
+        },
+        {
+          "path": "assets/style.css",
+          "bytes": 14602,
+          "sha256": "e41c8cf708f0b1b7af4d8cbc1e9b07ef5afad0773a64dcdb7eeed825bb7960f8"
+        }
+      ],
+      "payload_bytes": 7639380
+    },
+    "method": "Fresh independent Python/lxml comparison of actual accepted and candidate bytes, a raw HTMLParser nested-anchor check, direct Windows-1252 immutable corpus line reading, and Git-byte verification. No root report or claimed pass count is used as evidence. Expected groups and returns derive from accepted original resolved key vectors, without a reference grammar.",
+    "normalization": "Only explicit span.passage-navigation elements (tails retained) and their new data-passage-count/data-return-context attributes are excluded from protected chapter/source/finding DOM comparisons. No manuscript words or original DOM fields are discarded.",
+    "reviewer_expectation_correction": "Initial reviewer context assertion expected only broad diagram/source labels for eight citations; actual original DOM identifies seven diagram-limit list items and one explicitly labeled expanded-context paragraph. The independent expectation was refined from those observed original contexts. No candidate bytes changed; prior diagnostic retained separately.",
+    "checks": [
+      {
+        "name": "Exact accepted baseline HTML identity",
+        "passed": true,
+        "detail": null
+      },
+      {
+        "name": "Exact candidate HTML binding",
+        "passed": true,
+        "detail": null
+      },
+      {
+        "name": "Nineteen exact original payload filenames",
+        "passed": true,
+        "detail": [
+          "ASSET-CREDITS.md",
+          "Numbers-01-04-Pilot.html",
+          "PILOT-PROVENANCE.json",
+          "README.txt",
+          "SHA256SUMS.txt",
+          "assets/fonts/DejaVuSans-Bold.ttf",
+          "assets/fonts/DejaVuSans.ttf",
+          "assets/fonts/DejaVuSerif-Bold.ttf",
+          "assets/fonts/DejaVuSerif-Italic.ttf",
+          "assets/fonts/DejaVuSerif.ttf",
+          "assets/fonts/LICENSE.txt",
+          "assets/numbers-camp-and-departure-order.svg",
+          "assets/numbers-levitical-service-and-counts.svg",
+          "assets/paintings/numbers-01.jpg",
+          "assets/paintings/numbers-02.jpg",
+          "assets/paintings/numbers-03.jpg",
+          "assets/paintings/numbers-04.jpg",
+          "assets/pilot.css",
+          "assets/style.css"
+        ]
+      },
+      {
+        "name": "All fourteen copied assets, fonts, license, shared style and credits preserve exact bytes",
+        "passed": true,
+        "detail": {
+          "checked": [
+            "ASSET-CREDITS.md",
+            "assets/fonts/DejaVuSans-Bold.ttf",
+            "assets/fonts/DejaVuSans.ttf",
+            "assets/fonts/DejaVuSerif-Bold.ttf",
+            "assets/fonts/DejaVuSerif-Italic.ttf",
+            "assets/fonts/DejaVuSerif.ttf",
+            "assets/fonts/LICENSE.txt",
+            "assets/numbers-camp-and-departure-order.svg",
+            "assets/numbers-levitical-service-and-counts.svg",
+            "assets/paintings/numbers-01.jpg",
+            "assets/paintings/numbers-02.jpg",
+            "assets/paintings/numbers-03.jpg",
+            "assets/paintings/numbers-04.jpg",
+            "assets/style.css"
+          ],
+          "differences": []
+        }
+      },
+      {
+        "name": "Four painting dimensions preserve asymmetric Numbers 4 width",
+        "passed": true,
+        "detail": [
+          {
+            "path": "assets/paintings/numbers-01.jpg",
+            "dimensions": [
+              1672,
+              941
+            ],
+            "bytes": 1016652,
+            "sha256": "4d913b11e64f99bd5505f747d75f36781b0baabd503f01cb0017471afad6b43e"
+          },
+          {
+            "path": "assets/paintings/numbers-02.jpg",
+            "dimensions": [
+              1672,
+              941
+            ],
+            "bytes": 1142034,
+            "sha256": "03f719ef8da617ec9b1f72299f7d520f252f6125fe1808b4c8deb42611196cc2"
+          },
+          {
+            "path": "assets/paintings/numbers-03.jpg",
+            "dimensions": [
+              1672,
+              941
+            ],
+            "bytes": 943029,
+            "sha256": "61d7ef60140d4eb04eed68c299ae58a16ed03dc697ba95f998ba27e76ebcd7d0"
+          },
+          {
+            "path": "assets/paintings/numbers-04.jpg",
+            "dimensions": [
+              1671,
+              941
+            ],
+            "bytes": 995214,
+            "sha256": "ba8d6ba1372069800b60074cd39fa82e14c9dcd38f15d9de03e1c77dd9218d06"
+          }
+        ]
+      },
+      {
+        "name": "Complete four chapter DOMs preserve content, structure, notes, captions and placements",
+        "passed": true,
+        "detail": {
+          "differences": [],
+          "exclusions": [
+            "Only new span.passage-navigation elements (tail retained)",
+            "Only new data-passage-count and data-return-context attributes"
+          ],
+          "canonical_dom_sha256": [
+            "b33fbf89ce1fb7d0ab3b8c5dd65f773a5a3bf1d97b99cbcf8803d7834727bb8a",
+            "f5203e6935f178c08c8ed3545b675782ed6d59ec182f5ee81a8e2f6ecc06453f",
+            "6b9b1f3e01fffda5d9de3928a3fcc85f829ec845fae1cc9cc4d7d2024e6b6ab5",
+            "dc6e0af8b23c00987021208090264b7670b65dd8f0109f2a37c8485eb84d2b3e"
+          ]
+        }
+      },
+      {
+        "name": "All twenty-four original questions retain exact DOM text",
+        "passed": true,
+        "detail": {
+          "chapter_counts": [
+            6,
+            6,
+            6,
+            6
+          ]
+        }
+      },
+      {
+        "name": "Six findings and every qualified conclusion",
+        "passed": true,
+        "detail": null
+      },
+      {
+        "name": "Entire historical source and comparison appendix",
+        "passed": true,
+        "detail": null
+      },
+      {
+        "name": "Prominent major textual-question hero",
+        "passed": true,
+        "detail": null
+      },
+      {
+        "name": "All unchanged current-status explanations",
+        "passed": true,
+        "detail": null
+      },
+      {
+        "name": "Source return menus remain exact",
+        "passed": true,
+        "detail": null
+      },
+      {
+        "name": "Four painting captions and alt attributes remain exact",
+        "passed": true,
+        "detail": null
+      },
+      {
+        "name": "Five diagram placements, captions, alt text and full-size links remain exact",
+        "passed": true,
+        "detail": null
+      },
+      {
+        "name": "All 306 original citations preserve wording, key order, original ID and first target",
+        "passed": true,
+        "detail": {
+          "differences": []
+        }
+      },
+      {
+        "name": "Every original fragment ID remains available",
+        "passed": true,
+        "detail": {
+          "original_count": 937,
+          "missing": []
+        }
+      },
+      {
+        "name": "All new and old IDs are unique",
+        "passed": true,
+        "detail": {
+          "candidate_count": 1036
+        }
+      },
+      {
+        "name": "All local anchor fragment destinations exist",
+        "passed": true,
+        "detail": {
+          "missing": []
+        }
+      },
+      {
+        "name": "Raw markup contains no nested anchors",
+        "passed": true,
+        "detail": {
+          "anchor_count": 4667,
+          "nested": [],
+          "unbalanced_depth": 0
+        }
+      },
+      {
+        "name": "Every declared passage choice exactly partitions original resolved rows in order",
+        "passed": true,
+        "detail": {
+          "occurrences": 306,
+          "multi_passage_citations": 37,
+          "total_passage_groups": 367,
+          "extra_passage_links": 98,
+          "differences": []
+        }
+      },
+      {
+        "name": "Original defined punctuation inventory is preserved and covered",
+        "passed": true,
+        "detail": {
+          "semicolon": 28,
+          "additional_comma": 8,
+          "other_grouped_citations": [
+            "reference-250"
+          ]
+        }
+      },
+      {
+        "name": "Specific cross-book, backward-order, discontiguous, five-passage, finding, named-book and multi-chapter cases",
+        "passed": true,
+        "detail": {
+          "reference-97": {
+            "original_text": "Genesis 49:8–10; Hebrews 7:11–17",
+            "passages": [
+              {
+                "label": "Genesis 49:8–10",
+                "href": "#verse-1-49-8",
+                "keys": [
+                  "1-49-8",
+                  "1-49-9",
+                  "1-49-10"
+                ]
+              },
+              {
+                "label": "Hebrews 7:11–17",
+                "href": "#verse-58-7-11",
+                "keys": [
+                  "58-7-11",
+                  "58-7-12",
+                  "58-7-13",
+                  "58-7-14",
+                  "58-7-15",
+                  "58-7-16",
+                  "58-7-17"
+                ]
+              }
+            ]
+          },
+          "reference-80": {
+            "original_text": "1 Corinthians 14:40; 1 Corinthians 12:14–26",
+            "passages": [
+              {
+                "label": "1 Corinthians 14:40",
+                "href": "#verse-46-14-40",
+                "keys": [
+                  "46-14-40"
+                ]
+              },
+              {
+                "label": "1 Corinthians 12:14–26",
+                "href": "#verse-46-12-14",
+                "keys": [
+                  "46-12-14",
+                  "46-12-15",
+                  "46-12-16",
+                  "46-12-17",
+                  "46-12-18",
+                  "46-12-19",
+                  "46-12-20",
+                  "46-12-21",
+                  "46-12-22",
+                  "46-12-23",
+                  "46-12-24",
+                  "46-12-25",
+                  "46-12-26"
+                ]
+              }
+            ]
+          },
+          "reference-14": {
+            "original_text": "Numbers 1:2–3, 44–49",
+            "passages": [
+              {
+                "label": "Numbers 1:2–3",
+                "href": "#verse-4-1-2",
+                "keys": [
+                  "4-1-2",
+                  "4-1-3"
+                ]
+              },
+              {
+                "label": "Numbers 1:44–49",
+                "href": "#verse-4-1-44",
+                "keys": [
+                  "4-1-44",
+                  "4-1-45",
+                  "4-1-46",
+                  "4-1-47",
+                  "4-1-48",
+                  "4-1-49"
+                ]
+              }
+            ]
+          },
+          "reference-219": {
+            "original_text": "Luke 3:23; Hebrews 4:14–16; Hebrews 7:11–17; Hebrews 9:1–14; Hebrews 10:19–22",
+            "passages": [
+              {
+                "label": "Luke 3:23",
+                "href": "#verse-42-3-23",
+                "keys": [
+                  "42-3-23"
+                ]
+              },
+              {
+                "label": "Hebrews 4:14–16",
+                "href": "#verse-58-4-14",
+                "keys": [
+                  "58-4-14",
+                  "58-4-15",
+                  "58-4-16"
+                ]
+              },
+              {
+                "label": "Hebrews 7:11–17",
+                "href": "#verse-58-7-11",
+                "keys": [
+                  "58-7-11",
+                  "58-7-12",
+                  "58-7-13",
+                  "58-7-14",
+                  "58-7-15",
+                  "58-7-16",
+                  "58-7-17"
+                ]
+              },
+              {
+                "label": "Hebrews 9:1–14",
+                "href": "#verse-58-9-1",
+                "keys": [
+                  "58-9-1",
+                  "58-9-2",
+                  "58-9-3",
+                  "58-9-4",
+                  "58-9-5",
+                  "58-9-6",
+                  "58-9-7",
+                  "58-9-8",
+                  "58-9-9",
+                  "58-9-10",
+                  "58-9-11",
+                  "58-9-12",
+                  "58-9-13",
+                  "58-9-14"
+                ]
+              },
+              {
+                "label": "Hebrews 10:19–22",
+                "href": "#verse-58-10-19",
+                "keys": [
+                  "58-10-19",
+                  "58-10-20",
+                  "58-10-21",
+                  "58-10-22"
+                ]
+              }
+            ]
+          },
+          "reference-231": {
+            "original_text": "Numbers 3:22; Numbers 3:28; Numbers 3:34; Numbers 3:39; Numbers 3:46-50",
+            "passages": [
+              {
+                "label": "Numbers 3:22",
+                "href": "#verse-4-3-22",
+                "keys": [
+                  "4-3-22"
+                ]
+              },
+              {
+                "label": "Numbers 3:28",
+                "href": "#verse-4-3-28",
+                "keys": [
+                  "4-3-28"
+                ]
+              },
+              {
+                "label": "Numbers 3:34",
+                "href": "#verse-4-3-34",
+                "keys": [
+                  "4-3-34"
+                ]
+              },
+              {
+                "label": "Numbers 3:39",
+                "href": "#verse-4-3-39",
+                "keys": [
+                  "4-3-39"
+                ]
+              },
+              {
+                "label": "Numbers 3:46–50",
+                "href": "#verse-4-3-46",
+                "keys": [
+                  "4-3-46",
+                  "4-3-47",
+                  "4-3-48",
+                  "4-3-49",
+                  "4-3-50"
+                ]
+              }
+            ]
+          },
+          "reference-297": {
+            "original_text": "Isaiah 6, Ezekiel 1",
+            "passages": [
+              {
+                "label": "Isaiah 6",
+                "href": "#verse-23-6-1",
+                "keys": [
+                  "23-6-1",
+                  "23-6-2",
+                  "23-6-3",
+                  "23-6-4",
+                  "23-6-5",
+                  "23-6-6",
+                  "23-6-7",
+                  "23-6-8",
+                  "23-6-9",
+                  "23-6-10",
+                  "23-6-11",
+                  "23-6-12",
+                  "23-6-13"
+                ]
+              },
+              {
+                "label": "Ezekiel 1",
+                "href": "#verse-26-1-1",
+                "keys": [
+                  "26-1-1",
+                  "26-1-2",
+                  "26-1-3",
+                  "26-1-4",
+                  "26-1-5",
+                  "26-1-6",
+                  "26-1-7",
+                  "26-1-8",
+                  "26-1-9",
+                  "26-1-10",
+                  "26-1-11",
+                  "26-1-12",
+                  "26-1-13",
+                  "26-1-14",
+                  "26-1-15",
+                  "26-1-16",
+                  "26-1-17",
+                  "26-1-18",
+                  "26-1-19",
+                  "26-1-20",
+                  "26-1-21",
+                  "26-1-22",
+                  "26-1-23",
+                  "26-1-24",
+                  "26-1-25",
+                  "26-1-26",
+                  "26-1-27",
+                  "26-1-28"
+                ]
+              }
+            ]
+          },
+          "reference-250": {
+            "original_text": "Numbers 1:1-4:49",
+            "passages": [
+              {
+                "label": "Numbers 1",
+                "href": "#verse-4-1-1",
+                "keys": [
+                  "4-1-1",
+                  "4-1-2",
+                  "4-1-3",
+                  "4-1-4",
+                  "4-1-5",
+                  "4-1-6",
+                  "4-1-7",
+                  "4-1-8",
+                  "4-1-9",
+                  "4-1-10",
+                  "4-1-11",
+                  "4-1-12",
+                  "4-1-13",
+                  "4-1-14",
+                  "4-1-15",
+                  "4-1-16",
+                  "4-1-17",
+                  "4-1-18",
+                  "4-1-19",
+                  "4-1-20",
+                  "4-1-21",
+                  "4-1-22",
+                  "4-1-23",
+                  "4-1-24",
+                  "4-1-25",
+                  "4-1-26",
+                  "4-1-27",
+                  "4-1-28",
+                  "4-1-29",
+                  "4-1-30",
+                  "4-1-31",
+                  "4-1-32",
+                  "4-1-33",
+                  "4-1-34",
+                  "4-1-35",
+                  "4-1-36",
+                  "4-1-37",
+                  "4-1-38",
+                  "4-1-39",
+                  "4-1-40",
+                  "4-1-41",
+                  "4-1-42",
+                  "4-1-43",
+                  "4-1-44",
+                  "4-1-45",
+                  "4-1-46",
+                  "4-1-47",
+                  "4-1-48",
+                  "4-1-49",
+                  "4-1-50",
+                  "4-1-51",
+                  "4-1-52",
+                  "4-1-53",
+                  "4-1-54"
+                ]
+              },
+              {
+                "label": "Numbers 2",
+                "href": "#verse-4-2-1",
+                "keys": [
+                  "4-2-1",
+                  "4-2-2",
+                  "4-2-3",
+                  "4-2-4",
+                  "4-2-5",
+                  "4-2-6",
+                  "4-2-7",
+                  "4-2-8",
+                  "4-2-9",
+                  "4-2-10",
+                  "4-2-11",
+                  "4-2-12",
+                  "4-2-13",
+                  "4-2-14",
+                  "4-2-15",
+                  "4-2-16",
+                  "4-2-17",
+                  "4-2-18",
+                  "4-2-19",
+                  "4-2-20",
+                  "4-2-21",
+                  "4-2-22",
+                  "4-2-23",
+                  "4-2-24",
+                  "4-2-25",
+                  "4-2-26",
+                  "4-2-27",
+                  "4-2-28",
+                  "4-2-29",
+                  "4-2-30",
+                  "4-2-31",
+                  "4-2-32",
+                  "4-2-33",
+                  "4-2-34"
+                ]
+              },
+              {
+                "label": "Numbers 3",
+                "href": "#verse-4-3-1",
+                "keys": [
+                  "4-3-1",
+                  "4-3-2",
+                  "4-3-3",
+                  "4-3-4",
+                  "4-3-5",
+                  "4-3-6",
+                  "4-3-7",
+                  "4-3-8",
+                  "4-3-9",
+                  "4-3-10",
+                  "4-3-11",
+                  "4-3-12",
+                  "4-3-13",
+                  "4-3-14",
+                  "4-3-15",
+                  "4-3-16",
+                  "4-3-17",
+                  "4-3-18",
+                  "4-3-19",
+                  "4-3-20",
+                  "4-3-21",
+                  "4-3-22",
+                  "4-3-23",
+                  "4-3-24",
+                  "4-3-25",
+                  "4-3-26",
+                  "4-3-27",
+                  "4-3-28",
+                  "4-3-29",
+                  "4-3-30",
+                  "4-3-31",
+                  "4-3-32",
+                  "4-3-33",
+                  "4-3-34",
+                  "4-3-35",
+                  "4-3-36",
+                  "4-3-37",
+                  "4-3-38",
+                  "4-3-39",
+                  "4-3-40",
+                  "4-3-41",
+                  "4-3-42",
+                  "4-3-43",
+                  "4-3-44",
+                  "4-3-45",
+                  "4-3-46",
+                  "4-3-47",
+                  "4-3-48",
+                  "4-3-49",
+                  "4-3-50",
+                  "4-3-51"
+                ]
+              },
+              {
+                "label": "Numbers 4",
+                "href": "#verse-4-4-1",
+                "keys": [
+                  "4-4-1",
+                  "4-4-2",
+                  "4-4-3",
+                  "4-4-4",
+                  "4-4-5",
+                  "4-4-6",
+                  "4-4-7",
+                  "4-4-8",
+                  "4-4-9",
+                  "4-4-10",
+                  "4-4-11",
+                  "4-4-12",
+                  "4-4-13",
+                  "4-4-14",
+                  "4-4-15",
+                  "4-4-16",
+                  "4-4-17",
+                  "4-4-18",
+                  "4-4-19",
+                  "4-4-20",
+                  "4-4-21",
+                  "4-4-22",
+                  "4-4-23",
+                  "4-4-24",
+                  "4-4-25",
+                  "4-4-26",
+                  "4-4-27",
+                  "4-4-28",
+                  "4-4-29",
+                  "4-4-30",
+                  "4-4-31",
+                  "4-4-32",
+                  "4-4-33",
+                  "4-4-34",
+                  "4-4-35",
+                  "4-4-36",
+                  "4-4-37",
+                  "4-4-38",
+                  "4-4-39",
+                  "4-4-40",
+                  "4-4-41",
+                  "4-4-42",
+                  "4-4-43",
+                  "4-4-44",
+                  "4-4-45",
+                  "4-4-46",
+                  "4-4-47",
+                  "4-4-48",
+                  "4-4-49"
+                ]
+              }
+            ]
+          }
+        }
+      },
+      {
+        "name": "All 487 original verse keys preserve exact order and unique identity",
+        "passed": true,
+        "detail": null
+      },
+      {
+        "name": "All 487 original KJV text/italics/labels retain exact DOM",
+        "passed": true,
+        "detail": {
+          "differences": []
+        }
+      },
+      {
+        "name": "Independent direct raw-corpus text and supplied-word comparison",
+        "passed": true,
+        "detail": {
+          "displayed_verses_compared": 487,
+          "supplied_word_elements": 382,
+          "differences": []
+        }
+      },
+      {
+        "name": "188 assigned and 299 supporting verses remain separate",
+        "passed": true,
+        "detail": null
+      },
+      {
+        "name": "Every displayed verse offers all correct originating citation returns",
+        "passed": true,
+        "detail": {
+          "bad_verse_menus": [],
+          "return_anchor_count": 4132
+        }
+      },
+      {
+        "name": "All 33 originally ambiguous menus are distinguished with no new ambiguities",
+        "passed": true,
+        "detail": {
+          "original_ambiguous_verse_keys": [
+            "3-10-1",
+            "4-1-1",
+            "4-1-5",
+            "4-1-14",
+            "4-1-17",
+            "4-1-20",
+            "4-1-44",
+            "4-1-47",
+            "4-1-54",
+            "4-2-1",
+            "4-2-3",
+            "4-2-10",
+            "4-2-17",
+            "4-2-32",
+            "4-3-1",
+            "4-3-5",
+            "4-3-11",
+            "4-3-14",
+            "4-3-21",
+            "4-3-33",
+            "4-3-49",
+            "4-4-1",
+            "4-4-5",
+            "4-4-15",
+            "4-4-21",
+            "4-4-29",
+            "4-8-1",
+            "4-10-17",
+            "4-10-20",
+            "4-14-26",
+            "10-6-6",
+            "46-12-14",
+            "58-9-1"
+          ],
+          "candidate_ambiguities": []
+        }
+      },
+      {
+        "name": "Every return label includes preserved citation and stable occurrence context",
+        "passed": true,
+        "detail": {
+          "differences": []
+        }
+      },
+      {
+        "name": "Context labels derive from actual original chapter headings, figures, findings and source records",
+        "passed": true,
+        "detail": {
+          "differences": []
+        }
+      },
+      {
+        "name": "Large Numbers 1:1, 2:1 and 4:1 menus expose distinct origins",
+        "passed": true,
+        "detail": {
+          "4-1-1": [
+            "Chapter 1 painting · citation 1 — Numbers 1:1-19",
+            "Chapter 1 — Numbers 1: Counted for service before the LORD · citation 2 — Numbers 1",
+            "Chapter 1 — Reading map · citation 3 — Numbers 1:1–4",
+            "Chapter 1 — A redeemed people prepares to move · citation 12 — Numbers 1:1",
+            "Chapter 1 — Difficult passages and questions · citation 41 — Numbers 1",
+            "Chapter 1 — Prophecy and Messianic connections · citation 44 — Numbers 1:1–46",
+            "Chapter 1 — Source notes · citation 54 — Numbers 1",
+            "Chapter 1 — Source notes · citation 55 — Numbers 1",
+            "NUM-REV-010 · citation 245 — Exodus 30:11-16; Exodus 38:25-28; Numbers 1:1-3; Numbers 1:44-46",
+            "NUM-REV-010 · citation 246 — Numbers 1",
+            "NUM-01-04-KJV · citation 250 — Numbers 1:1-4:49",
+            "NUM-01-04-KJV · citation 251 — Numbers 1:1-54"
+          ],
+          "4-2-1": [
+            "Chapter 2 painting · citation 62 — Numbers 2:1-34",
+            "Chapter 2 — Numbers 2: A people ordered around God's dwelling · citation 63 — Numbers 2",
+            "Chapter 2 — Reading map · citation 64 — Numbers 2:1–2",
+            "Chapter 2 — The center determines the arrangement · citation 71 — Numbers 2:1–2",
+            "Chapter 2 — Judah's prominence and the limits of a visual reconstruction · citation 82 — Numbers 2",
+            "Chapter 2 — Judah's prominence and the limits of a visual reconstruction · citation 83 — Numbers 2",
+            "Chapter 2 — Prophecy and Messianic connections · citation 88 — Numbers 2:1–2, 17",
+            "Chapter 2 — Source notes · citation 103 — Numbers 2",
+            "Chapter 2 — Source notes · citation 105 — Numbers 2",
+            "Chapter 2 diagram · citation 106 — Numbers 2",
+            "Chapter 2 diagram · citation 108 — Numbers 2:1-34",
+            "Chapter 3 diagram · citation 160 — Numbers 2",
+            "Chapter 3 diagram · citation 162 — Numbers 2:1-34",
+            "NUM-01-04-KJV · citation 250 — Numbers 1:1-4:49",
+            "NUM-01-04-KJV · citation 252 — Numbers 2:1-34",
+            "NUM-01-04-MISSLER-CAMP · citation 290 — Numbers 2",
+            "NUM-01-04-MISSLER-CAMP · citation 291 — Numbers 2",
+            "NUM-COMP-003 · citation 296 — Numbers 2:1-34",
+            "NUM-COMP-004 · citation 300 — Numbers 2:1-34"
+          ],
+          "4-4-1": [
+            "Chapter 1 diagram · citation 59 — Numbers 4:1-49",
+            "Chapter 3 diagram · citation 171 — Numbers 4:1-49",
+            "Chapter 4 — Numbers 4: Every servant and every burden appointed · citation 175 — Numbers 4",
+            "Chapter 4 — Reading map · citation 176 — Numbers 4:1–4",
+            "Chapter 4 — The service census answers a different question · citation 185 — Numbers 4:1–4",
+            "Chapter 4 — Difficult passages and questions · citation 203 — Numbers 4",
+            "Chapter 4 — Difficult passages and questions · citation 207 — Numbers 4",
+            "Chapter 4 — Prophecy and Messianic connections · citation 209 — Numbers 4:1–4, 21–49",
+            "Chapter 4 — Study questions · citation 221 — Numbers 4",
+            "Chapter 4 — Study questions · citation 222 — Numbers 4",
+            "Chapter 4 — Source notes · citation 224 — Numbers 4",
+            "Chapter 4 diagram · citation 228 — Numbers 4:1-49",
+            "NUM-REV-009 · citation 241 — Numbers 4",
+            "NUM-REV-009 · citation 243 — Numbers 4",
+            "NUM-01-04-KJV · citation 250 — Numbers 1:1-4:49",
+            "NUM-01-04-KJV · citation 254 — Numbers 4:1-49"
+          ]
+        }
+      },
+      {
+        "name": "Compact index contains exactly the 38 existing chapter targets",
+        "passed": true,
+        "detail": null
+      },
+      {
+        "name": "Index distinguishes four full assigned chapters from supporting partial groups",
+        "passed": true,
+        "detail": [
+          [
+            "scripture-1-12",
+            "supporting Scripture",
+            false
+          ],
+          [
+            "scripture-1-46",
+            "supporting Scripture",
+            false
+          ],
+          [
+            "scripture-1-48",
+            "supporting Scripture",
+            false
+          ],
+          [
+            "scripture-1-49",
+            "supporting Scripture",
+            false
+          ],
+          [
+            "scripture-2-1",
+            "supporting Scripture",
+            false
+          ],
+          [
+            "scripture-2-13",
+            "supporting Scripture",
+            false
+          ],
+          [
+            "scripture-2-28",
+            "supporting Scripture",
+            false
+          ],
+          [
+            "scripture-2-30",
+            "supporting Scripture",
+            false
+          ],
+          [
+            "scripture-2-38",
+            "supporting Scripture",
+            false
+          ],
+          [
+            "scripture-2-40",
+            "supporting Scripture",
+            false
+          ],
+          [
+            "scripture-3-2",
+            "supporting Scripture",
+            false
+          ],
+          [
+            "scripture-3-10",
+            "supporting Scripture",
+            false
+          ],
+          [
+            "scripture-4-1",
+            "complete assigned chapter",
+            true
+          ],
+          [
+            "scripture-4-2",
+            "complete assigned chapter",
+            true
+          ],
+          [
+            "scripture-4-3",
+            "complete assigned chapter",
+            true
+          ],
+          [
+            "scripture-4-4",
+            "complete assigned chapter",
+            true
+          ],
+          [
+            "scripture-4-7",
+            "supporting Scripture",
+            false
+          ],
+          [
+            "scripture-4-8",
+            "supporting Scripture",
+            false
+          ],
+          [
+            "scripture-4-10",
+            "supporting Scripture",
+            false
+          ],
+          [
+            "scripture-4-14",
+            "supporting Scripture",
+            false
+          ],
+          [
+            "scripture-10-6",
+            "supporting Scripture",
+            false
+          ],
+          [
+            "scripture-13-15",
+            "supporting Scripture",
+            false
+          ],
+          [
+            "scripture-23-6",
+            "supporting Scripture",
+            false
+          ],
+          [
+            "scripture-26-1",
+            "supporting Scripture",
+            false
+          ],
+          [
+            "scripture-26-10",
+            "supporting Scripture",
+            false
+          ],
+          [
+            "scripture-42-3",
+            "supporting Scripture",
+            false
+          ],
+          [
+            "scripture-43-1",
+            "supporting Scripture",
+            false
+          ],
+          [
+            "scripture-46-10",
+            "supporting Scripture",
+            false
+          ],
+          [
+            "scripture-46-12",
+            "supporting Scripture",
+            false
+          ],
+          [
+            "scripture-46-14",
+            "supporting Scripture",
+            false
+          ],
+          [
+            "scripture-49-2",
+            "supporting Scripture",
+            false
+          ],
+          [
+            "scripture-58-4",
+            "supporting Scripture",
+            false
+          ],
+          [
+            "scripture-58-7",
+            "supporting Scripture",
+            false
+          ],
+          [
+            "scripture-58-9",
+            "supporting Scripture",
+            false
+          ],
+          [
+            "scripture-58-10",
+            "supporting Scripture",
+            false
+          ],
+          [
+            "scripture-60-1",
+            "supporting Scripture",
+            false
+          ],
+          [
+            "scripture-60-2",
+            "supporting Scripture",
+            false
+          ],
+          [
+            "scripture-66-4",
+            "supporting Scripture",
+            false
+          ]
+        ]
+      },
+      {
+        "name": "New verse and chapter target nodes declare focusability",
+        "passed": true,
+        "detail": "Static tabindex availability only; actual focus behavior is UNMET."
+      },
+      {
+        "name": "Existing CSP unchanged; no script tags, event attributes or executable links",
+        "passed": true,
+        "detail": null
+      },
+      {
+        "name": "All declared runtime image/style resources are local existing files",
+        "passed": true,
+        "detail": {
+          "resources": [
+            "assets/paintings/numbers-01.jpg",
+            "assets/numbers-levitical-service-and-counts.svg",
+            "assets/paintings/numbers-02.jpg",
+            "assets/numbers-camp-and-departure-order.svg",
+            "assets/paintings/numbers-03.jpg",
+            "assets/numbers-camp-and-departure-order.svg",
+            "assets/numbers-levitical-service-and-counts.svg",
+            "assets/paintings/numbers-04.jpg",
+            "assets/numbers-levitical-service-and-counts.svg",
+            "assets/style.css",
+            "assets/pilot.css"
+          ],
+          "runtime_result": "Not exercised"
+        }
+      },
+      {
+        "name": "Optional external attribution URLs preserve exact original inventory",
+        "passed": true,
+        "detail": null
+      },
+      {
+        "name": "Candidate provenance binds the exact inspected local tooling commit and tree",
+        "passed": true,
+        "detail": null
+      },
+      {
+        "name": "Every declared pinned input has its actual immutable Git byte identity",
+        "passed": true,
+        "detail": {
+          "inputs_checked": 40,
+          "differences": []
+        }
+      },
+      {
+        "name": "Candidate checksum list covers exactly the other eighteen payload members",
+        "passed": true,
+        "detail": null
+      },
+      {
+        "name": "Candidate provenance records genuinely unmet runtime/layout/verified-delivery gates",
+        "passed": true,
+        "detail": null
+      }
+    ],
+    "passed": 41,
+    "failed": 0,
+    "unmet_gates": [
+      "Fresh network-blocked runtime at 1440×1000 and 390×844, including browser Back, multiple-passage return behavior, actual focus and target highlighting, resource/errors/overflow checks.",
+      "Separately named independent rendered-layout inspection of changed controls at both sizes.",
+      "Fresh relocated-output offline runtime verification.",
+      "Revised-reader acceptance and verified delivery."
+    ],
+    "limitations": [
+      "Static anchor structure, focus attributes and existing local files do not establish actual browser behavior or rendered layout.",
+      "No browser, screenshots, physical device, Safari or accessibility certification performed.",
+      "No new teacher/source/private bundle access or independent theological certification.",
+      "Historical production/evaluation/visual evidence remains historical and is not counted as a fresh run."
+    ]
+  },
+  "authority_review": {
+    "record": {
+      "path": "authority-review.json",
+      "bytes": 51173,
+      "sha256": "727bda21b22fd54eff95b21c00759d92213da6cf7dde494e6fd5c2d963bc19d6"
+    },
+    "current_main_files": 32,
+    "requested_qa_files": 9,
+    "reviewer": "/root/authority_review"
+  },
+  "actual_numbers_input_review": {
+    "record": {
+      "path": "preservation/numbers-public-input-review.json",
+      "bytes": 12804,
+      "sha256": "ed8bbcdf8629ac8e3a2c13716cced6eb0fa8802e8b68a59588d72aed0f42bced"
+    },
+    "reviewer": "/root/preservation_audit",
+    "read_from_live_book_commit": "26bc82b0fc09135e85557f21bd5e6f650559f686"
+  },
+  "fresh_browser_preflight": {
+    "connected_extension": "UNAVAILABLE: Browser access requires the originating browser context. Open ChatGPT in the browser with the connected extension and try again.",
+    "local_chromium": "UNAVAILABLE: /usr/bin/chromium --version exit 127; /usr/lib/chromium/chromium: not found",
+    "cloud_local_file": "DENIED: Browser URL policy allows http/https only; local-file action rejected; explicit no workarounds/indirect execution/alternate surfaces. No tab acquired and no bypass attempted."
+  },
+  "fresh_runtime": {
+    "status": "UNMET",
+    "executed": false,
+    "viewports_required": [
+      [
+        1440,
+        1000
+      ],
+      [
+        390,
+        844
+      ]
+    ],
+    "changed_checker_runtime_executed": false,
+    "no_bypass": true,
+    "skipped_pass": false
+  },
+  "separate_rendered_layout_review": {
+    "status": "UNMET",
+    "executed": false,
+    "named_reviewer": null,
+    "static_reviewers_do_not_satisfy_gate": true,
+    "historical_screenshots_reused_as_acceptance": false
+  },
+  "static_repeat_transport": {
+    "scope": "Static repeat-build/archive/extraction/relocation only; candidate UNACCEPTED and not delivered",
+    "status": "STATIC-TRANSPORT-PASS-RUNTIME-GATE-UNMET",
+    "build_metadata": {
+      "build_date": "2026-12-05",
+      "tooling_commit": "1685d238de13bcc4144016a0d6ac2cb18b7edf0f",
+      "tooling_tree": "a3faa11ba48b5ef77a4a30347f93c9c97647af2c",
+      "tooling_status": "local-reviewed-candidate",
+      "unresolved_gates": [
+        "Fresh network-blocked browser behavior/focus/resources/errors/overflow/Back at 1440x1000 and 390x844: UNMET (permitted runtime unavailable; no bypass).",
+        "Separately named independent rendered-layout inspection of changed controls at both sizes: UNMET.",
+        "Fresh relocated-output offline browser checks: UNMET.",
+        "Revised-reader acceptance and verified durable delivery: NOT PERFORMED."
+      ]
+    },
+    "payload": [
+      {
+        "path": "ASSET-CREDITS.md",
+        "bytes": 4881,
+        "sha256": "427518df65d4a914cc23e5f0354a72bfccf795fa551e46d38e2b39a0a47092ec"
+      },
+      {
+        "path": "Numbers-01-04-Pilot.html",
+        "bytes": 880333,
+        "sha256": "d32f01ac10d72a8924babcf85430aa8fae7f0d0a64ad073c36bf232eda7332ab"
+      },
+      {
+        "path": "PILOT-PROVENANCE.json",
+        "bytes": 30950,
+        "sha256": "c09353a98e1c9cc1ecf5feff57225b77fa165550ce8d360976629458a998fafe"
+      },
+      {
+        "path": "README.txt",
+        "bytes": 2914,
+        "sha256": "433a25edd6d053f5a3962b72a96a4106ce390c2752639d55a768cbc0e11b0389"
+      },
+      {
+        "path": "SHA256SUMS.txt",
+        "bytes": 1702,
+        "sha256": "5e7b9279cf28b3ccc111e3b1067dc72befdbebb9f446ab621e3625c71498c8d6"
+      },
+      {
+        "path": "assets/fonts/DejaVuSans-Bold.ttf",
+        "bytes": 708920,
+        "sha256": "a4c5bc453ca281d90ea079e596da7ae0dfeb5777497c29ec254e76d97ff6f890"
+      },
+      {
+        "path": "assets/fonts/DejaVuSans.ttf",
+        "bytes": 759720,
+        "sha256": "57f73e11f51999432bf7ab22ce55b6f945d5eca1bf824404cfa9ec2e3718c84e"
+      },
+      {
+        "path": "assets/fonts/DejaVuSerif-Bold.ttf",
+        "bytes": 356668,
+        "sha256": "aac3f559445d23f0f567a243f91f3f6ad6cb4b5cafa1521a3479fffe0637f0bd"
+      },
+      {
+        "path": "assets/fonts/DejaVuSerif-Italic.ttf",
+        "bytes": 346544,
+        "sha256": "d843bf414381dd64b89e6c7c954075657b74168521f02b30e11d308558eda1d2"
+      },
+      {
+        "path": "assets/fonts/DejaVuSerif.ttf",
+        "bytes": 380660,
+        "sha256": "8cb29f7db250ebb2551a6ce2c1e0bfd5a0eb520e9e233370db0493e82e1f36f7"
+      },
+      {
+        "path": "assets/fonts/LICENSE.txt",
+        "bytes": 3859,
+        "sha256": "63d3ba759d12804c5b31a9d5940d855c1820d1f5999e6b0872eb1c7ff045fbc9"
+      },
+      {
+        "path": "assets/numbers-camp-and-departure-order.svg",
+        "bytes": 19400,
+        "sha256": "9272b3dd7e5496ee3609a2a42dc497ddbc9ff7a3d6749183a6ae0d77db0348bf"
+      },
+      {
+        "path": "assets/numbers-levitical-service-and-counts.svg",
+        "bytes": 20627,
+        "sha256": "758b5fc28e78d2ff1e023a9a0343f6bf20b02a2cd21f17c60656840b6e0ee71b"
+      },
+      {
+        "path": "assets/paintings/numbers-01.jpg",
+        "bytes": 1016652,
+        "sha256": "4d913b11e64f99bd5505f747d75f36781b0baabd503f01cb0017471afad6b43e"
+      },
+      {
+        "path": "assets/paintings/numbers-02.jpg",
+        "bytes": 1142034,
+        "sha256": "03f719ef8da617ec9b1f72299f7d520f252f6125fe1808b4c8deb42611196cc2"
+      },
+      {
+        "path": "assets/paintings/numbers-03.jpg",
+        "bytes": 943029,
+        "sha256": "61d7ef60140d4eb04eed68c299ae58a16ed03dc697ba95f998ba27e76ebcd7d0"
+      },
+      {
+        "path": "assets/paintings/numbers-04.jpg",
+        "bytes": 995214,
+        "sha256": "ba8d6ba1372069800b60074cd39fa82e14c9dcd38f15d9de03e1c77dd9218d06"
+      },
+      {
+        "path": "assets/pilot.css",
+        "bytes": 10671,
+        "sha256": "bf120008a37128545a29e80b398f790d91e9caa838fa817aa31023b6036d96b8"
+      },
+      {
+        "path": "assets/style.css",
+        "bytes": 14602,
+        "sha256": "e41c8cf708f0b1b7af4d8cbc1e9b07ef5afad0773a64dcdb7eeed825bb7960f8"
+      }
+    ],
+    "payload_count": 19,
+    "payload_bytes": 7639380,
+    "identical_repeat_payload": true,
+    "archive": {
+      "name": "Bible-Study-Guide-Numbers-01-04-HTML-Pilot-Navigation-Revision-1-UNACCEPTED-2026-12-05.zip",
+      "path": "/workspace/scratch/09212c4b0b9a/navigation-work/transport-local/Bible-Study-Guide-Numbers-01-04-HTML-Pilot-Navigation-Revision-1-UNACCEPTED-2026-12-05.zip",
+      "bytes": 5549272,
+      "sha256": "651b50f95c8bc4c30ae67d5e578aaf75697171ad7802e49b8b81de52f6fa0f10",
+      "regular_members": 19,
+      "enclosing_folder": false
+    },
+    "repeat_archive": {
+      "path": "/workspace/scratch/09212c4b0b9a/navigation-work/transport-local/Bible-Study-Guide-Numbers-01-04-HTML-Pilot-Navigation-Revision-1-UNACCEPTED-2026-12-05-repeat.zip",
+      "bytes": 5549272,
+      "sha256": "651b50f95c8bc4c30ae67d5e578aaf75697171ad7802e49b8b81de52f6fa0f10",
+      "byte_identical": true
+    },
+    "fresh_extraction": {
+      "path": "/workspace/scratch/09212c4b0b9a/navigation-work/extracted-local",
+      "exact_nineteen_member_hashes": true
+    },
+    "relocation": {
+      "path": "/workspace/scratch/09212c4b0b9a/navigation-work/relocated-local/review",
+      "exact_nineteen_member_hashes": true,
+      "fresh_network_blocked_browser": "UNMET: permitted runtime unavailable; not executed"
+    },
+    "delivery": {
+      "reader_accepted": false,
+      "reader_uploaded": false,
+      "reader_delivered": false
+    },
+    "unmet_gates": [
+      "Fresh network-blocked browser behavior/focus/resources/errors/overflow/Back at 1440x1000 and 390x844: UNMET (permitted runtime unavailable; no bypass).",
+      "Separately named independent rendered-layout inspection of changed controls at both sizes: UNMET.",
+      "Fresh relocated-output offline browser checks: UNMET.",
+      "Revised-reader acceptance and verified durable delivery: NOT PERFORMED."
+    ]
+  },
+  "relocated_offline_runtime": {
+    "status": "UNMET",
+    "executed": false,
+    "static_member_checks_only": true
+  },
+  "delivery": {
+    "revised_reader_accepted": false,
+    "revised_reader_uploaded": false,
+    "revised_reader_delivered": false,
+    "original_remains_current_accepted_reader": true
+  },
+  "mark_reading_feedback": {
+    "supplied": false,
+    "claimed_user_testing": false
+  },
+  "preservation": {
+    "initial_snapshot": {
+      "path": "preservation/initial-preservation.json",
+      "bytes": 1491444,
+      "sha256": "100cd4337c07212be87ee73de7d4f6ba5b5342806dc45e0edda18c09120fa2d7"
+    },
+    "initial_registrations": 17,
+    "initial_available": 5,
+    "initial_unavailable": 12,
+    "original_local_head_tag_refs": 20,
+    "original_tracking_refs": 7,
+    "original_changed_files": 4,
+    "retained_evaluation_sibling": "e4c4156df7901758b3be465c7c0b437674610608",
+    "new_worktrees": 2,
+    "observed_registrations": 19,
+    "observed_available": 7,
+    "observed_unavailable": 12,
+    "prepublication_review": {
+      "record": {
+        "path": "preservation/pre-publication-preservation-comparison.json",
+        "bytes": 24529,
+        "sha256": "2c287d52c613bdace5512c793bbea3f3e4a0b48cb464f7297a0693163f0bbb6a"
+      },
+      "passed": 59,
+      "failed": 0,
+      "scope": "Before authorized remote candidate branch publication"
+    },
+    "historical_objects": {
+      "624e6f764c0bbf411f08f2fc5c436f63b9b3e47a": "absent",
+      "15501cff671f2d2dae3d51574f015e60803d2dee": "absent",
+      "0e636d68f5f30c043ae33b7f883ebd78fc7e17e5": "absent",
+      "90b8d63a5e79a0acfd13840d6c02dd5061037087": "absent",
+      "f86c2f51d35d69ada232dab6ad4db3d7ca948a76": "absent",
+      "2e5d0cefb6e558760932a4faa8feca4e5a357780": "absent",
+      "06bd4ed1309c1d9478e6c7c647e7fedcffdfa2e8": "absent",
+      "af52c864e17ac028819681ef93e07c2292306c1c": "absent",
+      "834c3737b41ba23e50cf24960d1b2ec086f2a10e": "absent",
+      "e4c4156df7901758b3be465c7c0b437674610608": "commit"
+    },
+    "final_check": "Pending at document creation; to be performed after containing main publication and recorded in a separate receipt."
+  },
+  "source_limits": {
+    "Numbers": {
+      "counts": [
+        2,
+        7,
+        5
+      ],
+      "breaker": "Selected English captions 11:41–14:57; starts are not verified utterance endpoints.",
+      "missler": "The Camp of Israel, actual HTML text paragraphs 1–5 plus selected static source image.",
+      "gaps": [
+        "No chapter-specific teacher comparison for Numbers 1 or 4.",
+        "Missler Sessions 1–2 instructional media and handbook contents unaccessed."
+      ]
+    },
+    "Deuteronomy": {
+      "counts": [
+        3,
+        7,
+        6
+      ],
+      "breaker_selected_caption_starts": [
+        "27:58",
+        "28:14",
+        "28:30",
+        "28:45",
+        "29:01"
+      ],
+      "breaker_following_entry_start": "29:19",
+      "missler": "Actual HTML paragraphs 46–49 and 50–56 in the two recorded articles; retain original paragraph-counting method.",
+      "record": "docs/qa/deuteronomy-teacher-comparison-2026-12-05.json",
+      "gaps": [
+        "No actual chapter 3 treatment compared.",
+        "No actual Deuteronomy 4:19 treatment compared.",
+        "Missler Sessions 1–2 instructional media and handbook contents unaccessed."
+      ]
+    },
+    "Joshua": {
+      "counts": [
+        3,
+        10,
+        5
+      ],
+      "breaker_selected_caption_starts": [
+        "57:41",
+        "58:00",
+        "58:17",
+        "58:34"
+      ],
+      "breaker_following_entry_start": "58:49",
+      "breaker_context": {
+        "entries": 14,
+        "first_start": "56:03",
+        "last_start": "59:39"
+      },
+      "missler": [
+        {
+          "article": "The Conquering Hero – Joshua",
+          "locators": "paragraphs 3–4, 17, 19 and Notes 1–2"
+        },
+        {
+          "article": "According To The Scriptures",
+          "locators": "paragraphs 10–20; paragraph-10 preceding-example transition is context only"
+        }
+      ],
+      "gaps": [
+        "No chapter 1 exposition compared.",
+        "Chapter 3 limited related crossing/memorial interpretation.",
+        "Missler Sessions 1–2 instructional media and handbook contents unaccessed."
+      ],
+      "JOS_REVIEW_005": "Preserve commended reception/sending versus broader moral approval. New authorized route must audibly verify selected qualified Breaker entries with immediate qualifications and inspect actual Missler Session 2/handbook treatment at exact locators.",
+      "JOS_REVIEW_006": "Any chronology must state dispatch, overlap and counting assumptions, be tested against KJV and retain uncertainty."
+    },
+    "shared": "Selected passages are not complete articles/chapters/sessions/series or audiovisual comparisons. No new source access. New missing evidence requires a real authorized route and separate Numbers/Deuteronomy/Joshua priority scope."
+  },
+  "private_preservation": {
+    "distinct_bundles": 6,
+    "historical_saved_exact_version_restored_copies_per_bundle": 1,
+    "second_independent_copy_pending_for_each": true,
+    "fully_preserved": false,
+    "new_private_retrievals_copies_rewrites": 0,
+    "identity_authority": "docs/ASSET-INVENTORY.md and unchanged readiness/source/visual evidence",
+    "deuteronomy_frozen_manifest_origin": "private-deuteronomy-visuals/validation/implementation-identities.json",
+    "deuteronomy_clarification_separate_and_archive_unchanged": true,
+    "joshua_separate_clarifications_predate_archive_freeze": true
+  },
+  "activity_counts": {
+    "new_teacher_source_accesses": 0,
+    "vidiq_calls": 0,
+    "private_bundle_retrievals": 0,
+    "new_artworks": 0,
+    "PDF_builds": 0,
+    "integrated_release_builds": 0,
+    "fresh_reader_browser_runs": 0,
+    "fresh_changed_output_rendered_inspections": 0
+  },
+  "historical_editorial_totals": {
+    "verses": 432,
+    "resolved": 13,
+    "deferred": 10,
+    "blocking": 0,
+    "numbers_deferred": [
+      "NUM-REV-006",
+      "NUM-REV-007",
+      "NUM-REV-008",
+      "NUM-REV-009",
+      "NUM-REV-010",
+      "NUM-REV-011"
+    ],
+    "NUM-REV-006_severity": "major"
+  },
+  "immutable_kjv_sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5",
+  "canonical_ids": [
+    "P0674",
+    "P0687",
+    "P0688"
+  ],
+  "frozen_rebuild": {
+    "source": "9de1d979154857b741279bcd55511ee9fa8fd272",
+    "sha256": "279b4829b4152bf74f20f9888222ae44b87b1e2f3d4498a8cfd4e3493097728d",
+    "modified": false
+  },
+  "coordinator_publication": {
+    "scope": "Eight documentation/evidence paths only; main accepted compiler/config unchanged",
+    "expected_starting_head": "245a0244fffffa51588e99605d53156429cf9b88",
+    "force": false,
+    "actual_commit_parent_tree_and_blobs": "Pending at document creation; to be verified separately after containing commit creation and recorded in receipt/next-chat prompt.",
+    "self_referential_final_sha_embedded": false
+  },
+  "next_bounded_action": "Resume this same Numbers 1–4 Scripture navigation revision using current live-main authority and the exact candidate tooling branch. Establish an independently permitted working browser route; then run fresh network-blocked 1440 × 1000 and 390 × 844 behavior/focus/resource/error/overflow/Back checks, a separately named independent rendered-layout inspection, and relocated-output offline checks. Fix only demonstrated in-scope defects, rebuild with explicit actual published tooling metadata, repeat the exact nineteen-file transport and extraction/hash checks, then accept and deliver a distinctly named revision only if every required gate passes. If the runtime remains unavailable, preserve this incomplete checkpoint; do not bypass the denied cloud-file action or start another assignment.",
+  "scope_stop": [
+    "NUM-PRES-003",
+    "PDF",
+    "chapter 5+",
+    "another book production",
+    "new artwork",
+    "complete-book integration",
+    "edition-config registration",
+    "canonical aggregate updates",
+    "integrated release"
+  ],
+  "totals_policy": "These distinct, overlapping fresh scopes are not summed or added to historical acceptance totals."
+}

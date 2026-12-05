@@ -1,5 +1,42 @@
 # Project coordination — Numbers delivered-pilot evaluation
 
+## Current six-field handoff — navigation acceptance incomplete (2026-12-05)
+
+Actual successor `/root`; implementation `/root/navigation_implementation`; independent implementation/authority review `/root/authority_review`; independent public-input/content/preservation review `/root/preservation_audit`. **Implementation/static checkpoint only; no revised-reader acceptance/delivery.** Earlier worker assignments/schedules below remain historical.
+
+### 1. Starting version and ownership
+
+Inspected live main `245a0244fffffa51588e99605d53156429cf9b88` and current three book/tooling heads before choosing new worktrees; no open PRs. New tooling branch/worktree `tooling/numbers-pilot-scripture-navigation-01-04` / `navigation` owns four implementation files; new coordinator branch/worktree `coordinator/numbers-navigation-incomplete-01-04` / `coordinator` owns eight documents. Both began at live main. Exact twelve paths, pre-edit identities and contracts are in [the revision record](../NUMBERS-PILOT-NAVIGATION-REVISION.md) and [QA](../qa/numbers-01-04-pilot-navigation-revision.json). Main's accepted compiler/config remains unchanged.
+
+### 2. Completed work and evidence
+
+Published incomplete candidate `65dd1aba10f92d595a2d646888fa03f2b0986c16`, parent `245a0244fffffa51588e99605d53156429cf9b88`, tree `a3faa11ba48b5ef77a4a30347f93c9c97647af2c`; retained local reviewed sibling `1685d238de13bcc4144016a0d6ac2cb18b7edf0f` has identical parent/tree. Per-passage controls preserve 306 citations/937 old IDs; 37 citations gain 98 choices, all cited verses gain distinct contextual returns, and an exact 38-group index is present. Four full manuscripts/24 questions, all 487 KJV verses/italics and accepted artwork/fonts/source qualifications are preserved. Fresh tests 28, root static comparison 35, independent implementation 27 and independent content 41 separately pass without summing. Two local payloads/ZIPs match; nineteen hashes match after fresh extraction/relocation. Candidate remains unaccepted and undelivered.
+
+### 3. Outstanding work and exact gaps
+
+Required fresh network-blocked desktop/mobile runtime, actual focus/Back/resource/error/overflow behavior, separately named independent rendered-layout review, relocated offline browser checks and revised-reader acceptance/delivery remain UNMET. Connected browser originating context is absent; local Chromium executable is absent; cloud local-file navigation was security-denied with no bypass. No Mark reading feedback, device/Safari certification or new rendered acceptance exists. The original accepted reader and public evidence remain unchanged. All ten deferred findings and all six second-independent-copy gaps remain; all fully_preserved flags are false.
+
+### 4. Decisions and rationale
+
+Publish candidate code on its separate branch and coordinator docs on main, retaining the accepted original implementation on main until new acceptance. Use authoritative resolver rows only, preserve citation wording and original fragment semantics, and retain all manuscript/source/artwork boundaries. Keep NUM-PRES-003 excluded. Static evidence and repeat transports do not substitute for actual browser/layout gates.
+
+### 5. Sources actually consulted and limits
+
+Current-main authority/evaluation/contracts/QA and actual Numbers public manuscripts/evidence/assets, exact original reader/evidence/receipt copies, compiler output and immutable corpus were inspected. No teacher research, vidIQ calls, private-bundle retrieval or source disposition occurred. All exact source locators, reviewed medium/coverage and gaps remain in unchanged historical records and [the revision's source-limit account](../NUMBERS-PILOT-NAVIGATION-REVISION.md#6-editorial-source-and-private-limits-retained). Selected captions are not audiovisual comparison; caption starts are not utterance endpoints; Missler Sessions 1–2 media/handbooks remain unaccessed for all books.
+
+### 6. Next action
+
+Resume this same Numbers 1–4 Scripture navigation revision using current live-main authority and the exact candidate tooling branch. Establish an independently permitted working browser route; then run fresh network-blocked 1440 × 1000 and 390 × 844 behavior/focus/resource/error/overflow/Back checks, a separately named independent rendered-layout inspection, and relocated-output offline checks. Fix only demonstrated in-scope defects, rebuild with explicit actual published tooling metadata, repeat the exact nineteen-file transport and extraction/hash checks, then accept and deliver a distinctly named revision only if every required gate passes. If the runtime remains unavailable, preserve this incomplete checkpoint; do not bypass the denied cloud-file action or start another assignment.
+
+### Verification and preservation checkpoint
+
+All 17 original registrations (five available/twelve unavailable), 20 original local head/tag refs, seven tracking refs, four changed-file byte/status identities and retained evaluation sibling were preserved. Two additive worktrees give 19 registrations, seven available/twelve unavailable. All nine historically absent objects remain absent; no recovery claimed. Code publication verified expected absence/start and force=false; all four remote blobs match. The containing eight-document main publication and final preservation are verified separately after creation; actual published coordinator SHA and local reviewed sibling belong in its receipt/next-chat prompt. Stop at this incomplete checkpoint and automatically supply a ready-to-paste continuation prompt. Never reset from a recorded reference.
+
+## Historical coordinator records retained unchanged
+
+The original handoff below remains verbatim historical evidence. Its earlier next-action wording is superseded only by the current six fields above.
+
+
 Updated **2026-12-05 (America/Boise)**. Actual successor `/root`; read-only reviewers `/root/authority_review`, `/root/content_presentation_review` and `/root/preservation_review`. **Bounded evaluation complete; one Scripture-navigation follow-up proposed, not implemented.** Stop after this evaluation's evidence, independent review, verified publication and handoff. Historical worker identities and schedules below are not new assignments.
 
 ## 1. Starting version and ownership

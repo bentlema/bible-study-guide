@@ -1,5 +1,16 @@
 # Numbers 1–4 offline HTML review pilot
 
+## Subsequent navigation checkpoint — 2026-12-05; acceptance incomplete
+
+The [navigation revision](NUMBERS-PILOT-NAVIGATION-REVISION.md) and [its new QA](qa/numbers-01-04-pilot-navigation-revision.json) record reviewed implementation/static work on candidate branch `tooling/numbers-pilot-scripture-navigation-01-04` at `65dd1aba10f92d595a2d646888fa03f2b0986c16`. Local reviewed sibling `1685d238de13bcc4144016a0d6ac2cb18b7edf0f` has the same parent and tree. Main's accepted original compiler/configuration and this document's original production/evaluation records remain unchanged below.
+
+**The original delivered reader remains the current accepted reader.** Its ZIP, nineteen members, public review evidence and evaluation receipt were rehashed from the available exact local copies and remain byte-identical. They were not rebuilt, repackaged, overwritten or freshly restored from durable storage in this turn. The candidate's separate local transport is explicitly UNACCEPTED and was not delivered. Fresh browser and independent rendered-layout gates, relocated offline runtime, revised-reader acceptance and verified delivery remain unmet.
+
+Continue from current-main authority and the candidate tooling checkpoint only for this same revision's remaining gates. Do not silently use main's unchanged compiler to rebuild the candidate, or treat the candidate branch's inherited older documentation as newer authority. The full original production record below stays bound to the original accepted artifact; its browser checks and retained screenshots do not certify changed output.
+
+## Historical evaluation and original production records
+
+
 ## Subsequent coordinator evaluation — 2026-12-05
 
 The exact delivered reader has been evaluated without changing or repackaging it. Read [the evaluation](NUMBERS-PILOT-EVALUATION.md), [its evidence](qa/numbers-01-04-pilot-evaluation-2026-12-05.json), and [the single proposed Scripture-navigation follow-up](NUMBERS-PILOT-FOLLOWUP-CONTRACT.md). The follow-up has not begun. This evaluation used static artifact inspection and identity-bound retained renders; fresh browser access was unavailable and no new runtime certification is claimed. The production acceptance/delivery record below is retained unchanged and remains bound to the original artifact. Its earlier next-evaluation wording is now historical.

@@ -1,5 +1,22 @@
 # Bible Study Guide — durable project context
 
+## Current checkpoint — navigation implementation published; acceptance incomplete
+
+The [Numbers 1–4 Scripture navigation revision](NUMBERS-PILOT-NAVIGATION-REVISION.md) is implemented and independently reviewed within the static scope. Candidate tooling is published on `tooling/numbers-pilot-scripture-navigation-01-04` at `65dd1aba10f92d595a2d646888fa03f2b0986c16` (tree `a3faa11ba48b5ef77a4a30347f93c9c97647af2c`), with local reviewed metadata sibling `1685d238de13bcc4144016a0d6ac2cb18b7edf0f` retained. **This is an incomplete source checkpoint, not an accepted or delivered revised reader.** Main retains the accepted original compiler and unchanged pilot configuration; its current change is documentation/evidence only.
+
+All 306 original citations and 937 original fragment IDs remain. The candidate adds 98 passage links across 37 citations (the 36 punctuation-inventory cases plus multi-chapter `reference-250`), distinct contextual returns from every cited verse, and a compact index of exactly 38 existing Scripture groups. Four manuscript structures, 24 questions, all 487 verse texts/italics (188 assigned plus 299 supporting), source qualifications and exact accepted artwork/fonts remain preserved.
+
+Fresh scopes are recorded separately in [revision QA](qa/numbers-01-04-pilot-navigation-revision.json): 28 focused tests, 35 coordinator static comparisons, 27 independent implementation/static checks, and 41 separately performed independent content checks all passed. These overlapping scopes are not summed or added to historical acceptance totals. Two local builds/payloads/ZIPs are byte-identical; fresh extraction and relocation preserve all nineteen hashes. These are static transport results only.
+
+**Required gates remain UNMET:** fresh network-blocked browser checks at 1440 × 1000 and 390 × 844, actual focus/Back/resource/error/overflow behavior, separately named independent rendered-layout inspection, and relocated offline browser checks. The connected browser lacks its originating context, the local Chromium executable is absent, and cloud policy denied local-file navigation. No bypass, fresh reader runtime or new rendered-layout inspection occurred. No Mark reading feedback was supplied. No candidate reader was uploaded, accepted or delivered.
+
+**Next bounded action:** finish this same navigation revision's missing acceptance and delivery gates in an independently permitted browser environment, using current-main authority plus the exact candidate tooling branch. Do not automatically merge the candidate or begin NUM-PRES-003, PDF, chapter 5+, another book, artwork, integration, edition registration, canonical aggregates or release work. The original accepted ZIP remains unchanged at `ac289a5c5e5cfdedfa1a1cba667feefadcdb2de9156cb8df93b7f08e6d202de6`. All ten deferred editorial findings and six private second-copy gaps remain unchanged; every `fully_preserved` remains false.
+
+## Historical checkpoint records retained below
+
+All earlier statements below retain their original wording and historical scope. This current checkpoint governs continuation. Its containing coordinator SHA/parent/tree and final publication/preservation verification are recorded after creation in the separate receipt and next-chat prompt, avoiding a self-referential hash.
+
+
 ## Current checkpoint — delivered Numbers pilot evaluated
 
 The exact accepted Numbers 1–4 reader has now received its separately bounded coordinator evaluation. [The evaluation](NUMBERS-PILOT-EVALUATION.md) and [new evidence](qa/numbers-01-04-pilot-evaluation-2026-12-05.json) record two medium navigation improvements and one low-priority suggestion. The accepted reader/tooling, manuscripts, Scripture, artwork, historical findings and source records remain unchanged.
