@@ -1,18 +1,18 @@
 # Project status
 
-As of 2026-12-04. Edition 1.3.0 source and fresh rebuild verified; migration merged into main and original/rebuild baseline tags published. Pilot readiness is complete: verified tooling, three published isolated branches/worktrees and actual worker handoffs. First four-chapter drafts are next. Six prior-chat screenshots have been reconciled into [CONTINUITY-PLAN.md](CONTINUITY-PLAN.md); current coordinator work is in [handoffs/00-coordination.md](handoffs/00-coordination.md). Detailed survey and historical status: [source/PROJECT-PLAN.md](../source/PROJECT-PLAN.md). A survey, chapter manuscript, verse audit, independent review, teacher comparison, illustration review and integrated release are distinct statuses.
+As of 2026-12-04. Edition 1.3.0 source and fresh rebuild verified; migration merged into main and original/rebuild baseline tags published. The first four-chapter draft checkpoint is published on each of the three isolated pilot branches. All twelve manuscripts and 432 mapped/initially audited verses passed explicit draft validation; independent editorial review is next. Six prior-chat screenshots have been reconciled into [CONTINUITY-PLAN.md](CONTINUITY-PLAN.md); current coordinator work is in [handoffs/00-coordination.md](handoffs/00-coordination.md). Detailed survey and historical status: [source/PROJECT-PLAN.md](../source/PROJECT-PLAN.md). A survey, chapter manuscript, verse audit, independent review, teacher comparison, illustration review and integrated release are distinct statuses.
 
 | Scope | Survey | Expanded chapters | Initial verse review | Further review |
 |---|---|---:|---|---|
 | Genesis | Complete | 50/50 | 1,533/1,533 verses | 50 claim reviews; 34/34 Breaker available-caption comparisons; full Missler and audiovisual comparison pending |
 | Exodus | Complete | 40/40 | 1,213/1,213 verses | Independent review record present; full Breaker/Missler comparison pending |
 | Leviticus | Complete | 27/27 | 859/859 verses | Independent review record present; selected sources checked; full Breaker/Missler comparison pending |
-| Numbers | Complete | 0/36 | Pending | [Handoff](handoffs/04-numbers.md) |
-| Deuteronomy | Complete | 0/34 | Pending | [Handoff](handoffs/05-deuteronomy.md) |
-| Joshua | Complete | 0/24 | Pending | [Handoff](handoffs/06-joshua.md) |
+| Numbers | Complete | 4/36 drafted on pilot branch | 188/188 assigned verses, chapters 1–4 | Independent review pending; [handoff](handoffs/04-numbers.md) |
+| Deuteronomy | Complete | 4/34 drafted on pilot branch | 161/161 assigned verses, chapters 1–4 | Independent review pending; [handoff](handoffs/05-deuteronomy.md) |
+| Joshua | Complete | 4/24 drafted on pilot branch | 83/83 assigned verses, chapters 1–4 | Independent review pending; [handoff](handoffs/06-joshua.md) |
 | Remaining 60 books | Complete | 0 | Pending | See the canonical list in source/PROJECT-PLAN.md |
 
-Totals: 66/66 surveys; 117/1,189 expanded chapters; 63 books and 1,072 chapters still awaiting detailed expansion; 183 opening paintings; 1,313 passage-register entries. Initial reviews are not claims of exhaustive interpretation.
+Integrated edition totals remain 66/66 surveys, 117 expanded chapters, 183 opening paintings and 1,313 canonical passage-register entries. The isolated pilot branches add 12 draft chapters (129 chapters with manuscripts across all branches; 1,060 not yet drafted), 432 initially audited verses, 12 painting plans and four diagram plans. No pilot chapter, proposed register entry or planned asset is registered in the reading edition. Initial audits are not independent editorial approval.
 
 ## Migration and production checklist
 
@@ -35,10 +35,11 @@ Totals: 66/66 surveys; 117/1,189 expanded chapters; 63 books and 1,072 chapters 
 - [x] Supply range-scoped pilot validation with meaningful success/failure checks and isolate unfinished research/prophecy fragments from normal edition assembly. See [PILOT-VALIDATION.md](PILOT-VALIDATION.md).
 - [x] Establish/publish all three isolated pilot branches/worktrees from reviewed tooling merge `954519ecdcd92d25eb2121eedff5fa07a17d6e98`; record actual worker/start/path acknowledgments.
 - [x] Assign actual workers and bounded first-draft handoffs for Numbers (canonical priority), Deuteronomy and Joshua, chapters 1–4 each.
-- [ ] Complete the first manuscript/audit/source-record/register-proposal/visual-plan checkpoint on each isolated pilot branch.
-- [ ] Test incremental private asset backup and restore for the first new book milestone.
+- [x] Publish the first manuscript/audit/source-record/register-proposal/visual-plan checkpoint on each isolated pilot branch: 12 chapters, 432 verses, three exact-range PASS results.
+- [ ] Complete independent editorial review and corrections of those chapters under [PILOT-REVIEW.md](PILOT-REVIEW.md).
+- [ ] Test incremental private asset backup/restore when the first new private research or artwork masters are created; this draft created none.
 
-Current coordinator documentation follows the migration merge on `main`; [PR #1](https://github.com/bentlema/bible-study-guide/pull/1) is closed and merged. The migration branch is retained as historical work. Pilot branches/worktrees are published and their actual workers completed read-only preflight. No new chapter manuscript, initial editorial audit, artwork or private research/master backup is claimed. The workers have stopped at the readiness handoff; no background content execution is implied. Clean dependency installation, offline browser checks, a complete fresh six-PDF render and a verified rebuild ZIP are complete. All seven deliverables have confirmed saved artifact IDs. Original release verification results remain historical results from the migration session; this rebuild has its own provenance and hashes.
+Current coordinator documentation follows the migration merge on `main`; [PR #1](https://github.com/bentlema/bible-study-guide/pull/1) is closed and merged. The migration branch is retained as historical work. Pilot authors recorded successor ownership before editing and completed their bounded drafts. Their final published commits are listed below; the clean book worktrees match them. No new generated artwork, teacher comparison, independent editorial approval or private backup/restore is claimed. The drafting workers stopped at their checkpoint; no background execution is implied. Clean dependency installation, offline browser checks, a complete fresh six-PDF render and a verified rebuild ZIP are complete. All seven deliverables have confirmed saved artifact IDs. Original release verification results remain historical results from the migration session; this rebuild has its own provenance and hashes.
 
 The source-validation checkpoint was published as `b03ff5aea21c500b63c047a7ac7f7f81b249ad3f`. The subsequent shared-refactor checkpoint retains the historical release report and adds generic per-book reporting. The current strict release check includes all six PDFs and passes 10,807 references, all 117 existing expanded chapters, 183 paintings, 609 file links, 3,576 fragments and five CSS asset links. Its `release_ready` flag concerns structural checks; visual and editorial scope are recorded separately. See [BUILD-VALIDATION.md](BUILD-VALIDATION.md) for exact environment, commands and evidence.
 
@@ -78,9 +79,18 @@ workers verified clean local/remote starts, exact canonical counts and expected
 missing-draft failures. See [launch evidence](qa/pilot-launch-2026-12-04.json)
 and the book handoffs for actual ownership and paths.
 
-Next: first manuscript/audit/source-record/register-proposal/visual-plan
-checkpoints on the three isolated branches. Resume or record successor ownership
-before independent edits; inspect live state and preserve newer work. First intended drafting scopes are Numbers
-1–4 (188 verses), Deuteronomy 1–4 (161) and Joshua 1–4 (83). Partial books remain
-outside edition configuration. Drafting, artwork production, independent review
-and private backup/restore verification remain separate milestones.
+## Published first drafts
+
+| Book | Published branch | Published draft checkpoint | Verses |
+|---|---|---|---:|
+| Numbers | `book/04-numbers` | [`2517f233748c87eeb9a2ca908419875eb5d269bb`](https://github.com/bentlema/bible-study-guide/commit/2517f233748c87eeb9a2ca908419875eb5d269bb) | 188 |
+| Deuteronomy | `book/05-deuteronomy` | [`ea8c3065a2d0a72ff936414ea97db2086a57c382`](https://github.com/bentlema/bible-study-guide/commit/ea8c3065a2d0a72ff936414ea97db2086a57c382) | 161 |
+| Joshua | `book/06-joshua` | [`5cc7db974e84d3ef628826316a72977967e1aba5`](https://github.com/bentlema/bible-study-guide/commit/5cc7db974e84d3ef628826316a72977967e1aba5) | 83 |
+
+All three report `complete_book: false` and `release_ready: false`. The combined
+work contains 72 classified initial-audit findings, 11 local reviewed-source
+records and 17 register proposals. Existing IDs remain unchanged. No unreviewed
+teacher source is attributed. Exact input hashes, publication trees, source
+scope and preserved-work checks are in [first-draft evidence](qa/pilot-drafts-2026-12-04.json).
+
+The next bounded milestone is independent editorial review of these same twelve chapters, with Numbers first in canonical priority. Follow [PILOT-REVIEW.md](PILOT-REVIEW.md): assign one actual independent reviewer per book in separate worktrees, record the live reviewed commit and exact paths, read the assigned KJV and cited passages, resolve or document findings, and publish the reviewed draft checkpoints. Teacher comparisons, generated/reviewed paintings and diagrams, offline chapter rendering, private-asset backup/restore and complete-book integration remain separate.

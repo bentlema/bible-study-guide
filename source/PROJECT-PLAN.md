@@ -23,7 +23,9 @@ Develop a substantial illustrated KJV study guide for every biblical book, with 
 
 ## Next editorial sequence
 
-Proceed in canonical order with Numbers next: thirty-six chapter studies, matching paintings, explanatory diagrams and maps where useful, and an initial passage audit. Genesis, Exodus, and Leviticus now have all their chapter studies and an initial review of every verse. Genesis's selected published-source review and all 34 Breaker available-caption comparisons are complete for this pass. Captions do not establish what unseen diagrams show or prove that every spoken word was transcribed. The full Missler session/notes comparison remains pending source access; the public catalog alone does not establish that its contents have been reviewed. Exodus and Leviticus also await a complete comparison with both teachers' relevant verse-by-verse teaching. The project remains open for further passage auditing and independent review. A book's survey being complete is distinct from its detailed review being complete. No calendar deadline or background automation has been established.
+The first Numbers, Deuteronomy and Joshua chapters 1–4 draft checkpoints are published on their isolated book branches, covering 432 verses in twelve manuscripts with initial author audits, actual source records, proposed register entries and planned visuals. Numbers remains first in canonical priority. The next bounded milestone is independent editorial review of those same chapters under [PILOT-REVIEW.md](../docs/PILOT-REVIEW.md), followed by the separately recorded teacher and visual work. Further chapter assignments are not yet started. See [current status and exact commits](../docs/STATUS.md) and the three book handoffs. Partial drafts remain outside the edition configuration and shared output.
+
+Genesis, Exodus, and Leviticus now have all their chapter studies and an initial review of every verse. Genesis's selected published-source review and all 34 Breaker available-caption comparisons are complete for this pass. Captions do not establish what unseen diagrams show or prove that every spoken word was transcribed. The full Missler session/notes comparison remains pending source access; the public catalog alone does not establish that its contents have been reviewed. Exodus and Leviticus also await a complete comparison with both teachers' relevant verse-by-verse teaching. The project remains open for further passage auditing and independent review. A book's survey being complete is distinct from its detailed review being complete. No calendar deadline or background automation has been established.
 
 ## Completion criteria for an expanded book
 
@@ -42,9 +44,9 @@ Proceed in canonical order with Numbers next: thirty-six chapter studies, matchi
 | Genesis | Complete | 50 studies, paintings, initial chapter audit, selected publication review, and 34 Breaker caption comparisons complete; Missler full-series comparison pending |
 | Exodus | Complete | 40 studies, paintings, and initial chapter audit complete; full teacher-series comparison pending |
 | Leviticus | Complete | 27 studies, paintings, 15 diagrams, visual atlas, and initial chapter audit complete; selected sources checked; full teacher-series comparison pending |
-| Numbers | Complete | Next: 36 chapter studies, initial audit, matching paintings, and explanatory visuals |
-| Deuteronomy | Complete | Pending |
-| Joshua | Complete | Pending |
+| Numbers | Complete | Chapters 1–4 drafted and initially audited (188 verses) on book/04-numbers; independent review next; chapters 5–36 and visual production pending |
+| Deuteronomy | Complete | Chapters 1–4 drafted and initially audited (161 verses) on book/05-deuteronomy; independent review next; chapters 5–34 and visual production pending |
+| Joshua | Complete | Chapters 1–4 drafted and initially audited (83 verses) on book/06-joshua; independent review next; chapters 5–24 and visual production pending |
 | Judges | Complete | Pending |
 | Ruth | Complete | Pending |
 | 1 Samuel | Complete | Pending |

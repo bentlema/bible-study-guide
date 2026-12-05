@@ -511,13 +511,58 @@ acknowledgments are complete; manuscripts and independent editorial review have
 not begun. This documentation-only launch preserves the tooling code and all
 existing edition inputs; no repeated PDF/browser/archive check was needed.
 
+## Checkpoint 9 — first isolated chapter drafts, 2026-12-04
+
+All three drafts began at inspected published launch checkpoint
+`b95c1a6fd75c8ba461b06b26a108d60211a8baae`. Successor ownership was recorded
+before independent edits; the existing three clean worktrees were reused.
+
+| Book | Published branch | Published draft checkpoint | Verses |
+|---|---|---|---:|
+| Numbers | `book/04-numbers` | [`2517f233748c87eeb9a2ca908419875eb5d269bb`](https://github.com/bentlema/bible-study-guide/commit/2517f233748c87eeb9a2ca908419875eb5d269bb) | 188 |
+| Deuteronomy | `book/05-deuteronomy` | [`ea8c3065a2d0a72ff936414ea97db2086a57c382`](https://github.com/bentlema/bible-study-guide/commit/ea8c3065a2d0a72ff936414ea97db2086a57c382) | 161 |
+| Joshua | `book/06-joshua` | [`5cc7db974e84d3ef628826316a72977967e1aba5`](https://github.com/bentlema/bible-study-guide/commit/5cc7db974e84d3ef628826316a72977967e1aba5) | 83 |
+
+| Explicit range check | Expected / mapped / initially audited verses | Reference strings | Issues |
+|---|---:|---:|---:|
+| Numbers 1–4 | 188 / 188 / 188 | 523 | 0 |
+| Deuteronomy 1–4 | 161 / 161 / 161 | 429 | 0 |
+| Joshua 1–4 | 83 / 83 / 83 | 398 | 0 |
+
+Reports stayed outside the repositories. Their exact file hashes and checked
+input identities are retained in [first-draft evidence](qa/pilot-drafts-2026-12-04.json).
+All input hashes matched the published trees. Each command retains
+`validation_mode: pilot-draft`, `complete_book: false`, and `release_ready: false`.
+The ordinary full-edition validator was not used as a substitute.
+
+The work comprises twelve substantive manuscripts, 72 classified initial audit
+findings, 11 accurately scoped local source records, 17 register proposals,
+twelve planned paintings and four planned diagrams. It includes no new teacher
+comparison or generated asset. Limited coordinator manuscript inspection and a
+separate structural/preservation check are recorded without claiming the next
+independent editorial milestone.
+
+Connected GitHub operations created each commit from exactly the tested tree,
+then advanced the existing branch with the expected prior head and no force.
+The commits were fetched; each local branch was fast-forwarded only after
+verifying ancestry, tree/index equality and no unstaged changes. All three
+book worktrees were clean and matched their remote heads after publication.
+
+Each book changes exactly its ten owned paths: nine new manuscript/data files
+and its handoff. The other 631 baseline paths remain unchanged. Existing source,
+finished assets, immutable KJV, configuration, canonical register IDs, generated
+output, historical QA and older dirty worktrees are preserved. The verified
+25 pilot groups, 18 source regressions and two isolation tests were not repeated
+because their code and existing edition inputs were unchanged. Earlier
+browser/PDF/archive evidence is reused; no release was rebuilt.
+
 ## Next coordinator checkpoint
 
-Coordinate the first Numbers, Deuteronomy and Joshua chapters 1–4 draft
-milestones using their isolated branches and current handoffs. Record successor
-ownership if needed, inspect live state and preserve newer work. Read every
-assigned verse, produce manuscripts/audits/source records/register proposals/
-visual plans, and validate each exact range. Keep chapter painting production,
-teacher comparisons, independent review, private backup/restore and complete-book
-integration separate. Commit/push verified bounded milestones and provide the
-next-chat continuation prompt automatically.
+Follow [PILOT-REVIEW.md](PILOT-REVIEW.md) to independently review these same
+three four-chapter drafts, with Numbers first. Assign actual reviewers and
+record live starting commits and exact review paths before corrections. Reuse
+identical-input evidence, and rerun explicit range validation when inputs
+change. Publish reviewed checkpoints and update all six handoff fields and the
+coordinator record. Teacher comparisons, artwork generation/review, private
+backup/restore, offline rendering and complete-book integration remain distinct.
+Automatically provide the next-chat prompt with the latest published commits.

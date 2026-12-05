@@ -1,0 +1,1045 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-04",
+  "timezone": "America/Boise",
+  "scope": "First Numbers, Deuteronomy and Joshua 1–4 manuscripts, initial author audits, actual local source records, proposed register entries and visual plans; isolated published draft branches, not an integrated edition.",
+  "coordinator_start_commit": "b95c1a6fd75c8ba461b06b26a108d60211a8baae",
+  "initial_live_main_and_three_pilots": "b95c1a6fd75c8ba461b06b26a108d60211a8baae",
+  "initial_open_prs": [],
+  "environment": {
+    "hosted_execution": true,
+    "github_connector_publication": true,
+    "direct_git_push_authenticated": false,
+    "macbook_access_assumed_or_used": false,
+    "existing_worktrees_reused_after_inspection": true
+  },
+  "books": [
+    {
+      "slug": "numbers",
+      "branch": "book/04-numbers",
+      "parent": "b95c1a6fd75c8ba461b06b26a108d60211a8baae",
+      "commit": "2517f233748c87eeb9a2ca908419875eb5d269bb",
+      "tree": "383f34792ae355b42b3d615e419756b6c61d57f7",
+      "paths": [
+        "docs/handoffs/04-numbers.md",
+        "source/data/artwork-plan-numbers-01-04.json",
+        "source/data/numbers-audit-01-04.json",
+        "source/data/prophecy-numbers-01-04.json",
+        "source/data/research-numbers-01-04.json",
+        "source/data/visuals-numbers-01-04.json",
+        "source/numbers-chapters/01.md",
+        "source/numbers-chapters/02.md",
+        "source/numbers-chapters/03.md",
+        "source/numbers-chapters/04.md"
+      ],
+      "remote_tree_verified": true,
+      "book": "Numbers",
+      "author_worker": "/root/numbers_draft",
+      "previous_launch_worker": "/root/numbers_pilot",
+      "content_start_commit": "b95c1a6fd75c8ba461b06b26a108d60211a8baae",
+      "ownership_recorded_before_chapter_edits": true,
+      "worktree": "/workspace/scratch/6b3ec4fc30aa/book-04-numbers",
+      "chapters": [
+        {
+          "chapter": 1,
+          "path": "source/numbers-chapters/01.md",
+          "title": "Numbers 1: Counted for service before the LORD",
+          "words_including_tables": 1716
+        },
+        {
+          "chapter": 2,
+          "path": "source/numbers-chapters/02.md",
+          "title": "Numbers 2: A people ordered around God's dwelling",
+          "words_including_tables": 1703
+        },
+        {
+          "chapter": 3,
+          "path": "source/numbers-chapters/03.md",
+          "title": "Numbers 3: The Levites and the claim on the firstborn",
+          "words_including_tables": 1883
+        },
+        {
+          "chapter": 4,
+          "path": "source/numbers-chapters/04.md",
+          "title": "Numbers 4: Every servant and every burden appointed",
+          "words_including_tables": 1926
+        }
+      ],
+      "assigned_verses": 188,
+      "manuscript_words_including_tables": 7228,
+      "initial_audit_findings": 22,
+      "source_records": 4,
+      "source_ids": [
+        "NUM-01-04-KJV",
+        "NUM-01-04-OVERVIEW",
+        "NUM-01-04-LEV-MODEL",
+        "NUM-01-04-LEV-AUDIT"
+      ],
+      "teacher_sources_reviewed": 0,
+      "register_proposals": 5,
+      "existing_entry_ids_referenced": [],
+      "planned_paintings": 4,
+      "planned_diagrams": 2,
+      "planned_svg_paths": [
+        "assets/numbers-camp-and-departure-order.svg",
+        "assets/numbers-levitical-service-and-counts.svg"
+      ],
+      "future_independent_review_path": "source/data/review-numbers-01-04.json",
+      "validation": {
+        "command": "node source/scripts/validate-pilot.mjs --book Numbers --chapters 1-4 --report-dir <outside repository>",
+        "report_filename": "pilot-numbers-1-4.json",
+        "report_sha256": "d71f7e4154c05745bc2b0b6ce265e467401125392a0d8cd7cc5ba85f9e3b5faf",
+        "status": "PASS",
+        "expected_verses": 188,
+        "reading_map_verses": 188,
+        "reviewed_verses": 188,
+        "reference_strings_checked": 523,
+        "errors": [],
+        "complete_book": false,
+        "release_ready": false,
+        "files_checked": [
+          {
+            "path": "assets/kjv-data.js",
+            "bytes": 4409101,
+            "sha256": "bb35796b232a41e23c8e323092873a45889063383ce5d44ebc70a34d4b20e26d"
+          },
+          {
+            "path": "source/data/artwork-plan-numbers-01-04.json",
+            "bytes": 10672,
+            "sha256": "f65363ac161f3720c35c6ea456248d69227327b59e7be2abf4b61ddeefc1cd35"
+          },
+          {
+            "path": "source/data/artwork-plan.json",
+            "bytes": 239558,
+            "sha256": "8687f3670baa028c4d5020f2a1ba8153bd6ec785e0e05000d0d58a344f850267"
+          },
+          {
+            "path": "source/data/numbers-audit-01-04.json",
+            "bytes": 24860,
+            "sha256": "91107930ddf584b1b46c36fdfbb60c356612c1601ce1818d538bef4a8b2b9a87"
+          },
+          {
+            "path": "source/data/prophecy-numbers-01-04.json",
+            "bytes": 5963,
+            "sha256": "911710c6ee5fa61763a8c8e20909154a69dc5e3c10e43884a5527981fe892e8c"
+          },
+          {
+            "path": "source/data/prophecy-register.json",
+            "bytes": 723860,
+            "sha256": "8957f1ad1c238a739ace157d789e3fb7c3d1f96beb53439584f3f0b8c80695c6"
+          },
+          {
+            "path": "source/data/research-numbers-01-04.json",
+            "bytes": 6056,
+            "sha256": "621c2a48560c9beb195fe8d15ff7b73482be6a04b4cf6f3d0136025b8215547a"
+          },
+          {
+            "path": "source/data/TEXT-PCE.txt",
+            "bytes": 4492936,
+            "sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5"
+          },
+          {
+            "path": "source/data/visuals-numbers-01-04.json",
+            "bytes": 3272,
+            "sha256": "0ff9afd81022b772393d2d86e4dd9d1d2373b32a37288ed82d64fc6e7280fc29"
+          },
+          {
+            "path": "source/numbers-chapters/01.md",
+            "bytes": 11232,
+            "sha256": "f3098c2d9cfe40f05625f637831a0abef4af1c6998ca331812a534c276a5691a"
+          },
+          {
+            "path": "source/numbers-chapters/02.md",
+            "bytes": 11166,
+            "sha256": "1414f191987db2f13a597206173d3845ba65d8587968772612dfdca20f941a71"
+          },
+          {
+            "path": "source/numbers-chapters/03.md",
+            "bytes": 12371,
+            "sha256": "ffb0cfb7d4718c47157970d680c7f5ec6f3d6158d4598a2d82a41e43e088e84b"
+          },
+          {
+            "path": "source/numbers-chapters/04.md",
+            "bytes": 12580,
+            "sha256": "4c6ee5bc81010a1ce655726d625897eeda0483e3beacdbf912373d9ad08d72dd"
+          },
+          {
+            "path": "validator:assets/app.js",
+            "bytes": 7180,
+            "sha256": "d1272a6f1bf2013af78d3c5514268b4c5cac4285f84e3f878beb4ae9e731068c"
+          }
+        ],
+        "all_checked_hashes_match_published_tree": true
+      },
+      "publication": {
+        "method": "Connected GitHub Git-data tree/commit/ref operations with expected prior head; no force update",
+        "remote_tree_equals_tested_staged_tree": true,
+        "remote_commit_fetched": true,
+        "local_branch_fast_forwarded_with_expected_old_sha": true,
+        "local_and_remote_head_equal": true,
+        "worktree_clean": true
+      },
+      "changed_paths": [
+        "docs/handoffs/04-numbers.md",
+        "source/data/artwork-plan-numbers-01-04.json",
+        "source/data/numbers-audit-01-04.json",
+        "source/data/prophecy-numbers-01-04.json",
+        "source/data/research-numbers-01-04.json",
+        "source/data/visuals-numbers-01-04.json",
+        "source/numbers-chapters/01.md",
+        "source/numbers-chapters/02.md",
+        "source/numbers-chapters/03.md",
+        "source/numbers-chapters/04.md"
+      ],
+      "existing_baseline_paths_unchanged_except_own_handoff": 631
+    },
+    {
+      "slug": "deuteronomy",
+      "branch": "book/05-deuteronomy",
+      "parent": "b95c1a6fd75c8ba461b06b26a108d60211a8baae",
+      "commit": "ea8c3065a2d0a72ff936414ea97db2086a57c382",
+      "tree": "fb865e0e4017bfd4fe2bd3da3d8255a16f899ee2",
+      "paths": [
+        "docs/handoffs/05-deuteronomy.md",
+        "source/data/artwork-plan-deuteronomy-01-04.json",
+        "source/data/deuteronomy-audit-01-04.json",
+        "source/data/prophecy-deuteronomy-01-04.json",
+        "source/data/research-deuteronomy-01-04.json",
+        "source/data/visuals-deuteronomy-01-04.json",
+        "source/deuteronomy-chapters/01.md",
+        "source/deuteronomy-chapters/02.md",
+        "source/deuteronomy-chapters/03.md",
+        "source/deuteronomy-chapters/04.md"
+      ],
+      "remote_tree_verified": true,
+      "book": "Deuteronomy",
+      "author_worker": "/root/deuteronomy_draft",
+      "previous_launch_worker": "/root/deuteronomy_pilot",
+      "content_start_commit": "b95c1a6fd75c8ba461b06b26a108d60211a8baae",
+      "ownership_recorded_before_chapter_edits": true,
+      "worktree": "/workspace/scratch/6b3ec4fc30aa/book-05-deuteronomy",
+      "chapters": [
+        {
+          "chapter": 1,
+          "path": "source/deuteronomy-chapters/01.md",
+          "title": "Deuteronomy 1: Remembering the promise and the refusal",
+          "words_including_tables": 1667
+        },
+        {
+          "chapter": 2,
+          "path": "source/deuteronomy-chapters/02.md",
+          "title": "Deuteronomy 2: The God who gives boundaries and brings judgment",
+          "words_including_tables": 1738
+        },
+        {
+          "chapter": 3,
+          "path": "source/deuteronomy-chapters/03.md",
+          "title": "Deuteronomy 3: Inheritance, shared responsibility, and a successor",
+          "words_including_tables": 1629
+        },
+        {
+          "chapter": 4,
+          "path": "source/deuteronomy-chapters/04.md",
+          "title": "Deuteronomy 4: Hear the LORD, remember the covenant, and return",
+          "words_including_tables": 2367
+        }
+      ],
+      "assigned_verses": 161,
+      "manuscript_words_including_tables": 7401,
+      "initial_audit_findings": 30,
+      "source_records": 3,
+      "source_ids": [
+        "DEU-01-04-KJV",
+        "DEU-01-04-OVERVIEW",
+        "DEU-01-04-REGISTER"
+      ],
+      "teacher_sources_reviewed": 0,
+      "register_proposals": 6,
+      "existing_entry_ids_referenced": [
+        "P0674"
+      ],
+      "planned_paintings": 4,
+      "planned_diagrams": 1,
+      "planned_svg_paths": [
+        "assets/deuteronomy-01-04-covenant-journey.svg"
+      ],
+      "future_independent_review_path": "source/data/review-deuteronomy-01-04.json",
+      "validation": {
+        "command": "node source/scripts/validate-pilot.mjs --book Deuteronomy --chapters 1-4 --report-dir <outside repository>",
+        "report_filename": "pilot-deuteronomy-1-4.json",
+        "report_sha256": "94f0a88d57c20809217fc18f0518409d96d3b5680434cc127a32f4cecdfe4776",
+        "status": "PASS",
+        "expected_verses": 161,
+        "reading_map_verses": 161,
+        "reviewed_verses": 161,
+        "reference_strings_checked": 429,
+        "errors": [],
+        "complete_book": false,
+        "release_ready": false,
+        "files_checked": [
+          {
+            "path": "assets/kjv-data.js",
+            "bytes": 4409101,
+            "sha256": "bb35796b232a41e23c8e323092873a45889063383ce5d44ebc70a34d4b20e26d"
+          },
+          {
+            "path": "source/data/artwork-plan-deuteronomy-01-04.json",
+            "bytes": 10129,
+            "sha256": "eb4ef568f3f40b858678496278298d7c2a207fe5b504ad49ac988660be9bace1"
+          },
+          {
+            "path": "source/data/artwork-plan.json",
+            "bytes": 239558,
+            "sha256": "8687f3670baa028c4d5020f2a1ba8153bd6ec785e0e05000d0d58a344f850267"
+          },
+          {
+            "path": "source/data/deuteronomy-audit-01-04.json",
+            "bytes": 29421,
+            "sha256": "52d9a1a6142009e8fc538cf57df57f5d7f02aab74493f326a98d922324b21a41"
+          },
+          {
+            "path": "source/data/prophecy-deuteronomy-01-04.json",
+            "bytes": 5804,
+            "sha256": "8604380e7b9b4336e2482a4a96178e6cac46f2d0a6747be7398449417f6a5e2f"
+          },
+          {
+            "path": "source/data/prophecy-register.json",
+            "bytes": 723860,
+            "sha256": "8957f1ad1c238a739ace157d789e3fb7c3d1f96beb53439584f3f0b8c80695c6"
+          },
+          {
+            "path": "source/data/research-deuteronomy-01-04.json",
+            "bytes": 4523,
+            "sha256": "7b7826d205f27da5480498a4487bd65c615ab9782016e7d50674834d4f5cdf8d"
+          },
+          {
+            "path": "source/data/TEXT-PCE.txt",
+            "bytes": 4492936,
+            "sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5"
+          },
+          {
+            "path": "source/data/visuals-deuteronomy-01-04.json",
+            "bytes": 2440,
+            "sha256": "5181f172441d76cd528c2dc79a57ab7fd39728475f579d9c93ae06cde6c6ecc5"
+          },
+          {
+            "path": "source/deuteronomy-chapters/01.md",
+            "bytes": 10850,
+            "sha256": "76e8c056f6c80805a5e0a668c60d3a2092ea509c49c303df32163214ecef5a70"
+          },
+          {
+            "path": "source/deuteronomy-chapters/02.md",
+            "bytes": 11460,
+            "sha256": "f909b659d5a5a5862035d5c45d71f74ed153056f27af6bf921fd932548244aa3"
+          },
+          {
+            "path": "source/deuteronomy-chapters/03.md",
+            "bytes": 10426,
+            "sha256": "82f570d10f0711d4e3e3b308a4ee26204f03b3f29036bfb6488d6ff48986e111"
+          },
+          {
+            "path": "source/deuteronomy-chapters/04.md",
+            "bytes": 15259,
+            "sha256": "34a2c6b2104694d3dd2ee4a3d99e0c0857454af6b40534d5da107b9723a91a70"
+          },
+          {
+            "path": "validator:assets/app.js",
+            "bytes": 7180,
+            "sha256": "d1272a6f1bf2013af78d3c5514268b4c5cac4285f84e3f878beb4ae9e731068c"
+          }
+        ],
+        "all_checked_hashes_match_published_tree": true
+      },
+      "publication": {
+        "method": "Connected GitHub Git-data tree/commit/ref operations with expected prior head; no force update",
+        "remote_tree_equals_tested_staged_tree": true,
+        "remote_commit_fetched": true,
+        "local_branch_fast_forwarded_with_expected_old_sha": true,
+        "local_and_remote_head_equal": true,
+        "worktree_clean": true
+      },
+      "changed_paths": [
+        "docs/handoffs/05-deuteronomy.md",
+        "source/data/artwork-plan-deuteronomy-01-04.json",
+        "source/data/deuteronomy-audit-01-04.json",
+        "source/data/prophecy-deuteronomy-01-04.json",
+        "source/data/research-deuteronomy-01-04.json",
+        "source/data/visuals-deuteronomy-01-04.json",
+        "source/deuteronomy-chapters/01.md",
+        "source/deuteronomy-chapters/02.md",
+        "source/deuteronomy-chapters/03.md",
+        "source/deuteronomy-chapters/04.md"
+      ],
+      "existing_baseline_paths_unchanged_except_own_handoff": 631
+    },
+    {
+      "slug": "joshua",
+      "branch": "book/06-joshua",
+      "parent": "b95c1a6fd75c8ba461b06b26a108d60211a8baae",
+      "commit": "5cc7db974e84d3ef628826316a72977967e1aba5",
+      "tree": "e6fac9ccb82432c224a8ef735eb652e4839500ec",
+      "paths": [
+        "docs/handoffs/06-joshua.md",
+        "source/data/artwork-plan-joshua-01-04.json",
+        "source/data/joshua-audit-01-04.json",
+        "source/data/prophecy-joshua-01-04.json",
+        "source/data/research-joshua-01-04.json",
+        "source/data/visuals-joshua-01-04.json",
+        "source/joshua-chapters/01.md",
+        "source/joshua-chapters/02.md",
+        "source/joshua-chapters/03.md",
+        "source/joshua-chapters/04.md"
+      ],
+      "remote_tree_verified": true,
+      "book": "Joshua",
+      "author_worker": "/root/joshua_draft",
+      "previous_launch_worker": "/root/joshua_pilot",
+      "content_start_commit": "b95c1a6fd75c8ba461b06b26a108d60211a8baae",
+      "ownership_recorded_before_chapter_edits": true,
+      "worktree": "/workspace/scratch/6b3ec4fc30aa/book-06-joshua",
+      "chapters": [
+        {
+          "chapter": 1,
+          "path": "source/joshua-chapters/01.md",
+          "title": "Joshua 1: Courage under the word of the faithful God",
+          "words_including_tables": 1693
+        },
+        {
+          "chapter": 2,
+          "path": "source/joshua-chapters/02.md",
+          "title": "Joshua 2: Rahab hears, believes, and shelters the messengers",
+          "words_including_tables": 1782
+        },
+        {
+          "chapter": 3,
+          "path": "source/joshua-chapters/03.md",
+          "title": "Joshua 3: The living God opens the Jordan",
+          "words_including_tables": 1835
+        },
+        {
+          "chapter": 4,
+          "path": "source/joshua-chapters/04.md",
+          "title": "Joshua 4: Stones that teach the next generation",
+          "words_including_tables": 1902
+        }
+      ],
+      "assigned_verses": 83,
+      "manuscript_words_including_tables": 7212,
+      "initial_audit_findings": 20,
+      "source_records": 4,
+      "source_ids": [
+        "JOS-01-04-KJV",
+        "JOS-01-04-OVERVIEW",
+        "JOS-01-04-FORMAT",
+        "JOS-01-04-REGISTER"
+      ],
+      "teacher_sources_reviewed": 0,
+      "register_proposals": 6,
+      "existing_entry_ids_referenced": [
+        "P0687",
+        "P0688"
+      ],
+      "planned_paintings": 4,
+      "planned_diagrams": 1,
+      "planned_svg_paths": [
+        "assets/joshua-jordan-memorial-sequence.svg"
+      ],
+      "future_independent_review_path": "source/data/review-joshua-01-04.json",
+      "validation": {
+        "command": "node source/scripts/validate-pilot.mjs --book Joshua --chapters 1-4 --report-dir <outside repository>",
+        "report_filename": "pilot-joshua-1-4.json",
+        "report_sha256": "8e37a1aa040743ffe79f798a42c679424e3776f47600750463139b280b048efd",
+        "status": "PASS",
+        "expected_verses": 83,
+        "reading_map_verses": 83,
+        "reviewed_verses": 83,
+        "reference_strings_checked": 398,
+        "errors": [],
+        "complete_book": false,
+        "release_ready": false,
+        "files_checked": [
+          {
+            "path": "assets/kjv-data.js",
+            "bytes": 4409101,
+            "sha256": "bb35796b232a41e23c8e323092873a45889063383ce5d44ebc70a34d4b20e26d"
+          },
+          {
+            "path": "source/data/artwork-plan-joshua-01-04.json",
+            "bytes": 9858,
+            "sha256": "717a6e4138331026ad818a0609d9c0a97668456cec12a906c064327665385084"
+          },
+          {
+            "path": "source/data/artwork-plan.json",
+            "bytes": 239558,
+            "sha256": "8687f3670baa028c4d5020f2a1ba8153bd6ec785e0e05000d0d58a344f850267"
+          },
+          {
+            "path": "source/data/joshua-audit-01-04.json",
+            "bytes": 21448,
+            "sha256": "cfbec139758cd6056545c4bdfa7a1cb631c5f59fab360daa48f0349785fcbcee"
+          },
+          {
+            "path": "source/data/prophecy-joshua-01-04.json",
+            "bytes": 5858,
+            "sha256": "7c711283c3b4e5734d3337b736b93d0a20639442a6f33dd319f47d56b7cd5bfd"
+          },
+          {
+            "path": "source/data/prophecy-register.json",
+            "bytes": 723860,
+            "sha256": "8957f1ad1c238a739ace157d789e3fb7c3d1f96beb53439584f3f0b8c80695c6"
+          },
+          {
+            "path": "source/data/research-joshua-01-04.json",
+            "bytes": 5991,
+            "sha256": "3eb5a581a1b057b424aee82bbe7c1c92cbc273eae30a2aea04731bcbd22a3ccd"
+          },
+          {
+            "path": "source/data/TEXT-PCE.txt",
+            "bytes": 4492936,
+            "sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5"
+          },
+          {
+            "path": "source/data/visuals-joshua-01-04.json",
+            "bytes": 3490,
+            "sha256": "b0ed6aaada5e339f885413d84800d95705c1090980f36d48d88d4246c0925241"
+          },
+          {
+            "path": "source/joshua-chapters/01.md",
+            "bytes": 11032,
+            "sha256": "b260a1f7eb9d9ef0bf7b52be94e4c944e5aeb824c5a745708769392b068ebdbd"
+          },
+          {
+            "path": "source/joshua-chapters/02.md",
+            "bytes": 11107,
+            "sha256": "7595b2a17f3282207dd26b2e84aac68afd7ef36bf8753fd43b29e264f2fb49c7"
+          },
+          {
+            "path": "source/joshua-chapters/03.md",
+            "bytes": 11566,
+            "sha256": "4782632fc5eb10edbf90bf478fb347383d99e9d2af17b21690cc7a03434e8d98"
+          },
+          {
+            "path": "source/joshua-chapters/04.md",
+            "bytes": 11992,
+            "sha256": "85d351bc3fd52fbd73d51e36c5a69d0d0f867f2cf9927d62f1ac890ec1d8fb91"
+          },
+          {
+            "path": "validator:assets/app.js",
+            "bytes": 7180,
+            "sha256": "d1272a6f1bf2013af78d3c5514268b4c5cac4285f84e3f878beb4ae9e731068c"
+          }
+        ],
+        "all_checked_hashes_match_published_tree": true
+      },
+      "publication": {
+        "method": "Connected GitHub Git-data tree/commit/ref operations with expected prior head; no force update",
+        "remote_tree_equals_tested_staged_tree": true,
+        "remote_commit_fetched": true,
+        "local_branch_fast_forwarded_with_expected_old_sha": true,
+        "local_and_remote_head_equal": true,
+        "worktree_clean": true
+      },
+      "changed_paths": [
+        "docs/handoffs/06-joshua.md",
+        "source/data/artwork-plan-joshua-01-04.json",
+        "source/data/joshua-audit-01-04.json",
+        "source/data/prophecy-joshua-01-04.json",
+        "source/data/research-joshua-01-04.json",
+        "source/data/visuals-joshua-01-04.json",
+        "source/joshua-chapters/01.md",
+        "source/joshua-chapters/02.md",
+        "source/joshua-chapters/03.md",
+        "source/joshua-chapters/04.md"
+      ],
+      "existing_baseline_paths_unchanged_except_own_handoff": 631
+    }
+  ],
+  "totals": {
+    "manuscripts": 12,
+    "assigned_verses": 432,
+    "mapped_verses": 432,
+    "initially_audited_verses": 432,
+    "reference_strings_checked": 1350,
+    "manuscript_words_including_tables": 21841,
+    "initial_audit_findings": 72,
+    "actual_local_source_records": 11,
+    "register_proposals": 17,
+    "planned_paintings": 12,
+    "planned_diagrams": 4,
+    "new_generated_assets": 0,
+    "new_reviewed_teacher_sources": 0,
+    "new_private_dependencies": 0
+  },
+  "coordinator_acceptance": {
+    "reviewer": "/root",
+    "scope": "Read all twelve manuscripts and inspect source/proposal/visual-plan fragments for checkpoint scope, obvious consistency and accurate completion claims; verify reports against current files and remote tree/ref identities. This is not the separate full independent editorial review.",
+    "resolved_findings": [
+      {
+        "book": "Numbers",
+        "finding": "Painting plan described redemption with coin-count language not supplied by the text.",
+        "resolution": "Plan now describes redemption silver by weight and avoids a specified count of minted coins."
+      },
+      {
+        "book": "Numbers",
+        "finding": "Transport painting should make all covering complete before carriers approach.",
+        "resolution": "Plan now explicitly requires complete coverings before bearers approach."
+      },
+      {
+        "book": "Deuteronomy",
+        "finding": "Grouping Esau/Moab/Ammon after Zered in the diagram could misstate sequence.",
+        "resolution": "Plan now places Esau/Moab before Zered, Ammon after it, and bounds the 38-year interval separately."
+      }
+    ],
+    "independent_editorial_review_complete": false
+  },
+  "preservation_review": {
+    "schema_version": 1,
+    "reviewer": "/root/checkpoint_preservation",
+    "date": "2026-12-04",
+    "timezone": "America/Boise",
+    "base_commit": "b95c1a6fd75c8ba461b06b26a108d60211a8baae",
+    "scope": "Independent read-only structural/preservation and source-declaration consistency check. Not independent theological/editorial review.",
+    "baseline_tracked_paths": 632,
+    "books": [
+      {
+        "book": "Numbers",
+        "branch": "book/04-numbers",
+        "observed_head": "b95c1a6fd75c8ba461b06b26a108d60211a8baae",
+        "verified_tree": "383f34792ae355b42b3d615e419756b6c61d57f7",
+        "staged_tree_matches": true,
+        "expected_paths": [
+          "docs/handoffs/04-numbers.md",
+          "source/data/artwork-plan-numbers-01-04.json",
+          "source/data/numbers-audit-01-04.json",
+          "source/data/prophecy-numbers-01-04.json",
+          "source/data/research-numbers-01-04.json",
+          "source/data/visuals-numbers-01-04.json",
+          "source/numbers-chapters/01.md",
+          "source/numbers-chapters/02.md",
+          "source/numbers-chapters/03.md",
+          "source/numbers-chapters/04.md"
+        ],
+        "changed_paths": [
+          "docs/handoffs/04-numbers.md",
+          "source/data/artwork-plan-numbers-01-04.json",
+          "source/data/numbers-audit-01-04.json",
+          "source/data/prophecy-numbers-01-04.json",
+          "source/data/research-numbers-01-04.json",
+          "source/data/visuals-numbers-01-04.json",
+          "source/numbers-chapters/01.md",
+          "source/numbers-chapters/02.md",
+          "source/numbers-chapters/03.md",
+          "source/numbers-chapters/04.md"
+        ],
+        "unchanged_baseline_paths": 631,
+        "changed_baseline_paths": [
+          "docs/handoffs/04-numbers.md"
+        ],
+        "removed_baseline_paths": [],
+        "new_paths": 9,
+        "unstaged_paths": [],
+        "whitespace_check": "PASS",
+        "validator": {
+          "status": "PASS",
+          "expected_verses": 188,
+          "mapped_verses": 188,
+          "reviewed_verses": 188,
+          "reference_strings_checked": 523,
+          "issues": 0,
+          "complete_book": false,
+          "release_ready": false,
+          "checked_inputs": 14,
+          "stale_inputs": [],
+          "report_sha256": "d71f7e4154c05745bc2b0b6ce265e467401125392a0d8cd7cc5ba85f9e3b5faf"
+        },
+        "kjv_sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5",
+        "source_record_count": 4,
+        "source_record_ids": [
+          "NUM-01-04-KJV",
+          "NUM-01-04-OVERVIEW",
+          "NUM-01-04-LEV-MODEL",
+          "NUM-01-04-LEV-AUDIT"
+        ],
+        "source_records_all_local": true,
+        "teacher_sources_empty": true,
+        "teacher_source_scopes": [
+          "Complete assigned KJV chapter read, with the specific cross-reference passages recorded in NUM-01-04-KJV. No Breaker, Missler, Morris or CMI teaching was reviewed for this draft; access and comparison remain pending. The author’s initial audit is not independent editorial review."
+        ],
+        "audit_passages": 22,
+        "proposal_count": 5,
+        "canonical_ids_not_assigned": true,
+        "preserved_register_entries": [
+          {
+            "book": "Deuteronomy",
+            "reference": "Deuteronomy 4:25-31",
+            "kind": "Direct prophecy; future restoration",
+            "focus": "Idolatry leads to scattering, yet seeking the LORD in the latter days meets His covenant mercy",
+            "explanation": "Idolatry leads to scattering, yet seeking the LORD in the latter days meets His covenant mercy.",
+            "cross_references": [
+              "Deuteronomy 30:1-10"
+            ],
+            "status": "Historical foundations with future fulfillment expected in this framework",
+            "confidence": "Framework interpretation",
+            "id": "P0674"
+          },
+          {
+            "book": "Joshua",
+            "reference": "Joshua 1:1-9",
+            "kind": "Covenant promise",
+            "focus": "God promises His presence and the land while charging Joshua with obedience",
+            "explanation": "God promises His presence and the land while charging Joshua with obedience.",
+            "cross_references": [
+              "Joshua 21:43-45"
+            ],
+            "status": "Covenant, royal, or narrative contribution; not necessarily a new predictive oracle",
+            "confidence": "Contextual interpretation",
+            "id": "P0687"
+          },
+          {
+            "book": "Joshua",
+            "reference": "Joshua 3:7-13",
+            "kind": "Direct prophecy",
+            "focus": "Joshua announces the interruption of the Jordan's waters and God's confirmation of his leadership",
+            "explanation": "Joshua announces the interruption of the Jordan's waters and God's confirmation of his leadership.",
+            "cross_references": [
+              "Joshua 3:14-17"
+            ],
+            "status": "Historical fulfillment or announced judgment; see listed cross-references",
+            "confidence": "Explicit predictive text",
+            "id": "P0688"
+          }
+        ],
+        "planned_paintings": 4,
+        "planned_diagrams": 2,
+        "unexpected_visual_assets": [],
+        "issues": []
+      },
+      {
+        "book": "Deuteronomy",
+        "branch": "book/05-deuteronomy",
+        "observed_head": "b95c1a6fd75c8ba461b06b26a108d60211a8baae",
+        "verified_tree": "fb865e0e4017bfd4fe2bd3da3d8255a16f899ee2",
+        "staged_tree_matches": true,
+        "expected_paths": [
+          "docs/handoffs/05-deuteronomy.md",
+          "source/data/artwork-plan-deuteronomy-01-04.json",
+          "source/data/deuteronomy-audit-01-04.json",
+          "source/data/prophecy-deuteronomy-01-04.json",
+          "source/data/research-deuteronomy-01-04.json",
+          "source/data/visuals-deuteronomy-01-04.json",
+          "source/deuteronomy-chapters/01.md",
+          "source/deuteronomy-chapters/02.md",
+          "source/deuteronomy-chapters/03.md",
+          "source/deuteronomy-chapters/04.md"
+        ],
+        "changed_paths": [
+          "docs/handoffs/05-deuteronomy.md",
+          "source/data/artwork-plan-deuteronomy-01-04.json",
+          "source/data/deuteronomy-audit-01-04.json",
+          "source/data/prophecy-deuteronomy-01-04.json",
+          "source/data/research-deuteronomy-01-04.json",
+          "source/data/visuals-deuteronomy-01-04.json",
+          "source/deuteronomy-chapters/01.md",
+          "source/deuteronomy-chapters/02.md",
+          "source/deuteronomy-chapters/03.md",
+          "source/deuteronomy-chapters/04.md"
+        ],
+        "unchanged_baseline_paths": 631,
+        "changed_baseline_paths": [
+          "docs/handoffs/05-deuteronomy.md"
+        ],
+        "removed_baseline_paths": [],
+        "new_paths": 9,
+        "unstaged_paths": [],
+        "whitespace_check": "PASS",
+        "validator": {
+          "status": "PASS",
+          "expected_verses": 161,
+          "mapped_verses": 161,
+          "reviewed_verses": 161,
+          "reference_strings_checked": 429,
+          "issues": 0,
+          "complete_book": false,
+          "release_ready": false,
+          "checked_inputs": 14,
+          "stale_inputs": [],
+          "report_sha256": "94f0a88d57c20809217fc18f0518409d96d3b5680434cc127a32f4cecdfe4776"
+        },
+        "kjv_sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5",
+        "source_record_count": 3,
+        "source_record_ids": [
+          "DEU-01-04-KJV",
+          "DEU-01-04-OVERVIEW",
+          "DEU-01-04-REGISTER"
+        ],
+        "source_records_all_local": true,
+        "teacher_sources_empty": true,
+        "teacher_source_scopes": [
+          "All assigned chapter verses and the supporting passages listed in DEU-01-04-KJV were read directly. This is the author's initial Scripture-grounded audit. No new Breaker, Missler, Morris or CMI text, captions, audio or video was reviewed; access to specific chapter teaching was not assessed. Independent editorial review and teacher comparisons remain pending."
+        ],
+        "audit_passages": 30,
+        "proposal_count": 6,
+        "canonical_ids_not_assigned": true,
+        "preserved_register_entries": [
+          {
+            "book": "Deuteronomy",
+            "reference": "Deuteronomy 4:25-31",
+            "kind": "Direct prophecy; future restoration",
+            "focus": "Idolatry leads to scattering, yet seeking the LORD in the latter days meets His covenant mercy",
+            "explanation": "Idolatry leads to scattering, yet seeking the LORD in the latter days meets His covenant mercy.",
+            "cross_references": [
+              "Deuteronomy 30:1-10"
+            ],
+            "status": "Historical foundations with future fulfillment expected in this framework",
+            "confidence": "Framework interpretation",
+            "id": "P0674"
+          },
+          {
+            "book": "Joshua",
+            "reference": "Joshua 1:1-9",
+            "kind": "Covenant promise",
+            "focus": "God promises His presence and the land while charging Joshua with obedience",
+            "explanation": "God promises His presence and the land while charging Joshua with obedience.",
+            "cross_references": [
+              "Joshua 21:43-45"
+            ],
+            "status": "Covenant, royal, or narrative contribution; not necessarily a new predictive oracle",
+            "confidence": "Contextual interpretation",
+            "id": "P0687"
+          },
+          {
+            "book": "Joshua",
+            "reference": "Joshua 3:7-13",
+            "kind": "Direct prophecy",
+            "focus": "Joshua announces the interruption of the Jordan's waters and God's confirmation of his leadership",
+            "explanation": "Joshua announces the interruption of the Jordan's waters and God's confirmation of his leadership.",
+            "cross_references": [
+              "Joshua 3:14-17"
+            ],
+            "status": "Historical fulfillment or announced judgment; see listed cross-references",
+            "confidence": "Explicit predictive text",
+            "id": "P0688"
+          }
+        ],
+        "planned_paintings": 4,
+        "planned_diagrams": 1,
+        "unexpected_visual_assets": [],
+        "issues": []
+      },
+      {
+        "book": "Joshua",
+        "branch": "book/06-joshua",
+        "observed_head": "b95c1a6fd75c8ba461b06b26a108d60211a8baae",
+        "verified_tree": "e6fac9ccb82432c224a8ef735eb652e4839500ec",
+        "staged_tree_matches": true,
+        "expected_paths": [
+          "docs/handoffs/06-joshua.md",
+          "source/data/artwork-plan-joshua-01-04.json",
+          "source/data/joshua-audit-01-04.json",
+          "source/data/prophecy-joshua-01-04.json",
+          "source/data/research-joshua-01-04.json",
+          "source/data/visuals-joshua-01-04.json",
+          "source/joshua-chapters/01.md",
+          "source/joshua-chapters/02.md",
+          "source/joshua-chapters/03.md",
+          "source/joshua-chapters/04.md"
+        ],
+        "changed_paths": [
+          "docs/handoffs/06-joshua.md",
+          "source/data/artwork-plan-joshua-01-04.json",
+          "source/data/joshua-audit-01-04.json",
+          "source/data/prophecy-joshua-01-04.json",
+          "source/data/research-joshua-01-04.json",
+          "source/data/visuals-joshua-01-04.json",
+          "source/joshua-chapters/01.md",
+          "source/joshua-chapters/02.md",
+          "source/joshua-chapters/03.md",
+          "source/joshua-chapters/04.md"
+        ],
+        "unchanged_baseline_paths": 631,
+        "changed_baseline_paths": [
+          "docs/handoffs/06-joshua.md"
+        ],
+        "removed_baseline_paths": [],
+        "new_paths": 9,
+        "unstaged_paths": [],
+        "whitespace_check": "PASS",
+        "validator": {
+          "status": "PASS",
+          "expected_verses": 83,
+          "mapped_verses": 83,
+          "reviewed_verses": 83,
+          "reference_strings_checked": 398,
+          "issues": 0,
+          "complete_book": false,
+          "release_ready": false,
+          "checked_inputs": 14,
+          "stale_inputs": [],
+          "report_sha256": "8e37a1aa040743ffe79f798a42c679424e3776f47600750463139b280b048efd"
+        },
+        "kjv_sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5",
+        "source_record_count": 4,
+        "source_record_ids": [
+          "JOS-01-04-KJV",
+          "JOS-01-04-OVERVIEW",
+          "JOS-01-04-FORMAT",
+          "JOS-01-04-REGISTER"
+        ],
+        "source_records_all_local": true,
+        "teacher_sources_empty": true,
+        "teacher_source_scopes": [
+          "All assigned chapter verses and the cross-reference passages recorded in JOS-01-04-KJV were read as immutable KJV text. No Breaker, Missler, Morris or CMI chapter-specific teaching was accessed or reviewed in this milestone; no captions, audio or video were compared. Teacher access assessment and comparisons remain pending. This is the author's initial audit, not independent editorial review."
+        ],
+        "audit_passages": 20,
+        "proposal_count": 6,
+        "canonical_ids_not_assigned": true,
+        "preserved_register_entries": [
+          {
+            "book": "Deuteronomy",
+            "reference": "Deuteronomy 4:25-31",
+            "kind": "Direct prophecy; future restoration",
+            "focus": "Idolatry leads to scattering, yet seeking the LORD in the latter days meets His covenant mercy",
+            "explanation": "Idolatry leads to scattering, yet seeking the LORD in the latter days meets His covenant mercy.",
+            "cross_references": [
+              "Deuteronomy 30:1-10"
+            ],
+            "status": "Historical foundations with future fulfillment expected in this framework",
+            "confidence": "Framework interpretation",
+            "id": "P0674"
+          },
+          {
+            "book": "Joshua",
+            "reference": "Joshua 1:1-9",
+            "kind": "Covenant promise",
+            "focus": "God promises His presence and the land while charging Joshua with obedience",
+            "explanation": "God promises His presence and the land while charging Joshua with obedience.",
+            "cross_references": [
+              "Joshua 21:43-45"
+            ],
+            "status": "Covenant, royal, or narrative contribution; not necessarily a new predictive oracle",
+            "confidence": "Contextual interpretation",
+            "id": "P0687"
+          },
+          {
+            "book": "Joshua",
+            "reference": "Joshua 3:7-13",
+            "kind": "Direct prophecy",
+            "focus": "Joshua announces the interruption of the Jordan's waters and God's confirmation of his leadership",
+            "explanation": "Joshua announces the interruption of the Jordan's waters and God's confirmation of his leadership.",
+            "cross_references": [
+              "Joshua 3:14-17"
+            ],
+            "status": "Historical fulfillment or announced judgment; see listed cross-references",
+            "confidence": "Explicit predictive text",
+            "id": "P0688"
+          }
+        ],
+        "planned_paintings": 4,
+        "planned_diagrams": 1,
+        "unexpected_visual_assets": [],
+        "issues": []
+      }
+    ],
+    "issues": [],
+    "older_worktrees": [
+      {
+        "worktree": "/workspace/scratch/784c0acb2b5c/bible-pdf-qa",
+        "status_unchanged": true,
+        "changed_file_hashes_checked": 1,
+        "hash_mismatches": []
+      },
+      {
+        "worktree": "/workspace/scratch/784c0acb2b5c/bible-packaging",
+        "status_unchanged": true,
+        "changed_file_hashes_checked": 4,
+        "hash_mismatches": []
+      },
+      {
+        "worktree": "/workspace/scratch/995a382f988f/bible-study-guide-pilot-readiness",
+        "status_unchanged": true,
+        "changed_file_hashes_checked": 4,
+        "hash_mismatches": []
+      }
+    ],
+    "totals": {
+      "expected_verses": 432,
+      "mapped_verses": 432,
+      "reviewed_verses": 432,
+      "reference_strings_checked": 1350,
+      "manuscripts": 12,
+      "audit_passages": 72,
+      "source_records": 11,
+      "proposals": 17,
+      "planned_paintings": 12,
+      "planned_diagrams": 4
+    },
+    "status": "PASS",
+    "limits": [
+      "No theological or independent editorial review performed; source declarations checked for consistent scope, not treated as proof of reading.",
+      "No historical source/regression/isolation/browser/PDF/archive tests rerun; tooling and all preexisting source/assets/outputs are unchanged in each verified tree except its own book handoff.",
+      "No remote commit/ref publication certification performed; coordinator verifies exact published tree and branch separately.",
+      "No private asset collection or backup/restore certification performed.",
+      "Coordinator shared documentation remained in progress and was not inspected in this initial preservation pass."
+    ]
+  },
+  "preservation": {
+    "all_existing_book_source_assets_scripts_config_and_outputs_unchanged": true,
+    "canonical_register_ids_unchanged": true,
+    "kjv_sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5",
+    "partial_books_registered_in_edition": false,
+    "historical_qa_modified": false,
+    "older_dirty_worktrees_untouched": true,
+    "new_private_bundle": false,
+    "private_backup_restore_verification": "Not performed; no new private dependency in this draft milestone. Required when applicable private material/masters are acquired.",
+    "frozen_rebuild": {
+      "filename": "Bible-Study-Guide-1.3.0-rebuild-2026-12-04.zip",
+      "source": "9de1d979154857b741279bcd55511ee9fa8fd272",
+      "sha256": "279b4829b4152bf74f20f9888222ae44b87b1e2f3d4498a8cfd4e3493097728d",
+      "retrieved_modified_or_rebuilt": false
+    }
+  },
+  "historical_evidence_reused": {
+    "pilot_test_groups": 25,
+    "source_regression_tests": 18,
+    "build_isolation_tests": 2,
+    "evidence": "docs/qa/pilot-tooling-2026-12-04.json",
+    "rerun_in_this_milestone": false,
+    "reason": "Shared scripts, existing edition inputs and outputs unchanged. Actual new draft inputs were validated with explicit range commands; no full-edition PASS was substituted."
+  },
+  "remaining_milestones": [
+    "Independent editorial review of the twelve draft chapters",
+    "Specific teacher-source comparisons with exact reviewed scope",
+    "Generation and visual review of twelve paintings and four planned diagrams",
+    "Private-source/master inventory, two-copy backup and restore verification when new private dependencies exist",
+    "Offline chapter rendering",
+    "Later assigned chapters and complete-book integration"
+  ],
+  "next_action": "Follow docs/PILOT-REVIEW.md for independent review of all three 1–4 drafts, Numbers first; preserve newer live branches and use explicit range validation after corrections.",
+  "coordinator_documentation_review": {
+    "status": "PASS",
+    "reviewer": "/root/checkpoint_preservation",
+    "date": "2026-12-04",
+    "timezone": "America/Boise",
+    "scope": "Read-only continuity, local-link, publication identity and completion-claim consistency review of the coordinator documentation draft. Not independent theological/editorial review.",
+    "external_report_path": "/workspace/scratch/52d6b2f661ce/qa/coordinator-doc-review.json",
+    "report_sha256": "0643e793629aa72e0af4484d41a761d4ab83d66926a95b77b1e0cdf3f3e4f83c",
+    "reviewed_file_count": 12,
+    "local_markdown_links": {
+      "occurrences": 152,
+      "distinct_resolved_targets": 34,
+      "broken": [],
+      "anchor_links": [],
+      "external_link_occurrences_not_refetched": 30
+    },
+    "checked_published_input_hashes": 42,
+    "six_handoff_fields_verified": true,
+    "next_review_owned_paths_disjoint": true,
+    "issues": [],
+    "limits": [
+      "Reviewed the coordinator draft before this summary section was added; the external report identifies the inspected file hashes.",
+      "This is documentation continuity and evidence review, not the pending independent theological/editorial review.",
+      "Local Markdown targets were checked; external HTTP links were not independently refetched.",
+      "No historical test, build, browser, PDF, archive or private backup/restore suite was rerun."
+    ]
+  }
+}

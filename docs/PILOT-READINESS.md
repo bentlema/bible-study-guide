@@ -5,8 +5,9 @@ Recorded: 2026-12-04. Migration PR #1 was merged into `main` at
 through [PR #2](https://github.com/bentlema/bible-study-guide/pull/2) at
 `954519ecdcd92d25eb2121eedff5fa07a17d6e98`; all three pilot branches/worktrees
 were established from that reviewed main descendant and their actual workers
-completed read-only launch checks. First chapter drafts and new artwork remain
-pending. Inspect live history before choosing the next branch; preserve later
+completed read-only launch checks. The first chapter drafts are now published; actual artwork remains pending.
+[First-draft evidence](qa/pilot-drafts-2026-12-04.json) and the handoffs record
+the successor authors and exact commits; [independent review](PILOT-REVIEW.md) is next. Inspect live history before choosing the next branch; preserve later
 commits and any launch-documentation fast-forwards.
 
 Read [AGENTS.md](../AGENTS.md), [WORKFLOW.md](WORKFLOW.md),
@@ -18,11 +19,11 @@ validator schema is documented in [PILOT-VALIDATION.md](PILOT-VALIDATION.md).
 
 ## First bounded scope
 
-| Actual session worker (preflight complete) | Published pilot branch | First chapter scope | Verses by chapter | Total | Handoff |
+| First-draft successor author (checkpoint complete) | Published pilot branch | First chapter scope | Verses by chapter | Total | Handoff |
 |---|---|---|---|---:|---|
-| `/root/numbers_pilot` | `book/04-numbers` | 1–4 | 54, 34, 51, 49 | 188 | [Numbers](handoffs/04-numbers.md) |
-| `/root/deuteronomy_pilot` | `book/05-deuteronomy` | 1–4 | 46, 37, 29, 49 | 161 | [Deuteronomy](handoffs/05-deuteronomy.md) |
-| `/root/joshua_pilot` | `book/06-joshua` | 1–4 | 18, 24, 17, 24 | 83 | [Joshua](handoffs/06-joshua.md) |
+| `/root/numbers_draft` | `book/04-numbers` | 1–4 | 54, 34, 51, 49 | 188 | [Numbers](handoffs/04-numbers.md) |
+| `/root/deuteronomy_draft` | `book/05-deuteronomy` | 1–4 | 46, 37, 29, 49 | 161 | [Deuteronomy](handoffs/05-deuteronomy.md) |
+| `/root/joshua_draft` | `book/06-joshua` | 1–4 | 18, 24, 17, 24 | 83 | [Joshua](handoffs/06-joshua.md) |
 
 The counts were checked against the bundled KJV data at the integrated
 baseline. Numbers remains first in canonical priority. These four-chapter
@@ -30,9 +31,9 @@ batches replace the earlier tentative 1–6 scopes: they provide bounded tests
 of camp/service exposition, Deuteronomy's opening discourse, and Joshua's
 commission/crossing narrative without waiting for a complete book.
 
-The first drafting checkpoint will comprise manuscripts, an initial verse
+The first drafting checkpoint now comprises manuscripts, an initial verse
 audit, accurately scoped research records, register proposals and a visual
-plan. Actual paintings, independent review, full teacher comparison and an
+plan on each isolated book branch. Actual paintings, independent review, full teacher comparison and an
 integrated release are separate milestones. Keep their status explicit.
 
 ## Verified readiness and next manuscript milestone
@@ -53,11 +54,15 @@ integrated release are separate milestones. Keep their status explicit.
    owners and start SHAs are in the book handoffs and
    [launch evidence](qa/pilot-launch-2026-12-04.json). No content work occurred
    before publication of ownership.
-4. **Next:** resume or explicitly transfer the recorded worker ownership, read
-   each assigned verse, and complete the first four-chapter manuscript/audit/
-   source-record/register-proposal/visual-plan milestone on each isolated branch.
-   Numbers retains canonical priority; the three assigned scopes may proceed
-   concurrently. The launch acknowledgments are finished, not background tasks.
+4. **First drafts published:** successor ownership was recorded before chapter
+   edits at live start `b95c1a6fd75c8ba461b06b26a108d60211a8baae`. All three
+   explicit range checks passed with 432 verses mapped and initially audited.
+   Actual remote commit/tree identities are in the handoffs and new evidence.
+5. **Next:** assign independent reviewers under [PILOT-REVIEW.md](PILOT-REVIEW.md)
+   for the same chapters 1–4. Numbers retains priority. These author drafts and
+   visual plans do not establish independent review, complete teacher comparison,
+   generated artwork, an offline chapter edition, or private backup/restore.
+
 
 The current `validate.mjs --source` run checks the configured expanded books,
 which are Genesis, Exodus and Leviticus. A pass does **not** check unregistered
@@ -172,10 +177,12 @@ versioned release remain later coordinator milestones. Preserve the frozen
 
 ## Checkpoint and continuation
 
-This preparation consulted repository instructions, the three overviews and
+The original readiness preparation consulted repository instructions, the three overviews and
 handoffs, actual manuscript/audit/research/artwork schemas, the existing
 register and canonical verse counts. It did not review new teacher content,
-write chapters, generate art or create private bundles.
+write chapters, generate art or create private bundles. Subsequent first-draft
+work is recorded in [its separate evidence](qa/pilot-drafts-2026-12-04.json);
+historical launch/tooling reports remain unchanged.
 
 Update all six handoff fields with actual evidence at each milestone. Commit
 and push coherent completed work, record unperformed checks and preservation
