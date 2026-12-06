@@ -1,0 +1,50 @@
+{
+  "projection": "+proj=lcc +lat_0=30 +lon_0=33 +lat_1=27 +lat_2=33 +datum=WGS84 +units=m +no_defs",
+  "projected_extent_m": [
+    -440000.0,
+    440000.0,
+    -420000.0,
+    420000.0
+  ],
+  "terrain_resample_spacing_m": 500.0,
+  "source_terrain_cellsize_degrees": 0.0087890625,
+  "display_size_px": [
+    2640,
+    3113
+  ],
+  "map_aspect_ratio": 1.0476190476190477,
+  "grid_scale_samples": 90601,
+  "min_local_linear_scale": 0.9986362791437506,
+  "max_local_linear_scale": 1.0008938481067593,
+  "max_abs_local_scale_error_percent": 0.1363720856249362,
+  "viewport_lonlat_bounds": [
+    28.25559657398224,
+    26.131533328044178,
+    37.74440342601777,
+    33.790127810124
+  ],
+  "reference_scales": [
+    {
+      "unit": "km",
+      "ground_length_m": 100000,
+      "projected_length_m": 100000.10547004445
+    },
+    {
+      "unit": "mi",
+      "ground_length_m": 160934.4,
+      "projected_length_m": 160934.83984439776
+    }
+  ],
+  "site_projection_roundtrip_max_deg": 3.197442310920451e-14,
+  "jerusalem_jericho_geodesic_distance_km": 22.624313215463957,
+  "jerusalem_jericho_projected_distance_km": 22.60474392199769,
+  "historical_route_drawn": false,
+  "geography_generated_by_image_model": false,
+  "cautions": [
+    "Projection distortion is not source-position accuracy.",
+    "Generalized reference water outlines are not reconstructed ancient shorelines.",
+    "Terrain grid was requested at about 1 km; 500 m render resampling does not add source detail.",
+    "Jabal al-Lawz marker is a regional mountain reference, not the Maqla summit.",
+    "Point symbols and labels are intentionally enlarged for readability."
+  ]
+}

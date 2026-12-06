@@ -1,5 +1,15 @@
 # Project status
 
+## Bible maps — approved style recorded; next subjects pending
+
+**2026-12-05 (America/Boise):** Mark approved the sample’s appearance and asked
+that future maps use the same style. **Painted Atlas v1** now has a durable
+[style guide](maps/STYLE-GUIDE.md), [reference implementation and accepted sample](../source/maps/painted-atlas-v1/README.md),
+and [map handoff](handoffs/maps.md). The exact visual recipe, geographic and
+scale standards, dependencies, fonts, attribution and uncertainty conventions
+are retained. **Next action for maps: wait for Mark’s requested map list.**
+The historical Numbers pilot status below retains its original scope.
+
 ## Latest continuation — fresh runtime preflight; acceptance still incomplete
 
 **2026-12-05 (America/Boise), documentation only.** Starting live main was `c7bbe082d6a5b64a0456775e34dcc87c22f45b88`; candidate `65dd1aba10f92d595a2d646888fa03f2b0986c16` and all three published book heads were unchanged, with no open PRs. The connected Chrome browser now initializes, but its security policy **rejected read-only local-file inspection**, allowing only http/https and explicitly prohibiting workarounds. No page content or candidate was loaded. Local Chromium and the historical `/tmp/chromium` executable are absent. No cloud retry, alternate browser surface or rerouting was attempted.

@@ -37,3 +37,15 @@ This guide has no endorsement from Robert Breaker, The Cloud Church, Chuck Missl
 Twenty-seven chapter-opening paintings bring the opening-art total to 183. All were inspected against their chapter anchors. Image-generation edits clarified the male bull in chapter 1, cooked lamb in chapter 7, and ordinary priestly linen in chapter 13. Prompts, correction notes, PNG source hashes, dimensions, and review scope are recorded in the artwork plan and Leviticus provenance/review JSON files.
 
 Fifteen original Leviticus SVG diagrams bring the SVG total to 100. Their editable generator, precise KJV anchors, captions, teaching notes, and interpretive limits are included. No ministry chart was copied. See source/data/leviticus-visuals.json and source/LEVITICUS-VISUAL-ATLAS.md.
+
+
+## Painted Atlas v1 map reference — 2026-12-05
+
+Mark approved the Exodus geographic sample as the default style for future Bible
+maps. The original cartographic layout, exact PNG/SVG/HTML, generators and inputs
+are preserved in [the map reference package](maps/painted-atlas-v1/README.md).
+Terrain: GMRT, CC BY 4.0, reprojected, shaded and colored; land/lakes/rivers:
+Natural Earth, public domain; coordinate references: UNESCO, Getty TGN and
+GeoNames (CC BY 4.0); DejaVu Serif fonts with their original license. Full source
+URLs, transformation notes and identity hashes accompany the package. The
+user-supplied example map is not reproduced. No new map subjects have begun.

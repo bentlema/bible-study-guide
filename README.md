@@ -15,6 +15,14 @@ An illustrated KJV survey of all sixty-six biblical books, with fifty detailed G
 
 Source links to teaching articles require internet access. All content, images, fonts, and Scripture lookup data used by the guide are local. Reading progress is saved in the current browser when local storage is available; use Export and Import to move it between browsers or computers.
 
+## Bible map style
+
+Future Bible maps use the approved [Painted Atlas v1 style](docs/maps/STYLE-GUIDE.md).
+The [reference package](source/maps/painted-atlas-v1/README.md) includes the
+accepted Exodus map, exact generators, fonts, geographic inputs and source notes.
+After cloning, open [the standalone map](source/maps/painted-atlas-v1/output/exodus-map-sample.html)
+in your browser. Additional subjects are waiting for Mark’s map list.
+
 ## What is in the folder?
 
 | File or folder | Contents |

@@ -1,5 +1,17 @@
 # Bible Study Guide — durable project context
 
+## Approved Bible map style — awaiting Mark’s map list
+
+On 2026-12-05 (America/Boise), Mark approved the Exodus geographic map’s
+appearance and requested durable repository instructions so future maps match.
+Use **Painted Atlas v1**, documented in [the map style guide](maps/STYLE-GUIDE.md)
+and preserved with its exact sample, generators, public geographic inputs,
+fonts and source records in [the reference package](../source/maps/painted-atlas-v1/README.md).
+The map handoff is [maps.md](handoffs/maps.md). Additional map production is
+waiting for Mark to supply his list; do not select or generate that list for him.
+This separately authorized map-reference task does not advance the Numbers
+navigation acceptance described in the older scope-specific records below.
+
 ## Latest continuation — fresh runtime preflight; acceptance still incomplete
 
 **2026-12-05 (America/Boise), documentation only.** Starting live main was `c7bbe082d6a5b64a0456775e34dcc87c22f45b88`; candidate `65dd1aba10f92d595a2d646888fa03f2b0986c16` and all three published book heads were unchanged, with no open PRs. The connected Chrome browser now initializes, but its security policy **rejected read-only local-file inspection**, allowing only http/https and explicitly prohibiting workarounds. No page content or candidate was loaded. Local Chromium and the historical `/tmp/chromium` executable are absent. No cloud retry, alternate browser surface or rerouting was attempted.
