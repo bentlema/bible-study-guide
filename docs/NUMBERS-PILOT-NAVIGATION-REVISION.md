@@ -1,5 +1,11 @@
 # Numbers 1–4 Scripture navigation revision — incomplete checkpoint
 
+## Deferred by owner priority — 2026-12-05
+
+Mark directed the coordinator to prioritize detailed chapter expansion for all Bible books and defer the other discussed issues for his later study. The [new chapter-production priority](CHAPTER-EXPANSION-PRIORITY.md) therefore supersedes this record's earlier instruction to finish navigation before authoring later chapters.
+
+**This revision remains incomplete and unaccepted.** Candidate `65dd1aba10f92d595a2d646888fa03f2b0986c16`, reviewed sibling `1685d238de13bcc4144016a0d6ac2cb18b7edf0f`, all historical static evidence, every fresh runtime/layout/relocation requirement and the original accepted reader are preserved. No browser check is waived or newly claimed. Resume this revision only if Mark reactivates it; use live state and its unchanged acceptance contract at that time. Its earlier checkpoint reports below remain historical evidence.
+
 ## Latest continuation — 2026-12-05 runtime preflight remains blocked
 
 This is a **documentation-only continuation of the same revision**, not a second implementation assignment or reader acceptance. Actual successor `/root` inspected live main `c7bbe082d6a5b64a0456775e34dcc87c22f45b88` (parent `245a0244fffffa51588e99605d53156429cf9b88`, tree `80e56f70a0d96efaf6e3b9b74e82e4bf15756ea5`), every advertised ref, no open PRs, recent commits, all actual registrations and local changes before creating branch `coordinator/numbers-navigation-runtime-preflight-01-04` in a new `coordinator` worktree. The confirmed actual branch/start and ownership were recorded before edits. This continuation owns only the eight documentation paths listed in section 1; the four implementation paths remain read-only. Current-main authority and the unchanged follow-up contract govern.

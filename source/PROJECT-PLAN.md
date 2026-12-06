@@ -1,5 +1,23 @@
 # Bible Study Guide: continuing project plan
 
+## Active priority — detailed chapter expansion across all books
+
+**Mark's direction on 2026-12-05:** prioritize detailed chapter studies and defer the other discussed issues for later study. The [active chapter-production scope](../docs/CHAPTER-EXPANSION-PRIORITY.md) supersedes historical navigation-first scheduling. Advance unfinished books in manageable batches, then continue through the remaining books in canonical order.
+
+The first resumed batch is complete: **Numbers 5–8, Deuteronomy 5–8 and Joshua 5–8**, twelve source studies covering 380 assigned verses with 84 questions. All three focused source validations and separate content reviews passed; three minor new wording/citation findings were resolved. Source is published on the book branches, with exact identities in [batch QA](../docs/qa/chapter-expansion-05-08-2026-12-05.json). The project has 141 drafted manuscripts, of which 117 remain in the existing integrated edition.
+
+## Current editorial sequence
+
+1. Next recorded source batch: Numbers 9–12, Deuteronomy 9–12 and Joshua 9–12. It has not begun.
+2. Continue later chapter ranges of these unfinished books, then the remaining canonical books, with complete primary reading, substantive exposition, checked references, questions, initial audits and separate content review.
+3. Keep source completion distinct from later teacher comparison, final artwork, reading-edition assembly and full-book integration.
+
+The navigation candidate, browser/CI setup, full teacher-series work, historical questions, six private second-copy gaps, new PDFs/readers and complete-book integration remain deferred. Separately authorized Visual Bible/map work retains its own scope. The full-book completion criteria below still govern eventual finished-book claims; they are not all prerequisites for drafting more chapters.
+
+### Historical production checkpoints
+
+The following prior checkpoints retain their evidence and then-current scheduling. Current production follows the sequence above and latest handoff.
+
 ## Latest continuation — fresh runtime preflight; acceptance still incomplete
 
 **2026-12-05 (America/Boise), documentation only.** Starting live main was `c7bbe082d6a5b64a0456775e34dcc87c22f45b88`; candidate `65dd1aba10f92d595a2d646888fa03f2b0986c16` and all three published book heads were unchanged, with no open PRs. The connected Chrome browser now initializes, but its security policy **rejected read-only local-file inspection**, allowing only http/https and explicitly prohibiting workarounds. No page content or candidate was loaded. Local Chromium and the historical `/tmp/chromium` executable are absent. No cloud retry, alternate browser surface or rerouting was attempted.
@@ -79,7 +97,7 @@ Develop a substantial illustrated KJV study guide for every biblical book, with 
 - An offline HTML guide and full PDF, plus a full-text KJV Scripture companion.
 - Editable source files, source metadata, an integrity-checked Bible corpus, and a chapter coverage ledger.
 
-## Next editorial sequence
+## Earlier editorial sequence — superseded scheduling
 
 The twelve Numbers, Deuteronomy and Joshua chapters 1–4 manuscripts, historical independent reviews and selected-source comparisons remain on isolated branches: 432 assigned verses, 13 resolved findings, ten deferred and zero blocking. Twelve paintings and four SVGs are independently accepted: Numbers 4/2 at `26bc82b0fc09135e85557f21bd5e6f650559f686`, Deuteronomy 4/1 at `13771f2371a65e302b4430899739d676a854b6c8`, Joshua 4/1 at `a0fb8b249a2bc5c49d1815b0112e6611de164475`. The [coordinator readiness assessment](../docs/PILOT-READINESS-REVIEW.md) is complete; all 61 validation input records and 18 book/main implementation comparisons match and unchanged evidence is reused. The next assignment is the [Numbers 1–4 offline HTML review pilot](../docs/NUMBERS-PILOT-EDITION-CONTRACT.md), with a separate builder/configuration, local Scripture/source appendices, nineteen-file output folder and verified transport ZIP. Implementation has not begun. It requires actual offline/browser and independent layout acceptance; no partial book enters edition configuration or canonical aggregates. PDF, other-book production, later chapters, complete-book integration and release remain separate.
 
@@ -104,9 +122,9 @@ Genesis, Exodus, and Leviticus now have all their chapter studies and an initial
 | Genesis | Complete | 50 studies, paintings, initial chapter audit, selected publication review, and 34 Breaker caption comparisons complete; Missler full-series comparison pending |
 | Exodus | Complete | 40 studies, paintings, and initial chapter audit complete; full teacher-series comparison pending |
 | Leviticus | Complete | 27 studies, paintings, 15 diagrams, visual atlas, and initial chapter audit complete; selected sources checked; full teacher-series comparison pending |
-| Numbers | Complete | Chapters 1–4 drafted, initially audited and independently reviewed (188 verses) on book/04-numbers; initial selected-source comparison complete; four paintings and two deterministic diagrams independently accepted; 6 deferred findings; fuller source comparison, independent private copies, offline editions and chapters 5–36 remain pending |
-| Deuteronomy | Complete | Chapters 1–4 drafted, initially audited and independently reviewed (161 verses) on book/05-deuteronomy; initial selected-source comparison and four paintings/one SVG independently accepted; 2 deferred findings; fuller comparison, independent private copies, offline editions and chapters 5–34 remain pending |
-| Joshua | Complete | Chapters 1–4 drafted, initially audited and independently reviewed (83 verses) on book/06-joshua; initial selected-source comparison and four paintings/one SVG independently accepted; 2 deferred findings; fuller source access, independent private copies, offline editions and chapters 5–24 remain pending |
+| Numbers | Complete | Chapters 1–8 drafted and independently source-reviewed on book/04-numbers; 1–4 historical scope covers 188 verses and 5–8 adds 173. Earlier four paintings/two diagrams accepted; new art planned only. All six historical deferred findings, teacher/private-copy gaps and later reading-edition/integration stages remain. Next manuscript range 9–12; chapters 9–36 pending. |
+| Deuteronomy | Complete | Chapters 1–8 drafted and independently source-reviewed on book/05-deuteronomy; 1–4 historical scope covers 161 verses and 5–8 adds 104. Earlier four paintings/one diagram accepted; new art planned only. All two historical deferred findings, teacher/private-copy gaps and later reading-edition/integration stages remain. Next manuscript range 9–12; chapters 9–34 pending. |
+| Joshua | Complete | Chapters 1–8 drafted and independently source-reviewed on book/06-joshua; 1–4 historical scope covers 83 verses and 5–8 adds 103. Earlier four paintings/one diagram accepted; new art planned only. All two historical deferred findings, teacher/private-copy gaps and later reading-edition/integration stages remain. Next manuscript range 9–12; chapters 9–24 pending. |
 | Judges | Complete | Pending |
 | Ruth | Complete | Pending |
 | 1 Samuel | Complete | Pending |

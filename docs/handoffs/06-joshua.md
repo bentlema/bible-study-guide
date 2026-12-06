@@ -1,3 +1,74 @@
+# Joshua — current source publication snapshot
+
+**Published chapters 5–8 source milestone, 2026-12-05 (America/Boise).** Actual source is on [`book/06-joshua`](https://github.com/bentlema/bible-study-guide/tree/book/06-joshua), published commit [a43b7a497e9c1960624551d2e839bb778f047274](https://github.com/bentlema/bible-study-guide/commit/a43b7a497e9c1960624551d2e839bb778f047274), parent `a0fb8b249a2bc5c49d1815b0112e6611de164475`, tree `6e7cc2c3b43d923782f70bd9d77791725448f0f3`. Retained local reviewed sibling `fa81f6416e5327caee5928b10741919ca9f58964` has the same parent and tree. Publication used an inspected expected head, force disabled, full-tree equality and readback verification.
+
+Four new studies cover 103 assigned verses and contain 28 questions. Focused source validation and separate content review passed. This brings the book to eight drafted chapters; teacher comparison, new artwork, reading-edition assembly and complete-book integration remain separate. **Next bounded source range: Joshua 9–12, recorded but not begun.**
+
+Read [current priority](../CHAPTER-EXPANSION-PRIORITY.md), [batch QA](../qa/chapter-expansion-05-08-2026-12-05.json) and actual book inputs. The author handoff below was written at the reviewed prepublication checkpoint; this verified publication snapshot supersedes its then-pending publication status. Its content and the preceding main snapshot's historical tail are retained. Checkpoints never authorize resets.
+
+# Joshua — chapters 5–8 source expansion handoff
+
+Last updated: 2026-12-05 (America/Boise). **Four substantial chapter drafts and their initial records are complete, and separate source-manuscript content review has passed. Source publication is pending at this review checkpoint.** This is a manuscript milestone. It does not accept a new reader, complete the book, or resolve earlier deferred findings.
+
+Current review/publication evidence belongs to the [batch QA on main](https://github.com/bentlema/bible-study-guide/blob/main/docs/qa/chapter-expansion-05-08-2026-12-05.json). Current scheduling authority is the [chapter-expansion priority contract on main](https://github.com/bentlema/bible-study-guide/blob/main/docs/CHAPTER-EXPANSION-PRIORITY.md). Mark directed detailed chapter expansion across the Bible to take priority while he studies the other issues. That decision authorizes this range beyond the former navigation-first boundary. Older handoffs below remain verbatim historical records; their completed-task stop boundaries do not override current main.
+
+## 1. Starting version
+
+- Actual author: `/root/expand_joshua_05_08`; coordinator and separate content reviewer: `/root`.
+- Inspected clean book start: `a0fb8b249a2bc5c49d1815b0112e6611de164475`, actual branch `expand/joshua-05-08`. Current shared authority was inspected from main `58611adb554a9f019bb5d9939a6bee2d27821c75` and the coordinator's newly recorded priority contract.
+- The outside-checkout author acknowledgement recorded the actual branch, HEAD, clean status, exact ownership, immutable KJV hash, and acceptance contract before any source edit. Published checkpoints are references, never reset instructions.
+- Exact ownership is four manuscripts `source/joshua-chapters/05.md` through `08.md`; `source/data/joshua-audit-05-08.json`, `research-joshua-05-08.json`, `prophecy-joshua-05-08.json`, `artwork-plan-joshua-05-08.json`, `visuals-joshua-05-08.json`; and this additive handoff. All earlier manuscripts, records, assets, global files, and implementation remain outside this ownership.
+
+## 2. Completed work
+
+| Chapter | Title | Assigned verses | Manuscript words | Study questions |
+|---|---|---:|---:|---:|
+| 5 | Covenant Renewal Before the Battle | 15 | 2,120 | 7 |
+| 6 | Jericho, Judgment, and the Rescue of Rahab | 27 | 2,179 | 7 |
+| 7 | Hidden Sin and the Trouble of the Camp | 26 | 2,437 | 7 |
+| 8 | Victory at Ai and Hearing the Covenant | 35 | 2,624 | 7 |
+| **Total** | **Four new chapter drafts** | **103** | **9,360** | **28** |
+
+Word counts use whitespace-delimited tokens in the complete Markdown, including maps, tables, questions, references, and notes. Each chapter supplies a complete reading map, substantial exposition, difficult-passage cautions, prophecy/Messianic distinctions, checked cross-references, questions, and honest source notes.
+
+The initial audit accounts for all 103 verses and contains 15 passage classifications. Five local register proposals include refinements for existing P0689/P0690/P0691 and possible additions for the conditional warning and Ai assurance. The initial author classifications remain distinct from /root's completed source-manuscript review. No canonical ID or aggregate is changed. Four painting ideas and one comparison-diagram idea are explicitly **planned**; no new visual asset exists.
+
+Focused current-main range validation: **PASS**, 103 expected/mapped/audited verses, 434 reference strings, zero issues. Final structural report SHA-256: `ca4a8f2ec79b48314fa5d280cd279944d942fd8addae499f5b1dcc45ff3ceccc`. This is the raw structural report `pilot-joshua-5-8.json`, retained outside the checkout, not a rendered-reader report. A separate source-coverage comparison confirms that 498 scanned citation occurrences across the nine new source files are within the author's actually read ranges. These scopes overlap and are not additive totals.
+
+Separate source-manuscript content review by `/root`, dated 2026-12-05: all four manuscripts, all 103 assigned plus 266 supporting unique verses, and the substantive audit/proposal/visual-plan records were read. No substantive finding was identified. One status-writing clarification was applied in the four source-note sections: author-stage pending status is now explicitly historical and points to this current handoff. Exposition, maps, and questions were unchanged by that clarification. This review is distinct from authoring, structural validation, teacher comparison, visual acceptance, and final book approval.
+
+## 3. Outstanding work
+
+- Source-manuscript content review is complete. Expected-head source publication and the coordinator's final publication record remain pending at this checkpoint. Structural PASS remains distinct from interpretive review.
+- Teacher comparisons for this range, visual production/review, an expanded reading edition, complete-book approval, and integration remain later milestones.
+- JOS-REVIEW-005 and JOS-REVIEW-006 remain minor/deferred. The six Numbers and two Deuteronomy deferred findings retain their prior severities and status. Historical totals remain 13 resolved / ten deferred / zero blocking across 432 verses; this author's new range is not added to those historical acceptance figures.
+- All six private source/visual bundles retain their second-independent-copy gaps and `fully_preserved: false`. No new private bundle was retrieved or represented as preserved by this manuscript work.
+- The Numbers navigation candidate remains implemented but unaccepted, with its runtime/layout gates unmet and its work deferred under current priority. Browser setup is outside this chapter assignment.
+
+## 4. Editorial decisions
+
+The captain's identification with the preincarnate Christ is labeled interpretation, while Passover and manna connections follow explicit New Testament teaching. Jericho's severe judgment is retained within its historical covenant commission, with no modern religious-conquest mandate. Rahab's commended receiving/sending of the messengers is distinguished from blanket approval of every action.
+
+Achan's household passage preserves the severity and the singular/plural language without inventing ages, knowledge, participation, or eternal outcomes. Corporate consequences do not establish equal individual guilt. The Ai account retains both thirty thousand and about five thousand without a forced troop total or certain diary chronology. The covenant reading expressly includes women, little ones, strangers, and leaders. No modern site identification, surveyed map, archaeological confirmation, or invented altar/inscription layout is asserted.
+
+## 5. Source records
+
+`JOS-05-08-KJV` records actual primary-text reading: Joshua 5:1–8:35, **103 assigned verses**, plus **266 other unique supporting verses**, **369 unique verses total**. Exact supporting ranges and limitations are in `research-joshua-05-08.json`. A citation-coverage check initially identified a whole-chapter Joshua 2 mention beyond the initially read selection; the author then read Joshua 2:1–24 in full and updated the actual scope. No manuscript change was needed, and initial/final checks are retained separately.
+
+Immutable KJV SHA-256 remains `ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5`, Windows-1252. Node.js `v24.22.3` ran the existing current-main `source/scripts/validate-pilot.mjs` with `--root` set to the actual book worktree, `--book Joshua --chapters 5-8`, and an outside-checkout report directory. Existing `scripture.mjs` and `assets/app.js` supplied the authoritative resolver. No parser, dependency, edition configuration, generated output, or immutable source was edited.
+
+No new teacher audio/video, transcript, handbook, full session or series, archaeology, geography, original-language reference, vidIQ call, image generation, browser test, or private restore occurred. Earlier selected teacher evidence is not relabeled as fresh review. This batch provides original Scripture-grounded synthesis with declared limits.
+
+## 6. Next action
+
+After a verified expected-head check, the coordinator may publish the separately reviewed source to `book/06-joshua` with force disabled and record its actual commit, parent, tree, review scope, and input identities in the current-main batch QA. Preserve all existing heads, siblings, worktree registrations, local changes, and historical records.
+
+Stop after this batch's source publication and handoff. The next recorded bounded chapter-expansion range is **Joshua 9–12**, subject to current-main coordination and fresh live-state inspection; it has **not begun**. Do not start it automatically. The historical visual/source handoffs below retain their original bytes and do not claim new review or publication for chapters 5–8.
+
+---
+
+## Historical handoffs — preserved verbatim
+
 # Joshua — visual production and review handoff
 
 Last updated: 2026-12-05 (America/Boise). **Joshua 1–4 visual production and independent visual review is complete:** four final JPEGs and one rendered deterministic SVG accepted. One new minor visual finding is resolved, with zero open visual defects. The historical JOS-REVIEW-005 and JOS-REVIEW-006 remain minor/deferred. The new separate visual bundle has one retained saved/restored copy; a second independent durable copy remains pending and `fully_preserved: false`.

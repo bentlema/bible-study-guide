@@ -1,3 +1,67 @@
+# Numbers — current source publication snapshot
+
+**Published chapters 5–8 source milestone, 2026-12-05 (America/Boise).** Actual source is on [`book/04-numbers`](https://github.com/bentlema/bible-study-guide/tree/book/04-numbers), published commit [c98ab70e96202522ba22666b25b8ba21bd7fd738](https://github.com/bentlema/bible-study-guide/commit/c98ab70e96202522ba22666b25b8ba21bd7fd738), parent `26bc82b0fc09135e85557f21bd5e6f650559f686`, tree `471349f455df4ef9a6921be60855bb7746e7d101`. Retained local reviewed sibling `f054bbc643bec04855ce2d6c0f15c5a09375c760` has the same parent and tree. Publication used an inspected expected head, force disabled, full-tree equality and readback verification.
+
+Four new studies cover 173 assigned verses and contain 24 questions. Focused source validation and separate content review passed. This brings the book to eight drafted chapters; teacher comparison, new artwork, reading-edition assembly and complete-book integration remain separate. **Next bounded source range: Numbers 9–12, recorded but not begun.**
+
+Read [current priority](../CHAPTER-EXPANSION-PRIORITY.md), [batch QA](../qa/chapter-expansion-05-08-2026-12-05.json) and actual book inputs. The author handoff below was written at the reviewed prepublication checkpoint; this verified publication snapshot supersedes its then-pending publication status. Its content and the preceding main snapshot's historical tail are retained. Checkpoints never authorize resets.
+
+# Numbers 5–8 — detailed chapter manuscripts independently reviewed
+
+Current author/successor: `/root/expand_numbers_05_08`; independent source-content reviewer: `/root/expand_deuteronomy_05_08`; coordinator: `/root`. Date: **2026-12-05 (America/Boise)**. This additive section records the current source work; the earlier Numbers 1–4 handoff is retained verbatim below as historical evidence.
+
+Mark has prioritized detailed chapter expansion for all Bible books and deferred the navigation/browser and other discussed work for later study. The controlling priority record belongs on [current main](https://github.com/bentlema/bible-study-guide/blob/main/docs/CHAPTER-EXPANSION-PRIORITY.md), rather than this older book tree. Read [current main workflow](https://github.com/bentlema/bible-study-guide/blob/main/docs/WORKFLOW.md) and [coordination handoff](https://github.com/bentlema/bible-study-guide/blob/main/docs/handoffs/00-coordination.md) for subsequent publication and review status. Earlier stop boundaries remain historical within their own contracts and are superseded for this newly authorized source batch.
+
+## 1. Starting version
+
+- Inspected published Numbers head: `26bc82b0fc09135e85557f21bd5e6f650559f686`. Current shared authority was inspected at main `58611adb554a9f019bb5d9939a6bee2d27821c75`; neither checkpoint was used as a reset instruction.
+- Actual clean author branch/worktree: `expand/numbers-05-08`, `/workspace/scratch/f38e3d74125e/chapter-expansion-20261205/numbers`. A pre-edit acknowledgement records the author, branch, starting head and exact ownership outside the checkout.
+- Exact ownership is four new `source/numbers-chapters/05.md` through `08.md`; five new `source/data/` fragments named `numbers-audit-05-08.json`, `research-numbers-05-08.json`, `prophecy-numbers-05-08.json`, `artwork-plan-numbers-05-08.json`, `visuals-numbers-05-08.json`; and this additive handoff. Every earlier tracked file except this prepend remains unchanged.
+- Acceptance contract: complete Scripture-grounded manuscripts and verse maps, honest sources and planned visuals, focused current-main range validation, then separately recorded independent content review before source publication. This is not a complete-book approval or a rendered-reader release.
+
+## 2. Completed work
+
+| Chapter | Manuscript | Assigned verses | Study questions |
+|---|---|---:|---:|
+| Numbers 5 | A holy camp and truth before the LORD | 31 | 6 |
+| Numbers 6 | Consecration and the blessing of the LORD | 27 | 6 |
+| Numbers 7 | Every tribe brings its offering | 89 | 6 |
+| Numbers 8 | Light in the sanctuary and servants set apart | 26 | 6 |
+
+The four manuscripts contain 173 assigned verses in complete, nonoverlapping reading maps and initial author audits, with 24 study questions. They include detailed exposition, difficult-passage discussion, qualified prophetic/Messianic connections, checked cross-references and source notes. Numbers 7 includes the complete twelve-leader order and transparent per-tribe/combined gift tables.
+
+The current-main range validator was run against this actual book worktree for chapters 5–8: **PASS**, 173 expected/mapped/audited verses, 491 reference strings, zero issues. The first pass found two prose citation forms unsupported by the existing resolver; both sentences were clarified without editing the shared parser. The final report records the exact final inputs. This structural result is distinct from the separately completed independent source-content review below.
+
+Five new data fragments contain four initial audits, one primary KJV source record, three local register proposals, four planned paintings and two planned diagrams. No image or diagram was produced. No canonical register ID or aggregate was changed.
+
+## 3. Outstanding work
+
+**Independent source-content review is complete; source publication remains pending at this handoff.** `/root/expand_deuteronomy_05_08` read all four complete manuscripts and supporting records, all 173 assigned verses and 337 supporting verses: 510 unique verses across 59 ranges. Two minor chapter 5 citation-scope findings were corrected and their exact readback verified: the Leviticus comparison now names restoration and sacrifice, and the First John citation includes verse 7, which explicitly names Christ's blood. No unresolved new content finding remains. The [current-main batch QA](https://github.com/bentlema/bible-study-guide/blob/main/docs/qa/chapter-expansion-05-08-2026-12-05.json) records the separately named review and exact final identities. The coordinator owns expected-head publication with force disabled; no author commit or push has been performed.
+
+Teacher comparison, artwork production, reading-edition rendering and complete-book integration remain separate later milestones. The Numbers 1–4 navigation candidate remains incomplete and deferred; its unmet runtime/layout gates have not been waived or described as passed. The original accepted reader remains unchanged.
+
+All six earlier Numbers findings `NUM-REV-006` through `NUM-REV-011` remain deferred, including major `NUM-REV-006`; this batch does not change any of the ten deferred findings across the three books. Existing private-copy gaps and `fully_preserved: false` records remain unchanged. No private retrieval or new backup claim accompanies these public source drafts.
+
+## 4. Editorial decisions
+
+- Numbers 5 distinguishes ritual impurity, confessed trespass and unresolved accusation. The ordeal preserves both guilt and innocence conditions. No pregnancy, abortion procedure, chemical mechanism or modern diagnosis is invented from its wording.
+- Numbers 6 preserves the voluntary vow's concrete restrictions and completion rites, distinguishes Nazarite from Nazarene, and treats the priestly blessing as the LORD's promise to Israel. Later Christian and Trinitarian comparisons are marked as comparisons rather than unstated identifications in Numbers.
+- Numbers 7 preserves all twelve days and equal offerings, separates transport oxen from sacrifices, checks totals, and explains the earlier dedication setting without manufacturing a complete date table. Deuel/Reuel and marching-order qualifications remain open.
+- Numbers 8 treats the Levites as living servants presented for service, preserves priestly distinctions and the firstborn claim, and retains the twenty-five/thirty age question without asserting an explicit five-year apprenticeship. The 22,300/22,000 issue remains unresolved, with no invented three-hundred-person category.
+- Existing Numbers 1–4 manuscripts, findings, comparisons, artworks, captions, diagrams and accepted reader evidence are preserved. Future visual ideas are labeled `planned`; the content milestone does not claim their execution.
+
+## 5. Source records
+
+The author read all 173 assigned KJV verses plus 425 unique supporting/context verses, totaling 598 unique verses. Exact ranges appear in `research-numbers-05-08.json`; the supporting reading includes the complete Numbers 1–4 context, selected law and narrative passages, and the cited New Testament comparisons. The immutable KJV SHA-256 remains `ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5`, Windows-1252.
+
+The earlier actual book manuscript, audit, research, review, comparison and visual records supplied the project's established form and protected uncertainties; they were not reclassified as freshly acquired teacher evidence. No teacher media, handbook, new medical source, textual-witness comparison or original-language study was consulted for this batch. The outside-checkout author report records exact file hashes, runtime versions, validation history, scope checks and chapter counts. The author and independent reviewer reading scopes overlap and must not be summed.
+
+## 6. Next bounded action
+
+Publish these independently reviewed source manuscripts and fragments after final exact-input validation and expected-head verification, with force disabled. The coordinator then records the next bounded chapter-production batch. Numbers 9–12 is the recorded next range, not work started or accepted by this handoff. Do not resume the deferred navigation/environment work or start a reader release as a side effect of this source milestone.
+
+---
+
 # Numbers 1–4 — visual production and independent visual review
 
 Current owner/successor: `/root` for Numbers production and coordination; `/root/diagram_producer` produced the deterministic diagrams; `/root/visual_reviewer` independently inspected all six final assets; `/root/preservation_audit` reviewed generator implementation and preservation evidence. The former source-comparison owner is historical, not an assumed active worker.

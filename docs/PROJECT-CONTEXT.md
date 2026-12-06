@@ -1,5 +1,19 @@
 # Bible Study Guide — durable project context
 
+## Active priority — detailed chapter expansion
+
+**Owner direction, 2026-12-05 (America/Boise): prioritize detailed chapter expansion across all Bible books; defer the other discussed issues for Mark's later study.** [Current production scope](CHAPTER-EXPANSION-PRIORITY.md) supersedes historical navigation-first scheduling and chapter-5+ stops. The navigation revision remains unaccepted with its gates intact.
+
+**Numbers 5–8, Deuteronomy 5–8 and Joshua 5–8 are now reviewed and published source manuscripts:** twelve studies, 380 assigned verses and 84 questions. Each includes substantive exposition, a complete reading map, checked references, difficult-passage qualifications, initial audits, honest source notes and future visual plans. Separate content reviews and the three focused range validations passed; three minor new wording/citation findings were resolved. See [exact QA and publication identities](qa/chapter-expansion-05-08-2026-12-05.json) and current book handoff snapshots.
+
+There are now **141 drafted chapter studies**: 117 in the unchanged integrated edition, plus 24 isolated manuscripts covering chapters 1–8 of these three books. The original accepted Numbers 1–4 reader remains current. The new studies are readable source Markdown on the book branches; no new HTML/PDF edition was assembled.
+
+**Next bounded manuscript action: Numbers 9–12, Deuteronomy 9–12 and Joshua 9–12, recorded but not begun.** Full teacher-series work, navigation/runtime setup, historical questions, private second copies, new reading editions and complete-book integration remain deferred. Independently authorized Visual Bible/map work retains its own scope; PR #3 appeared during this batch and was preserved. No all-Bible background schedule or completion date is promised.
+
+### Historical checkpoints
+
+The following prior records retain their original evidence and then-current next actions. Current scheduling comes from the priority above and the latest handoff.
+
 ## Latest continuation — fresh runtime preflight; acceptance still incomplete
 
 **2026-12-05 (America/Boise), documentation only.** Starting live main was `c7bbe082d6a5b64a0456775e34dcc87c22f45b88`; candidate `65dd1aba10f92d595a2d646888fa03f2b0986c16` and all three published book heads were unchanged, with no open PRs. The connected Chrome browser now initializes, but its security policy **rejected read-only local-file inspection**, allowing only http/https and explicitly prohibiting workarounds. No page content or candidate was loaded. Local Chromium and the historical `/tmp/chromium` executable are absent. No cloud retry, alternate browser surface or rerouting was attempted.

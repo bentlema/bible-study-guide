@@ -1,3 +1,59 @@
+# Project coordination — detailed chapter expansion
+
+## Current six-field handoff — chapters 5–8 source milestone published
+
+**2026-12-05 (America/Boise).** Mark directed detailed chapter expansion across all Bible books to take priority while he studies the other discussed issues. [Current authority](../CHAPTER-EXPANSION-PRIORITY.md) supersedes the former navigation-first/chapter-5+ scheduling boundary. The twelve assigned source studies are now reviewed and published. This handoff records the independently reviewed prepublication documentation checkpoint; the actual published containing commit is carried by the final next-chat prompt after expected-head verification.
+
+### 1. Starting version and actual ownership
+
+Coordinator `/root` began from inspected live main `58611adb554a9f019bb5d9939a6bee2d27821c75` on `coordinator/chapter-expansion-priority-05-08`. Before edits it inspected live advertised refs, branches, recent commits, no then-open PRs, every actual registration and available local change. The actual starting snapshot contained 24 registrations (10 available, 14 unavailable), 36 local/ref-tracking/tag refs, 157 registration metadata files and four preexisting changed files. Four new worktrees brought this task's observed inventory to 28 (14 available, 14 unavailable); no unavailable registration was pruned or reconstructed.
+
+Authors `/root/expand_numbers_05_08`, `/root/expand_deuteronomy_05_08`, and `/root/expand_joshua_05_08` acknowledged their exact start/branch/ownership before edits. Each owned four new chapters 05–08, five 05-08 data fragments and its additive book handoff. Coordinator owns the twelve documentation paths listed in [batch QA](../qa/chapter-expansion-05-08-2026-12-05.json). Existing scripts, source, assets, global registers, immutable text, edition settings and readers remained read-only.
+
+### 2. Completed work and evidence
+
+| New source batch | Assigned verses | Questions | Published book commit |
+|---|---:|---:|---|
+| Numbers 5–8 | 173 | 24 | [c98ab70e9620](https://github.com/bentlema/bible-study-guide/commit/c98ab70e96202522ba22666b25b8ba21bd7fd738) |
+| Deuteronomy 5–8 | 104 | 32 | [21bdf2f0b789](https://github.com/bentlema/bible-study-guide/commit/21bdf2f0b7897e750ac7d85bcaa7f717f6391d79) |
+| Joshua 5–8 | 103 | 28 | [a43b7a497e9c](https://github.com/bentlema/bible-study-guide/commit/a43b7a497e9c1960624551d2e839bb778f047274) |
+
+Each study supplies full verse coverage, substantial exposition, difficult-passage discussion, checked references, prophecy/Messianic distinctions, questions and honest primary-source notes. There are 84 new questions and future plans for twelve paintings/four diagrams; no new image or reader was produced.
+
+Numbers focused validation passed with 173 mapped/audited verses and 491 reference strings; Deuteronomy with 104 and 395; Joshua with 103 and 434. Each had zero final issues. These are separate exact-input source scopes, never a summed acceptance-test total. The unchanged current-main validator/resolver ran with Node.js v24.22.3.
+
+Separate content reviewers were `/root/expand_deuteronomy_05_08` for Numbers, `/root/expand_numbers_05_08` for Deuteronomy, and `/root` for Joshua. All four manuscripts and all assigned verses in each book were actually read, with supporting reading recorded precisely. Numbers' two minor citation-scope findings and Deuteronomy's minor 8:19 testimony wording were corrected and verified. Joshua had no substantive finding; its source notes received a historical-status clarification. Final review hashes match published source.
+
+Each book publication used its inspected original head, force disabled, and an API tree equal to the full locally reviewed tree. API commit parent/tree and the published branch were read back. Local reviewed siblings are retained; their exact identities are in QA and book snapshots. All three published commits extend their original book heads.
+
+### 3. Outstanding work
+
+The next manuscript batch is Numbers/Deuteronomy/Joshua 9–12, not begun. The existing integrated edition remains 117 chapters; 24 additional manuscripts now cover chapters 1–8 of these three books. Source manuscripts can be read on their book branches but have not been assembled into a new HTML/PDF reader.
+
+The original Numbers 1–4 reader remains accepted. Candidate `65dd1aba10f92d595a2d646888fa03f2b0986c16` remains deferred and unaccepted; all runtime/layout/relocated-output gates remain unmet. Full teacher-series comparisons, ten historical editorial findings, all six private second-copy gaps, new artwork/reading editions, complete-book integration and NUM-PRES-003 remain outside this batch. Every `fully_preserved` remains false.
+
+### 4. Editorial decisions and rationale
+
+Advance careful Scripture-grounded exposition without requiring browser infrastructure, full teacher-series acquisition or art production before drafting. Keep explicit text and New Testament interpretation distinct from additional typology or inference. Difficult questions are retained with actual limits: Numbers' ordeal conditions, names, offering chronology, service ages and census discrepancy; Deuteronomy's covenant, judgment, obedience and grace contexts; Joshua's Rahab distinction, household severity, troop figures and unresolved chronology.
+
+Separate Visual Bible/map tasks retain authorization and ownership. PR #3 (`docs/painted-atlas-v1`, head `0183157f789c8561a362081a8da187958d96b794`) appeared after initial inspection and was preserved; this task did not merge, close or change it.
+
+### 5. Sources and preservation limits
+
+Immutable Windows-1252 KJV SHA-256 remains `ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5`. New records identify actual primary/supporting reading. No new teacher recordings, captions, handbooks, archaeology, original-language research or private bundle was acquired. Existing exact source locators, Missler access gaps and caption-versus-audiovisual limits remain unchanged.
+
+Independent preservation review by `/root/expand_joshua_05_08` verified all original registrations/metadata/heads/refs, all four original changed-file identities/statuses, and each book's full protected baseline: Numbers 649 files, Deuteronomy 648, Joshua 648. Old handoff bodies remain byte-identical. These file counts are separate preservation scopes, not added tests. Final publication reinspection must retain other remote heads, tags, historical PR refs and siblings while allowing only authorized main/book advances.
+
+### 6. Next action and stopping point
+
+**Stop after this source milestone and coordinator publication/handoff.** Record but do not begin Numbers 9–12, Deuteronomy 9–12 and Joshua 9–12. In the next chat, inspect actual live main/PRs/all advertised refs/recent commits/every worktree and change. Read current shared authority from main and actual manuscripts/data from book branches. Preserve newer work, original heads, all retained reviewed siblings, registrations/metadata, unavailable worktrees and unrelated local changes. Assign the same bounded source standard and exact 09-12 ownership before editing.
+
+Do not silently resume navigation, browser setup, teacher-series acquisition, private-copy work, new illustrations, PDFs/new readers, canonical aggregate edits or integrated releases. Automatically provide a ready-to-paste next-chat prompt at the next milestone too. Every recorded checkpoint is a reference, never a reset instruction.
+
+# Historical coordinator handoffs retained below
+
+Their evidence and then-current scheduling are historical; current direction is above.
+
 # Project coordination — Numbers delivered-pilot evaluation
 
 ## Latest six-field handoff — runtime preflight continuation, still incomplete

@@ -1,5 +1,37 @@
 # Project status
 
+## Active priority — detailed chapter expansion
+
+**2026-12-05 owner decision:** focus on detailed chapter studies throughout the Bible; defer the other discussed issues for Mark to revisit. [Current scope](CHAPTER-EXPANSION-PRIORITY.md) replaces earlier navigation-first scheduling.
+
+| Workstream | Current status |
+|---|---|
+| Integrated 1.3.0 edition | Preserved: 66 surveys and 117 Genesis/Exodus/Leviticus studies, existing artwork and delivered formats. |
+| Numbers/Deuteronomy/Joshua chapters 1–4 | Preserved: twelve manuscripts, historical scoped reviews and accepted visuals. Original Numbers reader remains accepted. |
+| Chapters 5–8 of those three books | **Complete and published as source manuscripts:** twelve studies, 380 assigned verses, 84 questions; separate content review and focused validation passed. |
+| Next chapter batch | Numbers 9–12, Deuteronomy 9–12 and Joshua 9–12; recorded, not begun. |
+| Numbers navigation revision | Deferred; implemented/static-reviewed candidate remains unaccepted and every unmet runtime/layout gate remains unmet. |
+| Teacher-series work, historical questions, private second copies, new readers/PDFs and integration | Deferred with their original limits and evidence preserved. |
+| Separate Visual Bible/map work | Preserved under its own authorization, including open PR #3; not merged or changed by this task. |
+
+### Current manuscript coverage
+
+| Book | Detailed chapters drafted | Source milestone |
+|---|---:|---|
+| Genesis | 50/50 | Existing integrated studies preserved. |
+| Exodus | 40/40 | Existing integrated studies preserved. |
+| Leviticus | 27/27 | Existing integrated studies preserved. |
+| Numbers | 8/36 | Chapters 1–8 drafted and separately source-reviewed; 5–8 publication [c98ab70e9620](https://github.com/bentlema/bible-study-guide/commit/c98ab70e96202522ba22666b25b8ba21bd7fd738). |
+| Deuteronomy | 8/34 | Chapters 1–8 drafted and separately source-reviewed; 5–8 publication [21bdf2f0b789](https://github.com/bentlema/bible-study-guide/commit/21bdf2f0b7897e750ac7d85bcaa7f717f6391d79). |
+| Joshua | 8/24 | Chapters 1–8 drafted and separately source-reviewed; 5–8 publication [a43b7a497e9c](https://github.com/bentlema/bible-study-guide/commit/a43b7a497e9c1960624551d2e839bb778f047274). |
+| Remaining 60 books | Surveys complete; detailed chapter expansion pending | Continue in bounded canonical book assignments. |
+
+Total drafted manuscripts: **141**. The integrated edition still contains **117**; the other **24** remain on isolated book branches. New source chapters do not imply complete teacher comparisons, new artwork or a new reading edition. [Batch QA](qa/chapter-expansion-05-08-2026-12-05.json) records exact identities and separate validation/review scopes.
+
+### Historical checkpoint records
+
+Old unchecked items and “next” instructions below retain their historical scope; they do not authorize resuming deferred work. Current scheduling comes from the latest priority and handoffs.
+
 ## Latest continuation — fresh runtime preflight; acceptance still incomplete
 
 **2026-12-05 (America/Boise), documentation only.** Starting live main was `c7bbe082d6a5b64a0456775e34dcc87c22f45b88`; candidate `65dd1aba10f92d595a2d646888fa03f2b0986c16` and all three published book heads were unchanged, with no open PRs. The connected Chrome browser now initializes, but its security policy **rejected read-only local-file inspection**, allowing only http/https and explicitly prohibiting workarounds. No page content or candidate was loaded. Local Chromium and the historical `/tmp/chromium` executable are absent. No cloud retry, alternate browser surface or rerouting was attempted.
