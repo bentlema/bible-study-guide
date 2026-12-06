@@ -1,0 +1,138 @@
+[
+  {
+    "id": "memphis",
+    "name": "Memphis",
+    "lat": 29.8555,
+    "lon": 31.2610555556,
+    "kind": "site",
+    "label": "Memphis",
+    "offset": [
+      -13,
+      -7
+    ],
+    "ha": "right",
+    "detail": "UNESCO reference point for the Memphis archaeological site.",
+    "source": "https://whc.unesco.org/en/list/86/maps/",
+    "projected_x_m": -167791.88773031317,
+    "projected_y_m": -14722.428503371104
+  },
+  {
+    "id": "qantir",
+    "name": "Pi-Ramesses / Qantir",
+    "lat": 30.798,
+    "lon": 31.835,
+    "kind": "site",
+    "label": "Pi-Ramesses\n(Qantir)",
+    "offset": [
+      -12,
+      12
+    ],
+    "ha": "right",
+    "detail": "Getty TGN ancient-settlement reference point. This marker alone does not resolve Exodus chronology or the extent of biblical Rameses.",
+    "source": "https://www.getty.edu/vow/TGNFullDisplay?subjectid=7033028&english=N&find=7002445&nation=&place=",
+    "projected_x_m": -111352.69967505502,
+    "projected_y_m": 88913.99232111452
+  },
+  {
+    "id": "jerusalem",
+    "name": "Jerusalem",
+    "lat": 31.77777777777778,
+    "lon": 35.23166666666667,
+    "kind": "site",
+    "label": "Jerusalem",
+    "offset": [
+      -13,
+      -12
+    ],
+    "ha": "right",
+    "detail": "UNESCO Old City reference point; not a particular biblical-era city boundary.",
+    "source": "https://whc.unesco.org/en/list/148/maps/",
+    "projected_x_m": 211182.58768550566,
+    "projected_y_m": 198917.3415712956
+  },
+  {
+    "id": "jericho",
+    "name": "Jericho / Tell es-Sultan",
+    "lat": 31.871305555555555,
+    "lon": 35.44405555555555,
+    "kind": "site",
+    "label": "Jericho\n(Tell es-Sultan)",
+    "offset": [
+      13,
+      10
+    ],
+    "ha": "left",
+    "detail": "UNESCO archaeological-property reference point.",
+    "source": "https://whc.unesco.org/en/list/1687/maps/",
+    "projected_x_m": 231056.94175308294,
+    "projected_y_m": 209686.951507392
+  },
+  {
+    "id": "beersheba",
+    "name": "Tel Beer Sheba",
+    "lat": 31.244722222222222,
+    "lon": 34.840833333333336,
+    "kind": "site",
+    "label": "Tel Beer Sheba",
+    "offset": [
+      -12,
+      -9
+    ],
+    "ha": "right",
+    "detail": "UNESCO coordinate for the archaeological tel. Does not identify every patriarchal episode with this exact spot.",
+    "source": "https://whc.unesco.org/en/list/1108/maps/",
+    "projected_x_m": 175150.45986705107,
+    "projected_y_m": 139223.42317085117
+  },
+  {
+    "id": "nuweiba",
+    "name": "Nuweiba (modern)",
+    "lat": 29.04681,
+    "lon": 34.6634,
+    "kind": "modern",
+    "label": "Nuweiba\n(modern reference)",
+    "offset": [
+      -13,
+      13
+    ],
+    "ha": "right",
+    "detail": "Modern town reference from GeoNames. This is not a verified Exodus crossing coordinate.",
+    "source": "https://www.geonames.org/350893/nuwaybi-a.html",
+    "projected_x_m": 161803.11263068722,
+    "projected_y_m": -104341.89014656159
+  },
+  {
+    "id": "musa",
+    "name": "Jebel Musa — traditional Sinai",
+    "lat": 28.53914,
+    "lon": 33.97496,
+    "kind": "candidate",
+    "label": "Jebel Musa\n(traditional Sinai)",
+    "offset": [
+      0,
+      -27
+    ],
+    "ha": "center",
+    "detail": "GeoNames mountain reference. Its identification with biblical Mount Sinai is traditional, not established by the coordinate.",
+    "source": "https://www.geonames.org/351820/jabal-musa.html",
+    "projected_x_m": 95317.40089370863,
+    "projected_y_m": -161313.52841925976
+  },
+  {
+    "id": "lawz",
+    "name": "Jabal al-Lawz — proposed Sinai region",
+    "lat": 28.66683,
+    "lon": 35.34954,
+    "kind": "candidate",
+    "label": "Jabal al-Lawz\n(proposed Sinai region)",
+    "offset": [
+      15,
+      -12
+    ],
+    "ha": "left",
+    "detail": "GeoNames mountain reference. Arabian Sinai proposals include the Lawz range and Jabal al-Maqla; this regional marker is not a precise Maqla summit or camp coordinate.",
+    "source": "https://www.geonames.org/104720/jabal-al-lawz.html",
+    "projected_x_m": 229400.52541377733,
+    "projected_y_m": -145229.51450927573
+  }
+]

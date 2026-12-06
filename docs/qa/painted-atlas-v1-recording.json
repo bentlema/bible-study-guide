@@ -1,0 +1,74 @@
+{
+  "task": "Record approved Painted Atlas v1 map style",
+  "date": "2026-12-05",
+  "timezone": "America/Boise",
+  "starting_main": "58611adb554a9f019bb5d9939a6bee2d27821c75",
+  "working_branch": "docs/painted-atlas-v1",
+  "initial_open_pull_requests": 0,
+  "user_approval_scope": "Appearance approved; preserve style for future requests; await user map list.",
+  "production_state": "awaiting_user_map_list",
+  "new_map_subjects_generated": 0,
+  "reference_output_identity": {
+    "exodus-map-sample.png": true,
+    "exodus-map-sample.html": true,
+    "exodus-map-sample.svg": true,
+    "exodus-map-verification.json": true,
+    "exodus-map-sites.json": true
+  },
+  "reference_generator_identity": {
+    "build_html.py": true,
+    "build_map.py": true
+  },
+  "isolated_rebuild": {
+    "uses_preserved_generators": true,
+    "uses_tracked_geographic_inputs": true,
+    "writes_approved_reference_outputs": false,
+    "results": {
+      "exodus-map-sample.png": {
+        "byte_identical": true
+      },
+      "exodus-map-sites.json": {
+        "byte_identical": true
+      },
+      "exodus-map-verification.json": {
+        "byte_identical": true
+      },
+      "exodus-map-sample.svg": {
+        "byte_identical": false,
+        "identical_except_svg_creation_timestamp": true
+      },
+      "exodus-map-sample.html": {
+        "byte_identical": false,
+        "identical_except_svg_creation_timestamp": true
+      }
+    }
+  },
+  "static_checks": {
+    "source_python_syntax": "pass",
+    "svg_xml": "pass",
+    "html_external_resource_dependencies": [],
+    "html_unique_element_ids": 257,
+    "relative_document_links": "pass",
+    "pce_sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5",
+    "javascript_syntax": "pass (node --check)",
+    "authored_documentation_source_whitespace": "pass",
+    "preserved_input_output_whitespace": "Original whitespace retained in third-party data/font license and accepted rendered outputs; those byte-preserved assets are excluded from the authored-text whitespace check."
+  },
+  "manifest": {
+    "path": "source/maps/painted-atlas-v1/reference-manifest.json",
+    "file_count": 40,
+    "bytes": 47102179,
+    "sha256": "c7fe8dbab42595decd54460581963a9a891f649a8456e8d2b4c1ed6b956cf4d8"
+  },
+  "original_sample_verification": "Visual PNG inspection and corrections, independent cartography review, independent projection grid, SVG/HTML static and JS syntax checks were performed in the preceding creation task. These historical checks are not reclassified as fresh browser testing.",
+  "browser_runtime_test_performed": false,
+  "full_guide_rebuild_performed": false,
+  "preservation": "All required source data, approved outputs, generators, font files and notices are tracked in the package. Optional prior delivery ZIP and installed dependency environments are not required source inputs.",
+  "publication_sha": "Use the containing commit in Git history; no self-referential hash is asserted.",
+  "independent_recording_review": {
+    "scope": "Recipe/actual generator consistency, preserved bytes, waiting-for-user state, documentation links and reproducibility wording",
+    "result": "pass",
+    "reviewer": "map_style_reference",
+    "remaining_notes": "Manifest and QA links were pending at independent inspection and then verified present by the coordinator."
+  }
+}
