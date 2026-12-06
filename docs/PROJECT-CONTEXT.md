@@ -1,5 +1,15 @@
 # Bible Study Guide — durable project context
 
+## Latest continuation — fresh runtime preflight; acceptance still incomplete
+
+**2026-12-05 (America/Boise), documentation only.** Starting live main was `c7bbe082d6a5b64a0456775e34dcc87c22f45b88`; candidate `65dd1aba10f92d595a2d646888fa03f2b0986c16` and all three published book heads were unchanged, with no open PRs. The connected Chrome browser now initializes, but its security policy **rejected read-only local-file inspection**, allowing only http/https and explicitly prohibiting workarounds. No page content or candidate was loaded. Local Chromium and the historical `/tmp/chromium` executable are absent. No cloud retry, alternate browser surface or rerouting was attempted.
+
+The current [revision record](NUMBERS-PILOT-NAVIGATION-REVISION.md) and [continuation QA](qa/numbers-01-04-pilot-navigation-revision.json) preserve the exact observation. No new build, implementation test, reader runtime, screenshot, rendered-layout review, extraction or relocation occurred. Earlier test totals remain historical, separate scopes. The original accepted reader remains current; candidate implementation stays on its tooling branch.
+
+The next permitted runtime must exercise **every one of the 98 passage choices**, including `reference-250`, as well as all other contract cases. The current checker's six-case interaction map does not cover that entire required interaction inventory; structural checks do not fill this runtime coverage gap. Complete the same revision's network-blocked checks at both sizes, independent rendered review and exact transport/delivery gates only in an independently permitted environment. Do not bypass either the fresh connected-browser denial or historical cloud denial.
+
+Initial preservation observed 19 registrations (five available, fourteen unavailable), 29 local refs and four changed files; one clean coordinator worktree was added. These are actual counts, not reconstructed historical ones. All editorial/source/private limits and the stop boundary remain unchanged. The sections below are retained historical checkpoints, including their original descriptions of browser availability.
+
 ## Current checkpoint — navigation implementation published; acceptance incomplete
 
 The [Numbers 1–4 Scripture navigation revision](NUMBERS-PILOT-NAVIGATION-REVISION.md) is implemented and independently reviewed within the static scope. Candidate tooling is published on `tooling/numbers-pilot-scripture-navigation-01-04` at `65dd1aba10f92d595a2d646888fa03f2b0986c16` (tree `a3faa11ba48b5ef77a4a30347f93c9c97647af2c`), with local reviewed metadata sibling `1685d238de13bcc4144016a0d6ac2cb18b7edf0f` retained. **This is an incomplete source checkpoint, not an accepted or delivered revised reader.** Main retains the accepted original compiler and unchanged pilot configuration; its current change is documentation/evidence only.

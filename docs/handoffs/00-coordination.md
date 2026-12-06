@@ -1,5 +1,41 @@
 # Project coordination — Numbers delivered-pilot evaluation
 
+## Latest six-field handoff — runtime preflight continuation, still incomplete
+
+**2026-12-05 (America/Boise).** Successor `/root`; independent authority reviewer `/root/acceptance_authority`, book/input reviewer `/root/book_inputs_audit`, preservation reviewer `/root/preservation_inventory`. This continuation changes documentation only. No revised reader was accepted or delivered. Historical workers/schedules below are not new assignments.
+
+### 1. Starting version and ownership
+
+Live main `c7bbe082d6a5b64a0456775e34dcc87c22f45b88`, parent `245a0244fffffa51588e99605d53156429cf9b88`, tree `80e56f70a0d96efaf6e3b9b74e82e4bf15756ea5`; no open PRs. Candidate `65dd1aba10f92d595a2d646888fa03f2b0986c16`; accepted tooling `d38cb1cd5a2a70f4a9089702cfab9b67cdf1c30c`. Numbers/Deuteronomy/Joshua remain `26bc82b0fc09135e85557f21bd5e6f650559f686` / `13771f2371a65e302b4430899739d676a854b6c8` / `a0fb8b249a2bc5c49d1815b0112e6611de164475`. Shared content pin remains `23982e4bc230ff6d4012480b74a80610a121f6d7`.
+
+New actual branch/worktree `coordinator/numbers-navigation-runtime-preflight-01-04` / `coordinator` begins at that inspected main. Before edits, the confirmed assignment records the eight owned paths: `docs/NUMBERS-PILOT-NAVIGATION-REVISION.md`, `docs/qa/numbers-01-04-pilot-navigation-revision.json`, `docs/PROJECT-CONTEXT.md`, `docs/STATUS.md`, `docs/WORKFLOW.md`, `source/PROJECT-PLAN.md`, this handoff and `docs/NUMBERS-PILOT-EDITION.md`. All four candidate implementation paths and all other paths stay read-only. See [revision](../NUMBERS-PILOT-NAVIGATION-REVISION.md) and [QA](../qa/numbers-01-04-pilot-navigation-revision.json).
+
+### 2. Completed work and evidence
+
+Fresh live-state inspection, independent authority/input identity review, original/candidate local artifact hashes and early browser preflight are recorded. Connected Chrome now initializes, but read-only inspection of an already-open non-candidate local HTML page was rejected by URL security policy; only http/https are allowed and workarounds/alternate browser surfaces were expressly prohibited. No page content or candidate was acquired. Local Chromium and the historical fallback executable are absent. Browser engine version was not obtained. No new build, implementation tests, reader runtime, screenshots, extraction, relocation or rendered review occurred. Earlier successful scopes remain historical and are not summed.
+
+Initial local preservation: 19 registrations (five available, fourteen unavailable), 29 refs, four changed files and 122 registration metadata identities. One new worktree brings the observed total to 20 (six available, fourteen unavailable). All original registrations/heads, retained siblings, preexisting changes and metadata are to be preserved and verified in the final receipt. All nine listed historical objects remain absent; no recovery is claimed. Main publication is documentation only, with its exact commit/parent/tree and final independent publication/preservation verification recorded separately after creation.
+
+### 3. Outstanding work
+
+All fresh changed-output acceptance gates remain unmet: both network-blocked viewports, every passage choice/later/backward return, repeated visits, all 38 index targets, Back, keyboard focus/target visibility, resources/errors/requests, overflow/clipping, independent rendered-layout inspection and relocated-output runtime. The current candidate checker's six-case map omits `reference-250` and does not exercise all 98 passage links; a future permitted run needs that complete interaction coverage. This static observation is not a reader behavior finding. No revised-reader delivery exists. All six private bundles' second independent durable copies remain pending and every `fully_preserved` remains false.
+
+### 4. Editorial decisions
+
+No editorial, manuscript, Scripture, artwork, source-disposition or interpretation changes. Preserve 13 resolved / ten deferred / zero blocking historical findings across 432 verses, NUM-REV-006–011 deferred with 006 major, every demographic/name/service-age/census/march qualification, and Deuteronomy/Joshua qualifications. No new Mark feedback exists. No cloud retry, server/proxy/data-route workaround, alternate browser surface or security-policy bypass was attempted.
+
+### 5. Source records
+
+Current authority was inspected from live main; actual Numbers sources/assets from its live book head, with all three teacher-comparison QA records, all three visual QA records and current publication snapshots. No teacher-source research, vidIQ call, private bundle retrieval or new source-access claim. Caption locators/limits, unaccessed Missler Sessions 1–2 media/handbooks, frozen Deuteronomy originating-path clarification, canonical IDs and immutable KJV/frozen-rebuild hashes remain unchanged. Local original-artifact hashes are fresh observations, not new durable restores. The unaccepted local candidate still identifies reviewed tooling `1685d238de13bcc4144016a0d6ac2cb18b7edf0f`, not published sibling `65dd1aba...`.
+
+### 6. Next action and stopping point
+
+Continue this same revision only. Inspect live state and establish an **independently permitted** runtime capable of loading the exact output and blocking network before building or changing the checker. Respect both connected-browser and historical cloud local-file denials; do not route around them. If permitted, complete all 98 passage choices including `reference-250`, named return/index/Back/focus checks at 1440 × 1000 and 390 × 844, separate named rendered review, repeat-build/extraction/relocation hashes and offline execution. Build with actual published tooling provenance, fix only demonstrated in-scope defects, then publish with expected-head verification and force disabled and deliver distinctly only after all gates pass. Otherwise retain incomplete status. Do not begin NUM-PRES-003, PDF, chapter 5+, another book, new artwork, integration, edition registration, canonical aggregates or release work. Always supply the ready-to-paste next-chat prompt with actual latest checkpoints; these are reference observations, never reset instructions.
+
+## Historical handoffs retained below
+
+Their earlier “fresh” results, environment counts and browser observations retain their original scope.
+
 ## Current six-field handoff — navigation acceptance incomplete (2026-12-05)
 
 Actual successor `/root`; implementation `/root/navigation_implementation`; independent implementation/authority review `/root/authority_review`; independent public-input/content/preservation review `/root/preservation_audit`. **Implementation/static checkpoint only; no revised-reader acceptance/delivery.** Earlier worker assignments/schedules below remain historical.

@@ -3861,5 +3861,220 @@
     "canonical aggregate updates",
     "integrated release"
   ],
-  "totals_policy": "These distinct, overlapping fresh scopes are not summed or added to historical acceptance totals."
+  "totals_policy": "These distinct, overlapping fresh scopes are not summed or added to historical acceptance totals.",
+  "continuation_checkpoints": [
+    {
+      "id": "runtime-preflight-continuation-2026-12-05",
+      "date": "2026-12-05",
+      "timezone": "America/Boise",
+      "status": "INCOMPLETE-RUNTIME-LAYOUT-GATES-UNMET",
+      "scope": "Documentation-only continuation of the same Numbers 1–4 Scripture navigation revision",
+      "actual_successor": "/root",
+      "starting_commits": {
+        "main": "c7bbe082d6a5b64a0456775e34dcc87c22f45b88",
+        "candidate": "65dd1aba10f92d595a2d646888fa03f2b0986c16",
+        "accepted_tooling": "d38cb1cd5a2a70f4a9089702cfab9b67cdf1c30c",
+        "book/04-numbers": "26bc82b0fc09135e85557f21bd5e6f650559f686",
+        "book/05-deuteronomy": "13771f2371a65e302b4430899739d676a854b6c8",
+        "book/06-joshua": "a0fb8b249a2bc5c49d1815b0112e6611de164475",
+        "shared_content": "23982e4bc230ff6d4012480b74a80610a121f6d7"
+      },
+      "starting_main_parent": "245a0244fffffa51588e99605d53156429cf9b88",
+      "starting_main_tree": "80e56f70a0d96efaf6e3b9b74e82e4bf15756ea5",
+      "actual_branch": "coordinator/numbers-navigation-runtime-preflight-01-04",
+      "actual_worktree": "coordinator (full temporary path in separate pre-edit evidence)",
+      "owned_paths": [
+        "docs/NUMBERS-PILOT-NAVIGATION-REVISION.md",
+        "docs/qa/numbers-01-04-pilot-navigation-revision.json",
+        "docs/PROJECT-CONTEXT.md",
+        "docs/STATUS.md",
+        "docs/WORKFLOW.md",
+        "source/PROJECT-PLAN.md",
+        "docs/handoffs/00-coordination.md",
+        "docs/NUMBERS-PILOT-EDITION.md"
+      ],
+      "implementation_paths_read_only": [
+        "source/scripts/build-pilot.mjs",
+        "source/scripts/check-pilot-offline.mjs",
+        "source/scripts/tests/build-pilot.test.mjs",
+        "source/pilots/pilot.css"
+      ],
+      "contract": {
+        "path": "docs/NUMBERS-PILOT-FOLLOWUP-CONTRACT.md",
+        "git_blob": "7151a4d58b9b479b9aa6fdce6d2d18bb7da0ce93",
+        "bytes": 14020,
+        "sha256": "2924b63092f2406db0b3e995d214b106e0101da0b97d3bd842806b23faa5483e"
+      },
+      "pre_edit_evidence": [
+        {
+          "path": "continuation-work/pre-edit.json",
+          "bytes": 2155,
+          "sha256": "1b93baa836af0b0b6bce276544d94e3426558679e42a73d984b0e56813af21c1"
+        },
+        {
+          "path": "continuation-work/assignment-confirmed.json",
+          "bytes": 2550,
+          "sha256": "c8cd637d9f879f4c6cace08d3046f2f84d47029ce9c5054e21b66d3cf6959a08"
+        }
+      ],
+      "live_open_prs": [],
+      "browser_preflight": {
+        "schema_version": 1,
+        "record_type": "fresh runtime capability preflight; no candidate runtime",
+        "date": "2026-12-05",
+        "timezone": "America/Boise",
+        "recorded_utc": "2026-12-06T01:10:09.045799+00:00",
+        "owner": "/root",
+        "candidate_commit": "65dd1aba10f92d595a2d646888fa03f2b0986c16",
+        "connected_browser": {
+          "tool": "mcp__codex_apps__browser_js",
+          "bootstrap": "SUCCEEDED",
+          "family": "Chrome",
+          "version": null,
+          "version_reason": "Browser engine version was not reported; no version inferred from user-agent memory or tool package.",
+          "browser_capabilities": [
+            "viewport",
+            "management"
+          ],
+          "tab_capabilities": [
+            "pageAssets"
+          ],
+          "operation": "Read-only DOM inspection of an already-open non-candidate local Bible Study Guide page to establish a local-file inspection route",
+          "result": "REJECTED_BY_BROWSER_URL_SECURITY_POLICY",
+          "error_code": "INVALID_ARGUMENT",
+          "error_text": "Browser Use rejected this action due to browser security policy. Reason: The browser URL policy blocks this action. Browser use could not acquire authority to observe page content. The URL policy gate did not grant access. The requested URL protocol is not allowed. Allowed protocols: \"http:\", \"https:\". The agent must not attempt to achieve the same outcome via workaround, indirect execution, raw CDP or browser commands, alternate browser surfaces, or policy circumvention. Proceed only with a materially safer alternative that does not require this blocked browser action; if none exists, stop and request user input.",
+          "allowed_protocols": [
+            "http:",
+            "https:"
+          ],
+          "page_content_acquired": false,
+          "candidate_loaded": false,
+          "viewport_overrides_applied": false,
+          "screenshots_produced": 0,
+          "user_tab_navigated_or_modified": false,
+          "private_device_paths_or_tab_inventory_retained_in_public_evidence": false
+        },
+        "local_runtime": {
+          "node": "24.22.3",
+          "npm": "11.19.1",
+          "python": "3.12.16",
+          "git": "2.56.1",
+          "primary_runtime_bundle": "26.1203.11240",
+          "dependency_package_metadata": {
+            "marked": "17.0.5",
+            "playwright": "1.62.1"
+          },
+          "dependency_installation": "Outside all checkouts; metadata read only, no install or lockfile edits",
+          "chromium_wrapper": "/usr/bin/chromium",
+          "chromium_version_probe_exit": 127,
+          "chromium_binary": "/usr/lib/chromium/chromium",
+          "chromium_binary_exists": false,
+          "historical_tmp_chromium_exists": false,
+          "browser_version": null
+        },
+        "historical_cloud_file_denial_retried": false,
+        "workaround_or_alternate_surface_attempted": false,
+        "new_candidate_builds": 0,
+        "candidate_browser_runs": 0,
+        "new_rendered_layout_inspections": 0,
+        "new_extractions_or_relocations": 0,
+        "revised_reader_acceptance": false,
+        "revised_reader_delivery": false,
+        "network_blocked_output_check": "UNMET; no candidate loaded",
+        "runtime_requests_resources_errors_overflow_focus_back": "UNMEASURED; no candidate loaded",
+        "safety_boundary": "Stopped browser phase at explicit policy denial; continued only safe documentation and identity/preservation work."
+      },
+      "fresh_evidence": [
+        {
+          "path": "authority/acceptance-audit.json",
+          "bytes": 24043,
+          "sha256": "6d4b89b5086f1e3e9dda31ccbfb522d31e4de771f20e6a6cac34d4f2ab77bb97"
+        },
+        {
+          "path": "authority/book-inputs-audit.json",
+          "bytes": 23087,
+          "sha256": "1053e620b108c2279a80143f8bbc333315d65cffe3135d735f6514e3b2aa6afa"
+        },
+        {
+          "path": "preservation/baseline.json",
+          "bytes": 40574,
+          "sha256": "c97cb1dc25a500e6d069e06850ae8086ca6f7ef2eec3ff071c3efea37acc0c05"
+        },
+        {
+          "path": "preservation/original-artifacts.json",
+          "bytes": 11312,
+          "sha256": "872f39fe283768bf24a9dbecfe0db77013ff5341feda5dd311c0cde619b4f307"
+        },
+        {
+          "path": "continuation-work/runtime-preflight.json",
+          "bytes": 3147,
+          "sha256": "fa4a3d18317d239c6ac0cdc7571b58eace13a7de303efcfefdc96b5d3b46a597"
+        }
+      ],
+      "fresh_scope_limits": {
+        "authority_identity_observations": 12,
+        "authority_identity_discrepancies": 0,
+        "book_input_identity_invariant_checks_passed": 27,
+        "book_input_identity_invariant_checks_failed": 0,
+        "these_are_navigation_acceptance_tests": false,
+        "implementation_tests_rerun": false,
+        "historical_totals_relabelled_or_summed": false,
+        "fresh_runtime_or_rendered_layout_checks": 0
+      },
+      "runtime_coverage_requirement": {
+        "candidate_checker_blob": "109ec4996b7f4cf4b7d4bd6e43f424f88f4ad0ed",
+        "candidate_checker_sha256": "b4992a3a032b08afa83b05d07acd7a80394990509c67a2dfbac5db9a9c5f6727",
+        "function": "exerciseScriptureNavigation",
+        "existing_explicit_cases": [
+          "reference-14",
+          "reference-80",
+          "reference-97",
+          "reference-219",
+          "reference-231",
+          "reference-297"
+        ],
+        "all_98_passage_choices_exercised_by_current_case_map": false,
+        "reference_250_explicitly_exercised_by_current_case_map": false,
+        "classification": "Remaining runtime acceptance coverage gap; not a demonstrated reader behavior defect",
+        "required_action": "In an independently permitted runtime, cover every passage choice and reference-250 through a narrowly scoped checker extension or separately recorded actual interactions; structural inspection alone is insufficient.",
+        "source_changed_this_continuation": false
+      },
+      "preservation_observations": {
+        "initial_registrations": 19,
+        "initial_available": 5,
+        "initial_unavailable": 14,
+        "original_local_refs": 29,
+        "preexisting_changed_files": 4,
+        "original_registration_metadata_files": 122,
+        "new_coordinator_worktrees": 1,
+        "after_add_registrations": 20,
+        "after_add_available": 6,
+        "after_add_unavailable": 14,
+        "retained_siblings_present": [
+          "23f4dc93b4e41e33862afafcf87b6f64d24e3cad",
+          "1685d238de13bcc4144016a0d6ac2cb18b7edf0f",
+          "e4c4156df7901758b3be465c7c0b437674610608"
+        ],
+        "specified_historical_objects_present": 0,
+        "specified_historical_objects_absent": 9,
+        "pruning_or_reconstruction": false
+      },
+      "previous_incomplete_receipt": {
+        "name": "Bible-Study-Guide-Numbers-01-04-Navigation-Incomplete-publication-receipt-2026-12-05.json",
+        "bytes": 98331,
+        "sha256": "f14addce9293770c53548b06c769e3bc362b0428b48843d5e41ca1fab256c727",
+        "library_file_id": "libfile_8cad0dba57448191a62dab3ec7258c79",
+        "version": 0
+      },
+      "original_reader_current": true,
+      "candidate_built_or_relabelled": false,
+      "candidate_accepted_or_delivered": false,
+      "mark_reading_feedback_supplied": false,
+      "private_bundle_retrievals_or_backups": 0,
+      "fully_preserved_flags_changed": false,
+      "new_teacher_research_or_vidiq_calls": 0,
+      "publication_plan": "Eight documentation files only on main, inspected expected-head verification and force=false; final commit/parent/tree/blob and preservation verification belong to the separate receipt after creation. Candidate, accepted tooling and book heads remain unchanged.",
+      "next_bounded_action": "Finish this same revision only when an independently permitted exact-output, network-blocked runtime exists; then perform all contract runtime/layout/transport/publication/delivery gates. Respect fresh connected-browser and historical cloud file-policy denials; never reroute to circumvent them. Otherwise retain honest incomplete status."
+    }
+  ]
 }

@@ -1,5 +1,13 @@
 # Numbers 1–4 offline HTML review pilot
 
+## Latest navigation continuation — original accepted reader remains current
+
+**2026-12-05 (America/Boise).** The [navigation revision's fresh preflight](NUMBERS-PILOT-NAVIGATION-REVISION.md) started from main `c7bbe082d6a5b64a0456775e34dcc87c22f45b88` with candidate `65dd1aba10f92d595a2d646888fa03f2b0986c16` unchanged. Chrome connected successfully, then rejected read-only local-file inspection under its URL security policy. No candidate loaded; no workaround occurred. Local Chromium is still absent. Required runtime/layout/relocated-output gates remain **UNMET**.
+
+The original accepted ZIP, public review evidence and earlier receipts were freshly rehashed from existing local copies and matched their exact recorded bytes. The original reader was not rebuilt, repackaged or overwritten; no new durable restore is claimed. Existing unaccepted candidate files remain tied to reviewed tooling `1685d238de13bcc4144016a0d6ac2cb18b7edf0f`. No new build, screenshot, runtime, extraction, relocation, acceptance or reader delivery occurred. This is an eight-document continuation only; main's accepted compiler/configuration and all book inputs remain unchanged.
+
+Before future acceptance, every one of the 98 passage links including `reference-250` must receive actual runtime interaction coverage; the existing six-example checker alone is insufficient. The [new continuation QA](qa/numbers-01-04-pilot-navigation-revision.json) separates fresh identity/preflight observations from historical acceptance evidence. All production/evaluation/navigation records below retain their original scope. No Mark reading feedback was supplied.
+
 ## Subsequent navigation checkpoint — 2026-12-05; acceptance incomplete
 
 The [navigation revision](NUMBERS-PILOT-NAVIGATION-REVISION.md) and [its new QA](qa/numbers-01-04-pilot-navigation-revision.json) record reviewed implementation/static work on candidate branch `tooling/numbers-pilot-scripture-navigation-01-04` at `65dd1aba10f92d595a2d646888fa03f2b0986c16`. Local reviewed sibling `1685d238de13bcc4144016a0d6ac2cb18b7edf0f` has the same parent and tree. Main's accepted original compiler/configuration and this document's original production/evaluation records remain unchanged below.

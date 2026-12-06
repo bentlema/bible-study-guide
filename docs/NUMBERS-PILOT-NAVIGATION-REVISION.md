@@ -1,5 +1,33 @@
 # Numbers 1–4 Scripture navigation revision — incomplete checkpoint
 
+## Latest continuation — 2026-12-05 runtime preflight remains blocked
+
+This is a **documentation-only continuation of the same revision**, not a second implementation assignment or reader acceptance. Actual successor `/root` inspected live main `c7bbe082d6a5b64a0456775e34dcc87c22f45b88` (parent `245a0244fffffa51588e99605d53156429cf9b88`, tree `80e56f70a0d96efaf6e3b9b74e82e4bf15756ea5`), every advertised ref, no open PRs, recent commits, all actual registrations and local changes before creating branch `coordinator/numbers-navigation-runtime-preflight-01-04` in a new `coordinator` worktree. The confirmed actual branch/start and ownership were recorded before edits. This continuation owns only the eight documentation paths listed in section 1; the four implementation paths remain read-only. Current-main authority and the unchanged follow-up contract govern.
+
+### Fresh capability result
+
+The connected Chrome browser successfully initialized and advertised viewport/management capabilities. A read-only inspection of an already-open, non-candidate local guide page was then rejected by the browser URL security policy: **the requested file protocol is not allowed; only http/https are allowed**. The returned denial explicitly forbids workarounds, indirect execution, raw browser commands and alternate browser surfaces. No page content was acquired, no candidate was loaded, no viewport override was applied, no screenshot was captured and the existing page was not navigated or modified. Private device paths and unrelated tab metadata are omitted from public evidence.
+
+The local Chromium wrapper still exits 127 because `/usr/lib/chromium/chromium` is absent; the historical `/tmp/chromium` is also absent. Node 24.22.3, npm 11.19.1, Python 3.12.16, Git 2.56.1, and package metadata for Marked 17.0.5 / Playwright 1.62.1 were observed. No dependencies were installed. No actual browser engine version was obtained, so none is claimed. The historical cloud-file denial was not retried. No rerouting or policy workaround was attempted.
+
+**Gate C and relocated-output runtime remain UNMET.** Network-blocked behavior at 1440 × 1000 and 390 × 844, errors/resources/requests, Back/focus/target visibility, clipping/overflow, and separately named independent rendered-layout inspection were not run. No revised output was built, extracted, relocated, accepted, uploaded or delivered. Original and historical candidate artifact hashes were checked locally; that is neither a fresh build nor a new durable restore.
+
+### Remaining interaction coverage
+
+Independent reviewer `/root/acceptance_authority` observed that the published candidate checker's `exerciseScriptureNavigation` map covers `reference-14`, `80`, `97`, `219`, `231` and `297`. It does not explicitly exercise `reference-250` or every one of the 98 passage-choice links. The all-citation structural checks do not establish these interactions. This is a **remaining runtime-coverage requirement, not a demonstrated reader behavior defect**. Before any future acceptance, use a narrowly scoped checker extension or separately recorded actual runtime interactions covering every choice, the multiple-chapter case, required returns/menus, all 38 index targets and all other contract gates. No checker or reader change was made in this continuation.
+
+### Fresh identity and preservation scope
+
+Published candidate `65dd1aba10f92d595a2d646888fa03f2b0986c16` and retained reviewed sibling `1685d238de13bcc4144016a0d6ac2cb18b7edf0f` still share their parent, tree and four implementation blobs. Main's four implementation files still match accepted tooling. Current Numbers inputs and the three comparison/three visual QA records were inspected without source changes. The original accepted ZIP, public evidence, evaluation receipt and previous incomplete receipt retain their exact expected local bytes/hashes. Existing unaccepted transport remains bound to `1685d238...`; it is not relabeled as built from `65dd1aba...`.
+
+The actual initial inventory is **19 registrations: five available, fourteen unavailable; 29 local refs; four preexisting changed files; 122 original registration metadata files**. One new clean coordinator worktree was added, giving 20 registrations, six available and fourteen unavailable before documentation edits. All three retained siblings are present; all nine specified historical objects remain absent. No recovery, pruning or reconstruction is claimed. Independent identity/content/preservation observations are separate from the earlier 28/35/27/41/34/23/59 scopes; no totals are added and no historical result is described as rerun.
+
+The [continuation QA](qa/numbers-01-04-pilot-navigation-revision.json) binds exact new evidence and the pre-edit assignment. Only eight documentation files are eligible for this main publication; expected-head publication and final verification are recorded in its separate receipt after the commit exists. Candidate/book heads and the original delivery remain unchanged. The next bounded action is still completion of this revision in an independently permitted runtime; otherwise retain an honest incomplete checkpoint. All six private second-copy gaps, source limits, editorial findings and stop boundaries in sections 6–7 remain in force. No Mark reading feedback was supplied.
+
+## Historical implementation checkpoint retained below
+
+All remaining sections retain their original checkpoint scope. Their earlier descriptions of tool availability and “fresh” test results do not describe runs in this continuation.
+
 Date: **2026-12-05 (America/Boise)**. Status: **implementation and static review complete; required runtime/layout acceptance UNMET**. The original accepted reader remains current. This document implements the single assignment in [the unchanged follow-up contract](NUMBERS-PILOT-FOLLOWUP-CONTRACT.md); it does not rewrite the [evaluation](NUMBERS-PILOT-EVALUATION.md), historical QA, editorial findings or source records.
 
 ## 1. Actual authority, successor and owned work
