@@ -1,3 +1,52 @@
+# Joshua 21–24 manuscript handoff
+
+December 7, 2026 (America/Boise). Joshua’s final four chapter studies are drafted. This gives Joshua one source manuscript for each of its 24 chapters. The [coordinator’s batch evidence](https://github.com/bentlema/bible-study-guide/blob/main/docs/qa/chapter-expansion-21-24-2026-12-07.json) records the separate content review, range validation and verified publication.
+
+## 1. Starting point and ownership
+
+The author for Joshua 21–24 is `/root/joshua`, the independent content reviewer is `/root/review_jos`, and the coordinator is `/root`. The worktree `/workspace/scratch/7b80e1643acb/chapter-expansion-21-24/joshua` began clean on `expand/joshua-21-24` at `85b130da50b5ed03e7e9d1972bea59af6c5a749c`. Shared authority was read at live main `83c1a175cdcb13d01125eba6d1d1a7320b07bd8d`. The coordinator inspected branches, PRs, refs and surviving registrations and recorded ownership before edits. The author verified this worktree and the full previous handoff before writing.
+
+The ten owned paths are `source/joshua-chapters/21.md`, `22.md`, `23.md`, `24.md` in that directory, `source/data/joshua-audit-21-24.json`, `research-joshua-21-24.json`, `prophecy-joshua-21-24.json`, `artwork-plan-joshua-21-24.json`, `visuals-joshua-21-24.json` in the data directory, and `docs/handoffs/06-joshua.md`. The entire previous book handoff appears as the byte-for-byte suffix below.
+
+## 2. Completed work
+
+| Study | Assigned verses | Complete Markdown words | Study questions |
+|---|---:|---:|---:|
+| 21. Room for Levi and Rest for Israel | 45 | 2,305 | 8 |
+| 22. The Altar That Nearly Divided Israel | 34 | 2,544 | 8 |
+| 23. The Good Land and the Word That Will Stand | 16 | 2,443 | 8 |
+| 24. What Israel Promised at Shechem | 33 | 2,977 | 8 |
+| **Total** | **128** | **10,269** | **32** |
+
+Each reading map accounts for every verse once. The initial author audit lists all 128 verses and classifies 28 passage units. Three proposed refinements relate the material to existing P0694, P0695 and P0696. Four opening paintings and two teaching diagrams remain plans. The exact prospective diagram paths are `assets/joshua-21-levitical-cities.svg` and `assets/joshua-22-witness-and-report.svg`.
+
+The author ran the unchanged current-main `source/scripts/validate-pilot.mjs` with explicit `--root`, `--book Joshua` and `--chapters 21-24`. It passed with 128 expected, 128 mapped and 128 audited verses and zero issues. The final reference count and source identities are in the batch QA. Runtime reports were written outside all checkouts.
+
+## 3. Independent review and remaining work
+
+Six minor independent findings prompted revisions in three manuscript passages, two painting-plan details and one audit focus. Chapter 22 now asks students to compare the delegates’ charge with the builders’ explanation of the altar’s proper use. Chapter 24 identifies the people as the hearers of Joshua’s statement about the stone and asks students to distinguish the two identified witnesses from the written covenant record. The plan for the Gilead hearing now anchors its setting as well as the reply. The chapter 23 painting title leaves room for the subsequent charge at Shechem. The chapter 22 audit identifies the returning men as the recipients of the instruction to share the spoil. The author also clarified the duration of the eastern families’ separation and corrected citation separators. The independent reviewer verified the corrections, read the complete four manuscripts, five fragments and additive handoff, and passed the source content with all six minor findings resolved and zero open. The coordinator’s batch evidence binds review and focused validation to the same ten files.
+
+Joshua’s full chapter-draft coverage does not complete whole-book integration, art production, teacher-series comparison or an offline reading edition. Historical JOS-REVIEW-005/006 remain minor and deferred. Earlier qualifications concerning Rahab, chronology, geographic and textual uncertainty, allocation and possession retain their original evidence. Six private bundles still lack a second independently durable copy and all six fully_preserved flags remain false. The accepted Numbers reader and the separate, unaccepted navigation candidate retain their respective statuses.
+
+## 4. Editorial decisions
+
+- The six refuge cities are included within the forty-eight Levitical cities. The KJV’s Bezer entry is brief here and its earlier designation is explicit. Hebron’s city, suburbs, Caleb’s fields and villages, and its refuge function are distinguished.
+- The eastern tribes explain a witness for future children. The account distinguishes their intention from the delegates’ charge and their fear from a forecast. No precise modern altar site or sacrificial use was inferred.
+- The LORD’s real gift of land and rest, the nations still remaining, and the covenant warning about removal belong together. Hebrews’ enduring invitation to enter God’s rest has its own argument. The written law and the continuing need to love the LORD frame Joshua’s appeal.
+- The covenant at Shechem begins with the LORD’s prior gifts. It records the people’s response and Joshua’s demand to remove strange gods. The stone and the people are named witnesses; what Joshua writes preserves the words. The closing notices describe three distinct burials, and Hebrews explicitly treats Joseph’s directions concerning his bones as faith.
+
+## 5. Sources and limits
+
+The [research fragment](../../source/data/research-joshua-21-24.json) lists the canonical passages actually read. There were 128 assigned and 275 additional unique verses, 403 in all, covering the exposition, questions, audit, proposed register refinements and all plan anchors. The supplied Windows-1252 KJV has SHA-256 `ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5`. Current-main authority and QA, actual earlier Joshua manuscripts, audit, proposal, research, visual and comparison records, accepted asset identities and the full earlier book handoff were consulted for continuity. No fresh teacher-media review, archaeological or site verification, artistic inspection of a new work, or manuscript collation is claimed.
+
+## 6. Handoff
+
+The coordinator publishes only the separately reviewed ten Joshua files against the inspected expected head with force disabled, then reads back the published parent, full tree and final blobs. The dated batch QA and published coordinator handoff supply the actual results. Joshua ends at chapter 24. Leave whole-book integration, readers, generated art and release to their separately assigned stages. The next manageable manuscript range for the two continuing books is Numbers 25–28 and Deuteronomy 25–28, recorded for a future assignment.
+
+---
+
+## Earlier Joshua handoff preserved in full
+
 # Joshua 17–20 manuscript handoff
 
 December 7, 2026 (America/Boise). The four Joshua studies cover the Manassite inheritance, the Shiloh survey and Benjamin, the six remaining lots, and the appointment of the refuge cities. The [batch evidence on main](https://github.com/bentlema/bible-study-guide/blob/main/docs/qa/chapter-expansion-17-20-2026-12-07.json) records the separate final review, validation, and publication identities.
