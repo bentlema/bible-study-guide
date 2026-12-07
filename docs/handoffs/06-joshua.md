@@ -1,3 +1,76 @@
+# Joshua — chapters 9–12 source expansion handoff
+
+Last updated: 2026-12-06 (America/Boise). **Four substantial chapter manuscripts and their five source fragments are complete, and separate source-manuscript content review has passed. Three minor citation/reading-completeness findings were corrected, with no unresolved new content finding. Final exact-input readback and source publication are pending at this reviewed source checkpoint.** Current review and publication status belongs to the [batch QA on main](https://github.com/bentlema/bible-study-guide/blob/main/docs/qa/chapter-expansion-09-12-2026-12-06.json). This is a bounded source-manuscript milestone.
+
+Mark's current priority is detailed chapter expansion across the Bible. The [current-main priority contract](https://github.com/bentlema/bible-study-guide/blob/main/docs/CHAPTER-EXPANSION-PRIORITY.md) supersedes older navigation-first scheduling and the former chapter-5+ boundary. Historical handoffs below retain their complete original bytes and their then-current status; those completed-task boundaries do not override current main. Navigation acceptance requirements remain intact.
+
+## 1. Starting version
+
+- Actual author and sole book editor: `/root/expand_joshua_09_12`. Coordinator and separate content reviewer: `/root`.
+- Inspected clean book start: `a43b7a497e9c1960624551d2e839bb778f047274`; actual branch `expand/joshua-09-12`; isolated worktree `/workspace/scratch/90404aab7559/chapter-expansion-09-12/joshua`.
+- Current shared authority was read from main `d2ef71571dc5bf07f939b77b6b4346dbd3c9dcc1`, including the priority, project context, workflow, plan, validation instructions, coordinator handoff and publication snapshots. Actual earlier Joshua manuscripts, records, reviews, comparisons, plans, accepted-asset evidence and handoff came from the inspected book branch. Older shared documents on that book branch do not replace current-main authority.
+- Before edits, the outside-checkout author acknowledgement recorded the actual successor, HEAD, branch, clean status, worktree, exact ownership, immutable source identity and acceptance scope. Published checkpoints remain references, never reset targets. The coordinator owns global live-ref and worktree preservation evidence; no earlier environment's availability counts are reasserted here.
+- Exact ownership: `source/joshua-chapters/09.md` through `12.md`; `source/data/joshua-audit-09-12.json`, `research-joshua-09-12.json`, `prophecy-joshua-09-12.json`, `artwork-plan-joshua-09-12.json`, `visuals-joshua-09-12.json`; and this additive `docs/handoffs/06-joshua.md`. All earlier manuscripts, shared implementations, canonical records, assets, archives, editions and other work remain outside this ten-path scope.
+
+## 2. Completed work
+
+| Chapter | Title | Assigned verses | Manuscript words | Study questions |
+|---|---|---:|---:|---:|
+| 9 | A Deceptive Embassy and an Oath That Must Be Honored | 27 | 2,463 | 8 |
+| 10 | The LORD Fights for Israel | 43 | 2,910 | 8 |
+| 11 | The Northern Kings and the Rest Given After War | 23 | 2,989 | 8 |
+| 12 | The Kings Remembered and the Inheritance Given | 24 | 2,814 | 8 |
+| **Total** | **Four new chapter studies** | **117** | **11,176** | **32** |
+
+Word counts use whitespace-delimited tokens in complete Markdown, including reading maps, tables, questions, references and notes. Each chapter supplies complete verse coverage, substantial exposition, difficult-passage treatment, distinctions among textual claims and later interpretation, checked supporting references, useful questions and honest source notes.
+
+The initial author audit accounts for all 117 assigned verses and includes 19 substantive passage classifications. Five local register proposals distinguish the human Gibeonite oath, two direct divine assurances, Joshua's encouragement to the captains, and fulfillment/rest testimony. Existing P0692, P0693 and P0694 are identified for proposed refinement or contextual linking while preserving their canonical identities and primary-reference distinctions. Chapter 12's retrospective inventory is explained without inventing a new direct prediction. No proposal has been integrated into the canonical register.
+
+Four chapter-painting plans and one teaching-diagram plan are explicitly **planned**. The prospective assets are `assets/paintings/joshua-09.jpg` through `joshua-12.jpg` and `assets/joshua-09-12-promises-and-fulfillment.svg`. These paths identify future outputs only; no new master, JPEG, SVG, render, browser view or acceptance evidence exists.
+
+Focused validation used the unchanged current-main `validate-pilot.mjs` with explicit `--root`, `--book Joshua` and `--chapters 9-12`, retaining reports outside the checkout. Final author validation after the review corrections: **PASS**, 117 expected/mapped/audited verses, 536 reference strings checked, zero issues. The raw `pilot-joshua-9-12.json` report SHA-256 at this checkpoint is `ee4adfeb7f853ddc02a34426d1462b31bf7d94290697827742794cb4f5dc368e`. A separate task-local citation-coverage check passed for 663 scanned occurrences against the declared actual-reading ranges. Structural validation and source-coverage comparison do not themselves establish interpretive accuracy, teacher comparison, visual acceptance or a complete reading edition.
+
+Separate source-manuscript content review by `/root`, dated 2026-12-06, has read the four complete manuscripts and their supporting passages plus all five substantive source fragments. It identified three minor citation/reading-completeness findings: the Rahab comparison needed Hebrews 11:31 and James 2:25; the comparison with the earlier Ai king needed Joshua 8:29; and the Jericho/Ai burning comparison needed Joshua 6:24 and Joshua 8:28, including an added actual reading of Joshua 8:28. All three were corrected and the reading/source records updated. No substantive interpretive defect was reported, and no new content finding remains unresolved. Final exact-input readback remains to be bound to the coordinator's dated QA and publication evidence. Source-manuscript content review remains distinct from teacher comparison, visual acceptance and complete-book editorial approval.
+
+## 3. Outstanding work
+
+- Separate source-manuscript content review and the corrected-source focused validation are complete. The coordinator must bind final exact-input readback and expected-head publication to those reviewed identities. Source publication does not produce a reader or complete Joshua.
+- Joshua 13–24 remains undrafted in this isolated book source. The next manageable proposed range is Joshua 13–16, recorded only and not begun.
+- Full teacher-series acquisition/comparison, new artwork production/review, navigation work, HTML/PDF production, private second-copy work, canonical aggregate updates, complete-book integration and an integrated release remain deferred outside this assignment.
+- JOS-REVIEW-005 and JOS-REVIEW-006 remain minor/deferred. Historical totals remain 13 resolved / ten deferred / zero blocking across the original 432-verse scope. Numbers NUM-REV-006–011 and Deuteronomy DEU-REV-005/006 retain their exact earlier severities and status; NUM-REV-006 remains major. The new citation corrections are not added to or substituted for that historical ledger.
+- All six private bundles retain their exact historical locators, coverage/access qualifications and second-independent-durable-copy gaps; every `fully_preserved` flag remains false. No private source or visual bundle was newly retrieved, restored or compared for this batch.
+- The original accepted Numbers 1–4 reader remains unchanged, including ZIP SHA-256 `ac289a5c5e5cfdedfa1a1cba667feefadcdb2de9156cb8df93b7f08e6d202de6`. The separate navigation candidate remains deferred and unaccepted, with runtime, layout and relocated-output gates unmet. No browser security restriction was retried or bypassed.
+
+## 4. Editorial decisions
+
+The Gibeonite account distinguishes genuine reports of the LORD's acts from the deceptive claim of distant origin. The narrator's criticism of Israel's failure to seek counsel is explicit; a hypothetical consultation procedure is not reconstructed. The leaders' human oath binds them to preserve life despite the deception, with the later Saul/Gibeonite judgment cited within its own narrative scope. This does not turn every rash oath into authorization for further evil. Gibeonite service is not described as priestly appointment or proof of every inhabitant's conversion. Rahab's commended reception and sending of messengers remain distinct from blanket moral approval; earlier chronological uncertainty is retained.
+
+The southern chapter treats the sun and moon passage as the narrated extraordinary divine intervention, without an invented astronomical mechanism, exact modern duration, external scientific confirmation or identification of an extant Jasher edition. The five kings' execution precedes their hanging, as the text states. Lachish is taken on the second day; Gezer's king brings a relief force, which does not by itself assert that Gezer's city fell in that same episode. Summaries and repeated Gilgal notices do not yield a certain continuous diary. Conquest severity is stated plainly within the bounded covenant commission, with no modern religious-conquest mandate.
+
+The northern chapter keeps the next-day Merom assurance distinct from the long wider campaign. The command concerning horses and chariots is explicit; a dependence-on-God explanation is identified as contextual inference. Hazor's burning is distinguished from the other northern cities. Divine hardening is retained without claiming a complete philosophical explanation or an individual eternal verdict. Anakim qualifications, coastal exceptions, Caleb/Othniel accounts, remaining-land notices and the book's actual gift of rest are read together without invented dates or a forced sequence.
+
+The concluding inventory contains two eastern rulers under Moses and thirty-one western royal entries under Joshua. The latter count is not a combined east/west total, a census of towns or inhabitants, a modern political map, or a prediction timetable. The exact western list is tabulated by verse. Defeating a named king does not prove permanent occupation of every associated town. Later New Testament rest and resurrection connections are explicitly distinguished from unasserted individual-king types, while the KJV's “Jesus” in Hebrews 4:8 is explained from its Joshua/rest context.
+
+## 5. Source records
+
+`JOS-09-12-KJV` records the author's actual reading of Joshua 9:1–12:24 and every supporting passage used: **117 assigned plus 391 supporting unique verses, 508 unique verses in total**. Exact ranges are in `source/data/research-joshua-09-12.json`; overlapping narrower and complete-chapter readings are deduplicated in that total. The authoritative unchanged current-main resolver supplied the verse text from the bundled KJV data, checked against the supplied Windows-1252 corpus identity.
+
+Immutable KJV SHA-256: `ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5`.
+
+Earlier manuscript, audit, research, register, comparison, review, plan and accepted-asset records were read for continuity. Their original private teacher content was not newly accessed. No teacher recording, audio/video, captions, handbook, complete session/series, external Jasher text, original-language resource, astronomical study, archaeological report or modern geographical survey was reviewed for this new range. No new teacher comparison, source consensus or source-acquisition coverage is claimed. Existing source locators, limitations and gaps remain unchanged.
+
+The source-reading declaration, initial author audit, separate content review, structural validation, proposed register changes, visual plans and publication are separate evidence scopes. The current-main batch QA and this current handoff record the later review/publication disposition; historical pending language in older handoffs remains historical.
+
+## 6. Next action
+
+The coordinator must finish the final exact-input readback for the passed separate content review, verify final focused validation without modifying the shared parser, publish the reviewed source to the actual live `book/06-joshua` using expected-head verification with force disabled, and record actual publication commit/parent/tree plus retained reviewed sibling identities on main. Inspect and preserve newer concurrent work, all original heads and retained siblings, all registrations and metadata including unavailable worktrees, changed-file bytes/statuses, other remote heads, tags and historical PR refs. Do not prune or reconstruct missing worktrees. Preserve the separate Painted Atlas PR and all Visual Bible/map work without merging or altering them in this chapter batch.
+
+Stop after the bounded Joshua 9–12 review, source publication and handoff within the coordinated three-book batch. Record **Joshua 13–16** as the next manageable source range, subject to fresh live-state inspection and current-main assignment; it has not begun. Do not silently resume a deferred task or produce a new reading edition. At the completed milestone, the coordinator must automatically supply a ready-to-paste next-chat prompt carrying actual latest checkpoints, current authority, preservation requirements and the same prompt-at-completion instruction.
+
+---
+
+## Historical handoffs — preserved verbatim
+
 # Joshua — chapters 5–8 source expansion handoff
 
 Last updated: 2026-12-05 (America/Boise). **Four substantial chapter drafts and their initial records are complete, and separate source-manuscript content review has passed. Source publication is pending at this review checkpoint.** This is a manuscript milestone. It does not accept a new reader, complete the book, or resolve earlier deferred findings.
