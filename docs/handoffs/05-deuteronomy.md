@@ -1,3 +1,42 @@
+# Deuteronomy 29–32 | Detailed chapter studies
+
+## 1. Source ownership and starting state
+
+On December 7, 2026 (America/Boise), author `/root/deuteronomy` worked on `through-judges/deuteronomy` at `/workspace/scratch/7b80e1643acb/through-judges/deuteronomy`, beginning this batch at `682c5a66287811370d9b0bbd69d931cd7bf12359`. Shared authority came from main `939416a6136bac92840e316a81ddcf6c2f218fe5`. The coordinator and author recorded the isolated worktree, authorship, reviewer `/root/review_deu`, exact paths and acceptance before manuscript editing. Earlier authors and reviewers retain their attribution.
+
+The owned paths are `source/deuteronomy-chapters/29.md`, `source/deuteronomy-chapters/30.md`, `source/deuteronomy-chapters/31.md`, `source/deuteronomy-chapters/32.md`, `source/data/deuteronomy-audit-29-32.json`, `source/data/research-deuteronomy-29-32.json`, `source/data/prophecy-deuteronomy-29-32.json`, `source/data/artwork-plan-deuteronomy-29-32.json`, `source/data/visuals-deuteronomy-29-32.json`, `docs/handoffs/05-deuteronomy.md`. The complete previous book handoff is the original byte suffix with SHA-256 `197128d2c1afe9395e4cc9aa25444e0df2ad4e08eb8956b40c1ebedd6d2e0633`.
+
+## 2. Source completed
+
+| Chapter | Subject | Verses | Words | Questions |
+|---|---|---:|---:|---:|
+| 29 | The hearer who blesses himself | 29 | 1,788 | 8 |
+| 30 | The return from far away and the word already near | 20 | 1,832 | 8 |
+| 31 | The day Moses handed on a book and a song | 30 | 1,899 | 8 |
+| 32 | The Rock Israel forgot and the song its children must learn | 52 | 2,254 | 8 |
+
+The author read all 131 assigned verses and 107 further unique verses using the canonical resolver. The research fragment gives the 20 exact ranges. Word totals count complete Markdown, including headings, reading maps, questions and notes. Each mapped verse belongs to exactly one contiguous unit within its chapter. The audit identifies each verse by name.
+
+## 3. Validation and independent content review
+
+The unchanged current-main validator ran with explicit worktree `--root`, `--book Deuteronomy` and `--chapters 29-32`. Its external report recorded 131 expected, 131 mapped and 131 audited verses, 324 checked reference strings and zero structural issues. The author’s initial audit and the independent editor’s Scripture and prose review have distinct scopes. The coordinator records final review, validation and publication identities together after the complete owned files are frozen.
+
+In the independent reader’s initial check, chapter 29 included a warning about Gentile boasting without citing the specific passage in Romans that expressly gives it. The author narrowed the claim to the remnant and Israel’s stumbling as discussed in the actual reading. A second minor finding aligned chapter 32’s reading map and initial audit with the conditional boast an enemy might make in verse 27. Wording concerning Paul and the writer of Hebrews was also clarified. Later dispositions and the independent editor’s final exact-file binding accompany the batch record.
+
+## 4. Preserved limits
+
+The supplied Windows-1252 KJV retains SHA-256 `ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5`. Earlier teacher-source records and access gaps retain their scope. DEU-REV-005/006 remain minor and deferred. The six private bundles still lack independent durable second copies. All previous reader, navigation and artwork acceptance records keep their separate gates.
+
+## 5. Integration
+
+The new artwork entries and the textual comparison are plans. The register fragment proposes future decisions without assigning canonical IDs. No images, PDFs or new reading edition were produced in this batch. These source records may be integrated under Mark’s later through-Judges instruction after separate content review and publication verification.
+
+## 6. Continuation
+
+The final Deuteronomy source batch is 33–34. Preserve this complete handoff when prepending its record.
+
+---
+
 # Deuteronomy 25–28 | Detailed chapter studies
 
 ## 1. Source ownership and starting state
