@@ -1,0 +1,468 @@
+{
+  "book": "judges",
+  "range": "13-16",
+  "owner": "/root/review_deu",
+  "reviewer": "/root/review_jos",
+  "author_base": "939416a6136bac92840e316a81ddcf6c2f218fe5",
+  "local_reviewed_commit": "67478e17d02dd907ae73d7a7fb271973502efe91",
+  "scope_files": [
+    {
+      "path": "source/judges-chapters/13.md",
+      "bytes": 11818,
+      "git_blob": "3ed23613c75ee7ad9933e1b004dd3ab01eee64b9",
+      "sha256": "63ec785652a1dfce3a105465509580b438259553b5358b73b86db925dde17016"
+    },
+    {
+      "path": "source/judges-chapters/14.md",
+      "bytes": 12085,
+      "git_blob": "f92834ba402611921010e267589538cebfd2aea5",
+      "sha256": "0c757684891a65ca55fb20cf14196ae7e87e028105fd586cf8621cf06be9be8b"
+    },
+    {
+      "path": "source/judges-chapters/15.md",
+      "bytes": 11464,
+      "git_blob": "d7edfb446443632f1334a9d2bb6397a88f040379",
+      "sha256": "83f3a09d79e4e0e3754fe3a712d6407335b85183384c6b4865c0cc9328b2f218"
+    },
+    {
+      "path": "source/judges-chapters/16.md",
+      "bytes": 12938,
+      "git_blob": "d4c285946b2e2c2834686d58d618efa593f89791",
+      "sha256": "5d4f72a293a7e04c2a93fba35a65324365275b2fe57114f2f208cb9d195b3dcd"
+    },
+    {
+      "path": "source/data/judges-audit-13-16.json",
+      "bytes": 20377,
+      "git_blob": "81570ac8bd8301eceb1660999c22be02e6eef44d",
+      "sha256": "3488c270b85c42e62ec0b3e1188cf03a3034159e1d17622fdd3e8cfc105d1530"
+    },
+    {
+      "path": "source/data/research-judges-13-16.json",
+      "bytes": 1830,
+      "git_blob": "c87004f23ec77f277b472258ae06ae0431002704",
+      "sha256": "dd6fcf0d62833b6da1b255fcd5fcb07846b07387523f4df3addff5f378631ddf"
+    },
+    {
+      "path": "source/data/prophecy-judges-13-16.json",
+      "bytes": 1943,
+      "git_blob": "16dede67183acf09f29a34ddd7b735635d9e017c",
+      "sha256": "4b863853d63009000727ff1224eafb6fc17230f06a3651ceafc485883abe284d"
+    },
+    {
+      "path": "source/data/artwork-plan-judges-13-16.json",
+      "bytes": 7256,
+      "git_blob": "48c9ce8446f7f25a39a6bc782cb914e8edfebb28",
+      "sha256": "a4a32bcf4d7ba5d4c441831a309c5369d656ccd15053de9e07bee5e5c56f6d39"
+    },
+    {
+      "path": "source/data/visuals-judges-13-16.json",
+      "bytes": 1153,
+      "git_blob": "cf3d6fd6c097964b31015a6cd6600c7c9ec9327d",
+      "sha256": "cc2556010d9ab147192965086e5d4c368fbd2074da67dd6eb14c59ad00e53756"
+    },
+    {
+      "path": "docs/handoffs/07-judges-13-16.md",
+      "bytes": 4435,
+      "git_blob": "8d33131ed08c8e126149a0f89c9b341103c53e7e",
+      "sha256": "43629648fe52516fc891b49d58ba53b233be4fe6c86c60346c589b54f1943476"
+    }
+  ],
+  "prior_handoff_suffix": null,
+  "review_source_sha256": "c45d31d80e992ea3494877f9c13f82f9ee0693c88d9c775df18b9cec36143d3d",
+  "review": {
+    "status": "PASS",
+    "reviewer": "/root/review_jos",
+    "role": "Independent actual content reviewer",
+    "author": "/root/review_deu",
+    "date": "2026-12-07",
+    "timezone": "America/Boise",
+    "range": "Judges 13-16",
+    "scope": "Independent reading of the complete four manuscripts and 32 questions, all five fragments including planned artwork, register and diagram claims, and the complete range handoff. All declared KJV locators independently resolved and read. Corrected language and final handoff read back before binding.",
+    "sources": [
+      "Judges 13:1-25",
+      "Judges 14:1-20",
+      "Judges 15:1-20",
+      "Judges 16:1-31",
+      "Judges 2:11-19",
+      "Judges 3:7-11",
+      "Numbers 6:1-12",
+      "Numbers 6:13-21",
+      "Leviticus 11:24-28",
+      "Exodus 3:1-8",
+      "Isaiah 9:6-7",
+      "Luke 1:13-17",
+      "Luke 1:26-35",
+      "Hebrews 11:32-40",
+      "Hebrews 12:1-3",
+      "Romans 12:17-21",
+      "John 10:11-18",
+      "1 Samuel 7:7-14"
+    ],
+    "unique_scripture_verses_read": 194,
+    "focused_validation": {
+      "status": "PASS",
+      "expected_verses": 96,
+      "reading_map_verses": 96,
+      "reviewed_verses": 96,
+      "reference_strings_checked": 299
+    },
+    "findings": [
+      {
+        "id": "JDG13-16-REV-001",
+        "severity": "minor",
+        "status": "resolved",
+        "readback": "1 Samuel 7:7–14. Israel asks Samuel to cry out and it is Samuel whom the LORD hears. Judges 13 now assigns both actions accurately."
+      },
+      {
+        "id": "JDG13-16-REV-002",
+        "severity": "minor",
+        "status": "resolved",
+        "readback": "Judges 15:8,14–16. The earlier unnumbered encounter preceded his withdrawal to Etam. The corrected paragraph leaves its location unspecified."
+      },
+      {
+        "id": "JDG13-16-REV-003",
+        "severity": "minor",
+        "status": "resolved",
+        "readback": "Judges 16:4–6. Study question two accurately identifies the rulers as the ones making the offer to Delilah."
+      },
+      {
+        "id": "JDG13-16-REV-004",
+        "severity": "minor",
+        "status": "resolved",
+        "readback": "Judges 14:10–14. The final manuscript and audit title describe the cost of the riddle without calling its proposer a guest. The handoff accurately records all four corrections."
+      }
+    ],
+    "finding_counts": {
+      "major": 0,
+      "minor": 4,
+      "resolved": 4,
+      "unresolved": 0
+    },
+    "final_files": [
+      {
+        "path": "source/judges-chapters/13.md",
+        "git_blob": "3ed23613c75ee7ad9933e1b004dd3ab01eee64b9",
+        "sha256": "63ec785652a1dfce3a105465509580b438259553b5358b73b86db925dde17016",
+        "bytes": 11818
+      },
+      {
+        "path": "source/judges-chapters/14.md",
+        "git_blob": "f92834ba402611921010e267589538cebfd2aea5",
+        "sha256": "0c757684891a65ca55fb20cf14196ae7e87e028105fd586cf8621cf06be9be8b",
+        "bytes": 12085
+      },
+      {
+        "path": "source/judges-chapters/15.md",
+        "git_blob": "d7edfb446443632f1334a9d2bb6397a88f040379",
+        "sha256": "83f3a09d79e4e0e3754fe3a712d6407335b85183384c6b4865c0cc9328b2f218",
+        "bytes": 11464
+      },
+      {
+        "path": "source/judges-chapters/16.md",
+        "git_blob": "d4c285946b2e2c2834686d58d618efa593f89791",
+        "sha256": "5d4f72a293a7e04c2a93fba35a65324365275b2fe57114f2f208cb9d195b3dcd",
+        "bytes": 12938
+      },
+      {
+        "path": "source/data/judges-audit-13-16.json",
+        "git_blob": "81570ac8bd8301eceb1660999c22be02e6eef44d",
+        "sha256": "3488c270b85c42e62ec0b3e1188cf03a3034159e1d17622fdd3e8cfc105d1530",
+        "bytes": 20377
+      },
+      {
+        "path": "source/data/research-judges-13-16.json",
+        "git_blob": "c87004f23ec77f277b472258ae06ae0431002704",
+        "sha256": "dd6fcf0d62833b6da1b255fcd5fcb07846b07387523f4df3addff5f378631ddf",
+        "bytes": 1830
+      },
+      {
+        "path": "source/data/prophecy-judges-13-16.json",
+        "git_blob": "16dede67183acf09f29a34ddd7b735635d9e017c",
+        "sha256": "4b863853d63009000727ff1224eafb6fc17230f06a3651ceafc485883abe284d",
+        "bytes": 1943
+      },
+      {
+        "path": "source/data/artwork-plan-judges-13-16.json",
+        "git_blob": "48c9ce8446f7f25a39a6bc782cb914e8edfebb28",
+        "sha256": "a4a32bcf4d7ba5d4c441831a309c5369d656ccd15053de9e07bee5e5c56f6d39",
+        "bytes": 7256
+      },
+      {
+        "path": "source/data/visuals-judges-13-16.json",
+        "git_blob": "cf3d6fd6c097964b31015a6cd6600c7c9ec9327d",
+        "sha256": "cc2556010d9ab147192965086e5d4c368fbd2074da67dd6eb14c59ad00e53756",
+        "bytes": 1153
+      },
+      {
+        "path": "docs/handoffs/07-judges-13-16.md",
+        "git_blob": "8d33131ed08c8e126149a0f89c9b341103c53e7e",
+        "sha256": "43629648fe52516fc891b49d58ba53b233be4fe6c86c60346c589b54f1943476",
+        "bytes": 4435
+      }
+    ]
+  },
+  "validation": {
+    "command": [
+      "node",
+      "/workspace/scratch/7b80e1643acb/through-judges/repository/source/scripts/validate-pilot.mjs",
+      "--root",
+      "/workspace/scratch/7b80e1643acb/through-judges/checks/judges-13-16",
+      "--book",
+      "Judges",
+      "--chapters",
+      "13-16",
+      "--report-dir",
+      "/workspace/scratch/7b80e1643acb/through-judges/evidence/validation/judges-13-16"
+    ],
+    "report": {
+      "validation_mode": "pilot-draft",
+      "status": "PASS",
+      "book": "Judges",
+      "input_root": "/workspace/scratch/7b80e1643acb/through-judges/checks/judges-13-16",
+      "chapters": {
+        "start": 13,
+        "end": 16
+      },
+      "expected_verses": 96,
+      "reading_map_verses": 96,
+      "reviewed_verses": 96,
+      "complete_book": false,
+      "release_ready": false,
+      "reference_strings_checked": 299,
+      "kjv_sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5",
+      "files_checked": [
+        {
+          "path": "assets/kjv-data.js",
+          "bytes": 4409101,
+          "sha256": "bb35796b232a41e23c8e323092873a45889063383ce5d44ebc70a34d4b20e26d"
+        },
+        {
+          "path": "source/data/artwork-plan-judges-13-16.json",
+          "bytes": 7256,
+          "sha256": "a4a32bcf4d7ba5d4c441831a309c5369d656ccd15053de9e07bee5e5c56f6d39"
+        },
+        {
+          "path": "source/data/artwork-plan.json",
+          "bytes": 239558,
+          "sha256": "8687f3670baa028c4d5020f2a1ba8153bd6ec785e0e05000d0d58a344f850267"
+        },
+        {
+          "path": "source/data/judges-audit-13-16.json",
+          "bytes": 20377,
+          "sha256": "3488c270b85c42e62ec0b3e1188cf03a3034159e1d17622fdd3e8cfc105d1530"
+        },
+        {
+          "path": "source/data/prophecy-judges-13-16.json",
+          "bytes": 1943,
+          "sha256": "4b863853d63009000727ff1224eafb6fc17230f06a3651ceafc485883abe284d"
+        },
+        {
+          "path": "source/data/prophecy-register.json",
+          "bytes": 723860,
+          "sha256": "8957f1ad1c238a739ace157d789e3fb7c3d1f96beb53439584f3f0b8c80695c6"
+        },
+        {
+          "path": "source/data/research-judges-13-16.json",
+          "bytes": 1830,
+          "sha256": "dd6fcf0d62833b6da1b255fcd5fcb07846b07387523f4df3addff5f378631ddf"
+        },
+        {
+          "path": "source/data/TEXT-PCE.txt",
+          "bytes": 4492936,
+          "sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5"
+        },
+        {
+          "path": "source/data/visuals-judges-13-16.json",
+          "bytes": 1153,
+          "sha256": "cc2556010d9ab147192965086e5d4c368fbd2074da67dd6eb14c59ad00e53756"
+        },
+        {
+          "path": "source/judges-chapters/13.md",
+          "bytes": 11818,
+          "sha256": "63ec785652a1dfce3a105465509580b438259553b5358b73b86db925dde17016"
+        },
+        {
+          "path": "source/judges-chapters/14.md",
+          "bytes": 12085,
+          "sha256": "0c757684891a65ca55fb20cf14196ae7e87e028105fd586cf8621cf06be9be8b"
+        },
+        {
+          "path": "source/judges-chapters/15.md",
+          "bytes": 11464,
+          "sha256": "83f3a09d79e4e0e3754fe3a712d6407335b85183384c6b4865c0cc9328b2f218"
+        },
+        {
+          "path": "source/judges-chapters/16.md",
+          "bytes": 12938,
+          "sha256": "5d4f72a293a7e04c2a93fba35a65324365275b2fe57114f2f208cb9d195b3dcd"
+        },
+        {
+          "path": "validator:assets/app.js",
+          "bytes": 7180,
+          "sha256": "d1272a6f1bf2013af78d3c5514268b4c5cac4285f84e3f878beb4ae9e731068c"
+        }
+      ],
+      "pending": [
+        "teacher_comparison",
+        "independent_editorial_review",
+        "chapter_edition_rendering",
+        "private_asset_backup_restore",
+        "artwork_generation_review"
+      ],
+      "scope": "Structural validation of only the selected manuscript, initial audit, source records, register proposals and visual plans. An initial author audit is not independent editorial review. Source metadata cannot prove a source was read or that an attribution is accurate. Reference scanning covers fully named citations and their numeric continuations; ambiguous shorthand still needs human review. Asset metadata does not certify visual accuracy, backup copies or restoration. No edition, release or completed book is asserted.",
+      "issues": [],
+      "errors": [],
+      "assigned_chapters": [
+        13,
+        14,
+        15,
+        16
+      ],
+      "valid_reading_maps": [
+        13,
+        14,
+        15,
+        16
+      ],
+      "valid_audits": [
+        13,
+        14,
+        15,
+        16
+      ],
+      "draft_fragments": {
+        "audit": "source/data/judges-audit-13-16.json",
+        "research": "source/data/research-judges-13-16.json",
+        "prophecy": "source/data/prophecy-judges-13-16.json",
+        "art": "source/data/artwork-plan-judges-13-16.json",
+        "visuals": "source/data/visuals-judges-13-16.json",
+        "review": "source/data/artwork-validation-judges-13-16.json"
+      },
+      "artwork_status_counts": {
+        "planned": 4,
+        "generated": 0,
+        "reviewed": 0
+      }
+    }
+  },
+  "chapter_statistics": [
+    {
+      "path": "source/judges-chapters/13.md",
+      "title": "Judges 13: A promised child and two readers of a sign",
+      "words": 2001,
+      "questions": 8
+    },
+    {
+      "path": "source/judges-chapters/14.md",
+      "title": "Judges 14: The wedding riddle and the cost of its answer",
+      "words": 2017,
+      "questions": 8
+    },
+    {
+      "path": "source/judges-chapters/15.md",
+      "title": "Judges 15: Who gets the last word at Lehi?",
+      "words": 1942,
+      "questions": 8
+    },
+    {
+      "path": "source/judges-chapters/16.md",
+      "title": "Judges 16: The strength Samson expected and the strength he asked for",
+      "words": 2208,
+      "questions": 8
+    }
+  ],
+  "tree": {
+    "entries": 676,
+    "sha256": "8c3245a6a98b8ea6374609c74a2d2fe7b57b1a7b7965151ef6434aac3fbab7be",
+    "tree": "bbdffacd4836249aab822117124157f9bc54bd34"
+  },
+  "publication": {
+    "branch": "book/07-judges",
+    "commit": "4f4f6433278e34ef8c1a70f2ca546a8f89adc301",
+    "parents": [
+      "c432397cddb542a3db252a6795d890dcb0835fb0"
+    ],
+    "verified_tree": {
+      "entries": 706,
+      "sha256": "c3bf44056458b6dec88efad9ea398340136a927a9bec319cbb06ce8409c2d114",
+      "tree": "eb4254a4a8b045f0d141d7a36c1c8eb9c76dcf5e"
+    },
+    "changed_blob_count": 10,
+    "all_changed_path_bytes_matched": true,
+    "expected": "c432397cddb542a3db252a6795d890dcb0835fb0",
+    "force": false,
+    "creation": false,
+    "final_files": [
+      {
+        "path": "docs/handoffs/07-judges-13-16.md",
+        "mode": "100644",
+        "blob": "8d33131ed08c8e126149a0f89c9b341103c53e7e",
+        "bytes": 4435,
+        "sha256": "43629648fe52516fc891b49d58ba53b233be4fe6c86c60346c589b54f1943476"
+      },
+      {
+        "path": "source/data/artwork-plan-judges-13-16.json",
+        "mode": "100644",
+        "blob": "48c9ce8446f7f25a39a6bc782cb914e8edfebb28",
+        "bytes": 7256,
+        "sha256": "a4a32bcf4d7ba5d4c441831a309c5369d656ccd15053de9e07bee5e5c56f6d39"
+      },
+      {
+        "path": "source/data/judges-audit-13-16.json",
+        "mode": "100644",
+        "blob": "81570ac8bd8301eceb1660999c22be02e6eef44d",
+        "bytes": 20377,
+        "sha256": "3488c270b85c42e62ec0b3e1188cf03a3034159e1d17622fdd3e8cfc105d1530"
+      },
+      {
+        "path": "source/data/prophecy-judges-13-16.json",
+        "mode": "100644",
+        "blob": "16dede67183acf09f29a34ddd7b735635d9e017c",
+        "bytes": 1943,
+        "sha256": "4b863853d63009000727ff1224eafb6fc17230f06a3651ceafc485883abe284d"
+      },
+      {
+        "path": "source/data/research-judges-13-16.json",
+        "mode": "100644",
+        "blob": "c87004f23ec77f277b472258ae06ae0431002704",
+        "bytes": 1830,
+        "sha256": "dd6fcf0d62833b6da1b255fcd5fcb07846b07387523f4df3addff5f378631ddf"
+      },
+      {
+        "path": "source/data/visuals-judges-13-16.json",
+        "mode": "100644",
+        "blob": "cf3d6fd6c097964b31015a6cd6600c7c9ec9327d",
+        "bytes": 1153,
+        "sha256": "cc2556010d9ab147192965086e5d4c368fbd2074da67dd6eb14c59ad00e53756"
+      },
+      {
+        "path": "source/judges-chapters/13.md",
+        "mode": "100644",
+        "blob": "3ed23613c75ee7ad9933e1b004dd3ab01eee64b9",
+        "bytes": 11818,
+        "sha256": "63ec785652a1dfce3a105465509580b438259553b5358b73b86db925dde17016"
+      },
+      {
+        "path": "source/judges-chapters/14.md",
+        "mode": "100644",
+        "blob": "f92834ba402611921010e267589538cebfd2aea5",
+        "bytes": 12085,
+        "sha256": "0c757684891a65ca55fb20cf14196ae7e87e028105fd586cf8621cf06be9be8b"
+      },
+      {
+        "path": "source/judges-chapters/15.md",
+        "mode": "100644",
+        "blob": "d7edfb446443632f1334a9d2bb6397a88f040379",
+        "bytes": 11464,
+        "sha256": "83f3a09d79e4e0e3754fe3a712d6407335b85183384c6b4865c0cc9328b2f218"
+      },
+      {
+        "path": "source/judges-chapters/16.md",
+        "mode": "100644",
+        "blob": "d4c285946b2e2c2834686d58d618efa593f89791",
+        "bytes": 12938,
+        "sha256": "5d4f72a293a7e04c2a93fba35a65324365275b2fe57114f2f208cb9d195b3dcd"
+      }
+    ]
+  }
+}

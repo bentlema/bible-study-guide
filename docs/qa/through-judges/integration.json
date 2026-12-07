@@ -1,0 +1,1493 @@
+{
+  "milestone": "Reviewed chapter manuscripts and source integration through Judges 21",
+  "base_before_integration": "00591f920c70f1fe9a116a9337f6fd79a685de47",
+  "inspected_initial_main": "939416a6136bac92840e316a81ddcf6c2f218fe5",
+  "starting_refs": [
+    "939416a6136bac92840e316a81ddcf6c2f218fe5\tHEAD",
+    "6b756b4f027ba8ac58d643cd8427d59054b916f5\trefs/heads/book/04-numbers",
+    "0be5e82fc09f0dd526d3a50b000bc6cc36f09165\trefs/heads/book/05-deuteronomy",
+    "a187dee10c2ce01bf6b44bade97e4bec50ccd8e8\trefs/heads/book/06-joshua",
+    "2234e00ec48c9dd77e051ad3bc826fce22748272\trefs/heads/coordinator/pilot-readiness",
+    "0183157f789c8561a362081a8da187958d96b794\trefs/heads/docs/painted-atlas-v1",
+    "939416a6136bac92840e316a81ddcf6c2f218fe5\trefs/heads/main",
+    "fc485cb97771868731d108150aee085178c0468a\trefs/heads/migration/v1.3.0",
+    "d38cb1cd5a2a70f4a9089702cfab9b67cdf1c30c\trefs/heads/tooling/numbers-html-pilot-01-04",
+    "65dd1aba10f92d595a2d646888fa03f2b0986c16\trefs/heads/tooling/numbers-pilot-scripture-navigation-01-04",
+    "fe4e410b89faf5182616017880c99a3a4f230ba0\trefs/heads/visual-bible/01-genesis",
+    "6a33da2585bac5bcfc4f312f2af7f71bfa387742\trefs/heads/visual-bible/02-exodus",
+    "f030af18721321b6ae28bea66e6760925206d0ff\trefs/heads/visual-bible/03-leviticus",
+    "d52dff8d2b8946dbfdb7183ae04335e6bdf7907d\trefs/heads/visual-bible/04-numbers",
+    "3e08cd942177269bb2c4f1927bed7f5117b96166\trefs/heads/visual-bible/05-deuteronomy",
+    "fc485cb97771868731d108150aee085178c0468a\trefs/pull/1/head",
+    "2234e00ec48c9dd77e051ad3bc826fce22748272\trefs/pull/2/head",
+    "0183157f789c8561a362081a8da187958d96b794\trefs/pull/3/head",
+    "261bdf43542a60dd796eb059c916e3616849e569\trefs/pull/3/merge",
+    "56433c805834a151bf970dae9e9d2596bd91df5a\trefs/tags/v1.3.0",
+    "9de1d979154857b741279bcd55511ee9fa8fd272\trefs/tags/v1.3.0-rebuild-2026-12-04"
+  ],
+  "ownership": {
+    "numbers": {
+      "root": "/workspace/scratch/7b80e1643acb/through-judges/numbers",
+      "starting_commit": "6b756b4f027ba8ac58d643cd8427d59054b916f5",
+      "branch": "through-judges/numbers",
+      "owner": "/root/numbers",
+      "reviewer": "/root/review_num",
+      "starting_remote_branch": "book/04-numbers",
+      "batches": [
+        {
+          "start": 25,
+          "end": 28,
+          "paths": [
+            "source/numbers-chapters/25.md",
+            "source/numbers-chapters/26.md",
+            "source/numbers-chapters/27.md",
+            "source/numbers-chapters/28.md",
+            "source/data/numbers-audit-25-28.json",
+            "source/data/research-numbers-25-28.json",
+            "source/data/prophecy-numbers-25-28.json",
+            "source/data/artwork-plan-numbers-25-28.json",
+            "source/data/visuals-numbers-25-28.json",
+            "docs/handoffs/04-numbers.md"
+          ]
+        },
+        {
+          "start": 29,
+          "end": 32,
+          "paths": [
+            "source/numbers-chapters/29.md",
+            "source/numbers-chapters/30.md",
+            "source/numbers-chapters/31.md",
+            "source/numbers-chapters/32.md",
+            "source/data/numbers-audit-29-32.json",
+            "source/data/research-numbers-29-32.json",
+            "source/data/prophecy-numbers-29-32.json",
+            "source/data/artwork-plan-numbers-29-32.json",
+            "source/data/visuals-numbers-29-32.json",
+            "docs/handoffs/04-numbers.md"
+          ]
+        },
+        {
+          "start": 33,
+          "end": 36,
+          "paths": [
+            "source/numbers-chapters/33.md",
+            "source/numbers-chapters/34.md",
+            "source/numbers-chapters/35.md",
+            "source/numbers-chapters/36.md",
+            "source/data/numbers-audit-33-36.json",
+            "source/data/research-numbers-33-36.json",
+            "source/data/prophecy-numbers-33-36.json",
+            "source/data/artwork-plan-numbers-33-36.json",
+            "source/data/visuals-numbers-33-36.json",
+            "docs/handoffs/04-numbers.md"
+          ]
+        }
+      ]
+    },
+    "deuteronomy": {
+      "root": "/workspace/scratch/7b80e1643acb/through-judges/deuteronomy",
+      "starting_commit": "0be5e82fc09f0dd526d3a50b000bc6cc36f09165",
+      "branch": "through-judges/deuteronomy",
+      "owner": "/root/deuteronomy",
+      "reviewer": "/root/review_deu",
+      "starting_remote_branch": "book/05-deuteronomy",
+      "batches": [
+        {
+          "start": 25,
+          "end": 28,
+          "paths": [
+            "source/deuteronomy-chapters/25.md",
+            "source/deuteronomy-chapters/26.md",
+            "source/deuteronomy-chapters/27.md",
+            "source/deuteronomy-chapters/28.md",
+            "source/data/deuteronomy-audit-25-28.json",
+            "source/data/research-deuteronomy-25-28.json",
+            "source/data/prophecy-deuteronomy-25-28.json",
+            "source/data/artwork-plan-deuteronomy-25-28.json",
+            "source/data/visuals-deuteronomy-25-28.json",
+            "docs/handoffs/05-deuteronomy.md"
+          ]
+        },
+        {
+          "start": 29,
+          "end": 32,
+          "paths": [
+            "source/deuteronomy-chapters/29.md",
+            "source/deuteronomy-chapters/30.md",
+            "source/deuteronomy-chapters/31.md",
+            "source/deuteronomy-chapters/32.md",
+            "source/data/deuteronomy-audit-29-32.json",
+            "source/data/research-deuteronomy-29-32.json",
+            "source/data/prophecy-deuteronomy-29-32.json",
+            "source/data/artwork-plan-deuteronomy-29-32.json",
+            "source/data/visuals-deuteronomy-29-32.json",
+            "docs/handoffs/05-deuteronomy.md"
+          ]
+        },
+        {
+          "start": 33,
+          "end": 34,
+          "paths": [
+            "source/deuteronomy-chapters/33.md",
+            "source/deuteronomy-chapters/34.md",
+            "source/data/deuteronomy-audit-33-34.json",
+            "source/data/research-deuteronomy-33-34.json",
+            "source/data/prophecy-deuteronomy-33-34.json",
+            "source/data/artwork-plan-deuteronomy-33-34.json",
+            "source/data/visuals-deuteronomy-33-34.json",
+            "docs/handoffs/05-deuteronomy.md"
+          ]
+        }
+      ]
+    },
+    "judges-01": {
+      "root": "/workspace/scratch/7b80e1643acb/through-judges/judges-01",
+      "starting_commit": "939416a6136bac92840e316a81ddcf6c2f218fe5",
+      "branch": "through-judges/judges-01",
+      "owner": "/root/joshua",
+      "reviewer": "/root/review_jos",
+      "starting_remote_branch": "main",
+      "batches": [
+        {
+          "start": 1,
+          "end": 4,
+          "paths": [
+            "source/judges-chapters/01.md",
+            "source/judges-chapters/02.md",
+            "source/judges-chapters/03.md",
+            "source/judges-chapters/04.md",
+            "source/data/judges-audit-01-04.json",
+            "source/data/research-judges-01-04.json",
+            "source/data/prophecy-judges-01-04.json",
+            "source/data/artwork-plan-judges-01-04.json",
+            "source/data/visuals-judges-01-04.json",
+            "docs/handoffs/07-judges-01-04.md"
+          ]
+        },
+        {
+          "start": 5,
+          "end": 8,
+          "paths": [
+            "source/judges-chapters/05.md",
+            "source/judges-chapters/06.md",
+            "source/judges-chapters/07.md",
+            "source/judges-chapters/08.md",
+            "source/data/judges-audit-05-08.json",
+            "source/data/research-judges-05-08.json",
+            "source/data/prophecy-judges-05-08.json",
+            "source/data/artwork-plan-judges-05-08.json",
+            "source/data/visuals-judges-05-08.json",
+            "docs/handoffs/07-judges-05-08.md"
+          ]
+        }
+      ]
+    },
+    "judges-09": {
+      "root": "/workspace/scratch/7b80e1643acb/through-judges/judges-09",
+      "starting_commit": "939416a6136bac92840e316a81ddcf6c2f218fe5",
+      "branch": "through-judges/judges-09",
+      "owner": "/root/review_num",
+      "reviewer": "/root/joshua",
+      "starting_remote_branch": "main",
+      "batches": [
+        {
+          "start": 9,
+          "end": 12,
+          "paths": [
+            "source/judges-chapters/09.md",
+            "source/judges-chapters/10.md",
+            "source/judges-chapters/11.md",
+            "source/judges-chapters/12.md",
+            "source/data/judges-audit-09-12.json",
+            "source/data/research-judges-09-12.json",
+            "source/data/prophecy-judges-09-12.json",
+            "source/data/artwork-plan-judges-09-12.json",
+            "source/data/visuals-judges-09-12.json",
+            "docs/handoffs/07-judges-09-12.md"
+          ]
+        }
+      ]
+    },
+    "judges-13": {
+      "root": "/workspace/scratch/7b80e1643acb/through-judges/judges-13",
+      "starting_commit": "939416a6136bac92840e316a81ddcf6c2f218fe5",
+      "branch": "through-judges/judges-13",
+      "owner": "/root/review_deu",
+      "reviewer": "/root/review_jos",
+      "starting_remote_branch": "main",
+      "batches": [
+        {
+          "start": 13,
+          "end": 16,
+          "paths": [
+            "source/judges-chapters/13.md",
+            "source/judges-chapters/14.md",
+            "source/judges-chapters/15.md",
+            "source/judges-chapters/16.md",
+            "source/data/judges-audit-13-16.json",
+            "source/data/research-judges-13-16.json",
+            "source/data/prophecy-judges-13-16.json",
+            "source/data/artwork-plan-judges-13-16.json",
+            "source/data/visuals-judges-13-16.json",
+            "docs/handoffs/07-judges-13-16.md"
+          ]
+        }
+      ]
+    },
+    "judges-17": {
+      "root": "/workspace/scratch/7b80e1643acb/through-judges/judges-17",
+      "starting_commit": "939416a6136bac92840e316a81ddcf6c2f218fe5",
+      "branch": "through-judges/judges-17",
+      "owner": "/root/review_jos",
+      "reviewer": "/root/deuteronomy",
+      "starting_remote_branch": "main",
+      "batches": [
+        {
+          "start": 17,
+          "end": 21,
+          "paths": [
+            "source/judges-chapters/17.md",
+            "source/judges-chapters/18.md",
+            "source/judges-chapters/19.md",
+            "source/judges-chapters/20.md",
+            "source/judges-chapters/21.md",
+            "source/data/judges-audit-17-21.json",
+            "source/data/research-judges-17-21.json",
+            "source/data/prophecy-judges-17-21.json",
+            "source/data/artwork-plan-judges-17-21.json",
+            "source/data/visuals-judges-17-21.json",
+            "docs/handoffs/07-judges-17-21.md"
+          ]
+        }
+      ]
+    },
+    "coordinator": {
+      "owner": "/root",
+      "starting_main": "939416a6136bac92840e316a81ddcf6c2f218fe5",
+      "scope": "Review and integration worktree, conflict resolution, PR publication, verification, handoff, project documents and chapter review index. No later chapter manuscript.’",
+      "acceptance": "All source batches separately reviewed and validated; all inspected open PR work integrated after Judges 21 and verified by Git tree/parent/byte readback."
+    }
+  },
+  "previous_book_checks": {
+    "numbers": {
+      "ref": "6b756b4f027ba8ac58d643cd8427d59054b916f5",
+      "tree": {
+        "entries": 695,
+        "sha256": "ad0ae148233721276af976a019cf1717e41f23726543d1a1dbfdd2462748494f",
+        "tree": "85222c84c58274d5235b05c768d9724f5a89b784"
+      },
+      "ranges": [
+        {
+          "chapters": {
+            "start": 1,
+            "end": 4
+          },
+          "status": "PASS",
+          "expected_verses": 188,
+          "mapped": 188,
+          "audited": 188,
+          "reference_strings": 534
+        },
+        {
+          "chapters": {
+            "start": 5,
+            "end": 8
+          },
+          "status": "PASS",
+          "expected_verses": 173,
+          "mapped": 173,
+          "audited": 173,
+          "reference_strings": 491
+        },
+        {
+          "chapters": {
+            "start": 9,
+            "end": 12
+          },
+          "status": "PASS",
+          "expected_verses": 110,
+          "mapped": 110,
+          "audited": 110,
+          "reference_strings": 480
+        },
+        {
+          "chapters": {
+            "start": 13,
+            "end": 16
+          },
+          "status": "PASS",
+          "expected_verses": 169,
+          "mapped": 169,
+          "audited": 169,
+          "reference_strings": 565
+        },
+        {
+          "chapters": {
+            "start": 17,
+            "end": 20
+          },
+          "status": "PASS",
+          "expected_verses": 96,
+          "mapped": 96,
+          "audited": 96,
+          "reference_strings": 366
+        },
+        {
+          "chapters": {
+            "start": 21,
+            "end": 24
+          },
+          "status": "PASS",
+          "expected_verses": 131,
+          "mapped": 131,
+          "audited": 131,
+          "reference_strings": 434
+        }
+      ]
+    },
+    "deuteronomy": {
+      "ref": "0be5e82fc09f0dd526d3a50b000bc6cc36f09165",
+      "tree": {
+        "entries": 694,
+        "sha256": "78c975ec3a8df48127fb16eedb336c460a8cc41eab4f9a89803e118d187b2792",
+        "tree": "819bbb6e3f3854931d12b2c2019d928b9c191967"
+      },
+      "ranges": [
+        {
+          "chapters": {
+            "start": 1,
+            "end": 4
+          },
+          "status": "PASS",
+          "expected_verses": 161,
+          "mapped": 161,
+          "audited": 161,
+          "reference_strings": 430
+        },
+        {
+          "chapters": {
+            "start": 5,
+            "end": 8
+          },
+          "status": "PASS",
+          "expected_verses": 104,
+          "mapped": 104,
+          "audited": 104,
+          "reference_strings": 395
+        },
+        {
+          "chapters": {
+            "start": 9,
+            "end": 12
+          },
+          "status": "PASS",
+          "expected_verses": 115,
+          "mapped": 115,
+          "audited": 115,
+          "reference_strings": 462
+        },
+        {
+          "chapters": {
+            "start": 13,
+            "end": 16
+          },
+          "status": "PASS",
+          "expected_verses": 92,
+          "mapped": 92,
+          "audited": 92,
+          "reference_strings": 469
+        },
+        {
+          "chapters": {
+            "start": 17,
+            "end": 20
+          },
+          "status": "PASS",
+          "expected_verses": 83,
+          "mapped": 83,
+          "audited": 83,
+          "reference_strings": 349
+        },
+        {
+          "chapters": {
+            "start": 21,
+            "end": 24
+          },
+          "status": "PASS",
+          "expected_verses": 100,
+          "mapped": 100,
+          "audited": 100,
+          "reference_strings": 345
+        }
+      ]
+    },
+    "joshua": {
+      "ref": "a187dee10c2ce01bf6b44bade97e4bec50ccd8e8",
+      "tree": {
+        "entries": 694,
+        "sha256": "ec6e8ccee56af33cf774129c0c7876c98bb361beb0a4c2fc47dc6e8764960cc3",
+        "tree": "0804ae4d52f1d7e88ee7806193defc60f9ad1ca2"
+      },
+      "ranges": [
+        {
+          "chapters": {
+            "start": 1,
+            "end": 4
+          },
+          "status": "PASS",
+          "expected_verses": 83,
+          "mapped": 83,
+          "audited": 83,
+          "reference_strings": 398
+        },
+        {
+          "chapters": {
+            "start": 5,
+            "end": 8
+          },
+          "status": "PASS",
+          "expected_verses": 103,
+          "mapped": 103,
+          "audited": 103,
+          "reference_strings": 434
+        },
+        {
+          "chapters": {
+            "start": 9,
+            "end": 12
+          },
+          "status": "PASS",
+          "expected_verses": 117,
+          "mapped": 117,
+          "audited": 117,
+          "reference_strings": 536
+        },
+        {
+          "chapters": {
+            "start": 13,
+            "end": 16
+          },
+          "status": "PASS",
+          "expected_verses": 121,
+          "mapped": 121,
+          "audited": 121,
+          "reference_strings": 503
+        },
+        {
+          "chapters": {
+            "start": 17,
+            "end": 20
+          },
+          "status": "PASS",
+          "expected_verses": 106,
+          "mapped": 106,
+          "audited": 106,
+          "reference_strings": 396
+        },
+        {
+          "chapters": {
+            "start": 21,
+            "end": 24
+          },
+          "status": "PASS",
+          "expected_verses": 128,
+          "mapped": 128,
+          "audited": 128,
+          "reference_strings": 446
+        }
+      ]
+    }
+  },
+  "source_branches": {
+    "numbers": {
+      "branch": "book/04-numbers",
+      "source_head": "f0adceed3592ce7bbf604e798c92a7acdfc50b95",
+      "merge_base": "b95c1a6fd75c8ba461b06b26a108d60211a8baae",
+      "branch_paths": [
+        "assets/numbers-camp-and-departure-order.svg",
+        "assets/numbers-levitical-service-and-counts.svg",
+        "assets/paintings/numbers-01.jpg",
+        "assets/paintings/numbers-02.jpg",
+        "assets/paintings/numbers-03.jpg",
+        "assets/paintings/numbers-04.jpg",
+        "docs/handoffs/04-numbers.md",
+        "source/data/artwork-plan-numbers-01-04.json",
+        "source/data/artwork-plan-numbers-05-08.json",
+        "source/data/artwork-plan-numbers-09-12.json",
+        "source/data/artwork-plan-numbers-13-16.json",
+        "source/data/artwork-plan-numbers-17-20.json",
+        "source/data/artwork-plan-numbers-21-24.json",
+        "source/data/artwork-plan-numbers-25-28.json",
+        "source/data/artwork-plan-numbers-29-32.json",
+        "source/data/artwork-plan-numbers-33-36.json",
+        "source/data/artwork-validation-numbers-01-04.json",
+        "source/data/comparison-numbers-01-04.json",
+        "source/data/numbers-audit-01-04.json",
+        "source/data/numbers-audit-05-08.json",
+        "source/data/numbers-audit-09-12.json",
+        "source/data/numbers-audit-13-16.json",
+        "source/data/numbers-audit-17-20.json",
+        "source/data/numbers-audit-21-24.json",
+        "source/data/numbers-audit-25-28.json",
+        "source/data/numbers-audit-29-32.json",
+        "source/data/numbers-audit-33-36.json",
+        "source/data/prophecy-numbers-01-04.json",
+        "source/data/prophecy-numbers-05-08.json",
+        "source/data/prophecy-numbers-09-12.json",
+        "source/data/prophecy-numbers-13-16.json",
+        "source/data/prophecy-numbers-17-20.json",
+        "source/data/prophecy-numbers-21-24.json",
+        "source/data/prophecy-numbers-25-28.json",
+        "source/data/prophecy-numbers-29-32.json",
+        "source/data/prophecy-numbers-33-36.json",
+        "source/data/research-numbers-01-04.json",
+        "source/data/research-numbers-05-08.json",
+        "source/data/research-numbers-09-12.json",
+        "source/data/research-numbers-13-16.json",
+        "source/data/research-numbers-17-20.json",
+        "source/data/research-numbers-21-24.json",
+        "source/data/research-numbers-25-28.json",
+        "source/data/research-numbers-29-32.json",
+        "source/data/research-numbers-33-36.json",
+        "source/data/review-numbers-01-04.json",
+        "source/data/visuals-numbers-01-04.json",
+        "source/data/visuals-numbers-05-08.json",
+        "source/data/visuals-numbers-09-12.json",
+        "source/data/visuals-numbers-13-16.json",
+        "source/data/visuals-numbers-17-20.json",
+        "source/data/visuals-numbers-21-24.json",
+        "source/data/visuals-numbers-25-28.json",
+        "source/data/visuals-numbers-29-32.json",
+        "source/data/visuals-numbers-33-36.json",
+        "source/numbers-chapters/01.md",
+        "source/numbers-chapters/02.md",
+        "source/numbers-chapters/03.md",
+        "source/numbers-chapters/04.md",
+        "source/numbers-chapters/05.md",
+        "source/numbers-chapters/06.md",
+        "source/numbers-chapters/07.md",
+        "source/numbers-chapters/08.md",
+        "source/numbers-chapters/09.md",
+        "source/numbers-chapters/10.md",
+        "source/numbers-chapters/11.md",
+        "source/numbers-chapters/12.md",
+        "source/numbers-chapters/13.md",
+        "source/numbers-chapters/14.md",
+        "source/numbers-chapters/15.md",
+        "source/numbers-chapters/16.md",
+        "source/numbers-chapters/17.md",
+        "source/numbers-chapters/18.md",
+        "source/numbers-chapters/19.md",
+        "source/numbers-chapters/20.md",
+        "source/numbers-chapters/21.md",
+        "source/numbers-chapters/22.md",
+        "source/numbers-chapters/23.md",
+        "source/numbers-chapters/24.md",
+        "source/numbers-chapters/25.md",
+        "source/numbers-chapters/26.md",
+        "source/numbers-chapters/27.md",
+        "source/numbers-chapters/28.md",
+        "source/numbers-chapters/29.md",
+        "source/numbers-chapters/30.md",
+        "source/numbers-chapters/31.md",
+        "source/numbers-chapters/32.md",
+        "source/numbers-chapters/33.md",
+        "source/numbers-chapters/34.md",
+        "source/numbers-chapters/35.md",
+        "source/numbers-chapters/36.md"
+      ],
+      "source_handoff_copy": "docs/handoffs/04-numbers-author.md"
+    },
+    "deuteronomy": {
+      "branch": "book/05-deuteronomy",
+      "source_head": "872ece9d612addceff31261c4e722915518db824",
+      "merge_base": "b95c1a6fd75c8ba461b06b26a108d60211a8baae",
+      "branch_paths": [
+        "assets/deuteronomy-01-04-covenant-journey.svg",
+        "assets/paintings/deuteronomy-01.jpg",
+        "assets/paintings/deuteronomy-02.jpg",
+        "assets/paintings/deuteronomy-03.jpg",
+        "assets/paintings/deuteronomy-04.jpg",
+        "docs/handoffs/05-deuteronomy.md",
+        "source/data/artwork-plan-deuteronomy-01-04.json",
+        "source/data/artwork-plan-deuteronomy-05-08.json",
+        "source/data/artwork-plan-deuteronomy-09-12.json",
+        "source/data/artwork-plan-deuteronomy-13-16.json",
+        "source/data/artwork-plan-deuteronomy-17-20.json",
+        "source/data/artwork-plan-deuteronomy-21-24.json",
+        "source/data/artwork-plan-deuteronomy-25-28.json",
+        "source/data/artwork-plan-deuteronomy-29-32.json",
+        "source/data/artwork-plan-deuteronomy-33-34.json",
+        "source/data/artwork-validation-deuteronomy-01-04.json",
+        "source/data/comparison-deuteronomy-01-04.json",
+        "source/data/deuteronomy-audit-01-04.json",
+        "source/data/deuteronomy-audit-05-08.json",
+        "source/data/deuteronomy-audit-09-12.json",
+        "source/data/deuteronomy-audit-13-16.json",
+        "source/data/deuteronomy-audit-17-20.json",
+        "source/data/deuteronomy-audit-21-24.json",
+        "source/data/deuteronomy-audit-25-28.json",
+        "source/data/deuteronomy-audit-29-32.json",
+        "source/data/deuteronomy-audit-33-34.json",
+        "source/data/prophecy-deuteronomy-01-04.json",
+        "source/data/prophecy-deuteronomy-05-08.json",
+        "source/data/prophecy-deuteronomy-09-12.json",
+        "source/data/prophecy-deuteronomy-13-16.json",
+        "source/data/prophecy-deuteronomy-17-20.json",
+        "source/data/prophecy-deuteronomy-21-24.json",
+        "source/data/prophecy-deuteronomy-25-28.json",
+        "source/data/prophecy-deuteronomy-29-32.json",
+        "source/data/prophecy-deuteronomy-33-34.json",
+        "source/data/research-deuteronomy-01-04.json",
+        "source/data/research-deuteronomy-05-08.json",
+        "source/data/research-deuteronomy-09-12.json",
+        "source/data/research-deuteronomy-13-16.json",
+        "source/data/research-deuteronomy-17-20.json",
+        "source/data/research-deuteronomy-21-24.json",
+        "source/data/research-deuteronomy-25-28.json",
+        "source/data/research-deuteronomy-29-32.json",
+        "source/data/research-deuteronomy-33-34.json",
+        "source/data/review-deuteronomy-01-04.json",
+        "source/data/visuals-deuteronomy-01-04.json",
+        "source/data/visuals-deuteronomy-05-08.json",
+        "source/data/visuals-deuteronomy-09-12.json",
+        "source/data/visuals-deuteronomy-13-16.json",
+        "source/data/visuals-deuteronomy-17-20.json",
+        "source/data/visuals-deuteronomy-21-24.json",
+        "source/data/visuals-deuteronomy-25-28.json",
+        "source/data/visuals-deuteronomy-29-32.json",
+        "source/data/visuals-deuteronomy-33-34.json",
+        "source/deuteronomy-chapters/01.md",
+        "source/deuteronomy-chapters/02.md",
+        "source/deuteronomy-chapters/03.md",
+        "source/deuteronomy-chapters/04.md",
+        "source/deuteronomy-chapters/05.md",
+        "source/deuteronomy-chapters/06.md",
+        "source/deuteronomy-chapters/07.md",
+        "source/deuteronomy-chapters/08.md",
+        "source/deuteronomy-chapters/09.md",
+        "source/deuteronomy-chapters/10.md",
+        "source/deuteronomy-chapters/11.md",
+        "source/deuteronomy-chapters/12.md",
+        "source/deuteronomy-chapters/13.md",
+        "source/deuteronomy-chapters/14.md",
+        "source/deuteronomy-chapters/15.md",
+        "source/deuteronomy-chapters/16.md",
+        "source/deuteronomy-chapters/17.md",
+        "source/deuteronomy-chapters/18.md",
+        "source/deuteronomy-chapters/19.md",
+        "source/deuteronomy-chapters/20.md",
+        "source/deuteronomy-chapters/21.md",
+        "source/deuteronomy-chapters/22.md",
+        "source/deuteronomy-chapters/23.md",
+        "source/deuteronomy-chapters/24.md",
+        "source/deuteronomy-chapters/25.md",
+        "source/deuteronomy-chapters/26.md",
+        "source/deuteronomy-chapters/27.md",
+        "source/deuteronomy-chapters/28.md",
+        "source/deuteronomy-chapters/29.md",
+        "source/deuteronomy-chapters/30.md",
+        "source/deuteronomy-chapters/31.md",
+        "source/deuteronomy-chapters/32.md",
+        "source/deuteronomy-chapters/33.md",
+        "source/deuteronomy-chapters/34.md"
+      ],
+      "source_handoff_copy": "docs/handoffs/05-deuteronomy-author.md"
+    },
+    "joshua": {
+      "branch": "book/06-joshua",
+      "source_head": "a187dee10c2ce01bf6b44bade97e4bec50ccd8e8",
+      "merge_base": "b95c1a6fd75c8ba461b06b26a108d60211a8baae",
+      "branch_paths": [
+        "assets/joshua-jordan-memorial-sequence.svg",
+        "assets/paintings/joshua-01.jpg",
+        "assets/paintings/joshua-02.jpg",
+        "assets/paintings/joshua-03.jpg",
+        "assets/paintings/joshua-04.jpg",
+        "docs/handoffs/06-joshua.md",
+        "source/data/artwork-plan-joshua-01-04.json",
+        "source/data/artwork-plan-joshua-05-08.json",
+        "source/data/artwork-plan-joshua-09-12.json",
+        "source/data/artwork-plan-joshua-13-16.json",
+        "source/data/artwork-plan-joshua-17-20.json",
+        "source/data/artwork-plan-joshua-21-24.json",
+        "source/data/artwork-validation-joshua-01-04.json",
+        "source/data/comparison-joshua-01-04.json",
+        "source/data/joshua-audit-01-04.json",
+        "source/data/joshua-audit-05-08.json",
+        "source/data/joshua-audit-09-12.json",
+        "source/data/joshua-audit-13-16.json",
+        "source/data/joshua-audit-17-20.json",
+        "source/data/joshua-audit-21-24.json",
+        "source/data/prophecy-joshua-01-04.json",
+        "source/data/prophecy-joshua-05-08.json",
+        "source/data/prophecy-joshua-09-12.json",
+        "source/data/prophecy-joshua-13-16.json",
+        "source/data/prophecy-joshua-17-20.json",
+        "source/data/prophecy-joshua-21-24.json",
+        "source/data/research-joshua-01-04.json",
+        "source/data/research-joshua-05-08.json",
+        "source/data/research-joshua-09-12.json",
+        "source/data/research-joshua-13-16.json",
+        "source/data/research-joshua-17-20.json",
+        "source/data/research-joshua-21-24.json",
+        "source/data/review-joshua-01-04.json",
+        "source/data/visuals-joshua-01-04.json",
+        "source/data/visuals-joshua-05-08.json",
+        "source/data/visuals-joshua-09-12.json",
+        "source/data/visuals-joshua-13-16.json",
+        "source/data/visuals-joshua-17-20.json",
+        "source/data/visuals-joshua-21-24.json",
+        "source/joshua-chapters/01.md",
+        "source/joshua-chapters/02.md",
+        "source/joshua-chapters/03.md",
+        "source/joshua-chapters/04.md",
+        "source/joshua-chapters/05.md",
+        "source/joshua-chapters/06.md",
+        "source/joshua-chapters/07.md",
+        "source/joshua-chapters/08.md",
+        "source/joshua-chapters/09.md",
+        "source/joshua-chapters/10.md",
+        "source/joshua-chapters/11.md",
+        "source/joshua-chapters/12.md",
+        "source/joshua-chapters/13.md",
+        "source/joshua-chapters/14.md",
+        "source/joshua-chapters/15.md",
+        "source/joshua-chapters/16.md",
+        "source/joshua-chapters/17.md",
+        "source/joshua-chapters/18.md",
+        "source/joshua-chapters/19.md",
+        "source/joshua-chapters/20.md",
+        "source/joshua-chapters/21.md",
+        "source/joshua-chapters/22.md",
+        "source/joshua-chapters/23.md",
+        "source/joshua-chapters/24.md"
+      ],
+      "source_handoff_copy": "docs/handoffs/06-joshua-author.md"
+    },
+    "judges": {
+      "branch": "book/07-judges",
+      "source_head": "8e727aafd5b540a5d4505eb22ad1fb823f172515",
+      "merge_base": "939416a6136bac92840e316a81ddcf6c2f218fe5",
+      "branch_paths": [
+        "docs/handoffs/07-judges-01-04.md",
+        "docs/handoffs/07-judges-05-08.md",
+        "docs/handoffs/07-judges-09-12.md",
+        "docs/handoffs/07-judges-13-16.md",
+        "docs/handoffs/07-judges-17-21.md",
+        "docs/handoffs/07-judges.md",
+        "source/data/artwork-plan-judges-01-04.json",
+        "source/data/artwork-plan-judges-05-08.json",
+        "source/data/artwork-plan-judges-09-12.json",
+        "source/data/artwork-plan-judges-13-16.json",
+        "source/data/artwork-plan-judges-17-21.json",
+        "source/data/judges-audit-01-04.json",
+        "source/data/judges-audit-05-08.json",
+        "source/data/judges-audit-09-12.json",
+        "source/data/judges-audit-13-16.json",
+        "source/data/judges-audit-17-21.json",
+        "source/data/prophecy-judges-01-04.json",
+        "source/data/prophecy-judges-05-08.json",
+        "source/data/prophecy-judges-09-12.json",
+        "source/data/prophecy-judges-13-16.json",
+        "source/data/prophecy-judges-17-21.json",
+        "source/data/research-judges-01-04.json",
+        "source/data/research-judges-05-08.json",
+        "source/data/research-judges-09-12.json",
+        "source/data/research-judges-13-16.json",
+        "source/data/research-judges-17-21.json",
+        "source/data/visuals-judges-01-04.json",
+        "source/data/visuals-judges-05-08.json",
+        "source/data/visuals-judges-09-12.json",
+        "source/data/visuals-judges-13-16.json",
+        "source/data/visuals-judges-17-21.json",
+        "source/judges-chapters/01.md",
+        "source/judges-chapters/02.md",
+        "source/judges-chapters/03.md",
+        "source/judges-chapters/04.md",
+        "source/judges-chapters/05.md",
+        "source/judges-chapters/06.md",
+        "source/judges-chapters/07.md",
+        "source/judges-chapters/08.md",
+        "source/judges-chapters/09.md",
+        "source/judges-chapters/10.md",
+        "source/judges-chapters/11.md",
+        "source/judges-chapters/12.md",
+        "source/judges-chapters/13.md",
+        "source/judges-chapters/14.md",
+        "source/judges-chapters/15.md",
+        "source/judges-chapters/16.md",
+        "source/judges-chapters/17.md",
+        "source/judges-chapters/18.md",
+        "source/judges-chapters/19.md",
+        "source/judges-chapters/20.md",
+        "source/judges-chapters/21.md"
+      ],
+      "source_handoff_copy": null
+    }
+  },
+  "open_pr_at_start": [
+    {
+      "number": 3,
+      "branch": "docs/painted-atlas-v1",
+      "head": "0183157f789c8561a362081a8da187958d96b794"
+    }
+  ],
+  "painted_atlas_merge": {
+    "branch": "main",
+    "commit": "00591f920c70f1fe9a116a9337f6fd79a685de47",
+    "parents": [
+      "939416a6136bac92840e316a81ddcf6c2f218fe5",
+      "d91fe0713c557c0465b465bddb785ab78c256c59"
+    ],
+    "verified_tree": {
+      "entries": 710,
+      "sha256": "457f6cd3cb5c8f98c6687c93d3feee9951e4199d6a4a0f39cb5b63c6b6ecf990",
+      "tree": "e2ee06dbdeb236a268bc9d016cdaf34321cdd082"
+    },
+    "changed_blob_count": 49,
+    "all_changed_path_bytes_matched": true,
+    "pr": 3,
+    "merged": true,
+    "change_count": 49,
+    "merge_method": "merge",
+    "expected_head": "d91fe0713c557c0465b465bddb785ab78c256c59",
+    "merged_files_verified": [
+      {
+        "path": "AGENTS.md",
+        "mode": "100644",
+        "blob": "9bf6250c9f43b0ae396ff385ff9c19f441813c63",
+        "bytes": 7767,
+        "sha256": "2580322ac3a475b0a87b726ff13bfc7bdbec2c36ed0d998be46a660aaa3081b5"
+      },
+      {
+        "path": "README.md",
+        "mode": "100644",
+        "blob": "20b577b53b226e697750e82e5cfa821653f9c4db",
+        "bytes": 10437,
+        "sha256": "f7ec26c415e59f9d15ab8f7d7b7a060bba43906576f7dd35635208ab119aaaae"
+      },
+      {
+        "path": "docs/PROJECT-CONTEXT.md",
+        "mode": "100644",
+        "blob": "7c66063e5a0de82a5b623ecfe9f30a6abe249cd7",
+        "bytes": 70505,
+        "sha256": "64e852478daa09fc77fc09f749936082d02fad1d114ea97ce1e046b17fd4edda"
+      },
+      {
+        "path": "docs/STATUS.md",
+        "mode": "100644",
+        "blob": "ce3163f09e064e5caa61ad6138d67bb5ada81c43",
+        "bytes": 72974,
+        "sha256": "71091f4073ec70ad017088d1b0574c8fb98d390cc3e1e1a0a2e886da9bd36922"
+      },
+      {
+        "path": "docs/handoffs/maps.md",
+        "mode": "100644",
+        "blob": "c75375caca0ac6cf88a0da07ebb2f94b460faf5e",
+        "bytes": 8251,
+        "sha256": "c597d27c2cdc99965ce2a838f48040c20c308779e197083c29e9ac081cc23c77"
+      },
+      {
+        "path": "docs/maps/STYLE-GUIDE.md",
+        "mode": "100644",
+        "blob": "7d4c2097927c9bda6925846221773d528223dfbf",
+        "bytes": 19882,
+        "sha256": "356845ba920587040d1b366666847f817468b26b689749e601ab4363401b635c"
+      },
+      {
+        "path": "docs/qa/painted-atlas-v1-recording.json",
+        "mode": "100644",
+        "blob": "4b4809c84b7cb92e72eaea2fdc3a45c4dc01b994",
+        "bytes": 3342,
+        "sha256": "fdb521785b653ff14616a6cb44d52dd01f78f69cbafff0a655525647836d5d93"
+      },
+      {
+        "path": "source/ASSET-CREDITS.md",
+        "mode": "100644",
+        "blob": "ccf797ebb470a89fa18d3097411cae42763207a4",
+        "bytes": 5561,
+        "sha256": "f8f2a2e89b6467f0258e49bbb226dd96aa376174fa42fb653a330bffb0102f70"
+      },
+      {
+        "path": "source/maps/painted-atlas-v1/README.md",
+        "mode": "100644",
+        "blob": "56909f1748d7ff8636b07e0cdb37fce81c7ae0e6",
+        "bytes": 8696,
+        "sha256": "ad1496006589086a8306072347e29bf497ad5668dee30fdbfd9d469245cc153b"
+      },
+      {
+        "path": "source/maps/painted-atlas-v1/fonts/DejaVuSerif-Bold.ttf",
+        "mode": "100644",
+        "blob": "d683eb282bc0e2ae21f0d45f47b639e400f295ac",
+        "bytes": 355692,
+        "sha256": "c3753f2ed6bc673f15846dc45addbeb3b9c872f32fb18fd53a21f1bef1ed7676"
+      },
+      {
+        "path": "source/maps/painted-atlas-v1/fonts/DejaVuSerif-BoldItalic.ttf",
+        "mode": "100644",
+        "blob": "b4831f76548d5e8be363827f5b6dcf8e869a6f8c",
+        "bytes": 347064,
+        "sha256": "d93efec7a9d2e826768d1a2ee95b95870e15e29599a84f3484af1de1cec2e181"
+      },
+      {
+        "path": "source/maps/painted-atlas-v1/fonts/DejaVuSerif-Italic.ttf",
+        "mode": "100644",
+        "blob": "45b508b829b3ccf15b22d646e40e681d2f67ddda",
+        "bytes": 345612,
+        "sha256": "3e7994fbc54fa10ce3352a42d548fadd7d9cadb69cb1109bc9d960f6dac57f04"
+      },
+      {
+        "path": "source/maps/painted-atlas-v1/fonts/DejaVuSerif.ttf",
+        "mode": "100644",
+        "blob": "39dd3946d3d06442d8d25556e7c1c37663893688",
+        "bytes": 379740,
+        "sha256": "107244956e9962b9e96faccdc551825e0ae0898ae13737133e1b921a2fd35ffa"
+      },
+      {
+        "path": "source/maps/painted-atlas-v1/fonts/LICENSE_DEJAVU",
+        "mode": "100644",
+        "blob": "254e2cc42a6d0135cccf2047768b9e44f25e666f",
+        "bytes": 4816,
+        "sha256": "d75938dec098f06f0ac3c00853065d94f020be1c3c62ef1dc2975ba15b4d9b0e"
+      },
+      {
+        "path": "source/maps/painted-atlas-v1/generator/build_html.py",
+        "mode": "100644",
+        "blob": "83f2858b87b150825915422c61842c095fb54f09",
+        "bytes": 14616,
+        "sha256": "0b48510546347736c895a92c58bd4cd1af068f22d87ea5d079f511d42cd3b320"
+      },
+      {
+        "path": "source/maps/painted-atlas-v1/generator/build_map.py",
+        "mode": "100644",
+        "blob": "db6a75aeb7a8c31fb115de04edf7ed0fc51c937d",
+        "bytes": 17952,
+        "sha256": "00266f3078dff5acfdc4441d403e5c8f2654097cec583a65d79eb5d6f3de5cd1"
+      },
+      {
+        "path": "source/maps/painted-atlas-v1/generator/data/gmrt-exodus-1000m.asc",
+        "mode": "100644",
+        "blob": "6e242359cc752ca228e4beb7178e245ea4dcac80",
+        "bytes": 9117613,
+        "sha256": "b9a5b205e85f1e7e35f3d585f24a7d035a8d6ff4f30f0a8f7dabd9c7a939c5d9"
+      },
+      {
+        "path": "source/maps/painted-atlas-v1/generator/data/gmrt-exodus-source.json",
+        "mode": "100644",
+        "blob": "22ad69851c580ea795f0d8eba688a021a9b76329",
+        "bytes": 1887,
+        "sha256": "5b837bc0cd07c59e24060c08dfdd75c46f1698dbe1c78f1eb3f5aeb0f87379d0"
+      },
+      {
+        "path": "source/maps/painted-atlas-v1/generator/data/naturalearth-downloads.json",
+        "mode": "100644",
+        "blob": "90961b3be02d76b8bfe99c5485fd0548cc616d4a",
+        "bytes": 711,
+        "sha256": "adea5683d1ffc9c3247bea3787f3336c625efc335146ba6351ced7183ee1cff1"
+      },
+      {
+        "path": "source/maps/painted-atlas-v1/generator/data/ne_10m_lakes/ne_10m_lakes.README.html",
+        "mode": "100644",
+        "blob": "ed5728c9886ace21f68d55dbeeff863b75c9acd2",
+        "bytes": 45753,
+        "sha256": "a5832c49127848fa7ecd16ef3a6b708464249f16d4689596a64fd3988f0731ce"
+      },
+      {
+        "path": "source/maps/painted-atlas-v1/generator/data/ne_10m_lakes/ne_10m_lakes.VERSION.txt",
+        "mode": "100644",
+        "blob": "8260c8642285f9f1312eb293181c8b1239a8d7aa",
+        "bytes": 7,
+        "sha256": "30d0ad7c0f48ffeaaf390112b5b95823c7efa1da3ee5abc116eb481989340b58"
+      },
+      {
+        "path": "source/maps/painted-atlas-v1/generator/data/ne_10m_lakes/ne_10m_lakes.cpg",
+        "mode": "100644",
+        "blob": "3ad133c048f2189041151425a73485649e6c32c0",
+        "bytes": 5,
+        "sha256": "3ad3031f5503a4404af825262ee8232cc04d4ea6683d42c5dd0a2f2a27ac9824"
+      },
+      {
+        "path": "source/maps/painted-atlas-v1/generator/data/ne_10m_lakes/ne_10m_lakes.dbf",
+        "mode": "100644",
+        "blob": "1baa3102f0d77114414ea74165470b2ed29b4f49",
+        "bytes": 9993116,
+        "sha256": "0edaa87f76c2221c986f0796ce0b54b1c418e9032afba46f8e302edc41193495"
+      },
+      {
+        "path": "source/maps/painted-atlas-v1/generator/data/ne_10m_lakes/ne_10m_lakes.prj",
+        "mode": "100644",
+        "blob": "f45cbadf0074d8b7b2669559a93bc50bb95f82d4",
+        "bytes": 145,
+        "sha256": "a02a27b1d1982c8516d83398e85a3c8b1aef1713c13ef4d84d7bde17430c07c4"
+      },
+      {
+        "path": "source/maps/painted-atlas-v1/generator/data/ne_10m_lakes/ne_10m_lakes.shp",
+        "mode": "100644",
+        "blob": "c4f040717819562d38decb5a7a01fcf2d379a708",
+        "bytes": 2682580,
+        "sha256": "11064fa55ed91b56a0d86733643c1a5bfcc137fdf044e83f471978a5b86617e1"
+      },
+      {
+        "path": "source/maps/painted-atlas-v1/generator/data/ne_10m_lakes/ne_10m_lakes.shx",
+        "mode": "100644",
+        "blob": "3dcd2b558e1f41bc3ff9328ccfef4d5a059571f8",
+        "bytes": 10940,
+        "sha256": "a11ffb02e862b6c4ec8c015e6e0c70502f21bc71dcd79312b8dbc676f7e4c557"
+      },
+      {
+        "path": "source/maps/painted-atlas-v1/generator/data/ne_10m_land/ne_10m_land.README.html",
+        "mode": "100644",
+        "blob": "7d2311895234d2d95917a58f41bc20f1fd412987",
+        "bytes": 37096,
+        "sha256": "f22176c0b44403fd7b7381a404562007a595c477ca72d23d9b7ed3949e948b12"
+      },
+      {
+        "path": "source/maps/painted-atlas-v1/generator/data/ne_10m_land/ne_10m_land.VERSION.txt",
+        "mode": "100644",
+        "blob": "d7445e2db958606420a0e4b2267da63054668fc4",
+        "bytes": 7,
+        "sha256": "548358969090d629b41888f5fe664ac31b7203dfd849f7c1ef820ac055b62191"
+      },
+      {
+        "path": "source/maps/painted-atlas-v1/generator/data/ne_10m_land/ne_10m_land.cpg",
+        "mode": "100644",
+        "blob": "3ad133c048f2189041151425a73485649e6c32c0",
+        "bytes": 5,
+        "sha256": "3ad3031f5503a4404af825262ee8232cc04d4ea6683d42c5dd0a2f2a27ac9824"
+      },
+      {
+        "path": "source/maps/painted-atlas-v1/generator/data/ne_10m_land/ne_10m_land.dbf",
+        "mode": "100644",
+        "blob": "56e8b78412abfd51fd3f6b7fcaf146d135f422fc",
+        "bytes": 350,
+        "sha256": "e422520372e65c6fb8220888580e5331d04699bcd71c27e53ad42e241a531cbd"
+      },
+      {
+        "path": "source/maps/painted-atlas-v1/generator/data/ne_10m_land/ne_10m_land.prj",
+        "mode": "100644",
+        "blob": "f45cbadf0074d8b7b2669559a93bc50bb95f82d4",
+        "bytes": 145,
+        "sha256": "a02a27b1d1982c8516d83398e85a3c8b1aef1713c13ef4d84d7bde17430c07c4"
+      },
+      {
+        "path": "source/maps/painted-atlas-v1/generator/data/ne_10m_land/ne_10m_land.shp",
+        "mode": "100644",
+        "blob": "6dd25a1c5bc7f97b2a2d711d6ea83451312d99af",
+        "bytes": 7166824,
+        "sha256": "4cad3a49bc75c1a4c2f3d7efae04f2f8e63151c96764b2658effabf524331fa6"
+      },
+      {
+        "path": "source/maps/painted-atlas-v1/generator/data/ne_10m_land/ne_10m_land.shx",
+        "mode": "100644",
+        "blob": "1e969da09d853bff98089b91ac9d5f21d2a5473d",
+        "bytes": 188,
+        "sha256": "f3b02a190c3020eeafd0f48de982619826b57ecd853cbc68e4fc049652891a04"
+      },
+      {
+        "path": "source/maps/painted-atlas-v1/generator/data/ne_10m_rivers_lake_centerlines/ne_10m_rivers_lake_centerlines.README.html",
+        "mode": "100644",
+        "blob": "5a09429faeaca7a7bde13b00aec1677f5939bc6e",
+        "bytes": 48596,
+        "sha256": "611c5c993f7fa7495f4c78046df9d97db244533ccfd2f0f80746d27c97db9891"
+      },
+      {
+        "path": "source/maps/painted-atlas-v1/generator/data/ne_10m_rivers_lake_centerlines/ne_10m_rivers_lake_centerlines.VERSION.txt",
+        "mode": "100644",
+        "blob": "8260c8642285f9f1312eb293181c8b1239a8d7aa",
+        "bytes": 7,
+        "sha256": "30d0ad7c0f48ffeaaf390112b5b95823c7efa1da3ee5abc116eb481989340b58"
+      },
+      {
+        "path": "source/maps/painted-atlas-v1/generator/data/ne_10m_rivers_lake_centerlines/ne_10m_rivers_lake_centerlines.cpg",
+        "mode": "100644",
+        "blob": "3ad133c048f2189041151425a73485649e6c32c0",
+        "bytes": 5,
+        "sha256": "3ad3031f5503a4404af825262ee8232cc04d4ea6683d42c5dd0a2f2a27ac9824"
+      },
+      {
+        "path": "source/maps/painted-atlas-v1/generator/data/ne_10m_rivers_lake_centerlines/ne_10m_rivers_lake_centerlines.dbf",
+        "mode": "100644",
+        "blob": "890c058069e75c7c83e1ba56bb63cc31a0196a03",
+        "bytes": 1991273,
+        "sha256": "68079fde5fde6167d0c7c4f03e498164badcc3b687a93c436278ade83882b564"
+      },
+      {
+        "path": "source/maps/painted-atlas-v1/generator/data/ne_10m_rivers_lake_centerlines/ne_10m_rivers_lake_centerlines.prj",
+        "mode": "100644",
+        "blob": "f45cbadf0074d8b7b2669559a93bc50bb95f82d4",
+        "bytes": 145,
+        "sha256": "a02a27b1d1982c8516d83398e85a3c8b1aef1713c13ef4d84d7bde17430c07c4"
+      },
+      {
+        "path": "source/maps/painted-atlas-v1/generator/data/ne_10m_rivers_lake_centerlines/ne_10m_rivers_lake_centerlines.shp",
+        "mode": "100644",
+        "blob": "ea59691f0fe56cec8ad816cef34b1e73ba04d87b",
+        "bytes": 4208092,
+        "sha256": "f9a1cf6d9f58c0a6f182a7f25771a03e0a48026253d4484aab782b2586354d78"
+      },
+      {
+        "path": "source/maps/painted-atlas-v1/generator/data/ne_10m_rivers_lake_centerlines/ne_10m_rivers_lake_centerlines.shx",
+        "mode": "100644",
+        "blob": "b226ab5028e97b7b994ec0d094a4d408f42e802d",
+        "bytes": 11884,
+        "sha256": "ab7b792de019d3a49ab1dd9960249c367cc94e43b8d5f577732892ec6107a3b2"
+      },
+      {
+        "path": "source/maps/painted-atlas-v1/generator/data/projection-independent-check.json",
+        "mode": "100644",
+        "blob": "8d95fe07777f036f26b465b5e06dec02caef7459",
+        "bytes": 846,
+        "sha256": "b375efafcf4468292356b3df6fefe0e4997ebaea7cf3a12d7d3ce771567323f5"
+      },
+      {
+        "path": "source/maps/painted-atlas-v1/output/exodus-map-sample.html",
+        "mode": "100644",
+        "blob": "3013cf5c2d45fef5e3f975a25ed61f28ed9be4d8",
+        "bytes": 2390210,
+        "sha256": "98d26ed1740f1c21eab6ef2ac2d380fccedeb831c562c15a5117941be4254aca"
+      },
+      {
+        "path": "source/maps/painted-atlas-v1/output/exodus-map-sample.png",
+        "mode": "100644",
+        "blob": "9cf0c3ea3cde22c9c5d6754dda0089fd41111b64",
+        "bytes": 5535740,
+        "sha256": "5138b86c9fbf8b1efd2d647d83d8645b17dd09acc4c4434171cc25fee3e8696a"
+      },
+      {
+        "path": "source/maps/painted-atlas-v1/output/exodus-map-sample.svg",
+        "mode": "100644",
+        "blob": "71483e8a447f6d34e16491cdfd83e4c61c2b220f",
+        "bytes": 2372130,
+        "sha256": "a174347e90b12757f4ec3e17182196c5d316405d98667fd0cf968924ad186cee"
+      },
+      {
+        "path": "source/maps/painted-atlas-v1/output/exodus-map-sites.json",
+        "mode": "100644",
+        "blob": "dcbecc6d86822288f9f2a33bab3fabfccabadf94",
+        "bytes": 4035,
+        "sha256": "cdc6192b7416d62929ce45ac1aba97147df45f7b6260f9359db62ca834b1e85d"
+      },
+      {
+        "path": "source/maps/painted-atlas-v1/output/exodus-map-verification.json",
+        "mode": "100644",
+        "blob": "38f3873f65135dd2e4351783f4bc4b5fd29e85a6",
+        "bytes": 1637,
+        "sha256": "5b6f524d9773cac0073b2650a5df8beb8b271808eb0bc088b0664f9fde4e1cf2"
+      },
+      {
+        "path": "source/maps/painted-atlas-v1/reference-manifest.json",
+        "mode": "100644",
+        "blob": "f8eb9544995156d8331c083e828d4ce62c37abb9",
+        "bytes": 6808,
+        "sha256": "c7fe8dbab42595decd54460581963a9a891f649a8456e8d2b4c1ed6b956cf4d8"
+      },
+      {
+        "path": "source/maps/painted-atlas-v1/requirements.txt",
+        "mode": "100644",
+        "blob": "2052510fa6a392aa1e6ce1b64904beb8771b57ca",
+        "bytes": 89,
+        "sha256": "89cc14b4fa3acb5b840a94928bc99bd64d05abe28502cc03fde00e622dc7fb1d"
+      },
+      {
+        "path": "source/maps/painted-atlas-v1/style-reference.json",
+        "mode": "100644",
+        "blob": "dd4878c7cfe75ebf12eecae7188da91a9e8f94f1",
+        "bytes": 5930,
+        "sha256": "b786fe55f5e3edc46076b81216853f730590f278f6387e3b228599c97a4cdfc0"
+      }
+    ]
+  },
+  "painted_atlas_preservation": {
+    "original_pr": 3,
+    "original_head": "0183157f789c8561a362081a8da187958d96b794",
+    "starting_main": "939416a6136bac92840e316a81ddcf6c2f218fe5",
+    "common_ancestor": "58611adb554a9f019bb5d9939a6bee2d27821c75",
+    "original_changed_paths": 49,
+    "added_or_merged_paths": 49,
+    "manifest_files_verified": 40,
+    "manifest_bytes_verified": 47102179,
+    "preserved_manifest_sha256": "c7fe8dbab42595decd54460581963a9a891f649a8456e8d2b4c1ed6b956cf4d8",
+    "exact_preserved_reference_paths": [
+      "README.md",
+      "fonts/DejaVuSerif-Bold.ttf",
+      "fonts/DejaVuSerif-BoldItalic.ttf",
+      "fonts/DejaVuSerif-Italic.ttf",
+      "fonts/DejaVuSerif.ttf",
+      "fonts/LICENSE_DEJAVU",
+      "generator/build_html.py",
+      "generator/build_map.py",
+      "generator/data/gmrt-exodus-1000m.asc",
+      "generator/data/gmrt-exodus-source.json",
+      "generator/data/naturalearth-downloads.json",
+      "generator/data/ne_10m_lakes/ne_10m_lakes.README.html",
+      "generator/data/ne_10m_lakes/ne_10m_lakes.VERSION.txt",
+      "generator/data/ne_10m_lakes/ne_10m_lakes.cpg",
+      "generator/data/ne_10m_lakes/ne_10m_lakes.dbf",
+      "generator/data/ne_10m_lakes/ne_10m_lakes.prj",
+      "generator/data/ne_10m_lakes/ne_10m_lakes.shp",
+      "generator/data/ne_10m_lakes/ne_10m_lakes.shx",
+      "generator/data/ne_10m_land/ne_10m_land.README.html",
+      "generator/data/ne_10m_land/ne_10m_land.VERSION.txt",
+      "generator/data/ne_10m_land/ne_10m_land.cpg",
+      "generator/data/ne_10m_land/ne_10m_land.dbf",
+      "generator/data/ne_10m_land/ne_10m_land.prj",
+      "generator/data/ne_10m_land/ne_10m_land.shp",
+      "generator/data/ne_10m_land/ne_10m_land.shx",
+      "generator/data/ne_10m_rivers_lake_centerlines/ne_10m_rivers_lake_centerlines.README.html",
+      "generator/data/ne_10m_rivers_lake_centerlines/ne_10m_rivers_lake_centerlines.VERSION.txt",
+      "generator/data/ne_10m_rivers_lake_centerlines/ne_10m_rivers_lake_centerlines.cpg",
+      "generator/data/ne_10m_rivers_lake_centerlines/ne_10m_rivers_lake_centerlines.dbf",
+      "generator/data/ne_10m_rivers_lake_centerlines/ne_10m_rivers_lake_centerlines.prj",
+      "generator/data/ne_10m_rivers_lake_centerlines/ne_10m_rivers_lake_centerlines.shp",
+      "generator/data/ne_10m_rivers_lake_centerlines/ne_10m_rivers_lake_centerlines.shx",
+      "generator/data/projection-independent-check.json",
+      "output/exodus-map-sample.html",
+      "output/exodus-map-sample.png",
+      "output/exodus-map-sample.svg",
+      "output/exodus-map-sites.json",
+      "output/exodus-map-verification.json",
+      "requirements.txt",
+      "style-reference.json"
+    ],
+    "conflicts_resolved": [
+      "docs/PROJECT-CONTEXT.md",
+      "docs/STATUS.md"
+    ],
+    "resolution": "Keep all earlier main checkpoint bytes as suffix and prepend the PR’s map guidance; ordinary three-way merging preserves both additions to AGENTS.md."
+  },
+  "painted_atlas_independent_review": {
+    "status": "PASS",
+    "reviewer": "/root/review_deu",
+    "date": "2026-12-07",
+    "reviewed_operation": "Read-only independent inspection of PR 3 conflict-resolution preview; no remote ref update, PR change, or release operation.",
+    "main": "939416a6136bac92840e316a81ddcf6c2f218fe5",
+    "pr": "0183157f789c8561a362081a8da187958d96b794",
+    "merge_base": "58611adb554a9f019bb5d9939a6bee2d27821c75",
+    "reviewed_tree": "e2ee06dbdeb236a268bc9d016cdaf34321cdd082",
+    "paths_changed": 49,
+    "new_paths": 44,
+    "retained_verbatim_pr_paths": 46,
+    "preserved_main_paths_outside_pr": 661,
+    "shared_text_resolutions": {
+      "AGENTS.md": {
+        "main_sha256": "de41c53e1588513c7cab05b3371fe2d61175f416abb9a9fa17febeaad7e1e734",
+        "preview_sha256": "2580322ac3a475b0a87b726ff13bfc7bdbec2c36ed0d998be46a660aaa3081b5",
+        "original_pr_insertion_sha256": "9cf1676cc1d7340469e2f4d5a8df811f401968a3f66ca1abde99d4fcc2de819a"
+      },
+      "docs/PROJECT-CONTEXT.md": {
+        "main_sha256": "544567b6df9bb3492be00b98ddf7a8e7f480e319a7f7373640871ef15a619c1e",
+        "preview_sha256": "64e852478daa09fc77fc09f749936082d02fad1d114ea97ce1e046b17fd4edda",
+        "original_pr_insertion_sha256": "ee8992b055c2b6ece24f962a898a4d8d0a2ccb0cb8eff2b6f018de921f2f9e7d"
+      },
+      "docs/STATUS.md": {
+        "main_sha256": "6b4db54ab74ef8b88b32c7b6e0959c1703f58194f332e59a063d9f6fb9f6cbf8",
+        "preview_sha256": "71091f4073ec70ad017088d1b0574c8fb98d390cc3e1e1a0a2e886da9bd36922",
+        "original_pr_insertion_sha256": "26b04b3a7ede6d9d42580a4dd39ca65ddb74cb1953a92b1658a86dabd540b3cc"
+      }
+    },
+    "source_and_handoffs": "Every main entry outside the old PR delta retains its original Git mode and object ID. All earlier handoff bytes, manuscript and artwork source paths and checkpoint records remain available.",
+    "previous_handoff_blobs": {
+      "docs/handoffs/00-coordination.md": "3e3b00e97c4b2f8ba1bee4bd1d1acd011272c17c",
+      "docs/handoffs/04-numbers.md": "e5c9bd3187d957d3e660703959ed135f0eaa6a7e",
+      "docs/handoffs/05-deuteronomy.md": "9e306d1359cc1ec62ecc54738dda79a6fc47b133",
+      "docs/handoffs/06-joshua.md": "fd5aa77a754026b10b0e7312fcb1d6ab5bf860b2",
+      "docs/handoffs/TEMPLATE.md": "7115ec39a352b6cff129efaf9f5709159b861817"
+    },
+    "unmodified_subtrees_or_evidence": {
+      "source/data": "d5000e62e378045de7a12ff62435ebc72610761b",
+      "source/scripts": "6189857256c2683f0d8e49a01d68e21b087593ca",
+      "source/books": "47ddf7e2e558feca8ec11206359f956822f607dc",
+      "assets": "56a26e95896ba7294cdc51d99b9ffec97c5a8ab2",
+      "docs/qa/chapter-expansion-21-24-2026-12-07.json": "43bbd79f510bf3c20eacb2627858d71ed2c27a72"
+    },
+    "source_manifest": {
+      "path": "source/maps/painted-atlas-v1/reference-manifest.json",
+      "sha256": "c7fe8dbab42595decd54460581963a9a891f649a8456e8d2b4c1ed6b956cf4d8",
+      "verified_files": 40,
+      "verified_bytes": 47102179,
+      "accepted_output_hashes": {
+        "output/exodus-map-sample.html": "98d26ed1740f1c21eab6ef2ac2d380fccedeb831c562c15a5117941be4254aca",
+        "output/exodus-map-sample.png": "5138b86c9fbf8b1efd2d647d83d8645b17dd09acc4c4434171cc25fee3e8696a",
+        "output/exodus-map-sample.svg": "a174347e90b12757f4ec3e17182196c5d316405d98667fd0cf968924ad186cee",
+        "output/exodus-map-sites.json": "cdc6192b7416d62929ce45ac1aba97147df45f7b6260f9359db62ca834b1e85d",
+        "output/exodus-map-verification.json": "5b6f524d9773cac0073b2650a5df8beb8b271808eb0bc088b0664f9fde4e1cf2"
+      },
+      "png_pixels": [
+        2640,
+        3113
+      ]
+    },
+    "approved_scope": "The preserved sample, style recipe, projection limits, source attributions, reference fonts and generators document Mark’s 5 December map-style decision. The handoff waits for his requested future subjects, distinguishes proposed and traditional Sinai sites, and places fresh map projection checks with each new map. The historical QA preserves its actual runtime and reproducibility limits. An absent browser or release claim was not elevated to a fresh execution result.",
+    "findings": [],
+    "finding_counts": {
+      "unresolved": 0
+    }
+  },
+  "new_batches": [
+    {
+      "book": "numbers",
+      "chapters": "25-28",
+      "author": "/root/numbers",
+      "independent_reviewer": "/root/review_num",
+      "assigned_mapped_audited_verses": 137,
+      "manuscripts": 4,
+      "study_questions": 32,
+      "complete_markdown_words": 7916,
+      "validation_references": 348,
+      "source_commit": "e42d11b7aa81e66a5342fe15873f6a475870fadc",
+      "evidence": "docs/qa/through-judges/numbers-25-28.json"
+    },
+    {
+      "book": "numbers",
+      "chapters": "29-32",
+      "author": "/root/numbers",
+      "independent_reviewer": "/root/review_num",
+      "assigned_mapped_audited_verses": 152,
+      "manuscripts": 4,
+      "study_questions": 32,
+      "complete_markdown_words": 8252,
+      "validation_references": 348,
+      "source_commit": "5115cb1bcac866f3822c3890220bc47dd0efee70",
+      "evidence": "docs/qa/through-judges/numbers-29-32.json"
+    },
+    {
+      "book": "numbers",
+      "chapters": "33-36",
+      "author": "/root/numbers",
+      "independent_reviewer": "/root/review_num",
+      "assigned_mapped_audited_verses": 132,
+      "manuscripts": 4,
+      "study_questions": 32,
+      "complete_markdown_words": 8289,
+      "validation_references": 344,
+      "source_commit": "f0adceed3592ce7bbf604e798c92a7acdfc50b95",
+      "evidence": "docs/qa/through-judges/numbers-33-36.json"
+    },
+    {
+      "book": "deuteronomy",
+      "chapters": "25-28",
+      "author": "/root/deuteronomy",
+      "independent_reviewer": "/root/review_deu",
+      "assigned_mapped_audited_verses": 132,
+      "manuscripts": 4,
+      "study_questions": 32,
+      "complete_markdown_words": 7527,
+      "validation_references": 312,
+      "source_commit": "fe9279d21658ad633bbca0633dc1f0442c783a50",
+      "evidence": "docs/qa/through-judges/deuteronomy-25-28.json"
+    },
+    {
+      "book": "deuteronomy",
+      "chapters": "29-32",
+      "author": "/root/deuteronomy",
+      "independent_reviewer": "/root/review_deu",
+      "assigned_mapped_audited_verses": 131,
+      "manuscripts": 4,
+      "study_questions": 32,
+      "complete_markdown_words": 7773,
+      "validation_references": 324,
+      "source_commit": "3ef6390e023c70dc50ae67fc18b76659e7638267",
+      "evidence": "docs/qa/through-judges/deuteronomy-29-32.json"
+    },
+    {
+      "book": "deuteronomy",
+      "chapters": "33-34",
+      "author": "/root/deuteronomy",
+      "independent_reviewer": "/root/review_deu",
+      "assigned_mapped_audited_verses": 41,
+      "manuscripts": 2,
+      "study_questions": 16,
+      "complete_markdown_words": 4074,
+      "validation_references": 146,
+      "source_commit": "872ece9d612addceff31261c4e722915518db824",
+      "evidence": "docs/qa/through-judges/deuteronomy-33-34.json"
+    },
+    {
+      "book": "judges",
+      "chapters": "01-04",
+      "author": "/root/joshua",
+      "independent_reviewer": "/root/review_jos",
+      "assigned_mapped_audited_verses": 114,
+      "manuscripts": 4,
+      "study_questions": 32,
+      "complete_markdown_words": 8891,
+      "validation_references": 304,
+      "source_commit": "9b5e68316b52dbbd0b1395e54d598fdfb8d91e04",
+      "evidence": "docs/qa/through-judges/judges-01-04.json"
+    },
+    {
+      "book": "judges",
+      "chapters": "05-08",
+      "author": "/root/joshua",
+      "independent_reviewer": "/root/review_jos",
+      "assigned_mapped_audited_verses": 131,
+      "manuscripts": 4,
+      "study_questions": 32,
+      "complete_markdown_words": 9502,
+      "validation_references": 321,
+      "source_commit": "b48d4f5ac064c24c0f18e8ca17e01944b6265b8c",
+      "evidence": "docs/qa/through-judges/judges-05-08.json"
+    },
+    {
+      "book": "judges",
+      "chapters": "09-12",
+      "author": "/root/review_num",
+      "independent_reviewer": "/root/joshua",
+      "assigned_mapped_audited_verses": 130,
+      "manuscripts": 4,
+      "study_questions": 32,
+      "complete_markdown_words": 8743,
+      "validation_references": 306,
+      "source_commit": "c432397cddb542a3db252a6795d890dcb0835fb0",
+      "evidence": "docs/qa/through-judges/judges-09-12.json"
+    },
+    {
+      "book": "judges",
+      "chapters": "13-16",
+      "author": "/root/review_deu",
+      "independent_reviewer": "/root/review_jos",
+      "assigned_mapped_audited_verses": 96,
+      "manuscripts": 4,
+      "study_questions": 32,
+      "complete_markdown_words": 8168,
+      "validation_references": 299,
+      "source_commit": "4f4f6433278e34ef8c1a70f2ca546a8f89adc301",
+      "evidence": "docs/qa/through-judges/judges-13-16.json"
+    },
+    {
+      "book": "judges",
+      "chapters": "17-21",
+      "author": "/root/review_jos",
+      "independent_reviewer": "/root/deuteronomy",
+      "assigned_mapped_audited_verses": 147,
+      "manuscripts": 5,
+      "study_questions": 40,
+      "complete_markdown_words": 11481,
+      "validation_references": 398,
+      "source_commit": "25592ef39311ca1717426d9cdf13a69eaae47cee",
+      "evidence": "docs/qa/through-judges/judges-17-21.json"
+    }
+  ],
+  "totals": {
+    "new_studies": 43,
+    "new_assigned_verses": 1343,
+    "new_study_questions": 344,
+    "new_complete_markdown_words": 90616,
+    "source_chapters_on_main_by_book": {
+      "Genesis": 50,
+      "Exodus": 40,
+      "Leviticus": 27,
+      "Numbers": 36,
+      "Deuteronomy": 34,
+      "Joshua": 24,
+      "Judges": 21
+    },
+    "source_total": 232,
+    "existing_released_chapters": 117
+  },
+  "preservation": "The accepted Numbers pilot, the separate navigation candidate’s open gates, the historical editorial findings, teacher-source access limits, and the six private-bundle second-copy gaps keep their recorded status. New visual records are plans and new register records are proposals.",
+  "next_range": "Ruth 1–4 after owner review",
+  "next_range_begun": false,
+  "final_receipt": "The containing PR and final main commit are verified after merge and recorded in the external publication receipt."
+}

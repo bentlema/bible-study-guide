@@ -1,0 +1,420 @@
+{
+  "schema_version": 1,
+  "book": "Joshua",
+  "chapters": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "reviewed_source_commit": "5cc7db974e84d3ef628826316a72977967e1aba5",
+  "reviewer": "/root/joshua_review",
+  "author_worker": "/root/joshua_draft",
+  "reviewed": "2026-12-04",
+  "timezone": "America/Boise",
+  "scope": "Independent editorial review of all four complete manuscripts, all 83 assigned immutable KJV verses, every cited manuscript/audit/proposal passage (including whole-chapter shorthand), 257 additional verses, all twenty author-audit findings, four actual source records, six register proposals, four painting plans and the one diagram plan. Read the full preserved Joshua overview and specified Leviticus examples. Checked reading-map/exposition coverage, quoted words, difficult passages, prediction/promise/typology/inference distinctions, source-review claims, canonical overlaps and visual-plan assumptions. Resolved concrete in-scope defects and recorded remaining comparative questions.",
+  "limitations": [
+    "This is an actual independent agent editorial review, distinct from the author audit; it is not a claim of human theological approval, exhaustive scholarly consensus or complete-book approval.",
+    "No Breaker, Missler, Morris or CMI source was newly reviewed; no teacher position, transcript content, audio/video access or credit use is inferred from stored source examples.",
+    "Existing overview and Leviticus examples were read for continuity and format. No fresh audit of all references in the broader overview/examples or the entire canonical register is claimed.",
+    "No original-language manuscript, external ethical commentary, archaeological report, geological model or modern site survey was consulted. Chronology and ethical comparisons remain explicitly deferred.",
+    "Visual plans were reviewed as text only; no painting/SVG was generated or visually inspected. No offline chapter HTML/PDF, private backup/restore, later chapter expansion or full-book integration was done.",
+    "The pilot validator checks assigned structural inputs. It does not read this additional review record or certify interpretation; its fixed pending list still includes independent_editorial_review. That machine label is retained unchanged and is not the status of this separate editorial record."
+  ],
+  "inputs": [
+    {
+      "path": "source/data/TEXT-PCE.txt",
+      "sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5",
+      "scope_read": "All 83 assigned verses and 234 additional verses, exactly listed in scripture_read; original bytes retained."
+    },
+    {
+      "path": "source/books/06-joshua.md",
+      "sha256": "dcc3afae9b25ea76418683cf0767f71a5f04ac9f127d457e9cfcacfef73ac85f",
+      "scope_read": "Entire preserved overview for continuity; no review of all other whole-book overview references is claimed."
+    },
+    {
+      "path": "source/leviticus-chapters/01.md",
+      "sha256": "67b4101773f35cd2d4af69096a692394b0ccfe9d57a3f2aeca20b8a1fd81ac11",
+      "scope_read": "Entire manuscript as organization/style precedent; its teacher notes were not accessed."
+    },
+    {
+      "path": "source/data/leviticus-audit-01-14.json",
+      "sha256": "2a8f8286e8a4d39ac10bcd5c3f0b939052f7570e9a766faa289ce95d397ac0a6",
+      "scope_read": "Chapter 1 and 2 records as audit precedents only."
+    },
+    {
+      "path": "source/data/research-leviticus-early.json",
+      "sha256": "5e33b9354349bcc13af9d15a66e20c05fe2dae68fa1685f3c6a28f1d71786ce4",
+      "scope_read": "First two records LEV-EARLY-KJV and M-LEV-EARLY-SUPPLIED as source-scope examples only; underlying teacher notes not reopened."
+    },
+    {
+      "path": "source/data/artwork-plan.json",
+      "sha256": "8687f3670baa028c4d5020f2a1ba8153bd6ec785e0e05000d0d58a344f850267",
+      "scope_read": "Style and first artwork record for established convention."
+    },
+    {
+      "path": "source/data/leviticus-visuals.json",
+      "sha256": "4fc7689e7ba0adbff6301c0c3050ea97c3ac9815f8cdc1171892283e37916628",
+      "scope_read": "First visual record as diagram schema precedent."
+    },
+    {
+      "path": "source/data/prophecy-register.json",
+      "sha256": "8957f1ad1c238a739ace157d789e3fb7c3d1f96beb53439584f3f0b8c80695c6",
+      "scope_read": "Joshua records P0687–P0696 and Rahab-related P0072/P0372 for overlap/identity inspection; not a new full-register theological audit."
+    },
+    {
+      "path": "source/data/edition-config.json",
+      "sha256": "68d000e54c83dc58f4219a4c4b92bb157054e69f014a5107a68a1f1a43971054",
+      "scope_read": "Read to confirm Joshua remains unregistered; preserved without edits."
+    },
+    {
+      "path": "docs/handoffs/06-joshua.md",
+      "sha256": "721b13a218846c78f7d73fe7f23f7376e29a8fd0bddb3eea778e3f2f324c9520",
+      "scope_read": "Complete original author handoff before ownership entry and corrections."
+    },
+    {
+      "path": "source/joshua-chapters/01.md",
+      "sha256": "b260a1f7eb9d9ef0bf7b52be94e4c944e5aeb824c5a745708769392b068ebdbd",
+      "scope_read": "Entire assigned manuscript or fragment."
+    },
+    {
+      "path": "source/joshua-chapters/02.md",
+      "sha256": "7595b2a17f3282207dd26b2e84aac68afd7ef36bf8753fd43b29e264f2fb49c7",
+      "scope_read": "Entire assigned manuscript or fragment."
+    },
+    {
+      "path": "source/joshua-chapters/03.md",
+      "sha256": "4782632fc5eb10edbf90bf478fb347383d99e9d2af17b21690cc7a03434e8d98",
+      "scope_read": "Entire assigned manuscript or fragment."
+    },
+    {
+      "path": "source/joshua-chapters/04.md",
+      "sha256": "85d351bc3fd52fbd73d51e36c5a69d0d0f867f2cf9927d62f1ac890ec1d8fb91",
+      "scope_read": "Entire assigned manuscript or fragment."
+    },
+    {
+      "path": "source/data/joshua-audit-01-04.json",
+      "sha256": "cfbec139758cd6056545c4bdfa7a1cb631c5f59fab360daa48f0349785fcbcee",
+      "scope_read": "Entire assigned manuscript or fragment."
+    },
+    {
+      "path": "source/data/research-joshua-01-04.json",
+      "sha256": "3eb5a581a1b057b424aee82bbe7c1c92cbc273eae30a2aea04731bcbd22a3ccd",
+      "scope_read": "Entire assigned manuscript or fragment."
+    },
+    {
+      "path": "source/data/prophecy-joshua-01-04.json",
+      "sha256": "7c711283c3b4e5734d3337b736b93d0a20639442a6f33dd319f47d56b7cd5bfd",
+      "scope_read": "Entire assigned manuscript or fragment."
+    },
+    {
+      "path": "source/data/artwork-plan-joshua-01-04.json",
+      "sha256": "717a6e4138331026ad818a0609d9c0a97668456cec12a906c064327665385084",
+      "scope_read": "Entire assigned manuscript or fragment."
+    },
+    {
+      "path": "source/data/visuals-joshua-01-04.json",
+      "sha256": "b0ed6aaada5e339f885413d84800d95705c1090980f36d48d88d4246c0925241",
+      "scope_read": "Entire assigned manuscript or fragment."
+    }
+  ],
+  "scripture_read": [
+    "Exodus 12:1-6",
+    "Exodus 13:8-10",
+    "Exodus 14:1-31",
+    "Exodus 15:14-16",
+    "Exodus 19:10-15",
+    "Exodus 20:16",
+    "Leviticus 1:1-17",
+    "Numbers 4:5-15",
+    "Numbers 32:16-27",
+    "Deuteronomy 3:18-22",
+    "Deuteronomy 6:20-25",
+    "Deuteronomy 31:1-8",
+    "Deuteronomy 31:23",
+    "Deuteronomy 34:5-12",
+    "Joshua 1:1-18",
+    "Joshua 2:1-24",
+    "Joshua 3:1-17",
+    "Joshua 4:1-24",
+    "Joshua 5:10-12",
+    "Joshua 6:1-27",
+    "Joshua 13:1-7",
+    "Joshua 21:43-45",
+    "Joshua 23:1-16",
+    "Psalms 114:1-8",
+    "Matthew 1:1-6",
+    "Matthew 28:18-20",
+    "Luke 22:19-20",
+    "Romans 3:5-8",
+    "1 Corinthians 10:1-4",
+    "Hebrews 4:1-16",
+    "Hebrews 11:30-31",
+    "Hebrews 13:1-25",
+    "James 2:14-26"
+  ],
+  "scripture_read_summary": {
+    "assigned_verses": 83,
+    "additional_verses": 257,
+    "total_unique_verses": 340,
+    "consolidated_ranges": 33,
+    "method": "Original TEXT-PCE.txt bytes decoded as Windows-1252, with the canonical resolver used to inventory actual citations; every emitted verse was read, not merely counted."
+  },
+  "coverage_review": [
+    {
+      "chapter": 1,
+      "verses": 18,
+      "ranges": [
+        "Joshua 1:1-4",
+        "Joshua 1:5-9",
+        "Joshua 1:10-11",
+        "Joshua 1:12-15",
+        "Joshua 1:16-18"
+      ],
+      "assessment": "Every mapped unit has corresponding exposition. Named recipients govern land and prosperity language; presence application and Hebrews rest comparison are distinguished from transferring the territorial commission."
+    },
+    {
+      "chapter": 2,
+      "verses": 24,
+      "ranges": [
+        "Joshua 2:1-7",
+        "Joshua 2:8-11",
+        "Joshua 2:12-14",
+        "Joshua 2:15-21",
+        "Joshua 2:22-24"
+      ],
+      "assessment": "Every mapped unit is treated. Corrected who supplies the pursuit direction. Faith/action commendation, human rescue oath, scarlet sign and genealogical connection remain separately classified; the ethical comparison is deferred."
+    },
+    {
+      "chapter": 3,
+      "verses": 17,
+      "ranges": [
+        "Joshua 3:1-4",
+        "Joshua 3:5-6",
+        "Joshua 3:7-8",
+        "Joshua 3:9-13",
+        "Joshua 3:14-17"
+      ],
+      "assessment": "Every mapped unit is treated. Next-day wonders, leadership confirmation and water-stoppage forecast have actual fulfillment passages. No baptism/rapture forecast, precise modern route or natural mechanism is made explicit by inference."
+    },
+    {
+      "chapter": 4,
+      "verses": 24,
+      "ranges": [
+        "Joshua 4:1-7",
+        "Joshua 4:8-9",
+        "Joshua 4:10-14",
+        "Joshua 4:15-18",
+        "Joshua 4:19-24"
+      ],
+      "assessment": "Every mapped unit is treated. KJV distinguishes stones carried to Gilgal from stones set in the river; arrangement, visibility and modern identification remain unasserted. Narrative recapitulation, eastern contingent, Passover-date connection and memorial teaching purpose remain appropriately bounded."
+    }
+  ],
+  "quotation_review": {
+    "result": "No incorrect direct Scripture quotation found in the reviewed manuscripts. Checked the short quoted KJV words/phrases against the preserved corpus; expository paraphrases remain editorial prose. The pursuit-direction defect concerned paraphrase attribution and is corrected in JOS-REVIEW-001.",
+    "examples": [
+      "Joshua 1:11: victuals",
+      "Hebrews 4:8: Jesus in the Joshua-rest argument",
+      "Joshua 3:11, 13: Lord of all the earth",
+      "Joshua 4:9: unto this day"
+    ]
+  },
+  "register_review": [
+    {
+      "proposal_id": "JOS-01-04-PROP-01",
+      "disposition": "Refinement of existing P0687 is textually supported; preserve ID/range and leave actual shared edit to the coordinator."
+    },
+    {
+      "proposal_id": "JOS-01-04-PROP-02",
+      "disposition": "Rahab faith/genealogy focus is distinct from P0687/P0688. Rahab mentions in P0072/P0372 serve different contexts. Retain a candidate canonical-connection row, subject to coordinator inclusion policy."
+    },
+    {
+      "proposal_id": "JOS-01-04-PROP-03",
+      "disposition": "Conditional human oath is distinct from direct divine prediction and from the New Testament connection row. Retain classification; coordinator decides whether a separate contextual row is useful."
+    },
+    {
+      "proposal_id": "JOS-01-04-PROP-04",
+      "disposition": "Prefer a cross-link or documented range refinement around P0688 over automatically adding a duplicate Jordan prediction. The adjacent announcement is explicit."
+    },
+    {
+      "proposal_id": "JOS-01-04-PROP-05",
+      "disposition": "Refinement of P0688 properly distinguishes leadership confirmation, covenant assurance and water stoppage; preserve existing ID and attach Joshua 4:14 as fulfillment evidence later."
+    },
+    {
+      "proposal_id": "JOS-01-04-PROP-06",
+      "disposition": "Use Joshua 4:14 as P0688 fulfillment evidence; a separate memorial-context row remains optional under coordinator policy. It is not a new direct Messianic prediction."
+    }
+  ],
+  "findings": [
+    {
+      "finding_id": "JOS-REVIEW-001",
+      "severity": "minor",
+      "path": "source/joshua-chapters/02.md",
+      "locator": "Exposition / A secret mission encounters an unexpected believer / second paragraph",
+      "reference": "Joshua 2:4-7",
+      "issue": "The draft attributed the Jordan-fords direction to Rahab. Her quoted speech urges pursuit but says she does not know where the men went; verse 7 supplies the pursuers' route.",
+      "resolution": "Rewrote the sentence to distinguish Rahab's instruction to pursue quickly from the narrator's account that the pursuers took the Jordan-fords route.",
+      "status": "resolved"
+    },
+    {
+      "finding_id": "JOS-REVIEW-002",
+      "severity": "minor",
+      "path": "source/data/artwork-plan-joshua-01-04.json",
+      "locator": "artworks[id=joshua-02].prompt and limits",
+      "reference": "Joshua 2:15-21",
+      "issue": "The plan's prohibition on conflating the descent cord with a separately identified scarlet object could imply that Scripture settles whether these were distinct physical objects. That identification is unnecessary for this planned moment.",
+      "resolution": "The revised instruction shows only the scarlet window sign after departure and explicitly leaves the physical identity of the descent cord and scarlet line undecided. No painting was generated or visually reviewed.",
+      "status": "resolved"
+    },
+    {
+      "finding_id": "JOS-REVIEW-003",
+      "severity": "minor",
+      "path": "source/data/artwork-plan-joshua-01-04.json",
+      "locator": "artworks[id=joshua-03].prompt, limits and supporting_scripture; research-joshua-01-04.json primary-source reviewer scope",
+      "reference": "Joshua 3:14-17; Numbers 4:5-6, 15",
+      "issue": "A covered ark was mandated in the plan, although its chapter-specific basis does not repeat covering instructions and the recorded author reading included only Numbers 4:15. The plan needed to identify this as an informed artistic continuity choice rather than an expressly repeated Joshua detail.",
+      "resolution": "Read Numbers 4:5-15, added exact supporting locators and a separate independent-reading declaration, and qualified the covering choice. Retained Joshua's named priestly bearers and required that a distant upstream water heap not be placed immediately beside the crossing.",
+      "status": "resolved"
+    },
+    {
+      "finding_id": "JOS-REVIEW-004",
+      "severity": "minor",
+      "path": "source/data/joshua-audit-01-04.json",
+      "locator": "All four independent_review_status fields and related manuscript/proposal/handoff status statements",
+      "reference": "Joshua 1:1-4:24",
+      "issue": "Original pending-review statements would become stale after this actual independent review, while replacing author identities would falsely convert the initial author audit into an independent one.",
+      "resolution": "Preserved /root/joshua_draft and the original author scope, added the actual independent reviewer and separate review-record pointer, and updated current manuscript/proposal/handoff status. Teacher and physical visual milestones remain pending.",
+      "status": "resolved"
+    },
+    {
+      "finding_id": "JOS-REVIEW-005",
+      "severity": "minor",
+      "path": "source/joshua-chapters/02.md",
+      "locator": "Difficult passages / Does Rahab's commendation approve her lie?",
+      "reference": "Joshua 2:4-7; Hebrews 11:31; James 2:14-26; Exodus 20:16; Romans 3:5-8",
+      "issue": "The draft correctly distinguishes the conduct explicitly commended from blanket moral approval, but its promised fuller comparison of views on wartime deception has not been researched. This review does not claim to settle that broader ethical debate.",
+      "resolution": "Retained the limited Scripture-grounded conclusion and explicit uncertainty. Next Joshua teacher-comparison task, after Numbers and Deuteronomy in canonical order, should review relevant official Breaker/Missler material at exact locators and compare any actual differing ethical arguments without inventing their positions.",
+      "status": "deferred"
+    },
+    {
+      "finding_id": "JOS-REVIEW-006",
+      "severity": "minor",
+      "path": "source/joshua-chapters/01.md",
+      "locator": "Exposition / Preparation expresses confidence in the gift; Difficult passages three-day notices",
+      "reference": "Joshua 1:11; Joshua 2:16-23; Joshua 3:1-5",
+      "issue": "The three-day notices and spy dispatch are not arranged into a precise harmonized timetable. Their individual statements were read and the manuscript responsibly marks the relationship as unestablished, but competing chronological proposals have not been compared.",
+      "resolution": "Preserved the textual notices and non-diary qualification; no unsupported exact dispatch or day count was inserted. The later Joshua source-comparison task should record any reviewed teacher chronology, its stated assumptions and source locator. Retain uncertainty if no evidence decides the sequence.",
+      "status": "deferred"
+    }
+  ],
+  "result": "complete-with-open-findings",
+  "finding_counts": {
+    "blocking": 0,
+    "major": 0,
+    "minor": 6,
+    "resolved": 4,
+    "open": 0,
+    "deferred": 2
+  },
+  "validation": {
+    "command": "node source/scripts/validate-pilot.mjs --book Joshua --chapters 1-4 --report-dir /workspace/scratch/fb8f0fef7882/qa/joshua-review/validation-complete-scope",
+    "status": "PASS",
+    "exit_code": 0,
+    "report_filename": "pilot-joshua-1-4.json",
+    "report_sha256": "2b105eff2a9756b69f3ee415dd7275d4aa6596f17e5e405078bd3990f6b23457",
+    "checked_inputs": [
+      {
+        "path": "assets/kjv-data.js",
+        "bytes": 4409101,
+        "sha256": "bb35796b232a41e23c8e323092873a45889063383ce5d44ebc70a34d4b20e26d"
+      },
+      {
+        "path": "source/data/artwork-plan-joshua-01-04.json",
+        "bytes": 10610,
+        "sha256": "b869dc1806aba9ae5c4868f16e949ca6c5302a880155ed8c11068d0daa1760a4"
+      },
+      {
+        "path": "source/data/artwork-plan.json",
+        "bytes": 239558,
+        "sha256": "8687f3670baa028c4d5020f2a1ba8153bd6ec785e0e05000d0d58a344f850267"
+      },
+      {
+        "path": "source/data/joshua-audit-01-04.json",
+        "bytes": 22111,
+        "sha256": "61655a7b90ac42bba5bfd9da32cea408532116d969b3bf89c1656d6f12e514c5"
+      },
+      {
+        "path": "source/data/prophecy-joshua-01-04.json",
+        "bytes": 5896,
+        "sha256": "32bd7e20f70ab020cd1834bbaa159ded967b5ea5a255b70e9f5c396673a96357"
+      },
+      {
+        "path": "source/data/prophecy-register.json",
+        "bytes": 723860,
+        "sha256": "8957f1ad1c238a739ace157d789e3fb7c3d1f96beb53439584f3f0b8c80695c6"
+      },
+      {
+        "path": "source/data/research-joshua-01-04.json",
+        "bytes": 8310,
+        "sha256": "12f221e8c9229c87433fdd41e493a8c798b78ddca6c17bbfa987e4487331c21c"
+      },
+      {
+        "path": "source/data/TEXT-PCE.txt",
+        "bytes": 4492936,
+        "sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5"
+      },
+      {
+        "path": "source/data/visuals-joshua-01-04.json",
+        "bytes": 3490,
+        "sha256": "b0ed6aaada5e339f885413d84800d95705c1090980f36d48d88d4246c0925241"
+      },
+      {
+        "path": "source/joshua-chapters/01.md",
+        "bytes": 11102,
+        "sha256": "56cec32489dde40da4cf51568f6a79d024d4c6eddd1c464bf83cebe76aba4d08"
+      },
+      {
+        "path": "source/joshua-chapters/02.md",
+        "bytes": 11338,
+        "sha256": "e69be0b903a219ab405816c6b25a5ee6e96a9d13b318eabbf9961756f0d9602e"
+      },
+      {
+        "path": "source/joshua-chapters/03.md",
+        "bytes": 11636,
+        "sha256": "857e09ff28dd56cf176e16527d1955d9a86ad6af90e2d611d3f7c256c59dd1e8"
+      },
+      {
+        "path": "source/joshua-chapters/04.md",
+        "bytes": 12052,
+        "sha256": "b74a39293cbfd2ee2bfcee7711f86379d5d51011b46a45cd0e6c4ff96925bfb4"
+      },
+      {
+        "path": "validator:assets/app.js",
+        "bytes": 7180,
+        "sha256": "d1272a6f1bf2013af78d3c5514268b4c5cac4285f84e3f878beb4ae9e731068c"
+      }
+    ],
+    "expected_verses": 83,
+    "reading_map_verses": 83,
+    "reviewed_verses": 83,
+    "reference_strings_checked": 398,
+    "issues": 0,
+    "complete_book": false,
+    "release_ready": false,
+    "scope_note": "Fresh run after all manuscript/audit/source/proposal/art-plan corrections and the completed Hebrews 13 context reading, which changed source metadata. Handoff and this extra review record are outside validator input scope; changing only those records does not invalidate these checked input hashes. The fixed machine pending list is not a review of this independent record."
+  },
+  "remaining_milestones": [
+    "Official teacher-source access and comparison for Joshua 1–4 after Numbers and Deuteronomy in canonical priority, including JOS-REVIEW-005 and JOS-REVIEW-006.",
+    "Four chapter paintings and the deterministic Jordan/memorial diagram: production, actual visual inspection, exact provenance and asset hashes.",
+    "Preserve any new private teacher materials or artwork masters with inventory, independent copies and actual restore evidence; no such dependency was created by this review.",
+    "Offline chapter rendering and review after a separately authorized production milestone.",
+    "Coordinator register/placement decisions and eventual complete-book integration; partial Joshua remains outside edition-config.json and canonical registers.",
+    "Later bounded assignments for Joshua 5–24; none begun here."
+  ],
+  "completion_check_followup": {
+    "issue": "Independent completion check found whole-chapter Hebrews 13 shorthand in initial/final audit and proposal explanations, beyond the initially declared Hebrews 13:5-6.",
+    "action": "Actually read Hebrews 13:1-25 directly from the immutable Windows-1252 corpus; expanded the final exact reading inventory and source provenance by twenty-three unique verses before publication.",
+    "scope_effect": "Final reading count is 340 unique verses: 83 assigned and 257 additional, in 33 consolidated ranges. No additional teacher review or chapter expansion occurred.",
+    "validation_effect": "Source metadata changed, so the explicit Joshua 1–4 validator was rerun and its final checked identities retained below."
+  }
+}

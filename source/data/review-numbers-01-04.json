@@ -1,0 +1,412 @@
+{
+  "schema_version": 1,
+  "book": "Numbers",
+  "chapters": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "reviewed_source_commit": "2517f233748c87eeb9a2ca908419875eb5d269bb",
+  "reviewer": "/root/numbers_review",
+  "author_worker": "/root/numbers_draft",
+  "reviewed": "2026-12-04",
+  "timezone": "America/Boise",
+  "scope": "Independent editorial review of all four complete Numbers 1–4 manuscripts, all 188 assigned immutable KJV verses, every actual cited supporting passage, the five audit/research/proposal/artwork/visual fragments, original overview, stated Leviticus examples and relevant register entries. Read the KJV directly as Windows-1252; compare reading-map coverage to exposition and author audit; verify quotations, arithmetic, classifications, source-scope claims and planned visual boundaries. Correct scoped defects and retain explicit unresolved findings. This is one actual reviewer independent of the draft author.",
+  "limitations": [
+    "No new Breaker, Missler, Morris or CMI material was accessed, compared or attributed; model records are not newly reviewed underlying sources.",
+    "No external Hebrew textual witness, lexical source, demographic study or archaeological material was reviewed. Unresolved numerical/name/age/sequence questions are deferred with next actions.",
+    "Visual plans were reviewed as text. No new painting/SVG was produced or visually inspected, and no offline chapter rendering, PDF or ZIP was created.",
+    "No private source/master bundle was created or retrieved and no private backup/two-copy/restore result is established.",
+    "The ordinary edition remains unchanged and the partial book is not registered. This does not establish complete-book, teacher-series or release completion.",
+    "The existing pilot validator does not inspect this review JSON or certify interpretation; its generic independent_editorial_review pending item remains unchanged even though this record separately documents the work performed."
+  ],
+  "coordination_source": {
+    "main_commit": "d2636bdcbcf59dac36cfda5d04237b04597222a3",
+    "assignment": "docs/PILOT-REVIEW.md",
+    "local_review_branch": "review/numbers-01-04",
+    "published_target_branch": "book/04-numbers",
+    "ownership_recorded_before_content_edits": true,
+    "ownership_path": "docs/handoffs/04-numbers.md"
+  },
+  "inputs": [
+    {
+      "path": "source/numbers-chapters/01.md",
+      "sha256": "f3098c2d9cfe40f05625f637831a0abef4af1c6998ca331812a534c276a5691a",
+      "scope": "Complete file read before correction; handoff baseline captured before ownership acknowledgment."
+    },
+    {
+      "path": "source/numbers-chapters/02.md",
+      "sha256": "1414f191987db2f13a597206173d3845ba65d8587968772612dfdca20f941a71",
+      "scope": "Complete file read before correction; handoff baseline captured before ownership acknowledgment."
+    },
+    {
+      "path": "source/numbers-chapters/03.md",
+      "sha256": "ffb0cfb7d4718c47157970d680c7f5ec6f3d6158d4598a2d82a41e43e088e84b",
+      "scope": "Complete file read before correction; handoff baseline captured before ownership acknowledgment."
+    },
+    {
+      "path": "source/numbers-chapters/04.md",
+      "sha256": "4c6ee5bc81010a1ce655726d625897eeda0483e3beacdbf912373d9ad08d72dd",
+      "scope": "Complete file read before correction; handoff baseline captured before ownership acknowledgment."
+    },
+    {
+      "path": "source/data/numbers-audit-01-04.json",
+      "sha256": "91107930ddf584b1b46c36fdfbb60c356612c1601ce1818d538bef4a8b2b9a87",
+      "scope": "Complete file read before correction; handoff baseline captured before ownership acknowledgment."
+    },
+    {
+      "path": "source/data/research-numbers-01-04.json",
+      "sha256": "621c2a48560c9beb195fe8d15ff7b73482be6a04b4cf6f3d0136025b8215547a",
+      "scope": "Complete file read before correction; handoff baseline captured before ownership acknowledgment."
+    },
+    {
+      "path": "source/data/prophecy-numbers-01-04.json",
+      "sha256": "911710c6ee5fa61763a8c8e20909154a69dc5e3c10e43884a5527981fe892e8c",
+      "scope": "Complete file read before correction; handoff baseline captured before ownership acknowledgment."
+    },
+    {
+      "path": "source/data/artwork-plan-numbers-01-04.json",
+      "sha256": "f65363ac161f3720c35c6ea456248d69227327b59e7be2abf4b61ddeefc1cd35",
+      "scope": "Complete file read before correction; handoff baseline captured before ownership acknowledgment."
+    },
+    {
+      "path": "source/data/visuals-numbers-01-04.json",
+      "sha256": "0ff9afd81022b772393d2d86e4dd9d1d2373b32a37288ed82d64fc6e7280fc29",
+      "scope": "Complete file read before correction; handoff baseline captured before ownership acknowledgment."
+    },
+    {
+      "path": "docs/handoffs/04-numbers.md",
+      "sha256": "cc1e73b9be2f45282ebc2797183d5121f085f63501db218f4de486325c01f7f1",
+      "scope": "Complete file read before correction; handoff baseline captured before ownership acknowledgment."
+    },
+    {
+      "path": "source/data/TEXT-PCE.txt",
+      "sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5",
+      "scope": "Exact ranges listed in scripture_read; file hash identifies the preserved whole corpus."
+    },
+    {
+      "path": "source/books/04-numbers.md",
+      "sha256": "ec392125ce0f5832c6a0455b4507d733e34fbe64efa71a0caf0ebf122e674aac",
+      "scope": "Complete file read before correction; handoff baseline captured before ownership acknowledgment."
+    },
+    {
+      "path": "source/leviticus-chapters/01.md",
+      "sha256": "67b4101773f35cd2d4af69096a692394b0ccfe9d57a3f2aeca20b8a1fd81ac11",
+      "scope": "Complete file read before correction; handoff baseline captured before ownership acknowledgment."
+    },
+    {
+      "path": "source/data/leviticus-audit-01-14.json",
+      "sha256": "2a8f8286e8a4d39ac10bcd5c3f0b939052f7570e9a766faa289ce95d397ac0a6",
+      "scope": "Chapter 1 object only, all fields and classified passages; other chapters not rereviewed."
+    },
+    {
+      "path": "source/data/research-leviticus-early.json",
+      "sha256": "5e33b9354349bcc13af9d15a66e20c05fe2dae68fa1685f3c6a28f1d71786ce4",
+      "scope": "First two source records as schema/provenance examples only; their underlying teacher materials were not opened."
+    },
+    {
+      "path": "source/data/prophecy-register.json",
+      "sha256": "8957f1ad1c238a739ace157d789e3fb7c3d1f96beb53439584f3f0b8c80695c6",
+      "scope": "All thirteen Numbers entries P0661–P0673; P0249, P0255 and Exodus 13 entries P0357–P0362 for overlap/context; P0674, P0687 and P0688 for identity preservation. Other rows were searched by primary/cross-reference, not rereviewed in full."
+    },
+    {
+      "path": "source/data/artwork-plan.json",
+      "sha256": "8687f3670baa028c4d5020f2a1ba8153bd6ec785e0e05000d0d58a344f850267",
+      "scope": "Exact global style and first artwork record as format precedent, not visual inspection."
+    },
+    {
+      "path": "source/data/leviticus-visuals.json",
+      "sha256": "4fc7689e7ba0adbff6301c0c3050ea97c3ac9815f8cdc1171892283e37916628",
+      "scope": "Top-level metadata and first visual record as format precedent, not new SVG inspection."
+    }
+  ],
+  "scripture_read": [
+    "Numbers 1:1-54",
+    "Numbers 2:1-34",
+    "Numbers 3:1-51",
+    "Numbers 4:1-49",
+    "Genesis 12:1-3",
+    "Genesis 46:26-27",
+    "Genesis 48:5-6",
+    "Genesis 49:1-33",
+    "Exodus 1:5-7",
+    "Exodus 13:1-2",
+    "Exodus 13:11-16",
+    "Exodus 30:11-16",
+    "Exodus 38:25-28",
+    "Exodus 40:1-2",
+    "Exodus 40:17",
+    "Leviticus 2:1-3",
+    "Leviticus 10:1-7",
+    "Numbers 7:6-9",
+    "Numbers 8:1-26",
+    "Numbers 10:1-36",
+    "Numbers 14:26-35",
+    "2 Samuel 6:6-7",
+    "1 Chronicles 15:12-15",
+    "Luke 3:23",
+    "John 1:14",
+    "1 Corinthians 10:1-13",
+    "1 Corinthians 12:14-26",
+    "1 Corinthians 14:40",
+    "Ephesians 2:18-22",
+    "Hebrews 4:14-16",
+    "Hebrews 7:11-17",
+    "Hebrews 9:1-14",
+    "Hebrews 10:19-22",
+    "1 Peter 1:18-19",
+    "1 Peter 2:9-10"
+  ],
+  "reading_counts": {
+    "assigned_verses": 188,
+    "ancillary_unique_verses": 222,
+    "total_unique_verses": 410,
+    "assigned_chapter_counts": [
+      54,
+      34,
+      51,
+      49
+    ]
+  },
+  "review_checks": {
+    "coverage": "All seven/ seven/ eleven/ nine reading-map units in chapters 1/2/3/4 were compared to the complete exposition, not merely to declared verse arrays. All 54/34/51/49 verses are accounted for; explicit source dates, leaders, tribal numbers, family charges, redemption and service/transport distinctions are retained.",
+    "quotations": "Compared quoted wording and named lists with the preserved corpus: by their polls; stranger that cometh nigh; that there be no wrath upon the congregation; far off; Deuel/Reuel; the Levites shall be mine; openeth the matrix/womb; meat offering; service/burdens. Surrounding prose and load tables are editorial explanation, not a replacement Scripture transcription.",
+    "arithmetic": {
+      "military_tribal_sum": 603550,
+      "camp_group_totals": [
+        186400,
+        151450,
+        108100,
+        157600
+      ],
+      "camp_group_sum": 603550,
+      "levitical_family_sum": 22300,
+      "stated_levitical_total": 22000,
+      "firstborn_total": 22273,
+      "excess_firstborn": 273,
+      "redemption_shekels": 1365,
+      "service_family_totals": [
+        2750,
+        2630,
+        3200
+      ],
+      "service_total": 8580
+    },
+    "classifications": "Historical census/service and sanctuary warnings are separated from Genesis’s royal oracle, later New Testament sanctuary interpretation and further contextual application. No cross-shaped camp, numerical timetable, covering-color prophecy or Aaronic priesthood for Jesus is certified. No new direct Messianic oracle is manufactured.",
+    "sources": "Four author source records remain four. Local KJV scope and hash, overview/model hashes and locators were checked; independent KJV reading is added distinctly from the original author’s counts. The Leviticus teacher records were read only as provenance/schema examples, without reopening their underlying material.",
+    "register_proposals": "Five local proposal IDs retained. Reviewed related P0255/P0357/P0359 and documented contextual cross-links without editing canonical IDs. P0249 provides another existing Numbers-2 cross-reference; all Numbers primary entries P0661–P0673 lie outside chapters 1–4. P0674, P0687 and P0688 remain unchanged.",
+    "visual_plans": "Four paintings remain planned, with unmodified established style and explicit artistic limits. Census/camp numbers belong in deterministic graphics; no measured cross-shaped camp or banner emblems are asserted; redemption silver is not certified as minted coinage; Kohathite carrying follows completed coverings with the ark’s outer blue cloth and no cart. Two diagrams remain planned; the camp/departure plan now displays the separate ark-leading notice and its unresolved relation.",
+    "scripture_reading_completion": "Read Genesis 49 in full before publication after the coordinator evidence check identified the whole-chapter citation in chapter 2. The recorded inventory now covers that actual full reading, alongside the full Numbers 8/10 contextual readings; no manuscript scope was narrowed retroactively."
+  },
+  "findings": [
+    {
+      "finding_id": "NUM-REV-001",
+      "severity": "minor",
+      "path": "source/numbers-chapters/01.md",
+      "locator": "Exposition / A redeemed people prepares to move / first paragraph",
+      "reference": "Exodus 40:1-2; Exodus 40:17; Numbers 1:1",
+      "issue": "The draft phrased the first-month date as the date of the command to erect the tabernacle, although Exodus 40:2 prescribes the erection date. The actual erection is explicitly dated in Exodus 40:17.",
+      "resolution": "Reworded the instruction as an appointed erection date and added the actual fulfillment in Exodus 40:17. Read that verse and added it to the audit/source reading evidence.",
+      "status": "resolved"
+    },
+    {
+      "finding_id": "NUM-REV-002",
+      "severity": "minor",
+      "path": "source/numbers-chapters/03.md",
+      "locator": "Exposition / The Levites shall be mine / first paragraph",
+      "reference": "Numbers 3:12; Exodus 13:2; Exodus 13:12-15",
+      "issue": "The exposition used firstborn sons without explaining the explicit womb-opening qualification, a relevant distinction for its demographic question.",
+      "resolution": "Added the KJV matrix/womb comparison and explained maternal firstborn scope, without deriving an unsupported demographic reconciliation. Updated the corresponding audit and firstborn proposal.",
+      "status": "resolved"
+    },
+    {
+      "finding_id": "NUM-REV-003",
+      "severity": "major",
+      "path": "source/data/visuals-numbers-01-04.json",
+      "locator": "visuals[0], camp-and-departure plan; source/numbers-chapters/02.md, The tabernacle remains in the midst",
+      "reference": "Numbers 2:17; Numbers 10:14-28; Numbers 10:33-36",
+      "issue": "The plan and exposition used the general ranks and Numbers 10:17-21 without displaying the nearby notice that the ark went before the people on the three-day journey. A single inferred procession could hide that explicit statement.",
+      "resolution": "Read Numbers 10 in full. Added the ark-leading notice to the exposition, cross-references, chapter-2 audit and diagram basis/limits. Require a separate textual callout instead of a forced procession geometry. Exact reconciliation remains deferred under NUM-REV-011.",
+      "status": "resolved"
+    },
+    {
+      "finding_id": "NUM-REV-004",
+      "severity": "minor",
+      "path": "source/data/prophecy-numbers-01-04.json",
+      "locator": "NUM-01-04-PROP-JUDAH, NUM-01-04-PROP-FIRSTBORN, NUM-01-04-PROP-REDEMPTION; guard/Kohath integration notes",
+      "reference": "Numbers 2:3-9; Numbers 3:11-13; Numbers 3:46-51; Genesis 49:8-12; Exodus 13:1-2; Exodus 13:11-16",
+      "issue": "The proposal notes checked the Numbers primary-reference range but omitted existing Genesis/Exodus thematic entries, increasing the chance of duplicate royal/firstborn material at integration. The two sanctuary warnings and two firstborn proposals also needed explicit scope distinctions.",
+      "resolution": "Added contextual existing_entry_ids P0255, P0357 and P0359 as applicable; clarified cross-link-only versus new contextual-row choices and distinguished general/carrying warnings and substitution/redemption execution. No canonical entry or ID was edited or replaced. Final integration remains coordinator-owned.",
+      "status": "resolved"
+    },
+    {
+      "finding_id": "NUM-REV-005",
+      "severity": "minor",
+      "path": "source/data/numbers-audit-01-04.json",
+      "locator": "audit_status and independent_review in all four chapter objects; manuscript Source notes; KJV research limitations",
+      "reference": "Numbers 1:1-4:49",
+      "issue": "Current-facing author draft metadata and manuscript notes still said independent review was pending once the separate review had actually been performed.",
+      "resolution": "Retained the original author reviewer/date and author reading counts, added a distinct independent-review pointer and scope, and updated current-facing source notes. The human review record, not the structural validator, establishes the independent review performed here.",
+      "status": "resolved"
+    },
+    {
+      "finding_id": "NUM-REV-006",
+      "severity": "major",
+      "path": "source/numbers-chapters/03.md",
+      "locator": "Difficult passages / Why do the three family figures add to 22,300",
+      "reference": "Numbers 3:22; Numbers 3:28; Numbers 3:34; Numbers 3:39; Numbers 3:46-50",
+      "issue": "The stated family figures sum to 22,300 while the total used for redemption is 22,000. The chapter does not explicitly identify a 300-person exclusion; the proposed firstborn-Levite explanation remains an inference.",
+      "resolution": "Retained every KJV number and the accurate distinction between unresolved subtotal reconciliation and explicit 273 × 5 = 1,365 redemption arithmetic. Next: the bounded Numbers teacher-source comparison should record the exact source and reasoning for any proposed 300-firstborn explanation and distinguish textual evidence from harmonizing inference. If the source is unavailable, retain this finding rather than declare reconciliation.",
+      "status": "deferred"
+    },
+    {
+      "finding_id": "NUM-REV-007",
+      "severity": "minor",
+      "path": "source/numbers-chapters/03.md",
+      "locator": "Difficult passages / Why are there only 22,273 firstborn",
+      "reference": "Numbers 1:2-3; Numbers 1:46; Numbers 3:12; Numbers 3:40-43",
+      "issue": "The relation between the firstborn count and military count lacks a supplied demographic model; the clarified maternal-firstborn definition does not settle the historical counting circumstances.",
+      "resolution": "Kept the question explicit and rejected unproved household multipliers or an asserted births-since-exodus limitation. Next: during scoped source comparison, capture any teacher explanation with its actual premises and locators, and identify which additional historical/demographic evidence would be needed to evaluate it.",
+      "status": "deferred"
+    },
+    {
+      "finding_id": "NUM-REV-008",
+      "severity": "minor",
+      "path": "source/numbers-chapters/02.md",
+      "locator": "Difficult passages / Why is Gad’s leader called the son of Reuel here",
+      "reference": "Numbers 1:14; Numbers 2:14; Numbers 10:20",
+      "issue": "The parallel KJV lists give Deuel and Reuel. The shared Eliasaph/Gad setting and recurrence of Deuel in Numbers 10:20 are readable, but the reason for the naming difference is not supplied.",
+      "resolution": "Preserved both immutable readings and the manuscript’s qualified conclusion. Next: record a specifically reviewed teacher explanation and distinguish it from any claim about Hebrew spelling or textual witnesses; do not silently normalize either name or conflate this Gad family with other people called Reuel.",
+      "status": "deferred"
+    },
+    {
+      "finding_id": "NUM-REV-009",
+      "severity": "minor",
+      "path": "source/numbers-chapters/04.md",
+      "locator": "Difficult passages / Why does Numbers 8 begin service at twenty-five",
+      "reference": "Numbers 4:3; Numbers 4:23; Numbers 4:30; Numbers 8:23-26",
+      "issue": "The thirty-to-fifty service census and twenty-five entry threshold remain distinct, while a five-year apprenticeship is not explicitly stated in the consulted passages.",
+      "resolution": "Retained the proposed earlier participation/burden-service distinction as inference and the continued post-fifty charge in Numbers 8:26. Next: compare the precise explanations in accessible official Numbers teaching, with locators and stated textual basis; keep apprenticeship qualified unless further evidence warrants a stronger statement.",
+      "status": "deferred"
+    },
+    {
+      "finding_id": "NUM-REV-010",
+      "severity": "minor",
+      "path": "source/numbers-chapters/01.md",
+      "locator": "Difficult passages / Why does Exodus give the same total",
+      "reference": "Exodus 30:11-16; Exodus 38:25-28; Numbers 1:1-3; Numbers 1:44-46",
+      "issue": "The repeated 603,550 total is explicit, but the exact administrative relationship between sanctuary-silver accounting and the dated Numbers registration is not described.",
+      "resolution": "Kept the manuscript’s distinction between numerical agreement and an unestablished counting procedure. Next: the scoped teacher comparison should identify whether any explanation claims a new census, reuse/update of registration or another mechanism and provide the actual evidence; no new collection or chronology is adopted here.",
+      "status": "deferred"
+    },
+    {
+      "finding_id": "NUM-REV-011",
+      "severity": "minor",
+      "path": "source/numbers-chapters/02.md",
+      "locator": "The tabernacle remains in the midst / ark-leading callout",
+      "reference": "Numbers 2:17; Numbers 10:21; Numbers 10:33-36",
+      "issue": "After making the ark-leading notice visible, the precise relation of general marching ranks, Kohathite sanctuary transport and the ark’s stated leading role on the three-day journey remains unresolved.",
+      "resolution": "The manuscript and plan now preserve both statements without a forced physical reconstruction, second-ark claim or fixed-distance calculation. Next: in the same bounded Numbers source comparison, evaluate any proposed sequence explanation against both passages and record whether it is explicit text or an interpretive reconciliation.",
+      "status": "deferred"
+    }
+  ],
+  "result": "complete-with-open-findings",
+  "result_explanation": "The entire assigned independent review was performed and five scoped findings resolved. Six explicitly qualified research questions remain deferred; none is an unacknowledged false claim or a blocking defect in this bounded checkpoint. No finding is labeled blocking. Complete-with-open-findings records those remaining questions without claiming a solved textual or historical reconstruction.",
+  "validation": {
+    "command": "node source/scripts/validate-pilot.mjs --book Numbers --chapters 1-4 --report-dir /workspace/scratch/fb8f0fef7882/qa/numbers-review",
+    "status": "PASS",
+    "exit_status": 0,
+    "validation_mode": "pilot-draft",
+    "report_filename": "pilot-numbers-1-4.json",
+    "report_sha256": "22811617325e26198237b073f729e77af9c8ae046a5f2a3e457bd98c31570623",
+    "checked_inputs": [
+      {
+        "path": "assets/kjv-data.js",
+        "bytes": 4409101,
+        "sha256": "bb35796b232a41e23c8e323092873a45889063383ce5d44ebc70a34d4b20e26d"
+      },
+      {
+        "path": "source/data/artwork-plan-numbers-01-04.json",
+        "bytes": 10672,
+        "sha256": "f65363ac161f3720c35c6ea456248d69227327b59e7be2abf4b61ddeefc1cd35"
+      },
+      {
+        "path": "source/data/artwork-plan.json",
+        "bytes": 239558,
+        "sha256": "8687f3670baa028c4d5020f2a1ba8153bd6ec785e0e05000d0d58a344f850267"
+      },
+      {
+        "path": "source/data/numbers-audit-01-04.json",
+        "bytes": 26595,
+        "sha256": "e02bdbb7e0cf6ea19764c7c1d9adfa25412a7904d174a2132334dab54b153728"
+      },
+      {
+        "path": "source/data/prophecy-numbers-01-04.json",
+        "bytes": 6742,
+        "sha256": "3de1231d64d17e78170a18f70db288e9ed022de2832f26b451b4ac3d04cdf7f4"
+      },
+      {
+        "path": "source/data/prophecy-register.json",
+        "bytes": 723860,
+        "sha256": "8957f1ad1c238a739ace157d789e3fb7c3d1f96beb53439584f3f0b8c80695c6"
+      },
+      {
+        "path": "source/data/research-numbers-01-04.json",
+        "bytes": 7206,
+        "sha256": "d24e7ed1d22ecb28e54ba0d705b3c0fb3501ad42aebb8ff39f15d7b98f277295"
+      },
+      {
+        "path": "source/data/TEXT-PCE.txt",
+        "bytes": 4492936,
+        "sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5"
+      },
+      {
+        "path": "source/data/visuals-numbers-01-04.json",
+        "bytes": 3832,
+        "sha256": "1287e6badf0dd4ec5fbb49dabf529853ce72fd8f8b1704c4a972ec1bd44936fb"
+      },
+      {
+        "path": "source/numbers-chapters/01.md",
+        "bytes": 11433,
+        "sha256": "35b749e0e853671c4f47ce6ca1834d8b0e0a743335b6092b52ac84a2f113905c"
+      },
+      {
+        "path": "source/numbers-chapters/02.md",
+        "bytes": 11990,
+        "sha256": "45eb169b712a8baa0ef74c40d9f3b4af0d168e74b21d85a0f875e971410d325e"
+      },
+      {
+        "path": "source/numbers-chapters/03.md",
+        "bytes": 12721,
+        "sha256": "30becd303553dfeb6aeee8bc480f89a4060e187cf20dc42e08c4ec1edb9b4442"
+      },
+      {
+        "path": "source/numbers-chapters/04.md",
+        "bytes": 12786,
+        "sha256": "cd050336763c3784e5c568ad50a29f0af50e37f1dd18035fc69d8033156d2ae3"
+      },
+      {
+        "path": "validator:assets/app.js",
+        "bytes": 7180,
+        "sha256": "d1272a6f1bf2013af78d3c5514268b4c5cac4285f84e3f878beb4ae9e731068c"
+      }
+    ],
+    "expected_verses": 188,
+    "reading_map_verses": 188,
+    "reviewed_verses": 188,
+    "reference_strings_checked": 531,
+    "issues": [],
+    "complete_book": false,
+    "release_ready": false,
+    "limits": "Structural PASS on changed inputs. The review record and handoff are not validator inputs; no modified validator or full-edition PASS is substituted for editorial review. The unchanged generic pending list is preserved in the raw external report and cannot decide whether a separate independent review occurred.",
+    "rerun_reason": "The independent-source reading inventory was expanded after reading all Genesis 49 context to cover a whole-chapter citation. Only the explicit Numbers 1–4 validator was rerun on that changed source-record input; manuscript contents and assigned scope remained unchanged."
+  },
+  "remaining_milestones": [
+    "Next bounded action: Numbers 1–4 official teacher-source access and initial comparison, recording exact reviewed medium/locators and evaluating deferred numerical, name, service-age and sequence explanations where available; no full-series comparison claimed from a catalog.",
+    "Generate four opening paintings and two deterministic diagrams, inspect actual visuals and preserve original masters with provenance.",
+    "Offline chapter rendering and HTML/PDF review remain unperformed.",
+    "Private-source/master inventory, two independent copies and restore verification remain separate and become required when new private dependencies exist; none was created here.",
+    "Chapters 5–36 and complete-book integration/registration remain future separately assigned work; canonical registers and shared output are unchanged."
+  ]
+}

@@ -1,0 +1,552 @@
+{
+  "book": "deuteronomy",
+  "range": "29-32",
+  "owner": "/root/deuteronomy",
+  "reviewer": "/root/review_deu",
+  "author_base": "682c5a66287811370d9b0bbd69d931cd7bf12359",
+  "local_reviewed_commit": "aaa61a79a2e1e1dd681fd6f6493fa6303c6fd947",
+  "scope_files": [
+    {
+      "path": "source/deuteronomy-chapters/29.md",
+      "bytes": 10733,
+      "git_blob": "0ea94b33fe62785ad63c0d1fe9567ddbf82e1e95",
+      "sha256": "b61cd1c6b7c90b33938e513ac6eb69e088031900f75118b538ba0c7259079bf4"
+    },
+    {
+      "path": "source/deuteronomy-chapters/30.md",
+      "bytes": 11181,
+      "git_blob": "d60d9eb6b1ef53d71463224f8e89d82371310115",
+      "sha256": "7c13e5e5a76162e3b0ae62f2e94a8d2a2b1c21fe4a23aaee19181c805dcdee87"
+    },
+    {
+      "path": "source/deuteronomy-chapters/31.md",
+      "bytes": 11369,
+      "git_blob": "02a9d028b98e257927276f52b72339befd908be2",
+      "sha256": "836ec093043d0e06a7a27f7fcd193771449dff38ed9fd989900ff78024d91236"
+    },
+    {
+      "path": "source/deuteronomy-chapters/32.md",
+      "bytes": 13690,
+      "git_blob": "fe55295d8c9438a06fad678b9939d2e83c7d23d4",
+      "sha256": "d86430b9b9b40cbfce608b589e3f24aea05b3a0f86e273fa153798e7a28ee97d"
+    },
+    {
+      "path": "source/data/deuteronomy-audit-29-32.json",
+      "bytes": 20976,
+      "git_blob": "d45fbc9ada188fb6ecc3138c5a4efbe47bdbaeef",
+      "sha256": "a8c5b3b0f230cacb0edeb4f7f165ac0da19bdf7b493497a32ac4721652c1ff52"
+    },
+    {
+      "path": "source/data/research-deuteronomy-29-32.json",
+      "bytes": 2003,
+      "git_blob": "a2ec7021b67c23ca825b1f902d1b3bc2ec077ca8",
+      "sha256": "cc622f76b570323e47793afe2a6b10c2bf56c2e548283c8ee79f6646f81dd445"
+    },
+    {
+      "path": "source/data/prophecy-deuteronomy-29-32.json",
+      "bytes": 6428,
+      "git_blob": "f88deedb7a2f10fc3259b398fd3466fd1f64ceb9",
+      "sha256": "7c4ad01a0339651748d0757a4a7767f2ad62ee69434f71c802d6d4473eed6ac7"
+    },
+    {
+      "path": "source/data/artwork-plan-deuteronomy-29-32.json",
+      "bytes": 8046,
+      "git_blob": "c4fe50b5198d70fa50140043c618e115df3aa5f0",
+      "sha256": "e1e715db6174bdb403299b5a622a4dbc463415d1566d2a1d752ee3a436920257"
+    },
+    {
+      "path": "source/data/visuals-deuteronomy-29-32.json",
+      "bytes": 1101,
+      "git_blob": "ba7897158f84e272c01b05c58ec644e6e806d2a3",
+      "sha256": "8e7153b5737fd144784aa73cbb18f9cbe1a15c8217f1a1d7c4a0afd251703589"
+    },
+    {
+      "path": "docs/handoffs/05-deuteronomy.md",
+      "bytes": 88332,
+      "git_blob": "e17a1ea910b32ca48bb032912f6b3131e8210210",
+      "sha256": "79210aadee222f76600e14f6c0a3f45a20b9d1244623af3ff2f396d05b24e8a9"
+    }
+  ],
+  "prior_handoff_suffix": {
+    "path": "docs/handoffs/05-deuteronomy.md",
+    "bytes": 84338,
+    "git_blob": "143943261f63f4cb31f5543af40b91b303be7c3b",
+    "sha256": "197128d2c1afe9395e4cc9aa25444e0df2ad4e08eb8956b40c1ebedd6d2e0633"
+  },
+  "review_source_sha256": "6265ad4f2bf81313a242df986f6ae185bfcd0e5726e1e404366625ea8be7623c",
+  "review": {
+    "status": "PASS",
+    "date": "2026-12-07",
+    "author": "/root/deuteronomy",
+    "reviewer": "/root/review_deu",
+    "subject": "Deuteronomy 29-32",
+    "source_scope": "Read each assigned and supporting passage with the canonical resolver, all current manuscript prose and questions, all audit units, research record, register proposals, art and diagram plans, and additive handoff. The previous full author handoff was read earlier and verified at each new prefix as an exact suffix. Compared biblical scope, claims, exceptions and teaching applications separately from structural validation.",
+    "actual_ranges": [
+      "Deuteronomy 29:1-29",
+      "Deuteronomy 30:1-20",
+      "Deuteronomy 31:1-30",
+      "Deuteronomy 32:1-52",
+      "Deuteronomy 6:4-9",
+      "Deuteronomy 10:12-19",
+      "Deuteronomy 17:18-20",
+      "Deuteronomy 27:9-10",
+      "Deuteronomy 28:62-68",
+      "Romans 10:1-17",
+      "Romans 11:1-12",
+      "Joshua 1:1-9",
+      "Joshua 23:14-16",
+      "Hebrews 13:5-6",
+      "Romans 12:17-21",
+      "Hebrews 10:26-31",
+      "1 Corinthians 10:14-22",
+      "Numbers 20:7-13",
+      "Romans 10:18-21",
+      "Romans 15:7-13"
+    ],
+    "unique_verses_read": 238,
+    "reading_text_sha256": "cb4231a7b8403892f9953eddf515b29116b22b41ac79671423ce746e3eb9330a",
+    "chapters": [
+      {
+        "chapter": 29,
+        "assigned": 29,
+        "words": 1788,
+        "questions": 8,
+        "units": 5
+      },
+      {
+        "chapter": 30,
+        "assigned": 20,
+        "words": 1832,
+        "questions": 8,
+        "units": 5
+      },
+      {
+        "chapter": 31,
+        "assigned": 30,
+        "words": 1899,
+        "questions": 8,
+        "units": 5
+      },
+      {
+        "chapter": 32,
+        "assigned": 52,
+        "words": 2254,
+        "questions": 8,
+        "units": 7
+      }
+    ],
+    "review_notes": [
+      "Checked Moab beside Horeb, the present and absent hearers, the self-blessing dissenter, and the viewpoint of later observers. Romans 11:1–12 establishes a remnant by grace and refuses to read Israel’s stumbling as God’s final rejection.",
+      "The restoration sequence holds repentance, land, compassion and divine heart circumcision together. Moses’ accessible command and Paul’s word of faith retain their own objects, imagery and context.",
+      "Israel’s public encouragement and Joshua’s charge, the public reading in the year of release, the roles of written law and learned song, and who summons Joshua under the cloud are distinguished.",
+      "The song retains its speakers, careful reading of the KJV’s wording at 32:8, conditional language about enemies, warning against idolatry, the contrast between God and false gods, the New Testament applications, the name Hoshea, and the disciplinary setting of Moses’ approaching death.",
+      "Read the twenty-two audit units, all seven proposed register actions, their existing canonical counterparts where named, four scene plans, and the witness comparison. The plans distinguish an illustrative household from an actual occasion and the unnamed feast reader from Moses."
+    ],
+    "findings": [
+      {
+        "id": "DEU-29-32-R01",
+        "severity": "minor",
+        "path": "source/deuteronomy-chapters/29.md",
+        "finding": "The cited Romans 11:1–12 is prior to Paul’s express warning to Gentile branches against boasting.",
+        "correction": "The revised sentence confines the Pauline claim to the remnant and Israel’s stumbling in the cited passage.",
+        "outcome": "resolved"
+      },
+      {
+        "id": "DEU-29-32-R02",
+        "severity": "minor",
+        "path": "source/deuteronomy-chapters/32.md and source/data/deuteronomy-audit-29-32.json",
+        "finding": "The 32:22–33 map and audit described an adversary’s boast without indicating that the LORD anticipates what the enemy might say at verse 27.",
+        "correction": "Revisions distinguish the possible boast from a speech that actually occurs.",
+        "outcome": "resolved"
+      },
+      {
+        "id": "DEU-29-32-R03",
+        "severity": "minor",
+        "path": "source/deuteronomy-chapters/32.md",
+        "finding": "Collectively calling Paul and the writer of Hebrews apostles suggested an identification Hebrews does not supply.",
+        "correction": "The revised treatment names Paul and Hebrews distinctly and refers to New Testament writers.",
+        "outcome": "resolved"
+      }
+    ],
+    "finding_counts": {
+      "resolved": 3,
+      "minor": 3,
+      "unresolved": 0
+    },
+    "prior_suffix": {
+      "bytes": 84338,
+      "git_blob": "143943261f63f4cb31f5543af40b91b303be7c3b",
+      "sha256": "197128d2c1afe9395e4cc9aa25444e0df2ad4e08eb8956b40c1ebedd6d2e0633"
+    },
+    "exact_suffix": true,
+    "final_files": [
+      {
+        "path": "source/deuteronomy-chapters/29.md",
+        "bytes": 10733,
+        "git_blob": "0ea94b33fe62785ad63c0d1fe9567ddbf82e1e95",
+        "sha256": "b61cd1c6b7c90b33938e513ac6eb69e088031900f75118b538ba0c7259079bf4"
+      },
+      {
+        "path": "source/deuteronomy-chapters/30.md",
+        "bytes": 11181,
+        "git_blob": "d60d9eb6b1ef53d71463224f8e89d82371310115",
+        "sha256": "7c13e5e5a76162e3b0ae62f2e94a8d2a2b1c21fe4a23aaee19181c805dcdee87"
+      },
+      {
+        "path": "source/deuteronomy-chapters/31.md",
+        "bytes": 11369,
+        "git_blob": "02a9d028b98e257927276f52b72339befd908be2",
+        "sha256": "836ec093043d0e06a7a27f7fcd193771449dff38ed9fd989900ff78024d91236"
+      },
+      {
+        "path": "source/deuteronomy-chapters/32.md",
+        "bytes": 13690,
+        "git_blob": "fe55295d8c9438a06fad678b9939d2e83c7d23d4",
+        "sha256": "d86430b9b9b40cbfce608b589e3f24aea05b3a0f86e273fa153798e7a28ee97d"
+      },
+      {
+        "path": "source/data/deuteronomy-audit-29-32.json",
+        "bytes": 20976,
+        "git_blob": "d45fbc9ada188fb6ecc3138c5a4efbe47bdbaeef",
+        "sha256": "a8c5b3b0f230cacb0edeb4f7f165ac0da19bdf7b493497a32ac4721652c1ff52"
+      },
+      {
+        "path": "source/data/research-deuteronomy-29-32.json",
+        "bytes": 2003,
+        "git_blob": "a2ec7021b67c23ca825b1f902d1b3bc2ec077ca8",
+        "sha256": "cc622f76b570323e47793afe2a6b10c2bf56c2e548283c8ee79f6646f81dd445"
+      },
+      {
+        "path": "source/data/prophecy-deuteronomy-29-32.json",
+        "bytes": 6428,
+        "git_blob": "f88deedb7a2f10fc3259b398fd3466fd1f64ceb9",
+        "sha256": "7c4ad01a0339651748d0757a4a7767f2ad62ee69434f71c802d6d4473eed6ac7"
+      },
+      {
+        "path": "source/data/artwork-plan-deuteronomy-29-32.json",
+        "bytes": 8046,
+        "git_blob": "c4fe50b5198d70fa50140043c618e115df3aa5f0",
+        "sha256": "e1e715db6174bdb403299b5a622a4dbc463415d1566d2a1d752ee3a436920257"
+      },
+      {
+        "path": "source/data/visuals-deuteronomy-29-32.json",
+        "bytes": 1101,
+        "git_blob": "ba7897158f84e272c01b05c58ec644e6e806d2a3",
+        "sha256": "8e7153b5737fd144784aa73cbb18f9cbe1a15c8217f1a1d7c4a0afd251703589"
+      },
+      {
+        "path": "docs/handoffs/05-deuteronomy.md",
+        "bytes": 88332,
+        "git_blob": "e17a1ea910b32ca48bb032912f6b3131e8210210",
+        "sha256": "79210aadee222f76600e14f6c0a3f45a20b9d1244623af3ff2f396d05b24e8a9"
+      }
+    ],
+    "limits": "Separate source-content review. No new teacher media, standalone reader, art acceptance or release review.",
+    "prior_source_commit": "682c5a66287811370d9b0bbd69d931cd7bf12359",
+    "named_citation_coverage": {
+      "scope": "Named manuscript, audit, prophecy and planned visual citations compared with the declared contextual readings",
+      "declared": 238,
+      "occurrences": 301,
+      "misses": []
+    }
+  },
+  "validation": {
+    "command": [
+      "node",
+      "/workspace/scratch/7b80e1643acb/through-judges/repository/source/scripts/validate-pilot.mjs",
+      "--root",
+      "/workspace/scratch/7b80e1643acb/through-judges/checks/deuteronomy-29-32",
+      "--book",
+      "Deuteronomy",
+      "--chapters",
+      "29-32",
+      "--report-dir",
+      "/workspace/scratch/7b80e1643acb/through-judges/evidence/validation/deuteronomy-29-32"
+    ],
+    "report": {
+      "validation_mode": "pilot-draft",
+      "status": "PASS",
+      "book": "Deuteronomy",
+      "input_root": "/workspace/scratch/7b80e1643acb/through-judges/checks/deuteronomy-29-32",
+      "chapters": {
+        "start": 29,
+        "end": 32
+      },
+      "expected_verses": 131,
+      "reading_map_verses": 131,
+      "reviewed_verses": 131,
+      "complete_book": false,
+      "release_ready": false,
+      "reference_strings_checked": 324,
+      "kjv_sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5",
+      "files_checked": [
+        {
+          "path": "assets/kjv-data.js",
+          "bytes": 4409101,
+          "sha256": "bb35796b232a41e23c8e323092873a45889063383ce5d44ebc70a34d4b20e26d"
+        },
+        {
+          "path": "source/data/artwork-plan-deuteronomy-29-32.json",
+          "bytes": 8046,
+          "sha256": "e1e715db6174bdb403299b5a622a4dbc463415d1566d2a1d752ee3a436920257"
+        },
+        {
+          "path": "source/data/artwork-plan.json",
+          "bytes": 239558,
+          "sha256": "8687f3670baa028c4d5020f2a1ba8153bd6ec785e0e05000d0d58a344f850267"
+        },
+        {
+          "path": "source/data/deuteronomy-audit-01-04.json",
+          "bytes": 32683,
+          "sha256": "cbd47a31ee146c15b07c43d8e9325742e2492e01cba9b35e141bd7e2a278c813"
+        },
+        {
+          "path": "source/data/deuteronomy-audit-05-08.json",
+          "bytes": 33490,
+          "sha256": "2fe4a4b64976cf456a4db8adb6c55e2fae46da29b6cfe145d72f04ea967c1c75"
+        },
+        {
+          "path": "source/data/deuteronomy-audit-09-12.json",
+          "bytes": 37893,
+          "sha256": "85ba5a7467336a3c954509735988b34deed27869962ee1349589936a7d1d151b"
+        },
+        {
+          "path": "source/data/deuteronomy-audit-13-16.json",
+          "bytes": 39843,
+          "sha256": "32656a04af0bf33d6e0102cc978c6bb7e42dd96e4244824ffb2cc9e50b46495b"
+        },
+        {
+          "path": "source/data/deuteronomy-audit-17-20.json",
+          "bytes": 20294,
+          "sha256": "ca08e882afb1515678cd0942f8b29419ec36da1fdf9ac6beeec2c570418eb7a1"
+        },
+        {
+          "path": "source/data/deuteronomy-audit-21-24.json",
+          "bytes": 26834,
+          "sha256": "ddc99c1c2d5bea62158c45fc676ad6eaa2080083ac8eb4c533f2b8475b97cd08"
+        },
+        {
+          "path": "source/data/deuteronomy-audit-25-28.json",
+          "bytes": 21424,
+          "sha256": "b8106f311454572dde6a5f61472bfd0bf60fe77b637f737f021c0f8058267111"
+        },
+        {
+          "path": "source/data/deuteronomy-audit-29-32.json",
+          "bytes": 20976,
+          "sha256": "a8c5b3b0f230cacb0edeb4f7f165ac0da19bdf7b493497a32ac4721652c1ff52"
+        },
+        {
+          "path": "source/data/prophecy-deuteronomy-29-32.json",
+          "bytes": 6428,
+          "sha256": "7c4ad01a0339651748d0757a4a7767f2ad62ee69434f71c802d6d4473eed6ac7"
+        },
+        {
+          "path": "source/data/prophecy-register.json",
+          "bytes": 723860,
+          "sha256": "8957f1ad1c238a739ace157d789e3fb7c3d1f96beb53439584f3f0b8c80695c6"
+        },
+        {
+          "path": "source/data/research-deuteronomy-29-32.json",
+          "bytes": 2003,
+          "sha256": "cc622f76b570323e47793afe2a6b10c2bf56c2e548283c8ee79f6646f81dd445"
+        },
+        {
+          "path": "source/data/TEXT-PCE.txt",
+          "bytes": 4492936,
+          "sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5"
+        },
+        {
+          "path": "source/data/visuals-deuteronomy-29-32.json",
+          "bytes": 1101,
+          "sha256": "8e7153b5737fd144784aa73cbb18f9cbe1a15c8217f1a1d7c4a0afd251703589"
+        },
+        {
+          "path": "source/deuteronomy-chapters/29.md",
+          "bytes": 10733,
+          "sha256": "b61cd1c6b7c90b33938e513ac6eb69e088031900f75118b538ba0c7259079bf4"
+        },
+        {
+          "path": "source/deuteronomy-chapters/30.md",
+          "bytes": 11181,
+          "sha256": "7c13e5e5a76162e3b0ae62f2e94a8d2a2b1c21fe4a23aaee19181c805dcdee87"
+        },
+        {
+          "path": "source/deuteronomy-chapters/31.md",
+          "bytes": 11369,
+          "sha256": "836ec093043d0e06a7a27f7fcd193771449dff38ed9fd989900ff78024d91236"
+        },
+        {
+          "path": "source/deuteronomy-chapters/32.md",
+          "bytes": 13690,
+          "sha256": "d86430b9b9b40cbfce608b589e3f24aea05b3a0f86e273fa153798e7a28ee97d"
+        },
+        {
+          "path": "validator:assets/app.js",
+          "bytes": 7180,
+          "sha256": "d1272a6f1bf2013af78d3c5514268b4c5cac4285f84e3f878beb4ae9e731068c"
+        }
+      ],
+      "pending": [
+        "teacher_comparison",
+        "independent_editorial_review",
+        "chapter_edition_rendering",
+        "private_asset_backup_restore",
+        "artwork_generation_review"
+      ],
+      "scope": "Structural validation of only the selected manuscript, initial audit, source records, register proposals and visual plans. An initial author audit is not independent editorial review. Source metadata cannot prove a source was read or that an attribution is accurate. Reference scanning covers fully named citations and their numeric continuations; ambiguous shorthand still needs human review. Asset metadata does not certify visual accuracy, backup copies or restoration. No edition, release or completed book is asserted.",
+      "issues": [],
+      "errors": [],
+      "assigned_chapters": [
+        29,
+        30,
+        31,
+        32
+      ],
+      "valid_reading_maps": [
+        29,
+        30,
+        31,
+        32
+      ],
+      "valid_audits": [
+        29,
+        30,
+        31,
+        32
+      ],
+      "draft_fragments": {
+        "audit": "source/data/deuteronomy-audit-29-32.json",
+        "research": "source/data/research-deuteronomy-29-32.json",
+        "prophecy": "source/data/prophecy-deuteronomy-29-32.json",
+        "art": "source/data/artwork-plan-deuteronomy-29-32.json",
+        "visuals": "source/data/visuals-deuteronomy-29-32.json",
+        "review": "source/data/artwork-validation-deuteronomy-29-32.json"
+      },
+      "artwork_status_counts": {
+        "planned": 4,
+        "generated": 0,
+        "reviewed": 0
+      }
+    }
+  },
+  "chapter_statistics": [
+    {
+      "path": "source/deuteronomy-chapters/29.md",
+      "title": "Deuteronomy 29: The hearer who blesses himself",
+      "words": 1788,
+      "questions": 8
+    },
+    {
+      "path": "source/deuteronomy-chapters/30.md",
+      "title": "Deuteronomy 30: The return from far away and the word already near",
+      "words": 1832,
+      "questions": 8
+    },
+    {
+      "path": "source/deuteronomy-chapters/31.md",
+      "title": "Deuteronomy 31: The day Moses handed on a book and a song",
+      "words": 1899,
+      "questions": 8
+    },
+    {
+      "path": "source/deuteronomy-chapters/32.md",
+      "title": "Deuteronomy 32: The Rock Israel forgot and the song its children must learn",
+      "words": 2254,
+      "questions": 8
+    }
+  ],
+  "tree": {
+    "entries": 712,
+    "sha256": "9ba99e1c161de2e9b5a165109ffc4d286779748ef119919fe6546517d69cf2b3",
+    "tree": "3a16ea8de3231c9652219053ab2d3cdf7bcda91d"
+  },
+  "publication": {
+    "branch": "book/05-deuteronomy",
+    "commit": "3ef6390e023c70dc50ae67fc18b76659e7638267",
+    "parents": [
+      "fe9279d21658ad633bbca0633dc1f0442c783a50"
+    ],
+    "verified_tree": {
+      "entries": 712,
+      "sha256": "9ba99e1c161de2e9b5a165109ffc4d286779748ef119919fe6546517d69cf2b3",
+      "tree": "3a16ea8de3231c9652219053ab2d3cdf7bcda91d"
+    },
+    "changed_blob_count": 10,
+    "all_changed_path_bytes_matched": true,
+    "expected": "fe9279d21658ad633bbca0633dc1f0442c783a50",
+    "force": false,
+    "creation": false,
+    "final_files": [
+      {
+        "path": "docs/handoffs/05-deuteronomy.md",
+        "mode": "100644",
+        "blob": "e17a1ea910b32ca48bb032912f6b3131e8210210",
+        "bytes": 88332,
+        "sha256": "79210aadee222f76600e14f6c0a3f45a20b9d1244623af3ff2f396d05b24e8a9"
+      },
+      {
+        "path": "source/data/artwork-plan-deuteronomy-29-32.json",
+        "mode": "100644",
+        "blob": "c4fe50b5198d70fa50140043c618e115df3aa5f0",
+        "bytes": 8046,
+        "sha256": "e1e715db6174bdb403299b5a622a4dbc463415d1566d2a1d752ee3a436920257"
+      },
+      {
+        "path": "source/data/deuteronomy-audit-29-32.json",
+        "mode": "100644",
+        "blob": "d45fbc9ada188fb6ecc3138c5a4efbe47bdbaeef",
+        "bytes": 20976,
+        "sha256": "a8c5b3b0f230cacb0edeb4f7f165ac0da19bdf7b493497a32ac4721652c1ff52"
+      },
+      {
+        "path": "source/data/prophecy-deuteronomy-29-32.json",
+        "mode": "100644",
+        "blob": "f88deedb7a2f10fc3259b398fd3466fd1f64ceb9",
+        "bytes": 6428,
+        "sha256": "7c4ad01a0339651748d0757a4a7767f2ad62ee69434f71c802d6d4473eed6ac7"
+      },
+      {
+        "path": "source/data/research-deuteronomy-29-32.json",
+        "mode": "100644",
+        "blob": "a2ec7021b67c23ca825b1f902d1b3bc2ec077ca8",
+        "bytes": 2003,
+        "sha256": "cc622f76b570323e47793afe2a6b10c2bf56c2e548283c8ee79f6646f81dd445"
+      },
+      {
+        "path": "source/data/visuals-deuteronomy-29-32.json",
+        "mode": "100644",
+        "blob": "ba7897158f84e272c01b05c58ec644e6e806d2a3",
+        "bytes": 1101,
+        "sha256": "8e7153b5737fd144784aa73cbb18f9cbe1a15c8217f1a1d7c4a0afd251703589"
+      },
+      {
+        "path": "source/deuteronomy-chapters/29.md",
+        "mode": "100644",
+        "blob": "0ea94b33fe62785ad63c0d1fe9567ddbf82e1e95",
+        "bytes": 10733,
+        "sha256": "b61cd1c6b7c90b33938e513ac6eb69e088031900f75118b538ba0c7259079bf4"
+      },
+      {
+        "path": "source/deuteronomy-chapters/30.md",
+        "mode": "100644",
+        "blob": "d60d9eb6b1ef53d71463224f8e89d82371310115",
+        "bytes": 11181,
+        "sha256": "7c13e5e5a76162e3b0ae62f2e94a8d2a2b1c21fe4a23aaee19181c805dcdee87"
+      },
+      {
+        "path": "source/deuteronomy-chapters/31.md",
+        "mode": "100644",
+        "blob": "02a9d028b98e257927276f52b72339befd908be2",
+        "bytes": 11369,
+        "sha256": "836ec093043d0e06a7a27f7fcd193771449dff38ed9fd989900ff78024d91236"
+      },
+      {
+        "path": "source/deuteronomy-chapters/32.md",
+        "mode": "100644",
+        "blob": "fe55295d8c9438a06fad678b9939d2e83c7d23d4",
+        "bytes": 13690,
+        "sha256": "d86430b9b9b40cbfce608b589e3f24aea05b3a0f86e273fa153798e7a28ee97d"
+      }
+    ]
+  }
+}

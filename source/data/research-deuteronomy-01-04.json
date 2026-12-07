@@ -1,0 +1,168 @@
+[
+  {
+    "id": "DEU-01-04-KJV",
+    "title": "Holy Bible, King James Version, supplied Pure Cambridge Edition text",
+    "path": "source/data/TEXT-PCE.txt",
+    "encoding": "Windows-1252",
+    "sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5",
+    "source_metadata": {
+      "reviewed": "2026-12-04",
+      "medium": "Local immutable Scripture text decoded read-only from Windows-1252; all assigned verses and the listed supporting ranges actually read",
+      "range_read": "Deuteronomy 1:1-4:49; Exodus 18:13-26; Numbers 13:1-3; Numbers 13:25-33; Numbers 14:20-45; Numbers 20:1-21; Numbers 21:21-35; Genesis 15:13-21; Genesis 18:25; Deuteronomy 9:4-6; Joshua 2:8-11; Numbers 32:20-33; Joshua 1:12-18; 2 Corinthians 10:3-5; Matthew 5:43-48; Numbers 25:1-9; Deuteronomy 30:1-10; 2 Kings 17:7-23; Romans 11:25-29; Hebrews 3:7-19; Hebrews 4:1-11; Hebrews 12:25-29; Exodus 20:4-6; John 1:14-18",
+      "locators": [
+        "Deuteronomy 1:1-4:49",
+        "Exodus 18:13-26",
+        "Numbers 13:1-3",
+        "Numbers 13:25-33",
+        "Numbers 14:20-45",
+        "Numbers 20:1-21",
+        "Numbers 21:21-35",
+        "Genesis 15:13-21",
+        "Genesis 18:25",
+        "Deuteronomy 9:4-6",
+        "Joshua 2:8-11",
+        "Numbers 32:20-33",
+        "Joshua 1:12-18",
+        "2 Corinthians 10:3-5",
+        "Matthew 5:43-48",
+        "Numbers 25:1-9",
+        "Deuteronomy 30:1-10",
+        "2 Kings 17:7-23",
+        "Romans 11:25-29",
+        "Hebrews 3:7-19",
+        "Hebrews 4:1-11",
+        "Hebrews 12:25-29",
+        "Exodus 20:4-6",
+        "John 1:14-18"
+      ],
+      "assigned_chapters": 4,
+      "assigned_verses": 161,
+      "limitations": [
+        "Initial author reading and synthesis, not an independent editorial review or comparison of alternative source editions.",
+        "No teacher recording, caption set, private notes PDF, archaeological source, Hebrew lexical resource, or modern geographical source was reviewed.",
+        "The supplied Scripture bytes were not modified; source metadata records actual reading but is not itself proof of interpretation."
+      ]
+    },
+    "used_for": "Every assigned verse, exact-once maps and initial audit; comparison of the scouting accounts, Moses at Meribah, territorial limits, conquest and judgment, Joshua and rest, idolatry/exile/restoration, and explicit New Testament uses. All Scripture quotations in the four drafts are attributed by verse."
+  },
+  {
+    "id": "DEU-01-04-OVERVIEW",
+    "title": "Bible Study Guide: preserved Deuteronomy overview",
+    "author": "Bible Study Guide project",
+    "path": "source/books/05-deuteronomy.md",
+    "source_metadata": {
+      "reviewed": "2026-12-04",
+      "medium": "Tracked local Markdown, read in full",
+      "range_read": "Complete preserved Deuteronomy overview at content-starting commit b95c1a6fd75c8ba461b06b26a108d60211a8baae",
+      "locators": [
+        "At a glance",
+        "Reading the book",
+        "Structure",
+        "Prophecy and Messianic passages",
+        "Why this book matters in the whole Bible",
+        "Study questions",
+        "Source notes"
+      ],
+      "limitations": [
+        "Existing editorial synthesis supplies continuity, not independent primary evidence or a newly reviewed teacher source.",
+        "No overview changes or claims to have independently rechecked all its passages outside this assigned draft."
+      ]
+    },
+    "used_for": "Retain covenant/national setting, declared future-restoration framework, and the distinction between latter days and an unsupported seven-year timetable."
+  },
+  {
+    "id": "DEU-01-04-REGISTER",
+    "title": "Bible Study Guide: canonical register entry P0674",
+    "author": "Bible Study Guide project",
+    "path": "source/data/prophecy-register.json",
+    "source_metadata": {
+      "reviewed": "2026-12-04",
+      "medium": "Tracked JSON entry, read directly",
+      "range_read": "Entry P0674 only: Deuteronomy 4:25-31, including ID, classification, explanation, cross-reference, status and confidence",
+      "locators": [
+        "P0674"
+      ],
+      "limitations": [
+        "Review scope is the existing overlapping entry, not a new audit of the entire global register.",
+        "Canonical ID and shared register remain unchanged; proposed refinements require coordinator review."
+      ]
+    },
+    "used_for": "Avoid duplication and propose a more explicit separation of covenant warning/mercy, historical exile correspondence, and future-restoration synthesis."
+  },
+  {
+    "id": "DEU-01-04-BREAKER-COVENANT",
+    "title": "Established Covenant with Israel LIVESTREAM on Uptime Community Church Youtube Channel",
+    "author": "Robert Breaker",
+    "ministry": "The Cloud Church / official Robert Breaker YouTube channel; uploaded excerpt of Uptime Community Church livestream",
+    "url": "https://www.youtube.com/watch?v=htt3wGItsSQ",
+    "source_metadata": {
+      "reviewed": "2026-12-05",
+      "medium": "English captions only",
+      "range_read": "Five English caption entries beginning 27:58, 28:14, 28:30, 28:45 and 29:01; next entry 29:19. Full track acquired, selected entries compared.",
+      "locators": [
+        "Caption-entry starts 27:58; 28:14; 28:30; 28:45; 29:01"
+      ],
+      "limitations": [
+        "Selected content only; no complete chapter/session/series or audiovisual comparison.",
+        "Original source copies remain private and are not redistributed in public Git.",
+        "Caption at 28:45 appears to omit the preposition in the turn-to-God clause and gives an uncertain conjunction before forget; KJV Deuteronomy 4:30–31 was checked directly, and no claim of a speaker misquotation is warranted without audio.",
+        "All timestamps are caption-entry start markers; no exact word-level or utterance-end timing is claimed.",
+        "No unseen visual/whiteboard assertion is inferred from references to writing on a board."
+      ],
+      "source_inventory_id": "DEU-SRC-BREAKER-COVENANT",
+      "comparison_record": "source/data/comparison-deuteronomy-01-04.json",
+      "attribution": "Specific selected-content attribution; not general teacher agreement."
+    },
+    "used_for": "Selected covenant-mercy and further eschatological-synthesis comparison; DEU-CMP-005 and DEU-CMP-006."
+  },
+  {
+    "id": "DEU-01-04-MISSLER-TRUST",
+    "title": "Deuteronomy: The Value of Trust",
+    "author": "Chuck Missler",
+    "ministry": "Koinonia House",
+    "url": "https://www.khouse.org/personal_update/articles/2017/deuteronomy-value-trust",
+    "source_metadata": {
+      "reviewed": "2026-12-05",
+      "medium": "HTML text",
+      "range_read": "Selected article body p46–49 under Embracing Fear Means Failure; p46 timing phrase, p47–48 quoted Deut 1:20–22, p49 request for scouts",
+      "locators": [
+        "Selected article body p46–49 under Embracing Fear Means Failure; p46 timing phrase, p47–48 quoted Deut 1:20–22, p49 request for scouts",
+        "Python standard-library HTMLParser. Inside article element and its field--name-body div, count p elements from 1, including Scripture quotation, Scripture-reference labels and paragraph-form section headings; actual h2/h3 headings retained but not counted. Source extractor and paragraph-index JSON files retained."
+      ],
+      "limitations": [
+        "Selected content only; no complete chapter/session/series or audiovisual comparison.",
+        "Original source copies remain private and are not redistributed in public Git.",
+        "No recording, captions, image, unseen diagram or full commentary-session comparison. Article’s other theological/ancestry/political claims are outside this selected comparison."
+      ],
+      "source_inventory_id": "DEU-SRC-MISSLER-TRUST",
+      "comparison_record": "source/data/comparison-deuteronomy-01-04.json",
+      "attribution": "Specific selected-content attribution; not general teacher agreement."
+    },
+    "used_for": "Selected scouting/chronology comparison; DEU-CMP-001 and DEU-CMP-002."
+  },
+  {
+    "id": "DEU-01-04-MISSLER-CONFIDENCE",
+    "title": "Deuteronomy: The Source of Our Confidence",
+    "author": "Chuck Missler",
+    "ministry": "Koinonia House",
+    "url": "https://www.khouse.org/personal_update/articles/2017/deuteronomy-source-our-confidence",
+    "source_metadata": {
+      "reviewed": "2026-12-05",
+      "medium": "HTML text",
+      "range_read": "Selected article body p50–56: Setting Boundaries final two p elements and Whose Sovereignty? p52–56, including Deut 2:26–30 quotes and comments",
+      "locators": [
+        "Selected article body p50–56: Setting Boundaries final two p elements and Whose Sovereignty? p52–56, including Deut 2:26–30 quotes and comments",
+        "Python standard-library HTMLParser. Inside article element and its field--name-body div, count p elements from 1, including Scripture quotation, Scripture-reference labels and paragraph-form section headings; actual h2/h3 headings retained but not counted. Source extractor and paragraph-index JSON files retained."
+      ],
+      "limitations": [
+        "Selected content only; no complete chapter/session/series or audiovisual comparison.",
+        "Original source copies remain private and are not redistributed in public Git.",
+        "No recording, captions, full chapter or commentary-session comparison; no treatment of Deut 4:19 is present in the selected material."
+      ],
+      "source_inventory_id": "DEU-SRC-MISSLER-CONFIDENCE",
+      "comparison_record": "source/data/comparison-deuteronomy-01-04.json",
+      "attribution": "Specific selected-content attribution; not general teacher agreement."
+    },
+    "used_for": "Selected Esau/Sihon comparison; DEU-CMP-003 and DEU-CMP-004; no resolution of DEU-REV-005."
+  }
+]

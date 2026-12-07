@@ -1,0 +1,537 @@
+{
+  "book": "judges",
+  "range": "17-21",
+  "owner": "/root/review_jos",
+  "reviewer": "/root/deuteronomy",
+  "author_base": "939416a6136bac92840e316a81ddcf6c2f218fe5",
+  "local_reviewed_commit": "0254c289321b11e2a3eb950621a9949298d81c8c",
+  "scope_files": [
+    {
+      "path": "source/judges-chapters/17.md",
+      "bytes": 12135,
+      "git_blob": "f9336f35bd75c5fa4eb618d92afefd278e38e0e3",
+      "sha256": "a160eb3925e4b8c3487cd40ae00d09e12a6c238a1e1dc0a11e3213b05e8a89c6"
+    },
+    {
+      "path": "source/judges-chapters/18.md",
+      "bytes": 13030,
+      "git_blob": "23f544fc10b3af23ae836195660d0c062dd65701",
+      "sha256": "c3935a3667ca4ca7cc79485be6ab19140a57c813d04dc7399d9fbe851318d8bd"
+    },
+    {
+      "path": "source/judges-chapters/19.md",
+      "bytes": 13489,
+      "git_blob": "38a20fe931b70cb9a5d2338fb19a80031b4d1eb5",
+      "sha256": "d32dfa0784b76b955f011c43b26b84e0036a037a5640dd210007247938fa54c9"
+    },
+    {
+      "path": "source/judges-chapters/20.md",
+      "bytes": 14992,
+      "git_blob": "e7353ec1a9983af506a65f1f7fe95b4c313d66f3",
+      "sha256": "b294749991c502b976d516b176281a1e86365dd4ed3212ad28edd7386023fcfc"
+    },
+    {
+      "path": "source/judges-chapters/21.md",
+      "bytes": 14804,
+      "git_blob": "2209ae8cfa3d678008026d538fefaae85630cb62",
+      "sha256": "48bbced49751b269402cc60b817507314c0d88961007f7a11c70fc933866cbd0"
+    },
+    {
+      "path": "source/data/judges-audit-17-21.json",
+      "bytes": 21083,
+      "git_blob": "1ea585d39b76f3eaaf23ad12edee2ac5192b0fe7",
+      "sha256": "5f3f48588b97456953a81608ae1059536a4a2aac0d98f887f20647e04e946f0e"
+    },
+    {
+      "path": "source/data/research-judges-17-21.json",
+      "bytes": 2378,
+      "git_blob": "23368b4b2d66a28aeb1dfd2614ee0646faf98a9f",
+      "sha256": "dd3bb68cc05f0d46f6baf9e25451e28e035af12918ff6bc0ef6b3f556595c58b"
+    },
+    {
+      "path": "source/data/prophecy-judges-17-21.json",
+      "bytes": 1800,
+      "git_blob": "f8a58bf211c510efa2a922a4ab3d2dbed7248159",
+      "sha256": "6df62280fc34b502179ca49e20360de24f1f2515df32f2979a246ab866689548"
+    },
+    {
+      "path": "source/data/artwork-plan-judges-17-21.json",
+      "bytes": 8231,
+      "git_blob": "31aed4b1c274cbeb40ef651ad46379583ff67b82",
+      "sha256": "64a1fbc0d056a938c24c4bdd0034bbfe23bcfbaa6d3a2ce0bc5845145a951e06"
+    },
+    {
+      "path": "source/data/visuals-judges-17-21.json",
+      "bytes": 1415,
+      "git_blob": "c81df327a5001172bbe2c0c5ea7e2c64ca660a99",
+      "sha256": "c409e6daa6569e5db7e01fe8ee2fe65611b9a4f2b0abc058ae3750092dc0ffb5"
+    },
+    {
+      "path": "docs/handoffs/07-judges-17-21.md",
+      "bytes": 4487,
+      "git_blob": "bfcc654580fa405cba5e8fefc10f521c165cc36a",
+      "sha256": "d1469093c28acb671718d64f4c03d61e1830bd940deb817e3bc6e7483f6d62be"
+    }
+  ],
+  "prior_handoff_suffix": null,
+  "review_source_sha256": "6268a18de55876ec9ee10ced5309f36c700f36e5df6084ff022a7f15e2a9be2d",
+  "review": {
+    "status": "PASS",
+    "reviewer": "/root/deuteronomy",
+    "author": "/root/review_jos",
+    "reviewed_at": "2026-12-07T23:02:58.681882+00:00",
+    "start": "939416a6136bac92840e316a81ddcf6c2f218fe5",
+    "book": "Judges",
+    "chapters": "17-21",
+    "scope": "Independent actual reading of five complete manuscripts and every question, five fragments, full new six-field handoff, all assigned and declared supporting KJV passages including all proposal and visual anchors, independent resolver and current-main structural validation; final eleven SHA-256 plus Git blob identities independently calculated before and after validator.",
+    "assigned": 147,
+    "supporting_unique": 164,
+    "reading_references": [
+      "Judges 17:1-21:25",
+      "Exodus 20:1-7,15-17",
+      "Exodus 32:1-8",
+      "Deuteronomy 12:5-14,28-32",
+      "Deuteronomy 18:1-8",
+      "Deuteronomy 17:14-20",
+      "Deuteronomy 19:15-21",
+      "Deuteronomy 24:16",
+      "Leviticus 19:11-18,33-34",
+      "Numbers 30:1-2",
+      "Joshua 19:40-48",
+      "Joshua 21:1-8",
+      "Joshua 24:14-28",
+      "Judges 1:34-36",
+      "Judges 2:10-19",
+      "Genesis 19:1-11",
+      "Genesis 49:27",
+      "1 Samuel 8:4-9,18-22",
+      "Hosea 9:9",
+      "Hosea 10:9",
+      "Luke 1:30-33",
+      "Romans 12:17-21",
+      "James 1:19-27",
+      "Judges 1:1-4",
+      "Judges 3:9-11",
+      "Judges 3:30"
+    ],
+    "unique_read": 311,
+    "questions": 40,
+    "decisions": [
+      "17 distinguishes the 1100 returned from the 200 given to the founder, human speech from promise and the Levite’s position from authority.",
+      "18 distinguishes possession and allotment, human claims and the LORD’s oracle, KJV Manasseh and the two undated closing notices.",
+      "19 checks the failure to protect the woman, genuine violence in the account, absence of any narrated assent, and precise limits on the time of death.",
+      "20 verifies the three inquiries, only the last promising next-day victory, the 25,100 and 25,000 figures, and restraint concerning the two 700s and ca. 30.",
+      "21 separates oaths, congregation’s and elders’ proposals from a divine commission; 200 is an inference, while 400 and 600 are stated. The ending and Davidic comparison preserve source distinctions.",
+      "Reviewed 21 classified audit units, five planned paintings, two diagrams and both proposals; no created art, canonical integration or teacher-source review claimed."
+    ],
+    "findings": [
+      {
+        "id": "JDG-17-21-REV-001",
+        "severity": "minor",
+        "stage": "17",
+        "issue": "KJV possessive phrasing",
+        "resolution": "Verified the house of Micah in 17:12 and his priest in 17:5 are attributed accurately.",
+        "status": "resolved"
+      },
+      {
+        "id": "JDG-17-21-REV-002",
+        "severity": "minor",
+        "stage": "18",
+        "issue": "Consecration and location of Levitical provision",
+        "resolution": "Compared actual role of the serving priest with 17:12; corrected the agency, and verified Shiloh as request location under Joshua 21:1–8.",
+        "status": "resolved"
+      },
+      {
+        "id": "JDG-17-21-REV-003",
+        "severity": "minor",
+        "stage": "19",
+        "issue": "Scope of the sojourner law",
+        "resolution": "Verified Lev 19:33–34 concerns sojourners among Israel; Ephraimite host distinguished from people residing in Jebus.",
+        "status": "resolved"
+      },
+      {
+        "id": "JDG-17-21-REV-004",
+        "severity": "minor",
+        "stage": "20",
+        "issue": "Assessment of partial testimony",
+        "resolution": "Verified account now distinguishes absence of reported assessment from a proven judicial failure.",
+        "status": "resolved"
+      },
+      {
+        "id": "JDG-17-21-REV-005",
+        "severity": "minor",
+        "stage": "21",
+        "issue": "Source for earlier notices of rest",
+        "resolution": "Reviewer independently read Judges 3:9–11 and 3:30. Verified revised study, locator inventory and counts.",
+        "status": "resolved"
+      },
+      {
+        "id": "JDG-17-21-REV-006",
+        "severity": "minor",
+        "stage": "proposed register",
+        "issue": "Return to inheritance and the kingship refrain",
+        "resolution": "Verified exact primary 21:25 retained for P0704 and surrounding 21:23–24 explicitly supports the inheritance context.",
+        "status": "resolved"
+      }
+    ],
+    "resolved_count": 6,
+    "open_count": 0,
+    "findings_count": 6,
+    "validator_reference_strings": 398,
+    "validator_status": "PASS",
+    "validator_report": "/workspace/scratch/7b80e1643acb/through-judges/evidence/judges-17-review/validation/pilot-judges-17-21.json",
+    "final_files": [
+      {
+        "path": "source/judges-chapters/17.md",
+        "git_blob": "f9336f35bd75c5fa4eb618d92afefd278e38e0e3",
+        "sha256": "a160eb3925e4b8c3487cd40ae00d09e12a6c238a1e1dc0a11e3213b05e8a89c6",
+        "bytes": 12135
+      },
+      {
+        "path": "source/judges-chapters/18.md",
+        "git_blob": "23f544fc10b3af23ae836195660d0c062dd65701",
+        "sha256": "c3935a3667ca4ca7cc79485be6ab19140a57c813d04dc7399d9fbe851318d8bd",
+        "bytes": 13030
+      },
+      {
+        "path": "source/judges-chapters/19.md",
+        "git_blob": "38a20fe931b70cb9a5d2338fb19a80031b4d1eb5",
+        "sha256": "d32dfa0784b76b955f011c43b26b84e0036a037a5640dd210007247938fa54c9",
+        "bytes": 13489
+      },
+      {
+        "path": "source/judges-chapters/20.md",
+        "git_blob": "e7353ec1a9983af506a65f1f7fe95b4c313d66f3",
+        "sha256": "b294749991c502b976d516b176281a1e86365dd4ed3212ad28edd7386023fcfc",
+        "bytes": 14992
+      },
+      {
+        "path": "source/judges-chapters/21.md",
+        "git_blob": "2209ae8cfa3d678008026d538fefaae85630cb62",
+        "sha256": "48bbced49751b269402cc60b817507314c0d88961007f7a11c70fc933866cbd0",
+        "bytes": 14804
+      },
+      {
+        "path": "source/data/judges-audit-17-21.json",
+        "git_blob": "1ea585d39b76f3eaaf23ad12edee2ac5192b0fe7",
+        "sha256": "5f3f48588b97456953a81608ae1059536a4a2aac0d98f887f20647e04e946f0e",
+        "bytes": 21083
+      },
+      {
+        "path": "source/data/artwork-plan-judges-17-21.json",
+        "git_blob": "31aed4b1c274cbeb40ef651ad46379583ff67b82",
+        "sha256": "64a1fbc0d056a938c24c4bdd0034bbfe23bcfbaa6d3a2ce0bc5845145a951e06",
+        "bytes": 8231
+      },
+      {
+        "path": "source/data/research-judges-17-21.json",
+        "git_blob": "23368b4b2d66a28aeb1dfd2614ee0646faf98a9f",
+        "sha256": "dd3bb68cc05f0d46f6baf9e25451e28e035af12918ff6bc0ef6b3f556595c58b",
+        "bytes": 2378
+      },
+      {
+        "path": "source/data/prophecy-judges-17-21.json",
+        "git_blob": "f8a58bf211c510efa2a922a4ab3d2dbed7248159",
+        "sha256": "6df62280fc34b502179ca49e20360de24f1f2515df32f2979a246ab866689548",
+        "bytes": 1800
+      },
+      {
+        "path": "source/data/visuals-judges-17-21.json",
+        "git_blob": "c81df327a5001172bbe2c0c5ea7e2c64ca660a99",
+        "sha256": "c409e6daa6569e5db7e01fe8ee2fe65611b9a4f2b0abc058ae3750092dc0ffb5",
+        "bytes": 1415
+      },
+      {
+        "path": "docs/handoffs/07-judges-17-21.md",
+        "git_blob": "bfcc654580fa405cba5e8fefc10f521c165cc36a",
+        "sha256": "d1469093c28acb671718d64f4c03d61e1830bd940deb817e3bc6e7483f6d62be",
+        "bytes": 4487
+      }
+    ]
+  },
+  "validation": {
+    "command": [
+      "node",
+      "/workspace/scratch/7b80e1643acb/through-judges/repository/source/scripts/validate-pilot.mjs",
+      "--root",
+      "/workspace/scratch/7b80e1643acb/through-judges/checks/judges-17-21",
+      "--book",
+      "Judges",
+      "--chapters",
+      "17-21",
+      "--report-dir",
+      "/workspace/scratch/7b80e1643acb/through-judges/evidence/validation/judges-17-21"
+    ],
+    "report": {
+      "validation_mode": "pilot-draft",
+      "status": "PASS",
+      "book": "Judges",
+      "input_root": "/workspace/scratch/7b80e1643acb/through-judges/checks/judges-17-21",
+      "chapters": {
+        "start": 17,
+        "end": 21
+      },
+      "expected_verses": 147,
+      "reading_map_verses": 147,
+      "reviewed_verses": 147,
+      "complete_book": false,
+      "release_ready": false,
+      "reference_strings_checked": 398,
+      "kjv_sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5",
+      "files_checked": [
+        {
+          "path": "assets/kjv-data.js",
+          "bytes": 4409101,
+          "sha256": "bb35796b232a41e23c8e323092873a45889063383ce5d44ebc70a34d4b20e26d"
+        },
+        {
+          "path": "source/data/artwork-plan-judges-17-21.json",
+          "bytes": 8231,
+          "sha256": "64a1fbc0d056a938c24c4bdd0034bbfe23bcfbaa6d3a2ce0bc5845145a951e06"
+        },
+        {
+          "path": "source/data/artwork-plan.json",
+          "bytes": 239558,
+          "sha256": "8687f3670baa028c4d5020f2a1ba8153bd6ec785e0e05000d0d58a344f850267"
+        },
+        {
+          "path": "source/data/judges-audit-17-21.json",
+          "bytes": 21083,
+          "sha256": "5f3f48588b97456953a81608ae1059536a4a2aac0d98f887f20647e04e946f0e"
+        },
+        {
+          "path": "source/data/prophecy-judges-17-21.json",
+          "bytes": 1800,
+          "sha256": "6df62280fc34b502179ca49e20360de24f1f2515df32f2979a246ab866689548"
+        },
+        {
+          "path": "source/data/prophecy-register.json",
+          "bytes": 723860,
+          "sha256": "8957f1ad1c238a739ace157d789e3fb7c3d1f96beb53439584f3f0b8c80695c6"
+        },
+        {
+          "path": "source/data/research-judges-17-21.json",
+          "bytes": 2378,
+          "sha256": "dd3bb68cc05f0d46f6baf9e25451e28e035af12918ff6bc0ef6b3f556595c58b"
+        },
+        {
+          "path": "source/data/TEXT-PCE.txt",
+          "bytes": 4492936,
+          "sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5"
+        },
+        {
+          "path": "source/data/visuals-judges-17-21.json",
+          "bytes": 1415,
+          "sha256": "c409e6daa6569e5db7e01fe8ee2fe65611b9a4f2b0abc058ae3750092dc0ffb5"
+        },
+        {
+          "path": "source/judges-chapters/17.md",
+          "bytes": 12135,
+          "sha256": "a160eb3925e4b8c3487cd40ae00d09e12a6c238a1e1dc0a11e3213b05e8a89c6"
+        },
+        {
+          "path": "source/judges-chapters/18.md",
+          "bytes": 13030,
+          "sha256": "c3935a3667ca4ca7cc79485be6ab19140a57c813d04dc7399d9fbe851318d8bd"
+        },
+        {
+          "path": "source/judges-chapters/19.md",
+          "bytes": 13489,
+          "sha256": "d32dfa0784b76b955f011c43b26b84e0036a037a5640dd210007247938fa54c9"
+        },
+        {
+          "path": "source/judges-chapters/20.md",
+          "bytes": 14992,
+          "sha256": "b294749991c502b976d516b176281a1e86365dd4ed3212ad28edd7386023fcfc"
+        },
+        {
+          "path": "source/judges-chapters/21.md",
+          "bytes": 14804,
+          "sha256": "48bbced49751b269402cc60b817507314c0d88961007f7a11c70fc933866cbd0"
+        },
+        {
+          "path": "validator:assets/app.js",
+          "bytes": 7180,
+          "sha256": "d1272a6f1bf2013af78d3c5514268b4c5cac4285f84e3f878beb4ae9e731068c"
+        }
+      ],
+      "pending": [
+        "teacher_comparison",
+        "independent_editorial_review",
+        "chapter_edition_rendering",
+        "private_asset_backup_restore",
+        "artwork_generation_review"
+      ],
+      "scope": "Structural validation of only the selected manuscript, initial audit, source records, register proposals and visual plans. An initial author audit is not independent editorial review. Source metadata cannot prove a source was read or that an attribution is accurate. Reference scanning covers fully named citations and their numeric continuations; ambiguous shorthand still needs human review. Asset metadata does not certify visual accuracy, backup copies or restoration. No edition, release or completed book is asserted.",
+      "issues": [],
+      "errors": [],
+      "assigned_chapters": [
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "valid_reading_maps": [
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "valid_audits": [
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "draft_fragments": {
+        "audit": "source/data/judges-audit-17-21.json",
+        "research": "source/data/research-judges-17-21.json",
+        "prophecy": "source/data/prophecy-judges-17-21.json",
+        "art": "source/data/artwork-plan-judges-17-21.json",
+        "visuals": "source/data/visuals-judges-17-21.json",
+        "review": "source/data/artwork-validation-judges-17-21.json"
+      },
+      "artwork_status_counts": {
+        "planned": 5,
+        "generated": 0,
+        "reviewed": 0
+      }
+    }
+  },
+  "chapter_statistics": [
+    {
+      "path": "source/judges-chapters/17.md",
+      "title": "Judges 17: The Priest Micah Chose for Himself",
+      "words": 2060,
+      "questions": 8
+    },
+    {
+      "path": "source/judges-chapters/18.md",
+      "title": "Judges 18: What Dan Carried Away",
+      "words": 2202,
+      "questions": 8
+    },
+    {
+      "path": "source/judges-chapters/19.md",
+      "title": "Judges 19: A Woman at the Threshold of Gibeah",
+      "words": 2301,
+      "questions": 8
+    },
+    {
+      "path": "source/judges-chapters/20.md",
+      "title": "Judges 20: When Israel Asked About Benjamin Its Brother",
+      "words": 2471,
+      "questions": 8
+    },
+    {
+      "path": "source/judges-chapters/21.md",
+      "title": "Judges 21: The Price of Preserving a Tribe",
+      "words": 2447,
+      "questions": 8
+    }
+  ],
+  "tree": {
+    "entries": 677,
+    "sha256": "c930faea0fd9be8dd158bce2d8dd069222294f946fc079c678ff8a1ce809b9bf",
+    "tree": "d878cb5cb58934f2ee3fb8f3cc460b4674965fe7"
+  },
+  "publication": {
+    "branch": "book/07-judges",
+    "commit": "25592ef39311ca1717426d9cdf13a69eaae47cee",
+    "parents": [
+      "4f4f6433278e34ef8c1a70f2ca546a8f89adc301"
+    ],
+    "verified_tree": {
+      "entries": 717,
+      "sha256": "e6d5fe0b51734b0f228278c33a53e040d04d161a980326c66e46bd15f5be775e",
+      "tree": "ac194aed5ea003b96b6068caea9a3290616990d2"
+    },
+    "changed_blob_count": 11,
+    "all_changed_path_bytes_matched": true,
+    "expected": "4f4f6433278e34ef8c1a70f2ca546a8f89adc301",
+    "force": false,
+    "creation": false,
+    "final_files": [
+      {
+        "path": "docs/handoffs/07-judges-17-21.md",
+        "mode": "100644",
+        "blob": "bfcc654580fa405cba5e8fefc10f521c165cc36a",
+        "bytes": 4487,
+        "sha256": "d1469093c28acb671718d64f4c03d61e1830bd940deb817e3bc6e7483f6d62be"
+      },
+      {
+        "path": "source/data/artwork-plan-judges-17-21.json",
+        "mode": "100644",
+        "blob": "31aed4b1c274cbeb40ef651ad46379583ff67b82",
+        "bytes": 8231,
+        "sha256": "64a1fbc0d056a938c24c4bdd0034bbfe23bcfbaa6d3a2ce0bc5845145a951e06"
+      },
+      {
+        "path": "source/data/judges-audit-17-21.json",
+        "mode": "100644",
+        "blob": "1ea585d39b76f3eaaf23ad12edee2ac5192b0fe7",
+        "bytes": 21083,
+        "sha256": "5f3f48588b97456953a81608ae1059536a4a2aac0d98f887f20647e04e946f0e"
+      },
+      {
+        "path": "source/data/prophecy-judges-17-21.json",
+        "mode": "100644",
+        "blob": "f8a58bf211c510efa2a922a4ab3d2dbed7248159",
+        "bytes": 1800,
+        "sha256": "6df62280fc34b502179ca49e20360de24f1f2515df32f2979a246ab866689548"
+      },
+      {
+        "path": "source/data/research-judges-17-21.json",
+        "mode": "100644",
+        "blob": "23368b4b2d66a28aeb1dfd2614ee0646faf98a9f",
+        "bytes": 2378,
+        "sha256": "dd3bb68cc05f0d46f6baf9e25451e28e035af12918ff6bc0ef6b3f556595c58b"
+      },
+      {
+        "path": "source/data/visuals-judges-17-21.json",
+        "mode": "100644",
+        "blob": "c81df327a5001172bbe2c0c5ea7e2c64ca660a99",
+        "bytes": 1415,
+        "sha256": "c409e6daa6569e5db7e01fe8ee2fe65611b9a4f2b0abc058ae3750092dc0ffb5"
+      },
+      {
+        "path": "source/judges-chapters/17.md",
+        "mode": "100644",
+        "blob": "f9336f35bd75c5fa4eb618d92afefd278e38e0e3",
+        "bytes": 12135,
+        "sha256": "a160eb3925e4b8c3487cd40ae00d09e12a6c238a1e1dc0a11e3213b05e8a89c6"
+      },
+      {
+        "path": "source/judges-chapters/18.md",
+        "mode": "100644",
+        "blob": "23f544fc10b3af23ae836195660d0c062dd65701",
+        "bytes": 13030,
+        "sha256": "c3935a3667ca4ca7cc79485be6ab19140a57c813d04dc7399d9fbe851318d8bd"
+      },
+      {
+        "path": "source/judges-chapters/19.md",
+        "mode": "100644",
+        "blob": "38a20fe931b70cb9a5d2338fb19a80031b4d1eb5",
+        "bytes": 13489,
+        "sha256": "d32dfa0784b76b955f011c43b26b84e0036a037a5640dd210007247938fa54c9"
+      },
+      {
+        "path": "source/judges-chapters/20.md",
+        "mode": "100644",
+        "blob": "e7353ec1a9983af506a65f1f7fe95b4c313d66f3",
+        "bytes": 14992,
+        "sha256": "b294749991c502b976d516b176281a1e86365dd4ed3212ad28edd7386023fcfc"
+      },
+      {
+        "path": "source/judges-chapters/21.md",
+        "mode": "100644",
+        "blob": "2209ae8cfa3d678008026d538fefaae85630cb62",
+        "bytes": 14804,
+        "sha256": "48bbced49751b269402cc60b817507314c0d88961007f7a11c70fc933866cbd0"
+      }
+    ]
+  }
+}

@@ -1,5 +1,10 @@
 # Bible Study Guide
 
+
+**[Read the chapter studies from Genesis through Judges](docs/CHAPTER-STUDIES.md)**
+
+The review index links all 232 detailed studies on main. The downloadable reading edition described below covers Genesis, Exodus and Leviticus.
+
 An illustrated KJV survey of all sixty-six biblical books, with fifty detailed Genesis, forty detailed Exodus, and twenty-seven detailed Leviticus chapter studies, a prophecy and Messianic passage register, and a young-earth creationist, pretribulational, premillennial, dispensational framework. **Edition 1.3.0.**
 
 ## Start reading
