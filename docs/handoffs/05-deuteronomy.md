@@ -1,3 +1,42 @@
+# Deuteronomy 25–28 | Detailed chapter studies
+
+## 1. Source ownership and starting state
+
+On December 7, 2026 (America/Boise), author `/root/deuteronomy` worked on `through-judges/deuteronomy` at `/workspace/scratch/7b80e1643acb/through-judges/deuteronomy`, beginning this batch at `0be5e82fc09f0dd526d3a50b000bc6cc36f09165`. Shared authority came from main `939416a6136bac92840e316a81ddcf6c2f218fe5`. The coordinator and author recorded the isolated worktree, authorship, reviewer `/root/review_deu`, exact paths and acceptance before manuscript editing. Earlier authors and reviewers retain their attribution.
+
+The owned paths are `source/deuteronomy-chapters/25.md`, `source/deuteronomy-chapters/26.md`, `source/deuteronomy-chapters/27.md`, `source/deuteronomy-chapters/28.md`, `source/data/deuteronomy-audit-25-28.json`, `source/data/research-deuteronomy-25-28.json`, `source/data/prophecy-deuteronomy-25-28.json`, `source/data/artwork-plan-deuteronomy-25-28.json`, `source/data/visuals-deuteronomy-25-28.json`, `docs/handoffs/05-deuteronomy.md`. The complete previous book handoff is the original byte suffix with SHA-256 `d9690c14dc3dadb85353c5669172973fc5eb3e7d91303c96fada9c2d4a357e00`.
+
+## 2. Source completed
+
+| Chapter | Subject | Verses | Words | Questions |
+|---|---|---:|---:|---:|
+| 25 | A brother’s dignity, a widow’s appeal and an honest measure | 19 | 1,837 | 8 |
+| 26 | What the grower says when he brings his basket | 19 | 1,732 | 8 |
+| 27 | Writing on Ebal and the people’s answer | 26 | 1,796 | 8 |
+| 28 | What the blessing gives and what the curse takes away | 68 | 2,162 | 8 |
+
+The author read all 132 assigned verses and 114 further unique verses using the canonical resolver. The research fragment gives the 20 exact ranges. Word totals count complete Markdown, including headings, reading maps, questions and notes. Each mapped verse belongs to exactly one contiguous unit within its chapter. The audit identifies each verse by name.
+
+## 3. Validation and independent content review
+
+The unchanged current-main validator ran with explicit worktree `--root`, `--book Deuteronomy` and `--chapters 25-28`. Its external report recorded 132 expected, 132 mapped and 132 audited verses, 312 checked reference strings and zero structural issues. The author’s initial audit and the independent editor’s Scripture and prose review have distinct scopes. The coordinator records final review, validation and publication identities together after the complete owned files are frozen.
+
+The editor identified four minor points during the initial manuscript review. Chapter 25 now names the widow as the person who removes the refusing brother’s shoe and identifies his duty. Its difficult-law discussion specifies the conduct and penalty in the rescue case. Chapter 27 retains one subject for making and concealing the forbidden image. The chapter 27 painting’s textual basis now starts at verse 4, which names Ebal. Additional final review dispositions are held in the coordinator’s evidence.
+
+## 4. Preserved limits
+
+The supplied Windows-1252 KJV retains SHA-256 `ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5`. Earlier teacher-source records and access gaps retain their scope. DEU-REV-005/006 remain minor and deferred. The six private bundles still lack independent durable second copies. All previous reader, navigation and artwork acceptance records keep their separate gates.
+
+## 5. Integration
+
+The new artwork entries and the textual comparison are plans. The register fragment proposes future decisions without assigning canonical IDs. No images, PDFs or new reading edition were produced in this batch. These source records may be integrated under Mark’s later through-Judges instruction after separate content review and publication verification.
+
+## 6. Continuation
+
+The next authorized Deuteronomy batch is 29–32. Preserve this complete handoff when prepending the subsequent record.
+
+---
+
 # Deuteronomy 21–24 | The field, the gate and the borrower’s door
 
 December 7, 2026, America/Boise. Four source studies complete the assigned range. The author and separate editor have checked the substantive reading; final input bindings and publication readback are recorded by the coordinator in the 21–24 batch QA.
