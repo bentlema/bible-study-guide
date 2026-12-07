@@ -28,6 +28,12 @@ The user is strongly visual. Preserve all existing paintings, fonts, diagrams, s
 
 Finished reading must work offline. Bundle every required asset with the HTML. Deliver the full PDF, standalone expanded-book PDFs when built, editable source, and a versioned ZIP. Existing artwork is a finished dependency: do not regenerate it merely to rebuild HTML/PDF.
 
+For future Bible maps, use the user-approved **Painted Atlas v1** style in
+`docs/maps/STYLE-GUIDE.md` and `source/maps/painted-atlas-v1/README.md` unless
+Mark requests a different design. Read `docs/handoffs/maps.md` for the current
+map assignment. Preserve the approved sample as the visual reference; select
+and verify geographic projection and scale separately for each new region.
+
 ## Ownership and parallel work
 
 - One worker owns one assigned book or explicitly assigned chapter range. Use a separate branch/worktree for independent tasks. Record the starting commit and owned paths in the handoff.

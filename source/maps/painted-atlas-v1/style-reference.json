@@ -1,0 +1,218 @@
+{
+  "style_id": "painted-atlas-v1",
+  "display_name": "Bible Study Guide Painted Atlas v1",
+  "version": "1.0.0",
+  "approved_by": "Mark",
+  "approved_on": "2026-12-05",
+  "approval_timezone": "America/Boise",
+  "production_state": "awaiting_user_map_list",
+  "purpose": "Document the accepted Exodus sample so future requested maps share its appearance.",
+  "configuration_role": "Documentary reference extracted from generator/build_map.py and generator/build_html.py; the original scripts do not load this JSON.",
+  "reference_output": "output/exodus-map-sample.png",
+  "palette": {
+    "paper": "#f1e6ce",
+    "ink": "#392f27",
+    "muted": "#73624d",
+    "lake_water": "#93b3b8",
+    "candidate": "#925b35",
+    "region_names": "#806848",
+    "sea_labels": "#35545d",
+    "river_labels": "#3e626a",
+    "coastline": "#61736c",
+    "lake_outline": "#607e7b",
+    "river_line": "#5e8990",
+    "map_border": "#a88b60",
+    "grid": "#4c615c"
+  },
+  "terrain": {
+    "elevation_normalization": "clip((z + 400) / 3400, 0, 1)",
+    "ramp_stops": [
+      [
+        0,
+        "#d6cba9"
+      ],
+      [
+        0.12,
+        "#e7d7b3"
+      ],
+      [
+        0.32,
+        "#d8bd90"
+      ],
+      [
+        0.55,
+        "#c29e77"
+      ],
+      [
+        0.8,
+        "#ae8b73"
+      ],
+      [
+        1,
+        "#d3c0a9"
+      ]
+    ],
+    "gaussian_smoothing_sigma_pixels": 0.6,
+    "light_azimuth_degrees": 315,
+    "light_altitude_degrees": 42,
+    "vertical_exaggeration_for_lighting": 3.0,
+    "shading_blend": "land_rgb * (0.68 + 0.43 * hillshade)",
+    "horizontal_geometry_unchanged": true,
+    "ocean_depth_blend": "deep=clip(-z/2500,0,1); (1-deep)*shallow+deep*deep_color",
+    "shallow_rgb": [
+      0.7,
+      0.8,
+      0.8
+    ],
+    "deep_rgb": [
+      0.49,
+      0.65,
+      0.69
+    ],
+    "texture": {
+      "generator": "numpy.random.default_rng",
+      "seed": 37,
+      "gaussian_sigma_pixels": 0.6,
+      "standardize_to_unit_sd": true,
+      "rgb_amplitude": 0.0045
+    }
+  },
+  "typography": {
+    "map_family": "DejaVu Serif",
+    "exact_reference_fonts_dir": "fonts",
+    "title_points": 34,
+    "subtitle_points": 14,
+    "subtitle_style": "italic",
+    "eyebrow_points": 9,
+    "place_label_points": 10.5,
+    "candidate_label_points": 10,
+    "geo_label_line_spacing": 1.3,
+    "svg_text": "outlined paths",
+    "svg_hashsalt": "BibleMaps-Exodus-v1",
+    "geo_halo_points": 2.5,
+    "geo_halo_alpha": 0.65,
+    "place_halo_points": 3.2,
+    "place_halo_alpha": 0.95
+  },
+  "symbols": {
+    "known_reference": {
+      "shape": "circle",
+      "size_points": 4.8,
+      "fill": "#392f27"
+    },
+    "modern_reference": {
+      "shape": "circle",
+      "size_points": 4.8,
+      "fill": "#f1e6ce"
+    },
+    "traditional_or_proposed_sinai": {
+      "shape": "triangle",
+      "size_points": 7,
+      "fill": "#f1e6ce",
+      "edge": "#925b35"
+    },
+    "site_edge_width_points": 1.25,
+    "leader_line_width_points": 0.65,
+    "leader_shrink_label_points": 2,
+    "leader_shrink_marker_points": 4
+  },
+  "linework": {
+    "coastline_width_points": 0.6,
+    "coastline_alpha": 0.85,
+    "lake_outline_width_points": 0.6,
+    "major_river_width_points": 1.45,
+    "other_river_width_points": 0.9,
+    "river_alpha": 0.95,
+    "grid_width_points": 0.4,
+    "grid_alpha": 0.18,
+    "border_width_points": 1.0
+  },
+  "reference_layout": {
+    "page_inches": [
+      12,
+      14.15
+    ],
+    "map_axes_left": 0.055,
+    "map_axes_bottom": 0.16,
+    "map_axes_width": 0.89,
+    "map_axes_height_formula": "0.89 * 12 / 14.15 * 840 / 880",
+    "png_dpi": 220,
+    "png_pixels": [
+      2640,
+      3113
+    ],
+    "map_equal_xy_units": true,
+    "svg_preserve_aspect_ratio": "xMidYMid meet"
+  },
+  "reference_geography": {
+    "projection": "+proj=lcc +lat_0=30 +lon_0=33 +lat_1=27 +lat_2=33 +datum=WGS84 +units=m +no_defs",
+    "extent_projected_metres": [
+      -440000,
+      440000,
+      -420000,
+      420000
+    ],
+    "render_grid_pixels": [
+      1760,
+      1680
+    ],
+    "render_spacing_metres": 500,
+    "source_terrain_cellsize_degrees": 0.0087890625,
+    "source_terrain_requested_spacing_metres": 1000,
+    "scale_reference_latitude": 27,
+    "graphic_scales": [
+      {
+        "units": "km",
+        "ticks": [
+          0,
+          50,
+          100
+        ]
+      },
+      {
+        "units": "mi",
+        "ticks": [
+          0,
+          50,
+          100
+        ]
+      }
+    ],
+    "reference_max_local_linear_scale_distortion_percent": 0.1363720856249362,
+    "projection_is_sample_specific": true
+  },
+  "html": {
+    "single_file_embedded_svg": true,
+    "no_network_resource_dependencies": true,
+    "zoom_percent": [
+      100,
+      300
+    ],
+    "zoom_step_percent": 25,
+    "toggles": [
+      "coordinate grid",
+      "reference places",
+      "Sinai proposals"
+    ],
+    "controls": [
+      "reset",
+      "print map",
+      "save SVG"
+    ],
+    "source_notes": "expandable; outbound links only on request",
+    "max_content_width_pixels": 1120,
+    "mobile_breakpoint_pixels": 700
+  },
+  "future_map_rules": [
+    "Use this appearance by default for future user-requested Bible maps.",
+    "Keep geographic coordinates separate from historical identification confidence.",
+    "Choose projection, scale bars and terrain resolution for each region and map purpose.",
+    "Use dated historical reconstruction sources when representing ancient shorelines or boundaries.",
+    "Preserve equal horizontal and vertical proportions in every export.",
+    "Place labels using leaders; do not move geographic points to make labels fit.",
+    "Use elevation for terrain; use geographic polygons for land/water masks.",
+    "Record source URLs, license/attribution, uncertainty, dataset hashes and verification scope.",
+    "Do not reuse the Exodus distortion number for a different footprint.",
+    "Wait for Mark's map list before starting additional map production."
+  ]
+}

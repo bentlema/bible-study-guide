@@ -1,3 +1,15 @@
+## Bible maps — approved style recorded; next subjects pending
+
+**2026-12-05 (America/Boise):** Mark approved the sample’s appearance and asked
+that future maps use the same style. **Painted Atlas v1** now has a durable
+[style guide](maps/STYLE-GUIDE.md), [reference implementation and accepted sample](../source/maps/painted-atlas-v1/README.md),
+and [map handoff](handoffs/maps.md). The exact visual recipe, geographic and
+scale standards, dependencies, fonts, attribution and uncertainty conventions
+are retained. **Next action for maps: wait for Mark’s requested map list.**
+The historical Numbers pilot status below retains its original scope.
+
+---
+
 # Published source · chapters 21–24
 
 Twelve studies cover all 359 assigned verses and contain 96 study questions. The complete Markdown totals 30,320 whitespace-delimited words, including tables, questions and source notes.

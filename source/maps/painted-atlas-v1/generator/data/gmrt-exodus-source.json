@@ -1,0 +1,41 @@
+{
+  "data_url": "https://www.gmrt.org/services/GridServer?north=34.5&west=27.5&east=38.0&south=25.5&layer=topo&format=esriascii&mresolution=1000",
+  "download_time_utc": "2026-12-06T02:08:29.589114+00:00",
+  "sha256": "b9a5b205e85f1e7e35f3d585f24a7d035a8d6ff4f30f0a8f7dabd9c7a939c5d9",
+  "bytes": 9117613,
+  "http_status": 200,
+  "content_type": "application/octet-stream",
+  "format": "ESRI ASCII grid",
+  "crs": "WGS84 geographic EPSG:4326",
+  "sample_units": "m elevation/bathymetry",
+  "header": {
+    "ncols": 1196.0,
+    "nrows": 1024.0,
+    "xllcorner": 27.4921875,
+    "yllcorner": 25.499673980041695,
+    "cellsize": 0.0087890625,
+    "nodata_value": -2147483648.0
+  },
+  "array_shape": [
+    1024,
+    1196
+  ],
+  "valid_cells": 1224704,
+  "min_m": -3253.72,
+  "max_m": 3006.67,
+  "row_order": "north to south",
+  "col_order": "west to east",
+  "registration": "ESRI ASCII cell corners; sample at xllcorner+(column+0.5)*cellsize, yllcorner+(nrows-row-0.5)*cellsize",
+  "actual_outer_bounds": {
+    "west": 27.4921875,
+    "east": 38.00390625,
+    "south": 25.499673980041695,
+    "north": 34.49967398004169
+  },
+  "license": "CC BY 4.0",
+  "terms_url": "https://gmrt.org/about/terms_of_use.php",
+  "documentation_url": "https://www.gmrt.org/services/gridserverinfo.php",
+  "credit": "Terrain: Global Multi-Resolution Topography Synthesis (GMRT), CC BY 4.0. Elevation reprojected, shaded and colored.",
+  "citation": "Ryan, W. B. F., et al. (2009), Global Multi-Resolution Topography (GMRT) synthesis data set, Geochem. Geophys. Geosyst., 10, Q03014, doi:10.1029/2008GC002332. Data doi:10.1594/IEDA.100001",
+  "version_note": "Exact data release not exposed by this response; retrieved 2026-12-06 UTC (2026-12-05 America/Boise). Public pages vary between 4.5.0 and 4.5.1. The documented metadata endpoint returned the ASCII grid rather than JSON, so version is not asserted."
+}

@@ -1,0 +1,167 @@
+{
+  "style_id": "painted-atlas-v1",
+  "approved_on": "2026-12-05",
+  "scope": "Approved sample, exact reference generators, inputs, fonts and production documentation. Manifest excludes itself.",
+  "files": {
+    "README.md": {
+      "bytes": 8696,
+      "sha256": "ad1496006589086a8306072347e29bf497ad5668dee30fdbfd9d469245cc153b"
+    },
+    "fonts/DejaVuSerif-Bold.ttf": {
+      "bytes": 355692,
+      "sha256": "c3753f2ed6bc673f15846dc45addbeb3b9c872f32fb18fd53a21f1bef1ed7676"
+    },
+    "fonts/DejaVuSerif-BoldItalic.ttf": {
+      "bytes": 347064,
+      "sha256": "d93efec7a9d2e826768d1a2ee95b95870e15e29599a84f3484af1de1cec2e181"
+    },
+    "fonts/DejaVuSerif-Italic.ttf": {
+      "bytes": 345612,
+      "sha256": "3e7994fbc54fa10ce3352a42d548fadd7d9cadb69cb1109bc9d960f6dac57f04"
+    },
+    "fonts/DejaVuSerif.ttf": {
+      "bytes": 379740,
+      "sha256": "107244956e9962b9e96faccdc551825e0ae0898ae13737133e1b921a2fd35ffa"
+    },
+    "fonts/LICENSE_DEJAVU": {
+      "bytes": 4816,
+      "sha256": "d75938dec098f06f0ac3c00853065d94f020be1c3c62ef1dc2975ba15b4d9b0e"
+    },
+    "generator/build_html.py": {
+      "bytes": 14616,
+      "sha256": "0b48510546347736c895a92c58bd4cd1af068f22d87ea5d079f511d42cd3b320"
+    },
+    "generator/build_map.py": {
+      "bytes": 17952,
+      "sha256": "00266f3078dff5acfdc4441d403e5c8f2654097cec583a65d79eb5d6f3de5cd1"
+    },
+    "generator/data/gmrt-exodus-1000m.asc": {
+      "bytes": 9117613,
+      "sha256": "b9a5b205e85f1e7e35f3d585f24a7d035a8d6ff4f30f0a8f7dabd9c7a939c5d9"
+    },
+    "generator/data/gmrt-exodus-source.json": {
+      "bytes": 1887,
+      "sha256": "5b837bc0cd07c59e24060c08dfdd75c46f1698dbe1c78f1eb3f5aeb0f87379d0"
+    },
+    "generator/data/naturalearth-downloads.json": {
+      "bytes": 711,
+      "sha256": "adea5683d1ffc9c3247bea3787f3336c625efc335146ba6351ced7183ee1cff1"
+    },
+    "generator/data/ne_10m_lakes/ne_10m_lakes.README.html": {
+      "bytes": 45753,
+      "sha256": "a5832c49127848fa7ecd16ef3a6b708464249f16d4689596a64fd3988f0731ce"
+    },
+    "generator/data/ne_10m_lakes/ne_10m_lakes.VERSION.txt": {
+      "bytes": 7,
+      "sha256": "30d0ad7c0f48ffeaaf390112b5b95823c7efa1da3ee5abc116eb481989340b58"
+    },
+    "generator/data/ne_10m_lakes/ne_10m_lakes.cpg": {
+      "bytes": 5,
+      "sha256": "3ad3031f5503a4404af825262ee8232cc04d4ea6683d42c5dd0a2f2a27ac9824"
+    },
+    "generator/data/ne_10m_lakes/ne_10m_lakes.dbf": {
+      "bytes": 9993116,
+      "sha256": "0edaa87f76c2221c986f0796ce0b54b1c418e9032afba46f8e302edc41193495"
+    },
+    "generator/data/ne_10m_lakes/ne_10m_lakes.prj": {
+      "bytes": 145,
+      "sha256": "a02a27b1d1982c8516d83398e85a3c8b1aef1713c13ef4d84d7bde17430c07c4"
+    },
+    "generator/data/ne_10m_lakes/ne_10m_lakes.shp": {
+      "bytes": 2682580,
+      "sha256": "11064fa55ed91b56a0d86733643c1a5bfcc137fdf044e83f471978a5b86617e1"
+    },
+    "generator/data/ne_10m_lakes/ne_10m_lakes.shx": {
+      "bytes": 10940,
+      "sha256": "a11ffb02e862b6c4ec8c015e6e0c70502f21bc71dcd79312b8dbc676f7e4c557"
+    },
+    "generator/data/ne_10m_land/ne_10m_land.README.html": {
+      "bytes": 37096,
+      "sha256": "f22176c0b44403fd7b7381a404562007a595c477ca72d23d9b7ed3949e948b12"
+    },
+    "generator/data/ne_10m_land/ne_10m_land.VERSION.txt": {
+      "bytes": 7,
+      "sha256": "548358969090d629b41888f5fe664ac31b7203dfd849f7c1ef820ac055b62191"
+    },
+    "generator/data/ne_10m_land/ne_10m_land.cpg": {
+      "bytes": 5,
+      "sha256": "3ad3031f5503a4404af825262ee8232cc04d4ea6683d42c5dd0a2f2a27ac9824"
+    },
+    "generator/data/ne_10m_land/ne_10m_land.dbf": {
+      "bytes": 350,
+      "sha256": "e422520372e65c6fb8220888580e5331d04699bcd71c27e53ad42e241a531cbd"
+    },
+    "generator/data/ne_10m_land/ne_10m_land.prj": {
+      "bytes": 145,
+      "sha256": "a02a27b1d1982c8516d83398e85a3c8b1aef1713c13ef4d84d7bde17430c07c4"
+    },
+    "generator/data/ne_10m_land/ne_10m_land.shp": {
+      "bytes": 7166824,
+      "sha256": "4cad3a49bc75c1a4c2f3d7efae04f2f8e63151c96764b2658effabf524331fa6"
+    },
+    "generator/data/ne_10m_land/ne_10m_land.shx": {
+      "bytes": 188,
+      "sha256": "f3b02a190c3020eeafd0f48de982619826b57ecd853cbc68e4fc049652891a04"
+    },
+    "generator/data/ne_10m_rivers_lake_centerlines/ne_10m_rivers_lake_centerlines.README.html": {
+      "bytes": 48596,
+      "sha256": "611c5c993f7fa7495f4c78046df9d97db244533ccfd2f0f80746d27c97db9891"
+    },
+    "generator/data/ne_10m_rivers_lake_centerlines/ne_10m_rivers_lake_centerlines.VERSION.txt": {
+      "bytes": 7,
+      "sha256": "30d0ad7c0f48ffeaaf390112b5b95823c7efa1da3ee5abc116eb481989340b58"
+    },
+    "generator/data/ne_10m_rivers_lake_centerlines/ne_10m_rivers_lake_centerlines.cpg": {
+      "bytes": 5,
+      "sha256": "3ad3031f5503a4404af825262ee8232cc04d4ea6683d42c5dd0a2f2a27ac9824"
+    },
+    "generator/data/ne_10m_rivers_lake_centerlines/ne_10m_rivers_lake_centerlines.dbf": {
+      "bytes": 1991273,
+      "sha256": "68079fde5fde6167d0c7c4f03e498164badcc3b687a93c436278ade83882b564"
+    },
+    "generator/data/ne_10m_rivers_lake_centerlines/ne_10m_rivers_lake_centerlines.prj": {
+      "bytes": 145,
+      "sha256": "a02a27b1d1982c8516d83398e85a3c8b1aef1713c13ef4d84d7bde17430c07c4"
+    },
+    "generator/data/ne_10m_rivers_lake_centerlines/ne_10m_rivers_lake_centerlines.shp": {
+      "bytes": 4208092,
+      "sha256": "f9a1cf6d9f58c0a6f182a7f25771a03e0a48026253d4484aab782b2586354d78"
+    },
+    "generator/data/ne_10m_rivers_lake_centerlines/ne_10m_rivers_lake_centerlines.shx": {
+      "bytes": 11884,
+      "sha256": "ab7b792de019d3a49ab1dd9960249c367cc94e43b8d5f577732892ec6107a3b2"
+    },
+    "generator/data/projection-independent-check.json": {
+      "bytes": 846,
+      "sha256": "b375efafcf4468292356b3df6fefe0e4997ebaea7cf3a12d7d3ce771567323f5"
+    },
+    "output/exodus-map-sample.html": {
+      "bytes": 2390210,
+      "sha256": "98d26ed1740f1c21eab6ef2ac2d380fccedeb831c562c15a5117941be4254aca"
+    },
+    "output/exodus-map-sample.png": {
+      "bytes": 5535740,
+      "sha256": "5138b86c9fbf8b1efd2d647d83d8645b17dd09acc4c4434171cc25fee3e8696a"
+    },
+    "output/exodus-map-sample.svg": {
+      "bytes": 2372130,
+      "sha256": "a174347e90b12757f4ec3e17182196c5d316405d98667fd0cf968924ad186cee"
+    },
+    "output/exodus-map-sites.json": {
+      "bytes": 4035,
+      "sha256": "cdc6192b7416d62929ce45ac1aba97147df45f7b6260f9359db62ca834b1e85d"
+    },
+    "output/exodus-map-verification.json": {
+      "bytes": 1637,
+      "sha256": "5b6f524d9773cac0073b2650a5df8beb8b271808eb0bc088b0664f9fde4e1cf2"
+    },
+    "requirements.txt": {
+      "bytes": 89,
+      "sha256": "89cc14b4fa3acb5b840a94928bc99bd64d05abe28502cc03fde00e622dc7fb1d"
+    },
+    "style-reference.json": {
+      "bytes": 5930,
+      "sha256": "b786fe55f5e3edc46076b81216853f730590f278f6387e3b228599c97a4cdfc0"
+    }
+  }
+}

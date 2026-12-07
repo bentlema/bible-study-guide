@@ -1,3 +1,17 @@
+## Approved Bible map style — awaiting Mark’s map list
+
+On 2026-12-05 (America/Boise), Mark approved the Exodus geographic map’s
+appearance and requested durable repository instructions so future maps match.
+Use **Painted Atlas v1**, documented in [the map style guide](maps/STYLE-GUIDE.md)
+and preserved with its exact sample, generators, public geographic inputs,
+fonts and source records in [the reference package](../source/maps/painted-atlas-v1/README.md).
+The map handoff is [maps.md](handoffs/maps.md). Additional map production is
+waiting for Mark to supply his list; do not select or generate that list for him.
+This separately authorized map-reference task does not advance the Numbers
+navigation acceptance described in the older scope-specific records below.
+
+---
+
 # Bible Study Guide · December 7, 2026
 
 The guide has 189 drafted chapter studies. The integrated Genesis–Leviticus edition contains 117, and the three book branches hold 72.

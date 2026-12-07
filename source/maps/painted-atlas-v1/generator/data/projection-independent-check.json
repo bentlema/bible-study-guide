@@ -1,0 +1,27 @@
+{
+  "projection": "+proj=lcc +lat_0=30 +lon_0=33 +lat_1=27 +lat_2=33 +x_0=0 +y_0=0 +datum=WGS84 +units=m +no_defs",
+  "footprint_m": {
+    "xmin": -440000,
+    "xmax": 440000,
+    "ymin": -420000,
+    "ymax": 420000
+  },
+  "sample_grid": [
+    1601,
+    1601
+  ],
+  "actual_lon_range": [
+    28.25559657398224,
+    37.74440342601777
+  ],
+  "actual_lat_range": [
+    26.131533328044178,
+    33.790127810124
+  ],
+  "min_parallel_scale": 0.9986362791466871,
+  "max_parallel_scale": 1.0008938481006708,
+  "min_meridional_scale": 0.998636279130796,
+  "max_meridional_scale": 1.0008938481067593,
+  "max_abs_local_linear_scale_error_percent": 0.13637208692039993,
+  "meaning": "Projection-only local scale distortion relative to ellipsoidal ground distances; this does not measure source data positional error or historic identification uncertainty."
+}
