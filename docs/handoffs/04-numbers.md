@@ -1,3 +1,48 @@
+# Numbers 21–24 · Four source studies
+
+December 7, 2026 (America/Boise). Author `/root/numbers`, separate content reviewer `/root/review_num`, publication coordinator `/root`. The complete prior book handoff follows this entry.
+
+## 1. Starting version and ownership
+
+Shared instructions came from live main `83c1a175cdcb13d01125eba6d1d1a7320b07bd8d`. The author's clean worktree was `/workspace/scratch/7b80e1643acb/chapter-expansion-21-24/numbers` on `expand/numbers-21-24`, from inspected `book/04-numbers` at `a31451c583d928ff4bc2660ce8c20381573aa4fc`. The coordinator and author recorded ownership before editing. Earlier authors and reviewers keep their bylines.
+
+The author owns exactly `source/numbers-chapters/21.md`, `22.md`, `23.md` and `24.md` in that same directory, the five files `numbers-audit-21-24.json`, `research-numbers-21-24.json`, `prophecy-numbers-21-24.json`, `artwork-plan-numbers-21-24.json` and `visuals-numbers-21-24.json` in `source/data/`, and `docs/handoffs/04-numbers.md`. Acceptance requires all-verse author reading and mapping, substantial original exposition, separate actual editorial review, unchanged main validator, final ten-file identity binding and verified non-force publication over the expected parent.
+
+## 2. Completed author source
+
+| Chapter | Study | Assigned verses | Complete Markdown words | Questions |
+|---|---|---:|---:|---:|
+| 21 | A look that gave life and a song at the well | 35 | 2,579 | 8 |
+| 22 | The road on which the seer could not see | 41 | 2,593 | 8 |
+| 23 | A king listens for a curse and hears a blessing | 30 | 2,543 | 8 |
+| 24 | The tents below and the King still to come | 25 | 2,718 | 8 |
+| **Total** | **Four studies** | **131** | **10,433** | **32** |
+
+Words include all whitespace-delimited Markdown tokens across the four files. Four reading maps and four initial author audits cover the assigned 131 verses. The research fragment records the primary reading. Eight local proposals include six refinements referencing P0666–P0671 and two additional entries for the promise about Og and the declared blessing at Pethor. Four paintings and two comparative diagrams are planned. The diagrams concern the shortened reports from Pethor and the three sites of the blessings Balak counts.
+
+## 3. Verification and outstanding work
+
+The unchanged validator at the shared main revision passed with the explicit Numbers worktree root, book Numbers and chapter range 21-24, reporting 131 expected, mapped and audited verses, 434 reference strings and zero issues. Author audit, focused structural validation and actual independent review have different purposes. The independent reading identified six minor points in the manuscripts. Two corrections in chapter 21 distinguish the order of Arad’s hearing from what Israel knew and the command to take courage from Moses’ unreported feelings. Three in chapter 22 clarify who hears Balaam, the animal’s customary service and the already-existing blessing disclosed at Pethor. One in chapter 23 distinguishes the sight of the people from the prediction that they shall dwell alone. The reviewer reread the corrections and examined the four studies and five fragments. The coordinator's dated QA and publication receipt supply the final ten-file review and validator binding, Git blob/SHA-256 pairs, publication parent and full-tree readback.
+
+This batch preserves NUM-REV-006–011 as deferred, including major NUM-REV-006, as well as the original pilot, navigation and six private-bundle records. The prior handoff carries the original demographic, naming, census, marching, judgment and typology qualifications and their evidence. The separate navigation candidate awaits its runtime, layout and relocated-output tests. The six private bundles still lack an independently durable second copy. The complete-book comparison, new artwork production, reader editions and integration are later milestones.
+
+## 4. Editorial decisions
+
+- **Serpents and water.** The people ask for removal of the serpents. The LORD promises life to a bitten person who looks. The text tells what happens to those who look and leaves the time of removal unstated. Jesus explicitly compares the lifted serpent with his own lifting up. Hezekiah's destruction of the later object of incense clarifies the difference between an appointed provision and its misuse.
+- **Permission and opposition.** Balaam is conditionally permitted to travel, his way is called perverse, and he is restricted again as to speech. Later Scripture names his love of reward. The narrative leaves the precise morning exchange unreported. The readings distinguish what God told Balaam from what the princes reported to Balak.
+- **A blessing heard on two heights.** The observer sees the people and announces how they shall dwell. Balaam wishes for the end of the righteous without receiving a promise concerning his own death. The second parable's verdict concerning Israel in the face of a hostile curse is read alongside the genuine sin and judgment narrated at Peor.
+- **Royal prophecy.** Balaam's fourth parable announces a ruler whom Israel's neighbors will encounter. David's rule over Moab and Edom supplies a historical correspondence. The star in the wise men's account, the Bethlehem testimony and Christ's own description as the bright and morning star each retain their own reference. The future ruler and the remaining sayings do not furnish a modern national map or dated timetable.
+
+## 5. Reading and source limits
+
+The author read Numbers 21–24 and the supporting Scripture through the canonical resolver using the supplied KJV Pure Cambridge Edition. The final 35 recorded locators encompass 131 assigned and 246 additional distinct supporting verses (377 distinct verses). They include the earlier instruction and compliance concerning the tribal camp. Source notes cite `NUM-21-24-KJV`. The immutable Windows-1252 source has SHA-256 `ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5`. Earlier source, accepted artwork and teacher-comparison records supply continuity only. No teacher recording, caption collection, private artifact or series was freshly compared. Current review evidence is separate from inherited access and evidence.
+
+## 6. Next action
+
+Stop this Numbers batch with publication of the four reviewed studies on the book branch and the coordinator's handoff for the three books. Record Numbers 25–28 as the next manageable Numbers range. Its manuscript work has not begun. Preserve the proposal status of the eight local entries, the planned state of the six visual entries and the publication and preservation requirements above. The coordinator supplies the next ready-to-paste prompt with the actual published heads.
+
+---
+
 # Numbers 17–20 — four detailed chapter studies
 
 **2026-12-07, America/Boise.** Book source handoff from `/root/numbers_author` to coordinator `/root`. The complete previous book handoff follows as an exact byte suffix.
