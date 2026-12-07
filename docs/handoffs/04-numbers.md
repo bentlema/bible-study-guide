@@ -1,3 +1,94 @@
+# Numbers — reviewed chapters 13–16 publication snapshot
+
+**2026-12-07 (America/Boise): published source, independently reviewed and validated.** The four new studies contain **12,157 words, cover all 169 assigned verses and include 32 questions**. Actual manuscript and fragment source is on `book/04-numbers`; main holds this publication snapshot and [batch QA](../qa/chapter-expansion-13-16-2026-12-07.json).
+
+- Published commit: [`f0e1dbffcf917f5a49e4fffe1eaac3dbf2f34566`](https://github.com/bentlema/bible-study-guide/commit/f0e1dbffcf917f5a49e4fffe1eaac3dbf2f34566).
+- Actual parent: `a65f3e94d7166892fdec5037d3443ab521d2dccb`.
+- Complete tree: `e96904fa1aaeb4185aff25e9d4d77e029c9032da`.
+- Original author: `/root/author_numbers_13_16`; separate source-content reviewer: `/root/author_joshua_13_16`.
+- Actual review reading: 169 assigned + 411 supporting = 580 unique verses, plus all four complete manuscripts, five fragments and the current additive handoff.
+- Focused validator: PASS, 169 mapped/audited verses, 565 reference strings, zero issues. Independent review has zero unresolved new findings.
+- Publication used the inspected expected head with force disabled. The full tree and all ten reviewed file/blob/byte identities were read back and matched. No additional local metadata-sibling commit was created.
+
+**Numbers 17–20 is the next recorded source range; it has not begun.** New register entries remain proposals and visual entries remain plans. The source has no newly assembled HTML/PDF reader. Historical review findings, teacher-access limits, private-copy gaps and navigation gates are unchanged.
+
+## Original author’s reviewed source checkpoint
+
+The author record below was frozen before publication, so its pending-publication wording describes that earlier checkpoint. The actual published identities above and coordinator QA govern current status. Its text is retained without changing attribution. The complete earlier main publication snapshot follows afterward as an exact byte suffix.
+
+# Numbers 13–16 — detailed source manuscripts independently reviewed
+
+Current author/successor: `/root/author_numbers_13_16`; coordinator: `/root`. Date: **2026-12-07 (America/Boise)**. The four assigned manuscripts and five fragments have passed separate actual source-content review by `/root/author_joshua_13_16`, with zero new findings. Final review/validation identity binding and coordinator source publication follow this author-owned status update. The complete earlier source handoff is retained below as an exact byte suffix.
+
+Current shared authority comes from live main, especially [CHAPTER-EXPANSION-PRIORITY.md](https://github.com/bentlema/bible-study-guide/blob/main/docs/CHAPTER-EXPANSION-PRIORITY.md), workflow and coordinator handoff. The newly assigned 13–16 source batch supersedes earlier scheduling stops while leaving all independent acceptance gates intact.
+
+## 1. Starting version and exact ownership
+
+- Inspected Numbers start: `a65f3e94d7166892fdec5037d3443ab521d2dccb`; current-main authority: `4854eb4256600c6d09f02cbaf6fc44cf3026a227`. These are actual starting identities and references, never reset targets.
+- Actual author branch: `expand/numbers-13-16`; worktree: `/workspace/scratch/d352085e9bfb/chapter-expansion-13-16/numbers`. HEAD, clean initial status, ownership, authority inspection and actual reading were recorded outside the checkout before edits in the coordinator's evidence directory.
+- Only owned paths: `source/numbers-chapters/13.md`, `14.md`, `15.md`, `16.md`; `source/data/numbers-audit-13-16.json`, `research-numbers-13-16.json`, `prophecy-numbers-13-16.json`, `artwork-plan-numbers-13-16.json`, `visuals-numbers-13-16.json`; and this additive handoff.
+- Acceptance: substantial exposition, complete verse maps, actually read supporting passages, useful questions and honest source notes; initial audit/proposals/plans; unchanged current-main validator with explicit root/book/range; separate content review tied to final identities; expected-head publication with force disabled through the coordinator.
+- All 667 other previously tracked files remain protected. Earlier manuscripts, source/review/comparison records, accepted assets, Scripture, shared parser/scripts, canonical IDs/aggregates, readers and frozen evidence are outside author ownership.
+
+## 2. Completed author work
+
+| Chapter | Study title | Assigned verses | Words | Questions |
+|---|---|---:|---:|---:|
+| Numbers 13 | The promised land and the report that tested faith | 33 | 2,763 | 8 |
+| Numbers 14 | Pardon, wilderness judgment, and the refusal to trust | 45 | 2,909 | 8 |
+| Numbers 15 | Worship in the promised land and a life that remembers | 41 | 3,202 | 8 |
+| Numbers 16 | The chosen priest and the mercy that stands between | 50 | 3,283 | 8 |
+| **Total** | **Four substantial source studies** | **169** | **12,157** | **32** |
+
+Word counts are whitespace-delimited tokens across complete Markdown, including maps, tables, questions and notes. All assigned verses are covered exactly once in each reading map and individually in the initial audit. The manuscripts include developed exposition, difficult passages, explicit-text/NT-interpretation/type/inference distinctions, and checked supporting references.
+
+Five new fragments contain four author audits, one KJV source record, eight local register proposals, four opening-painting plans and two diagram plans. Existing canonical entries P0663/P0664 remain unchanged and are cross-linked for proposed contextual refinement; other relevant Genesis, Habakkuk and Hebrews IDs are cross-links only. No new canonical ID is assigned.
+
+Future diagram paths are `assets/numbers-promise-refusal-presumption-13-16.svg` and `assets/numbers-korah-judgments-intercession-13-16.svg`. No file was created at either path. Planned paintings retain the exact global style string and do not claim generation or acceptance.
+
+The unchanged current-main range validator passed with **169 expected/mapped/audited verses, 565 reference strings and zero issues**, using explicit `--root`, `--book Numbers`, `--chapters 13-16`, and a report directory outside every checkout. An additional reading-scope check found 641 citation occurrences in the four manuscripts and five fragments, all covered by actual recorded reading. These are separate structural and reading-coverage scopes, not independent interpretive acceptance or a combined test total.
+
+## 3. Independent content review and preserved limits
+
+**Separate actual content review passed with zero new findings; source publication has not occurred at this author checkpoint.** Reviewer `/root/author_joshua_13_16` actually read all four complete manuscripts, five fragments, the complete additive handoff, all 169 assigned and 411 supporting verses (580 unique), and all 32 questions. The independent review assessed coverage, exposition, difficult passages, actual citation support, interpretation distinctions and future plan/proposal claims. It is separate from the focused validator, which also passed with 169 verses and 565 reference strings.
+
+Only current review-status metadata and this additive handoff changed after that substantive review; manuscripts and art/visual-plan content remained fixed. The reviewer will inspect those limited diffs and bind the exact final ten inputs. The earlier author self-check narrowed two broad Numbers 26 mentions to Numbers 26:9–11 before independent review; it is not an independently discovered finding. Final identities and publication readback belong in current-main batch QA. No author commit or push has occurred.
+
+All historical Numbers findings NUM-REV-006–011 retain their status and severity, including major/deferred NUM-REV-006. The 22,300/22,000 question is not solved by inventing a 300-person category. Demographic, naming, service-age, census, marching and ark qualifications remain preserved. The earlier 13 resolved / ten deferred / zero blocking total remains attached to its original 432-verse scope; this new range is a separate review scope.
+
+The original Numbers 1–4 reader remains accepted and unchanged. The separate navigation candidate remains unaccepted and deferred with runtime, layout and relocated-output gates unmet. All six private bundles still lack a second independent durable copy, and every `fully_preserved` flag remains false. No private retrieval, new backup, teacher-series acquisition, image production, HTML/PDF assembly or integrated release is claimed.
+
+The old workspace and retained local-only objects' availability gaps are recorded by the coordinator's fresh inspection. This new author worktree is a genuinely separate checkout; no missing registration or historical object was reconstructed or claimed recovered. Separate Visual Bible and Painted Atlas work remains outside this assignment.
+
+## 4. Editorial decisions and rationale
+
+- Numbers 13 distinguishes the LORD's promise and narrator's statements from the claims within the evil report. It retains the actual roster, Oshea/Jehoshua notice, tangible fruit and strong inhabitants while declining a measured route, absolute Hebron date, fruit weight, complete giant genealogy or invented post-Flood mechanism.
+- Numbers 14 keeps pardon and temporal consequences together; the judgment addresses the numbered murmuring group without becoming an unsupported census of every adult of both sexes. The children and Caleb have explicit different prospects. Forty days/years is this sentence's stated relation, not a universal prophecy formula. The thirty-eight-year retelling retains its endpoints, and later presumption remains disobedience despite sorrow.
+- Numbers 15 keeps the stated offering quantities, equal native/sojourner provisions, community and individual ignorance, and defiant contempt distinct. Leviticus' different congregational offering is not collapsed into this one. The Sabbath offender's motive and exact unresolved procedural issue remain unreported; later Christian teaching governs application. Fringes remind people to obey without invented knot counts or numerical prophecy.
+- Numbers 16 preserves On's unreported outcome, Korah's later death notice and surviving children, household severity, and the separate 250 incense offerers and 14,700 later plague deaths without an invented grand total. Aaron's intervention supports qualified Christological comparison with Hebrews' greater priesthood; neither that comparison nor Moses' vindication gives modern leaders immunity from accountability.
+
+## 5. Sources actually consulted and reading limits
+
+All **169 assigned verses** and **411 distinct supporting/context verses** were displayed and read through current-main's existing authoritative resolver: **580 unique verses**. The exact 52 recorded ranges are in `research-numbers-13-16.json`; counts are unique verse identities, not summed repeated references. The unchanged Windows-1252 KJV SHA-256 is `ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5`.
+
+Current-main authority and publication snapshots were read separately from actual book-branch inputs. Earlier Numbers manuscripts' maps, pertinent exposition, difficult-passage and source sections, the current handoff, audit/research/proposal fragments, historical reviews/comparisons, and accepted visual evidence supplied continuity. This is not a new review of those records' external teacher media or a fresh acceptance of their images.
+
+No new Breaker, Missler, Morris or CMI content was acquired or attributed. Earlier selected-caption/article locators and all access limitations remain unchanged, including the unaccessed Missler session/handbook contents. No external lexical witness, archaeological source, physical mechanism, or independent demographic evidence was consulted. Original synthesis is identified as such.
+
+## 6. Next bounded action and stop
+
+Complete the separate reviewer’s limited readback of this author-owned status update, bind final validation/review to the actual final ten owned files, and publish through the coordinator with inspected expected heads and force disabled. The coordinator then records publication snapshots and this batch's evidence on main and supplies a ready-to-paste next-chat prompt with actual checkpoints and preservation requirements.
+
+Record **Numbers 17–20** as the next manageable range without beginning it. Stop after this bounded source batch's actual review, publication and handoff. Do not resume navigation/browser/CI, full teacher acquisition/comparison, private-copy work, new artwork, readers/PDFs, canonical aggregate updates, complete-book integration or release work. Preserve all earlier and concurrent work. Checkpoints remain references, never reset instructions.
+
+---
+
+---
+
+## Earlier checkpoint — complete bytes preserved below
+
+The complete earlier file follows unchanged. Its milestone counts, availability observations and then-current next actions are historical. The dated checkpoint above governs this continuation; substantive preservation and acceptance requirements remain in force.
+
 # Numbers — current publication snapshot for chapters 9–12
 
 **2026-12-06 (America/Boise): reviewed source published.** Four substantial studies, 110 assigned verses, 9,943 words and 32 questions are published on `book/04-numbers` at [a65f3e94d7166892fdec5037d3443ab521d2dccb](https://github.com/bentlema/bible-study-guide/commit/a65f3e94d7166892fdec5037d3443ab521d2dccb).

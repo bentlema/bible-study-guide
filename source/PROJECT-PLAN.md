@@ -1,3 +1,25 @@
+# Project plan — chapters 13–16 source milestone complete
+
+**2026-12-07 (America/Boise).** Numbers 13–16, Deuteronomy 13–16 and Joshua 13–16 are separately reviewed and published: twelve substantial studies, 382 assigned verses, 35,520 words and 96 questions. Five minor new context/reading/citation/caption findings were corrected and verified; zero unresolved new content findings remain. [Exact batch QA](../docs/qa/chapter-expansion-13-16-2026-12-07.json) and the current publication snapshots identify the final sources.
+
+**165 drafted chapter studies = 117 in the unchanged integrated edition + 48 isolated Numbers/Deuteronomy/Joshua manuscripts covering chapters 1–16.** No new HTML/PDF reader or integrated release was assembled.
+
+## Next manageable sequence
+
+1. Record Numbers 17–20, Deuteronomy 17–20 and Joshua 17–20 as the next source range. **It has not begun.** Inspect live state and record exact ownership and acceptance scope before later edits.
+2. Continue unfinished chapters of these books in bounded assignments, then proceed through the remaining books in canonical order.
+3. Keep source milestones separately reviewed and published. Teacher comparisons, accepted artwork, rendered readers and full-book completion remain separately evidenced stages under the preserved completion criteria below.
+
+Stop this assignment after actual review, publication and handoff. Automatically provide a ready-to-paste next-chat prompt with actual latest checkpoints and preservation requirements. Browser/CI setup, navigation work, full teacher-series acquisition, private-copy work, new artwork, HTML/PDF readers, canonical aggregate changes, complete-book integration and integrated release remain deferred. Preserve Painted Atlas PR #3 and every separate Visual Bible/map branch without merge or alteration.
+
+The original Numbers 1–4 reader remains accepted and unchanged; ZIP SHA-256 `ac289a5c5e5cfdedfa1a1cba667feefadcdb2de9156cb8df93b7f08e6d202de6`. The navigation candidate remains unaccepted and deferred, with runtime, layout and relocated-output gates unmet. No browser restriction was retried or bypassed. All six private bundles still lack their second independent durable copy and every `fully_preserved` flag remains false. New register entries remain proposals; all twelve new painting and five diagram entries remain plans.
+
+---
+
+## Earlier checkpoint — complete bytes preserved below
+
+The complete earlier file follows unchanged. Its milestone counts, availability observations and then-current next actions are historical. The dated checkpoint above governs this continuation; substantive preservation and acceptance requirements remain in force.
+
 # Bible Study Guide — current chapter-production plan
 
 **2026-12-06 (America/Boise): the Numbers/Deuteronomy/Joshua 9–12 source batch is complete, separately reviewed and published.** It adds twelve studies, 342 assigned verses, 32,250 words and 96 questions. All five minor new citation/reading-scope findings were corrected and verified; no new content finding remains unresolved. [Exact batch QA](../docs/qa/chapter-expansion-09-12-2026-12-06.json) and current publication snapshots record the final source identities.

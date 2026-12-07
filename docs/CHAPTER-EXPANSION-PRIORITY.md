@@ -1,3 +1,21 @@
+# Detailed chapter expansion — chapters 13–16 source checkpoint
+
+**2026-12-07 (America/Boise): Numbers 13–16, Deuteronomy 13–16 and Joshua 13–16 are separately reviewed and published on their book branches.** The bounded batch comprises twelve substantial manuscripts, 382 assigned verses, 35,520 complete-Markdown words and 96 questions. [Exact batch QA](qa/chapter-expansion-13-16-2026-12-07.json) records source, review, validation and publication identities.
+
+Mark’s priority remains detailed chapter expansion throughout the Bible. This supersedes the older navigation-first scheduling and chapter-5+ stop boundary while retaining every navigation acceptance gate. The detailed production requirements in the preserved owner contract below continue to apply.
+
+**165 drafted chapter studies = 117 in the unchanged integrated edition + 48 isolated Numbers/Deuteronomy/Joshua manuscripts covering chapters 1–16.** No new HTML/PDF reader or integrated release was assembled.
+
+**Next manageable range: Numbers 17–20, Deuteronomy 17–20 and Joshua 17–20 — recorded only, not begun.** Inspect actual live main, open PRs, all branches and advertised refs, recent commits, every available worktree registration and all available local changes before any later assignment. Read shared authority from live main and actual book inputs from the live book branches. Checkpoints are references, never reset targets.
+
+Stop this assignment after actual review, publication and handoff. Automatically provide a ready-to-paste next-chat prompt with actual latest checkpoints and preservation requirements. Browser/CI setup, navigation work, full teacher-series acquisition, private-copy work, new artwork, HTML/PDF readers, canonical aggregate changes, complete-book integration and integrated release remain deferred. Preserve Painted Atlas PR #3 and every separate Visual Bible/map branch without merge or alteration.
+
+---
+
+## Earlier checkpoint — complete bytes preserved below
+
+The complete earlier file follows unchanged. Its milestone counts, availability observations and then-current next actions are historical. The dated checkpoint above governs this continuation; substantive preservation and acceptance requirements remain in force.
+
 # Detailed chapter expansion — current source checkpoint
 
 **2026-12-06 (America/Boise): Numbers 9–12, Deuteronomy 9–12 and Joshua 9–12 are reviewed and published on their isolated book branches.** This completes the owner's assigned source batch: twelve substantial studies, 342 assigned verses and 96 questions. [Exact review and publication evidence](qa/chapter-expansion-09-12-2026-12-06.json) is on main; the actual manuscripts and fragments remain on the book branches.
