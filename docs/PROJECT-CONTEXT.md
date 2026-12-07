@@ -1,3 +1,21 @@
+# Bible Study Guide · December 7, 2026
+
+The guide now has 177 drafted chapter studies. The integrated Genesis–Leviticus edition contains 117. The three book branches contain the other 60, covering chapters 1–20 of Numbers, Deuteronomy and Joshua.
+
+Twelve studies cover 285 assigned verses and contain 96 study questions. The complete chapter Markdown totals 30,780 whitespace-delimited words, including tables, references, questions and notes.
+
+| Book, chapters 17–20 | Assigned verses | Markdown words | Questions | References checked | Findings resolved | Source commit |
+|---|---:|---:|---:|---:|---:|---|
+| Numbers | 96 | 10,187 | 32 | 366 | 6 | [a31451c583d9](https://github.com/bentlema/bible-study-guide/commit/a31451c583d928ff4bc2660ce8c20381573aa4fc) |
+| Deuteronomy | 83 | 10,016 | 32 | 349 | 4 | [07654b7a42a9](https://github.com/bentlema/bible-study-guide/commit/07654b7a42a9ad2f1be07a617299007a4224e083) |
+| Joshua | 106 | 10,577 | 32 | 396 | 3 | [85b130da50b5](https://github.com/bentlema/bible-study-guide/commit/85b130da50b5ed03e7e9d1972bea59af6c5a749c) |
+
+The 17–20 reviewers recorded 13 resolved findings and zero open findings. Earlier source reviews retain their own counts. The 5–8 batch resolved three minor findings, 9–12 resolved five, and 13–16 resolved five. The original 432-verse review retains 13 resolved findings, ten deferred and zero blocking.
+
+The accepted Numbers 1–4 reader retains its delivered checksum. Runtime, layout and relocated-output acceptance for the separate navigation candidate remain open and deferred. All six private bundles still await a second independent durable copy. Full teacher comparisons, paintings, rendered editions and canonical integration retain their separate completion requirements. [Batch review and publication evidence](qa/chapter-expansion-17-20-2026-12-07.json)
+
+---
+
 # Bible Study Guide — current durable context
 
 ## Chapters 13–16 source milestone

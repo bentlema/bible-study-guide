@@ -1,3 +1,45 @@
+# Coordinator handoff · December 7, 2026
+
+## 1. Starting state and ownership
+
+The coordinator started on `coordinator/chapter-expansion-17-20` at `86709df26adce47027429c1d82810e6d69377b39`. This session found the 13–16 clone and its five clean checkouts. A separate clone at `/workspace/scratch/acac0192d54f/repository` hosts this task’s four isolated worktrees. The open Painted Atlas PR #3, the Visual Bible branches, advertised PR refs and tags were inspected. The ownership table, exact working paths, earlier registrations and branch identities are in the QA record. [Batch review and publication evidence](../qa/chapter-expansion-17-20-2026-12-07.json)
+
+## 2. Published source
+
+Twelve studies cover 285 assigned verses and contain 96 study questions. The complete chapter Markdown totals 30,780 whitespace-delimited words, including tables, references, questions and notes.
+
+| Book, chapters 17–20 | Assigned verses | Markdown words | Questions | References checked | Findings resolved | Source commit |
+|---|---:|---:|---:|---:|---:|---|
+| Numbers | 96 | 10,187 | 32 | 366 | 6 | [a31451c583d9](https://github.com/bentlema/bible-study-guide/commit/a31451c583d928ff4bc2660ce8c20381573aa4fc) |
+| Deuteronomy | 83 | 10,016 | 32 | 349 | 4 | [07654b7a42a9](https://github.com/bentlema/bible-study-guide/commit/07654b7a42a9ad2f1be07a617299007a4224e083) |
+| Joshua | 106 | 10,577 | 32 | 396 | 3 | [85b130da50b5](https://github.com/bentlema/bible-study-guide/commit/85b130da50b5ed03e7e9d1972bea59af6c5a749c) |
+
+The guide now has 177 drafted chapter studies. The integrated Genesis–Leviticus edition contains 117. The three book branches contain the other 60, covering chapters 1–20 of Numbers, Deuteronomy and Joshua.
+
+## 3. Outstanding work
+
+The accepted Numbers 1–4 reader retains its delivered checksum. Runtime, layout and relocated-output acceptance for the separate navigation candidate remain open and deferred. All six private bundles still await a second independent durable copy. Full teacher comparisons, paintings, rendered editions and canonical integration retain their separate completion requirements. Historical local-only sibling objects and changed-file bytes retain the access limits and locators in QA.
+
+## 4. Editorial decisions
+
+Numbers 17–20 follows the sign on Aaron’s rod, the households supported by tabernacle service, purification after contact with death, and the transfer of Aaron’s garments to Eleazar. Four corrections sharpened the exposition, including who witnessed the ascent of Mount Hor and what the narrator reports about the summit. Two more corrections extended the Scripture references for planned paintings in chapters 17 and 19.
+
+Deuteronomy 17–20 studies the limits on kings, the Prophet Israel must hear, refuge and witnesses, and Israel’s covenant laws of war. Four corrections clarified the near-altar wording, the start of the LORD’s reply, the passage establishing Naboth’s ancestral inheritance, and whom the Samaritan village refused to receive.
+
+Joshua 17–20 traces Zelophehad’s daughters receiving their inheritance, the written survey at Shiloh, the tribal allotments and Joshua’s own city, and the six cities of refuge. Three corrections clarified the daughters’ prior grant, the single land description divided into seven parts, and the difference between a boundary assigned to Benjamin and evidence of occupation.
+
+The 17–20 reviewers recorded 13 resolved findings and zero open findings. Earlier source reviews retain their own counts. The 5–8 batch resolved three minor findings, 9–12 resolved five, and 13–16 resolved five. The original 432-verse review retains 13 resolved findings, ten deferred and zero blocking.
+
+## 5. Source and verification records
+
+The book branches hold the four chapter studies and their book-specific audit, research, proposed register, artwork plan and visual plan. The final QA records the reviewers’ actual Scripture reading, decisions, validator results and Git readback. Main contains publication snapshots. Historical teacher locators carry their original coverage and access limits. Each new artwork entry is a plan and each new register entry is a proposal.
+
+## 6. Next bounded assignment
+
+The next source assignment is Numbers 21–24, Deuteronomy 21–24 and Joshua 21–24. It is recorded for a later session. Work stopped at the reviewed 17–20 source publication. Inspect current live heads, refs, open PRs and available worktrees again. Use current main for shared authority and each live book for its actual source. Provide a ready-to-paste next-chat prompt after the next reviewed publication.
+
+---
+
 # Project coordination — chapters 13–16 source milestone
 
 ## Current six-field handoff

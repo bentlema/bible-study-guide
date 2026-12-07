@@ -1,3 +1,19 @@
+# Chapter source workflow · December 7, 2026
+
+For the 17–20 batch the coordinator read shared authority at `86709df26adce47027429c1d82810e6d69377b39`. Book authors read their own branches. The assignment and clean starting heads were recorded before tracked edits. Each author owned the four Markdown chapters, five book-specific fragments and its additive book handoff.
+
+| Book | Author | Independent source reviewer |
+|---|---|---|
+| Numbers | `/root/numbers_author` | `/root/numbers_review` |
+| Deuteronomy | `/root/deuteronomy_author` | `/root/deuteronomy_review` |
+| Joshua | `/root/joshua_author` | `/root/joshua_review` |
+
+Authors used the project resolver for assigned and supporting Scripture. Independent reviewers checked each manuscript, the audit, research, proposals, both visual planning fragments, handoff and questions. Corrections and later handoff changes receive exact-input readback. The unchanged main validator ran once more against each final book worktree with explicit root, book and chapter range. Git publication used the inspected parent as the expected head, with force disabled. Each published tree, parent and ten file identities matched the reviewed inputs.
+
+The next source assignment is Numbers 21–24, Deuteronomy 21–24 and Joshua 21–24. It is recorded for a later session. Work stopped at the reviewed 17–20 source publication. [Batch review and publication evidence](qa/chapter-expansion-17-20-2026-12-07.json)
+
+---
+
 # Current chapter-production workflow — reviewed 13–16 checkpoint
 
 **2026-12-07 (America/Boise).** The bounded Numbers/Deuteronomy/Joshua 13–16 source batch is complete. Shared authority was read from inspected live main `4854eb4256600c6d09f02cbaf6fc44cf3026a227`; actual prior manuscripts, audits, research, reviews/comparisons, visual plans, accepted-asset records and handoffs were read from the live book branches. Older shared instructions on those branches did not override current main.

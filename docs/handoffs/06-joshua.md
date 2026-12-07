@@ -1,3 +1,73 @@
+# Joshua 17–20 publication snapshot
+
+The four studies cover 106 verses and contain 32 study questions. Each chapter opens directly on the published book branch. [17](https://github.com/bentlema/bible-study-guide/blob/85b130da50b5ed03e7e9d1972bea59af6c5a749c/source/joshua-chapters/17.md) · [18](https://github.com/bentlema/bible-study-guide/blob/85b130da50b5ed03e7e9d1972bea59af6c5a749c/source/joshua-chapters/18.md) · [19](https://github.com/bentlema/bible-study-guide/blob/85b130da50b5ed03e7e9d1972bea59af6c5a749c/source/joshua-chapters/19.md) · [20](https://github.com/bentlema/bible-study-guide/blob/85b130da50b5ed03e7e9d1972bea59af6c5a749c/source/joshua-chapters/20.md)
+
+Joshua 17–20 traces Zelophehad’s daughters receiving their inheritance, the written survey at Shiloh, the tribal allotments and Joshua’s own city, and the six cities of refuge. Three corrections clarified the daughters’ prior grant, the single land description divided into seven parts, and the difference between a boundary assigned to Benjamin and evidence of occupation.
+
+The final source review by `/root/joshua_review` and the focused validator both match the ten published inputs. The validator checked 396 reference strings and mapped and audited all 106 assigned verses. [Batch review and publication evidence](../qa/chapter-expansion-17-20-2026-12-07.json)
+
+| Git record | Verified identity |
+|---|---|
+| Source commit | [85b130da50b5](https://github.com/bentlema/bible-study-guide/commit/85b130da50b5ed03e7e9d1972bea59af6c5a749c) |
+| Parent | `cf92f93a4631b8b72989c48db44e81d38cea74a2` |
+| Full tree | `133169adc3a0ae6db963e60b11e0240801d39d17` |
+
+## Author handoff at source freeze
+
+The author’s dated record follows. The publication above completes the later Git step. Earlier publication snapshots follow the author record.
+
+# Joshua 17–20 manuscript handoff
+
+December 7, 2026 (America/Boise). The four Joshua studies cover the Manassite inheritance, the Shiloh survey and Benjamin, the six remaining lots, and the appointment of the refuge cities. The [batch evidence on main](https://github.com/bentlema/bible-study-guide/blob/main/docs/qa/chapter-expansion-17-20-2026-12-07.json) records the separate final review, validation, and publication identities.
+
+## 1. Starting point and ownership
+
+The Joshua author for this range was `/root/joshua_author`. The independent Joshua content reviewer was `/root/joshua_review`. The coordinator was `/root`. Before editing, the author verified the clean branch `expand/joshua-17-20` at `cf92f93a4631b8b72989c48db44e81d38cea74a2` in `/workspace/scratch/acac0192d54f/chapter-expansion-17-20/joshua`. Current-main authority was `86709df26adce47027429c1d82810e6d69377b39`. These identities describe the inspected start. The coordinator retains the separate live-ref and preservation observations.
+
+The author’s ten paths were the four manuscripts `source/joshua-chapters/17.md` through `20.md`, the five `source/data/` fragments `joshua-audit-17-20.json`, `research-joshua-17-20.json`, `prophecy-joshua-17-20.json`, `artwork-plan-joshua-17-20.json`, and `visuals-joshua-17-20.json`, and this book handoff. The full earlier author handoff follows as an exact byte suffix.
+
+## 2. Completed source
+
+| Chapter | Assigned verses | Complete Markdown words | Study questions |
+|---|---:|---:|---:|
+| 17 | 18 | 2,443 | 8 |
+| 18 | 28 | 2,514 | 8 |
+| 19 | 51 | 2,909 | 8 |
+| 20 | 9 | 2,711 | 8 |
+| **Total** | **106** | **10,577** | **32** |
+
+The maps give single coverage of each chapter. The initial audit records 25 distinct passage units and individually lists all 106 verses. Four proposed register items cover Joshua’s forward-looking charge, Simeon’s lands in relation to Jacob’s words, northern tribal geography in later prophecy, and the bounded comparison of refuge and priesthood. P0254 and P0862 remain existing canonical entries. Four opening paintings and two teaching diagrams are planned. No assets were generated.
+
+The author ran the unchanged current-main validator with explicit `--root`, `--book Joshua`, and `--chapters 17-20`. It passed with 106 expected, mapped, and audited verses, 396 reference strings, and zero issues. Reports remained outside the checkouts. The author check is structural. The separately attributed review, final ten-file identities including this handoff, and publication readback belong to the coordinator’s batch evidence.
+
+## 3. Review and preserved limits
+
+The independent reviewer actually read the four manuscripts, all 32 questions, and the 332 assigned and supporting verses. Three minor manuscript findings were corrected: wording of the daughters’ claim in chapter 17, the counted tribes and single seven-part description in chapter 18, and allotment rather than completed occupation for Benjamin in chapter 19. The reviewer verified those corrections. The author also simplified the incidental Issachar list count and corrected reference punctuation. These editorial and mechanical details are separate from the independent findings. The same reviewer subsequently read the five complete fragments and this additive handoff, checked both proposed register links, all six visual plans, and the prior handoff suffix, and found no further defect. The separate source-content review passed with three resolved minor findings and zero unresolved new findings. Final binding and publication readback are recorded in batch QA.
+
+The historical JOS-REVIEW-005/006 remain minor and deferred, including the Rahab reception/sending and chronological qualifications documented below. Historical reviews and comparison scopes remain dated to their own batches. Six earlier private bundles retain the gap for a second independent durable copy, with all fully_preserved flags false. Earlier assets and readers retain their acceptance scope. The navigation candidate remains unaccepted with its separate gates deferred.
+
+## 4. Editorial decisions
+
+The proposed calculation of ten portions in Manasseh is labeled inference. The text’s own place relationships and totals are distinguished from modern site identification or complete possession. Benjamin’s public allocation and household city lists need not decide the immediate control of each settlement. The KJV wording about Judah upon Jordan remains visible as a geographical difficulty. No precise synchronization is supplied for Leshem and Laish. Matthew’s express fulfillment concerning Jesus’ Galilean ministry applies Isaiah’s oracle to the region of Zebulun and Naphtali. Joshua’s allotments provide geographical context.
+
+The refuge study distinguishes initial admission, congregation judgment, qualified residence and return home. The stranger’s access is explicit. The comparison with Christ is grounded in Hebrews’ own argument about promise, hope, and the Son’s enduring priesthood. A mortal priest’s death in the law is not classified as an explicitly stated sacrifice for a particular slayer.
+
+## 5. Actual sources and evidence scope
+
+The author read Joshua 17:1-20:9 and all used supporting passages, including proposal and visual-plan anchors, through the existing authoritative resolver. The verified Windows-1252 source SHA-256 is `ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5`. The [research fragment](https://github.com/bentlema/bible-study-guide/blob/85b130da50b5ed03e7e9d1972bea59af6c5a749c/source/data/research-joshua-17-20.json) lists all 106 assigned and 226 unique supporting verses by their exact ranges. There was no new external teacher, original-language, archaeological, cartographic, or legal research.
+
+The prior manuscripts, audit/research/proposal/visual records, review/comparison evidence, accepted asset records and earlier author handoff were consulted on the Joshua source branch for continuity. Governing instructions, batch QA, and the publication snapshots were consulted on current main. Earlier review evidence and private source locators remain below within their original scopes.
+
+## 6. Publication and next bounded range
+
+Publish the reviewed ten-file source tree to the inspected Joshua branch with expected-head checking and force disabled, then verify the actual parent, full tree, and all ten blobs. The coordinator’s main-branch snapshot and QA provide those post-publication identities. The next manageable Joshua range is 21–24 alongside Numbers and Deuteronomy 21–24. The present assignment stops at the 17–20 source checkpoint. HTML/PDF production, new illustrations, teacher-series review, canonical integration, and navigation remain separate work.
+
+---
+
+## Earlier book handoff preserved in full
+
+---
+
 # Joshua — reviewed chapters 13–16 publication snapshot
 
 **2026-12-07 (America/Boise): published source, independently reviewed and validated.** The four new studies contain **11,369 words, cover all 121 assigned verses and include 32 questions**. Actual manuscript and fragment source is on `book/06-joshua`; main holds this publication snapshot and [batch QA](../qa/chapter-expansion-13-16-2026-12-07.json).
