@@ -1,3 +1,11 @@
+# Joshua · source merged for review
+
+All 24 chapter manuscripts are collected on main. [Chapter studies](../CHAPTER-STUDIES.md#joshua) · [Complete book-branch author handoff](06-joshua-author.md) · [Source publication](https://github.com/bentlema/bible-study-guide/commit/a187dee10c2ce01bf6b44bade97e4bec50ccd8e8)
+
+The linked author handoff preserves the complete book-branch file byte for byte. Earlier coordinator snapshots follow in their original order.
+
+---
+
 # Joshua 21–24 · published source studies
 
 Read how the tribes provide forty-eight cities for Levi, how a delegation uncovers the purpose of an altar by Jordan, and how Joshua calls Israel to answer for its worship. The closing studies hold together the LORD’s fulfilled word, the remaining nations and the covenant witness at Shechem.

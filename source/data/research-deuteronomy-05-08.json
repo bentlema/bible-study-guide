@@ -1,0 +1,67 @@
+[
+  {
+    "id": "DEU-05-08-KJV",
+    "title": "Holy Bible, King James Version, supplied Pure Cambridge Edition text",
+    "path": "source/data/TEXT-PCE.txt",
+    "encoding": "Windows-1252",
+    "sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5",
+    "source_metadata": {
+      "reviewed": "2026-12-05",
+      "medium": "Local immutable Scripture text with its derived KJV verse bundle, read through the existing authoritative resolver; all assigned verses and the listed supporting ranges actually read",
+      "range_read": "Deuteronomy 5:1-8:20; Exodus 19:1-6; Exodus 20:1-21; Deuteronomy 1:34-40; Deuteronomy 4:9-15; Deuteronomy 24:16; Ezekiel 18:19-23; Matthew 5:21-28; Romans 7:7-13; Ephesians 6:1-4; 1 Timothy 2:5-6; Hebrews 8:6-13; Mark 12:28-34; Matthew 22:34-40; Exodus 17:1-7; Matthew 4:1-11; Romans 3:19-28; Genesis 15:13-21; Deuteronomy 9:4-6; Exodus 23:20-33; Joshua 2:8-14; Joshua 6:22-25; Matthew 5:43-48; 2 Corinthians 10:3-5; 1 Peter 2:9-12; Exodus 16:1-5; Exodus 16:14-21; Numbers 21:4-9; Deuteronomy 29:5-6; Hebrews 12:5-11; 1 Timothy 6:6-10; 1 Timothy 6:17-19; 1 Corinthians 10:1-13; Deuteronomy 4:41-43",
+      "locators": [
+        "Deuteronomy 5:1-8:20",
+        "Exodus 19:1-6",
+        "Exodus 20:1-21",
+        "Deuteronomy 1:34-40",
+        "Deuteronomy 4:9-15",
+        "Deuteronomy 24:16",
+        "Ezekiel 18:19-23",
+        "Matthew 5:21-28",
+        "Romans 7:7-13",
+        "Ephesians 6:1-4",
+        "1 Timothy 2:5-6",
+        "Hebrews 8:6-13",
+        "Mark 12:28-34",
+        "Matthew 22:34-40",
+        "Exodus 17:1-7",
+        "Matthew 4:1-11",
+        "Romans 3:19-28",
+        "Genesis 15:13-21",
+        "Deuteronomy 9:4-6",
+        "Exodus 23:20-33",
+        "Joshua 2:8-14",
+        "Joshua 6:22-25",
+        "Matthew 5:43-48",
+        "2 Corinthians 10:3-5",
+        "1 Peter 2:9-12",
+        "Exodus 16:1-5",
+        "Exodus 16:14-21",
+        "Numbers 21:4-9",
+        "Deuteronomy 29:5-6",
+        "Hebrews 12:5-11",
+        "1 Timothy 6:6-10",
+        "1 Timothy 6:17-19",
+        "1 Corinthians 10:1-13",
+        "Deuteronomy 4:41-43"
+      ],
+      "assigned_chapters": 4,
+      "assigned_verses": 104,
+      "unique_verses_read": 324,
+      "limitations": [
+        "This record documents the author's actual reading and original synthesis. Separate source-manuscript content review by /root/expand_numbers_05_08 is recorded in the current-main batch QA; it is not a comparison with alternative Scripture editions or a full teacher-series comparison.",
+        "No new teacher article, caption set, handbook, recording, private notes, Hebrew lexical resource, ritual-history source, archaeological source, or modern geographical source was reviewed.",
+        "Teacher comparisons and visual production are deferred; Scripture metadata is evidence of the stated reading scope, not proof that an interpretation is correct.",
+        "The immutable KJV corpus and derived bundle were not changed; existing chapters 1–4 source-specific locators, coverage limits, and deferred findings retain their own scope."
+      ],
+      "independent_content_review": {
+        "status": "PASS",
+        "reviewer": "/root/expand_numbers_05_08",
+        "reviewed": "2026-12-05",
+        "scope": "Separate source-manuscript content review of Deuteronomy 5–8 and supporting records, after correction of one minor Deuteronomy 8:19 wording finding. No teacher comparison, visual acceptance, rendered-reader acceptance, complete-book approval, or canonical integration is claimed.",
+        "publication_evidence_url": "https://github.com/bentlema/bible-study-guide/blob/main/docs/qa/chapter-expansion-05-08-2026-12-05.json"
+      }
+    },
+    "used_for": "Whole-chapter exposition and exact-once maps for Deuteronomy 5–8; initial verse audit; Decalogue restatement and mediation; Jesus' uses of the love, worship, anti-testing, and bread-and-word commands; election and the bounded conquest commission; wilderness dependence, discipline, prosperity, and conditional judgment; clearly distinguished Christian applications."
+  }
+]

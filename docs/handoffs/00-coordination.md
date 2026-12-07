@@ -1,3 +1,37 @@
+# Genesis through Judges · coordinator review handoff
+
+## 1. Starting versions and ownership
+
+Mark extended the previous Numbers and Deuteronomy assignment through Judges 21 and requested integration of all open PRs on main before further batches. The inspected starting main was `939416a6136bac92840e316a81ddcf6c2f218fe5`. The original Numbers, Deuteronomy and Joshua source heads and all author/reviewer assignments are recorded in [integration QA](../qa/through-judges/integration.json).
+
+## 2. What to read
+
+The 43 new manuscripts cover 1,343 verses and include 344 study questions. All 232 chapter studies from Genesis through Judges are collected on main. Mark’s requested review point is Judges 21. [Open the book and chapter index](../CHAPTER-STUDIES.md).
+
+| Book | New chapters | Assigned verses | Markdown words | Questions |
+|---|---|---:|---:|---:|
+| Numbers | 25–36 | 421 | 24,457 | 96 |
+| Deuteronomy | 25–34 | 304 | 19,374 | 80 |
+| Judges | 1–21 | 618 | 46,785 | 168 |
+
+## 3. What remains open
+
+The accepted Numbers pilot, the separate navigation candidate’s open gates, the historical editorial findings, teacher-source access limits, and the six private-bundle second-copy gaps keep their recorded status. New visual records are plans and new register records are proposals. Full-book teacher, visual and release acceptance remain separate from the source review.
+
+## 4. Integration decisions
+
+Painted Atlas PR #3 contributed the approved map, the style guidance and its reproducible source package. Its two overlapping status documents retain the complete prior main text plus the map guidance. For each earlier book whose handoff differed across branches, main preserves the complete author copy alongside the coordinator snapshots. Joshua’s existing 24 studies were brought into the review collection with the previously approved source bytes.
+
+## 5. Verification records
+
+The individual QA files linked by [the integration record](../qa/through-judges/integration.json) contain the full independent content reviews, correction evidence, validator results and exact range publication identities. The bound handoff version for each earlier batch remains available at its published commit. The final PR and publication receipt identify the containing main commit.
+
+## 6. Next assignment
+
+Pause manuscript expansion here for Mark’s review. Ruth 1–4 is the next available range when Mark resumes. The 117-chapter offline edition retains its existing release scope.
+
+---
+
 # Coordinator handoff · December 7, 2026
 
 ## 1. Starting state and ownership

@@ -1,0 +1,582 @@
+{
+  "book": "numbers",
+  "range": "33-36",
+  "owner": "/root/numbers",
+  "reviewer": "/root/review_num",
+  "author_base": "9fad8bca43343ad3de270e47c59555fe57d74d0c",
+  "local_reviewed_commit": "69512fb5f16ae62f12bec0db2c11b24148842bc7",
+  "scope_files": [
+    {
+      "path": "source/numbers-chapters/33.md",
+      "bytes": 12738,
+      "git_blob": "4c9cf6d8af954d79749a2c8f2ec952db2ef03ef5",
+      "sha256": "8333b86376feccb6a723ca490b28dc696c8e2471125e62d4346d4b70320a3fe4"
+    },
+    {
+      "path": "source/numbers-chapters/34.md",
+      "bytes": 12014,
+      "git_blob": "4f1dd7cfcbeeaf291f6355fcfc259babfa561c05",
+      "sha256": "38266c43e39743214b9c488c3f0ba2a57868d75bdf353cb3fd4ad9f49e488e59"
+    },
+    {
+      "path": "source/numbers-chapters/35.md",
+      "bytes": 12981,
+      "git_blob": "5d0cc72d5ea7cca7e2ce27f11c9a5c24217c6b7b",
+      "sha256": "c2b29a44b2622c542eefc1cd2d1e131777c5230104eeafd60bfa4b34acc46f09"
+    },
+    {
+      "path": "source/numbers-chapters/36.md",
+      "bytes": 12410,
+      "git_blob": "19bde73d3871acaa78cb21aa39fef23d4a89edb0",
+      "sha256": "955dd02d8904618383ad1bda35bfe60b5578ac385df43e698916087b4f3f48d4"
+    },
+    {
+      "path": "source/data/numbers-audit-33-36.json",
+      "bytes": 17683,
+      "git_blob": "6873c7a82c7f125cef40142f489b9fbbb77fdf49",
+      "sha256": "486fb31a5d5d9ace1ffba1e28a8e3e3837391bb74dc03cdab9e5a1b1b05fe276"
+    },
+    {
+      "path": "source/data/research-numbers-33-36.json",
+      "bytes": 4061,
+      "git_blob": "7e1468fda56dbba9ffbe31fa1b5ac2cc50caf8c8",
+      "sha256": "7eb9cd7a4e8bed21020bb25b1fade4bc0a58bebe78af13a25e590bc537424733"
+    },
+    {
+      "path": "source/data/prophecy-numbers-33-36.json",
+      "bytes": 3916,
+      "git_blob": "198966263343b92c5368ca7d8de92b51b9eccf26",
+      "sha256": "fd1cfcb77e55e2d27d7f59797406d0abe3e80f415aef610955441a0cdeeff979"
+    },
+    {
+      "path": "source/data/artwork-plan-numbers-33-36.json",
+      "bytes": 7079,
+      "git_blob": "7aec4378d292aac1689c784ab1f5310174e80619",
+      "sha256": "2370e917724e316681988cbec99c4c0c39ad86a623801e750a9db4c116d37f83"
+    },
+    {
+      "path": "source/data/visuals-numbers-33-36.json",
+      "bytes": 1614,
+      "git_blob": "30953f140b0557cdd17e64dfbf5ea7183fcec5e1",
+      "sha256": "5476a1622cede923486cfbc72143e184e9ed922babe70bf28b0df860e1934b42"
+    },
+    {
+      "path": "docs/handoffs/04-numbers.md",
+      "bytes": 88344,
+      "git_blob": "12ee9e3472372ea4bf22456f6d016c202a0c0fe7",
+      "sha256": "e93688e0c813991ed9548a6bcb2e891bc4b3f1348735e74d18963a36bd4e9ba8"
+    }
+  ],
+  "prior_handoff_suffix": {
+    "path": "docs/handoffs/04-numbers.md",
+    "bytes": 84203,
+    "git_blob": "246273818fc302a1f251eebadf890ed909ebd8a3",
+    "sha256": "ca3130897cba9139d5bcac386c668c8d91d2162c493842577a648b7e63db45fd"
+  },
+  "review_source_sha256": "910d8544d3daa15c397bf43eefca67b190c829c81f0397ff63bb525c3987617d",
+  "review": {
+    "status": "PASS",
+    "reviewer": "/root/review_num",
+    "author": "/root/numbers",
+    "scope": "Numbers 33-36",
+    "date": "2026-12-07",
+    "timezone": "America/Boise",
+    "method": "Independent editorial reading of every manuscript through its questions and source note, the full new five structured fragments, the handoff prefix and preserved source history. Scripture was independently resolved and read from the supplied PCE with the project canonical resolver. The human judgments below are distinct from pilot validation.",
+    "findings": [
+      {
+        "id": "NUM-33-36-01",
+        "severity": "minor",
+        "location": "33, Aaron's death",
+        "finding": "The term 'anniversary' could imply a commemorative observance absent from 33:38–39.",
+        "correction_verified": "The final sentence identifies the exact date as the date of Aaron’s death."
+      },
+      {
+        "id": "NUM-33-36-02",
+        "severity": "minor",
+        "location": "34, southern border",
+        "finding": "The plural series describing geographical features took a singular verb.",
+        "correction_verified": "The final manuscript uses 'matter' with the plural subject."
+      },
+      {
+        "id": "NUM-33-36-03",
+        "severity": "minor",
+        "location": "34, tribal representatives",
+        "finding": "The register establishes the occurrence of Ammihud as a father's name twice. It does not seek to establish an identity or relationship between the two references.",
+        "correction_verified": "The study says 'The name Ammihud occurs twice as a father’s name' and avoids the inference of one household."
+      },
+      {
+        "id": "NUM-33-36-04",
+        "severity": "minor",
+        "location": "35, refuge before judgment",
+        "finding": "Wording could imply that the city of refuge was necessarily the site of the congregation's hearing.",
+        "correction_verified": "The city gives protection 'until the congregation can hear the case'; the distinction between gate reception, hearing and restoration accords with Numbers 35:12,24–25 and Joshua 20:4–6."
+      },
+      {
+        "id": "NUM-33-36-05",
+        "severity": "minor",
+        "location": "35 and 36, prefreeze proposal metadata",
+        "finding": "The proposed refuge and inheriting-daughters rows needed exact locators for the later passages they recommended.",
+        "correction_verified": "The final REFUGE entry includes Hebrews 6:13–20, and the INHERITING-DAUGHTERS entry includes Joshua 17:3–6. These anchors were added before the first ten-file freeze."
+      }
+    ],
+    "finding_counts": {
+      "reported": 5,
+      "corrected": 5,
+      "open": 0
+    },
+    "findings_count": 5,
+    "corrected_findings": 5,
+    "open_findings": 0,
+    "assessment": [
+      "33 keeps the textual sequence, dates of departure and Aaron’s death, Arad’s hearing, the limited information for most stops, the close of the journey east of Jordan and the conditional warning against Israel itself. Its Judges and Pauline comparisons remain limited to their witnesses.",
+      "34 accurately reads all four lines of the perimeter, distinguishes boundary from occupation, and distinguishes the two uses of Hor. The named representatives and fathers, the grant to nine and a half groups and the previous eastern allotment have been checked directly.",
+      "35 keeps both cubit statements, six plus forty-two, varied tribal contributions, eligibility and terms of refuge before and after adjudication, restrictions on payment, witness requirements and the stated endpoint. The later Hebrews comparison does not identify the mortal priest's death with a required sacrifice; the introduction to the judicial material gives no present-day operational instruction.",
+      "36 distinguishes the petition by Gileadite fathers from the daughters’ earlier petition; both divine decisions, the stated marriage option, its limit to inheriting daughters, named women and agnatic cousins, later allocation and geographical colophon are preserved. Galatians speaks of being heirs in Christ on its own terms.",
+      "Read all four complete studies, 32 questions, the four per-chapter audit classifications and complete verse lists, source ledger, four local proposals (including actual P0673 wording), four painting plans, two diagrams and whole handoff plus exact preceding signed history. No plans have been represented as produced."
+    ],
+    "scripture": {
+      "assigned": 132,
+      "supporting": 207,
+      "unique": 339,
+      "locators": [
+        "Numbers 33-36",
+        "Exodus 12:29-42",
+        "Exodus 15:22-27",
+        "Numbers 28:3-6",
+        "Numbers 11:31-35",
+        "Numbers 20:22-29",
+        "Numbers 26:1-4",
+        "Deuteronomy 7:1-11",
+        "Numbers 26:52-56",
+        "Judges 2:1-5",
+        "1 Corinthians 10:1-12",
+        "Genesis 15:13-18",
+        "Joshua 13:1-7",
+        "Genesis 15:18-21",
+        "Numbers 32:28-33",
+        "Joshua 14:1-5",
+        "Numbers 27:18-23",
+        "Numbers 26:63-65",
+        "Numbers 13:30-33",
+        "Joshua 19:49-51",
+        "Genesis 15:13-21",
+        "Numbers 18:20-24",
+        "Joshua 21:1-3",
+        "Joshua 20:1-9",
+        "Deuteronomy 19:4-6",
+        "Deuteronomy 19:11-13",
+        "Exodus 21:12-14",
+        "Genesis 9:5-7",
+        "Romans 12:17-21",
+        "Hebrews 6:17-20",
+        "Hebrews 7:23-27",
+        "Deuteronomy 19:1-13",
+        "Hebrews 6:13-20",
+        "Numbers 27:1-7",
+        "Leviticus 25:8-17",
+        "Numbers 27:6-7",
+        "Joshua 17:3-6",
+        "Numbers 26:33",
+        "Numbers 27:1-11",
+        "Galatians 3:26-29",
+        "Numbers 26:28-34",
+        "Deuteronomy 19:1-6",
+        "Deuteronomy 19:4-13",
+        "Joshua 20:6",
+        "Numbers 27:6-11",
+        "Numbers 32:33"
+      ],
+      "review_readback_sha256": "dc0e7edcbff0581d8b09887387960b3887d49fdebddbc488ea957341887fcd2b"
+    },
+    "word_counts": {
+      "33": 2128,
+      "34": 1969,
+      "35": 2140,
+      "36": 2052
+    },
+    "questions": {
+      "33": 8,
+      "34": 8,
+      "35": 8,
+      "36": 8
+    },
+    "validator": {
+      "status": "PASS",
+      "reference_strings": 344,
+      "input_sha256": "7f2ca4f50db76430077fead2bf191358b6b19a862de1809f40ced06faf85a4fc",
+      "checked_source_paths": 9
+    },
+    "preservation": {
+      "prior_commit": "9fad8bca43343ad3de270e47c59555fe57d74d0c",
+      "prior_handoff_bytes": 84203,
+      "prior_handoff_sha256": "ca3130897cba9139d5bcac386c668c8d91d2162c493842577a648b7e63db45fd",
+      "exact_suffix": true
+    },
+    "final_files": [
+      {
+        "path": "source/numbers-chapters/33.md",
+        "bytes": 12738,
+        "git_blob": "4c9cf6d8af954d79749a2c8f2ec952db2ef03ef5",
+        "sha256": "8333b86376feccb6a723ca490b28dc696c8e2471125e62d4346d4b70320a3fe4"
+      },
+      {
+        "path": "source/numbers-chapters/34.md",
+        "bytes": 12014,
+        "git_blob": "4f1dd7cfcbeeaf291f6355fcfc259babfa561c05",
+        "sha256": "38266c43e39743214b9c488c3f0ba2a57868d75bdf353cb3fd4ad9f49e488e59"
+      },
+      {
+        "path": "source/numbers-chapters/35.md",
+        "bytes": 12981,
+        "git_blob": "5d0cc72d5ea7cca7e2ce27f11c9a5c24217c6b7b",
+        "sha256": "c2b29a44b2622c542eefc1cd2d1e131777c5230104eeafd60bfa4b34acc46f09"
+      },
+      {
+        "path": "source/numbers-chapters/36.md",
+        "bytes": 12410,
+        "git_blob": "19bde73d3871acaa78cb21aa39fef23d4a89edb0",
+        "sha256": "955dd02d8904618383ad1bda35bfe60b5578ac385df43e698916087b4f3f48d4"
+      },
+      {
+        "path": "source/data/numbers-audit-33-36.json",
+        "bytes": 17683,
+        "git_blob": "6873c7a82c7f125cef40142f489b9fbbb77fdf49",
+        "sha256": "486fb31a5d5d9ace1ffba1e28a8e3e3837391bb74dc03cdab9e5a1b1b05fe276"
+      },
+      {
+        "path": "source/data/research-numbers-33-36.json",
+        "bytes": 4061,
+        "git_blob": "7e1468fda56dbba9ffbe31fa1b5ac2cc50caf8c8",
+        "sha256": "7eb9cd7a4e8bed21020bb25b1fade4bc0a58bebe78af13a25e590bc537424733"
+      },
+      {
+        "path": "source/data/prophecy-numbers-33-36.json",
+        "bytes": 3916,
+        "git_blob": "198966263343b92c5368ca7d8de92b51b9eccf26",
+        "sha256": "fd1cfcb77e55e2d27d7f59797406d0abe3e80f415aef610955441a0cdeeff979"
+      },
+      {
+        "path": "source/data/artwork-plan-numbers-33-36.json",
+        "bytes": 7079,
+        "git_blob": "7aec4378d292aac1689c784ab1f5310174e80619",
+        "sha256": "2370e917724e316681988cbec99c4c0c39ad86a623801e750a9db4c116d37f83"
+      },
+      {
+        "path": "source/data/visuals-numbers-33-36.json",
+        "bytes": 1614,
+        "git_blob": "30953f140b0557cdd17e64dfbf5ea7183fcec5e1",
+        "sha256": "5476a1622cede923486cfbc72143e184e9ed922babe70bf28b0df860e1934b42"
+      },
+      {
+        "path": "docs/handoffs/04-numbers.md",
+        "bytes": 88344,
+        "git_blob": "12ee9e3472372ea4bf22456f6d016c202a0c0fe7",
+        "sha256": "e93688e0c813991ed9548a6bcb2e891bc4b3f1348735e74d18963a36bd4e9ba8"
+      }
+    ]
+  },
+  "validation": {
+    "command": [
+      "node",
+      "/workspace/scratch/7b80e1643acb/through-judges/repository/source/scripts/validate-pilot.mjs",
+      "--root",
+      "/workspace/scratch/7b80e1643acb/through-judges/checks/numbers-33-36",
+      "--book",
+      "Numbers",
+      "--chapters",
+      "33-36",
+      "--report-dir",
+      "/workspace/scratch/7b80e1643acb/through-judges/evidence/validation/numbers-33-36"
+    ],
+    "report": {
+      "validation_mode": "pilot-draft",
+      "status": "PASS",
+      "book": "Numbers",
+      "input_root": "/workspace/scratch/7b80e1643acb/through-judges/checks/numbers-33-36",
+      "chapters": {
+        "start": 33,
+        "end": 36
+      },
+      "expected_verses": 132,
+      "reading_map_verses": 132,
+      "reviewed_verses": 132,
+      "complete_book": false,
+      "release_ready": false,
+      "reference_strings_checked": 344,
+      "kjv_sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5",
+      "files_checked": [
+        {
+          "path": "assets/kjv-data.js",
+          "bytes": 4409101,
+          "sha256": "bb35796b232a41e23c8e323092873a45889063383ce5d44ebc70a34d4b20e26d"
+        },
+        {
+          "path": "source/data/artwork-plan-numbers-33-36.json",
+          "bytes": 7079,
+          "sha256": "2370e917724e316681988cbec99c4c0c39ad86a623801e750a9db4c116d37f83"
+        },
+        {
+          "path": "source/data/artwork-plan.json",
+          "bytes": 239558,
+          "sha256": "8687f3670baa028c4d5020f2a1ba8153bd6ec785e0e05000d0d58a344f850267"
+        },
+        {
+          "path": "source/data/numbers-audit-01-04.json",
+          "bytes": 30185,
+          "sha256": "71954de82b9e6e09017b643ded838f0340bf1dd95211008185ca52e545fa30bc"
+        },
+        {
+          "path": "source/data/numbers-audit-05-08.json",
+          "bytes": 27966,
+          "sha256": "6724215e8f51c852167650c16a1b227b3dc9531e640c11706c63d8f134147916"
+        },
+        {
+          "path": "source/data/numbers-audit-09-12.json",
+          "bytes": 37683,
+          "sha256": "84df66441322ac08ba3ccb2edf5b9228b795cfe1a7fc3c57265aba9133d72091"
+        },
+        {
+          "path": "source/data/numbers-audit-13-16.json",
+          "bytes": 40497,
+          "sha256": "6324fe56d4c2a3e6a5d0f488f0a5cc806b3deed794843ec799772c842ac6d0b8"
+        },
+        {
+          "path": "source/data/numbers-audit-17-20.json",
+          "bytes": 21010,
+          "sha256": "7d309fd2ed1819eb4fad50c7cf5cd2cceba25ad0cfda4c3dbfa806e34de3fc91"
+        },
+        {
+          "path": "source/data/numbers-audit-21-24.json",
+          "bytes": 24717,
+          "sha256": "2c15acda8f9d44fd4c71de8ea9e277503820f71081f33e9749f8e29c553c6fa5"
+        },
+        {
+          "path": "source/data/numbers-audit-25-28.json",
+          "bytes": 19015,
+          "sha256": "c682cee05328cd4119a34a9ba984fac878ea73d76f35c249ccad5f8c8a9e28a2"
+        },
+        {
+          "path": "source/data/numbers-audit-29-32.json",
+          "bytes": 18544,
+          "sha256": "5d1d3a0725f059dbad2376691b8649944f2554a59e6c502f3cbd84b65f2eb0a4"
+        },
+        {
+          "path": "source/data/numbers-audit-33-36.json",
+          "bytes": 17683,
+          "sha256": "486fb31a5d5d9ace1ffba1e28a8e3e3837391bb74dc03cdab9e5a1b1b05fe276"
+        },
+        {
+          "path": "source/data/prophecy-numbers-33-36.json",
+          "bytes": 3916,
+          "sha256": "fd1cfcb77e55e2d27d7f59797406d0abe3e80f415aef610955441a0cdeeff979"
+        },
+        {
+          "path": "source/data/prophecy-register.json",
+          "bytes": 723860,
+          "sha256": "8957f1ad1c238a739ace157d789e3fb7c3d1f96beb53439584f3f0b8c80695c6"
+        },
+        {
+          "path": "source/data/research-numbers-33-36.json",
+          "bytes": 4061,
+          "sha256": "7eb9cd7a4e8bed21020bb25b1fade4bc0a58bebe78af13a25e590bc537424733"
+        },
+        {
+          "path": "source/data/TEXT-PCE.txt",
+          "bytes": 4492936,
+          "sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5"
+        },
+        {
+          "path": "source/data/visuals-numbers-33-36.json",
+          "bytes": 1614,
+          "sha256": "5476a1622cede923486cfbc72143e184e9ed922babe70bf28b0df860e1934b42"
+        },
+        {
+          "path": "source/numbers-chapters/33.md",
+          "bytes": 12738,
+          "sha256": "8333b86376feccb6a723ca490b28dc696c8e2471125e62d4346d4b70320a3fe4"
+        },
+        {
+          "path": "source/numbers-chapters/34.md",
+          "bytes": 12014,
+          "sha256": "38266c43e39743214b9c488c3f0ba2a57868d75bdf353cb3fd4ad9f49e488e59"
+        },
+        {
+          "path": "source/numbers-chapters/35.md",
+          "bytes": 12981,
+          "sha256": "c2b29a44b2622c542eefc1cd2d1e131777c5230104eeafd60bfa4b34acc46f09"
+        },
+        {
+          "path": "source/numbers-chapters/36.md",
+          "bytes": 12410,
+          "sha256": "955dd02d8904618383ad1bda35bfe60b5578ac385df43e698916087b4f3f48d4"
+        },
+        {
+          "path": "validator:assets/app.js",
+          "bytes": 7180,
+          "sha256": "d1272a6f1bf2013af78d3c5514268b4c5cac4285f84e3f878beb4ae9e731068c"
+        }
+      ],
+      "pending": [
+        "teacher_comparison",
+        "independent_editorial_review",
+        "chapter_edition_rendering",
+        "private_asset_backup_restore",
+        "artwork_generation_review"
+      ],
+      "scope": "Structural validation of only the selected manuscript, initial audit, source records, register proposals and visual plans. An initial author audit is not independent editorial review. Source metadata cannot prove a source was read or that an attribution is accurate. Reference scanning covers fully named citations and their numeric continuations; ambiguous shorthand still needs human review. Asset metadata does not certify visual accuracy, backup copies or restoration. No edition, release or completed book is asserted.",
+      "issues": [],
+      "errors": [],
+      "assigned_chapters": [
+        33,
+        34,
+        35,
+        36
+      ],
+      "valid_reading_maps": [
+        33,
+        34,
+        35,
+        36
+      ],
+      "valid_audits": [
+        33,
+        34,
+        35,
+        36
+      ],
+      "draft_fragments": {
+        "audit": "source/data/numbers-audit-33-36.json",
+        "research": "source/data/research-numbers-33-36.json",
+        "prophecy": "source/data/prophecy-numbers-33-36.json",
+        "art": "source/data/artwork-plan-numbers-33-36.json",
+        "visuals": "source/data/visuals-numbers-33-36.json",
+        "review": "source/data/artwork-validation-numbers-33-36.json"
+      },
+      "artwork_status_counts": {
+        "planned": 4,
+        "generated": 0,
+        "reviewed": 0
+      }
+    }
+  },
+  "chapter_statistics": [
+    {
+      "path": "source/numbers-chapters/33.md",
+      "title": "Numbers 33: A record of departures before the crossing",
+      "words": 2128,
+      "questions": 8
+    },
+    {
+      "path": "source/numbers-chapters/34.md",
+      "title": "Numbers 34: The borders of an inheritance and the men entrusted with its division",
+      "words": 1969,
+      "questions": 8
+    },
+    {
+      "path": "source/numbers-chapters/35.md",
+      "title": "Numbers 35: Cities for Levi and room for a hearing",
+      "words": 2140,
+      "questions": 8
+    },
+    {
+      "path": "source/numbers-chapters/36.md",
+      "title": "Numbers 36: An inheritance kept in the family",
+      "words": 2052,
+      "questions": 8
+    }
+  ],
+  "tree": {
+    "entries": 722,
+    "sha256": "1621b539b82fa78329e4142126a710b6e0e0c9bf8635c9fadabce0cf5d751803",
+    "tree": "e516d7959d681b967036c2a412b00a337027625f"
+  },
+  "publication": {
+    "branch": "book/04-numbers",
+    "commit": "f0adceed3592ce7bbf604e798c92a7acdfc50b95",
+    "parents": [
+      "5115cb1bcac866f3822c3890220bc47dd0efee70"
+    ],
+    "verified_tree": {
+      "entries": 722,
+      "sha256": "1621b539b82fa78329e4142126a710b6e0e0c9bf8635c9fadabce0cf5d751803",
+      "tree": "e516d7959d681b967036c2a412b00a337027625f"
+    },
+    "changed_blob_count": 10,
+    "all_changed_path_bytes_matched": true,
+    "expected": "5115cb1bcac866f3822c3890220bc47dd0efee70",
+    "force": false,
+    "creation": false,
+    "final_files": [
+      {
+        "path": "docs/handoffs/04-numbers.md",
+        "mode": "100644",
+        "blob": "12ee9e3472372ea4bf22456f6d016c202a0c0fe7",
+        "bytes": 88344,
+        "sha256": "e93688e0c813991ed9548a6bcb2e891bc4b3f1348735e74d18963a36bd4e9ba8"
+      },
+      {
+        "path": "source/data/artwork-plan-numbers-33-36.json",
+        "mode": "100644",
+        "blob": "7aec4378d292aac1689c784ab1f5310174e80619",
+        "bytes": 7079,
+        "sha256": "2370e917724e316681988cbec99c4c0c39ad86a623801e750a9db4c116d37f83"
+      },
+      {
+        "path": "source/data/numbers-audit-33-36.json",
+        "mode": "100644",
+        "blob": "6873c7a82c7f125cef40142f489b9fbbb77fdf49",
+        "bytes": 17683,
+        "sha256": "486fb31a5d5d9ace1ffba1e28a8e3e3837391bb74dc03cdab9e5a1b1b05fe276"
+      },
+      {
+        "path": "source/data/prophecy-numbers-33-36.json",
+        "mode": "100644",
+        "blob": "198966263343b92c5368ca7d8de92b51b9eccf26",
+        "bytes": 3916,
+        "sha256": "fd1cfcb77e55e2d27d7f59797406d0abe3e80f415aef610955441a0cdeeff979"
+      },
+      {
+        "path": "source/data/research-numbers-33-36.json",
+        "mode": "100644",
+        "blob": "7e1468fda56dbba9ffbe31fa1b5ac2cc50caf8c8",
+        "bytes": 4061,
+        "sha256": "7eb9cd7a4e8bed21020bb25b1fade4bc0a58bebe78af13a25e590bc537424733"
+      },
+      {
+        "path": "source/data/visuals-numbers-33-36.json",
+        "mode": "100644",
+        "blob": "30953f140b0557cdd17e64dfbf5ea7183fcec5e1",
+        "bytes": 1614,
+        "sha256": "5476a1622cede923486cfbc72143e184e9ed922babe70bf28b0df860e1934b42"
+      },
+      {
+        "path": "source/numbers-chapters/33.md",
+        "mode": "100644",
+        "blob": "4c9cf6d8af954d79749a2c8f2ec952db2ef03ef5",
+        "bytes": 12738,
+        "sha256": "8333b86376feccb6a723ca490b28dc696c8e2471125e62d4346d4b70320a3fe4"
+      },
+      {
+        "path": "source/numbers-chapters/34.md",
+        "mode": "100644",
+        "blob": "4f1dd7cfcbeeaf291f6355fcfc259babfa561c05",
+        "bytes": 12014,
+        "sha256": "38266c43e39743214b9c488c3f0ba2a57868d75bdf353cb3fd4ad9f49e488e59"
+      },
+      {
+        "path": "source/numbers-chapters/35.md",
+        "mode": "100644",
+        "blob": "5d0cc72d5ea7cca7e2ce27f11c9a5c24217c6b7b",
+        "bytes": 12981,
+        "sha256": "c2b29a44b2622c542eefc1cd2d1e131777c5230104eeafd60bfa4b34acc46f09"
+      },
+      {
+        "path": "source/numbers-chapters/36.md",
+        "mode": "100644",
+        "blob": "19bde73d3871acaa78cb21aa39fef23d4a89edb0",
+        "bytes": 12410,
+        "sha256": "955dd02d8904618383ad1bda35bfe60b5578ac385df43e698916087b4f3f48d4"
+      }
+    ]
+  }
+}

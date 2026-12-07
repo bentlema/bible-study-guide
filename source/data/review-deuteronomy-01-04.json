@@ -1,0 +1,481 @@
+{
+  "schema_version": 1,
+  "book": "Deuteronomy",
+  "chapters": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "reviewed_source_commit": "ea8c3065a2d0a72ff936414ea97db2086a57c382",
+  "reviewer": "/root/deuteronomy_review",
+  "author_worker": "/root/deuteronomy_draft",
+  "reviewed": "2026-12-04",
+  "timezone": "America/Boise",
+  "scope": "Independent editorial pass over all four complete manuscripts, every assigned immutable KJV verse (161), all actual manuscript/audit/proposal/plan cross-references, source locators, the existing overview, required Leviticus format examples, register overlap and all four painting plans plus the diagram plan. Corrected concrete defects and retained two qualified interpretive questions for later source comparison. This is the separate reviewer task, not the original author’s self-audit.",
+  "limitations": [
+    "One independent AI editorial pass; the record does not claim a human theological certification or unanimous interpretation.",
+    "No new Breaker, Missler, Morris or CMI material, teacher captions/audio/video, Hebrew lexicon, archaeological publication or modern map was reviewed. Existing Leviticus source examples were inspected as records only, not reopened as teacher sources.",
+    "The preserved overview was read for continuity, not independently re-audited in all its later-book Scripture claims. Register rows outside chapters 1–4 were screened for overlap, not given a full interpretation review.",
+    "Painting/diagram plans were inspected as plans; no artwork was generated or visually inspected. No offline chapter rendering, private dependency backup/restore, later-chapter drafting or complete-book integration occurred.",
+    "The explicit pilot validator checks the manuscript and draft fragment contract. It neither loads this review JSON nor certifies interpretation; its hard-coded independent_editorial_review pending item is not a reading of this separate review result."
+  ],
+  "owned_paths": [
+    "source/deuteronomy-chapters/01.md",
+    "source/deuteronomy-chapters/02.md",
+    "source/deuteronomy-chapters/03.md",
+    "source/deuteronomy-chapters/04.md",
+    "source/data/deuteronomy-audit-01-04.json",
+    "source/data/research-deuteronomy-01-04.json",
+    "source/data/prophecy-deuteronomy-01-04.json",
+    "source/data/artwork-plan-deuteronomy-01-04.json",
+    "source/data/visuals-deuteronomy-01-04.json",
+    "source/data/review-deuteronomy-01-04.json",
+    "docs/handoffs/05-deuteronomy.md"
+  ],
+  "inputs": [
+    {
+      "path": "source/deuteronomy-chapters/01.md",
+      "sha256": "76e8c056f6c80805a5e0a668c60d3a2092ea509c49c303df32163214ecef5a70",
+      "source_commit": "ea8c3065a2d0a72ff936414ea97db2086a57c382",
+      "scope": "Read in full"
+    },
+    {
+      "path": "source/deuteronomy-chapters/02.md",
+      "sha256": "f909b659d5a5a5862035d5c45d71f74ed153056f27af6bf921fd932548244aa3",
+      "source_commit": "ea8c3065a2d0a72ff936414ea97db2086a57c382",
+      "scope": "Read in full"
+    },
+    {
+      "path": "source/deuteronomy-chapters/03.md",
+      "sha256": "82f570d10f0711d4e3e3b308a4ee26204f03b3f29036bfb6488d6ff48986e111",
+      "source_commit": "ea8c3065a2d0a72ff936414ea97db2086a57c382",
+      "scope": "Read in full"
+    },
+    {
+      "path": "source/deuteronomy-chapters/04.md",
+      "sha256": "34a2c6b2104694d3dd2ee4a3d99e0c0857454af6b40534d5da107b9723a91a70",
+      "source_commit": "ea8c3065a2d0a72ff936414ea97db2086a57c382",
+      "scope": "Read in full"
+    },
+    {
+      "path": "source/data/deuteronomy-audit-01-04.json",
+      "sha256": "52d9a1a6142009e8fc538cf57df57f5d7f02aab74493f326a98d922324b21a41",
+      "source_commit": "ea8c3065a2d0a72ff936414ea97db2086a57c382",
+      "scope": "Read in full"
+    },
+    {
+      "path": "source/data/research-deuteronomy-01-04.json",
+      "sha256": "7b7826d205f27da5480498a4487bd65c615ab9782016e7d50674834d4f5cdf8d",
+      "source_commit": "ea8c3065a2d0a72ff936414ea97db2086a57c382",
+      "scope": "Read in full"
+    },
+    {
+      "path": "source/data/prophecy-deuteronomy-01-04.json",
+      "sha256": "8604380e7b9b4336e2482a4a96178e6cac46f2d0a6747be7398449417f6a5e2f",
+      "source_commit": "ea8c3065a2d0a72ff936414ea97db2086a57c382",
+      "scope": "Read in full"
+    },
+    {
+      "path": "source/data/artwork-plan-deuteronomy-01-04.json",
+      "sha256": "eb4ef568f3f40b858678496278298d7c2a207fe5b504ad49ac988660be9bace1",
+      "source_commit": "ea8c3065a2d0a72ff936414ea97db2086a57c382",
+      "scope": "Read in full"
+    },
+    {
+      "path": "source/data/visuals-deuteronomy-01-04.json",
+      "sha256": "5181f172441d76cd528c2dc79a57ab7fd39728475f579d9c93ae06cde6c6ecc5",
+      "source_commit": "ea8c3065a2d0a72ff936414ea97db2086a57c382",
+      "scope": "Read in full"
+    },
+    {
+      "path": "docs/handoffs/05-deuteronomy.md",
+      "sha256": "a491acb34273216de7dd46a2e32777328569f27ccdf9d17e312c0afba341b58e",
+      "source_commit": "ea8c3065a2d0a72ff936414ea97db2086a57c382",
+      "scope": "Read in full"
+    },
+    {
+      "path": "source/data/TEXT-PCE.txt",
+      "sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5",
+      "source_commit": "ea8c3065a2d0a72ff936414ea97db2086a57c382",
+      "scope": "Exact ranges enumerated in scripture_read; immutable bytes hashed in full"
+    },
+    {
+      "path": "source/books/05-deuteronomy.md",
+      "sha256": "618fc80586bec2889088cf2f2a9d51c4b03b04005141bc9fe9c6117c72fa8886",
+      "source_commit": "ea8c3065a2d0a72ff936414ea97db2086a57c382",
+      "scope": "Read in full"
+    },
+    {
+      "path": "source/leviticus-chapters/01.md",
+      "sha256": "67b4101773f35cd2d4af69096a692394b0ccfe9d57a3f2aeca20b8a1fd81ac11",
+      "source_commit": "ea8c3065a2d0a72ff936414ea97db2086a57c382",
+      "scope": "Read in full"
+    },
+    {
+      "path": "source/data/leviticus-audit-01-14.json",
+      "sha256": "2a8f8286e8a4d39ac10bcd5c3f0b939052f7570e9a766faa289ce95d397ac0a6",
+      "source_commit": "ea8c3065a2d0a72ff936414ea97db2086a57c382",
+      "scope": "First two chapter records, as formatting examples only"
+    },
+    {
+      "path": "source/data/research-leviticus-early.json",
+      "sha256": "5e33b9354349bcc13af9d15a66e20c05fe2dae68fa1685f3c6a28f1d71786ce4",
+      "source_commit": "ea8c3065a2d0a72ff936414ea97db2086a57c382",
+      "scope": "First two source records, as provenance examples only; underlying teacher material not reopened"
+    },
+    {
+      "path": "source/data/artwork-plan.json",
+      "sha256": "8687f3670baa028c4d5020f2a1ba8153bd6ec785e0e05000d0d58a344f850267",
+      "source_commit": "ea8c3065a2d0a72ff936414ea97db2086a57c382",
+      "scope": "Style string and first artwork example"
+    },
+    {
+      "path": "source/data/leviticus-visuals.json",
+      "sha256": "4fc7689e7ba0adbff6301c0c3050ea97c3ac9815f8cdc1171892283e37916628",
+      "source_commit": "ea8c3065a2d0a72ff936414ea97db2086a57c382",
+      "scope": "First visual entry, as format example only"
+    },
+    {
+      "path": "source/data/prophecy-register.json",
+      "sha256": "8957f1ad1c238a739ace157d789e3fb7c3d1f96beb53439584f3f0b8c80695c6",
+      "source_commit": "ea8c3065a2d0a72ff936414ea97db2086a57c382",
+      "scope": "All Deuteronomy rows inspected for primary-range overlap; P0674 checked in full, remaining rows used for overlap screening only"
+    },
+    {
+      "path": "AGENTS.md",
+      "sha256": "9cbde2a1198fbeb3e8e32bef4a338c339f39b771e3631329678ece7020faf147",
+      "source_commit": "d2636bdcbcf59dac36cfda5d04237b04597222a3",
+      "scope": "Current shared assignment; main publication handoff read alongside the actual book-branch author handoff"
+    },
+    {
+      "path": "docs/PROJECT-CONTEXT.md",
+      "sha256": "4f347509326b753f92d1bf4006d36c2e94f453c0a6c33df14352cb7748ef10d3",
+      "source_commit": "d2636bdcbcf59dac36cfda5d04237b04597222a3",
+      "scope": "Current shared assignment; main publication handoff read alongside the actual book-branch author handoff"
+    },
+    {
+      "path": "docs/STATUS.md",
+      "sha256": "03c094efc0bf94226c81f447d198d154512194acdba92e006c2a32480e21fb75",
+      "source_commit": "d2636bdcbcf59dac36cfda5d04237b04597222a3",
+      "scope": "Current shared assignment; main publication handoff read alongside the actual book-branch author handoff"
+    },
+    {
+      "path": "docs/WORKFLOW.md",
+      "sha256": "57c5fbbcc146bc59101bab4d5bf003abe2da1ab83d4a46062e2bd4cf2a6ce307",
+      "source_commit": "d2636bdcbcf59dac36cfda5d04237b04597222a3",
+      "scope": "Current shared assignment; main publication handoff read alongside the actual book-branch author handoff"
+    },
+    {
+      "path": "source/PROJECT-PLAN.md",
+      "sha256": "5d33323e0608c0faae0c9d82a48855b1e30fce1543a3764238606d2049c71275",
+      "source_commit": "d2636bdcbcf59dac36cfda5d04237b04597222a3",
+      "scope": "Current shared assignment; main publication handoff read alongside the actual book-branch author handoff"
+    },
+    {
+      "path": "docs/handoffs/00-coordination.md",
+      "sha256": "c69471113e33ddee82f6bed496df88cc5c28576c49f7f54805633854d5d517f3",
+      "source_commit": "d2636bdcbcf59dac36cfda5d04237b04597222a3",
+      "scope": "Current shared assignment; main publication handoff read alongside the actual book-branch author handoff"
+    },
+    {
+      "path": "docs/PILOT-READINESS.md",
+      "sha256": "c4411ed0f68aa2c2e84982ad4192905d0150a17c2a9175f44bc9198ce70a3bed",
+      "source_commit": "d2636bdcbcf59dac36cfda5d04237b04597222a3",
+      "scope": "Current shared assignment; main publication handoff read alongside the actual book-branch author handoff"
+    },
+    {
+      "path": "docs/PILOT-VALIDATION.md",
+      "sha256": "336834259a2bf3d81e888c4ea792c717d470ce5fea9fd4491adc254b1ea5cf40",
+      "source_commit": "d2636bdcbcf59dac36cfda5d04237b04597222a3",
+      "scope": "Current shared assignment; main publication handoff read alongside the actual book-branch author handoff"
+    },
+    {
+      "path": "docs/PILOT-REVIEW.md",
+      "sha256": "1b1b1110dac8c80fab69d6d23fb520306dd0a884477ed136ee803afe06515066",
+      "source_commit": "d2636bdcbcf59dac36cfda5d04237b04597222a3",
+      "scope": "Current shared assignment; main publication handoff read alongside the actual book-branch author handoff"
+    },
+    {
+      "path": "docs/handoffs/05-deuteronomy.md",
+      "sha256": "d0f3da926e57c8dc942df081cf4d74e2ae2807ab7dd9a71fc84fdf7da7cd7e44",
+      "source_commit": "d2636bdcbcf59dac36cfda5d04237b04597222a3",
+      "scope": "Current shared assignment; main publication handoff read alongside the actual book-branch author handoff"
+    }
+  ],
+  "scripture_read": [
+    "Deuteronomy 1:1-46",
+    "Deuteronomy 2:1-37",
+    "Deuteronomy 3:1-29",
+    "Deuteronomy 4:1-49",
+    "Deuteronomy 5:1-5",
+    "Exodus 18:13-26",
+    "Numbers 13:1-3",
+    "Numbers 13:25-33",
+    "Numbers 14:20-45",
+    "Numbers 20:1-21",
+    "Numbers 21:21-35",
+    "Genesis 15:13-21",
+    "Genesis 18:25",
+    "Deuteronomy 9:4-6",
+    "Joshua 2:1-24",
+    "Numbers 32:20-33",
+    "Joshua 1:12-18",
+    "2 Corinthians 10:3-5",
+    "Matthew 5:43-48",
+    "Numbers 25:1-9",
+    "Deuteronomy 30:1-10",
+    "2 Kings 17:7-23",
+    "Romans 11:25-29",
+    "Hebrews 3:7-19",
+    "Hebrews 4:1-11",
+    "Hebrews 12:25-29",
+    "Exodus 20:4-6",
+    "John 1:14-18"
+  ],
+  "scripture_read_counts": {
+    "assigned_unique_verses": 161,
+    "additional_unique_verses": 238,
+    "total_unique_verses": 399
+  },
+  "coverage_review": [
+    {
+      "chapter": 1,
+      "verses": 46,
+      "reading_units": 7,
+      "assessment": "All seven mapped units have matching substantive exposition and author-audit findings. Verified eleven-day route versus fortieth-year setting, judicial impartiality, the request for scouts, distrust, the children/Caleb/Joshua promises, Moses’ separately explained Meribah responsibility and the forbidden presumptuous attack."
+    },
+    {
+      "chapter": 2,
+      "verses": 37,
+      "reading_units": 7,
+      "assessment": "All seven mapped units accounted for. Verified protected Esau/Moab/Ammon possessions, thirty-eight-year interval, former populations without invented heights/ancestry, Sihon’s refusal and divine hardening, women/children in the judgment, and continuing boundaries. Supplies harmonization remains qualified."
+    },
+    {
+      "chapter": 3,
+      "verses": 29,
+      "reading_units": 6,
+      "assessment": "All six mapped units accounted for. Verified sixty fortified cities, bedstead dimensions versus bodily height, allotments, received rest versus continuing shared military duty, Joshua’s commission, and Moses’ denied request. Hebrews 4 connection remains a later canonical development, not an explicit law-cannot-save allegory in Deuteronomy."
+    },
+    {
+      "chapter": 4,
+      "verses": 49,
+      "reading_units": 10,
+      "assessment": "All ten mapped units accounted for. Verified memory and image prohibition, Baalpeor and covenant warnings, scattering and conditional seeking/mercy, future restoration as declared canonical synthesis without a seven-year timetable, creation/revelation, three refuge cities and the following-discourse heading. Verse 19 distribution nuance remains deferred. Read Deuteronomy 5:1–5 for the transition only, without expanding the manuscript assignment."
+    }
+  ],
+  "quotation_check": {
+    "result": "No substantive misquotation found in the brief direct Scripture expressions; original corpus bytes are unchanged.",
+    "examples": [
+      {
+        "quotation": "a thousand times",
+        "reference": "Deuteronomy 1:11"
+      },
+      {
+        "quotation": "for your sakes",
+        "reference": "Deuteronomy 1:37; Deuteronomy 3:26"
+      },
+      {
+        "quotation": "Now therefore",
+        "reference": "Deuteronomy 4:1"
+      },
+      {
+        "quotation": "latter days",
+        "reference": "Deuteronomy 4:30"
+      },
+      {
+        "quotation": "Jesus",
+        "reference": "Hebrews 4:8",
+        "note": "Historical referent identified as Joshua in the context; no change to the KJV wording."
+      }
+    ]
+  },
+  "source_record_assessment": "All three reviewed-source records were inspected, their actual local targets and locators checked, and their author-stage limits retained. No source was promoted to teacher review. The one broad Joshua 2 pointer was narrowed to the precise author-read range while the independent review read the original whole-chapter pointer.",
+  "register_assessment": {
+    "existing_overlap": "P0674 is the only existing Deuteronomy primary passage entry within chapters 1–4. Its ID and all shared register bytes remain unchanged.",
+    "proposals": "Five proposed additions have distinct primary ranges and scoped historical/promise classifications; the sixth explicitly refines P0674 in place. Recommend retaining them as proposals for coordinator integration/granularity decisions; no canonical ID assigned and no duplicate appended.",
+    "P0674_refinement": "The distinction among explicit covenant judgment/mercy, historical exile correspondence, and the guide’s wider future-restoration synthesis is supported by the reviewed passages and remains explicitly labeled."
+  },
+  "visual_plan_assessment": "Four planned paintings retain the global style, proper Scripture anchors, captions, alt text and uncertainties. The third plan now distinguishes a commanded view from a narrated execution. The diagram keeps Esau/Moab before Zered, the thirty-eight-year interval ending at Zered, Ammon afterward, and a distinct prospective conditional panel. No geography, timetable or generated-visual accuracy is asserted.",
+  "findings": [
+    {
+      "finding_id": "DEU-REV-001",
+      "severity": "minor",
+      "path": "source/deuteronomy-chapters/02.md",
+      "locator": "Prophecy and Messianic connections table, Deuteronomy 2:24–25 row",
+      "reference": "Joshua 2:8-11",
+      "issue": "The table pointed broadly to Joshua 2 although the author source record locates the actual supporting reading at Joshua 2:8–11. The broad pointer could be mistaken for a claim of whole-chapter author review.",
+      "resolution": "Narrowed the table citation to Joshua 2:8–11, which directly records Rahab hearing of Sihon and Og and the resulting fear. The independent reviewer also read all Joshua 2:1–24 to inspect the original broad pointer; the original author source record was not expanded retroactively.",
+      "status": "resolved"
+    },
+    {
+      "finding_id": "DEU-REV-002",
+      "severity": "minor",
+      "path": "source/deuteronomy-chapters/03.md",
+      "locator": "Different allotments remain part of one people’s calling, paragraph beginning with Rest",
+      "reference": "Deuteronomy 3:18-20; Joshua 1:13-15",
+      "issue": "Defining rest partly as relief from the campaign obligation could obscure that the eastern tribes already received rest while their fighting men were still commanded to help their brothers.",
+      "resolution": "Distinguished the received land/rest from the later release to return home. Added exact supporting references and aligned the chapter 3:18–20 audit explanation. Kept Hebrews’ fuller rest comparison distinct.",
+      "status": "resolved",
+      "related_paths": [
+        "source/data/deuteronomy-audit-01-04.json"
+      ]
+    },
+    {
+      "finding_id": "DEU-REV-003",
+      "severity": "minor",
+      "path": "source/deuteronomy-chapters/04.md",
+      "locator": "Reading map, Deuteronomy 4:44–49 row",
+      "reference": "Deuteronomy 4:44-49; Deuteronomy 5:1-5",
+      "issue": "Calling this a closing heading obscured the manuscript’s own correct description of its function as the setting for the following law discourse.",
+      "resolution": "Changed the reading-map label and matching audit explanation to identify a heading for the following law discourse. Deuteronomy 5:1–5 was read only to check the discourse transition; no chapter 5 manuscript was drafted.",
+      "status": "resolved",
+      "related_paths": [
+        "source/data/deuteronomy-audit-01-04.json"
+      ]
+    },
+    {
+      "finding_id": "DEU-REV-004",
+      "severity": "minor",
+      "path": "source/data/artwork-plan-deuteronomy-01-04.json",
+      "locator": "artworks entry deuteronomy-03; captions for all four entries",
+      "reference": "Deuteronomy 3:23-28",
+      "issue": "The third painting’s title and caption could make the pictured viewing appear to be an executed action narrated in these verses, which supply the command. Repeated artistic-evocation wording also made the captions harder to read.",
+      "resolution": "Retitled the plan The commanded view from Pisgah and aligned its scene, prompt, alt text, caption and limits with an artistic visualization of the command. Explicitly marked viewpoint, clothing, solitude, posture and landscape as artistic choices. Removed duplicate caption phrasing throughout. All four images remain planned, with no generated asset or visual inspection claimed.",
+      "status": "resolved"
+    },
+    {
+      "finding_id": "DEU-REV-005",
+      "severity": "minor",
+      "path": "source/deuteronomy-chapters/02.md",
+      "locator": "A new command changes the permitted action, discussion of verse 29",
+      "reference": "Deuteronomy 2:28-29; Numbers 20:14-21",
+      "issue": "The proposed supplies-based reconciliation of the Esau comparison with Edom’s refused passage is plausible but is not fully established by these passages; they do not narrate every encounter or transaction.",
+      "resolution": "Retained the existing explicit possible/plausible wording and its warning against claiming a proved treaty or itinerary. Next action: in the separately assigned Deuteronomy 1–4 official teacher-source comparison, inspect the exact treatment of these passages with locators, compare any materially different explanation, and retain uncertainty if the available evidence remains insufficient. No unreviewed teacher position is attributed.",
+      "status": "deferred"
+    },
+    {
+      "finding_id": "DEU-REV-006",
+      "severity": "minor",
+      "path": "source/deuteronomy-chapters/04.md",
+      "locator": "No image may be invented to stand in for the LORD, verse 19 paragraph",
+      "reference": "Deuteronomy 4:15-20; Deuteronomy 4:35-39",
+      "issue": "The precise sense of the heavenly lights being divided unto all nations is not settled by the reviewed English context alone, even though the prohibition on worshiping them is clear.",
+      "resolution": "Kept the distinction between the explicit prohibition and the unresolved distribution nuance. Next action: include Deuteronomy 4:19 in the later official teacher-source comparison and, if needed, a separately scoped Hebrew lexical comparison using sources actually accessed. Record competing readings and their evidence instead of retroactively claiming a source review or supplying an unsupported conclusion.",
+      "status": "deferred"
+    }
+  ],
+  "result": "complete-with-open-findings",
+  "result_summary": {
+    "blocking": 0,
+    "major": 0,
+    "minor": 6,
+    "resolved": 4,
+    "open": 0,
+    "deferred": 2,
+    "note": "Assigned independent reading/review is complete. Two nonblocking interpretive questions remain explicitly qualified and deferred to actual source comparison; they are not silently marked resolved."
+  },
+  "validation": {
+    "command": "node source/scripts/validate-pilot.mjs --book Deuteronomy --chapters 1-4 --report-dir /workspace/scratch/fb8f0fef7882/qa/deuteronomy",
+    "status": "PASS",
+    "exit_code": 0,
+    "validation_mode": "pilot-draft",
+    "expected_verses": 161,
+    "reading_map_verses": 161,
+    "reviewed_verses": 161,
+    "reference_strings_checked": 430,
+    "issues": [],
+    "checked_inputs": [
+      {
+        "path": "assets/kjv-data.js",
+        "bytes": 4409101,
+        "sha256": "bb35796b232a41e23c8e323092873a45889063383ce5d44ebc70a34d4b20e26d"
+      },
+      {
+        "path": "source/data/artwork-plan-deuteronomy-01-04.json",
+        "bytes": 10408,
+        "sha256": "4eb2133849a234eba14a3eddfb239ceafc163bb628142ad86e594c4cac0e9323"
+      },
+      {
+        "path": "source/data/artwork-plan.json",
+        "bytes": 239558,
+        "sha256": "8687f3670baa028c4d5020f2a1ba8153bd6ec785e0e05000d0d58a344f850267"
+      },
+      {
+        "path": "source/data/deuteronomy-audit-01-04.json",
+        "bytes": 30572,
+        "sha256": "0de0291fe2ce09b6915c9bad1b78a04317af9fb2c14af5b822625153ed65e3ed"
+      },
+      {
+        "path": "source/data/prophecy-deuteronomy-01-04.json",
+        "bytes": 5804,
+        "sha256": "8604380e7b9b4336e2482a4a96178e6cac46f2d0a6747be7398449417f6a5e2f"
+      },
+      {
+        "path": "source/data/prophecy-register.json",
+        "bytes": 723860,
+        "sha256": "8957f1ad1c238a739ace157d789e3fb7c3d1f96beb53439584f3f0b8c80695c6"
+      },
+      {
+        "path": "source/data/research-deuteronomy-01-04.json",
+        "bytes": 4523,
+        "sha256": "7b7826d205f27da5480498a4487bd65c615ab9782016e7d50674834d4f5cdf8d"
+      },
+      {
+        "path": "source/data/TEXT-PCE.txt",
+        "bytes": 4492936,
+        "sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5"
+      },
+      {
+        "path": "source/data/visuals-deuteronomy-01-04.json",
+        "bytes": 2440,
+        "sha256": "5181f172441d76cd528c2dc79a57ab7fd39728475f579d9c93ae06cde6c6ecc5"
+      },
+      {
+        "path": "source/deuteronomy-chapters/01.md",
+        "bytes": 10959,
+        "sha256": "d8f9e2b122686c5ca8ba952c1adfb06e69b2c222ad0d0bd97a2e1d5bfc6e1eb4"
+      },
+      {
+        "path": "source/deuteronomy-chapters/02.md",
+        "bytes": 11630,
+        "sha256": "090dfef30d38be89d18cc77ead8bbeb1f40ddbebac58bb34868ed94740c23c77"
+      },
+      {
+        "path": "source/deuteronomy-chapters/03.md",
+        "bytes": 10791,
+        "sha256": "db077396b43a750cb96d9b14146803b2ac8776ec2a562aa6c3ac12998a562e6b"
+      },
+      {
+        "path": "source/deuteronomy-chapters/04.md",
+        "bytes": 15398,
+        "sha256": "2e2ebbfaacdcdba3d9c503df9d894b41186bb8b77c9db9db6401acca06f943d9"
+      },
+      {
+        "path": "validator:assets/app.js",
+        "bytes": 7180,
+        "sha256": "d1272a6f1bf2013af78d3c5514268b4c5cac4285f84e3f878beb4ae9e731068c"
+      }
+    ],
+    "report_sha256": "5f645aafdcede1f771ed6a8e0cc9bb3d04dcd356cc8ae0f048d52915897e7845",
+    "report_location": "External execution report pilot-deuteronomy-1-4.json; raw report is reproducible and outside the repository.",
+    "complete_book": false,
+    "release_ready": false,
+    "review_record_limit": "This record is outside validate-pilot.mjs input scope. Its human contract was separately checked by the reviewer; structural PASS does not certify its interpretation. The unchanged validator generic pending list includes independent_editorial_review because it does not inspect this record."
+  },
+  "remaining_milestones": [
+    "Official teacher-source access assessment and initial comparison for Deuteronomy 1–4, separately assigned after Numbers in canonical priority; carry DEU-REV-005 and DEU-REV-006 forward.",
+    "Generate four opening paintings and the planned deterministic diagram, then visually inspect actual assets and record provenance.",
+    "Preserve any newly acquired private sources or original masters with inventory, independent copies and actual restore verification; none was acquired in this review.",
+    "Offline chapter rendering and layout/navigation checks for actual produced deliverables.",
+    "Later bounded chapter assignments and complete-book integration, with coordinator-controlled canonical registers and edition configuration; no chapter 5 or later manuscript started here."
+  ],
+  "reference_scope_check": {
+    "original_input_commit": "ea8c3065a2d0a72ff936414ea97db2086a57c382",
+    "original_named_reference_occurrences": 432,
+    "corrected_named_reference_occurrences": 433,
+    "manuscript_and_fragment_paths": 9,
+    "uncovered_verses": 0,
+    "method": "Resolved named reference expressions in all four manuscripts and five draft JSON fragments at both the original published commit and corrected worktree, then compared their verse keys with the exact ranges actually read. The original Joshua 2 whole-chapter pointer is included. This structural inventory supported, and did not replace, actual reading and contextual evaluation."
+  }
+}

@@ -1,3 +1,19 @@
+# Project context · Genesis through Judges
+
+The 43 new manuscripts cover 1,343 verses and include 344 study questions. All 232 chapter studies from Genesis through Judges are collected on main. Mark’s requested review point is Judges 21.
+
+| Book | New chapters | Assigned verses | Markdown words | Questions |
+|---|---|---:|---:|---:|
+| Numbers | 25–36 | 421 | 24,457 | 96 |
+| Deuteronomy | 25–34 | 304 | 19,374 | 80 |
+| Judges | 1–21 | 618 | 46,785 | 168 |
+
+The accepted Numbers pilot, the separate navigation candidate’s open gates, the historical editorial findings, teacher-source access limits, and the six private-bundle second-copy gaps keep their recorded status. New visual records are plans and new register records are proposals.
+
+[Read the chapter studies](CHAPTER-STUDIES.md).
+
+---
+
 ## Approved Bible map style — awaiting Mark’s map list
 
 On 2026-12-05 (America/Boise), Mark approved the Exodus geographic map’s

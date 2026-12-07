@@ -1,3 +1,11 @@
+# Deuteronomy · source merged for review
+
+All 34 chapter manuscripts are collected on main. [Chapter studies](../CHAPTER-STUDIES.md#deuteronomy) · [Complete book-branch author handoff](05-deuteronomy-author.md) · [Source publication](https://github.com/bentlema/bible-study-guide/commit/872ece9d612addceff31261c4e722915518db824)
+
+The linked author handoff preserves the complete book-branch file byte for byte. Earlier coordinator snapshots follow in their original order.
+
+---
+
 # Deuteronomy 21–24 · published source studies
 
 When a slain man is found and his killer is unknown, which city must answer? What may a creditor ask of a poor debtor? Read the laws in their covenant setting, including the differences among the cases of accusation and assault, the curse on one hanged on a tree that Paul cites from the burial law, and the provision for the stranger, the fatherless and the widow.

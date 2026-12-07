@@ -1,3 +1,11 @@
+# Source integration · Genesis through Judges
+
+Each assigned range was frozen, separately read and validated against the same files. The book branches preserve range publications. The complete source review and book handoffs are now accessible on main. Review schedules for published editions retain their original scope.
+
+[Read the chapter studies](CHAPTER-STUDIES.md).
+
+---
+
 # Source workflow · December 7, 2026
 
 The coordinator recorded the inspected heads and ten owned paths for each author before manuscript edits. Each book used its own worktree. Shared authority came from main at `83c1a175cdcb13d01125eba6d1d1a7320b07bd8d`.

@@ -1,3 +1,11 @@
+# Review point · Judges 21
+
+The 43 new manuscripts cover 1,343 verses and include 344 study questions. All 232 chapter studies from Genesis through Judges are collected on main. Mark’s requested review point is Judges 21. Pause manuscript expansion here for Mark’s review. Ruth 1–4 is the next available range when Mark resumes. The 117-chapter offline edition retains its existing release scope.
+
+[Read the chapter studies](CHAPTER-STUDIES.md).
+
+---
+
 # Chapter expansion priority
 
 The guide has 189 drafted chapter studies. The integrated Genesis–Leviticus edition contains 117, and the three book branches hold 72. Mark’s priority remains detailed chapter study throughout the Bible.

@@ -1,3 +1,11 @@
+# Numbers · source merged for review
+
+All 36 chapter manuscripts are collected on main. [Chapter studies](../CHAPTER-STUDIES.md#numbers) · [Complete book-branch author handoff](04-numbers-author.md) · [Source publication](https://github.com/bentlema/bible-study-guide/commit/f0adceed3592ce7bbf604e798c92a7acdfc50b95)
+
+The linked author handoff preserves the complete book-branch file byte for byte. Earlier coordinator snapshots follow in their original order.
+
+---
+
 # Numbers 21–24 · published source studies
 
 Why did Jesus compare his lifting up to Moses’ serpent of brass? Read the sign alongside the later misuse of the object. Then follow Balak and Balaam from the first invitation to the Star and Sceptre oracle, distinguishing a speaker’s ambition from the blessing the LORD requires him to pronounce.

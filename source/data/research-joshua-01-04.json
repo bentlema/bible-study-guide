@@ -1,0 +1,258 @@
+[
+  {
+    "id": "JOS-01-04-KJV",
+    "title": "Holy Bible, King James Version, supplied Pure Cambridge Edition text",
+    "path": "source/data/TEXT-PCE.txt",
+    "encoding": "windows-1252",
+    "sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5",
+    "source_metadata": {
+      "reviewed": "2026-12-04",
+      "medium": "Local immutable Scripture text decoded from Windows-1252 for reading; original bytes retained",
+      "range_read": "Joshua 1:1-4:24",
+      "chapters": 4,
+      "verses": 83,
+      "locators": [
+        "Joshua 1:1-18",
+        "Joshua 2:1-24",
+        "Joshua 3:1-17",
+        "Joshua 4:1-24",
+        "Exodus 12:1-6",
+        "Exodus 13:8-10",
+        "Exodus 14:13-31",
+        "Exodus 15:14-16",
+        "Exodus 19:10-15",
+        "Exodus 20:16",
+        "Numbers 4:15",
+        "Numbers 32:16-27",
+        "Deuteronomy 3:18-22",
+        "Deuteronomy 6:20-25",
+        "Deuteronomy 31:1-8",
+        "Deuteronomy 31:23",
+        "Deuteronomy 34:5-12",
+        "Joshua 5:10-12",
+        "Joshua 6:17",
+        "Joshua 6:22-25",
+        "Joshua 13:1-7",
+        "Joshua 21:43-45",
+        "Joshua 23:1-16",
+        "Psalms 114:1-8",
+        "Matthew 1:1-6",
+        "Matthew 28:18-20",
+        "Luke 22:19-20",
+        "Romans 3:5-8",
+        "1 Corinthians 10:1-4",
+        "Hebrews 4:1-11",
+        "Hebrews 11:30-31",
+        "Hebrews 13:5-6",
+        "James 2:14-26"
+      ],
+      "cross_reference_ranges_read": [
+        "Exodus 12:1-6",
+        "Exodus 13:8-10",
+        "Exodus 14:13-31",
+        "Exodus 15:14-16",
+        "Exodus 19:10-15",
+        "Exodus 20:16",
+        "Numbers 4:15",
+        "Numbers 32:16-27",
+        "Deuteronomy 3:18-22",
+        "Deuteronomy 6:20-25",
+        "Deuteronomy 31:1-8",
+        "Deuteronomy 31:23",
+        "Deuteronomy 34:5-12",
+        "Joshua 5:10-12",
+        "Joshua 6:17",
+        "Joshua 6:22-25",
+        "Joshua 13:1-7",
+        "Joshua 21:43-45",
+        "Joshua 23:1-16",
+        "Psalms 114:1-8",
+        "Matthew 1:1-6",
+        "Matthew 28:18-20",
+        "Luke 22:19-20",
+        "Romans 3:5-8",
+        "1 Corinthians 10:1-4",
+        "Hebrews 4:1-11",
+        "Hebrews 11:30-31",
+        "Hebrews 13:5-6",
+        "James 2:14-26"
+      ],
+      "limitations": [
+        "This records actual text reading and an initial author audit, not independent editorial approval.",
+        "Cross-reference review is confined to the explicit ranges listed; it is not a complete audit of those other chapters or books.",
+        "No original-language manuscript, external commentary, archaeological report, or teacher recording was reviewed."
+      ],
+      "independent_review": {
+        "reviewer": "/root/joshua_review",
+        "reviewed": "2026-12-04",
+        "timezone": "America/Boise",
+        "medium": "Original Windows-1252 KJV corpus decoded for reading without changing its bytes",
+        "range_read": "Joshua 1:1-4:24",
+        "verses_read": 340,
+        "assigned_verses_read": 83,
+        "additional_verses_read": 257,
+        "locators": [
+          "Exodus 12:1-6",
+          "Exodus 13:8-10",
+          "Exodus 14:1-31",
+          "Exodus 15:14-16",
+          "Exodus 19:10-15",
+          "Exodus 20:16",
+          "Leviticus 1:1-17",
+          "Numbers 4:5-15",
+          "Numbers 32:16-27",
+          "Deuteronomy 3:18-22",
+          "Deuteronomy 6:20-25",
+          "Deuteronomy 31:1-8",
+          "Deuteronomy 31:23",
+          "Deuteronomy 34:5-12",
+          "Joshua 1:1-18",
+          "Joshua 2:1-24",
+          "Joshua 3:1-17",
+          "Joshua 4:1-24",
+          "Joshua 5:10-12",
+          "Joshua 6:1-27",
+          "Joshua 13:1-7",
+          "Joshua 21:43-45",
+          "Joshua 23:1-16",
+          "Psalms 114:1-8",
+          "Matthew 1:1-6",
+          "Matthew 28:18-20",
+          "Luke 22:19-20",
+          "Romans 3:5-8",
+          "1 Corinthians 10:1-4",
+          "Hebrews 4:1-16",
+          "Hebrews 11:30-31",
+          "Hebrews 13:1-25",
+          "James 2:14-26"
+        ],
+        "used_for": "Independent reading of all assigned verses, every explicit manuscript/audit/proposal cross-reference including whole-chapter shorthand, the Leviticus 1 pattern text, and Numbers 4:5-15 for the proposed covered-ark depiction.",
+        "limitations": "The original author reading declaration above is retained as historical scope. This later review has its own fuller locators. No external teacher, original-language, geological or archaeological source was reviewed.",
+        "completion_check_followup": "An independent completion check identified whole-chapter Hebrews 13 shorthand in the audit/proposal explanations. The reviewer then read all twenty-five verses directly from the immutable corpus, adding twenty-three previously unread verses; this final declaration includes that completed reading."
+      }
+    },
+    "used_for": "Complete assigned-verse reading, original chapter exposition, reading maps, classified initial audit, quotation/reference checks, register proposals and planned visual anchors. All 83 assigned verses and the listed cross-reference texts were read. Independent reviewer scope and expanded locators are separately recorded in source_metadata.independent_review."
+  },
+  {
+    "id": "JOS-01-04-OVERVIEW",
+    "title": "Bible Study Guide: preserved Joshua overview",
+    "author": "Bible Study Guide project",
+    "path": "source/books/06-joshua.md",
+    "source_metadata": {
+      "reviewed": "2026-12-04",
+      "medium": "Tracked Markdown at content-starting commit b95c1a6fd75c8ba461b06b26a108d60211a8baae",
+      "range_read": "Entire Joshua overview, especially Reading the book and Prophecy and Messianic passages",
+      "locators": [
+        "Reading the book",
+        "Prophecy and Messianic passages",
+        "Source notes"
+      ],
+      "limitations": "Project continuity source, not a newly reviewed third-party teacher or independent authority for interpretation."
+    },
+    "used_for": "Preserve the established distinctions concerning Rahab, the scarlet cord, historical land-rest and the explicit Hebrews comparison; preserve overview without editing it."
+  },
+  {
+    "id": "JOS-01-04-FORMAT",
+    "title": "Bible Study Guide: Leviticus manuscript and audit format examples",
+    "author": "Bible Study Guide project",
+    "path": "source/leviticus-chapters/01.md",
+    "source_metadata": {
+      "reviewed": "2026-12-04",
+      "medium": "Tracked Markdown and JSON examples",
+      "range_read": "Entire Leviticus 1 manuscript; chapter 1 and chapter 2 records of leviticus-audit-01-14.json; first two research-leviticus-early.json records; global artwork style and first artwork record; first leviticus-visuals.json visual record",
+      "locators": [
+        "source/leviticus-chapters/01.md",
+        "source/data/leviticus-audit-01-14.json: chapter records 1 and 2",
+        "source/data/research-leviticus-early.json: LEV-EARLY-KJV and M-LEV-EARLY-SUPPLIED",
+        "source/data/artwork-plan.json: style and first artwork",
+        "source/data/leviticus-visuals.json: first visual"
+      ],
+      "limitations": "Read as structural and stylistic precedents. The teacher notes described by those examples were not reopened or reviewed for Joshua, and their attributions are not transferred into this draft."
+    },
+    "used_for": "Match manuscript organization, explicit per-verse audit shape, source-scope disclosure and planned visual conventions; interpretation remains grounded in the assigned Scripture."
+  },
+  {
+    "id": "JOS-01-04-REGISTER",
+    "title": "Bible Study Guide: existing Joshua register entries P0687 and P0688",
+    "author": "Bible Study Guide project",
+    "path": "source/data/prophecy-register.json",
+    "source_metadata": {
+      "reviewed": "2026-12-04",
+      "medium": "Tracked JSON entries at content-starting commit b95c1a6fd75c8ba461b06b26a108d60211a8baae",
+      "range_read": "Entries P0687 (Joshua 1:1-9) and P0688 (Joshua 3:7-13)",
+      "locators": [
+        "P0687",
+        "P0688"
+      ],
+      "limitations": "Two existing records read for identity/overlap preservation, not a new audit of the complete canonical register."
+    },
+    "used_for": "Propose refinements to preserved canonical entries without silently duplicating or renumbering them."
+  },
+  {
+    "id": "JOS-01-04-BREAKER-JAMES",
+    "title": "James 2:21 to 26",
+    "author": "Robert Breaker",
+    "url": "https://www.youtube.com/watch?v=ObetQndrnsI",
+    "source_metadata": {
+      "reviewed": "2026-12-05",
+      "timezone": "America/Boise",
+      "owner": "/root",
+      "medium": "Selected English-caption text; no audio/video/whiteboard review",
+      "range_read": "Four comparison entries beginning 57:41, 58:00, 58:17 and 58:34; next entry starts 58:49. Fourteen immediate context entries beginning 56:03 through 59:39 read separately.",
+      "locators": [
+        "57:41",
+        "58:00",
+        "58:17",
+        "58:34",
+        "Following entry start: 58:49"
+      ],
+      "limitations": "Complete returned captions acquired privately, selected comparison only. Entry starts are not utterance endpoints. Uncertain and less at 58:17 and him in at 58:34 retained. No full session/series or complete chapter comparison.",
+      "comparison_inventory_id": "JOS-SRC-BREAKER-JAMES-2-21-26",
+      "comparison_record": "source/data/comparison-joshua-01-04.json"
+    },
+    "used_for": "JOS-CMP-001: qualified Rahab ethical inference, with dispensational context retained. Broader ethics remains deferred."
+  },
+  {
+    "id": "JOS-01-04-MISSLER-HERO",
+    "title": "The Conquering Hero - Joshua",
+    "author": "Chuck Missler",
+    "url": "https://khouse.org/personal_update/articles/2001/conquering-hero-joshua",
+    "source_metadata": {
+      "reviewed": "2026-12-05",
+      "timezone": "America/Boise",
+      "owner": "/root",
+      "medium": "Selected official HTML article text",
+      "range_read": "Article-body p3–4, p17 and p19; Notes 1–2. Headings Two Memorials and The House of Rahab.",
+      "locators": [
+        "Article-body p3–4: Two Memorials",
+        "Article-body p17 and p19: The House of Rahab",
+        "Notes 1–2"
+      ],
+      "limitations": "Selected article content only. No source-image, audio/video, complete article audit, chapter/session/series review, archaeological or exact-site verification. Paragraph method and original HTML hash in comparison record.",
+      "comparison_inventory_id": "JOS-SRC-MISSLER-HERO",
+      "comparison_record": "source/data/comparison-joshua-01-04.json"
+    },
+    "used_for": "JOS-CMP-003 through JOS-CMP-005: distinguish narrative/canonical agreement from further typology and object/site identification."
+  },
+  {
+    "id": "JOS-01-04-MISSLER-SCRIPTURES",
+    "title": "According To The Scriptures",
+    "author": "Chuck Missler",
+    "url": "https://www.khouse.org/personal_update/articles/2011/according-scriptures",
+    "source_metadata": {
+      "reviewed": "2026-12-05",
+      "timezone": "America/Boise",
+      "owner": "/root",
+      "medium": "Selected official HTML article text",
+      "range_read": "Article-body p10–20, third numbered example about Rahab; preceding-example transition in p10 is context only.",
+      "locators": [
+        "Article-body p10–20: third numbered example",
+        "Especially p13, p16–20"
+      ],
+      "limitations": "No original-language resource independently checked; lexical senses remain attributed to Missler. No source image, audiovisual, complete chapter/session/series or all-example comparison. This is not a chronological harmonization.",
+      "comparison_inventory_id": "JOS-SRC-MISSLER-SCRIPTURES",
+      "comparison_record": "source/data/comparison-joshua-01-04.json"
+    },
+    "used_for": "JOS-CMP-002: distinguish the proposed cord/three-day allusion from explicit narrative and a harmonized timetable."
+  }
+]

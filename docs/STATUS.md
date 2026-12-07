@@ -1,3 +1,19 @@
+# Source status · Genesis through Judges
+
+The 43 new manuscripts cover 1,343 verses and include 344 study questions. All 232 chapter studies from Genesis through Judges are collected on main. Mark’s requested review point is Judges 21.
+
+| Book | New chapters | Assigned verses | Markdown words | Questions |
+|---|---|---:|---:|---:|
+| Numbers | 25–36 | 421 | 24,457 | 96 |
+| Deuteronomy | 25–34 | 304 | 19,374 | 80 |
+| Judges | 1–21 | 618 | 46,785 | 168 |
+
+Pause manuscript expansion here for Mark’s review. Ruth 1–4 is the next available range when Mark resumes. The 117-chapter offline edition retains its existing release scope.
+
+[Read the chapter studies](CHAPTER-STUDIES.md).
+
+---
+
 ## Bible maps — approved style recorded; next subjects pending
 
 **2026-12-05 (America/Boise):** Mark approved the sample’s appearance and asked
