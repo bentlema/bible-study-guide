@@ -1,3 +1,48 @@
+# Numbers 17–20 — four detailed chapter studies
+
+**2026-12-07, America/Boise.** Book source handoff from `/root/numbers_author` to coordinator `/root`. The complete previous book handoff follows as an exact byte suffix.
+
+## 1. Starting version, ownership and acceptance
+
+Current-main authority was `86709df26adce47027429c1d82810e6d69377b39`; actual book manuscripts and history were inspected at `f0e1dbffcf917f5a49e4fffe1eaac3dbf2f34566` on `book/04-numbers`. The clean isolated author branch was `expand/numbers-17-20` at `/workspace/scratch/acac0192d54f/chapter-expansion-17-20/numbers`. A before-edit record identifies the actual successor, prior authority and source files, Scripture readings, clean initial state, ten exact paths and acceptance scope. Earlier authors and reviewers retain their original attributions.
+
+Ownership was limited to `source/numbers-chapters/17.md` through `20.md`, `source/data/numbers-audit-17-20.json`, `research-numbers-17-20.json`, `prophecy-numbers-17-20.json`, `artwork-plan-numbers-17-20.json`, `visuals-numbers-17-20.json` and this handoff. Approval is for manuscript source following actual independent review and focused validation against the final files. Expected-head publication with force disabled, full-tree readback and durable identity evidence belong to the coordinator.
+
+## 2. Completed source
+
+| Chapter | Subject | Verses | Markdown words | Questions |
+|---|---|---:|---:|---:|
+| 17 | The rod the people could recognize | 13 | 2,175 | 8 |
+| 18 | Who may draw near, and how their households eat | 32 | 2,664 | 8 |
+| 19 | A provision for the living in the presence of death | 22 | 2,472 | 8 |
+| 20 | Water at Meribah and the garments on the mountain | 29 | 2,876 | 8 |
+| **Total** | **Four studies** | **96** | **10,187** | **32** |
+
+Words are whitespace-delimited tokens in the complete Markdown. The four maps account for all assigned verses and the initial author audits list every individual verse. Five fragments hold four chapter audits, one KJV reading record, six local register proposals, four chapter-opening painting plans and two diagram plans. Diagram filenames are `numbers-purification-days-17-20.svg` and `numbers-two-rock-accounts-17-20.svg`. Proposed cross-links to P0386, P0499 and P0665 retain their canonical identities.
+
+## 3. Verification, review and open items
+
+The unchanged current-main validator passed with explicit `--root`, `--book Numbers` and `--chapters 17-20`: 96 expected, 96 mapped, 96 audited, 366 reference strings and zero issues. Reports are outside the checkouts. The current manuscripts address four minor manuscript points raised during the independent reading: the specified place versus observed timing of the rod, the firstborn son opening the womb, the direction of Eleazar's sprinkling without relying on an unstated camp detail, and the witnesses and knowledge at Mount Hor. Two further minor findings extended planned painting anchors to include the writing of names on rods (Numbers 17:2–10) and the heifer’s preparation and burning preceding the gathering of ashes (Numbers 19:3–10). The reviewer also clarified the Israelites named in the approach warning. The author corrected a citation delimiter for the mechanical parser and normalized the written form of a book name. Separate reviewer `/root/numbers_review` checks the ten final inputs, supporting texts, corrective wording and study questions. The final review disposition, digest binding, expected parent and published full tree belong in current-main QA and the publication receipt.
+
+The original 432-verse review, the 5–8, 9–12 and 13–16 findings, the accepted Numbers pilot and the deferred navigation candidate retain their recorded scopes. NUM-REV-006–011 remain deferred with 006 major. The demographic and 22,300/22,000 question, naming, service-age, census, march and ark qualifications are carried in the historical handoff below. Earlier distinctions concerning the reported claims, the numbered murmurers, pardon and consequences, defiance, unreported motives or outcomes, surviving Korah descendants, judgment totals and priestly comparisons still apply. All six private bundles retain the second-durable-copy gap and `fully_preserved: false`. Separate Visual Bible and Painted Atlas work has its own scope.
+
+## 4. Editorial decisions
+
+- **The rod.** The sign is promised before Moses lays up the rods. The next morning he sees its fulfillment. Hebrews recalls the rod in the sanctuary and compares priestly calls. It does not assign meanings to the stages of the almond.
+- **The tithe and the table.** Liability for sanctuary service and the benefits for priestly and Levitical households are read together. Recipients, allowable foods, places, portions and the tenth of the tithe are distinguished. Paul's argument supports gospel workers without giving them Aaron's office.
+- **The ashes.** Preparation, clean storage, the days of application, secondary contacts and their separate evening deadlines govern the reading. Hebrews names the ashes and distinguishes cleansing of flesh from cleansing of conscience. No modern chronology or chemical mechanism is inferred.
+- **Kadesh and Mount Hor.** The earlier command to strike at Horeb is distinct from the command to speak here. God names unbelief and failure to sanctify him. The abundant water supplies the need even when both leaders incur judgment. Edom refuses transit and Israel turns away. The two brothers hear the announcement of Aaron's death. All three ascend in the congregation's sight, while the narrative reports the summit transfer and the descent of Moses and Eleazar.
+
+## 5. Sources and limits
+
+Author `/root/numbers_author` individually read the 96 assigned and 211 distinct supporting verses through the existing current-main resolver (307 unique). The KJV provenance, 27 exact locators and reading boundaries appear in `research-numbers-17-20.json`. Source text is the original Windows-1252 file with SHA-256 `ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5`. Early source manuscripts, audits, proposals, teacher-comparison and review records, prior accepted-asset evidence and the earlier handoff were consulted as inherited records. This work adds no external teacher comparison and does not reaccept the earlier artwork. No new external textual witness, proposed site, map measurement or reconstruction supplies an interpretive conclusion.
+
+## 6. Next bounded action
+
+Record **Numbers 21–24** for the next coordinated source assignment, together with the corresponding ranges of the two other active books. No new range has begun here. After actual review, validation, publication and handoff the coordinator supplies the next-chat prompt with the live checkpoints and preservation requirements. All readers, artwork, canonical aggregates, navigation/runtime gates, full-book integration, six private bundles and prior evidence keep their recorded states.
+
+---
+
 # Numbers 13–16 — detailed source manuscripts independently reviewed
 
 Current author/successor: `/root/author_numbers_13_16`; coordinator: `/root`. Date: **2026-12-07 (America/Boise)**. The four assigned manuscripts and five fragments have passed separate actual source-content review by `/root/author_joshua_13_16`, with zero new findings. Final review/validation identity binding and coordinator source publication follow this author-owned status update. The complete earlier source handoff is retained below as an exact byte suffix.
