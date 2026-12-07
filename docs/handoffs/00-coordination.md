@@ -2,6 +2,48 @@
 
 ## 1. Starting state and ownership
 
+The coordinator started on `coordinator/chapter-expansion-21-24` from main at `83c1a175cdcb13d01125eba6d1d1a7320b07bd8d`. Inspection covered all advertised refs and branches, recent commits, and the open Painted Atlas PR #3. The 13–16 and 17–20 clones each held five clean worktrees. Their registrations, metadata, refs and checkout bytes were recorded before editing. A fresh clone at `/workspace/scratch/7b80e1643acb/repository` and four isolated task worktrees served this batch. The recorded ownership identifies each author and separate reviewer, starting head, branch and ten paths. [Source review and publication evidence](../qa/chapter-expansion-21-24-2026-12-07.json)
+
+## 2. Published source
+
+Twelve studies cover all 359 assigned verses and contain 96 study questions. The complete Markdown totals 30,320 whitespace-delimited words, including tables, questions and source notes.
+
+| Book | Assigned verses | Markdown words | Questions | Reference strings checked | Findings resolved | Published source |
+|---|---:|---:|---:|---:|---:|---|
+| Numbers | 131 | 10,433 | 32 | 434 | 6 | [6b756b4f027b](https://github.com/bentlema/bible-study-guide/commit/6b756b4f027ba8ac58d643cd8427d59054b916f5) |
+| Deuteronomy | 100 | 9,618 | 32 | 345 | 6 | [0be5e82fc09f](https://github.com/bentlema/bible-study-guide/commit/0be5e82fc09f0dd526d3a50b000bc6cc36f09165) |
+| Joshua | 128 | 10,269 | 32 | 446 | 6 | [a187dee10c2c](https://github.com/bentlema/bible-study-guide/commit/a187dee10c2ce01bf6b44bade97e4bec50ccd8e8) |
+
+The guide has 189 drafted chapter studies. The integrated Genesis–Leviticus edition contains 117, and the three book branches hold 72.
+
+## 3. Outstanding work
+
+The accepted Numbers 1–4 pilot and the separate, unaccepted navigation candidate retain their recorded status. Runtime, layout and relocated-output checks, full teacher comparisons, second copies of the six private bundles, new artwork for these chapter studies, HTML/PDF production and release remain deferred. The available historical objects and the location and hash records of earlier missing bytes are enumerated in QA.
+
+## 4. Editorial decisions
+
+**Numbers**. Six corrections clarify what Arad heard before the encounter, what the LORD said to Moses at Edrei, and who heard Balaam speak on the heights. The text leaves the duration of Balaam’s customary riding unmeasured, identifies Israel as already blessed when God speaks to him, and gives the future wording of the oracle.
+
+**Deuteronomy**. Six corrections narrow the elders’ testimony to their own hands and eyes, distinguish the location of a hearing from the original accusation, and clarify the count of assembly restrictions. They also distinguish Boaz’s declaration before the witnesses from the later report of his marriage to Ruth, specify which pledge rule concerns a poor borrower, and place the finder’s care of a lost animal within the conditions Moses gives.
+
+**Joshua**. Six corrections distinguish the delegation’s accusation from the builders’ explanation of the altar, identify the people as the hearers of Joshua’s statement about the stone, and distinguish the two named witnesses from the written covenant record. The plans now anchor the Gilead hearing and leave room for the later charge at Shechem. The audit identifies the men who returned to share the spoil.
+
+The separate 21–24 reviews closed 18 findings. No new source finding remains open. Earlier reviews retain their own counts. Thirteen findings were resolved in chapters 17–20, five in 13–16, five in 9–12 and three in 5–8. The original 432-verse review retains 13 resolved findings, ten deferred and zero blocking.
+
+## 5. Where to find the evidence
+
+The book publication snapshots link directly to every chapter and the complete author handoffs. Batch QA carries the separate Scripture reviews, validator reports, preservation checks and published identities. The external publication receipt binds the coordinator document review to the containing main commit. All new visual entries are plans and all new register entries are proposals. Inherited teacher records retain their stated access and coverage limits.
+
+## 6. Next assignment
+
+The next bounded assignment is Numbers 25–28 and Deuteronomy 25–28. It has not begun. Joshua now has a source study for each of its 24 chapters. Complete-book review and integration remain deferred. Inspect live refs, pull requests and worktrees again before any new edits. Read the current assignment and actual source and supply a ready-to-paste continuation after the next publication.
+
+---
+
+# Coordinator handoff · December 7, 2026
+
+## 1. Starting state and ownership
+
 The coordinator started on `coordinator/chapter-expansion-17-20` at `86709df26adce47027429c1d82810e6d69377b39`. This session found the 13–16 clone and its five clean checkouts. A separate clone at `/workspace/scratch/acac0192d54f/repository` hosts this task’s four isolated worktrees. The open Painted Atlas PR #3, the Visual Bible branches, advertised PR refs and tags were inspected. The ownership table, exact working paths, earlier registrations and branch identities are in the QA record. [Batch review and publication evidence](../qa/chapter-expansion-17-20-2026-12-07.json)
 
 ## 2. Published source

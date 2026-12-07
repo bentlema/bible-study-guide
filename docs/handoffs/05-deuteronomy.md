@@ -1,3 +1,22 @@
+# Deuteronomy 21–24 · published source studies
+
+When a slain man is found and his killer is unknown, which city must answer? What may a creditor ask of a poor debtor? Read the laws in their covenant setting, including the differences among the cases of accusation and assault, the curse on one hanged on a tree that Paul cites from the burial law, and the provision for the stranger, the fatherless and the widow.
+
+**Chapter studies**  [21](https://github.com/bentlema/bible-study-guide/blob/0be5e82fc09f0dd526d3a50b000bc6cc36f09165/source/deuteronomy-chapters/21.md) · [22](https://github.com/bentlema/bible-study-guide/blob/0be5e82fc09f0dd526d3a50b000bc6cc36f09165/source/deuteronomy-chapters/22.md) · [23](https://github.com/bentlema/bible-study-guide/blob/0be5e82fc09f0dd526d3a50b000bc6cc36f09165/source/deuteronomy-chapters/23.md) · [24](https://github.com/bentlema/bible-study-guide/blob/0be5e82fc09f0dd526d3a50b000bc6cc36f09165/source/deuteronomy-chapters/24.md)
+
+The four studies cover 100 verses and include 32 questions. The source reviewer, `/root/review_deu`, checked the manuscripts, five data fragments, handoff and their Scripture support. Six corrections narrow the elders’ testimony to their own hands and eyes, distinguish the location of a hearing from the original accusation, and clarify the count of assembly restrictions. They also distinguish Boaz’s declaration before the witnesses from the later report of his marriage to Ruth, specify which pledge rule concerns a poor borrower, and place the finder’s care of a lost animal within the conditions Moses gives. The focused validator checked 345 reference strings. The publication readback matched both checks across all ten files.
+
+| Publication | Identity |
+|---|---|
+| Book branch | `book/05-deuteronomy` |
+| Source commit | [0be5e82fc09f](https://github.com/bentlema/bible-study-guide/commit/0be5e82fc09f0dd526d3a50b000bc6cc36f09165) |
+| Parent | `07654b7a42a9ad2f1be07a617299007a4224e083` |
+| Full tree | `819bbb6e3f3854931d12b2c2019d928b9c191967` |
+
+[Complete author handoff](https://github.com/bentlema/bible-study-guide/blob/0be5e82fc09f0dd526d3a50b000bc6cc36f09165/docs/handoffs/05-deuteronomy.md) · [Source review and publication evidence](../qa/chapter-expansion-21-24-2026-12-07.json)
+
+---
+
 # Deuteronomy 17–20 publication snapshot
 
 The four studies cover 83 verses and contain 32 study questions. Each chapter opens directly on the published book branch. [17](https://github.com/bentlema/bible-study-guide/blob/07654b7a42a9ad2f1be07a617299007a4224e083/source/deuteronomy-chapters/17.md) · [18](https://github.com/bentlema/bible-study-guide/blob/07654b7a42a9ad2f1be07a617299007a4224e083/source/deuteronomy-chapters/18.md) · [19](https://github.com/bentlema/bible-study-guide/blob/07654b7a42a9ad2f1be07a617299007a4224e083/source/deuteronomy-chapters/19.md) · [20](https://github.com/bentlema/bible-study-guide/blob/07654b7a42a9ad2f1be07a617299007a4224e083/source/deuteronomy-chapters/20.md)

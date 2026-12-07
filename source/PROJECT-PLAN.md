@@ -1,3 +1,11 @@
+# Project plan · December 7, 2026
+
+The guide has 189 drafted chapter studies. The integrated Genesis–Leviticus edition contains 117, and the three book branches hold 72.
+
+The next bounded assignment is Numbers 25–28 and Deuteronomy 25–28. It has not begun. Joshua now has a source study for each of its 24 chapters. Complete-book review and integration remain deferred. Continue the unfinished books in bounded ranges before proceeding to later books in canonical order. [Source review and publication evidence](../docs/qa/chapter-expansion-21-24-2026-12-07.json)
+
+---
+
 # Chapter expansion plan · December 7, 2026
 
 The guide now has 177 drafted chapter studies. The integrated Genesis–Leviticus edition contains 117. The three book branches contain the other 60, covering chapters 1–20 of Numbers, Deuteronomy and Joshua. [Batch review and publication evidence](../docs/qa/chapter-expansion-17-20-2026-12-07.json)

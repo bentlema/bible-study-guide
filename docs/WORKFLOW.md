@@ -1,3 +1,17 @@
+# Source workflow · December 7, 2026
+
+The coordinator recorded the inspected heads and ten owned paths for each author before manuscript edits. Each book used its own worktree. Shared authority came from main at `83c1a175cdcb13d01125eba6d1d1a7320b07bd8d`.
+
+| Book | Author | Separate content reviewer |
+|---|---|---|
+| Numbers | `/root/numbers` | `/root/review_num` |
+| Deuteronomy | `/root/deuteronomy` | `/root/review_deu` |
+| Joshua | `/root/joshua` | `/root/review_jos` |
+
+Each author read the book’s earlier source and the assigned and supporting KJV passages. Each reviewer checked the four full studies, five fragments and complete handoff against Scripture, including the questions, proposed register entries and visual plans. The final review records identify the exact ten files. The coordinator ran the unchanged current-main validator against those same inputs with explicit root, book and chapters 21–24. Each non-forced update specified the inspected head and was followed by readback of the parent, full tree and final blobs. [Source review and publication evidence](qa/chapter-expansion-21-24-2026-12-07.json)
+
+---
+
 # Chapter source workflow · December 7, 2026
 
 For the 17–20 batch the coordinator read shared authority at `86709df26adce47027429c1d82810e6d69377b39`. Book authors read their own branches. The assignment and clean starting heads were recorded before tracked edits. Each author owned the four Markdown chapters, five book-specific fragments and its additive book handoff.

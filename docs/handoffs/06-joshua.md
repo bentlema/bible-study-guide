@@ -1,3 +1,22 @@
+# Joshua 21–24 · published source studies
+
+Read how the tribes provide forty-eight cities for Levi, how a delegation uncovers the purpose of an altar by Jordan, and how Joshua calls Israel to answer for its worship. The closing studies hold together the LORD’s fulfilled word, the remaining nations and the covenant witness at Shechem.
+
+**Chapter studies**  [21](https://github.com/bentlema/bible-study-guide/blob/a187dee10c2ce01bf6b44bade97e4bec50ccd8e8/source/joshua-chapters/21.md) · [22](https://github.com/bentlema/bible-study-guide/blob/a187dee10c2ce01bf6b44bade97e4bec50ccd8e8/source/joshua-chapters/22.md) · [23](https://github.com/bentlema/bible-study-guide/blob/a187dee10c2ce01bf6b44bade97e4bec50ccd8e8/source/joshua-chapters/23.md) · [24](https://github.com/bentlema/bible-study-guide/blob/a187dee10c2ce01bf6b44bade97e4bec50ccd8e8/source/joshua-chapters/24.md)
+
+The four studies cover 128 verses and include 32 questions. The source reviewer, `/root/review_jos`, checked the manuscripts, five data fragments, handoff and their Scripture support. Six corrections distinguish the delegation’s accusation from the builders’ explanation of the altar, identify the people as the hearers of Joshua’s statement about the stone, and distinguish the two named witnesses from the written covenant record. The plans now anchor the Gilead hearing and leave room for the later charge at Shechem. The audit identifies the men who returned to share the spoil. The focused validator checked 446 reference strings. The publication readback matched both checks across all ten files.
+
+| Publication | Identity |
+|---|---|
+| Book branch | `book/06-joshua` |
+| Source commit | [a187dee10c2c](https://github.com/bentlema/bible-study-guide/commit/a187dee10c2ce01bf6b44bade97e4bec50ccd8e8) |
+| Parent | `85b130da50b5ed03e7e9d1972bea59af6c5a749c` |
+| Full tree | `0804ae4d52f1d7e88ee7806193defc60f9ad1ca2` |
+
+[Complete author handoff](https://github.com/bentlema/bible-study-guide/blob/a187dee10c2ce01bf6b44bade97e4bec50ccd8e8/docs/handoffs/06-joshua.md) · [Source review and publication evidence](../qa/chapter-expansion-21-24-2026-12-07.json)
+
+---
+
 # Joshua 17–20 publication snapshot
 
 The four studies cover 106 verses and contain 32 study questions. Each chapter opens directly on the published book branch. [17](https://github.com/bentlema/bible-study-guide/blob/85b130da50b5ed03e7e9d1972bea59af6c5a749c/source/joshua-chapters/17.md) · [18](https://github.com/bentlema/bible-study-guide/blob/85b130da50b5ed03e7e9d1972bea59af6c5a749c/source/joshua-chapters/18.md) · [19](https://github.com/bentlema/bible-study-guide/blob/85b130da50b5ed03e7e9d1972bea59af6c5a749c/source/joshua-chapters/19.md) · [20](https://github.com/bentlema/bible-study-guide/blob/85b130da50b5ed03e7e9d1972bea59af6c5a749c/source/joshua-chapters/20.md)

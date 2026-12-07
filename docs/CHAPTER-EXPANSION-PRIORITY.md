@@ -1,5 +1,13 @@
 # Chapter expansion priority
 
+The guide has 189 drafted chapter studies. The integrated Genesis–Leviticus edition contains 117, and the three book branches hold 72. Mark’s priority remains detailed chapter study throughout the Bible.
+
+The next bounded assignment is Numbers 25–28 and Deuteronomy 25–28. It has not begun. Joshua now has a source study for each of its 24 chapters. Complete-book review and integration remain deferred. [Source review and publication evidence](qa/chapter-expansion-21-24-2026-12-07.json)
+
+---
+
+# Chapter expansion priority
+
 Detailed chapter studies remain Mark’s priority across the Bible. The 17–20 source assignment is complete. The guide now has 177 drafted chapter studies. The integrated Genesis–Leviticus edition contains 117. The three book branches contain the other 60, covering chapters 1–20 of Numbers, Deuteronomy and Joshua.
 
 The next source assignment is Numbers 21–24, Deuteronomy 21–24 and Joshua 21–24. It is recorded for a later session. Work stopped at the reviewed 17–20 source publication. Preserve the distinct navigation and edition acceptance gates. [Batch review and publication evidence](qa/chapter-expansion-17-20-2026-12-07.json)

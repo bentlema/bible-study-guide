@@ -1,3 +1,22 @@
+# Numbers 21–24 · published source studies
+
+Why did Jesus compare his lifting up to Moses’ serpent of brass? Read the sign alongside the later misuse of the object. Then follow Balak and Balaam from the first invitation to the Star and Sceptre oracle, distinguishing a speaker’s ambition from the blessing the LORD requires him to pronounce.
+
+**Chapter studies**  [21](https://github.com/bentlema/bible-study-guide/blob/6b756b4f027ba8ac58d643cd8427d59054b916f5/source/numbers-chapters/21.md) · [22](https://github.com/bentlema/bible-study-guide/blob/6b756b4f027ba8ac58d643cd8427d59054b916f5/source/numbers-chapters/22.md) · [23](https://github.com/bentlema/bible-study-guide/blob/6b756b4f027ba8ac58d643cd8427d59054b916f5/source/numbers-chapters/23.md) · [24](https://github.com/bentlema/bible-study-guide/blob/6b756b4f027ba8ac58d643cd8427d59054b916f5/source/numbers-chapters/24.md)
+
+The four studies cover 131 verses and include 32 questions. The source reviewer, `/root/review_num`, checked the manuscripts, five data fragments, handoff and their Scripture support. Six corrections clarify what Arad heard before the encounter, what the LORD said to Moses at Edrei, and who heard Balaam speak on the heights. The text leaves the duration of Balaam’s customary riding unmeasured, identifies Israel as already blessed when God speaks to him, and gives the future wording of the oracle. The focused validator checked 434 reference strings. The publication readback matched both checks across all ten files.
+
+| Publication | Identity |
+|---|---|
+| Book branch | `book/04-numbers` |
+| Source commit | [6b756b4f027b](https://github.com/bentlema/bible-study-guide/commit/6b756b4f027ba8ac58d643cd8427d59054b916f5) |
+| Parent | `a31451c583d928ff4bc2660ce8c20381573aa4fc` |
+| Full tree | `85222c84c58274d5235b05c768d9724f5a89b784` |
+
+[Complete author handoff](https://github.com/bentlema/bible-study-guide/blob/6b756b4f027ba8ac58d643cd8427d59054b916f5/docs/handoffs/04-numbers.md) · [Source review and publication evidence](../qa/chapter-expansion-21-24-2026-12-07.json)
+
+---
+
 # Numbers 17–20 publication snapshot
 
 The four studies cover 96 verses and contain 32 study questions. Each chapter opens directly on the published book branch. [17](https://github.com/bentlema/bible-study-guide/blob/a31451c583d928ff4bc2660ce8c20381573aa4fc/source/numbers-chapters/17.md) · [18](https://github.com/bentlema/bible-study-guide/blob/a31451c583d928ff4bc2660ce8c20381573aa4fc/source/numbers-chapters/18.md) · [19](https://github.com/bentlema/bible-study-guide/blob/a31451c583d928ff4bc2660ce8c20381573aa4fc/source/numbers-chapters/19.md) · [20](https://github.com/bentlema/bible-study-guide/blob/a31451c583d928ff4bc2660ce8c20381573aa4fc/source/numbers-chapters/20.md)
