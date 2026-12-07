@@ -1,3 +1,23 @@
+# Bible Study Guide — current chapter-production plan
+
+**2026-12-06 (America/Boise): the Numbers/Deuteronomy/Joshua 9–12 source batch is complete, separately reviewed and published.** It adds twelve studies, 342 assigned verses, 32,250 words and 96 questions. All five minor new citation/reading-scope findings were corrected and verified; no new content finding remains unresolved. [Exact batch QA](../docs/qa/chapter-expansion-09-12-2026-12-06.json) and current publication snapshots record the final source identities.
+
+There are **153 drafted chapter studies**, comprising the unchanged 117-study integrated edition and 36 isolated manuscripts across chapters 1–12 of these books. Source expansion remains the active [owner priority](../docs/CHAPTER-EXPANSION-PRIORITY.md). Book-source completion does not assert completion of teacher comparisons, planned artwork, rendered reading editions or full-book integration.
+
+## Next manageable sequence
+
+1. Record Numbers 13–16, Deuteronomy 13–16 and Joshua 13–16 as the next source range. **It has not begun.** A later continuation must first inspect live state and record exact ownership and acceptance scope.
+2. Continue the unfinished chapters of these books in bounded assignments, then proceed through the remaining books in canonical order.
+3. Keep each source milestone separately reviewed and published, with proposals/plans distinct from canonical integration and accepted visual/reading editions.
+
+The present assignment stops after chapters 9–12 review, publication and handoff. It does not restart browser/CI setup, navigation, full teacher-series acquisition, private-copy work, new art, PDFs/readers, aggregate updates or an integrated release. The six private-copy gaps, ten historical deferred findings and all navigation acceptance gates persist. Separate Visual Bible/map work remains independently scoped. Full-book completion requirements in the preserved plan below continue to govern eventual complete-book claims.
+
+---
+
+## Historical text — preserved verbatim
+
+The complete earlier file follows unchanged. Its milestone counts and then-current next actions are historical; the current checkpoint above governs this continuation. Substantive preservation and acceptance requirements remain in force.
+
 # Bible Study Guide: continuing project plan
 
 ## Active priority — detailed chapter expansion across all books

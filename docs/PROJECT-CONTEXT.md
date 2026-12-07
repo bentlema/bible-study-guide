@@ -1,3 +1,42 @@
+# Bible Study Guide — current durable context
+
+## Chapters 9–12 source milestone published
+
+**2026-12-06 (America/Boise).** Mark's detailed chapter-expansion priority continues. Numbers, Deuteronomy and Joshua 9–12 have complete source manuscripts, five new fragments per book, additive handoffs, separate content reviews and final focused validation. All three source publications used expected-head verification with force disabled and were read back against the exact reviewed parent/tree/blob identities.
+
+| Published source | Assigned verses | Words | Questions | Published commit |
+|---|---:|---:|---:|---|
+| Numbers 9–12 | 110 | 9,943 | 32 | [a65f3e94d716](https://github.com/bentlema/bible-study-guide/commit/a65f3e94d7166892fdec5037d3443ab521d2dccb) |
+| Deuteronomy 9–12 | 115 | 11,131 | 32 | [04e2625d3781](https://github.com/bentlema/bible-study-guide/commit/04e2625d3781aa53d785d483fc3cacd9f2b67a43) |
+| Joshua 9–12 | 117 | 11,176 | 32 | [d3bc4037524f](https://github.com/bentlema/bible-study-guide/commit/d3bc4037524f27712c675c8593e50712f21a1d1d) |
+| **Batch total** | **342** | **32,250** | **96** | **Three reviewed source publications** |
+
+Each study has a complete reading map, developed exposition, difficult-passage treatment, checked supporting Scripture, distinctions among explicit text, NT interpretation, type and inference, and eight questions. Review resolved five minor citation/reading-scope findings: one Numbers painting-plan anchor, one Deuteronomy diagram-plan anchor set, and three Joshua citations/reading declarations. No new content finding remains unresolved. [Batch QA](qa/chapter-expansion-09-12-2026-12-06.json) retains the separate evidence scopes and exact identities.
+
+The project now has **153 drafted chapter studies**: 117 in the unchanged integrated edition and 36 isolated manuscripts covering chapters 1–12 of these three books. Actual book source remains on the book branches; main holds publication snapshots. No new HTML/PDF reader or integrated release was produced.
+
+**Next recorded range: Numbers/Deuteronomy/Joshua 13–16, not begun.** Other discussed issues remain deferred under [current priority](CHAPTER-EXPANSION-PRIORITY.md). Painted Atlas PR #3 remains open at `0183157f789c8561a362081a8da187958d96b794`; it and all separate Visual Bible/map work were preserved without merge or alteration.
+
+## Current preservation qualification
+
+The prior common Git directory `/workspace/scratch/995a382f988f/bible-study-guide/.git` was already absent at this continuation's inspection. Five surviving old checkouts still point there. Their files and pointer bytes were preserved; no missing worktree or registration was repaired, pruned or reconstructed. Work proceeded in a new clone and four new isolated worktrees at a separate path.
+
+The earlier **28 registrations / 14 available / 14 unavailable / 40 refs / 157 original metadata files / four preexisting changed-file identities** remain historical observations, not current reverified counts. The eight requested local-only sibling identities and the four changed-file statuses/hashes survive in evidence, but their absent commit objects or changed-file bytes were not recovered. This is an access/preservation gap, not a claim that those unavailable objects were restored.
+
+The independent prepublication comparison verified all **3,519 extant baseline files** unchanged, with zero modifications/deletions, including all five original `.git` pointer files. It separately recorded 501 concurrent additions in the separate Visual Bible recovery/backup work and left them untouched. These temporary preservation checks close none of the six private-copy gaps.
+
+The original Numbers 1–4 reader remains accepted and unchanged, including ZIP SHA-256 `ac289a5c5e5cfdedfa1a1cba667feefadcdb2de9156cb8df93b7f08e6d202de6`. The separate navigation candidate remains deferred and unaccepted; runtime, layout and relocated-output gates are still unmet. No browser security restriction was retried or bypassed.
+
+Historical review remains **13 resolved / ten deferred / zero blocking across its original 432-verse scope**. NUM-REV-006–011 remain deferred, with 006 major; DEU-REV-005/006 and JOS-REVIEW-005/006 remain minor/deferred. The 22,300/22,000 question is preserved without an invented 300-person category, together with demographic, naming, service-age, census, marching and ark qualifications. Joshua retains the Rahab reception/sending distinction and chronological uncertainty. This batch's five minor resolved findings are a separate review scope.
+
+All six private bundles retain their exact source locators, coverage/access limits and missing second independent durable copies; every `fully_preserved` flag remains false. New register entries remain proposals, and the twelve new painting/four diagram entries remain plans. Earlier assets, readers, archives, canonical IDs and aggregates are unchanged.
+
+---
+
+## Historical text — preserved verbatim
+
+The complete earlier file follows unchanged. Its milestone counts and then-current next actions are historical; the current checkpoint above governs this continuation. Substantive preservation and acceptance requirements remain in force.
+
 # Bible Study Guide — durable project context
 
 ## Active priority — detailed chapter expansion

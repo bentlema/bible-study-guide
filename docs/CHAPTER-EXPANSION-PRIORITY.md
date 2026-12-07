@@ -1,3 +1,21 @@
+# Detailed chapter expansion — current source checkpoint
+
+**2026-12-06 (America/Boise): Numbers 9–12, Deuteronomy 9–12 and Joshua 9–12 are reviewed and published on their isolated book branches.** This completes the owner's assigned source batch: twelve substantial studies, 342 assigned verses and 96 questions. [Exact review and publication evidence](qa/chapter-expansion-09-12-2026-12-06.json) is on main; the actual manuscripts and fragments remain on the book branches.
+
+Mark's priority remains detailed chapter expansion throughout the Bible. This supersedes the older navigation-first scheduling and chapter-5+ stop boundary while retaining every navigation acceptance gate. The detailed production requirements in the preserved owner contract below still apply.
+
+There are now **153 drafted chapter studies: 117 in the unchanged integrated edition plus 36 isolated Numbers/Deuteronomy/Joshua studies covering chapters 1–12.** No new HTML/PDF reading edition was assembled.
+
+**Next manageable range: Numbers 13–16, Deuteronomy 13–16 and Joshua 13–16. Recorded only; not begun.** A later continuation must inspect actual live main, book inputs, PRs, all refs, worktrees and available changes before assigning that range. Read shared authority from live main and actual book source from live book branches. Preserve newer work; checkpoints are references, never reset targets.
+
+Stop this assignment after actual review, source publication and handoff. Automatically provide a ready-to-paste next-chat prompt with actual latest checkpoints and preservation requirements. Browser/CI setup, navigation, teacher-series acquisition, private-copy work, new art, readers/PDFs, canonical integration and release work remain deferred. Separate Visual Bible/map assignments keep their own scope.
+
+---
+
+## Historical text — preserved verbatim
+
+The complete earlier file follows unchanged. Its milestone counts and then-current next actions are historical; the current checkpoint above governs this continuation. Substantive preservation and acceptance requirements remain in force.
+
 # Detailed chapter expansion — active production priority
 
 ## Owner decision and current scope

@@ -1,3 +1,48 @@
+# Project status — chapters 9–12 source publication
+
+**Current at 2026-12-06 (America/Boise).** Detailed chapter expansion is the active owner priority. The bounded twelve-study batch is reviewed and published, with zero unresolved new content findings. [Exact QA](qa/chapter-expansion-09-12-2026-12-06.json) and the current book handoff snapshots provide the full publication and preservation record.
+
+| Published source | Assigned verses | Words | Questions | Published commit |
+|---|---:|---:|---:|---|
+| Numbers 9–12 | 110 | 9,943 | 32 | [a65f3e94d716](https://github.com/bentlema/bible-study-guide/commit/a65f3e94d7166892fdec5037d3443ab521d2dccb) |
+| Deuteronomy 9–12 | 115 | 11,131 | 32 | [04e2625d3781](https://github.com/bentlema/bible-study-guide/commit/04e2625d3781aa53d785d483fc3cacd9f2b67a43) |
+| Joshua 9–12 | 117 | 11,176 | 32 | [d3bc4037524f](https://github.com/bentlema/bible-study-guide/commit/d3bc4037524f27712c675c8593e50712f21a1d1d) |
+| **Batch total** | **342** | **32,250** | **96** | **Three reviewed source publications** |
+
+## Current manuscript coverage
+
+| Book | Detailed chapters drafted | Current scope |
+|---|---:|---|
+| Genesis | 50/50 | Existing integrated studies preserved. |
+| Exodus | 40/40 | Existing integrated studies preserved. |
+| Leviticus | 27/27 | Existing integrated studies preserved. |
+| Numbers | 12/36 | Chapters 1–12 on the book branch; latest 9–12 source reviewed and published. |
+| Deuteronomy | 12/34 | Chapters 1–12 on the book branch; latest 9–12 source reviewed and published. |
+| Joshua | 12/24 | Chapters 1–12 on the book branch; latest 9–12 source reviewed and published. |
+| Remaining 60 books | Surveys complete; detailed expansion pending | Future bounded canonical book assignments. |
+
+**153 drafted studies = 117 unchanged integrated studies + 36 isolated studies.** Word counts are whitespace-delimited tokens in complete Markdown, including maps, tables, questions and notes. The 32,250 words above are the new batch only. The new source has not been assembled into an HTML/PDF reader.
+
+## Acceptance and next action
+
+All three focused validations passed with zero issues: Numbers 110 mapped/audited verses and 480 reference strings; Deuteronomy 115 and 462; Joshua 117 and 536. Separate content reviews actually read all four manuscripts and all assigned/supporting Scripture per book: 507 unique verses for Numbers, 510 for Deuteronomy and 508 for Joshua. These overlapping reading and validation scopes are not summed into a test total.
+
+**Next source range: Numbers 13–16, Deuteronomy 13–16, Joshua 13–16 — recorded, not begun.** Full teacher work, historical questions, six private second copies, navigation/runtime setup, new visuals/readers and complete-book integration remain deferred. Painted Atlas PR #3 remains open and separate; no Visual Bible/map branch was changed.
+
+The original Numbers 1–4 reader remains accepted and unchanged, including ZIP SHA-256 `ac289a5c5e5cfdedfa1a1cba667feefadcdb2de9156cb8df93b7f08e6d202de6`. The separate navigation candidate remains deferred and unaccepted; runtime, layout and relocated-output gates are still unmet. No browser security restriction was retried or bypassed.
+
+Historical review remains **13 resolved / ten deferred / zero blocking across its original 432-verse scope**. NUM-REV-006–011 remain deferred, with 006 major; DEU-REV-005/006 and JOS-REVIEW-005/006 remain minor/deferred. The 22,300/22,000 question is preserved without an invented 300-person category, together with demographic, naming, service-age, census, marching and ark qualifications. Joshua retains the Rahab reception/sending distinction and chronological uncertainty. This batch's five minor resolved findings are a separate review scope.
+
+All six private bundles retain their exact source locators, coverage/access limits and missing second independent durable copies; every `fully_preserved` flag remains false. New register entries remain proposals, and the twelve new painting/four diagram entries remain plans. Earlier assets, readers, archives, canonical IDs and aggregates are unchanged.
+
+The original common Git directory and eight retained local-only commit objects are currently unavailable. Their identities and historical evidence are retained without a restoration claim. All 3,519 surviving baseline files passed preservation comparison; see the current QA for exact scope and gaps.
+
+---
+
+## Historical text — preserved verbatim
+
+The complete earlier file follows unchanged. Its milestone counts and then-current next actions are historical; the current checkpoint above governs this continuation. Substantive preservation and acceptance requirements remain in force.
+
 # Project status
 
 ## Active priority — detailed chapter expansion

@@ -1,3 +1,66 @@
+# Project coordination — chapters 9–12 source milestone
+
+## Current six-field handoff
+
+**2026-12-06 (America/Boise).** The twelve assigned Numbers/Deuteronomy/Joshua studies are separately reviewed and published. This is the reviewed coordinator publication snapshot: actual source publication and the separate documentation/evidence review are complete. Final review-status metadata receives an exact-input readback before the expected-head publication on main. The actual containing main commit is supplied after publication in the final ready-to-paste next-chat prompt; no self-referential commit hash is claimed here.
+
+### 1. Starting version and actual ownership
+
+Coordinator `/root` read current authority from inspected main `d2ef71571dc5bf07f939b77b6b4346dbd3c9dcc1` and created `coordinator/chapter-expansion-09-12` in `/workspace/scratch/90404aab7559/chapter-expansion-09-12/coord`. Live inspection covered all 14 branches, 20 API-advertised refs plus Git's HEAD advertisement, open PR #3, recent commits, all surviving local checkout state and the unavailable old common metadata. A genuinely separate new clone supplied the authority checkout and four isolated task worktrees, giving five new registrations. The new clone's initial 26 refs and original inspections were recorded before edits. Old counts are not substituted for current availability.
+
+Original authors were `/root/expand_numbers_09_12`, `/root/expand_deuteronomy_09_12` and `/root/expand_joshua_09_12`. Each acknowledged its inspected book commit, branch/worktree and ten owned paths before editing: four chapter files 09–12, five 09-12 fragments and its additive handoff. The original Deuteronomy author later became unavailable in the active agent inventory; a before-edits successor record assigned the Joshua author only the demonstrated diagram-anchor correction and current review-status metadata. Original authorship remained intact. The successor read 20 correction verses already within the original 510-verse source scope; this is not credited as original full-book authorship or a separate full content review.
+
+### 2. Completed work and evidence
+
+| Published source | Assigned verses | Words | Questions | Published commit |
+|---|---:|---:|---:|---|
+| Numbers 9–12 | 110 | 9,943 | 32 | [a65f3e94d716](https://github.com/bentlema/bible-study-guide/commit/a65f3e94d7166892fdec5037d3443ab521d2dccb) |
+| Deuteronomy 9–12 | 115 | 11,131 | 32 | [04e2625d3781](https://github.com/bentlema/bible-study-guide/commit/04e2625d3781aa53d785d483fc3cacd9f2b67a43) |
+| Joshua 9–12 | 117 | 11,176 | 32 | [d3bc4037524f](https://github.com/bentlema/bible-study-guide/commit/d3bc4037524f27712c675c8593e50712f21a1d1d) |
+| **Batch total** | **342** | **32,250** | **96** | **Three reviewed source publications** |
+
+The source includes complete reading maps, developed exposition, difficult passages, checked references, clear interpretive distinctions, eight questions per chapter and honest source notes. Each book also has an initial audit, research record, proposed register entries and future visual plans. The new plans total twelve paintings and four diagrams, with no generated assets.
+
+Numbers' separate reviewer was `/root/preservation_preflight`, Deuteronomy's `/root/expand_numbers_09_12`, and Joshua's `/root`. They actually read all four manuscripts and all assigned/supporting Scripture in their scope: Numbers 110 + 397 = 507 unique verses; Deuteronomy 115 + 395 = 510; Joshua 117 + 391 = 508. Review resolved one minor Numbers painting anchor, one minor Deuteronomy diagram anchor set and three minor Joshua citation/reading-completeness findings. No manuscript exposition correction was needed in Numbers or Deuteronomy, and no substantive interpretive defect remained in Joshua. There are zero unresolved new findings.
+
+The unchanged current-main focused validator passed separately for Numbers (110 verses, 480 reference strings), Deuteronomy (115, 462) and Joshua (117, 536), with zero issues. Exact final review and validation identities match publication. Each source publication used the original inspected expected head with force disabled; its actual commit parent/tree and ten changed blobs were verified. The full remote tree equals the locally staged reviewed tree. Published API commits were fetched to additive inspection refs and the new task branches advanced with explicit expected-old checks. No new local metadata siblings were created. Earlier sibling identities and their current object-access gaps remain recorded.
+
+### 3. Outstanding work
+
+**Next recorded source range: Numbers 13–16, Deuteronomy 13–16 and Joshua 13–16; not begun.** The manuscript inventory is now 153: 117 in the unchanged integrated edition and 36 isolated studies covering chapters 1–12. The new source has no new HTML/PDF reader. Full teacher-series work, historical issues, six private second copies, navigation/browser setup, new artwork, canonical aggregate changes, full-book integration and release remain deferred.
+
+The original Numbers 1–4 reader remains accepted and unchanged, including ZIP SHA-256 `ac289a5c5e5cfdedfa1a1cba667feefadcdb2de9156cb8df93b7f08e6d202de6`. The separate navigation candidate remains deferred and unaccepted; runtime, layout and relocated-output gates are still unmet. No browser security restriction was retried or bypassed.
+
+Historical review remains **13 resolved / ten deferred / zero blocking across its original 432-verse scope**. NUM-REV-006–011 remain deferred, with 006 major; DEU-REV-005/006 and JOS-REVIEW-005/006 remain minor/deferred. The 22,300/22,000 question is preserved without an invented 300-person category, together with demographic, naming, service-age, census, marching and ark qualifications. Joshua retains the Rahab reception/sending distinction and chronological uncertainty. This batch's five minor resolved findings are a separate review scope.
+
+All six private bundles retain their exact source locators, coverage/access limits and missing second independent durable copies; every `fully_preserved` flag remains false. New register entries remain proposals, and the twelve new painting/four diagram entries remain plans. Earlier assets, readers, archives, canonical IDs and aggregates are unchanged.
+
+### 4. Editorial decisions
+
+Numbers preserves Passover participation and timing conditions; trumpet, camp-movement and ark qualifications; Hobab kinship uncertainty; the distinction between Moses' wish and Joel/Acts prophecy; quail and plague limits; and Moses' unique commission without modern leadership immunity or an ethnic ranking. Deuteronomy preserves the repeated forty-day uncertainty, ark agency as qualified inference, itinerary/Mosera/Mount Hor questions, seventy/seventy-five counts without an invented reconciliation, conditional land/rain promises, and local-meat versus holy-gift/blood rules. Joshua preserves the binding human Gibeonite oath, the extraordinary sun/moon account without an invented mechanism, conquest and hardening qualifications, real rest alongside remaining land, and the exact thirty-one western kings separately from the two eastern rulers. New register entries remain proposals, with existing canonical IDs and primary-reference scopes unchanged.
+
+### 5. Sources, implementation and preservation
+
+The immutable Windows-1252 KJV source remains SHA-256 `ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5`. The current-main authoritative resolver, parser, data bundle and validator were unchanged. Source reading was actual text reading through that resolver; no newly accessed teacher audio/video, captions, handbook, complete series, original-language corpus, astronomical study or archaeological source is claimed. Earlier comparison records retain their exact historical scope.
+
+The prior common Git directory `/workspace/scratch/995a382f988f/bible-study-guide/.git` was already absent at this continuation's inspection. Five surviving old checkouts still point there. Their files and pointer bytes were preserved; no missing worktree or registration was repaired, pruned or reconstructed. Work proceeded in a new clone and four new isolated worktrees at a separate path.
+
+The earlier **28 registrations / 14 available / 14 unavailable / 40 refs / 157 original metadata files / four preexisting changed-file identities** remain historical observations, not current reverified counts. The eight requested local-only sibling identities and the four changed-file statuses/hashes survive in evidence, but their absent commit objects or changed-file bytes were not recovered. This is an access/preservation gap, not a claim that those unavailable objects were restored.
+
+The independent prepublication comparison verified all **3,519 extant baseline files** unchanged, with zero modifications/deletions, including all five original `.git` pointer files. It separately recorded 501 concurrent additions in the separate Visual Bible recovery/backup work and left them untouched. These temporary preservation checks close none of the six private-copy gaps.
+
+All unrelated remote branches, tags and historical PR refs were unchanged at the post-source-publication inspection. Painted Atlas PR #3 remains open at `0183157f789c8561a362081a8da187958d96b794`; it and all Visual Bible/map work remain separate. Original historical PR refs also have additive local inspection refs. If GitHub regenerates a PR merge ref after main advances, preserve both the old recorded identity and the new observation; do not reset the live service-generated ref.
+
+### 6. Next action and stop
+
+Separate coordinator documentation/evidence review has passed, with final status metadata bound by a limited independent readback before publication. Publish this reviewed snapshot to actual live main with expected-head verification and force disabled, then read back the real commit/parent/tree and supply the ready-to-paste next-chat prompt. The source branch publications above are already complete; do not rewrite them for a containing-commit hash. Stop after this bounded batch's publication and handoff. Automatically include actual latest checkpoints, all preservation requirements and the instruction to supply another next-chat prompt when the next bounded batch completes. The recorded 13–16 range must not begin in this assignment.
+
+---
+
+## Historical text — preserved verbatim
+
+The complete earlier file follows unchanged. Its milestone counts and then-current next actions are historical; the current checkpoint above governs this continuation. Substantive preservation and acceptance requirements remain in force.
+
 # Project coordination — detailed chapter expansion
 
 ## Current six-field handoff — chapters 5–8 source milestone published

@@ -1,3 +1,85 @@
+# Deuteronomy — current publication snapshot for chapters 9–12
+
+**2026-12-06 (America/Boise): reviewed source published.** Four substantial studies, 115 assigned verses, 11,131 words and 32 questions are published on `book/05-deuteronomy` at [04e2625d3781aa53d785d483fc3cacd9f2b67a43](https://github.com/bentlema/bible-study-guide/commit/04e2625d3781aa53d785d483fc3cacd9f2b67a43).
+
+- Actual published parent / inspected expected head: `21bdf2f0b7897e750ac7d85bcaa7f717f6391d79`.
+- Actual published tree, equal to the complete locally reviewed tree: `3e80a59229ff4ac50a4365de0246aac71b2ad4e0`.
+- Expected-head update used `force: false`; remote branch, parent, full tree and all ten reviewed file/blob identities were read back.
+- Separate source-content review: **PASS**, reviewer `/root/expand_numbers_09_12`, 510 unique assigned/supporting verses actually read, 1 minor new findings resolved, zero unresolved new content findings.
+- Final current-main validation: **PASS**, 115 expected/mapped/audited verses, 462 reference strings, zero issues. [Exact QA and final input identities](../qa/chapter-expansion-09-12-2026-12-06.json).
+- All 657 protected files and the complete older source handoff suffix remain unchanged. Actual source is on the book branch; this main file is a publication snapshot.
+- No additional local metadata sibling was created: the reviewed tree was published directly, and the actual API commit was retained locally. All earlier recorded sibling identities and current object-access gaps remain in QA.
+
+The latest source-only milestone does not complete Deuteronomy, produce new artwork/HTML/PDF, integrate canonical proposals or accept navigation. **Deuteronomy 13–16 is the next recorded range and has not begun.**
+
+## Author checkpoint at reviewed-source freeze
+
+The following new author handoff was preserved as reviewed, including its prepublication language. Final readback and source publication are now complete as recorded above; pending statements within that historical checkpoint do not undo this publication receipt.
+
+# Deuteronomy — chapters 9–12 reviewed source checkpoint
+
+Last updated: 2026-12-06 (America/Boise). **Four substantial manuscripts and their source records are complete; focused structural validation and separate source-content review pass. One minor diagram-anchor finding is resolved, with zero unresolved new content findings. Final exact-input readback and coordinator publication remain pending at this reviewed source checkpoint.** This does not claim a new reader, complete-book approval, teacher comparison, or generated artwork. Final review/publication identities are recorded in this additive handoff and [current-main batch QA](https://github.com/bentlema/bible-study-guide/blob/main/docs/qa/chapter-expansion-09-12-2026-12-06.json).
+
+Read current shared authority on live main: AGENTS.md, docs/CHAPTER-EXPANSION-PRIORITY.md, PROJECT-CONTEXT.md, STATUS.md, WORKFLOW.md, source/PROJECT-PLAN.md, coordinator handoff and PILOT-VALIDATION.md. Read actual book inputs on the live book branch. Older book-branch shared instructions do not override current main or Mark's explicit chapter-expansion assignment. Recorded checkpoints are references, never reset targets.
+
+## 1. Starting version and exact ownership
+
+- Original author: `/root/expand_deuteronomy_09_12`, assigned by coordinator `/root` for this bounded range. Separate source-content reviewer: `/root/expand_numbers_09_12`. Narrow correction successor: `/root/expand_joshua_09_12`, explicitly assigned by the coordinator after the original author became unavailable; the original authorship remains unchanged.
+- Before the correction, the successor recorded the actual unchanged HEAD `21bdf2f0b7897e750ac7d85bcaa7f717f6391d79`, branch/worktree, existing ten-path working status and file identities, exact ownership and narrow correction scope in external evidence. The successor changed only the demonstrated diagram anchors and current-facing review metadata/handoff; all four manuscripts and the artwork plan retain their original author bytes.
+- Inspected main authority: `d2ef71571dc5bf07f939b77b6b4346dbd3c9dcc1`. Inspected book starting commit: `21bdf2f0b7897e750ac7d85bcaa7f717f6391d79`; local author branch `expand/deuteronomy-09-12`.
+- Actual clean starting worktree: `/workspace/scratch/90404aab7559/chapter-expansion-09-12/deuteronomy`. The author acknowledged branch, HEAD, clean status and ownership before edits in evidence outside all checkouts. This is a newly created worktree in the separate current checkout; no unavailable historical worktree was reconstructed or pruned.
+- Exact ownership: `source/deuteronomy-chapters/09.md`, `10.md`, `11.md`, `12.md`; `source/data/deuteronomy-audit-09-12.json`, `research-deuteronomy-09-12.json`, `prophecy-deuteronomy-09-12.json`, `artwork-plan-deuteronomy-09-12.json`, `visuals-deuteronomy-09-12.json`; and this additive handoff only. All earlier manuscripts, assets, historical evidence, scripts, corpus, global registers and edition outputs remain read-only.
+- Publication target is `book/05-deuteronomy`. Expected-head verification, force-disabled publication, final remote identity readback and main's publication snapshot remain coordinator-owned actions.
+
+## 2. Completed source work and evidence
+
+- Four detailed manuscripts account for **115 assigned verses**: 29 in chapter 9, 22 in chapter 10, 32 in chapter 11 and 32 in chapter 12. Every verse is included exactly once in its reading map and explicitly in the initial audit. The four manuscripts contain **11,131 whitespace-delimited words** including headings, tables and notes, and **32 study questions**.
+- The initial author audit contains **30 classified passage findings**. **Nine local register proposals** preserve distinctions among covenant assurance, historical intercession, heart commands, conditional judgment, future worship arrangements and explicit later New Testament teaching. No canonical ID is assigned and no global register is changed.
+- One primary-source record documents **60 actually read ranges and 510 unique KJV verses**: all 115 assigned verses plus 395 supporting unique verses. The final mechanical reading-coverage check confirms that all 495 detected citation occurrences across the nine source files fall within the declared reading. That check establishes coverage of declarations, not proof of reading or interpretive correctness.
+- The unchanged current-main validator was run with explicit root, book Deuteronomy, chapters 9-12, and an external report directory. After the demonstrated correction it passed with **115 expected / mapped / audited verses, 462 checked reference strings and zero issues**. Reports remain outside checkouts. The validator's generic pending labels are retained; its structural result remains distinct from the separately recorded content review. Final raw report SHA-256: `b2c6eb2bf9b147b20d8b5784aaa6462cfc82d714abd5015ec5f323c92d56b5ff`.
+- Four opening paintings and one thematic SVG are **planned only**. No new asset files, generation calls, image masters, visual acceptance or rendered reader was produced.
+- Protected-file comparison and final source input hashes are recorded in external evidence. The full old handoff is retained byte-for-byte as the suffix below. No commit or publication is performed by the original author or correction successor.
+
+Separate source-content review by `/root/expand_numbers_09_12`, dated 2026-12-06, actually read all four complete manuscripts, all five substantive fragments, the additive handoff, and **115 assigned plus 395 supporting unique verses: 510 unique verses across 63 reviewer ranges**. The reviewer authored the separate Numbers batch and did not author or edit these Deuteronomy files. One minor finding, **DEU-09-12-REVIEW-001**, requested explicit Scripture anchors for the planned diagram's heard intercession, renewed tables, and rain-dependent land under the LORD's care. The correction adds Deuteronomy 9:18–20 and Deuteronomy 10:1–5 and widens Deuteronomy 11:13–21 to Deuteronomy 11:10–21. The correction successor actually read those 20 verses; the reviewer then read back and accepted the exact three-anchor change. **One minor finding is resolved, and zero new content findings remain unresolved.** Final ten-file identity binding follows the review-status update; publication remains coordinator-owned.
+
+## 3. Remaining work and preserved limits
+
+- Separate source-content review and the demonstrated diagram-anchor correction are complete, and corrected-source focused validation passes. Final exact ten-file review readback and coordinator publication/handoff remain to be bound to these reviewed source identities before a published source milestone is claimed.
+- Later Deuteronomy chapter manuscripts, complete teacher-series comparison, image production, HTML/PDF assembly, complete-book integration and release remain outside this batch. The next proposed content range after this batch's actual publication is **13–16**, recorded only and not begun.
+- Future painting reader paths: `assets/paintings/deuteronomy-09.jpg` through `deuteronomy-12.jpg`; corresponding planned masters use `.png`. The sole future diagram path is `assets/deuteronomy-09-12-covenant-response.svg`. These are plans, not files created here.
+- **DEU-REV-005 and DEU-REV-006 remain minor/deferred** with their unchanged source-specific next actions. All historical project findings retain their original scopes, severities and counts. Ark construction details, the Mosera/Mount Hor itinerary alignment, repeated forty-day notices, and the seventy/seventy-five comparison are not presented as newly resolved research questions.
+- The accepted earlier assets and original Numbers reader remain intact. The navigation candidate remains deferred and unaccepted, with runtime/layout/relocated-output gates unmet. No browser or CI setup was attempted.
+- All six private bundles still lack a second independent durable copy; every `fully_preserved` flag remains false. No private bundle was retrieved or created, and this source assignment makes no claim to repair unavailable historical Git objects or metadata. Preserve the frozen Deuteronomy visual-manifest originating-path clarification and all old archival identities.
+
+## 4. Editorial decisions
+
+- Chapter 9 retains the nations' wickedness and the fathers' oath as the grounds of the inheritance, explicitly denying Israel's merit. Mercy and intercession do not erase judgment. The forty-day notices and the list of provocations are not forced into an invented calendar. The psalm's interpretation of Moses and Hebrews' explicit servant/Son distinction govern the qualified comparison with Christ.
+- Chapter 10 preserves the original covenant words, distinguishes construction agency from a proved ark timeline, and leaves the itinerary alignment unestablished. Levi's collective calling does not abolish priestly distinctions. Heart circumcision as a command is distinguished from the later divine promise. Supreme power is joined to impartial justice and love for the stranger. Both numerical reckonings are retained without inventing an arithmetic explanation.
+- Chapter 11 preserves the eyewitness appeal and corporate address, the severity of the internal judgment, covenant rain conditions, daily household teaching and the bounded territorial promise. No modern drought diagnosis, irrigation-machine reconstruction, universal prosperity promise or end-time mountain allegory is supplied.
+- Chapter 12 distinguishes the chosen sanctuary from ordinary local meat, sacrificial purity from the ordinary eaters' clean/unclean status, altar blood from blood poured on earth, and the present tithe instructions from the later explicit local distribution. It does not insert Jerusalem into Moses' wording or treat all listed offerings as meals. Hebrews and John supply the actual later Christological and worship teaching.
+
+## 5. Sources and review limits
+
+Source `DEU-09-12-KJV` retains the original author's actual assigned/supporting reading inventory and attribution. The separately identified reviewer read the same 510 unique verses; the correction successor's 20-verse rereading is contained within that assigned scope, not additional unique coverage. Original author reading, independent review and narrow correction are separately attributed. The primary corpus remains Windows-1252 `source/data/TEXT-PCE.txt`, SHA-256 `ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5`; its derived bundle was read through the current authoritative resolver. No parser or corpus edit was made.
+
+All eight earlier book manuscripts were read for continuity. Historical audits, proposed register entries, research metadata, independent review, selected teacher comparison, accepted visual records/plans and handoffs were inspected in their existing scopes. Inspecting those records does not mean reopening their underlying teacher media. No new Breaker, Missler, Morris, CMI or other teacher material, captions, audiovisual source, handbook, original-language resource, archaeological study, ritual manual, agricultural-history source or alternative textual witness was acquired. Exact earlier locators and access gaps remain unchanged.
+
+## 6. Next bounded action and stopping point
+
+The coordinator will bind the completed separate source-content review and corrected-source validation to exact final input identities, finish independent final readback, and publish this range with an inspected expected head and force disabled. Preserve concurrent newer work and all original identities. Main receives publication snapshots; actual manuscripts and fragments remain on the book branch.
+
+Stop after this range's actual review, publication and handoff. Record Deuteronomy 13–16 without beginning it. Do not silently resume navigation, browser/CI work, full teacher acquisition, private-copy work, generated artwork, readers/PDFs, canonical aggregation, integration or release. Automatically provide the next-chat prompt with actual latest checkpoints and preservation requirements after the coordinator milestone.
+
+---
+
+# Historical handoff retained unchanged
+
+---
+
+## Earlier main publication snapshots — preserved verbatim
+
+The complete earlier file follows unchanged. Its milestone counts and then-current next actions are historical; the current checkpoint above governs this continuation. Substantive preservation and acceptance requirements remain in force.
+
 # Deuteronomy — current source publication snapshot
 
 **Published chapters 5–8 source milestone, 2026-12-05 (America/Boise).** Actual source is on [`book/05-deuteronomy`](https://github.com/bentlema/bible-study-guide/tree/book/05-deuteronomy), published commit [21bdf2f0b7897e750ac7d85bcaa7f717f6391d79](https://github.com/bentlema/bible-study-guide/commit/21bdf2f0b7897e750ac7d85bcaa7f717f6391d79), parent `13771f2371a65e302b4430899739d676a854b6c8`, tree `ee11b16560f3c8e49c2e5267981278dee323898f`. Retained local reviewed sibling `8b56a3550a43092e453a3d4a3d13bf5915c91688` has the same parent and tree. Publication used an inspected expected head, force disabled, full-tree equality and readback verification.
