@@ -1,3 +1,50 @@
+# Deuteronomy 17–20 | Four chapter studies
+
+Updated December 7, 2026 (America/Boise). The independent reviewer read the complete source candidate and verified the corrections. The final ten-file identity binding and publication readback are documented in the coordinator evidence.
+
+## 1. Starting version and ownership
+
+The coordinator assigned Deuteronomy 17–20 to `/root/deuteronomy_author`. The isolated worktree was `/workspace/scratch/acac0192d54f/chapter-expansion-17-20/deuteronomy`, branch `expand/deuteronomy-17-20`, starting at the inspected `c8dcebf9e6249d4ad6931589bb8ea9ee317aa9a4`. Shared authority came from live main at `86709df26adce47027429c1d82810e6d69377b39`. The ten owned paths were the four chapter files under `source/deuteronomy-chapters/`, the five book-specific 17-20 audit, research, prophecy, artwork-plan and visuals fragments under `source/data/`, and `docs/handoffs/05-deuteronomy.md`. The ownership and initial reading acknowledgment were recorded outside the checkouts before edits. Earlier authors and reviewers retain their attributions. The complete earlier handoff remains the exact suffix below.
+
+## 2. Completed manuscript work
+
+| Chapter | Assigned, mapped and audited verses | Complete Markdown words | Questions | Study focus |
+|---|---:|---:|---:|---|
+| 17 | 20 | 2,455 | 8 | Evidentiary inquiry, difficult judgments and a king who must remain a learner among his brothers |
+| 18 | 22 | 2,551 | 8 | Provision for Levi, forbidden divination, mediation at Horeb and the Prophet explicitly identified in Peter's appeal |
+| 19 | 21 | 2,433 | 8 | Accessible refuge, conditional enlargement, inherited boundaries, truthful witnesses and proportionate judgment |
+| 20 | 20 | 2,577 | 8 | Courage and release, distant and inheritance cities, human cost and protection of food-bearing trees |
+| **Total** | **83** | **10,016** | **32** | |
+
+Each manuscript has a complete reading map, exposition, difficult-text discussion, Messianic and prophetic distinctions, checked cross-references, original questions and source notes. The twenty author-audit units and four local register proposals remain separate from canonical data. Two proposals identify P0675 and P0676 as existing records for later refinement. The conditional additional cities and the conquest assurance carry express covenant limits.
+
+## 3. Source and review evidence
+
+The author read forty-three listed KJV ranges, 376 unique verses (83 assigned and 293 supporting), using the unchanged authoritative resolver with the supplied Windows-1252 KJV. Author-stage verification used current-main `source/scripts/validate-pilot.mjs` with explicit `--root`, `--book Deuteronomy`, `--chapters 17-20` and an external report directory. Result: PASS, 83 expected, mapped and audited verses, 349 reference strings and zero issues. Content and question review is attributed separately to `/root/deuteronomy_review`. Final validation and independent review of all ten inputs, including any status-only changes, must match the coordinator's publication evidence.
+
+Independent reviewer findings corrected by the author in this batch:
+
+- **DEU-17-20-REVIEW-001.** In chapter 17 the earlier prohibition on planting a grove near the altar is distinguished from the image prohibition, which does not state a location.
+- **DEU-17-20-REVIEW-002.** In chapter 18 the LORD begins his quoted reply in verse 17 and continues it with his first-person promise in verse 18.
+- **DEU-17-20-REVIEW-003.** The chapter 19 Naboth comparison now includes his own testimony concerning his fathers' inheritance. The author read 1 Kings 21:1–7 and extended the original 1 Kings 21:8–16 reading to 1 Kings 21:1–16.
+- **DEU-17-20-REVIEW-004.** In chapter 20 Jesus is the one the village refused; Luke distinguishes the messengers sent in advance and the named disciples who reacted.
+
+The reviewer verified these four minor corrections. Zero new content findings remain unresolved. Full review scope, final hashes and readback belong to the independent reviewer and coordinator. Counts and findings from chapters 5–8, 9–12, 13–16 and the original historical review keep their recorded scopes. DEU-REV-005 and DEU-REV-006 remain minor and deferred.
+
+## 4. Open work and interpretation limits
+
+The review of existing teacher and visual records preserves their qualifications and source locators. It adds no firsthand review of recordings, transcripts, private notes or accepted images. The six private bundles retain their outstanding second-copy gaps. No teacher series, manuscript registration, exact reconstruction of Levite patrimony, placement of hypothetical refuge cities, or harmonization of every conquest detail is claimed complete. The original Numbers pilot retains its acceptance, and the separate navigation candidate remains deferred with its gates unmet.
+
+## 5. Visuals and integration
+
+Four chapter-opening paintings are planned for the existing style. Their eventual reader paths are `assets/paintings/deuteronomy-17.jpg` through `deuteronomy-20.jpg`. The single proposed comparison diagram is `assets/deuteronomy-17-20-who-speaks-and-who-hears.svg`. Only descriptions, captions, anchors and limits exist for these five items. No new asset, reader, global register change or private bundle was produced. Source belongs on `book/05-deuteronomy`; the coordinator publishes evidence and the book handoff snapshot on main.
+
+## 6. Next action
+
+After verified publication of this batch, record Deuteronomy 21–24 as the next manageable range alongside Numbers and Joshua 21–24. Check actual live heads, PRs, refs, surviving worktrees and newer changes before selecting it in a fresh assignment. Read current-main authority and the actual live book inputs. The present assignment ends after its source publication, exact readback and handoff.
+
+---
+
 # Deuteronomy — chapters 13–16 reviewed source studies
 
 Last updated: 2026-12-07 (America/Boise). **Four substantial manuscripts, their source records and future visual plans have passed separate actual source-content review and focused current-main structural validation. Three demonstrated minor findings were corrected and independently verified; zero new content findings remain unresolved. Final exact-input binding and coordinator publication are the remaining steps.** This is a bounded source-manuscript stage, not complete-book approval, a teacher comparison, generated artwork or a new reader.
