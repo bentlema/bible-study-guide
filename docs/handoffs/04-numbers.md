@@ -1,3 +1,40 @@
+# Numbers 25–28 · Source studies
+
+December 7, 2026 (America/Boise). Author `/root/numbers`, independent reviewer `/root/review_num`, coordinator `/root`.
+
+## 1. Starting version and owned paths
+
+The author worked on `through-judges/numbers` at `/workspace/scratch/7b80e1643acb/through-judges/numbers`, from `6b756b4f027ba8ac58d643cd8427d59054b916f5`. The continuation started from published Numbers `6b756b4f027ba8ac58d643cd8427d59054b916f5` and main `939416a6136bac92840e316a81ddcf6c2f218fe5`. Ownership and the prior handoff identity were recorded before edits. The ten paths were `source/numbers-chapters/25.md`, `source/numbers-chapters/26.md`, `source/numbers-chapters/27.md`, `source/numbers-chapters/28.md`, `source/data/numbers-audit-25-28.json`, `source/data/research-numbers-25-28.json`, `source/data/prophecy-numbers-25-28.json`, `source/data/artwork-plan-numbers-25-28.json`, `source/data/visuals-numbers-25-28.json`, `docs/handoffs/04-numbers.md`. Earlier bylines remain in the preserved suffix.
+
+## 2. Manuscripts and records
+
+| Chapter | Subject | Assigned verses | Complete Markdown words | Questions |
+|---|---|---:|---:|---:|
+| 25 | The blessing Israel could not buy and the allegiance it could betray | 18 | 1,757 | 8 |
+| 26 | Who stands on the plains after the plague? | 65 | 2,086 | 8 |
+| 27 | Five daughters ask for land and Moses asks for a shepherd | 23 | 2,045 | 8 |
+| 28 | What the altar receives on an ordinary morning | 31 | 2,028 | 8 |
+
+The four studies total 7,916 whitespace-delimited Markdown words, 137 individually audited and mapped verses and 32 study questions. Five fragments document the author audit, the KJV reading, local register proposals, four future paintings and two future diagrams.
+
+## 3. Verification and open work
+
+The unchanged current-main validator passed with this book worktree as explicit root, Numbers as book, and 25-28 as the explicit range. It returned 348 checked reference strings and zero issues. The independent reader asked that Balaam be named as the hearer of the blessing at Pethor and that the location of the plague tally in the preceding chapter be described accurately. The author corrected both passages. The final review disposition and identity binding belong to the separate review record. Final editorial sign-off, the ten SHA-256/Git blob identities and publication readback are recorded separately. All earlier findings and deferred gates retain their dated scope. Full teacher comparisons, navigation acceptance, six second-copy gaps, art, reader production and release are outside this source handoff.
+
+## 4. Editorial decisions
+
+The account of Peor preserves the plague total and Paul’s one-day qualifier. The census retains the survival of Korah’s children and the scope of the numbered generation. The daughters receive an actual ruling before Joshua’s later distribution. The public appointment of Joshua preserves Eleazar’s role, and the calendar distinguishes additions, daily service and different festival days.
+
+## 5. Source record
+
+`NUM-25-28-KJV` records the assigned text and 252 other distinct verses cited in these four studies or their fragments. Author and reviewer used the supplied PCE through the canonical resolver. The immutable Windows-1252 KJV retains SHA-256 `ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5`. No new private or teacher source was accessed. All new visual entries are plans and all new register entries are proposals.
+
+## 6. Next action
+
+Continue the separately assigned Numbers 29–32 source studies after freezing this candidate and preserving its reviewed handoff. Preserve the final source identities and the exact previous handoff bytes when the coordinator updates the publication records.
+
+---
+
 # Numbers 21–24 · Four source studies
 
 December 7, 2026 (America/Boise). Author `/root/numbers`, separate content reviewer `/root/review_num`, publication coordinator `/root`. The complete prior book handoff follows this entry.
