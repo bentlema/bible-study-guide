@@ -1,4 +1,95 @@
+# Source workflow · December 7, 2026
+
+The coordinator recorded the inspected heads and ten owned paths for each author before manuscript edits. Each book used its own worktree. Shared authority came from main at `83c1a175cdcb13d01125eba6d1d1a7320b07bd8d`.
+
+| Book | Author | Separate content reviewer |
+|---|---|---|
+| Numbers | `/root/numbers` | `/root/review_num` |
+| Deuteronomy | `/root/deuteronomy` | `/root/review_deu` |
+| Joshua | `/root/joshua` | `/root/review_jos` |
+
+Each author read the book’s earlier source and the assigned and supporting KJV passages. Each reviewer checked the four full studies, five fragments and complete handoff against Scripture, including the questions, proposed register entries and visual plans. The final review records identify the exact ten files. The coordinator ran the unchanged current-main validator against those same inputs with explicit root, book and chapters 21–24. Each non-forced update specified the inspected head and was followed by readback of the parent, full tree and final blobs. [Source review and publication evidence](qa/chapter-expansion-21-24-2026-12-07.json)
+
+---
+
+# Chapter source workflow · December 7, 2026
+
+For the 17–20 batch the coordinator read shared authority at `86709df26adce47027429c1d82810e6d69377b39`. Book authors read their own branches. The assignment and clean starting heads were recorded before tracked edits. Each author owned the four Markdown chapters, five book-specific fragments and its additive book handoff.
+
+| Book | Author | Independent source reviewer |
+|---|---|---|
+| Numbers | `/root/numbers_author` | `/root/numbers_review` |
+| Deuteronomy | `/root/deuteronomy_author` | `/root/deuteronomy_review` |
+| Joshua | `/root/joshua_author` | `/root/joshua_review` |
+
+Authors used the project resolver for assigned and supporting Scripture. Independent reviewers checked each manuscript, the audit, research, proposals, both visual planning fragments, handoff and questions. Corrections and later handoff changes receive exact-input readback. The unchanged main validator ran once more against each final book worktree with explicit root, book and chapter range. Git publication used the inspected parent as the expected head, with force disabled. Each published tree, parent and ten file identities matched the reviewed inputs.
+
+The next source assignment is Numbers 21–24, Deuteronomy 21–24 and Joshua 21–24. It is recorded for a later session. Work stopped at the reviewed 17–20 source publication. [Batch review and publication evidence](qa/chapter-expansion-17-20-2026-12-07.json)
+
+---
+
+# Current chapter-production workflow — reviewed 13–16 checkpoint
+
+**2026-12-07 (America/Boise).** The bounded Numbers/Deuteronomy/Joshua 13–16 source batch is complete. Shared authority was read from inspected live main `4854eb4256600c6d09f02cbaf6fc44cf3026a227`; actual prior manuscripts, audits, research, reviews/comparisons, visual plans, accepted-asset records and handoffs were read from the live book branches. Older shared instructions on those branches did not override current main.
+
+| Book | Actual author | Separate source-content reviewer | Isolated task branch |
+|---|---|---|---|
+| Numbers | `/root/author_numbers_13_16` | `/root/author_joshua_13_16` | `expand/numbers-13-16` |
+| Deuteronomy | `/root/author_deuteronomy_13_16` | `/root/author_numbers_13_16` | `expand/deuteronomy-13-16` |
+| Joshua | `/root/author_joshua_13_16` | `/root` | `expand/joshua-13-16` |
+
+
+The coordinator recorded actual successors, clean starting commits, branches/worktrees, exact ownership and acceptance scope before edits. All three original batch authors remained available; no authorship replacement or successor correction was required. Each author owned only four chapter files, five 13-16 fragments and its additive handoff. The coordinator owns only the nine additive shared/snapshot documents and this batch’s QA file. Complete earlier handoff bytes remain exact suffixes.
+
+The unchanged current-main focused validator passed with zero issues for Numbers (169 mapped/audited verses, 565 reference strings), Deuteronomy (92, 469) and Joshua (121, 503). The actual content reviews and structural validation are separately evidenced and bound to the exact final source identities. Generic pending-stage labels in the unchanged validator are not rewritten to manufacture content-review or edition acceptance.
+
+Separate reviewers actually read all four manuscripts, all five fragments, the current additive handoff and every assigned/supporting passage for each book: Numbers 169 + 411 = 580 unique verses; Deuteronomy 92 + 472 = 564; Joshua 121 + 320 = 441. Numbers had zero new content findings. Three minor Deuteronomy context/reading/caption findings and two minor Joshua reading/citation findings were corrected and verified. Zero unresolved new content findings remain. These are separate scopes from the original 432-verse review and the 5–8 and 9–12 batches.
+
+Publication used the actual inspected book head as `expected_sha` with `force: false`. Each remote full tree was compared to the locally staged reviewed tree; the actual commit parent, all ten final blobs and byte hashes were read back. Published API commits were fetched to additive inspection refs; only authorized task branches advanced with expected-old checks. No additional local metadata-sibling commits were created.
+
+For the next authorized range, repeat live inspection, narrow before-edit ownership, actual primary/supporting reading, substantive exposition, exact-suffix handoff preservation, unchanged current-main validation with explicit `--root`, `--book` and `--chapters 17-20`, separate actual content review and final input/publication binding. Keep reports outside checkouts and do not modify the shared parser. This records the next contract; it does not start that work.
+
+**Next manageable range: Numbers 17–20, Deuteronomy 17–20 and Joshua 17–20 — recorded only, not begun.** Inspect actual live main, open PRs, all branches and advertised refs, recent commits, every available worktree registration and all available local changes before any later assignment. Read shared authority from live main and actual book inputs from the live book branches. Checkpoints are references, never reset targets.
+
+The original Numbers 1–4 reader remains accepted and unchanged; ZIP SHA-256 `ac289a5c5e5cfdedfa1a1cba667feefadcdb2de9156cb8df93b7f08e6d202de6`. The navigation candidate remains unaccepted and deferred, with runtime, layout and relocated-output gates unmet. No browser restriction was retried or bypassed. All six private bundles still lack their second independent durable copy and every `fully_preserved` flag remains false. New register entries remain proposals; all twelve new painting and five diagram entries remain plans.
+
+Stop this assignment after actual review, publication and handoff. Automatically provide a ready-to-paste next-chat prompt with actual latest checkpoints and preservation requirements. Browser/CI setup, navigation work, full teacher-series acquisition, private-copy work, new artwork, HTML/PDF readers, canonical aggregate changes, complete-book integration and integrated release remain deferred. Preserve Painted Atlas PR #3 and every separate Visual Bible/map branch without merge or alteration.
+
+---
+
+## Earlier checkpoint — complete bytes preserved below
+
+The complete earlier file follows unchanged. Its milestone counts, availability observations and then-current next actions are historical. The dated checkpoint above governs this continuation; substantive preservation and acceptance requirements remain in force.
+
+# Active workflow — source expansion after chapters 9–12
+
+**2026-12-06 checkpoint:** Numbers, Deuteronomy and Joshua 9–12 are separately reviewed and published as source. [Current QA](qa/chapter-expansion-09-12-2026-12-06.json) binds the reviewed final inputs, unchanged implementation, validation, actual publication identities and preservation observations. Mark's [chapter-production priority](CHAPTER-EXPANSION-PRIORITY.md) remains governing authority; historical navigation-first stops below do not schedule current work.
+
+The next manageable range is **13–16 in these three books**, recorded only and not begun. Begin a future assignment with live inspection of main, open PRs, all branches/advertised refs/recent commits, actual worktree registrations and all available changes. Preserve original heads, unavailable registrations, metadata, changed-file bytes/statuses, tags, historical PR refs, retained siblings and newer concurrent work. Never prune or reconstruct missing worktrees. If prior metadata is absent, record that access gap and use a genuinely separate checkout without claiming unavailable objects were preserved anew.
+
+Read shared instructions from live main and actual manuscripts, audits, research, proposed entries, reviews/comparisons, plans, accepted assets and handoffs from live book branches. Record the actual author/successor, starting commit, worktree, branch and exact paths before edits. Each book author owns only four new chapter files, its five range fragments and an additive handoff. If authorship changes mid-batch, separately record the successor's narrow work and actual reading; retain the original author and independent reviewer identities.
+
+Read every assigned verse and every supporting passage actually used. Produce substantial exposition and full maps with difficult-passage qualifications, explicit-text/NT-interpretation/type/inference distinctions, useful questions and honest source notes. Use the existing authoritative resolver and current-main `validate-pilot.mjs`, explicitly passing `--root`, `--book` and the assigned `--chapters` range; keep reports outside checkouts. Do not alter the shared parser to make new content pass.
+
+Obtain separate actual source-content review, fix demonstrated defects, then bind review and validation to the exact final file identities. Structural PASS alone does not prove content review. Preserve every earlier handoff as an exact byte suffix. Publish source on each book branch through expected-head verification with force disabled; verify the actual published parent and full tree against the reviewed tree. Keep publication snapshots and coordinator evidence on main. A metadata-sibling commit is not required; this batch published the exact reviewed tree directly and retained the actual API commit locally without creating additional siblings.
+
+Stop after the assigned batch's actual review, publication and handoff. Record the next range without beginning it, and automatically provide the ready-to-paste next-chat prompt with actual latest checkpoints. Do not resume browser/CI, navigation, acquisition/comparison, private copies, artwork, HTML/PDF, canonical aggregation or complete-book integration under a source-only assignment. Existing navigation acceptance gates remain unchanged. Separate Visual Bible/map work stays outside the chapter batch.
+
+---
+
+## Historical text — preserved verbatim
+
+The complete earlier file follows unchanged. Its milestone counts and then-current next actions are historical; the current checkpoint above governs this continuation. Substantive preservation and acceptance requirements remain in force.
+
 # Session, branch and integration workflow
+
+## Active workflow — chapter manuscripts first
+
+Mark's 2026-12-05 direction makes detailed chapter expansion the active priority. Follow [CHAPTER-EXPANSION-PRIORITY.md](CHAPTER-EXPANSION-PRIORITY.md) and the latest coordinator/book handoffs. Historical instructions to finish the navigation revision before later chapters are superseded for this source-production workstream. Retain the deferred candidate and every unmet acceptance gate unchanged.
+
+Work in small, isolated chapter batches. Read every assigned verse and used supporting passage; write the complete study; run the existing explicit range validator; obtain a separate scoped content review; publish the coherent source batch with an inspected expected head and force disabled. Do not require browser setup, new illustrations, complete teacher-series acquisition, PDF production or archive-copy work before drafting can advance. These remain distinct later stages, not silently completed requirements. Preserve independent Visual Bible/map assignments.
+
+The sections below retain historical checkpoints and enduring implementation/preservation conventions. Current scheduling comes from this section, the priority contract and the latest handoff.
 
 ## Latest continuation — fresh runtime preflight; acceptance still incomplete
 
@@ -73,7 +164,7 @@ an isolated book branch. Read that book's actual manuscript/data and author
 handoff from its own branch. An older shared status file retained on a book
 branch does not supersede main's current assignments or publication evidence.
 
-The three isolated chapters 1–4 packages have completed manuscript/audit, historical independent-review, selected-source and accepted-visual stages with their stated limits. The [coordinator readiness review](PILOT-READINESS-REVIEW.md) confirms identity-based reuse of their existing validation and visual evidence. The next separately bounded action is the [Numbers 1–4 offline HTML review pilot](NUMBERS-PILOT-EDITION-CONTRACT.md), which has not begun. Its fifteen exact owned paths, pinned book/shared inputs, separate configuration, nineteen-file output and transport ZIP boundary, reader qualifications and actual offline/layout gates govern implementation. Keep book source/assets and the integrated edition unchanged. Current main governs scheduling; all earlier workers, source/visual task restrictions and next-action wording remain historical. Newly supplied authorized missing teacher evidence retains bounded canonical priority.
+The three isolated chapters 1–4 packages have completed their scoped manuscript, review, selected-source and accepted-visual stages. The original Numbers HTML reader and its evaluation are complete; the later navigation revision is deferred and unaccepted. Under Mark's new content priority, use [CHAPTER-EXPANSION-PRIORITY.md](CHAPTER-EXPANSION-PRIORITY.md) and the latest handoffs for the current chapter range. Do not resume a historical source/visual/navigation assignment just because its earlier record calls it “next.” Keep chapter manuscripts on the actual book branches and use current main for shared authority.
 
 Use small chapter batches; the first three pilots are chapters 1–4 each, with later ranges adapted to complexity. Follow the actual style in `source/leviticus-chapters/01.md`. Keep a complete reading map, exposition, prophecy/Messianic classifications, cross-references, study questions and specific source notes. Confirm all Scripture anchors against the immutable KJV. A large book such as Psalms can have chapter-group workers under one book coordinator, with disjoint paths and one integration owner.
 
@@ -141,7 +232,7 @@ Use [RELEASE-PACKAGING.md](RELEASE-PACKAGING.md) for the payload boundary and pr
 
 For the current coordinator task:
 
-> Continue Bible Study Guide in bentlema/bible-study-guide. Inspect live main, PRs, all branches/worktrees, recent commits and local changes; preserve newer work, every observed registration and preexisting changes without pruning unavailable worktrees. Read current-main AGENTS/context/status/workflow/plan, coordinator/book handoffs, PILOT-READINESS-REVIEW, NUMBERS-PILOT-EDITION-CONTRACT and readiness QA, plus source/visual evidence. Actual book references are Numbers 26bc82b0fc09135e85557f21bd5e6f650559f686, Deuteronomy 13771f2371a65e302b4430899739d676a854b6c8 and Joshua a0fb8b249a2bc5c49d1815b0112e6611de164475; these never authorize resetting a live branch. Resume only the bounded Numbers 1–4 offline HTML review pilot under its exact contract. Record actual successor, inspected starts, fifteen owned paths and acceptance before edits. Read pinned Numbers inputs from its book branch; use current main authority and verified shared input identities. Produce the isolated nineteen-file HTML folder and exact-member transport ZIP with local Scripture/source appendices, all required assets/fonts, visible source/deferred/visual limits, actual offline desktop/mobile checks and independent layout review. Do not register an incomplete book, invoke the full-edition builder, alter historical evidence or begin later chapters/PDF/other-book production/integration/release. A working browser must actually be verified; do not turn a missing executable into PASS. Preserve all ten deferred findings, all six separate private-copy gaps, immutable KJV, canonical IDs and frozen archives. New authorized missing evidence takes bounded canonical priority. Do not assume a prior filesystem, MacBook, cache or worker or repeat unchanged failed access searches. Publish and verify the coherent checkpoint and exact delivery, update all six continuity fields, stop, and automatically provide the next-chat prompt.
+> Continue detailed chapter expansion for Bible Study Guide in bentlema/bible-study-guide. Mark's current priority is chapter production across all Bible books; navigation, full teacher-series comparisons, second-copy archive work and new reading-edition/integration work are deferred. Inspect live main, PRs, all branches and advertised refs, recent commits, every actual worktree registration and local changes. Preserve newer work, retained siblings, unavailable registrations and all unrelated changes. Read current-main AGENTS/context/status/workflow/plan, CHAPTER-EXPANSION-PRIORITY, the latest coordinator handoff and explicit range-validation instructions, then actual manuscripts/audits/research/handoffs from the live book branches. Resume only the exact next manuscript batch recorded in the latest handoff; establish actual successor/start/worktree/owned paths before editing. Read every assigned KJV verse and used cross-reference, write substantive studies, validate exact coverage/references/records with the existing resolver and range validator, obtain a separate scoped content review, then publish coherent source with inspected expected heads and force disabled. Keep planned visuals honestly planned, preserve separate Visual Bible/map work, and never claim unperformed teacher or browser review. Preserve all previous content/assets/artifacts, deferred findings, private-copy gaps, immutable KJV and canonical IDs. Update all six continuity fields, record actual published checkpoints and the next bounded chapter range, stop, and automatically provide a ready-to-paste next-chat prompt. Checkpoints are references, never reset instructions.
 
 For an assigned book:
 

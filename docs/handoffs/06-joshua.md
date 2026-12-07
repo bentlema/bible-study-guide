@@ -1,3 +1,362 @@
+# Joshua 21–24 · published source studies
+
+Read how the tribes provide forty-eight cities for Levi, how a delegation uncovers the purpose of an altar by Jordan, and how Joshua calls Israel to answer for its worship. The closing studies hold together the LORD’s fulfilled word, the remaining nations and the covenant witness at Shechem.
+
+**Chapter studies**  [21](https://github.com/bentlema/bible-study-guide/blob/a187dee10c2ce01bf6b44bade97e4bec50ccd8e8/source/joshua-chapters/21.md) · [22](https://github.com/bentlema/bible-study-guide/blob/a187dee10c2ce01bf6b44bade97e4bec50ccd8e8/source/joshua-chapters/22.md) · [23](https://github.com/bentlema/bible-study-guide/blob/a187dee10c2ce01bf6b44bade97e4bec50ccd8e8/source/joshua-chapters/23.md) · [24](https://github.com/bentlema/bible-study-guide/blob/a187dee10c2ce01bf6b44bade97e4bec50ccd8e8/source/joshua-chapters/24.md)
+
+The four studies cover 128 verses and include 32 questions. The source reviewer, `/root/review_jos`, checked the manuscripts, five data fragments, handoff and their Scripture support. Six corrections distinguish the delegation’s accusation from the builders’ explanation of the altar, identify the people as the hearers of Joshua’s statement about the stone, and distinguish the two named witnesses from the written covenant record. The plans now anchor the Gilead hearing and leave room for the later charge at Shechem. The audit identifies the men who returned to share the spoil. The focused validator checked 446 reference strings. The publication readback matched both checks across all ten files.
+
+| Publication | Identity |
+|---|---|
+| Book branch | `book/06-joshua` |
+| Source commit | [a187dee10c2c](https://github.com/bentlema/bible-study-guide/commit/a187dee10c2ce01bf6b44bade97e4bec50ccd8e8) |
+| Parent | `85b130da50b5ed03e7e9d1972bea59af6c5a749c` |
+| Full tree | `0804ae4d52f1d7e88ee7806193defc60f9ad1ca2` |
+
+[Complete author handoff](https://github.com/bentlema/bible-study-guide/blob/a187dee10c2ce01bf6b44bade97e4bec50ccd8e8/docs/handoffs/06-joshua.md) · [Source review and publication evidence](../qa/chapter-expansion-21-24-2026-12-07.json)
+
+---
+
+# Joshua 17–20 publication snapshot
+
+The four studies cover 106 verses and contain 32 study questions. Each chapter opens directly on the published book branch. [17](https://github.com/bentlema/bible-study-guide/blob/85b130da50b5ed03e7e9d1972bea59af6c5a749c/source/joshua-chapters/17.md) · [18](https://github.com/bentlema/bible-study-guide/blob/85b130da50b5ed03e7e9d1972bea59af6c5a749c/source/joshua-chapters/18.md) · [19](https://github.com/bentlema/bible-study-guide/blob/85b130da50b5ed03e7e9d1972bea59af6c5a749c/source/joshua-chapters/19.md) · [20](https://github.com/bentlema/bible-study-guide/blob/85b130da50b5ed03e7e9d1972bea59af6c5a749c/source/joshua-chapters/20.md)
+
+Joshua 17–20 traces Zelophehad’s daughters receiving their inheritance, the written survey at Shiloh, the tribal allotments and Joshua’s own city, and the six cities of refuge. Three corrections clarified the daughters’ prior grant, the single land description divided into seven parts, and the difference between a boundary assigned to Benjamin and evidence of occupation.
+
+The final source review by `/root/joshua_review` and the focused validator both match the ten published inputs. The validator checked 396 reference strings and mapped and audited all 106 assigned verses. [Batch review and publication evidence](../qa/chapter-expansion-17-20-2026-12-07.json)
+
+| Git record | Verified identity |
+|---|---|
+| Source commit | [85b130da50b5](https://github.com/bentlema/bible-study-guide/commit/85b130da50b5ed03e7e9d1972bea59af6c5a749c) |
+| Parent | `cf92f93a4631b8b72989c48db44e81d38cea74a2` |
+| Full tree | `133169adc3a0ae6db963e60b11e0240801d39d17` |
+
+## Author handoff at source freeze
+
+The author’s dated record follows. The publication above completes the later Git step. Earlier publication snapshots follow the author record.
+
+# Joshua 17–20 manuscript handoff
+
+December 7, 2026 (America/Boise). The four Joshua studies cover the Manassite inheritance, the Shiloh survey and Benjamin, the six remaining lots, and the appointment of the refuge cities. The [batch evidence on main](https://github.com/bentlema/bible-study-guide/blob/main/docs/qa/chapter-expansion-17-20-2026-12-07.json) records the separate final review, validation, and publication identities.
+
+## 1. Starting point and ownership
+
+The Joshua author for this range was `/root/joshua_author`. The independent Joshua content reviewer was `/root/joshua_review`. The coordinator was `/root`. Before editing, the author verified the clean branch `expand/joshua-17-20` at `cf92f93a4631b8b72989c48db44e81d38cea74a2` in `/workspace/scratch/acac0192d54f/chapter-expansion-17-20/joshua`. Current-main authority was `86709df26adce47027429c1d82810e6d69377b39`. These identities describe the inspected start. The coordinator retains the separate live-ref and preservation observations.
+
+The author’s ten paths were the four manuscripts `source/joshua-chapters/17.md` through `20.md`, the five `source/data/` fragments `joshua-audit-17-20.json`, `research-joshua-17-20.json`, `prophecy-joshua-17-20.json`, `artwork-plan-joshua-17-20.json`, and `visuals-joshua-17-20.json`, and this book handoff. The full earlier author handoff follows as an exact byte suffix.
+
+## 2. Completed source
+
+| Chapter | Assigned verses | Complete Markdown words | Study questions |
+|---|---:|---:|---:|
+| 17 | 18 | 2,443 | 8 |
+| 18 | 28 | 2,514 | 8 |
+| 19 | 51 | 2,909 | 8 |
+| 20 | 9 | 2,711 | 8 |
+| **Total** | **106** | **10,577** | **32** |
+
+The maps give single coverage of each chapter. The initial audit records 25 distinct passage units and individually lists all 106 verses. Four proposed register items cover Joshua’s forward-looking charge, Simeon’s lands in relation to Jacob’s words, northern tribal geography in later prophecy, and the bounded comparison of refuge and priesthood. P0254 and P0862 remain existing canonical entries. Four opening paintings and two teaching diagrams are planned. No assets were generated.
+
+The author ran the unchanged current-main validator with explicit `--root`, `--book Joshua`, and `--chapters 17-20`. It passed with 106 expected, mapped, and audited verses, 396 reference strings, and zero issues. Reports remained outside the checkouts. The author check is structural. The separately attributed review, final ten-file identities including this handoff, and publication readback belong to the coordinator’s batch evidence.
+
+## 3. Review and preserved limits
+
+The independent reviewer actually read the four manuscripts, all 32 questions, and the 332 assigned and supporting verses. Three minor manuscript findings were corrected: wording of the daughters’ claim in chapter 17, the counted tribes and single seven-part description in chapter 18, and allotment rather than completed occupation for Benjamin in chapter 19. The reviewer verified those corrections. The author also simplified the incidental Issachar list count and corrected reference punctuation. These editorial and mechanical details are separate from the independent findings. The same reviewer subsequently read the five complete fragments and this additive handoff, checked both proposed register links, all six visual plans, and the prior handoff suffix, and found no further defect. The separate source-content review passed with three resolved minor findings and zero unresolved new findings. Final binding and publication readback are recorded in batch QA.
+
+The historical JOS-REVIEW-005/006 remain minor and deferred, including the Rahab reception/sending and chronological qualifications documented below. Historical reviews and comparison scopes remain dated to their own batches. Six earlier private bundles retain the gap for a second independent durable copy, with all fully_preserved flags false. Earlier assets and readers retain their acceptance scope. The navigation candidate remains unaccepted with its separate gates deferred.
+
+## 4. Editorial decisions
+
+The proposed calculation of ten portions in Manasseh is labeled inference. The text’s own place relationships and totals are distinguished from modern site identification or complete possession. Benjamin’s public allocation and household city lists need not decide the immediate control of each settlement. The KJV wording about Judah upon Jordan remains visible as a geographical difficulty. No precise synchronization is supplied for Leshem and Laish. Matthew’s express fulfillment concerning Jesus’ Galilean ministry applies Isaiah’s oracle to the region of Zebulun and Naphtali. Joshua’s allotments provide geographical context.
+
+The refuge study distinguishes initial admission, congregation judgment, qualified residence and return home. The stranger’s access is explicit. The comparison with Christ is grounded in Hebrews’ own argument about promise, hope, and the Son’s enduring priesthood. A mortal priest’s death in the law is not classified as an explicitly stated sacrifice for a particular slayer.
+
+## 5. Actual sources and evidence scope
+
+The author read Joshua 17:1-20:9 and all used supporting passages, including proposal and visual-plan anchors, through the existing authoritative resolver. The verified Windows-1252 source SHA-256 is `ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5`. The [research fragment](https://github.com/bentlema/bible-study-guide/blob/85b130da50b5ed03e7e9d1972bea59af6c5a749c/source/data/research-joshua-17-20.json) lists all 106 assigned and 226 unique supporting verses by their exact ranges. There was no new external teacher, original-language, archaeological, cartographic, or legal research.
+
+The prior manuscripts, audit/research/proposal/visual records, review/comparison evidence, accepted asset records and earlier author handoff were consulted on the Joshua source branch for continuity. Governing instructions, batch QA, and the publication snapshots were consulted on current main. Earlier review evidence and private source locators remain below within their original scopes.
+
+## 6. Publication and next bounded range
+
+Publish the reviewed ten-file source tree to the inspected Joshua branch with expected-head checking and force disabled, then verify the actual parent, full tree, and all ten blobs. The coordinator’s main-branch snapshot and QA provide those post-publication identities. The next manageable Joshua range is 21–24 alongside Numbers and Deuteronomy 21–24. The present assignment stops at the 17–20 source checkpoint. HTML/PDF production, new illustrations, teacher-series review, canonical integration, and navigation remain separate work.
+
+---
+
+## Earlier book handoff preserved in full
+
+---
+
+# Joshua — reviewed chapters 13–16 publication snapshot
+
+**2026-12-07 (America/Boise): published source, independently reviewed and validated.** The four new studies contain **11,369 words, cover all 121 assigned verses and include 32 questions**. Actual manuscript and fragment source is on `book/06-joshua`; main holds this publication snapshot and [batch QA](../qa/chapter-expansion-13-16-2026-12-07.json).
+
+- Published commit: [`cf92f93a4631b8b72989c48db44e81d38cea74a2`](https://github.com/bentlema/bible-study-guide/commit/cf92f93a4631b8b72989c48db44e81d38cea74a2).
+- Actual parent: `d3bc4037524f27712c675c8593e50712f21a1d1d`.
+- Complete tree: `27c17c1161b1cdcea67b5a0d36310bdbf25f87c9`.
+- Original author: `/root/author_joshua_13_16`; separate source-content reviewer: `/root`.
+- Actual review reading: 121 assigned + 320 supporting = 441 unique verses, plus all four complete manuscripts, five fragments and the current additive handoff.
+- Focused validator: PASS, 121 mapped/audited verses, 503 reference strings, zero issues. Independent review has zero unresolved new findings.
+- Publication used the inspected expected head with force disabled. The full tree and all ten reviewed file/blob/byte identities were read back and matched. No additional local metadata-sibling commit was created.
+
+**Joshua 17–20 is the next recorded source range; it has not begun.** New register entries remain proposals and visual entries remain plans. The source has no newly assembled HTML/PDF reader. Historical review findings, teacher-access limits, private-copy gaps and navigation gates are unchanged.
+
+## Original author’s reviewed source checkpoint
+
+The author record below was frozen before publication, so its pending-publication wording describes that earlier checkpoint. The actual published identities above and coordinator QA govern current status. Its text is retained without changing attribution. The complete earlier main publication snapshot follows afterward as an exact byte suffix.
+
+# Joshua — chapters 13–16 source expansion handoff
+
+Last updated: 2026-12-07 (America/Boise). **Four substantial source manuscripts and five fragments are complete and have passed focused structural validation and separate source-content review by `/root`. All four manuscripts, five fragments, the current additive handoff, and all 441 assigned/supporting verses were actually read. Both minor independent findings are resolved, with zero unresolved new content findings. Final exact-input readback and source publication remain pending at this reviewed source checkpoint.** Two minor independent findings have been corrected: supporting-reading completeness by actual additional reading, and a contextual audit anchor by adding the already-read lower-Bethhoron reference. Source publication has not yet occurred in this author checkpoint. Current final review and publication belong to the [batch QA on main](https://github.com/bentlema/bible-study-guide/blob/main/docs/qa/chapter-expansion-13-16-2026-12-07.json).
+
+Mark's active priority is detailed chapter expansion throughout the Bible. The [current-main chapter contract](https://github.com/bentlema/bible-study-guide/blob/main/docs/CHAPTER-EXPANSION-PRIORITY.md) supersedes obsolete navigation-first scheduling without accepting the deferred navigation candidate or waiving its gates. The entire earlier author handoff follows as an exact byte suffix, with its historical status preserved.
+
+## 1. Starting version and exact ownership
+
+- Actual author and sole Joshua editor: `/root/author_joshua_13_16`. Coordinator and separate Joshua source-content reviewer: `/root`.
+- Inspected clean start: `d3bc4037524f27712c675c8593e50712f21a1d1d`; actual branch `expand/joshua-13-16`; isolated worktree `/workspace/scratch/d352085e9bfb/chapter-expansion-13-16/joshua`.
+- Governing main was `4854eb4256600c6d09f02cbaf6fc44cf3026a227`. The author read current AGENTS, priority, context, status, workflow, plan, coordinator and publication-snapshot requirements; the explicit range-validation and teacher-comparison evidence contracts; actual earlier Joshua manuscripts and source/review/comparison/plan records; and accepted-asset metadata. Reading metadata is not a new visual inspection or renewed teacher comparison.
+- Before edits, the coordinator's ownership record and the author's actual acknowledgment recorded the successor, start, branch, clean state, owned paths, acceptance scope, immutable source identity, and actual reading. Previous environment counts were not adopted as fresh observations. The coordinator retains the live-ref, old-workspace availability, and new-clone preservation inventory.
+- Exact ten-path ownership: `source/joshua-chapters/13.md`, `14.md`, `15.md`, `16.md`; `source/data/joshua-audit-13-16.json`, `research-joshua-13-16.json`, `prophecy-joshua-13-16.json`, `artwork-plan-joshua-13-16.json`, `visuals-joshua-13-16.json`; and this additive `docs/handoffs/06-joshua.md`. Shared implementation, canonical registers/IDs, earlier chapters and records, assets, editions, archives, and Visual Bible/map work remain outside the assignment.
+
+## 2. Completed source work and current evidence
+
+| Chapter | Title | Assigned verses | Complete Markdown words | Questions |
+|---|---|---:|---:|---:|
+| 13 | The Inheritance Assigned and the Land Still Remaining | 33 | 2,819 | 8 |
+| 14 | Caleb Receives the Inheritance Long Promised | 15 | 2,789 | 8 |
+| 15 | Judah's Boundaries, Caleb's Family, and an Unfinished Possession | 63 | 3,128 | 8 |
+| 16 | Ephraim's Inheritance and the Canaanites Left in Gezer | 10 | 2,633 | 8 |
+| **Total** | **Four new studies** | **121** | **11,369** | **32** |
+
+Word counts are whitespace-delimited tokens in complete Markdown, including reading maps, tables, questions, references, and notes. The studies provide full single-coverage reading maps, developed exposition, difficult-passage discussions, checked supporting passages, explicit-text/NT-interpretation/type/inference distinctions, and honest source notes.
+
+The initial author audit accounts for every assigned verse and records twenty classified passages. Three local register proposals concern the remaining-land assurance, Caleb's recalled promise, and the narrated grant. Existing P0687, P0694, and P0695 are named only for possible contextual relationships; their canonical identities and primary references are unchanged. No new canonical entry is integrated. Chapters 15–16 explain why their lists, family provision, and incomplete-possession notices do not require a manufactured direct prediction.
+
+Four opening-painting plans remain explicitly **planned**. Eventual reader filenames would be `assets/paintings/joshua-13.jpg` through `joshua-16.jpg`, with corresponding `joshua-13.png` through `joshua-16.png` master conventions. Two prospective diagram paths are recorded before production: `assets/joshua-13-16-inheritance-and-possession.svg` and `assets/joshua-15-city-groups.svg`. They are textual comparison/list aids, not new maps. No image generation, master, JPEG, SVG, rendering, screenshot, visual acceptance, or private-bundle creation occurred.
+
+Focused validation used unchanged current-main `validate-pilot.mjs` with explicit `--root`, `--book Joshua`, and `--chapters 13-16`; reports remained outside all checkouts. Final author result after review corrections and status metadata: **PASS**, 121 expected/mapped/audited verses, 503 reference strings, zero issues. Raw report SHA-256: `7bc861a276619b14de76897b7397e1b9c1574352aee8864b3d9b9f7e5330e864`. A separate task-local coverage scan compared 596 explicit citation occurrences with the 441 unique verses in the actual author reading declaration: **PASS**, no missing declared verse. These are distinct source checks, not a summed acceptance-test total and not proof of interpretive accuracy.
+
+The separate reviewer `/root` read all four complete manuscripts and 121 assigned plus 320 supporting verses, 441 unique. JOS-13-16-REVIEW-001 identified that chapter 13's general reference to the earlier royal inventory required the western portion of Joshua 12 as well as its eastern introduction. The author actually read Joshua 12:7-24 and included those passages in the final source inventory; the reviewer verified the added reading. JOS-13-16-REVIEW-002 requested an explicit Joshua 16:3 contextual reference for the upper/lower Bethhoron comparison in the Joshua 16:5-8 audit entry. That reference was added without changing the primary range, and it was already within actual assigned reading. The author's separate coverage pass also narrowed an incidental general Genesis 49 reference to the actual Judah oracle, Genesis 49:8-12, matching its discussion and actual reading. The separate reviewer has completed the five-fragment and additive-handoff review and verified both corrections plus the author clarification. Source-content review passed with zero unresolved new findings. Final exact-input identity readback and publication remain separately pending at this reviewed source checkpoint; neither follows merely from structural PASS.
+
+## 3. Outstanding work and retained limits
+
+Separate source-content review is complete. Bind its final status metadata and validation to exact final inputs, then publish only after the coordinator's expected-head verification. This reviewed source checkpoint does not yet certify publication. Joshua 17–20 is recorded as the next manageable manuscript range and has not begun.
+
+Historical JOS-REVIEW-005/006 remain minor/deferred. Preserve the Rahab reception/sending distinction and unestablished spy-dispatch chronology; this batch does not reopen or resolve those issues. Other books' historical findings, including major NUM-REV-006, retain their original status and severity. The present source review and its minor findings are a separate scope, never additions to the historical 432-verse ledger.
+
+The original Numbers 1–4 reader remains accepted and unchanged. Its ZIP SHA-256 is `ac289a5c5e5cfdedfa1a1cba667feefadcdb2de9156cb8df93b7f08e6d202de6`. The navigation candidate remains deferred and unaccepted with runtime, layout, and relocated-output gates unmet. No browser restriction was retried or bypassed.
+
+All six private bundles retain their second independent durable-copy gaps and false `fully_preserved` flags. No private copy was retrieved, renewed, or declared backed up by this source batch. Complete-book editorial approval, full teacher-series comparison, painting/diagram production, HTML/PDF readers, canonical integration, and integrated release remain later milestones.
+
+## 4. Editorial decisions and their grounds
+
+| Decision | Ground and limitation |
+|---|---|
+| Distinguish divine gift, royal defeat, allotment, tribute, and completed occupation. | Joshua 13:1,13; Joshua 15:63; Joshua 16:10 retain unfinished possession beside real victories and grants. |
+| Keep the Gad/Ammon question explicit. | Joshua 13:25 and Deuteronomy 2:19,37 are both retained; no invented parcel history or unreviewed geographical solution is asserted. |
+| Preserve Levi's distinct inheritance and actual material provision. | The LORD/offerings formulations stand with Numbers 35:1-8 and Joshua 14:4; no homelessness claim or universal property prohibition follows. |
+| Read Caleb's numbers and genealogy with their stated limits. | Forty, forty-five elapsed years, and eighty-five are explicit; a complete campaign calendar and full Kenezite genealogy are not newly established. His vigor is not a universal health promise. |
+| Keep Hebron's different allocations visible. | Joshua 21:11-13 distinguishes city/suburbs from Caleb's fields and villages. |
+| Preserve Judah's city totals and unresolved counting questions. | Joshua 15:32,36 retain twenty-nine and fourteen. No silent text correction, invented category, or asserted Simeonite subtraction resolves them. |
+| Avoid unsupported symbolic readings of family and territorial details. | Achsah's springs are practical provision; boundaries and city totals are not unstated prophetic codes. Othniel's kinship wording is preserved without a claimed new grammatical study. |
+| Ground Messianic connections in explicit later texts. | Genesis 49:8-12, Matthew 1:1-6, and Hebrews 7:13-17 establish Judah's wider royal/Messianic setting; Hebrews 4 and inheritance passages supply explicit Christian connections. |
+| Preserve ancient covenant subjects in Christian application. | Israel's territorial commission is not converted into private modern expulsion; Ephesians 6:10-18 and Romans 12:17-21 govern the stated Christian application. |
+
+## 5. Sources actually read and their limits
+
+The immutable Windows-1252 KJV remains SHA-256 `ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5`. Research record `JOS-13-16-KJV` identifies the actual 2026-12-07 author reading: Joshua 13:1-16:10 plus every supporting passage used, 441 unique verses in total. Text was emitted and actually read through the existing current-main authoritative resolver and KJV bundle; no shared parser change was made.
+
+The source inventory includes the additional actual reading of Joshua 12:7-24 prompted by the reviewer. Individual and combined ranges are retained as read, with unique counts computed through the authoritative resolver rather than by inventing a second reference parser. The historical author, comparison, reviewer, and asset-production identities remain intact in the earlier exact suffix and preserved files.
+
+No new Breaker, Missler, Morris, or CMI attribution is claimed. No teacher media/captions/handbook/full-series acquisition, original-language analysis, manuscript-witness collation, archaeological report, modern survey, or Egyptian chronology was reviewed. Earlier source locators, reviewed selections, caption qualifications, and access gaps remain exactly where their historical records place them.
+
+## 6. Next action and stop boundary
+
+Finish the exact final input binding for the completed independent source-content review, then let the coordinator publish the reviewed source tree to the actual live `book/06-joshua` head with expected-head verification and force disabled. Verify the actual published parent, complete tree, and final blobs. Main receives the publication snapshot and batch QA; actual manuscripts remain on the book branch.
+
+Stop after this bounded batch's actual review, publication, and handoff. Record Joshua 17–20 without beginning it. Automatically provide a ready-to-paste next-chat prompt at completed-milestone handoff, including actual latest checkpoints, required authority and source records, live branch/PR/ref/worktree inspection, preservation gaps, exact next ownership, and this prompt-at-completion requirement. Historical checkpoints are references, never reset targets.
+
+---
+
+## Earlier author handoff — exact bytes preserved below
+
+The complete earlier handoff follows unchanged. Its pending statements and next actions describe their historical checkpoints and do not override the current main authority or the new dated record above.
+
+---
+
+## Earlier checkpoint — complete bytes preserved below
+
+The complete earlier file follows unchanged. Its milestone counts, availability observations and then-current next actions are historical. The dated checkpoint above governs this continuation; substantive preservation and acceptance requirements remain in force.
+
+# Joshua — current publication snapshot for chapters 9–12
+
+**2026-12-06 (America/Boise): reviewed source published.** Four substantial studies, 117 assigned verses, 11,176 words and 32 questions are published on `book/06-joshua` at [d3bc4037524f27712c675c8593e50712f21a1d1d](https://github.com/bentlema/bible-study-guide/commit/d3bc4037524f27712c675c8593e50712f21a1d1d).
+
+- Actual published parent / inspected expected head: `a43b7a497e9c1960624551d2e839bb778f047274`.
+- Actual published tree, equal to the complete locally reviewed tree: `3607e0591bd09ddea16d6c307575a17a011e90da`.
+- Expected-head update used `force: false`; remote branch, parent, full tree and all ten reviewed file/blob identities were read back.
+- Separate source-content review: **PASS**, reviewer `/root`, 508 unique assigned/supporting verses actually read, 3 minor new findings resolved, zero unresolved new content findings.
+- Final current-main validation: **PASS**, 117 expected/mapped/audited verses, 536 reference strings, zero issues. [Exact QA and final input identities](../qa/chapter-expansion-09-12-2026-12-06.json).
+- All 657 protected files and the complete older source handoff suffix remain unchanged. Actual source is on the book branch; this main file is a publication snapshot.
+- No additional local metadata sibling was created: the reviewed tree was published directly, and the actual API commit was retained locally. All earlier recorded sibling identities and current object-access gaps remain in QA.
+
+The latest source-only milestone does not complete Joshua, produce new artwork/HTML/PDF, integrate canonical proposals or accept navigation. **Joshua 13–16 is the next recorded range and has not begun.**
+
+## Author checkpoint at reviewed-source freeze
+
+The following new author handoff was preserved as reviewed, including its prepublication language. Final readback and source publication are now complete as recorded above; pending statements within that historical checkpoint do not undo this publication receipt.
+
+# Joshua — chapters 9–12 source expansion handoff
+
+Last updated: 2026-12-06 (America/Boise). **Four substantial chapter manuscripts and their five source fragments are complete, and separate source-manuscript content review has passed. Three minor citation/reading-completeness findings were corrected, with no unresolved new content finding. Final exact-input readback and source publication are pending at this reviewed source checkpoint.** Current review and publication status belongs to the [batch QA on main](https://github.com/bentlema/bible-study-guide/blob/main/docs/qa/chapter-expansion-09-12-2026-12-06.json). This is a bounded source-manuscript milestone.
+
+Mark's current priority is detailed chapter expansion across the Bible. The [current-main priority contract](https://github.com/bentlema/bible-study-guide/blob/main/docs/CHAPTER-EXPANSION-PRIORITY.md) supersedes older navigation-first scheduling and the former chapter-5+ boundary. Historical handoffs below retain their complete original bytes and their then-current status; those completed-task boundaries do not override current main. Navigation acceptance requirements remain intact.
+
+## 1. Starting version
+
+- Actual author and sole book editor: `/root/expand_joshua_09_12`. Coordinator and separate content reviewer: `/root`.
+- Inspected clean book start: `a43b7a497e9c1960624551d2e839bb778f047274`; actual branch `expand/joshua-09-12`; isolated worktree `/workspace/scratch/90404aab7559/chapter-expansion-09-12/joshua`.
+- Current shared authority was read from main `d2ef71571dc5bf07f939b77b6b4346dbd3c9dcc1`, including the priority, project context, workflow, plan, validation instructions, coordinator handoff and publication snapshots. Actual earlier Joshua manuscripts, records, reviews, comparisons, plans, accepted-asset evidence and handoff came from the inspected book branch. Older shared documents on that book branch do not replace current-main authority.
+- Before edits, the outside-checkout author acknowledgement recorded the actual successor, HEAD, branch, clean status, worktree, exact ownership, immutable source identity and acceptance scope. Published checkpoints remain references, never reset targets. The coordinator owns global live-ref and worktree preservation evidence; no earlier environment's availability counts are reasserted here.
+- Exact ownership: `source/joshua-chapters/09.md` through `12.md`; `source/data/joshua-audit-09-12.json`, `research-joshua-09-12.json`, `prophecy-joshua-09-12.json`, `artwork-plan-joshua-09-12.json`, `visuals-joshua-09-12.json`; and this additive `docs/handoffs/06-joshua.md`. All earlier manuscripts, shared implementations, canonical records, assets, archives, editions and other work remain outside this ten-path scope.
+
+## 2. Completed work
+
+| Chapter | Title | Assigned verses | Manuscript words | Study questions |
+|---|---|---:|---:|---:|
+| 9 | A Deceptive Embassy and an Oath That Must Be Honored | 27 | 2,463 | 8 |
+| 10 | The LORD Fights for Israel | 43 | 2,910 | 8 |
+| 11 | The Northern Kings and the Rest Given After War | 23 | 2,989 | 8 |
+| 12 | The Kings Remembered and the Inheritance Given | 24 | 2,814 | 8 |
+| **Total** | **Four new chapter studies** | **117** | **11,176** | **32** |
+
+Word counts use whitespace-delimited tokens in complete Markdown, including reading maps, tables, questions, references and notes. Each chapter supplies complete verse coverage, substantial exposition, difficult-passage treatment, distinctions among textual claims and later interpretation, checked supporting references, useful questions and honest source notes.
+
+The initial author audit accounts for all 117 assigned verses and includes 19 substantive passage classifications. Five local register proposals distinguish the human Gibeonite oath, two direct divine assurances, Joshua's encouragement to the captains, and fulfillment/rest testimony. Existing P0692, P0693 and P0694 are identified for proposed refinement or contextual linking while preserving their canonical identities and primary-reference distinctions. Chapter 12's retrospective inventory is explained without inventing a new direct prediction. No proposal has been integrated into the canonical register.
+
+Four chapter-painting plans and one teaching-diagram plan are explicitly **planned**. The prospective assets are `assets/paintings/joshua-09.jpg` through `joshua-12.jpg` and `assets/joshua-09-12-promises-and-fulfillment.svg`. These paths identify future outputs only; no new master, JPEG, SVG, render, browser view or acceptance evidence exists.
+
+Focused validation used the unchanged current-main `validate-pilot.mjs` with explicit `--root`, `--book Joshua` and `--chapters 9-12`, retaining reports outside the checkout. Final author validation after the review corrections: **PASS**, 117 expected/mapped/audited verses, 536 reference strings checked, zero issues. The raw `pilot-joshua-9-12.json` report SHA-256 at this checkpoint is `ee4adfeb7f853ddc02a34426d1462b31bf7d94290697827742794cb4f5dc368e`. A separate task-local citation-coverage check passed for 663 scanned occurrences against the declared actual-reading ranges. Structural validation and source-coverage comparison do not themselves establish interpretive accuracy, teacher comparison, visual acceptance or a complete reading edition.
+
+Separate source-manuscript content review by `/root`, dated 2026-12-06, has read the four complete manuscripts and their supporting passages plus all five substantive source fragments. It identified three minor citation/reading-completeness findings: the Rahab comparison needed Hebrews 11:31 and James 2:25; the comparison with the earlier Ai king needed Joshua 8:29; and the Jericho/Ai burning comparison needed Joshua 6:24 and Joshua 8:28, including an added actual reading of Joshua 8:28. All three were corrected and the reading/source records updated. No substantive interpretive defect was reported, and no new content finding remains unresolved. Final exact-input readback remains to be bound to the coordinator's dated QA and publication evidence. Source-manuscript content review remains distinct from teacher comparison, visual acceptance and complete-book editorial approval.
+
+## 3. Outstanding work
+
+- Separate source-manuscript content review and the corrected-source focused validation are complete. The coordinator must bind final exact-input readback and expected-head publication to those reviewed identities. Source publication does not produce a reader or complete Joshua.
+- Joshua 13–24 remains undrafted in this isolated book source. The next manageable proposed range is Joshua 13–16, recorded only and not begun.
+- Full teacher-series acquisition/comparison, new artwork production/review, navigation work, HTML/PDF production, private second-copy work, canonical aggregate updates, complete-book integration and an integrated release remain deferred outside this assignment.
+- JOS-REVIEW-005 and JOS-REVIEW-006 remain minor/deferred. Historical totals remain 13 resolved / ten deferred / zero blocking across the original 432-verse scope. Numbers NUM-REV-006–011 and Deuteronomy DEU-REV-005/006 retain their exact earlier severities and status; NUM-REV-006 remains major. The new citation corrections are not added to or substituted for that historical ledger.
+- All six private bundles retain their exact historical locators, coverage/access qualifications and second-independent-durable-copy gaps; every `fully_preserved` flag remains false. No private source or visual bundle was newly retrieved, restored or compared for this batch.
+- The original accepted Numbers 1–4 reader remains unchanged, including ZIP SHA-256 `ac289a5c5e5cfdedfa1a1cba667feefadcdb2de9156cb8df93b7f08e6d202de6`. The separate navigation candidate remains deferred and unaccepted, with runtime, layout and relocated-output gates unmet. No browser security restriction was retried or bypassed.
+
+## 4. Editorial decisions
+
+The Gibeonite account distinguishes genuine reports of the LORD's acts from the deceptive claim of distant origin. The narrator's criticism of Israel's failure to seek counsel is explicit; a hypothetical consultation procedure is not reconstructed. The leaders' human oath binds them to preserve life despite the deception, with the later Saul/Gibeonite judgment cited within its own narrative scope. This does not turn every rash oath into authorization for further evil. Gibeonite service is not described as priestly appointment or proof of every inhabitant's conversion. Rahab's commended reception and sending of messengers remain distinct from blanket moral approval; earlier chronological uncertainty is retained.
+
+The southern chapter treats the sun and moon passage as the narrated extraordinary divine intervention, without an invented astronomical mechanism, exact modern duration, external scientific confirmation or identification of an extant Jasher edition. The five kings' execution precedes their hanging, as the text states. Lachish is taken on the second day; Gezer's king brings a relief force, which does not by itself assert that Gezer's city fell in that same episode. Summaries and repeated Gilgal notices do not yield a certain continuous diary. Conquest severity is stated plainly within the bounded covenant commission, with no modern religious-conquest mandate.
+
+The northern chapter keeps the next-day Merom assurance distinct from the long wider campaign. The command concerning horses and chariots is explicit; a dependence-on-God explanation is identified as contextual inference. Hazor's burning is distinguished from the other northern cities. Divine hardening is retained without claiming a complete philosophical explanation or an individual eternal verdict. Anakim qualifications, coastal exceptions, Caleb/Othniel accounts, remaining-land notices and the book's actual gift of rest are read together without invented dates or a forced sequence.
+
+The concluding inventory contains two eastern rulers under Moses and thirty-one western royal entries under Joshua. The latter count is not a combined east/west total, a census of towns or inhabitants, a modern political map, or a prediction timetable. The exact western list is tabulated by verse. Defeating a named king does not prove permanent occupation of every associated town. Later New Testament rest and resurrection connections are explicitly distinguished from unasserted individual-king types, while the KJV's “Jesus” in Hebrews 4:8 is explained from its Joshua/rest context.
+
+## 5. Source records
+
+`JOS-09-12-KJV` records the author's actual reading of Joshua 9:1–12:24 and every supporting passage used: **117 assigned plus 391 supporting unique verses, 508 unique verses in total**. Exact ranges are in `source/data/research-joshua-09-12.json`; overlapping narrower and complete-chapter readings are deduplicated in that total. The authoritative unchanged current-main resolver supplied the verse text from the bundled KJV data, checked against the supplied Windows-1252 corpus identity.
+
+Immutable KJV SHA-256: `ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5`.
+
+Earlier manuscript, audit, research, register, comparison, review, plan and accepted-asset records were read for continuity. Their original private teacher content was not newly accessed. No teacher recording, audio/video, captions, handbook, complete session/series, external Jasher text, original-language resource, astronomical study, archaeological report or modern geographical survey was reviewed for this new range. No new teacher comparison, source consensus or source-acquisition coverage is claimed. Existing source locators, limitations and gaps remain unchanged.
+
+The source-reading declaration, initial author audit, separate content review, structural validation, proposed register changes, visual plans and publication are separate evidence scopes. The current-main batch QA and this current handoff record the later review/publication disposition; historical pending language in older handoffs remains historical.
+
+## 6. Next action
+
+The coordinator must finish the final exact-input readback for the passed separate content review, verify final focused validation without modifying the shared parser, publish the reviewed source to the actual live `book/06-joshua` using expected-head verification with force disabled, and record actual publication commit/parent/tree plus retained reviewed sibling identities on main. Inspect and preserve newer concurrent work, all original heads and retained siblings, all registrations and metadata including unavailable worktrees, changed-file bytes/statuses, other remote heads, tags and historical PR refs. Do not prune or reconstruct missing worktrees. Preserve the separate Painted Atlas PR and all Visual Bible/map work without merging or altering them in this chapter batch.
+
+Stop after the bounded Joshua 9–12 review, source publication and handoff within the coordinated three-book batch. Record **Joshua 13–16** as the next manageable source range, subject to fresh live-state inspection and current-main assignment; it has not begun. Do not silently resume a deferred task or produce a new reading edition. At the completed milestone, the coordinator must automatically supply a ready-to-paste next-chat prompt carrying actual latest checkpoints, current authority, preservation requirements and the same prompt-at-completion instruction.
+
+---
+
+## Historical handoffs — preserved verbatim
+
+---
+
+## Earlier main publication snapshots — preserved verbatim
+
+The complete earlier file follows unchanged. Its milestone counts and then-current next actions are historical; the current checkpoint above governs this continuation. Substantive preservation and acceptance requirements remain in force.
+
+# Joshua — current source publication snapshot
+
+**Published chapters 5–8 source milestone, 2026-12-05 (America/Boise).** Actual source is on [`book/06-joshua`](https://github.com/bentlema/bible-study-guide/tree/book/06-joshua), published commit [a43b7a497e9c1960624551d2e839bb778f047274](https://github.com/bentlema/bible-study-guide/commit/a43b7a497e9c1960624551d2e839bb778f047274), parent `a0fb8b249a2bc5c49d1815b0112e6611de164475`, tree `6e7cc2c3b43d923782f70bd9d77791725448f0f3`. Retained local reviewed sibling `fa81f6416e5327caee5928b10741919ca9f58964` has the same parent and tree. Publication used an inspected expected head, force disabled, full-tree equality and readback verification.
+
+Four new studies cover 103 assigned verses and contain 28 questions. Focused source validation and separate content review passed. This brings the book to eight drafted chapters; teacher comparison, new artwork, reading-edition assembly and complete-book integration remain separate. **Next bounded source range: Joshua 9–12, recorded but not begun.**
+
+Read [current priority](../CHAPTER-EXPANSION-PRIORITY.md), [batch QA](../qa/chapter-expansion-05-08-2026-12-05.json) and actual book inputs. The author handoff below was written at the reviewed prepublication checkpoint; this verified publication snapshot supersedes its then-pending publication status. Its content and the preceding main snapshot's historical tail are retained. Checkpoints never authorize resets.
+
+# Joshua — chapters 5–8 source expansion handoff
+
+Last updated: 2026-12-05 (America/Boise). **Four substantial chapter drafts and their initial records are complete, and separate source-manuscript content review has passed. Source publication is pending at this review checkpoint.** This is a manuscript milestone. It does not accept a new reader, complete the book, or resolve earlier deferred findings.
+
+Current review/publication evidence belongs to the [batch QA on main](https://github.com/bentlema/bible-study-guide/blob/main/docs/qa/chapter-expansion-05-08-2026-12-05.json). Current scheduling authority is the [chapter-expansion priority contract on main](https://github.com/bentlema/bible-study-guide/blob/main/docs/CHAPTER-EXPANSION-PRIORITY.md). Mark directed detailed chapter expansion across the Bible to take priority while he studies the other issues. That decision authorizes this range beyond the former navigation-first boundary. Older handoffs below remain verbatim historical records; their completed-task stop boundaries do not override current main.
+
+## 1. Starting version
+
+- Actual author: `/root/expand_joshua_05_08`; coordinator and separate content reviewer: `/root`.
+- Inspected clean book start: `a0fb8b249a2bc5c49d1815b0112e6611de164475`, actual branch `expand/joshua-05-08`. Current shared authority was inspected from main `58611adb554a9f019bb5d9939a6bee2d27821c75` and the coordinator's newly recorded priority contract.
+- The outside-checkout author acknowledgement recorded the actual branch, HEAD, clean status, exact ownership, immutable KJV hash, and acceptance contract before any source edit. Published checkpoints are references, never reset instructions.
+- Exact ownership is four manuscripts `source/joshua-chapters/05.md` through `08.md`; `source/data/joshua-audit-05-08.json`, `research-joshua-05-08.json`, `prophecy-joshua-05-08.json`, `artwork-plan-joshua-05-08.json`, `visuals-joshua-05-08.json`; and this additive handoff. All earlier manuscripts, records, assets, global files, and implementation remain outside this ownership.
+
+## 2. Completed work
+
+| Chapter | Title | Assigned verses | Manuscript words | Study questions |
+|---|---|---:|---:|---:|
+| 5 | Covenant Renewal Before the Battle | 15 | 2,120 | 7 |
+| 6 | Jericho, Judgment, and the Rescue of Rahab | 27 | 2,179 | 7 |
+| 7 | Hidden Sin and the Trouble of the Camp | 26 | 2,437 | 7 |
+| 8 | Victory at Ai and Hearing the Covenant | 35 | 2,624 | 7 |
+| **Total** | **Four new chapter drafts** | **103** | **9,360** | **28** |
+
+Word counts use whitespace-delimited tokens in the complete Markdown, including maps, tables, questions, references, and notes. Each chapter supplies a complete reading map, substantial exposition, difficult-passage cautions, prophecy/Messianic distinctions, checked cross-references, questions, and honest source notes.
+
+The initial audit accounts for all 103 verses and contains 15 passage classifications. Five local register proposals include refinements for existing P0689/P0690/P0691 and possible additions for the conditional warning and Ai assurance. The initial author classifications remain distinct from /root's completed source-manuscript review. No canonical ID or aggregate is changed. Four painting ideas and one comparison-diagram idea are explicitly **planned**; no new visual asset exists.
+
+Focused current-main range validation: **PASS**, 103 expected/mapped/audited verses, 434 reference strings, zero issues. Final structural report SHA-256: `ca4a8f2ec79b48314fa5d280cd279944d942fd8addae499f5b1dcc45ff3ceccc`. This is the raw structural report `pilot-joshua-5-8.json`, retained outside the checkout, not a rendered-reader report. A separate source-coverage comparison confirms that 498 scanned citation occurrences across the nine new source files are within the author's actually read ranges. These scopes overlap and are not additive totals.
+
+Separate source-manuscript content review by `/root`, dated 2026-12-05: all four manuscripts, all 103 assigned plus 266 supporting unique verses, and the substantive audit/proposal/visual-plan records were read. No substantive finding was identified. One status-writing clarification was applied in the four source-note sections: author-stage pending status is now explicitly historical and points to this current handoff. Exposition, maps, and questions were unchanged by that clarification. This review is distinct from authoring, structural validation, teacher comparison, visual acceptance, and final book approval.
+
+## 3. Outstanding work
+
+- Source-manuscript content review is complete. Expected-head source publication and the coordinator's final publication record remain pending at this checkpoint. Structural PASS remains distinct from interpretive review.
+- Teacher comparisons for this range, visual production/review, an expanded reading edition, complete-book approval, and integration remain later milestones.
+- JOS-REVIEW-005 and JOS-REVIEW-006 remain minor/deferred. The six Numbers and two Deuteronomy deferred findings retain their prior severities and status. Historical totals remain 13 resolved / ten deferred / zero blocking across 432 verses; this author's new range is not added to those historical acceptance figures.
+- All six private source/visual bundles retain their second-independent-copy gaps and `fully_preserved: false`. No new private bundle was retrieved or represented as preserved by this manuscript work.
+- The Numbers navigation candidate remains implemented but unaccepted, with its runtime/layout gates unmet and its work deferred under current priority. Browser setup is outside this chapter assignment.
+
+## 4. Editorial decisions
+
+The captain's identification with the preincarnate Christ is labeled interpretation, while Passover and manna connections follow explicit New Testament teaching. Jericho's severe judgment is retained within its historical covenant commission, with no modern religious-conquest mandate. Rahab's commended receiving/sending of the messengers is distinguished from blanket approval of every action.
+
+Achan's household passage preserves the severity and the singular/plural language without inventing ages, knowledge, participation, or eternal outcomes. Corporate consequences do not establish equal individual guilt. The Ai account retains both thirty thousand and about five thousand without a forced troop total or certain diary chronology. The covenant reading expressly includes women, little ones, strangers, and leaders. No modern site identification, surveyed map, archaeological confirmation, or invented altar/inscription layout is asserted.
+
+## 5. Source records
+
+`JOS-05-08-KJV` records actual primary-text reading: Joshua 5:1–8:35, **103 assigned verses**, plus **266 other unique supporting verses**, **369 unique verses total**. Exact supporting ranges and limitations are in `research-joshua-05-08.json`. A citation-coverage check initially identified a whole-chapter Joshua 2 mention beyond the initially read selection; the author then read Joshua 2:1–24 in full and updated the actual scope. No manuscript change was needed, and initial/final checks are retained separately.
+
+Immutable KJV SHA-256 remains `ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5`, Windows-1252. Node.js `v24.22.3` ran the existing current-main `source/scripts/validate-pilot.mjs` with `--root` set to the actual book worktree, `--book Joshua --chapters 5-8`, and an outside-checkout report directory. Existing `scripture.mjs` and `assets/app.js` supplied the authoritative resolver. No parser, dependency, edition configuration, generated output, or immutable source was edited.
+
+No new teacher audio/video, transcript, handbook, full session or series, archaeology, geography, original-language reference, vidIQ call, image generation, browser test, or private restore occurred. Earlier selected teacher evidence is not relabeled as fresh review. This batch provides original Scripture-grounded synthesis with declared limits.
+
+## 6. Next action
+
+After a verified expected-head check, the coordinator may publish the separately reviewed source to `book/06-joshua` with force disabled and record its actual commit, parent, tree, review scope, and input identities in the current-main batch QA. Preserve all existing heads, siblings, worktree registrations, local changes, and historical records.
+
+Stop after this batch's source publication and handoff. The next recorded bounded chapter-expansion range is **Joshua 9–12**, subject to current-main coordination and fresh live-state inspection; it has **not begun**. Do not start it automatically. The historical visual/source handoffs below retain their original bytes and do not claim new review or publication for chapters 5–8.
+
+---
+
+## Historical handoffs — preserved verbatim
+
 # Joshua — visual production and review handoff
 
 Last updated: 2026-12-05 (America/Boise). **Joshua 1–4 visual production and independent visual review is complete:** four final JPEGs and one rendered deterministic SVG accepted. One new minor visual finding is resolved, with zero open visual defects. The historical JOS-REVIEW-005 and JOS-REVIEW-006 remain minor/deferred. The new separate visual bundle has one retained saved/restored copy; a second independent durable copy remains pending and `fully_preserved: false`.

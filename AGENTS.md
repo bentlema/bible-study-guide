@@ -1,5 +1,11 @@
 # Bible Study Guide: instructions for every task
 
+## Active owner priority — detailed chapter expansion
+
+On 2026-12-05 Mark directed the project to prioritize detailed chapter expansion for all Bible books and defer the other discussed issues for his later study. Read [CHAPTER-EXPANSION-PRIORITY.md](docs/CHAPTER-EXPANSION-PRIORITY.md) and the latest coordinator handoff before selecting work. This new owner direction supersedes historical navigation-first scheduling and its prohibition on starting later chapter manuscripts. The incomplete navigation candidate remains deferred and unaccepted; its tests and final reading-edition requirements are not waived.
+
+Use bounded manuscript batches with complete verse coverage, substantive exposition, checked references, study questions, honest source notes and focused source review. Browser/CI setup, full teacher-series comparisons, new reading-edition production and second-copy archive work do not block this manuscript stage. Their separate completion requirements remain recorded. Separately authorized Visual Bible and map tasks retain their own ownership; preserve their work.
+
 ## Start here
 
 Read `docs/PROJECT-CONTEXT.md`, `source/PROJECT-PLAN.md`, and the handoff for the assigned book before changing files. Confirm the current Git branch/commit and inspect existing changes. Treat source files, reviewed records, and explicit user instructions as authoritative; do not rely on a previous chat being available. Update the task's handoff at each completed milestone and before ending a turn that leaves work unfinished. Use `docs/handoffs/TEMPLATE.md` for the six required continuity fields. The accepted ChatGPT/Git/optional-Codex plan and prior-chat provenance are in `docs/CONTINUITY-PLAN.md`.
