@@ -1,3 +1,40 @@
+# Numbers 29–32 · Source studies
+
+December 7, 2026 (America/Boise). Author `/root/numbers`, independent reviewer `/root/review_num`, coordinator `/root`.
+
+## 1. Starting version and owned paths
+
+The author worked on `through-judges/numbers` at `/workspace/scratch/7b80e1643acb/through-judges/numbers`, from `2f25d846444e5251af822ac049390f73ba05d308`. The continuation started from published Numbers `6b756b4f027ba8ac58d643cd8427d59054b916f5` and main `939416a6136bac92840e316a81ddcf6c2f218fe5`. Ownership and the prior handoff identity were recorded before edits. The ten paths were `source/numbers-chapters/29.md`, `source/numbers-chapters/30.md`, `source/numbers-chapters/31.md`, `source/numbers-chapters/32.md`, `source/data/numbers-audit-29-32.json`, `source/data/research-numbers-29-32.json`, `source/data/prophecy-numbers-29-32.json`, `source/data/artwork-plan-numbers-29-32.json`, `source/data/visuals-numbers-29-32.json`, `docs/handoffs/04-numbers.md`. Earlier bylines remain in the preserved suffix.
+
+## 2. Manuscripts and records
+
+| Chapter | Subject | Assigned verses | Complete Markdown words | Questions |
+|---|---|---:|---:|---:|
+| 29 | Seven days, an eighth assembly and the gifts that continue | 40 | 1,884 | 8 |
+| 30 | The day a promise is heard | 16 | 2,015 | 8 |
+| 31 | Midian, the returning company and the gold brought as a memorial | 54 | 2,219 | 8 |
+| 32 | Good pasture and a promise to the brethren | 42 | 2,134 | 8 |
+
+The four studies total 8,252 whitespace-delimited Markdown words, 152 individually audited and mapped verses and 32 study questions. Five fragments document the author audit, the KJV reading, local register proposals, four future paintings and two future diagrams.
+
+## 3. Verification and open work
+
+The unchanged current-main validator passed with this book worktree as explicit root, Numbers as book, and 29-32 as the explicit range. It returned 348 checked reference strings and zero issues. The separate reader identified the missing primary anchor for Balaam’s wish, the incorrect description of chapter 30 as immediately preceding chapter 32, and two proposal cross-references needing the exact later Scripture they recommended. The author checked the passages, corrected the two manuscripts, and supplied the later witnesses for the tabernacles and eastern-pledge proposals. Final editorial sign-off, the ten SHA-256/Git blob identities and publication readback are recorded separately. All earlier findings and deferred gates retain their dated scope. Full teacher comparisons, navigation acceptance, six second-copy gaps, art, reader production and release are outside this source handoff.
+
+## 4. Editorial decisions
+
+The seventh-month totals distinguish the seven festival days from the eighth assembly and the continuing daily offerings. Hearing and timely disallowance govern the household vow cases. Midian’s judgment, the accounting of captives, unequal levies and voluntary gold have distinct speakers, totals and purposes. The eastern tribes’ revised pledge belongs beside Joshua’s later testimony about its performance.
+
+## 5. Source record
+
+`NUM-29-32-KJV` records the assigned text and 227 other distinct verses cited in these four studies or their fragments. Author and reviewer used the supplied PCE through the canonical resolver. The immutable Windows-1252 KJV retains SHA-256 `ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5`. No new private or teacher source was accessed. All new visual entries are plans and all new register entries are proposals.
+
+## 6. Next action
+
+Proceed to the authorized final source batch, Numbers 33–36, after preserving the reviewed 29–32 candidate. Preserve the final source identities and the exact previous handoff bytes when the coordinator updates the publication records.
+
+---
+
 # Numbers 25–28 · Source studies
 
 December 7, 2026 (America/Boise). Author `/root/numbers`, independent reviewer `/root/review_num`, coordinator `/root`.
