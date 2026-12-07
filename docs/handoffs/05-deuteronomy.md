@@ -1,3 +1,42 @@
+# Deuteronomy 33–34 | Detailed chapter studies
+
+## 1. Source ownership and starting state
+
+On December 7, 2026 (America/Boise), author `/root/deuteronomy` worked on `through-judges/deuteronomy` at `/workspace/scratch/7b80e1643acb/through-judges/deuteronomy`, beginning this batch at `aaa61a79a2e1e1dd681fd6f6493fa6303c6fd947`. Shared authority came from main `939416a6136bac92840e316a81ddcf6c2f218fe5`. The coordinator and author recorded the isolated worktree, authorship, reviewer `/root/review_deu`, exact paths and acceptance before manuscript editing. Earlier authors and reviewers retain their attribution.
+
+The owned paths are `source/deuteronomy-chapters/33.md`, `source/deuteronomy-chapters/34.md`, `source/data/deuteronomy-audit-33-34.json`, `source/data/research-deuteronomy-33-34.json`, `source/data/prophecy-deuteronomy-33-34.json`, `source/data/artwork-plan-deuteronomy-33-34.json`, `source/data/visuals-deuteronomy-33-34.json`, `docs/handoffs/05-deuteronomy.md`. The complete previous book handoff is the original byte suffix with SHA-256 `79210aadee222f76600e14f6c0a3f45a20b9d1244623af3ff2f396d05b24e8a9`.
+
+## 2. Source completed
+
+| Chapter | Subject | Verses | Words | Questions |
+|---|---|---:|---:|---:|
+| 33 | Moses blesses the tribes under the everlasting arms | 29 | 2,197 | 8 |
+| 34 | What Moses saw and what Israel remembered | 12 | 1,877 | 8 |
+
+The author read all 41 assigned verses and 116 further unique verses using the canonical resolver. The research fragment gives the 20 exact ranges. Word totals count complete Markdown, including headings, reading maps, questions and notes. Each mapped verse belongs to exactly one contiguous unit within its chapter. The audit identifies each verse by name.
+
+## 3. Validation and independent content review
+
+The unchanged current-main validator ran with explicit worktree `--root`, `--book Deuteronomy` and `--chapters 33-34`. Its external report recorded 41 expected, 41 mapped and 41 audited verses, 146 checked reference strings and zero structural issues. The author’s initial audit and the independent editor’s Scripture and prose review have distinct scopes. The coordinator records final review, validation and publication identities together after the complete owned files are frozen.
+
+The author distinguishes tribal blessing from a dated prediction, Moses’ sight from his entry into the land, and Joshua’s succession from Moses’ distinctive prophetic standing. The separately assigned reader checks these interpretations, the questions and every proposal and visual anchor; final findings and bindings are recorded in the batch QA.
+
+The editor identified two minor wording issues in the final pair. Chapter 33’s title now describes Moses blessing the tribes without implying that Simeon has a separately named saying. Its reading map and initial audit identify Moses as the one asking the LORD to hear and help Judah. The corrected title is also carried into the audit and this handoff.
+
+## 4. Preserved limits
+
+The supplied Windows-1252 KJV retains SHA-256 `ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5`. Earlier teacher-source records and access gaps retain their scope. DEU-REV-005/006 remain minor and deferred. The six private bundles still lack independent durable second copies. All previous reader, navigation and artwork acceptance records keep their separate gates.
+
+## 5. Integration
+
+The new artwork entries and the textual comparison are plans. The register fragment proposes future decisions without assigning canonical IDs. No images, PDFs or new reading edition were produced in this batch. These source records may be integrated under Mark’s later through-Judges instruction after separate content review and publication verification.
+
+## 6. Continuation
+
+The book now has source studies for all 34 chapters. The coordinator oversees remaining through-Judges work, pull-request integration and remote readback. Complete-book reader rendering and release retain their own gates.
+
+---
+
 # Deuteronomy 29–32 | Detailed chapter studies
 
 ## 1. Source ownership and starting state
