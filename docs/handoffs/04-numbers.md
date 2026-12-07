@@ -1,3 +1,40 @@
+# Numbers 33–36 · Source studies
+
+December 7, 2026 (America/Boise). Author `/root/numbers`, independent reviewer `/root/review_num`, coordinator `/root`.
+
+## 1. Starting version and owned paths
+
+The author worked on `through-judges/numbers` at `/workspace/scratch/7b80e1643acb/through-judges/numbers`, from `9fad8bca43343ad3de270e47c59555fe57d74d0c`. The continuation started from published Numbers `6b756b4f027ba8ac58d643cd8427d59054b916f5` and main `939416a6136bac92840e316a81ddcf6c2f218fe5`. Ownership and the prior handoff identity were recorded before edits. The ten paths were `source/numbers-chapters/33.md`, `source/numbers-chapters/34.md`, `source/numbers-chapters/35.md`, `source/numbers-chapters/36.md`, `source/data/numbers-audit-33-36.json`, `source/data/research-numbers-33-36.json`, `source/data/prophecy-numbers-33-36.json`, `source/data/artwork-plan-numbers-33-36.json`, `source/data/visuals-numbers-33-36.json`, `docs/handoffs/04-numbers.md`. Earlier bylines remain in the preserved suffix.
+
+## 2. Manuscripts and records
+
+| Chapter | Subject | Assigned verses | Complete Markdown words | Questions |
+|---|---|---:|---:|---:|
+| 33 | A record of departures before the crossing | 56 | 2,128 | 8 |
+| 34 | The borders of an inheritance and the men entrusted with its division | 29 | 1,969 | 8 |
+| 35 | Cities for Levi and room for a hearing | 34 | 2,140 | 8 |
+| 36 | An inheritance kept in the family | 13 | 2,052 | 8 |
+
+The four studies total 8,289 whitespace-delimited Markdown words, 132 individually audited and mapped verses and 32 study questions. Five fragments document the author audit, the KJV reading, local register proposals, four future paintings and two future diagrams.
+
+## 3. Verification and open work
+
+The unchanged current-main validator passed with this book worktree as explicit root, Numbers as book, and 33-36 as the explicit range. It returned 344 checked reference strings and zero issues. The reviewer asked for precise wording about the recorded date of Aaron’s death, agreement of a plural subject in the boundary study and the two occurrences of Ammihud as a father’s name. The author amended those passages. Two proposal references were made explicit in preparing the fragments: the comparison with Hebrews for refuge and the later fulfillment of the daughters’ claim in Joshua. A further amendment in chapter 35 distinguishes the protection offered at the refuge city from the unspecified site of the congregation’s hearing. Final editorial sign-off, the ten SHA-256/Git blob identities and publication readback are recorded separately. All earlier findings and deferred gates retain their dated scope. Full teacher comparisons, navigation acceptance, six second-copy gaps, art, reader production and release are outside this source handoff.
+
+## 4. Editorial decisions
+
+The itinerary preserves named movements without assigning dates or coordinates to every camp. The bounds of a particular allotment are distinguished from the wider covenant promise. The refuge cities protect a person for judgment, respect the life taken and set conditions on return. The final inheritance ruling safeguards the five daughters’ claim as well as the tribe’s lot.
+
+## 5. Source record
+
+`NUM-33-36-KJV` records the assigned text and 207 other distinct verses cited in these four studies or their fragments. Author and reviewer used the supplied PCE through the canonical resolver. The immutable Windows-1252 KJV retains SHA-256 `ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5`. No new private or teacher source was accessed. All new visual entries are plans and all new register entries are proposals.
+
+## 6. Next action
+
+All 36 Numbers chapters now have source studies. The coordinator is to bind the final reviewed source, incorporate the authorized book work with other branches and reconcile the open PRs in the through-Judges assignment. Teacher, art, independent full-book and reader-release gates keep their own evidentiary requirements. Preserve the final source identities and the exact previous handoff bytes when the coordinator updates the publication records.
+
+---
+
 # Numbers 29–32 · Source studies
 
 December 7, 2026 (America/Boise). Author `/root/numbers`, independent reviewer `/root/review_num`, coordinator `/root`.
