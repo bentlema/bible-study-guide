@@ -1,3 +1,54 @@
+# Deuteronomy 21–24 | The field, the gate and the borrower’s door
+
+December 7, 2026, America/Boise. Four source studies complete the assigned range. The author and separate editor have checked the substantive reading; final input bindings and publication readback are recorded by the coordinator in the 21–24 batch QA.
+
+## 1. Starting version and ownership
+
+Author `/root/deuteronomy` accepted this new range on `expand/deuteronomy-21-24` at `/workspace/scratch/7b80e1643acb/chapter-expansion-21-24/deuteronomy`, starting from live `book/05-deuteronomy` at `07654b7a42a9ad2f1be07a617299007a4224e083`. Shared authority came from main `83c1a175cdcb13d01125eba6d1d1a7320b07bd8d`. Separate editor `/root/review_deu` reviews this range. The coordinator recorded ownership and starting identities before edits. The actual book source through chapter 20, handoffs, previous source and review records and accepted-asset identities supplied continuity. Historical authors and reviewers retain credit for their respective work.
+
+Exactly ten paths belong to this author. Under `source/deuteronomy-chapters/` they are `21.md`, `22.md`, `23.md` and `24.md`. Under `source/data/` they are `deuteronomy-audit-21-24.json`, `research-deuteronomy-21-24.json`, `prophecy-deuteronomy-21-24.json`, `artwork-plan-deuteronomy-21-24.json` and `visuals-deuteronomy-21-24.json`. The tenth path is `docs/handoffs/05-deuteronomy.md`. The complete previous book handoff follows as an exact byte suffix, SHA-256 `be2a98a36b3995a9a4694b6b00efaa49eb6516286be5c3756b021b3d7c6e6052`.
+
+## 2. Completed source and editorial scope
+
+| Chapter | Subject | Verses | Complete Markdown words | Questions |
+|---|---|---:|---:|---:|
+| 21 | Elders and innocent blood, household decisions, and the curse on the tree | 23 | 2,262 | 8 |
+| 22 | Aid to a neighbor, limits on taking, and several distinct cases at the gate | 30 | 2,396 | 8 |
+| 23 | Congregational admission, the servant’s choice, the pledge of a vow, and the neighbor’s crop | 25 | 2,411 | 8 |
+| 24 | The divorce concession, the borrower’s doorway, wages, and an incomplete harvest | 22 | 2,549 | 8 |
+| Total | Four studies and 28 reading-map units | 100 | 9,618 | 32 |
+
+The source research lists 36 actual KJV ranges, comprising 100 assigned and 207 supporting unique verses. The corresponding 28 audit units distinguish the author’s initial reading and classification from independent review. Paul explicitly applies the tree saying to Christ. Jesus explicitly addresses the Mosaic concession concerning divorce. Isaiah promises a name and place to faithful eunuchs, while the Ethiopian in Acts reads a passage about one led to slaughter. The relationship of these last accounts is a comparison made by the study. The legal cases involving captivity, assault, congregational admission and collateral retain their stated conditions and uncertainties.
+
+## 3. Checks and editorial findings
+
+The current-main focused validator was run with the isolated worktree as explicit `--root`, `--book Deuteronomy`, `--chapters 21-24` and an external report directory. It returned PASS with 100 verses expected, 100 mapped, 100 audited, 345 reference strings and zero structural issues. A separate resolver-based check found all 316 named citation occurrences in the four manuscripts, initial audit, proposals and plans covered by the author’s declared reading. These results describe different checks and different counts.
+
+The separate editor read the actual Scripture, manuscripts, proposals, audit, source record and plans. The author made the following six minor corrections in response to that reading.
+
+- DEU-21-24-REVIEW-001. The nearest elders give a declaration about their own participation and knowledge. The passage supplies neither a sworn oath nor the testimony of everyone in town.
+- DEU-21-24-REVIEW-002. The parents present the matter at the gate. The text does not locate the husband’s initial accusation, and a particular motive for his slander remains an inference.
+- DEU-21-24-REVIEW-003. The opening assembly restrictions are described by their three cases without a conflicting tally of how often the wording occurs.
+- DEU-21-24-REVIEW-004. The people at the gate witness Boaz’s declaration. The narrator then reports the marriage without saying it was performed there.
+- DEU-21-24-REVIEW-005. The general doorway rule addresses a borrower. The following case specifically describes poverty.
+- DEU-21-24-REVIEW-006. The proposed chapter 22 painting depicts the required safekeeping of the lost sheep in the specified case. The prompt and its limits now identify that obligation.
+
+The independent editor’s verification of corrections, complete handoff inspection and exact final ten-file binding belong to the coordinator’s batch QA. Distinct earlier reviews and historical teacher access limits remain documented below.
+
+## 4. Open work and dependencies
+
+DEU-REV-005 and DEU-REV-006 remain minor and deferred in their original review. This batch added no teacher-media comparisons and produced no private second copy. All six private bundles retain their outstanding durability limits. Navigation and its runtime, layout and relocation requirements remain deferred. The supplied Windows-1252 KJV retains SHA-256 `ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5`. Earlier accepted paintings, diagrams, readers and shared registers retain their own approval histories.
+
+## 5. Integration and visual proposals
+
+Four local register proposals await a later decision. The tree passage already has a canonical entry, P0677. Four future chapter-opening paintings and one textual comparison diagram are plans only. The diagram compares a released captive’s destination, a finder’s obligation, an escaped servant’s dwelling and the borrower’s doorway. These manuscripts and fragments belong on the book branch. The coordinator places their publication snapshot and evidence on main. Complete-book integration, reader production and release remain separate work.
+
+## 6. Next action
+
+Stop at reviewed 21–24 source publication and the coordinator handoff. Deuteronomy 25–28 is the next manageable range for this book, together with Numbers 25–28. It has not begun. A future session must inspect live heads, refs, PRs, worktrees and outstanding changes, read shared authority from current main and actual source from each book, confirm scope, and record ownership before editing. The coordinator supplies the ready-to-paste prompt and actual published identities.
+
+---
+
 # Deuteronomy 17–20 | Four chapter studies
 
 Updated December 7, 2026 (America/Boise). The independent reviewer read the complete source candidate and verified the corrections. The final ten-file identity binding and publication readback are documented in the coordinator evidence.
