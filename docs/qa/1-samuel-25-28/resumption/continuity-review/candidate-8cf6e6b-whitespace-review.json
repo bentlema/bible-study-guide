@@ -1,0 +1,37 @@
+{
+  "status": "ACCEPTED_EXACT_EVIDENCE_ONLY",
+  "command": [
+    "git",
+    "diff",
+    "bddee02daca6aff4f8674cc79e7601e107588e7c",
+    "8cf6e6b02d60e7e2af6fed0994897912afcf12a3",
+    "--check"
+  ],
+  "exit_code": 2,
+  "output": "docs/qa/1-samuel-25-28/chapter-25-verified-revision.diff:4: trailing whitespace.\n+ \ndocs/qa/1-samuel-25-28/chapter-25-verified-revision.diff:6: trailing whitespace.\n+ \ndocs/qa/1-samuel-25-28/chapter-25-verified-revision.diff:9: trailing whitespace.\n+ \ndocs/qa/1-samuel-25-28/chapter-25-verified-revision.diff:11: trailing whitespace.\n+ \ndocs/qa/1-samuel-25-28/chapter-25-verified-revision.diff:11: new blank line at EOF.\ndocs/qa/1-samuel-25-28/chapter-26-citation-correction.diff:4: trailing whitespace.\n+ \ndocs/qa/1-samuel-25-28/chapter-26-citation-correction.diff:6: trailing whitespace.\n+ \ndocs/qa/1-samuel-25-28/chapter-26-citation-correction.diff:9: trailing whitespace.\n+ \ndocs/qa/1-samuel-25-28/chapter-26-citation-correction.diff:11: trailing whitespace.\n+ \ndocs/qa/1-samuel-25-28/chapter-26-citation-correction.diff:11: new blank line at EOF.\ndocs/qa/1-samuel-25-28/chapter-27-verified-revision.diff:4: trailing whitespace.\n+ \ndocs/qa/1-samuel-25-28/chapter-27-verified-revision.diff:6: trailing whitespace.\n+ \ndocs/qa/1-samuel-25-28/chapter-27-verified-revision.diff:9: trailing whitespace.\n+ \ndocs/qa/1-samuel-25-28/chapter-27-verified-revision.diff:11: trailing whitespace.\n+ \ndocs/qa/1-samuel-25-28/chapter-27-verified-revision.diff:13: trailing whitespace.\n+ \ndocs/qa/1-samuel-25-28/chapter-27-verified-revision.diff:15: trailing whitespace.\n+ \ndocs/qa/1-samuel-25-28/chapter-27-verified-revision.diff:18: trailing whitespace.\n+ \ndocs/qa/1-samuel-25-28/chapter-27-verified-revision.diff:20: trailing whitespace.\n+ \ndocs/qa/1-samuel-25-28/chapter-27-verified-revision.diff:20: new blank line at EOF.\ndocs/qa/1-samuel-25-28/handoff-prefix-first-read.md:67: new blank line at EOF.\ndocs/qa/1-samuel-25-28/macos-browser-script-changes.diff:18: trailing whitespace.\n+ \ndocs/qa/1-samuel-25-28/macos-browser-script-changes.diff:61: trailing whitespace.\n+ \ndocs/qa/1-samuel-25-28/macos-browser-script-changes.diff:69: trailing whitespace.\n+ \ndocs/qa/1-samuel-25-28/macos-operator-provenance-correction.diff:30: trailing whitespace.\n+ \ndocs/qa/1-samuel-25-28/macos-operator-provenance-correction.diff:78: trailing whitespace.\n+ \ndocs/qa/1-samuel-25-28/macos-operator-provenance-correction.diff:81: trailing whitespace.\n+ \ndocs/qa/1-samuel-25-28/macos-operator-provenance-correction.diff:83: trailing whitespace.\n+ \ndocs/qa/1-samuel-25-28/macos-operator-provenance-correction.diff:83: new blank line at EOF.\ndocs/qa/1-samuel-25-28/previous-pr12-body.md:439: new blank line at EOF.\ndocs/qa/1-samuel-25-28/resumption/worktrees-before-final-commit.txt:16: new blank line at EOF.\n",
+  "stderr": "",
+  "warning_paths": [
+    "docs/qa/1-samuel-25-28/chapter-25-verified-revision.diff",
+    "docs/qa/1-samuel-25-28/chapter-26-citation-correction.diff",
+    "docs/qa/1-samuel-25-28/chapter-27-verified-revision.diff",
+    "docs/qa/1-samuel-25-28/handoff-prefix-first-read.md",
+    "docs/qa/1-samuel-25-28/macos-browser-script-changes.diff",
+    "docs/qa/1-samuel-25-28/macos-operator-provenance-correction.diff",
+    "docs/qa/1-samuel-25-28/previous-pr12-body.md",
+    "docs/qa/1-samuel-25-28/resumption/worktrees-before-final-commit.txt"
+  ],
+  "preserved_original_paths": [
+    "docs/qa/1-samuel-25-28/chapter-25-verified-revision.diff",
+    "docs/qa/1-samuel-25-28/chapter-26-citation-correction.diff",
+    "docs/qa/1-samuel-25-28/chapter-27-verified-revision.diff",
+    "docs/qa/1-samuel-25-28/handoff-prefix-first-read.md",
+    "docs/qa/1-samuel-25-28/macos-browser-script-changes.diff",
+    "docs/qa/1-samuel-25-28/macos-operator-provenance-correction.diff",
+    "docs/qa/1-samuel-25-28/previous-pr12-body.md"
+  ],
+  "additional_raw_inventory_path": "docs/qa/1-samuel-25-28/resumption/worktrees-before-final-commit.txt",
+  "unknown_warning_paths": [],
+  "active_content_excluding_exact_evidence_exit_code": 0,
+  "active_content_output": "",
+  "decision": "Preserve original diff context whitespace and exact captured report/inventory trailing blank lines. No active manuscript, reader or code issue detected. No evidence normalized."
+}
