@@ -1,3 +1,35 @@
+# Acceptance-only continuation · 1 Samuel 25–28 · December 8, 2026
+
+## 1. Starting version and ownership
+
+Live main is `45c51126c79d83f6e707997f3d847f2eeff32bee`, tree `69dac6268854d316a704e8ce662b90f1782a9376`. PR #13 is merged; its actual post-merge record confirms completed publication/readback and fresh static verification. The original task branch `integration/1-samuel-25-28` remains at `20391e5993233e21574ff4df4b5cdb078c4f253f`. Initial inspection found 33 branches, 49 advertised refs and no open PRs. These are references, never reset targets.
+
+Coordinator `/root` owns only the new [resumption3 evidence](../qa/1-samuel-25-28/resumption3/summary.json) and additive prefixes in this handoff, PROJECT-CONTEXT and STATUS, on isolated branch `acceptance/1-samuel-25-28`. Separate agents inspected runtime availability, continuity/identity and the acceptance gates. The clean fresh published clone was neither rebuilt nor edited. Six actually retained historical worktrees were also inspected and left untouched; no absent worktree was repaired, pruned or claimed recovered.
+
+## 2. Completed work
+
+The existing ten-file editorial acceptance is intact. Independent identity checks matched all ten accepted files, all twenty focused-validator inputs and all 627 static-reader inputs. All 24 earlier manuscripts and 277 PR #11/#12 evidence files are unchanged. This is an identity/continuity audit, not a new substantive content review or a rerun of validation/static tests.
+
+Fresh readback compared all 1,778 published files with the complete untruncated API/Git tree; zero discrepancies. The nine actually retained post-merge receipts match their hashes in PR #13. All 6,504 entries in the preceding retained-file inventory still match; the broader current inventory records 10,102 actually present files under its stated exclusions. These counts do not recover older absent locations.
+
+## 3. Outstanding work
+
+**Fresh browser acceptance remains BLOCKED.** One `chromium --version` probe exited 127 because `/usr/bin/chromium` is only a shell launcher and its required binary is absent. Independent read-only discovery found no usable retained browser executable or archive. There were **zero fresh browser sessions, zero screenshots and zero independent fresh screenshot inspections**. No browser download, installation, denied-action retry or alternate-surface routing was attempted. The cause and time of the historical runtime becoming unavailable are unknown.
+
+## 4. Decisions and preservation
+
+No study, book handoff, reader output, shared implementation or earlier evidence was changed. The accepted complete book handoff remains byte-identical. Preserve the existing 130% chart implementation, horizontal panning and print sizing; their fresh measurements remain unverified. Preserve PR #11's original discrepancy/stable supplement, PR #12's mobile-cover wording correction and original captures, and all artwork/register/teacher/PDF/release/navigation/map/Visual Bible/deferred-source/private-archive gates. The six historical nonancestor navigation/Visual Bible branches remain unaccepted.
+
+## 5. Evidence and publication
+
+[Current runtime observation](../qa/1-samuel-25-28/resumption3/runtime-discovery.json) · [Independent continuity/identity review](../qa/1-samuel-25-28/resumption3/independent-continuity-review.json) · [Actual PR #13 record read](../qa/1-samuel-25-28/resumption3/pr13-postmerge-record.md). The full preceding text below remains an exact byte suffix. Publication uses verified expected heads and force disabled; final actual commit/tree/PR identities and readback are recorded after publication, not guessed within this containing commit.
+
+## 6. Next action
+
+**Continue acceptance of 25–28 only; do not begin chapter 29.** Use a permitted available browser or the [prepared existing-Chrome Mac runner](../qa/1-samuel-25-28/MACOS-OFFLINE-VERIFICATION.md) against the final actual published checkpoint. Inspect provenance, exact inputs, reports and every screenshot; preserve any discrepancy and supplemental capture separately. A prepared runner is not execution evidence. Once fresh offline desktop/mobile execution and independent screenshot acceptance actually pass, provide the ready-to-paste **29–31** prompt and pause. That later manuscript assignment stops before **2 Samuel 1**. No physical-device, Safari, Firefox or PDF verification is implied.
+
+---
+
 # Second-retry publication checkpoint · 1 Samuel 25–28
 
 ## 1. Starting version and ownership

@@ -1,0 +1,218 @@
+{
+  "reviewer": "/root/gate_audit",
+  "status": "FINDINGS_REQUIRE_REVIEW",
+  "reviewed_at_utc": "2026-12-08T20:27:28.767028+00:00",
+  "fixed_base": "45c51126c79d83f6e707997f3d847f2eeff32bee",
+  "fixed_base_tree": "69dac6268854d316a704e8ce662b90f1782a9376",
+  "reviewed_worktree": "/workspace/scratch/75971bbb8d09/acceptance",
+  "scope": "Independent actual reading of all three additive prefixes and all ten new resumption3 files; complete diff and exact preservation/receipt consistency review. No new substantive content review, product test, runtime execution, screenshot inspection or publication.",
+  "reviewed_files": [
+    {
+      "path": "docs/handoffs/00-coordination.md",
+      "bytes": 245434,
+      "sha256": "fd68661db1ef49ea94096d01982ef792173086dfbdc1fc426bb820fe3cdaeda2",
+      "git_blob": "6a76d7172bf51e02e742bb09861fcfb05b1b852f"
+    },
+    {
+      "path": "docs/PROJECT-CONTEXT.md",
+      "bytes": 95808,
+      "sha256": "df887eab8b80df8acab38c31e86f0c994c38b01e296af0e84b0fff5f9ee57d11",
+      "git_blob": "06ac2517a1877dc6b6eee47f3fcbc3e48062147b"
+    },
+    {
+      "path": "docs/STATUS.md",
+      "bytes": 98068,
+      "sha256": "98951b14a012c39f750abe3080b1f76025dcda1610d254a8b6935b7989a2ce00",
+      "git_blob": "e582858954434f2d071ab82dd8196fb1438ed987"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/resumption3/continuity-prefixes.json",
+      "bytes": 688,
+      "sha256": "4ac89e76fdd62d8e8f7b17048f0ef9ba7f137f0e1f61097171a560aeb89c904b",
+      "git_blob": "f26748e433ee28581bddd571adb598e291a48877"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/resumption3/independent-continuity-review.json",
+      "bytes": 6729,
+      "sha256": "92d61b96f2e34c8c4ae05fa4d4f72d6103597619e01a1786de077ce21b0f36e6",
+      "git_blob": "56cc964acea11152c1b23fd95ba9063de96e1608"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/resumption3/live-state.json",
+      "bytes": 28082,
+      "sha256": "402cf9cfe72bf19c9ed147967880c62f7be03e5caf571b7023b0a6811e706035",
+      "git_blob": "5a97a6ebf3d423e6f88d3d10d478717388b30911"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/resumption3/ownership-before-editing.json",
+      "bytes": 1652,
+      "sha256": "c3999b5d5b06c35efba4cc49bf8f06afc1dc2d977faa428a074621023e335d46",
+      "git_blob": "b6738dbbb503c65c5036f332ac9465e0f6b985eb"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/resumption3/pr13-postmerge-record.md",
+      "bytes": 19366,
+      "sha256": "e4de9b4905790dc71d72a8c60a24e0734d52540ec5fd8bf892580f2d14068dbc",
+      "git_blob": "ace5d0aa66a9abd6678ad865b84f19a9229c58d2"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/resumption3/published-readback.json",
+      "bytes": 756,
+      "sha256": "80e898024100c046d1ba1a47dfdf7410cfc3bc1429dc363dc20d7e4f284bb73b",
+      "git_blob": "49a690411653642896e1aaca7961d4af4be49e58"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/resumption3/retained-postmerge-receipts.json",
+      "bytes": 1834,
+      "sha256": "12d69fa14565bbcb750a4bc2cf9c7e430f07cbc933f9481bf038734e40f47f80",
+      "git_blob": "4bc10de013b9e38fb17352e7cd4dc407bbed0281"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/resumption3/retained-preservation.json",
+      "bytes": 721,
+      "sha256": "9760f07f88d9db084de8ac2c6b8764f0564a5e0b170596ad3f7e046164d4f551",
+      "git_blob": "27cdfd8adee2848d232152804910ed81f5a3257f"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/resumption3/runtime-discovery.json",
+      "bytes": 2583,
+      "sha256": "8790fe04d369a0ed9fd09fcc29a0053196edce84bfd3e6a78399db6e560cfb52",
+      "git_blob": "0823097733c7c0b25a4e3167e3205e394cb5009a"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/resumption3/summary.json",
+      "bytes": 3065,
+      "sha256": "6341dfc76779b6037ad653495922ba7ed54c724e9f6bc56dbc43e4211d0a7a5b",
+      "git_blob": "3d6eec3818fb64a51c0a60f88f2ca088ecafcb56"
+    }
+  ],
+  "checks": {
+    "original_file_blobs": 1778,
+    "original_total_bytes": 272335556,
+    "original_files_changed": [
+      "docs/PROJECT-CONTEXT.md",
+      "docs/STATUS.md",
+      "docs/handoffs/00-coordination.md"
+    ],
+    "full_original_suffixes": [
+      {
+        "path": "docs/PROJECT-CONTEXT.md",
+        "old_bytes": 94373,
+        "old_sha256": "eae50c9a393a7d6cc8a194f9469eb4773a7f36169b5f88940951d5c9a365d055",
+        "prefix_bytes": 1435,
+        "exact_suffix": true
+      },
+      {
+        "path": "docs/STATUS.md",
+        "old_bytes": 96633,
+        "old_sha256": "50ab9093abd5b6e5cbffb9ce9115d2bdb52882abe97f849ad54077d1eec11305",
+        "prefix_bytes": 1435,
+        "exact_suffix": true
+      },
+      {
+        "path": "docs/handoffs/00-coordination.md",
+        "old_bytes": 241026,
+        "old_sha256": "c7d87981002f6f9518b228ecfccb231ae8dca19863c1aa0da790e32efbf717b8",
+        "prefix_bytes": 4408,
+        "exact_suffix": true
+      }
+    ],
+    "all_other_original_files_and_modes_unchanged": 1775,
+    "new_checkpoint_files": 10,
+    "complete_api_tree_entries": 1851,
+    "complete_api_tree_matches_git": true,
+    "fresh_published_file_identities_verified": 1778,
+    "retained_pr13_body_matches_both_saved_copies": true,
+    "retained_postmerge_receipts": [
+      {
+        "receipt": "published-api-commit.json",
+        "bytes": 3268,
+        "sha256": "ac725d12a015ccd0c2bd2cd1ff1f9b2ec89faa42894a9f40113a917a4848a0fd",
+        "matches_record_and_pr_body": true
+      },
+      {
+        "receipt": "published-api-tree.json",
+        "bytes": 590584,
+        "sha256": "b2c999e980a4427e559d62b020e6cc15e634571d9f92180bb276f4a09f030497",
+        "matches_record_and_pr_body": true
+      },
+      {
+        "receipt": "published-main-readback.json",
+        "bytes": 560357,
+        "sha256": "4b91c97289b8159e32651f89286d94b5a094fd9967493a23410da63c1a33621a",
+        "matches_record_and_pr_body": true
+      },
+      {
+        "receipt": "content-continuity/published-editorial-identity-review.json",
+        "bytes": 121356,
+        "sha256": "96dbb4cc32c3294602410417b5579bfdfdd7aac7d45d07f73298e928a1306a45",
+        "matches_record_and_pr_body": true
+      },
+      {
+        "receipt": "integration-audit/published-tree-review.json",
+        "bytes": 5460,
+        "sha256": "cc016015959ad2428c081af48082680dea9216db6aa38117d347f290aa673d2e",
+        "matches_record_and_pr_body": true
+      },
+      {
+        "receipt": "runtime-inventory/published-static-reader-fresh.json",
+        "bytes": 256791,
+        "sha256": "0dbe9ef16efd30229eea01d82d6e5dc453fc8eda75fd34ab18dcba8c546b5e2d",
+        "matches_record_and_pr_body": true
+      },
+      {
+        "receipt": "runtime-inventory/published-static-input-binding.json",
+        "bytes": 227298,
+        "sha256": "eecaa2e84b77e434fd1b6c5916f9f5e62d3e66801a13e7f3817bc0d4775b3a74",
+        "matches_record_and_pr_body": true
+      },
+      {
+        "receipt": "runtime-inventory/published-static-verification-summary.json",
+        "bytes": 3778,
+        "sha256": "276b289989b76e062f0e4cf8ae6db83d20d093059d971a0be78df44027eade78",
+        "matches_record_and_pr_body": true
+      },
+      {
+        "receipt": "final-remote-inspection.json",
+        "bytes": 8908,
+        "sha256": "10d965acb7a082e4011f063038583bf15c68f7f53b6eb0de741c987ea8e3cb56",
+        "matches_record_and_pr_body": true
+      }
+    ],
+    "retained_manifest_digests_and_counts_match": true,
+    "retained_individual_file_inventory_execution_scope": "Coordinator performed original/current preservation inventory; this review verified manifest hashes/counts, not another full rescan of every retained inventory entry.",
+    "initial_branches": 33,
+    "initial_advertised_refs": 49,
+    "initial_merged_prs": 13,
+    "historical_nonancestor_branches": 6,
+    "initial_worktrees_recorded": 8,
+    "new_relative_prefix_links_resolve": true,
+    "chapter_29_30_31_manuscripts_absent": true,
+    "runtime_launcher_identity_and_missing_targets_match": true
+  },
+  "findings": [
+    {
+      "severity": "blocking",
+      "detail": "Checkpoint worktree head moved during documentation review"
+    }
+  ],
+  "preserved_observation": {
+    "git_diff_check_exit": 2,
+    "output": "docs/qa/1-samuel-25-28/resumption3/pr13-postmerge-record.md:241: new blank line at EOF.\n",
+    "disposition": "The sole EOF blank-line notice is in the byte-for-byte retained PR13 body, equal to both actual saved copies. Preserve its original bytes; no source/runtime defect."
+  },
+  "runtime": {
+    "fresh_browser_sessions": 0,
+    "fresh_screenshots": 0,
+    "independent_fresh_screenshot_inspections": 0,
+    "reader_runtime_accepted": false,
+    "milestone_complete": false
+  },
+  "decision": "Do not publish without addressing listed findings.",
+  "limitations": [
+    "Review applies only to exact listed path identities; recheck if changed.",
+    "Final remote commit, main/task/PR identities and queue must be established after publication.",
+    "Actual browser/source/validator/static execution was not performed by this reviewer.",
+    "Earlier successful captures and static PASS remain historical evidence; no physical-device, Safari, Firefox or PDF acceptance."
+  ]
+}

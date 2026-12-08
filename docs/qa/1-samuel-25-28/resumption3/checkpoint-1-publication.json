@@ -1,0 +1,99 @@
+{
+  "recorded_utc": "2026-12-08T20:27:29.861604+00:00",
+  "published_branch": "acceptance/1-samuel-25-28",
+  "published_commit": "d0818fdeddc0d3042951d94c7c951e1f6c0853f8",
+  "local_commit": "063d79835c27cfcc367d9b517e7f433fe6833185",
+  "exact_shared_tree": "74aa3a7b170bef207211916ac5e2382afba934cc",
+  "parent": "45c51126c79d83f6e707997f3d847f2eeff32bee",
+  "method": "Created Git tree and commit; tree matched local checkpoint; created new branch without replacing an existing ref; API commit readback and normal Git fetch confirmed parent/tree; all thirteen changed published files read from fetched objects and compared with local checkpoint.",
+  "force": false,
+  "readback": [
+    {
+      "path": "docs/PROJECT-CONTEXT.md",
+      "bytes": 95808,
+      "sha256": "df887eab8b80df8acab38c31e86f0c994c38b01e296af0e84b0fff5f9ee57d11",
+      "published_and_reviewed_bytes_match": true
+    },
+    {
+      "path": "docs/STATUS.md",
+      "bytes": 98068,
+      "sha256": "98951b14a012c39f750abe3080b1f76025dcda1610d254a8b6935b7989a2ce00",
+      "published_and_reviewed_bytes_match": true
+    },
+    {
+      "path": "docs/handoffs/00-coordination.md",
+      "bytes": 245434,
+      "sha256": "fd68661db1ef49ea94096d01982ef792173086dfbdc1fc426bb820fe3cdaeda2",
+      "published_and_reviewed_bytes_match": true
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/resumption3/continuity-prefixes.json",
+      "bytes": 688,
+      "sha256": "4ac89e76fdd62d8e8f7b17048f0ef9ba7f137f0e1f61097171a560aeb89c904b",
+      "published_and_reviewed_bytes_match": true
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/resumption3/independent-continuity-review.json",
+      "bytes": 6729,
+      "sha256": "92d61b96f2e34c8c4ae05fa4d4f72d6103597619e01a1786de077ce21b0f36e6",
+      "published_and_reviewed_bytes_match": true
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/resumption3/live-state.json",
+      "bytes": 28082,
+      "sha256": "402cf9cfe72bf19c9ed147967880c62f7be03e5caf571b7023b0a6811e706035",
+      "published_and_reviewed_bytes_match": true
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/resumption3/ownership-before-editing.json",
+      "bytes": 1652,
+      "sha256": "c3999b5d5b06c35efba4cc49bf8f06afc1dc2d977faa428a074621023e335d46",
+      "published_and_reviewed_bytes_match": true
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/resumption3/pr13-postmerge-record.md",
+      "bytes": 19366,
+      "sha256": "e4de9b4905790dc71d72a8c60a24e0734d52540ec5fd8bf892580f2d14068dbc",
+      "published_and_reviewed_bytes_match": true
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/resumption3/published-readback.json",
+      "bytes": 756,
+      "sha256": "80e898024100c046d1ba1a47dfdf7410cfc3bc1429dc363dc20d7e4f284bb73b",
+      "published_and_reviewed_bytes_match": true
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/resumption3/retained-postmerge-receipts.json",
+      "bytes": 1834,
+      "sha256": "12d69fa14565bbcb750a4bc2cf9c7e430f07cbc933f9481bf038734e40f47f80",
+      "published_and_reviewed_bytes_match": true
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/resumption3/retained-preservation.json",
+      "bytes": 721,
+      "sha256": "9760f07f88d9db084de8ac2c6b8764f0564a5e0b170596ad3f7e046164d4f551",
+      "published_and_reviewed_bytes_match": true
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/resumption3/runtime-discovery.json",
+      "bytes": 2583,
+      "sha256": "8790fe04d369a0ed9fd09fcc29a0053196edce84bfd3e6a78399db6e560cfb52",
+      "published_and_reviewed_bytes_match": true
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/resumption3/summary.json",
+      "bytes": 3065,
+      "sha256": "6341dfc76779b6037ad653495922ba7ed54c724e9f6bc56dbc43e4211d0a7a5b",
+      "published_and_reviewed_bytes_match": true
+    }
+  ],
+  "runtime_acceptance": false,
+  "corrections_for_following_commit": [
+    "The failed version probe output is relabeled as the actual combined stream, without changing its bytes or claiming a browser launch.",
+    "Remove only one serialization-added final newline from the copied PR #13 body so it exactly matches the fetched API UTF-8 body. The original checkpoint and actual PR #13 remain unchanged."
+  ],
+  "exact_pr13_api_body": {
+    "bytes": 19365,
+    "sha256": "cbbe24cc1677930b45a1fc423be8fa1d5544a85d31c035c0116609a014309648"
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "status": "PASS_CONTINUITY_AND_IDENTITY_ONLY_RUNTIME_PENDING",
+  "reviewer": "/root/continuity_audit",
+  "recorded_at_utc": "2026-12-08T20:24:06.213553+00:00",
+  "date_timezone": "America/Boise",
+  "scope": "Read-only independent continuity and exact-file identity audit of accepted 1 Samuel 25–28 source and preserved evidence. Not a renewed substantive content review, validator execution, static-reader execution, or browser acceptance.",
+  "inspected_checkout": "/workspace/scratch/75971bbb8d09/bible-study-guide",
+  "inspected_main": "45c51126c79d83f6e707997f3d847f2eeff32bee",
+  "inspected_tree": "69dac6268854d316a704e8ce662b90f1782a9376",
+  "reviewed_source": "bddee02daca6aff4f8674cc79e7601e107588e7c",
+  "inspected_task_head": "20391e5993233e21574ff4df4b5cdb078c4f253f",
+  "preservation_baseline": "130cefd6037169a55eb02e8e9c9fa96e87862172",
+  "fully_read_continuity": [
+    {
+      "path": "AGENTS.md",
+      "bytes": 8063,
+      "sha256": "ee23eab818a843ad971268c6dbcd88a5c9ce0a1556df9ca7d494021a7affff8c"
+    },
+    {
+      "path": "docs/PROJECT-CONTEXT.md",
+      "bytes": 94373,
+      "sha256": "eae50c9a393a7d6cc8a194f9469eb4773a7f36169b5f88940951d5c9a365d055"
+    },
+    {
+      "path": "docs/STATUS.md",
+      "bytes": 96633,
+      "sha256": "50ab9093abd5b6e5cbffb9ce9115d2bdb52882abe97f849ad54077d1eec11305"
+    },
+    {
+      "path": "docs/WORKFLOW.md",
+      "bytes": 60959,
+      "sha256": "bb532d26db60cb52ef89639122c9a41fb296a040e891ba74c4c88134141a4f85"
+    },
+    {
+      "path": "source/PROJECT-PLAN.md",
+      "bytes": 44915,
+      "sha256": "4558e851ca52936d4f6ecfc43e7ef4a33b7589f0c471ab741e980f5a3e5b8ee7"
+    }
+  ],
+  "evidence_read_scope": [
+    "Original independent-review conclusions, chapter/fragment reviews, correction findings, final freeze, exact ten-file binding and published-source identity review.",
+    "resumption/content-review/continuation-content-review.json and resumption/summary.json.",
+    "resumption2/summary.json, focused-validation-binding.json, content-continuity/audit-identities.json and runtime-inventory/candidate-static-input-binding.json; large identity arrays mechanically compared, not relabeled as substantive manuscript reading."
+  ],
+  "verified": {
+    "editorial_files": 10,
+    "editorial_identity_comparisons": 80,
+    "editorial_comparison_locations": [
+      "current disk",
+      "fixed published main",
+      "reviewed source commit",
+      "inspected task head",
+      "accepted first-read or verified-revision snapshot",
+      "bound-files final identities",
+      "independent-review final identities",
+      "published-source-identity-review final identities"
+    ],
+    "editorial_mismatches": [],
+    "focused_validator_inputs": 20,
+    "focused_validator_identity_mismatches": [],
+    "static_input_identities": 627,
+    "static_identity_method": "Compared actual current file Git-blob identity, SHA-256 and bytes with the retained candidate input binding, and compared each corresponding mode/type/blob to the fixed published main tree. This does not rerun the static checker.",
+    "static_identity_mismatches": [],
+    "earlier_manuscripts_unchanged": 24,
+    "pr11_pr12_evidence_files_unchanged": 277,
+    "preservation_mismatches": [],
+    "prior_handoff_suffix": {
+      "bytes": 57008,
+      "sha256": "e72e05617231f54b8d4401e970918ff9f2a9e2a98d2d1f062775b7bf0acb31a6",
+      "exact": true
+    },
+    "full_accepted_handoff": {
+      "bytes": 74912,
+      "sha256": "cb26dc67ff1c46d44b1f7a4049dfb8a18361b678afde56794b80f50f848276d3"
+    },
+    "validator_sha256": "7570968a9635ed95c0386bcca1116672a3a670a9329fc4019c3267b072928c62",
+    "chapter_manuscripts_29_30_31_present_in_fixed_main": false
+  },
+  "verified_report_sha256": {
+    "docs/qa/1-samuel-25-28/independent-review.json": "8501d25375ee91f381be6fc61a7af471704a740ff7372d24e9c485befc967a6e",
+    "docs/qa/1-samuel-25-28/validation.json": "55818c484d08739d96a30179fbb037b70b028ccf2abc7a9725253d2c50ab83c3",
+    "docs/qa/1-samuel-25-28/final-file-freeze.json": "cbbe32147bf1ffcdc57ddbc1ab38d37c372811b2ec04f579361226ef04b9540a",
+    "docs/qa/1-samuel-25-28/resumption2/focused-validation/pilot-1-samuel-25-28.json": "3ce7e3d25b80ccc9a7d926f677e36194c9963db75b39be2ce6a2af6777d73118"
+  },
+  "findings": [],
+  "concrete_missing_editorial_work": [],
+  "documentation_observation": "PROJECT-CONTEXT.md and STATUS.md retain historical premerge future-tense wording. A small additive current-state prefix may point to the actual PR13 postmerge record while preserving prior bytes. This is not a source or reader defect.",
+  "handoff_binding_caution": "If docs/handoffs/09-1-samuel.md receives a new continuation prefix, preserve the full current 74,912-byte accepted file as an exact suffix and distinguish new documentation from the frozen ten-file content binding.",
+  "preserved_gates": [
+    "Fresh actual published local-file offline desktop/mobile runtime and separate actual screenshot inspection remain required; stop before chapter29.",
+    "PR11 original capture discrepancy and stable supplement; PR12 corrected mobile-cover description and original report/captures.",
+    "Four planned paintings, four planned charts and nine proposed register records remain distinct from accepted production.",
+    "Teacher-series, illustrated/PDF/release, historical navigation, maps/Visual Bible, ten deferred-source findings and six private second-copy gaps retain separate requirements.",
+    "Unavailable historical worktrees are not repaired, pruned or represented as recovered; historical inventory counts do not become fresh observations."
+  ],
+  "auditor_command_limitation": {
+    "initial_attempt": "An ad hoc identity-comparison command treated the retained validator:assets/app.js report label as a literal path and stopped before producing a result.",
+    "correction": "Resolved the validator: label in the auditor command only and reran the comparison successfully.",
+    "repository_or_validator_modified": false,
+    "product_failure": false
+  },
+  "runtime": {
+    "fresh_browser_sessions": 0,
+    "actual_tested_browser": null,
+    "actual_tested_viewports": [],
+    "fresh_screenshots": 0,
+    "independent_fresh_screenshot_reviews": 0,
+    "reader_runtime_accepted": false,
+    "milestone_complete": false
+  },
+  "actions_not_performed": [
+    "No repository edits",
+    "No source redrafting",
+    "No new substantive content review",
+    "No validator or static-reader execution",
+    "No rebuild",
+    "No browser launch/download/install",
+    "No publication"
+  ],
+  "decision": "Existing accepted-source identities and preserved evidence remain valid at the inspected fixed main. No source correction is indicated. Runtime acceptance remains pending."
+}
