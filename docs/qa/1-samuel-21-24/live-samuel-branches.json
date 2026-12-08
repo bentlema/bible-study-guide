@@ -1,0 +1,932 @@
+[
+  {
+    "ref": "refs/remotes/origin/book/09-1-samuel",
+    "head": "82fd4a45fa6d66ad7323b6fbf870a0f879249619",
+    "is_ancestor_of_main": true,
+    "recent_commits": "82fd4a45fa6d66ad7323b6fbf870a0f879249619 13a9636d9db255402c3c6729d8a9c9a6681bea14 Add the four independently reviewed 1 Samuel chapter studies and book records\n13a9636d9db255402c3c6729d8a9c9a6681bea14 7e77aeea8b794440155fd67cbdf4843edf5e19eb 7c194905e92c1c0fb4e895348d6768eb96f463b6 Merge pull request #6 from bentlema/integration/ruth-reader\n7c194905e92c1c0fb4e895348d6768eb96f463b6 c0589303b20886b4f4c254c56c6a470e270be1a6 Publish the Ruth studies in the offline guide and enlarge SVG charts by 30 percent\nc0589303b20886b4f4c254c56c6a470e270be1a6 7e77aeea8b794440155fd67cbdf4843edf5e19eb Add the four reviewed Ruth chapter studies and book records",
+    "files_read": [
+      {
+        "path": "docs/handoffs/09-1-samuel.md",
+        "bytes": 6349,
+        "sha256": "f4fbbb23840d1ec81a3b0cc7fcaeb0489715e9597b44691ed465ff5bd903ea3d",
+        "equals_main": false
+      },
+      {
+        "path": "source/1-samuel-chapters/01.md",
+        "bytes": 16400,
+        "sha256": "216d0f0242ea254066a60256887a08d02be77d6607477acad7fa36368e982935",
+        "equals_main": true
+      },
+      {
+        "path": "source/1-samuel-chapters/02.md",
+        "bytes": 18635,
+        "sha256": "e35ad3cca571c75be63e233dd804444f2e89f35f8d2c4a918e52de5964da760e",
+        "equals_main": true
+      },
+      {
+        "path": "source/1-samuel-chapters/03.md",
+        "bytes": 17202,
+        "sha256": "8a4cdada218eb1be54a7b34ce1caad4703451eb233a6e91ac7054ae178a00f16",
+        "equals_main": true
+      },
+      {
+        "path": "source/1-samuel-chapters/04.md",
+        "bytes": 18460,
+        "sha256": "178672996a49250f632491b2aaba32c359287c81497f018c0d8bc3401e6bd8a6",
+        "equals_main": true
+      },
+      {
+        "path": "source/books/09-1-samuel.md",
+        "bytes": 6751,
+        "sha256": "68d98a27e28e6f5521df94c82f21aa29da467b108d33efa23b601f63f9ca2881",
+        "equals_main": true
+      }
+    ],
+    "diff_to_main": "docs/handoffs/09-1-samuel.md                 | 220 ++++++++\n source/1-samuel-chapters/05.md               | 116 +++++\n source/1-samuel-chapters/06.md               | 131 +++++\n source/1-samuel-chapters/07.md               | 129 +++++\n source/1-samuel-chapters/08.md               | 140 +++++\n source/1-samuel-chapters/09.md               | 136 +++++\n source/1-samuel-chapters/10.md               | 139 +++++\n source/1-samuel-chapters/11.md               | 138 +++++\n source/1-samuel-chapters/12.md               | 165 ++++++\n source/1-samuel-chapters/13.md               | 144 ++++++\n source/1-samuel-chapters/14.md               | 164 ++++++\n source/1-samuel-chapters/15.md               | 182 +++++++\n source/1-samuel-chapters/16.md               | 174 +++++++\n source/1-samuel-chapters/17.md               | 152 ++++++\n source/1-samuel-chapters/18.md               | 153 ++++++\n source/1-samuel-chapters/19.md               | 153 ++++++\n source/1-samuel-chapters/20.md               | 159 ++++++\n source/data/1-samuel-audit-05-08.json        | 566 +++++++++++++++++++++\n source/data/1-samuel-audit-09-12.json        | 636 +++++++++++++++++++++++\n source/data/1-samuel-audit-13-16.json        | 726 ++++++++++++++++++++++++++\n source/data/1-samuel-audit-17-20.json        | 735 +++++++++++++++++++++++++++\n source/data/artwork-plan-1-samuel-05-08.json |  86 ++++\n source/data/artwork-plan-1-samuel-09-12.json |  89 ++++\n source/data/artwork-plan-1-samuel-13-16.json |  86 ++++\n source/data/artwork-plan-1-samuel-17-20.json |  86 ++++\n source/data/prophecy-1-samuel-05-08.json     | 124 +++++\n source/data/prophecy-1-samuel-09-12.json     | 127 +++++\n source/data/prophecy-1-samuel-13-16.json     | 157 ++++++\n source/data/prophecy-1-samuel-17-20.json     | 155 ++++++\n source/data/research-1-samuel-05-08.json     | 112 ++++\n source/data/research-1-samuel-09-12.json     | 106 ++++\n source/data/research-1-samuel-13-16.json     | 140 +++++\n source/data/research-1-samuel-17-20.json     | 124 +++++\n source/data/visuals-1-samuel-05-08.json      |  77 +++\n source/data/visuals-1-samuel-09-12.json      |  75 +++\n source/data/visuals-1-samuel-13-16.json      |  82 +++\n source/data/visuals-1-samuel-17-20.json      |  79 +++\n 37 files changed, 6963 insertions(+)"
+  },
+  {
+    "ref": "refs/remotes/origin/book/1-samuel-05-08",
+    "head": "5bc1054c2de1c4265acd2ca5324942a28084fb1a",
+    "is_ancestor_of_main": true,
+    "recent_commits": "5bc1054c2de1c4265acd2ca5324942a28084fb1a 394a352093d525b9b129cdfc1e8ba74f4a4f1bbe Add independently reviewed 1 Samuel 5\u20138 studies and source records\n394a352093d525b9b129cdfc1e8ba74f4a4f1bbe 13a9636d9db255402c3c6729d8a9c9a6681bea14 473c82bbf37a3d0d5670ea4eca6a51418a0dc345 Merge pull request #7: reviewed 1 Samuel 1\u20134 offline studies\n473c82bbf37a3d0d5670ea4eca6a51418a0dc345 82fd4a45fa6d66ad7323b6fbf870a0f879249619 Publish reviewed 1 Samuel 1\u20134 in the offline guide\n82fd4a45fa6d66ad7323b6fbf870a0f879249619 13a9636d9db255402c3c6729d8a9c9a6681bea14 Add the four independently reviewed 1 Samuel chapter studies and book records",
+    "files_read": [
+      {
+        "path": "docs/handoffs/09-1-samuel.md",
+        "bytes": 13098,
+        "sha256": "0a8f3cb5ae1f0e2878b64c3c228a92e35acd6be960f37c8f919badcbea61298e",
+        "equals_main": false
+      },
+      {
+        "path": "source/1-samuel-chapters/01.md",
+        "bytes": 16400,
+        "sha256": "216d0f0242ea254066a60256887a08d02be77d6607477acad7fa36368e982935",
+        "equals_main": true
+      },
+      {
+        "path": "source/1-samuel-chapters/02.md",
+        "bytes": 18635,
+        "sha256": "e35ad3cca571c75be63e233dd804444f2e89f35f8d2c4a918e52de5964da760e",
+        "equals_main": true
+      },
+      {
+        "path": "source/1-samuel-chapters/03.md",
+        "bytes": 17202,
+        "sha256": "8a4cdada218eb1be54a7b34ce1caad4703451eb233a6e91ac7054ae178a00f16",
+        "equals_main": true
+      },
+      {
+        "path": "source/1-samuel-chapters/04.md",
+        "bytes": 18460,
+        "sha256": "178672996a49250f632491b2aaba32c359287c81497f018c0d8bc3401e6bd8a6",
+        "equals_main": true
+      },
+      {
+        "path": "source/1-samuel-chapters/05.md",
+        "bytes": 16468,
+        "sha256": "680a5be7de4ce62bc72ed4b120517073d6cad7f294233c0c8946ff78ea71f96d",
+        "equals_main": true
+      },
+      {
+        "path": "source/1-samuel-chapters/06.md",
+        "bytes": 18457,
+        "sha256": "3dd2a26dd24d60b519983b657d6b976cbf9fba6d4dd7b5dc4b7e09f5b1680f5c",
+        "equals_main": true
+      },
+      {
+        "path": "source/1-samuel-chapters/07.md",
+        "bytes": 18166,
+        "sha256": "dea559c5bbd85c197b1ae962d5ffacf8cbd648fb070d9dc4b6d94443d566c281",
+        "equals_main": true
+      },
+      {
+        "path": "source/1-samuel-chapters/08.md",
+        "bytes": 19619,
+        "sha256": "b7d5f805a30b5dff7173ef1a959845350e2d69f6e6877ad1ac88cab5f745e48a",
+        "equals_main": true
+      },
+      {
+        "path": "source/books/09-1-samuel.md",
+        "bytes": 6751,
+        "sha256": "68d98a27e28e6f5521df94c82f21aa29da467b108d33efa23b601f63f9ca2881",
+        "equals_main": true
+      }
+    ],
+    "diff_to_main": "docs/handoffs/09-1-samuel.md                 | 169 ++++++\n source/1-samuel-chapters/09.md               | 136 +++++\n source/1-samuel-chapters/10.md               | 139 +++++\n source/1-samuel-chapters/11.md               | 138 +++++\n source/1-samuel-chapters/12.md               | 165 ++++++\n source/1-samuel-chapters/13.md               | 144 ++++++\n source/1-samuel-chapters/14.md               | 164 ++++++\n source/1-samuel-chapters/15.md               | 182 +++++++\n source/1-samuel-chapters/16.md               | 174 +++++++\n source/1-samuel-chapters/17.md               | 152 ++++++\n source/1-samuel-chapters/18.md               | 153 ++++++\n source/1-samuel-chapters/19.md               | 153 ++++++\n source/1-samuel-chapters/20.md               | 159 ++++++\n source/data/1-samuel-audit-09-12.json        | 636 +++++++++++++++++++++++\n source/data/1-samuel-audit-13-16.json        | 726 ++++++++++++++++++++++++++\n source/data/1-samuel-audit-17-20.json        | 735 +++++++++++++++++++++++++++\n source/data/artwork-plan-1-samuel-09-12.json |  89 ++++\n source/data/artwork-plan-1-samuel-13-16.json |  86 ++++\n source/data/artwork-plan-1-samuel-17-20.json |  86 ++++\n source/data/prophecy-1-samuel-09-12.json     | 127 +++++\n source/data/prophecy-1-samuel-13-16.json     | 157 ++++++\n source/data/prophecy-1-samuel-17-20.json     | 155 ++++++\n source/data/research-1-samuel-09-12.json     | 106 ++++\n source/data/research-1-samuel-13-16.json     | 140 +++++\n source/data/research-1-samuel-17-20.json     | 124 +++++\n source/data/visuals-1-samuel-09-12.json      |  75 +++\n source/data/visuals-1-samuel-13-16.json      |  82 +++\n source/data/visuals-1-samuel-17-20.json      |  79 +++\n 28 files changed, 5431 insertions(+)"
+  },
+  {
+    "ref": "refs/remotes/origin/book/1-samuel-09-12",
+    "head": "8e52d7279fcd0462fb685025b72d53b39a3d46e3",
+    "is_ancestor_of_main": true,
+    "recent_commits": "8e52d7279fcd0462fb685025b72d53b39a3d46e3 efac74eeb6afca7f8519bb3d637674679003356f Add independently reviewed 1 Samuel 9\u201312 studies and source records\nefac74eeb6afca7f8519bb3d637674679003356f 394a352093d525b9b129cdfc1e8ba74f4a4f1bbe 0bb22f3fb3f418775dd25667a6da92e4214a0011 Merge pull request #8: reviewed 1 Samuel 5\u20138 offline studies\n0bb22f3fb3f418775dd25667a6da92e4214a0011 5bc1054c2de1c4265acd2ca5324942a28084fb1a Publish reviewed 1 Samuel 5\u20138 in the offline guide\n5bc1054c2de1c4265acd2ca5324942a28084fb1a 394a352093d525b9b129cdfc1e8ba74f4a4f1bbe Add independently reviewed 1 Samuel 5\u20138 studies and source records",
+    "files_read": [
+      {
+        "path": "docs/handoffs/09-1-samuel.md",
+        "bytes": 21526,
+        "sha256": "6ff0683b865d5ee5aa6af3eadf3922ca8a33c6eec79d9a37f5c4751e7fde882e",
+        "equals_main": false
+      },
+      {
+        "path": "source/1-samuel-chapters/01.md",
+        "bytes": 16400,
+        "sha256": "216d0f0242ea254066a60256887a08d02be77d6607477acad7fa36368e982935",
+        "equals_main": true
+      },
+      {
+        "path": "source/1-samuel-chapters/02.md",
+        "bytes": 18635,
+        "sha256": "e35ad3cca571c75be63e233dd804444f2e89f35f8d2c4a918e52de5964da760e",
+        "equals_main": true
+      },
+      {
+        "path": "source/1-samuel-chapters/03.md",
+        "bytes": 17202,
+        "sha256": "8a4cdada218eb1be54a7b34ce1caad4703451eb233a6e91ac7054ae178a00f16",
+        "equals_main": true
+      },
+      {
+        "path": "source/1-samuel-chapters/04.md",
+        "bytes": 18460,
+        "sha256": "178672996a49250f632491b2aaba32c359287c81497f018c0d8bc3401e6bd8a6",
+        "equals_main": true
+      },
+      {
+        "path": "source/1-samuel-chapters/05.md",
+        "bytes": 16468,
+        "sha256": "680a5be7de4ce62bc72ed4b120517073d6cad7f294233c0c8946ff78ea71f96d",
+        "equals_main": true
+      },
+      {
+        "path": "source/1-samuel-chapters/06.md",
+        "bytes": 18457,
+        "sha256": "3dd2a26dd24d60b519983b657d6b976cbf9fba6d4dd7b5dc4b7e09f5b1680f5c",
+        "equals_main": true
+      },
+      {
+        "path": "source/1-samuel-chapters/07.md",
+        "bytes": 18166,
+        "sha256": "dea559c5bbd85c197b1ae962d5ffacf8cbd648fb070d9dc4b6d94443d566c281",
+        "equals_main": true
+      },
+      {
+        "path": "source/1-samuel-chapters/08.md",
+        "bytes": 19619,
+        "sha256": "b7d5f805a30b5dff7173ef1a959845350e2d69f6e6877ad1ac88cab5f745e48a",
+        "equals_main": true
+      },
+      {
+        "path": "source/1-samuel-chapters/09.md",
+        "bytes": 19504,
+        "sha256": "4f67f1575ccabe5215fe873263f662925e7218a32d23c181f5da8391b65b9207",
+        "equals_main": true
+      },
+      {
+        "path": "source/1-samuel-chapters/10.md",
+        "bytes": 19819,
+        "sha256": "1686e7bfa28053c47c87db3c9f86df3b2c4f81aea5e1eff5016f6537b2845c9a",
+        "equals_main": true
+      },
+      {
+        "path": "source/1-samuel-chapters/11.md",
+        "bytes": 18907,
+        "sha256": "2b6aae112695cd4beb854b3315430fbfa1a92a24c9ec07cf641300c5482b96b2",
+        "equals_main": true
+      },
+      {
+        "path": "source/1-samuel-chapters/12.md",
+        "bytes": 23161,
+        "sha256": "12dbcadb9611e41d951875f70b23a7f1a84029e266cdafcb602454ac5881bdb6",
+        "equals_main": true
+      },
+      {
+        "path": "source/books/09-1-samuel.md",
+        "bytes": 6751,
+        "sha256": "68d98a27e28e6f5521df94c82f21aa29da467b108d33efa23b601f63f9ca2881",
+        "equals_main": true
+      }
+    ],
+    "diff_to_main": "docs/handoffs/09-1-samuel.md                 | 114 +++++\n source/1-samuel-chapters/13.md               | 144 ++++++\n source/1-samuel-chapters/14.md               | 164 ++++++\n source/1-samuel-chapters/15.md               | 182 +++++++\n source/1-samuel-chapters/16.md               | 174 +++++++\n source/1-samuel-chapters/17.md               | 152 ++++++\n source/1-samuel-chapters/18.md               | 153 ++++++\n source/1-samuel-chapters/19.md               | 153 ++++++\n source/1-samuel-chapters/20.md               | 159 ++++++\n source/data/1-samuel-audit-13-16.json        | 726 ++++++++++++++++++++++++++\n source/data/1-samuel-audit-17-20.json        | 735 +++++++++++++++++++++++++++\n source/data/artwork-plan-1-samuel-13-16.json |  86 ++++\n source/data/artwork-plan-1-samuel-17-20.json |  86 ++++\n source/data/prophecy-1-samuel-13-16.json     | 157 ++++++\n source/data/prophecy-1-samuel-17-20.json     | 155 ++++++\n source/data/research-1-samuel-13-16.json     | 140 +++++\n source/data/research-1-samuel-17-20.json     | 124 +++++\n source/data/visuals-1-samuel-13-16.json      |  82 +++\n source/data/visuals-1-samuel-17-20.json      |  79 +++\n 19 files changed, 3765 insertions(+)"
+  },
+  {
+    "ref": "refs/remotes/origin/book/1-samuel-13-16",
+    "head": "3f6cbc0295db0646d60b7b0bba47c2adf6eb9b9f",
+    "is_ancestor_of_main": true,
+    "recent_commits": "3f6cbc0295db0646d60b7b0bba47c2adf6eb9b9f ce746680d44159957f7e84dd792287caaaccb053 Add independently reviewed 1 Samuel 13\u201316 studies and source records\nce746680d44159957f7e84dd792287caaaccb053 efac74eeb6afca7f8519bb3d637674679003356f 46b4121c78bd6b2988507c751a4e8a67ba3ae865 Merge reviewed 1 Samuel 9\u201312 and offline reader (#9)\n46b4121c78bd6b2988507c751a4e8a67ba3ae865 8e52d7279fcd0462fb685025b72d53b39a3d46e3 Publish reviewed 1 Samuel 9\u201312 in the offline guide\n8e52d7279fcd0462fb685025b72d53b39a3d46e3 efac74eeb6afca7f8519bb3d637674679003356f Add independently reviewed 1 Samuel 9\u201312 studies and source records",
+    "files_read": [
+      {
+        "path": "docs/handoffs/09-1-samuel.md",
+        "bytes": 31463,
+        "sha256": "ac361065ff34c0910129a62c652da48fada63cfaf7a6eb126f4dba8dcb31b80c",
+        "equals_main": false
+      },
+      {
+        "path": "source/1-samuel-chapters/01.md",
+        "bytes": 16400,
+        "sha256": "216d0f0242ea254066a60256887a08d02be77d6607477acad7fa36368e982935",
+        "equals_main": true
+      },
+      {
+        "path": "source/1-samuel-chapters/02.md",
+        "bytes": 18635,
+        "sha256": "e35ad3cca571c75be63e233dd804444f2e89f35f8d2c4a918e52de5964da760e",
+        "equals_main": true
+      },
+      {
+        "path": "source/1-samuel-chapters/03.md",
+        "bytes": 17202,
+        "sha256": "8a4cdada218eb1be54a7b34ce1caad4703451eb233a6e91ac7054ae178a00f16",
+        "equals_main": true
+      },
+      {
+        "path": "source/1-samuel-chapters/04.md",
+        "bytes": 18460,
+        "sha256": "178672996a49250f632491b2aaba32c359287c81497f018c0d8bc3401e6bd8a6",
+        "equals_main": true
+      },
+      {
+        "path": "source/1-samuel-chapters/05.md",
+        "bytes": 16468,
+        "sha256": "680a5be7de4ce62bc72ed4b120517073d6cad7f294233c0c8946ff78ea71f96d",
+        "equals_main": true
+      },
+      {
+        "path": "source/1-samuel-chapters/06.md",
+        "bytes": 18457,
+        "sha256": "3dd2a26dd24d60b519983b657d6b976cbf9fba6d4dd7b5dc4b7e09f5b1680f5c",
+        "equals_main": true
+      },
+      {
+        "path": "source/1-samuel-chapters/07.md",
+        "bytes": 18166,
+        "sha256": "dea559c5bbd85c197b1ae962d5ffacf8cbd648fb070d9dc4b6d94443d566c281",
+        "equals_main": true
+      },
+      {
+        "path": "source/1-samuel-chapters/08.md",
+        "bytes": 19619,
+        "sha256": "b7d5f805a30b5dff7173ef1a959845350e2d69f6e6877ad1ac88cab5f745e48a",
+        "equals_main": true
+      },
+      {
+        "path": "source/1-samuel-chapters/09.md",
+        "bytes": 19504,
+        "sha256": "4f67f1575ccabe5215fe873263f662925e7218a32d23c181f5da8391b65b9207",
+        "equals_main": true
+      },
+      {
+        "path": "source/1-samuel-chapters/10.md",
+        "bytes": 19819,
+        "sha256": "1686e7bfa28053c47c87db3c9f86df3b2c4f81aea5e1eff5016f6537b2845c9a",
+        "equals_main": true
+      },
+      {
+        "path": "source/1-samuel-chapters/11.md",
+        "bytes": 18907,
+        "sha256": "2b6aae112695cd4beb854b3315430fbfa1a92a24c9ec07cf641300c5482b96b2",
+        "equals_main": true
+      },
+      {
+        "path": "source/1-samuel-chapters/12.md",
+        "bytes": 23161,
+        "sha256": "12dbcadb9611e41d951875f70b23a7f1a84029e266cdafcb602454ac5881bdb6",
+        "equals_main": true
+      },
+      {
+        "path": "source/1-samuel-chapters/13.md",
+        "bytes": 20695,
+        "sha256": "73a9e1a243d4d00de451f338986da3ca3974564ac24ac4c723db5e49ea9bdb9b",
+        "equals_main": true
+      },
+      {
+        "path": "source/1-samuel-chapters/14.md",
+        "bytes": 23748,
+        "sha256": "79139902c64742351da02019ac47c32cc38bbe5c09f05e5d410b264c430995ad",
+        "equals_main": true
+      },
+      {
+        "path": "source/1-samuel-chapters/15.md",
+        "bytes": 24744,
+        "sha256": "c28f72d07f6abe4acf66064dcf37d82eccc57c29b46d3a743e992bc37b4ac85f",
+        "equals_main": true
+      },
+      {
+        "path": "source/1-samuel-chapters/16.md",
+        "bytes": 24455,
+        "sha256": "9d9b081ab44e8e8cc35c2bad4aff70669be1f4c31640b381bd95c650bbe3f9cc",
+        "equals_main": true
+      },
+      {
+        "path": "source/books/09-1-samuel.md",
+        "bytes": 6751,
+        "sha256": "68d98a27e28e6f5521df94c82f21aa29da467b108d33efa23b601f63f9ca2881",
+        "equals_main": true
+      }
+    ],
+    "diff_to_main": "docs/handoffs/09-1-samuel.md                 |  57 +++\n source/1-samuel-chapters/17.md               | 152 ++++++\n source/1-samuel-chapters/18.md               | 153 ++++++\n source/1-samuel-chapters/19.md               | 153 ++++++\n source/1-samuel-chapters/20.md               | 159 ++++++\n source/data/1-samuel-audit-17-20.json        | 735 +++++++++++++++++++++++++++\n source/data/artwork-plan-1-samuel-17-20.json |  86 ++++\n source/data/prophecy-1-samuel-17-20.json     | 155 ++++++\n source/data/research-1-samuel-17-20.json     | 124 +++++\n source/data/visuals-1-samuel-17-20.json      |  79 +++\n 10 files changed, 1853 insertions(+)"
+  },
+  {
+    "ref": "refs/remotes/origin/book/1-samuel-17-20",
+    "head": "250f55314b2ba8156e9bded8075086c15f24164d",
+    "is_ancestor_of_main": true,
+    "recent_commits": "250f55314b2ba8156e9bded8075086c15f24164d 4e47b5cf59063f9971ca3494cfb58317b10c1f8a Add independently reviewed 1 Samuel 17\u201320 studies and source records\n4e47b5cf59063f9971ca3494cfb58317b10c1f8a ce746680d44159957f7e84dd792287caaaccb053 2703ed040746afa0c29560fe75c3f587c54464de Merge pull request #10: reviewed 1 Samuel 13\u201316 and offline reader\n2703ed040746afa0c29560fe75c3f587c54464de 3f6cbc0295db0646d60b7b0bba47c2adf6eb9b9f Integrate independently reviewed 1 Samuel 13\u201316 studies and offline reader\n3f6cbc0295db0646d60b7b0bba47c2adf6eb9b9f ce746680d44159957f7e84dd792287caaaccb053 Add independently reviewed 1 Samuel 13\u201316 studies and source records",
+    "files_read": [
+      {
+        "path": "docs/handoffs/09-1-samuel.md",
+        "bytes": 42557,
+        "sha256": "b6dadc815cbbeaab9a4fcc249ca98d7f8daeefe722cabdcb0376ca81212cd48d",
+        "equals_main": true
+      },
+      {
+        "path": "source/1-samuel-chapters/01.md",
+        "bytes": 16400,
+        "sha256": "216d0f0242ea254066a60256887a08d02be77d6607477acad7fa36368e982935",
+        "equals_main": true
+      },
+      {
+        "path": "source/1-samuel-chapters/02.md",
+        "bytes": 18635,
+        "sha256": "e35ad3cca571c75be63e233dd804444f2e89f35f8d2c4a918e52de5964da760e",
+        "equals_main": true
+      },
+      {
+        "path": "source/1-samuel-chapters/03.md",
+        "bytes": 17202,
+        "sha256": "8a4cdada218eb1be54a7b34ce1caad4703451eb233a6e91ac7054ae178a00f16",
+        "equals_main": true
+      },
+      {
+        "path": "source/1-samuel-chapters/04.md",
+        "bytes": 18460,
+        "sha256": "178672996a49250f632491b2aaba32c359287c81497f018c0d8bc3401e6bd8a6",
+        "equals_main": true
+      },
+      {
+        "path": "source/1-samuel-chapters/05.md",
+        "bytes": 16468,
+        "sha256": "680a5be7de4ce62bc72ed4b120517073d6cad7f294233c0c8946ff78ea71f96d",
+        "equals_main": true
+      },
+      {
+        "path": "source/1-samuel-chapters/06.md",
+        "bytes": 18457,
+        "sha256": "3dd2a26dd24d60b519983b657d6b976cbf9fba6d4dd7b5dc4b7e09f5b1680f5c",
+        "equals_main": true
+      },
+      {
+        "path": "source/1-samuel-chapters/07.md",
+        "bytes": 18166,
+        "sha256": "dea559c5bbd85c197b1ae962d5ffacf8cbd648fb070d9dc4b6d94443d566c281",
+        "equals_main": true
+      },
+      {
+        "path": "source/1-samuel-chapters/08.md",
+        "bytes": 19619,
+        "sha256": "b7d5f805a30b5dff7173ef1a959845350e2d69f6e6877ad1ac88cab5f745e48a",
+        "equals_main": true
+      },
+      {
+        "path": "source/1-samuel-chapters/09.md",
+        "bytes": 19504,
+        "sha256": "4f67f1575ccabe5215fe873263f662925e7218a32d23c181f5da8391b65b9207",
+        "equals_main": true
+      },
+      {
+        "path": "source/1-samuel-chapters/10.md",
+        "bytes": 19819,
+        "sha256": "1686e7bfa28053c47c87db3c9f86df3b2c4f81aea5e1eff5016f6537b2845c9a",
+        "equals_main": true
+      },
+      {
+        "path": "source/1-samuel-chapters/11.md",
+        "bytes": 18907,
+        "sha256": "2b6aae112695cd4beb854b3315430fbfa1a92a24c9ec07cf641300c5482b96b2",
+        "equals_main": true
+      },
+      {
+        "path": "source/1-samuel-chapters/12.md",
+        "bytes": 23161,
+        "sha256": "12dbcadb9611e41d951875f70b23a7f1a84029e266cdafcb602454ac5881bdb6",
+        "equals_main": true
+      },
+      {
+        "path": "source/1-samuel-chapters/13.md",
+        "bytes": 20695,
+        "sha256": "73a9e1a243d4d00de451f338986da3ca3974564ac24ac4c723db5e49ea9bdb9b",
+        "equals_main": true
+      },
+      {
+        "path": "source/1-samuel-chapters/14.md",
+        "bytes": 23748,
+        "sha256": "79139902c64742351da02019ac47c32cc38bbe5c09f05e5d410b264c430995ad",
+        "equals_main": true
+      },
+      {
+        "path": "source/1-samuel-chapters/15.md",
+        "bytes": 24744,
+        "sha256": "c28f72d07f6abe4acf66064dcf37d82eccc57c29b46d3a743e992bc37b4ac85f",
+        "equals_main": true
+      },
+      {
+        "path": "source/1-samuel-chapters/16.md",
+        "bytes": 24455,
+        "sha256": "9d9b081ab44e8e8cc35c2bad4aff70669be1f4c31640b381bd95c650bbe3f9cc",
+        "equals_main": true
+      },
+      {
+        "path": "source/1-samuel-chapters/17.md",
+        "bytes": 21744,
+        "sha256": "84c29ae0de072006b1466440ba2f0c9edbe529ce7996be80783c062604afc274",
+        "equals_main": true
+      },
+      {
+        "path": "source/1-samuel-chapters/18.md",
+        "bytes": 21774,
+        "sha256": "08960f1988dcc73d3a1d0dbf128ba995c7953487f68d3e80144d60ca0905e4f6",
+        "equals_main": true
+      },
+      {
+        "path": "source/1-samuel-chapters/19.md",
+        "bytes": 21431,
+        "sha256": "d5f473c80e2638f15303c56956eaec25663e812f15cb43e682a0aec52fce2df5",
+        "equals_main": true
+      },
+      {
+        "path": "source/1-samuel-chapters/20.md",
+        "bytes": 22698,
+        "sha256": "363852a612e377c713097a6af9a7d581bba4a4d2db8e3a2c211eeb3b55aa576f",
+        "equals_main": true
+      },
+      {
+        "path": "source/books/09-1-samuel.md",
+        "bytes": 6751,
+        "sha256": "68d98a27e28e6f5521df94c82f21aa29da467b108d33efa23b601f63f9ca2881",
+        "equals_main": true
+      }
+    ],
+    "diff_to_main": ""
+  },
+  {
+    "ref": "refs/remotes/origin/integration/1-samuel-05-08",
+    "head": "0bb22f3fb3f418775dd25667a6da92e4214a0011",
+    "is_ancestor_of_main": true,
+    "recent_commits": "0bb22f3fb3f418775dd25667a6da92e4214a0011 5bc1054c2de1c4265acd2ca5324942a28084fb1a Publish reviewed 1 Samuel 5\u20138 in the offline guide\n5bc1054c2de1c4265acd2ca5324942a28084fb1a 394a352093d525b9b129cdfc1e8ba74f4a4f1bbe Add independently reviewed 1 Samuel 5\u20138 studies and source records\n394a352093d525b9b129cdfc1e8ba74f4a4f1bbe 13a9636d9db255402c3c6729d8a9c9a6681bea14 473c82bbf37a3d0d5670ea4eca6a51418a0dc345 Merge pull request #7: reviewed 1 Samuel 1\u20134 offline studies\n473c82bbf37a3d0d5670ea4eca6a51418a0dc345 82fd4a45fa6d66ad7323b6fbf870a0f879249619 Publish reviewed 1 Samuel 1\u20134 in the offline guide",
+    "files_read": [
+      {
+        "path": "docs/handoffs/09-1-samuel.md",
+        "bytes": 13098,
+        "sha256": "0a8f3cb5ae1f0e2878b64c3c228a92e35acd6be960f37c8f919badcbea61298e",
+        "equals_main": false
+      },
+      {
+        "path": "source/1-samuel-chapters/01.md",
+        "bytes": 16400,
+        "sha256": "216d0f0242ea254066a60256887a08d02be77d6607477acad7fa36368e982935",
+        "equals_main": true
+      },
+      {
+        "path": "source/1-samuel-chapters/02.md",
+        "bytes": 18635,
+        "sha256": "e35ad3cca571c75be63e233dd804444f2e89f35f8d2c4a918e52de5964da760e",
+        "equals_main": true
+      },
+      {
+        "path": "source/1-samuel-chapters/03.md",
+        "bytes": 17202,
+        "sha256": "8a4cdada218eb1be54a7b34ce1caad4703451eb233a6e91ac7054ae178a00f16",
+        "equals_main": true
+      },
+      {
+        "path": "source/1-samuel-chapters/04.md",
+        "bytes": 18460,
+        "sha256": "178672996a49250f632491b2aaba32c359287c81497f018c0d8bc3401e6bd8a6",
+        "equals_main": true
+      },
+      {
+        "path": "source/1-samuel-chapters/05.md",
+        "bytes": 16468,
+        "sha256": "680a5be7de4ce62bc72ed4b120517073d6cad7f294233c0c8946ff78ea71f96d",
+        "equals_main": true
+      },
+      {
+        "path": "source/1-samuel-chapters/06.md",
+        "bytes": 18457,
+        "sha256": "3dd2a26dd24d60b519983b657d6b976cbf9fba6d4dd7b5dc4b7e09f5b1680f5c",
+        "equals_main": true
+      },
+      {
+        "path": "source/1-samuel-chapters/07.md",
+        "bytes": 18166,
+        "sha256": "dea559c5bbd85c197b1ae962d5ffacf8cbd648fb070d9dc4b6d94443d566c281",
+        "equals_main": true
+      },
+      {
+        "path": "source/1-samuel-chapters/08.md",
+        "bytes": 19619,
+        "sha256": "b7d5f805a30b5dff7173ef1a959845350e2d69f6e6877ad1ac88cab5f745e48a",
+        "equals_main": true
+      },
+      {
+        "path": "source/books/09-1-samuel.md",
+        "bytes": 6751,
+        "sha256": "68d98a27e28e6f5521df94c82f21aa29da467b108d33efa23b601f63f9ca2881",
+        "equals_main": true
+      }
+    ],
+    "diff_to_main": "docs/handoffs/09-1-samuel.md                 | 169 ++++++\n source/1-samuel-chapters/09.md               | 136 +++++\n source/1-samuel-chapters/10.md               | 139 +++++\n source/1-samuel-chapters/11.md               | 138 +++++\n source/1-samuel-chapters/12.md               | 165 ++++++\n source/1-samuel-chapters/13.md               | 144 ++++++\n source/1-samuel-chapters/14.md               | 164 ++++++\n source/1-samuel-chapters/15.md               | 182 +++++++\n source/1-samuel-chapters/16.md               | 174 +++++++\n source/1-samuel-chapters/17.md               | 152 ++++++\n source/1-samuel-chapters/18.md               | 153 ++++++\n source/1-samuel-chapters/19.md               | 153 ++++++\n source/1-samuel-chapters/20.md               | 159 ++++++\n source/data/1-samuel-audit-09-12.json        | 636 +++++++++++++++++++++++\n source/data/1-samuel-audit-13-16.json        | 726 ++++++++++++++++++++++++++\n source/data/1-samuel-audit-17-20.json        | 735 +++++++++++++++++++++++++++\n source/data/artwork-plan-1-samuel-09-12.json |  89 ++++\n source/data/artwork-plan-1-samuel-13-16.json |  86 ++++\n source/data/artwork-plan-1-samuel-17-20.json |  86 ++++\n source/data/prophecy-1-samuel-09-12.json     | 127 +++++\n source/data/prophecy-1-samuel-13-16.json     | 157 ++++++\n source/data/prophecy-1-samuel-17-20.json     | 155 ++++++\n source/data/research-1-samuel-09-12.json     | 106 ++++\n source/data/research-1-samuel-13-16.json     | 140 +++++\n source/data/research-1-samuel-17-20.json     | 124 +++++\n source/data/visuals-1-samuel-09-12.json      |  75 +++\n source/data/visuals-1-samuel-13-16.json      |  82 +++\n source/data/visuals-1-samuel-17-20.json      |  79 +++\n 28 files changed, 5431 insertions(+)"
+  },
+  {
+    "ref": "refs/remotes/origin/integration/1-samuel-09-12",
+    "head": "46b4121c78bd6b2988507c751a4e8a67ba3ae865",
+    "is_ancestor_of_main": true,
+    "recent_commits": "46b4121c78bd6b2988507c751a4e8a67ba3ae865 8e52d7279fcd0462fb685025b72d53b39a3d46e3 Publish reviewed 1 Samuel 9\u201312 in the offline guide\n8e52d7279fcd0462fb685025b72d53b39a3d46e3 efac74eeb6afca7f8519bb3d637674679003356f Add independently reviewed 1 Samuel 9\u201312 studies and source records\nefac74eeb6afca7f8519bb3d637674679003356f 394a352093d525b9b129cdfc1e8ba74f4a4f1bbe 0bb22f3fb3f418775dd25667a6da92e4214a0011 Merge pull request #8: reviewed 1 Samuel 5\u20138 offline studies\n0bb22f3fb3f418775dd25667a6da92e4214a0011 5bc1054c2de1c4265acd2ca5324942a28084fb1a Publish reviewed 1 Samuel 5\u20138 in the offline guide",
+    "files_read": [
+      {
+        "path": "docs/handoffs/09-1-samuel.md",
+        "bytes": 21526,
+        "sha256": "6ff0683b865d5ee5aa6af3eadf3922ca8a33c6eec79d9a37f5c4751e7fde882e",
+        "equals_main": false
+      },
+      {
+        "path": "source/1-samuel-chapters/01.md",
+        "bytes": 16400,
+        "sha256": "216d0f0242ea254066a60256887a08d02be77d6607477acad7fa36368e982935",
+        "equals_main": true
+      },
+      {
+        "path": "source/1-samuel-chapters/02.md",
+        "bytes": 18635,
+        "sha256": "e35ad3cca571c75be63e233dd804444f2e89f35f8d2c4a918e52de5964da760e",
+        "equals_main": true
+      },
+      {
+        "path": "source/1-samuel-chapters/03.md",
+        "bytes": 17202,
+        "sha256": "8a4cdada218eb1be54a7b34ce1caad4703451eb233a6e91ac7054ae178a00f16",
+        "equals_main": true
+      },
+      {
+        "path": "source/1-samuel-chapters/04.md",
+        "bytes": 18460,
+        "sha256": "178672996a49250f632491b2aaba32c359287c81497f018c0d8bc3401e6bd8a6",
+        "equals_main": true
+      },
+      {
+        "path": "source/1-samuel-chapters/05.md",
+        "bytes": 16468,
+        "sha256": "680a5be7de4ce62bc72ed4b120517073d6cad7f294233c0c8946ff78ea71f96d",
+        "equals_main": true
+      },
+      {
+        "path": "source/1-samuel-chapters/06.md",
+        "bytes": 18457,
+        "sha256": "3dd2a26dd24d60b519983b657d6b976cbf9fba6d4dd7b5dc4b7e09f5b1680f5c",
+        "equals_main": true
+      },
+      {
+        "path": "source/1-samuel-chapters/07.md",
+        "bytes": 18166,
+        "sha256": "dea559c5bbd85c197b1ae962d5ffacf8cbd648fb070d9dc4b6d94443d566c281",
+        "equals_main": true
+      },
+      {
+        "path": "source/1-samuel-chapters/08.md",
+        "bytes": 19619,
+        "sha256": "b7d5f805a30b5dff7173ef1a959845350e2d69f6e6877ad1ac88cab5f745e48a",
+        "equals_main": true
+      },
+      {
+        "path": "source/1-samuel-chapters/09.md",
+        "bytes": 19504,
+        "sha256": "4f67f1575ccabe5215fe873263f662925e7218a32d23c181f5da8391b65b9207",
+        "equals_main": true
+      },
+      {
+        "path": "source/1-samuel-chapters/10.md",
+        "bytes": 19819,
+        "sha256": "1686e7bfa28053c47c87db3c9f86df3b2c4f81aea5e1eff5016f6537b2845c9a",
+        "equals_main": true
+      },
+      {
+        "path": "source/1-samuel-chapters/11.md",
+        "bytes": 18907,
+        "sha256": "2b6aae112695cd4beb854b3315430fbfa1a92a24c9ec07cf641300c5482b96b2",
+        "equals_main": true
+      },
+      {
+        "path": "source/1-samuel-chapters/12.md",
+        "bytes": 23161,
+        "sha256": "12dbcadb9611e41d951875f70b23a7f1a84029e266cdafcb602454ac5881bdb6",
+        "equals_main": true
+      },
+      {
+        "path": "source/books/09-1-samuel.md",
+        "bytes": 6751,
+        "sha256": "68d98a27e28e6f5521df94c82f21aa29da467b108d33efa23b601f63f9ca2881",
+        "equals_main": true
+      }
+    ],
+    "diff_to_main": "docs/handoffs/09-1-samuel.md                 | 114 +++++\n source/1-samuel-chapters/13.md               | 144 ++++++\n source/1-samuel-chapters/14.md               | 164 ++++++\n source/1-samuel-chapters/15.md               | 182 +++++++\n source/1-samuel-chapters/16.md               | 174 +++++++\n source/1-samuel-chapters/17.md               | 152 ++++++\n source/1-samuel-chapters/18.md               | 153 ++++++\n source/1-samuel-chapters/19.md               | 153 ++++++\n source/1-samuel-chapters/20.md               | 159 ++++++\n source/data/1-samuel-audit-13-16.json        | 726 ++++++++++++++++++++++++++\n source/data/1-samuel-audit-17-20.json        | 735 +++++++++++++++++++++++++++\n source/data/artwork-plan-1-samuel-13-16.json |  86 ++++\n source/data/artwork-plan-1-samuel-17-20.json |  86 ++++\n source/data/prophecy-1-samuel-13-16.json     | 157 ++++++\n source/data/prophecy-1-samuel-17-20.json     | 155 ++++++\n source/data/research-1-samuel-13-16.json     | 140 +++++\n source/data/research-1-samuel-17-20.json     | 124 +++++\n source/data/visuals-1-samuel-13-16.json      |  82 +++\n source/data/visuals-1-samuel-17-20.json      |  79 +++\n 19 files changed, 3765 insertions(+)"
+  },
+  {
+    "ref": "refs/remotes/origin/integration/1-samuel-13-16",
+    "head": "2703ed040746afa0c29560fe75c3f587c54464de",
+    "is_ancestor_of_main": true,
+    "recent_commits": "2703ed040746afa0c29560fe75c3f587c54464de 3f6cbc0295db0646d60b7b0bba47c2adf6eb9b9f Integrate independently reviewed 1 Samuel 13\u201316 studies and offline reader\n3f6cbc0295db0646d60b7b0bba47c2adf6eb9b9f ce746680d44159957f7e84dd792287caaaccb053 Add independently reviewed 1 Samuel 13\u201316 studies and source records\nce746680d44159957f7e84dd792287caaaccb053 efac74eeb6afca7f8519bb3d637674679003356f 46b4121c78bd6b2988507c751a4e8a67ba3ae865 Merge reviewed 1 Samuel 9\u201312 and offline reader (#9)\n46b4121c78bd6b2988507c751a4e8a67ba3ae865 8e52d7279fcd0462fb685025b72d53b39a3d46e3 Publish reviewed 1 Samuel 9\u201312 in the offline guide",
+    "files_read": [
+      {
+        "path": "docs/handoffs/09-1-samuel.md",
+        "bytes": 31463,
+        "sha256": "ac361065ff34c0910129a62c652da48fada63cfaf7a6eb126f4dba8dcb31b80c",
+        "equals_main": false
+      },
+      {
+        "path": "source/1-samuel-chapters/01.md",
+        "bytes": 16400,
+        "sha256": "216d0f0242ea254066a60256887a08d02be77d6607477acad7fa36368e982935",
+        "equals_main": true
+      },
+      {
+        "path": "source/1-samuel-chapters/02.md",
+        "bytes": 18635,
+        "sha256": "e35ad3cca571c75be63e233dd804444f2e89f35f8d2c4a918e52de5964da760e",
+        "equals_main": true
+      },
+      {
+        "path": "source/1-samuel-chapters/03.md",
+        "bytes": 17202,
+        "sha256": "8a4cdada218eb1be54a7b34ce1caad4703451eb233a6e91ac7054ae178a00f16",
+        "equals_main": true
+      },
+      {
+        "path": "source/1-samuel-chapters/04.md",
+        "bytes": 18460,
+        "sha256": "178672996a49250f632491b2aaba32c359287c81497f018c0d8bc3401e6bd8a6",
+        "equals_main": true
+      },
+      {
+        "path": "source/1-samuel-chapters/05.md",
+        "bytes": 16468,
+        "sha256": "680a5be7de4ce62bc72ed4b120517073d6cad7f294233c0c8946ff78ea71f96d",
+        "equals_main": true
+      },
+      {
+        "path": "source/1-samuel-chapters/06.md",
+        "bytes": 18457,
+        "sha256": "3dd2a26dd24d60b519983b657d6b976cbf9fba6d4dd7b5dc4b7e09f5b1680f5c",
+        "equals_main": true
+      },
+      {
+        "path": "source/1-samuel-chapters/07.md",
+        "bytes": 18166,
+        "sha256": "dea559c5bbd85c197b1ae962d5ffacf8cbd648fb070d9dc4b6d94443d566c281",
+        "equals_main": true
+      },
+      {
+        "path": "source/1-samuel-chapters/08.md",
+        "bytes": 19619,
+        "sha256": "b7d5f805a30b5dff7173ef1a959845350e2d69f6e6877ad1ac88cab5f745e48a",
+        "equals_main": true
+      },
+      {
+        "path": "source/1-samuel-chapters/09.md",
+        "bytes": 19504,
+        "sha256": "4f67f1575ccabe5215fe873263f662925e7218a32d23c181f5da8391b65b9207",
+        "equals_main": true
+      },
+      {
+        "path": "source/1-samuel-chapters/10.md",
+        "bytes": 19819,
+        "sha256": "1686e7bfa28053c47c87db3c9f86df3b2c4f81aea5e1eff5016f6537b2845c9a",
+        "equals_main": true
+      },
+      {
+        "path": "source/1-samuel-chapters/11.md",
+        "bytes": 18907,
+        "sha256": "2b6aae112695cd4beb854b3315430fbfa1a92a24c9ec07cf641300c5482b96b2",
+        "equals_main": true
+      },
+      {
+        "path": "source/1-samuel-chapters/12.md",
+        "bytes": 23161,
+        "sha256": "12dbcadb9611e41d951875f70b23a7f1a84029e266cdafcb602454ac5881bdb6",
+        "equals_main": true
+      },
+      {
+        "path": "source/1-samuel-chapters/13.md",
+        "bytes": 20695,
+        "sha256": "73a9e1a243d4d00de451f338986da3ca3974564ac24ac4c723db5e49ea9bdb9b",
+        "equals_main": true
+      },
+      {
+        "path": "source/1-samuel-chapters/14.md",
+        "bytes": 23748,
+        "sha256": "79139902c64742351da02019ac47c32cc38bbe5c09f05e5d410b264c430995ad",
+        "equals_main": true
+      },
+      {
+        "path": "source/1-samuel-chapters/15.md",
+        "bytes": 24744,
+        "sha256": "c28f72d07f6abe4acf66064dcf37d82eccc57c29b46d3a743e992bc37b4ac85f",
+        "equals_main": true
+      },
+      {
+        "path": "source/1-samuel-chapters/16.md",
+        "bytes": 24455,
+        "sha256": "9d9b081ab44e8e8cc35c2bad4aff70669be1f4c31640b381bd95c650bbe3f9cc",
+        "equals_main": true
+      },
+      {
+        "path": "source/books/09-1-samuel.md",
+        "bytes": 6751,
+        "sha256": "68d98a27e28e6f5521df94c82f21aa29da467b108d33efa23b601f63f9ca2881",
+        "equals_main": true
+      }
+    ],
+    "diff_to_main": "docs/handoffs/09-1-samuel.md                 |  57 +++\n source/1-samuel-chapters/17.md               | 152 ++++++\n source/1-samuel-chapters/18.md               | 153 ++++++\n source/1-samuel-chapters/19.md               | 153 ++++++\n source/1-samuel-chapters/20.md               | 159 ++++++\n source/data/1-samuel-audit-17-20.json        | 735 +++++++++++++++++++++++++++\n source/data/artwork-plan-1-samuel-17-20.json |  86 ++++\n source/data/prophecy-1-samuel-17-20.json     | 155 ++++++\n source/data/research-1-samuel-17-20.json     | 124 +++++\n source/data/visuals-1-samuel-17-20.json      |  79 +++\n 10 files changed, 1853 insertions(+)"
+  },
+  {
+    "ref": "refs/remotes/origin/integration/1-samuel-17-20",
+    "head": "9e0a92781eea42c096f28b22fdda57e7dfc31816",
+    "is_ancestor_of_main": true,
+    "recent_commits": "9e0a92781eea42c096f28b22fdda57e7dfc31816 250f55314b2ba8156e9bded8075086c15f24164d Publish independently reviewed 1 Samuel 17-20 studies and offline reader\n250f55314b2ba8156e9bded8075086c15f24164d 4e47b5cf59063f9971ca3494cfb58317b10c1f8a Add independently reviewed 1 Samuel 17\u201320 studies and source records\n4e47b5cf59063f9971ca3494cfb58317b10c1f8a ce746680d44159957f7e84dd792287caaaccb053 2703ed040746afa0c29560fe75c3f587c54464de Merge pull request #10: reviewed 1 Samuel 13\u201316 and offline reader\n2703ed040746afa0c29560fe75c3f587c54464de 3f6cbc0295db0646d60b7b0bba47c2adf6eb9b9f Integrate independently reviewed 1 Samuel 13\u201316 studies and offline reader",
+    "files_read": [
+      {
+        "path": "docs/handoffs/09-1-samuel.md",
+        "bytes": 42557,
+        "sha256": "b6dadc815cbbeaab9a4fcc249ca98d7f8daeefe722cabdcb0376ca81212cd48d",
+        "equals_main": true
+      },
+      {
+        "path": "source/1-samuel-chapters/01.md",
+        "bytes": 16400,
+        "sha256": "216d0f0242ea254066a60256887a08d02be77d6607477acad7fa36368e982935",
+        "equals_main": true
+      },
+      {
+        "path": "source/1-samuel-chapters/02.md",
+        "bytes": 18635,
+        "sha256": "e35ad3cca571c75be63e233dd804444f2e89f35f8d2c4a918e52de5964da760e",
+        "equals_main": true
+      },
+      {
+        "path": "source/1-samuel-chapters/03.md",
+        "bytes": 17202,
+        "sha256": "8a4cdada218eb1be54a7b34ce1caad4703451eb233a6e91ac7054ae178a00f16",
+        "equals_main": true
+      },
+      {
+        "path": "source/1-samuel-chapters/04.md",
+        "bytes": 18460,
+        "sha256": "178672996a49250f632491b2aaba32c359287c81497f018c0d8bc3401e6bd8a6",
+        "equals_main": true
+      },
+      {
+        "path": "source/1-samuel-chapters/05.md",
+        "bytes": 16468,
+        "sha256": "680a5be7de4ce62bc72ed4b120517073d6cad7f294233c0c8946ff78ea71f96d",
+        "equals_main": true
+      },
+      {
+        "path": "source/1-samuel-chapters/06.md",
+        "bytes": 18457,
+        "sha256": "3dd2a26dd24d60b519983b657d6b976cbf9fba6d4dd7b5dc4b7e09f5b1680f5c",
+        "equals_main": true
+      },
+      {
+        "path": "source/1-samuel-chapters/07.md",
+        "bytes": 18166,
+        "sha256": "dea559c5bbd85c197b1ae962d5ffacf8cbd648fb070d9dc4b6d94443d566c281",
+        "equals_main": true
+      },
+      {
+        "path": "source/1-samuel-chapters/08.md",
+        "bytes": 19619,
+        "sha256": "b7d5f805a30b5dff7173ef1a959845350e2d69f6e6877ad1ac88cab5f745e48a",
+        "equals_main": true
+      },
+      {
+        "path": "source/1-samuel-chapters/09.md",
+        "bytes": 19504,
+        "sha256": "4f67f1575ccabe5215fe873263f662925e7218a32d23c181f5da8391b65b9207",
+        "equals_main": true
+      },
+      {
+        "path": "source/1-samuel-chapters/10.md",
+        "bytes": 19819,
+        "sha256": "1686e7bfa28053c47c87db3c9f86df3b2c4f81aea5e1eff5016f6537b2845c9a",
+        "equals_main": true
+      },
+      {
+        "path": "source/1-samuel-chapters/11.md",
+        "bytes": 18907,
+        "sha256": "2b6aae112695cd4beb854b3315430fbfa1a92a24c9ec07cf641300c5482b96b2",
+        "equals_main": true
+      },
+      {
+        "path": "source/1-samuel-chapters/12.md",
+        "bytes": 23161,
+        "sha256": "12dbcadb9611e41d951875f70b23a7f1a84029e266cdafcb602454ac5881bdb6",
+        "equals_main": true
+      },
+      {
+        "path": "source/1-samuel-chapters/13.md",
+        "bytes": 20695,
+        "sha256": "73a9e1a243d4d00de451f338986da3ca3974564ac24ac4c723db5e49ea9bdb9b",
+        "equals_main": true
+      },
+      {
+        "path": "source/1-samuel-chapters/14.md",
+        "bytes": 23748,
+        "sha256": "79139902c64742351da02019ac47c32cc38bbe5c09f05e5d410b264c430995ad",
+        "equals_main": true
+      },
+      {
+        "path": "source/1-samuel-chapters/15.md",
+        "bytes": 24744,
+        "sha256": "c28f72d07f6abe4acf66064dcf37d82eccc57c29b46d3a743e992bc37b4ac85f",
+        "equals_main": true
+      },
+      {
+        "path": "source/1-samuel-chapters/16.md",
+        "bytes": 24455,
+        "sha256": "9d9b081ab44e8e8cc35c2bad4aff70669be1f4c31640b381bd95c650bbe3f9cc",
+        "equals_main": true
+      },
+      {
+        "path": "source/1-samuel-chapters/17.md",
+        "bytes": 21744,
+        "sha256": "84c29ae0de072006b1466440ba2f0c9edbe529ce7996be80783c062604afc274",
+        "equals_main": true
+      },
+      {
+        "path": "source/1-samuel-chapters/18.md",
+        "bytes": 21774,
+        "sha256": "08960f1988dcc73d3a1d0dbf128ba995c7953487f68d3e80144d60ca0905e4f6",
+        "equals_main": true
+      },
+      {
+        "path": "source/1-samuel-chapters/19.md",
+        "bytes": 21431,
+        "sha256": "d5f473c80e2638f15303c56956eaec25663e812f15cb43e682a0aec52fce2df5",
+        "equals_main": true
+      },
+      {
+        "path": "source/1-samuel-chapters/20.md",
+        "bytes": 22698,
+        "sha256": "363852a612e377c713097a6af9a7d581bba4a4d2db8e3a2c211eeb3b55aa576f",
+        "equals_main": true
+      },
+      {
+        "path": "source/books/09-1-samuel.md",
+        "bytes": 6751,
+        "sha256": "68d98a27e28e6f5521df94c82f21aa29da467b108d33efa23b601f63f9ca2881",
+        "equals_main": true
+      }
+    ],
+    "diff_to_main": ""
+  },
+  {
+    "ref": "refs/remotes/origin/integration/1-samuel-reader",
+    "head": "473c82bbf37a3d0d5670ea4eca6a51418a0dc345",
+    "is_ancestor_of_main": true,
+    "recent_commits": "473c82bbf37a3d0d5670ea4eca6a51418a0dc345 82fd4a45fa6d66ad7323b6fbf870a0f879249619 Publish reviewed 1 Samuel 1\u20134 in the offline guide\n82fd4a45fa6d66ad7323b6fbf870a0f879249619 13a9636d9db255402c3c6729d8a9c9a6681bea14 Add the four independently reviewed 1 Samuel chapter studies and book records\n13a9636d9db255402c3c6729d8a9c9a6681bea14 7e77aeea8b794440155fd67cbdf4843edf5e19eb 7c194905e92c1c0fb4e895348d6768eb96f463b6 Merge pull request #6 from bentlema/integration/ruth-reader\n7c194905e92c1c0fb4e895348d6768eb96f463b6 c0589303b20886b4f4c254c56c6a470e270be1a6 Publish the Ruth studies in the offline guide and enlarge SVG charts by 30 percent",
+    "files_read": [
+      {
+        "path": "docs/handoffs/09-1-samuel.md",
+        "bytes": 6349,
+        "sha256": "f4fbbb23840d1ec81a3b0cc7fcaeb0489715e9597b44691ed465ff5bd903ea3d",
+        "equals_main": false
+      },
+      {
+        "path": "source/1-samuel-chapters/01.md",
+        "bytes": 16400,
+        "sha256": "216d0f0242ea254066a60256887a08d02be77d6607477acad7fa36368e982935",
+        "equals_main": true
+      },
+      {
+        "path": "source/1-samuel-chapters/02.md",
+        "bytes": 18635,
+        "sha256": "e35ad3cca571c75be63e233dd804444f2e89f35f8d2c4a918e52de5964da760e",
+        "equals_main": true
+      },
+      {
+        "path": "source/1-samuel-chapters/03.md",
+        "bytes": 17202,
+        "sha256": "8a4cdada218eb1be54a7b34ce1caad4703451eb233a6e91ac7054ae178a00f16",
+        "equals_main": true
+      },
+      {
+        "path": "source/1-samuel-chapters/04.md",
+        "bytes": 18460,
+        "sha256": "178672996a49250f632491b2aaba32c359287c81497f018c0d8bc3401e6bd8a6",
+        "equals_main": true
+      },
+      {
+        "path": "source/books/09-1-samuel.md",
+        "bytes": 6751,
+        "sha256": "68d98a27e28e6f5521df94c82f21aa29da467b108d33efa23b601f63f9ca2881",
+        "equals_main": true
+      }
+    ],
+    "diff_to_main": "docs/handoffs/09-1-samuel.md                 | 220 ++++++++\n source/1-samuel-chapters/05.md               | 116 +++++\n source/1-samuel-chapters/06.md               | 131 +++++\n source/1-samuel-chapters/07.md               | 129 +++++\n source/1-samuel-chapters/08.md               | 140 +++++\n source/1-samuel-chapters/09.md               | 136 +++++\n source/1-samuel-chapters/10.md               | 139 +++++\n source/1-samuel-chapters/11.md               | 138 +++++\n source/1-samuel-chapters/12.md               | 165 ++++++\n source/1-samuel-chapters/13.md               | 144 ++++++\n source/1-samuel-chapters/14.md               | 164 ++++++\n source/1-samuel-chapters/15.md               | 182 +++++++\n source/1-samuel-chapters/16.md               | 174 +++++++\n source/1-samuel-chapters/17.md               | 152 ++++++\n source/1-samuel-chapters/18.md               | 153 ++++++\n source/1-samuel-chapters/19.md               | 153 ++++++\n source/1-samuel-chapters/20.md               | 159 ++++++\n source/data/1-samuel-audit-05-08.json        | 566 +++++++++++++++++++++\n source/data/1-samuel-audit-09-12.json        | 636 +++++++++++++++++++++++\n source/data/1-samuel-audit-13-16.json        | 726 ++++++++++++++++++++++++++\n source/data/1-samuel-audit-17-20.json        | 735 +++++++++++++++++++++++++++\n source/data/artwork-plan-1-samuel-05-08.json |  86 ++++\n source/data/artwork-plan-1-samuel-09-12.json |  89 ++++\n source/data/artwork-plan-1-samuel-13-16.json |  86 ++++\n source/data/artwork-plan-1-samuel-17-20.json |  86 ++++\n source/data/prophecy-1-samuel-05-08.json     | 124 +++++\n source/data/prophecy-1-samuel-09-12.json     | 127 +++++\n source/data/prophecy-1-samuel-13-16.json     | 157 ++++++\n source/data/prophecy-1-samuel-17-20.json     | 155 ++++++\n source/data/research-1-samuel-05-08.json     | 112 ++++\n source/data/research-1-samuel-09-12.json     | 106 ++++\n source/data/research-1-samuel-13-16.json     | 140 +++++\n source/data/research-1-samuel-17-20.json     | 124 +++++\n source/data/visuals-1-samuel-05-08.json      |  77 +++\n source/data/visuals-1-samuel-09-12.json      |  75 +++\n source/data/visuals-1-samuel-13-16.json      |  82 +++\n source/data/visuals-1-samuel-17-20.json      |  79 +++\n 37 files changed, 6963 insertions(+)"
+  }
+]

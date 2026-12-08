@@ -1,0 +1,47 @@
+{
+  "status": "PASS",
+  "reviewer": "/root/content_review",
+  "source_commit": "b67fd7d724c6ba968e8c7613cb396fd845a3eacd",
+  "source_tree": "32a83c149b274c2a46857044db8f59f7d1c05356",
+  "validator_report": "/workspace/scratch/0f406fc0fb70/evidence/validation-final/pilot-1-samuel-21-24.json",
+  "validator_report_sha256": "ba23922bd2982479e82cd25b594aed219a3a7cba14c7391c7a42177a566a9849",
+  "input_root": "/workspace/scratch/0f406fc0fb70/author",
+  "book": "1 Samuel",
+  "chapters": {
+    "start": 21,
+    "end": 24
+  },
+  "expected_verses": 89,
+  "reading_map_verses": 89,
+  "reviewed_verses": 89,
+  "reference_strings_checked": 478,
+  "issues": [],
+  "all_nine_editorial_inputs_match_final_review": true,
+  "matched_editorial_paths": [
+    "source/1-samuel-chapters/21.md",
+    "source/1-samuel-chapters/22.md",
+    "source/1-samuel-chapters/23.md",
+    "source/1-samuel-chapters/24.md",
+    "source/data/1-samuel-audit-21-24.json",
+    "source/data/research-1-samuel-21-24.json",
+    "source/data/prophecy-1-samuel-21-24.json",
+    "source/data/artwork-plan-1-samuel-21-24.json",
+    "source/data/visuals-1-samuel-21-24.json"
+  ],
+  "all_nineteen_reported_input_digests_verified": true,
+  "handoff_independently_bound_tenth_file": {
+    "git_blob": "cd6c27662fba949a370cd5d3ea8df9690d186c69",
+    "sha256": "e72e05617231f54b8d4401e970918ff9f2a9e2a98d2d1f062775b7bf0acb31a6",
+    "bytes": 57008
+  },
+  "unchanged_starting_main_validator_sha256": "7570968a9635ed95c0386bcca1116672a3a670a9329fc4019c3267b072928c62",
+  "execution_scope": "Coordinator reports the required unchanged-baseline execution after actual ten-file reading acceptance, with explicit root, book, chapters and external output directory. This reviewer read the actual resulting report in full and independently verified every reported input digest and all ten frozen editorial identities; no duplicate run was needed.",
+  "generic_pending_labels_preserved": [
+    "teacher_comparison",
+    "independent_editorial_review",
+    "chapter_edition_rendering",
+    "private_asset_backup_restore",
+    "artwork_generation_review"
+  ],
+  "content_review_is_separate": true
+}

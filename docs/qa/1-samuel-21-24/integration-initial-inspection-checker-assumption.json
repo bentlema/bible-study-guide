@@ -1,0 +1,406 @@
+{
+  "reviewer": "/root/author",
+  "role_disclosure": "Author of the frozen editorial source; separate from coordinator integration implementation. This does not independently re-review my own manuscripts.",
+  "status": "FINDINGS",
+  "source_head": "6925d32ea280b3225ae3509df4de735b3b261d99",
+  "observed_checkout_head": "0d1e939d9e0c2a49bd467fdbff689ee441a9feb0",
+  "recorded_at_utc": "2026-12-08T14:04:34.316459+00:00",
+  "scope": "Read-only integration configuration, current selection regression, indexes, generated metadata and source fidelity, canonical source and production separation. No build, publication or browser test performed by this review.",
+  "checks": [
+    {
+      "name": "Every integration change is coordinator-owned",
+      "passed": true,
+      "detail": [
+        "Exodus-Study.html",
+        "Genesis-Study.html",
+        "Leviticus-Study.html",
+        "README.html",
+        "README.md",
+        "assets/guide-data.js",
+        "docs/CHAPTER-STUDIES.md",
+        "docs/handoffs/Bible-Study-Guide-After-1-Samuel-21-24-Review.txt",
+        "index.html",
+        "manifest.json",
+        "source/data/books.json",
+        "source/data/edition-config.json",
+        "source/data/reading-plan.json",
+        "source/scripts/tests/html-review.test.mjs"
+      ]
+    },
+    {
+      "name": "All ten frozen editorial files retain exact source bytes",
+      "passed": true,
+      "detail": [
+        {
+          "path": "source/1-samuel-chapters/21.md",
+          "sha256": "e81eb608810c224aeb479a014bfe091b5f44f4155cee6a1868ee9ea85a38af44",
+          "matches_frozen_source": true
+        },
+        {
+          "path": "source/1-samuel-chapters/22.md",
+          "sha256": "3b0a3f581b5e6ad918d8074a89041077cf7ebe40cf230205d2516891bff84b02",
+          "matches_frozen_source": true
+        },
+        {
+          "path": "source/1-samuel-chapters/23.md",
+          "sha256": "9486e6bfb4531263dccb3917ff7e3ee9af8f650a3bb1d06ba94725b8469837b7",
+          "matches_frozen_source": true
+        },
+        {
+          "path": "source/1-samuel-chapters/24.md",
+          "sha256": "d76e1609a6c22fdbffef6f77577f174e60974f8ecf64f5c5347cf22d523f3c6f",
+          "matches_frozen_source": true
+        },
+        {
+          "path": "source/data/1-samuel-audit-21-24.json",
+          "sha256": "f13addc9bdf6570e03a18e1244bc35025ffe58bb50764224451bbfbe0ac847a1",
+          "matches_frozen_source": true
+        },
+        {
+          "path": "source/data/research-1-samuel-21-24.json",
+          "sha256": "fc81f7074c17d932a946720f4b775c12ad3818c084404e5f27445f9bb293da89",
+          "matches_frozen_source": true
+        },
+        {
+          "path": "source/data/prophecy-1-samuel-21-24.json",
+          "sha256": "7b34c802a8bb267b4c904b397f6d1db3d3823b7c1d7e98f660e66a4b9da93d8f",
+          "matches_frozen_source": true
+        },
+        {
+          "path": "source/data/artwork-plan-1-samuel-21-24.json",
+          "sha256": "8ca7ea03a569a8a438befc401a689410cc53b9cfb669774a2437bc3bff8e5fbb",
+          "matches_frozen_source": true
+        },
+        {
+          "path": "source/data/visuals-1-samuel-21-24.json",
+          "sha256": "36d07f685da5612eb7ce8a8c205e5921a109243b5dee559af9c071b1873f3c2d",
+          "matches_frozen_source": true
+        },
+        {
+          "path": "docs/handoffs/09-1-samuel.md",
+          "sha256": "e72e05617231f54b8d4401e970918ff9f2a9e2a98d2d1f062775b7bf0acb31a6",
+          "matches_frozen_source": true
+        }
+      ]
+    },
+    {
+      "name": "Edition configuration changes only the explicit Samuel selection",
+      "passed": true
+    },
+    {
+      "name": "Illustrated-release registration remains Genesis50 Exodus40 Leviticus27",
+      "passed": true
+    },
+    {
+      "name": "Regression change updates current selection and retains every other assertion",
+      "passed": true
+    },
+    {
+      "name": "Manifest distinguishes260 working studies from117 illustrated studies and1189canonical chapters",
+      "passed": true,
+      "detail": {
+        "approximate_study_words": {
+          "before": 592103,
+          "after": 605618
+        },
+        "html_chapter_studies": {
+          "before": 256,
+          "after": 260
+        }
+      }
+    },
+    {
+      "name": "Only manifest study count and computed word count change",
+      "passed": true
+    },
+    {
+      "name": "Samuel book metadata reports24available and31canonical",
+      "passed": true,
+      "detail": {
+        "number": 9,
+        "name": "1 Samuel",
+        "slug": "1-samuel",
+        "chapters": 31,
+        "group": "Israel’s history",
+        "source": "source/books/09-1-samuel.md",
+        "words": 1073,
+        "expanded_words": 78044,
+        "status": "Overview and 24 of 31 reviewed chapter studies available in HTML"
+      }
+    },
+    {
+      "name": "Samuel reading plan reports24available and preserves uncompleted gates",
+      "passed": true,
+      "detail": {
+        "number": 9,
+        "book": "1 Samuel",
+        "chapters": 31,
+        "overview_complete": true,
+        "expanded_commentary": "24 of 31 reviewed chapter studies available in HTML",
+        "html_chapter_studies": 24,
+        "all_chapters_audited": false,
+        "teacher_passage_review": "See each source record for reviewed teaching; full teacher-series comparison pending",
+        "exhaustive_prophecy_inventory": false,
+        "next_action": "Continue the remaining chapter studies after owner review; illustrated-edition work remains separate."
+      }
+    },
+    {
+      "name": "source/data/books.json changes only Samuel metadata",
+      "passed": true
+    },
+    {
+      "name": "source/data/reading-plan.json changes only Samuel metadata",
+      "passed": true
+    },
+    {
+      "name": "Runtime metadata exactly equals generated book and reading-plan records",
+      "passed": true
+    },
+    {
+      "name": "Runtime canonical register remains exact",
+      "passed": true
+    },
+    {
+      "name": "Generated reader contains260 studies and exactlySamuel1through24",
+      "passed": true
+    },
+    {
+      "name": "All earlier study articles remain exact except expectedchapter20navigation",
+      "passed": true,
+      "detail": [
+        "1-samuel-chapter-20"
+      ]
+    },
+    {
+      "name": "Chapter20change is solely the next-study link to21",
+      "passed": true
+    },
+    {
+      "name": "Four new generated studies preserve complete manuscript text and containeightquestions",
+      "passed": true,
+      "detail": [
+        {
+          "chapter": 21,
+          "all_source_characters_preserved": true,
+          "read_link": true,
+          "index_return": true,
+          "source_link": true,
+          "study_question_count": 8
+        },
+        {
+          "chapter": 22,
+          "all_source_characters_preserved": true,
+          "read_link": true,
+          "index_return": true,
+          "source_link": true,
+          "study_question_count": 8
+        },
+        {
+          "chapter": 23,
+          "all_source_characters_preserved": true,
+          "read_link": true,
+          "index_return": true,
+          "source_link": true,
+          "study_question_count": 8
+        },
+        {
+          "chapter": 24,
+          "all_source_characters_preserved": true,
+          "read_link": true,
+          "index_return": true,
+          "source_link": true,
+          "study_question_count": 8
+        }
+      ]
+    },
+    {
+      "name": "All four new studies expose completechapterKJVandindexreturn and actualsourceprovenance",
+      "passed": true
+    },
+    {
+      "name": "Chapter21returns to20 and24has no next25",
+      "passed": true
+    },
+    {
+      "name": "HTMLindexlinks exactly1through24 and describes31KJVchapters",
+      "passed": true
+    },
+    {
+      "name": "Markdownindexlinks exactly1through24",
+      "passed": true
+    },
+    {
+      "name": "Visiblebookandreadingplanreport24studies",
+      "passed": true
+    },
+    {
+      "name": "Scripture register productionart renderer chartandvalidatorfilesremain unchanged",
+      "passed": true,
+      "detail": [
+        {
+          "path": "source/data/TEXT-PCE.txt",
+          "unchanged": true,
+          "sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5"
+        },
+        {
+          "path": "assets/kjv-data.js",
+          "unchanged": true,
+          "sha256": "bb35796b232a41e23c8e323092873a45889063383ce5d44ebc70a34d4b20e26d"
+        },
+        {
+          "path": "source/data/prophecy-register.json",
+          "unchanged": true,
+          "sha256": "8957f1ad1c238a739ace157d789e3fb7c3d1f96beb53439584f3f0b8c80695c6"
+        },
+        {
+          "path": "source/data/prophecy-register.csv",
+          "unchanged": true,
+          "sha256": "2b8e4d1c37a20db8e6015c6163d0ee90536c0198ff0e9b10a5f898b4ea9926ae"
+        },
+        {
+          "path": "source/data/artwork-plan.json",
+          "unchanged": true,
+          "sha256": "8687f3670baa028c4d5020f2a1ba8153bd6ec785e0e05000d0d58a344f850267"
+        },
+        {
+          "path": "assets/style.css",
+          "unchanged": true,
+          "sha256": "990ded62b274ed9bf78801abd2380a0e16e95c2857981c1a1f957e07a61523fe"
+        },
+        {
+          "path": "assets/app.js",
+          "unchanged": true,
+          "sha256": "d1272a6f1bf2013af78d3c5514268b4c5cac4285f84e3f878beb4ae9e731068c"
+        },
+        {
+          "path": "source/scripts/chart-figure.mjs",
+          "unchanged": true,
+          "sha256": "bc291a9f1ee57602bac1e712e481aa8dbead42e5db332236e125397898b539b4"
+        },
+        {
+          "path": "source/scripts/build.mjs",
+          "unchanged": true,
+          "sha256": "9cb2a07116ff8fe581aa040376be8f04d1cdb7745692bdc593b438a2fde2a89b"
+        },
+        {
+          "path": "source/scripts/expansion.mjs",
+          "unchanged": true,
+          "sha256": "143f0ce5e5c72fff43a709aadc4d4dd702df62d34c5a89d8f37788678aa34684"
+        },
+        {
+          "path": "source/scripts/html-review.mjs",
+          "unchanged": true,
+          "sha256": "cf1a0ea0b5ff33ba54060ce9306bdb14746862d61ba69c0ec51e63c7df531cde"
+        },
+        {
+          "path": "source/scripts/validate-pilot.mjs",
+          "unchanged": true,
+          "sha256": "7570968a9635ed95c0386bcca1116672a3a670a9329fc4019c3267b072928c62"
+        }
+      ]
+    },
+    {
+      "name": "All31complete KJVchapters retained",
+      "passed": true,
+      "detail": {
+        "chapters": 31,
+        "verses": 810
+      }
+    },
+    {
+      "name": "Everynew paintingandchart remainsplanned andabsentfromgeneratedreader",
+      "passed": true
+    },
+    {
+      "name": "Proposedregister IDsarenot runtimecanonicalentries",
+      "passed": true
+    },
+    {
+      "name": "Sharedchart130percent default horizontalpan andprint rules preserved",
+      "passed": false
+    }
+  ],
+  "issues": [
+    {
+      "name": "Sharedchart130percent default horizontalpan andprint rules preserved",
+      "passed": false
+    }
+  ],
+  "snapshot_files": [
+    {
+      "path": "Exodus-Study.html",
+      "bytes": 744466,
+      "sha256": "b36642dfa1fb6331d9dffacf9812bd368202c378c95aec4632c17469c51ff7af"
+    },
+    {
+      "path": "Genesis-Study.html",
+      "bytes": 933995,
+      "sha256": "705113fa88c109afd86a8aa0029d5cbfd76c7343cebfffd81b4fbfe2b00ea088"
+    },
+    {
+      "path": "Leviticus-Study.html",
+      "bytes": 669795,
+      "sha256": "5cede559bbb92548832e71a7d0097aa2320470eac97e0adc55467e1c8df7c108"
+    },
+    {
+      "path": "README.html",
+      "bytes": 12639,
+      "sha256": "fee2f8e6e13d129792972733164680a6de603bd44a035c62bd64fb60ba7b9eb1"
+    },
+    {
+      "path": "README.md",
+      "bytes": 11113,
+      "sha256": "4bb4951f23c6750525f64ebf9b1dd1dd8b7a300b04c86944d5418832b010c2cc"
+    },
+    {
+      "path": "assets/guide-data.js",
+      "bytes": 665261,
+      "sha256": "2504e0bcf45b0921c85e6c6bd551ee19291d795c9f8e2fa74ce30cfb73a5eab9"
+    },
+    {
+      "path": "docs/CHAPTER-STUDIES.md",
+      "bytes": 25372,
+      "sha256": "bebd4abbf3fa9a62d11049765ad72a4e3e5e3b7bd230640ff27aa22878d3fa97"
+    },
+    {
+      "path": "docs/handoffs/Bible-Study-Guide-After-1-Samuel-21-24-Review.txt",
+      "bytes": 5583,
+      "sha256": "119e9964baf53569a8651f5e3471ef1d01968a501ac57b8c1f76e08034f5f421"
+    },
+    {
+      "path": "index.html",
+      "bytes": 5892179,
+      "sha256": "4aad6da7c75dd049a935d905d4ce2a5b4675eb6b1298ace9db1acc634e5e1686"
+    },
+    {
+      "path": "manifest.json",
+      "bytes": 1167,
+      "sha256": "239de55e542fa00d2a4a00c2a5ac8e6552a29248c34f601f1bd9f89fe2caa216"
+    },
+    {
+      "path": "source/data/books.json",
+      "bytes": 18348,
+      "sha256": "0e5f944efb43b7996015e64ad54891ce55e8919d10885e9da02d0fdd3e0be548"
+    },
+    {
+      "path": "source/data/edition-config.json",
+      "bytes": 5149,
+      "sha256": "7b7c330959cc6aefc53c6b7de69e3ed2ed82061375fee4387b45eae114f6f16d"
+    },
+    {
+      "path": "source/data/reading-plan.json",
+      "bytes": 31878,
+      "sha256": "b1de43b1bb99be029597cfbe209c9b6059a9cc58ab223060ae59cf0ac38d1da8"
+    },
+    {
+      "path": "source/scripts/tests/html-review.test.mjs",
+      "bytes": 5172,
+      "sha256": "2318ab94aba5e20b99358f476eaf4fd27ca304a3becaee3f57fe3621971e3988"
+    }
+  ],
+  "remaining": [
+    "Review final six additive continuity prefixes and completed QA package when supplied.",
+    "Freeze against the coordinator-provided final committed head.",
+    "Actual published fresh offline browser acceptance and screenshot review belong to separate reader evidence."
+  ]
+}

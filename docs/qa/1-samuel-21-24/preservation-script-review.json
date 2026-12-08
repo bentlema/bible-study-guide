@@ -1,0 +1,11 @@
+{
+  "reviewer": "/root",
+  "status": "PASS",
+  "date": "2026-12-08",
+  "script": "check-preservation.py",
+  "sha256": "453b46c2b20c915c1ca74c3f6c7680b3dcf3b568481bf0fa5fbb5aa5c3e46953",
+  "bytes": 6806,
+  "scope": "Read complete independent preservation helper. It verifies exact initial author/coordinator ownership, protected baseline modes/blobs/bytes, seven full historical suffixes, immutable Scripture and later-study absence. Final published execution must include the actual retained-file inventory; candidate skip is explicitly distinguished.",
+  "findings": [],
+  "limitations": "Read-only file identity and scope checks do not substitute for independent source content or runtime/visual review. No missing historical worktree recovery or private backup claim."
+}

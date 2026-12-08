@@ -1,4 +1,4 @@
-# Chapter studies · through 1 Samuel 20
+# Chapter studies · through 1 Samuel 24
 
 For offline reading, open [the HTML guide](../index.html), choose a book in Contents, then use the chapter-index link beneath the book title.
 
@@ -8,8 +8,8 @@ To read the Markdown sources here, choose a book, then select a chapter to open 
 
 | Review milestone | Coverage |
 |---|---|
-| Chapters collected on main | 256 studies across nine books |
-| Added in this milestone | 1 Samuel 17–20, all 154 verses |
+| Chapters collected on main | 260 studies across nine books |
+| Added in this milestone | 1 Samuel 21–24, all 89 verses |
 | Existing expanded offline edition | Genesis, Exodus and Leviticus, 117 studies |
 | Approved map reference | [Exodus map](../source/maps/painted-atlas-v1/output/exodus-map-sample.png) · [Painted Atlas style and sources](maps/STYLE-GUIDE.md) |
 
@@ -291,7 +291,7 @@ To read the Markdown sources here, choose a book, then select a chapter to open 
 
 ## 1 Samuel
 
-Twenty of the book’s 31 chapter studies are available. All 31 KJV chapters remain readable offline.
+Twenty-four of the book’s 31 chapter studies are available. All 31 KJV chapters remain readable offline.
 
 | Chapter | Study |
 |---|---|
@@ -315,3 +315,7 @@ Twenty of the book’s 31 chapter studies are available. All 31 KJV chapters rem
 | 18 | [Love, envy and the king’s concealed snare](../source/1-samuel-chapters/18.md) |
 | 19 | [The hunted servant and the LORD’s restraint](../source/1-samuel-chapters/19.md) |
 | 20 | [Covenant kindness when the king’s table becomes dangerous](../source/1-samuel-chapters/20.md) |
+| 21 | [Bread at Nob, Fear at Gath](../source/1-samuel-chapters/21.md) |
+| 22 | [Refuge at Adullam, Bloodshed at Nob](../source/1-samuel-chapters/22.md) |
+| 23 | [Guidance at Keilah, Preservation in the Wilderness](../source/1-samuel-chapters/23.md) |
+| 24 | [The King Spared, the Cause Entrusted to God](../source/1-samuel-chapters/24.md) |

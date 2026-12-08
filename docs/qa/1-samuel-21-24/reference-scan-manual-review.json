@@ -1,0 +1,30 @@
+{
+  "status": "PASS",
+  "reviewer": "/root/content_review",
+  "type": "Manual interpretation of supplemental reference-scan flags",
+  "all_ten_final_inputs_match_frozen_review": true,
+  "scan_occurrences": 593,
+  "reference_parse_errors": [],
+  "classifications": [
+    {
+      "path": "source/1-samuel-chapters/21.md",
+      "reference": "1 Samuel 20",
+      "context": "Study question 1 explicitly says the end of chapter 20.",
+      "decision": "The end is the expressly declared 20:30–42 support, actually read by both readers. No author full-chapter reading is claimed. Reviewer additionally read the entire chapter as boundary/covenant context."
+    },
+    {
+      "path": "docs/handoffs/09-1-samuel.md",
+      "reference": "1 Samuel 25",
+      "context": "Explicit instruction to pause before drafting chapter 25.",
+      "decision": "Future-work boundary label, not a substantive Scripture citation or claim of current study completion."
+    },
+    {
+      "path": "docs/handoffs/09-1-samuel.md",
+      "reference": "1 Samuel 25–28",
+      "context": "Next bounded source range recorded only and not begun.",
+      "decision": "Future assignment metadata. No requirement to treat those chapters as drafted or currently reviewed; this milestone remains21–24 only."
+    }
+  ],
+  "unread_substantive_declared_passages": [],
+  "scope": "This supplementary scan has a broader field search than the unchanged focused validator and is not a substitute for actual reading or its 478-reference structural report."
+}

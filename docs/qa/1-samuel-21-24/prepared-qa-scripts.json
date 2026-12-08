@@ -1,0 +1,31 @@
+{
+  "reviewer": "/root/reader_auditor",
+  "phase": "Prepared, not executed against new range",
+  "starting_main": "bc4578086a203fb790bee0dc0b80a1ee783b3677",
+  "runtime_preflight": "runtime-preflight.json",
+  "commands": [
+    "CHROMIUM_PATH=/workspace/scratch/808507d69bc9/evidence/audit/browser-local/chromium QA_RUNTIME_ROOT=/opt/codex/runtimes/codex-primary-runtime/dependencies/node node /workspace/scratch/0f406fc0fb70/evidence/audit/check-source-to-html.mjs --root CHECKOUT --report /workspace/scratch/0f406fc0fb70/evidence/audit/PHASE-source-to-html.json",
+    "CHROMIUM_PATH=/workspace/scratch/808507d69bc9/evidence/audit/browser-local/chromium QA_RUNTIME_ROOT=/opt/codex/runtimes/codex-primary-runtime/dependencies/node node /workspace/scratch/0f406fc0fb70/evidence/audit/verify-samuel-reader.mjs CHECKOUT /workspace/scratch/0f406fc0fb70/baseline /workspace/scratch/0f406fc0fb70/evidence/audit/PHASE-samuel",
+    "CHROMIUM_PATH=/workspace/scratch/808507d69bc9/evidence/audit/browser-local/chromium QA_RUNTIME_ROOT=/opt/codex/runtimes/codex-primary-runtime/dependencies/node node /workspace/scratch/0f406fc0fb70/evidence/audit/check-offline.mjs --root CHECKOUT --report-dir /workspace/scratch/0f406fc0fb70/evidence/audit/PHASE-offline",
+    "CHROMIUM_PATH=/workspace/scratch/808507d69bc9/evidence/audit/browser-local/chromium QA_RUNTIME_ROOT=/opt/codex/runtimes/codex-primary-runtime/dependencies/node node /workspace/scratch/0f406fc0fb70/evidence/audit/capture-samuel-chart.mjs CHECKOUT /workspace/scratch/0f406fc0fb70/evidence/audit/PHASE-charts"
+  ],
+  "scripts": {
+    "verify-samuel-reader.mjs": {
+      "bytes": 18442,
+      "sha256": "6e7c8dc1e7f5431e24b78c5a6fb1c40f2aa9352c0b5c2e232533483c99d7ef74"
+    },
+    "capture-samuel-chart.mjs": {
+      "bytes": 6986,
+      "sha256": "1e133e6dc16a213c273030a9c577b95c999a2592aa54e4f9c4537602de07719f"
+    },
+    "check-source-to-html.mjs": {
+      "bytes": 7782,
+      "sha256": "8f062896b69367b009064e2bba588ff33403b97b6b552ca5760d38fe3179cfed"
+    },
+    "check-offline.mjs": {
+      "bytes": 23600,
+      "sha256": "b098f18d677d890481563670b737bcd75398d9a10e467ad8745b62f05a15ed65"
+    }
+  },
+  "capture_stability": "Await visible image decode, document.fonts.ready and two animation frames; record every screenshot settlement without production edits or rebuilds."
+}

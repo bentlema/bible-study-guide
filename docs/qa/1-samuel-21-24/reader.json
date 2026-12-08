@@ -1,0 +1,276 @@
+{
+  "status": "PASS",
+  "scope": "Accepted editorial source and independently tested candidate. Actual published-main acceptance is a distinct fresh post-merge phase recorded in the integration PR and final completion prompt.",
+  "repository": "https://github.com/bentlema/bible-study-guide",
+  "assignment": "1 Samuel 21–24 only; pause before 25",
+  "starting_main": "bc4578086a203fb790bee0dc0b80a1ee783b3677",
+  "published_source": "6925d32ea280b3225ae3509df4de735b3b261d99",
+  "source_tree": "32a83c149b274c2a46857044db8f59f7d1c05356",
+  "candidate_head": "0d1e939d9e0c2a49bd467fdbff689ee441a9feb0",
+  "candidate_tree": "4bb0b3138ed53a4817a3728fc16aaf37890876bd",
+  "roles": {
+    "author": "/root/author",
+    "independent_content_reviewer": "/root/content_review",
+    "independent_reader_auditor": "/root/reader_auditor",
+    "coordinator": "/root",
+    "integration_reviewer": "/root/author, separate from coordinator integration implementation; not independent reviewer of own manuscripts"
+  },
+  "content": {
+    "chapters": [
+      21,
+      22,
+      23,
+      24
+    ],
+    "assigned_verses": 89,
+    "words_whitespace_delimited": 13511,
+    "questions": 32,
+    "questions_per_chapter": 8,
+    "independently_reviewed_editorial_files": 10,
+    "audit_passage_records": 29,
+    "supporting_ranges_read": 63,
+    "distinct_supporting_verses": 362,
+    "required_unique_assigned_and_supporting_verses": 451,
+    "reviewer_unique_verses_read_including_context": 530,
+    "new_content_findings": 2,
+    "unresolved_new_content_findings": 0,
+    "separate_citation_scanner_correction": "Three comma-separated fully named Gospel citations were made scanner-compatible; meaning and range scope preserved and independently reviewed. Original initial structural FAIL retained."
+  },
+  "validation": {
+    "trusted_starting_main_validator_unchanged": true,
+    "explicit_root_book_chapters_external_report_directory": true,
+    "expected_verses": 89,
+    "mapped_verses": 89,
+    "audited_verses": 89,
+    "reference_strings_checked": 478,
+    "issues": 0,
+    "inputs_independently_verified": 19,
+    "structural_editorial_inputs": 9,
+    "handoff_separately_bound": true,
+    "source_validation": "PASS; zero errors; no release-readiness claim",
+    "existing_html_review_tests": 9
+  },
+  "reader": {
+    "source_articles_expected": 260,
+    "source_articles_matched": 260,
+    "samuel_studies_per_viewport": 24,
+    "samuel_study_verses_per_viewport": 649,
+    "samuel_canonical_chapters_per_viewport": 31,
+    "samuel_canonical_verses_per_viewport": 810,
+    "complete_canonical_text_matches_each_viewport": true,
+    "new_chapters": {
+      "21": 15,
+      "22": 23,
+      "23": 29,
+      "24": 22
+    },
+    "new_chapter_questions_each": 8,
+    "actual_metadata": {
+      "html_total_studies": 260,
+      "samuel_studies": 24,
+      "samuel_canonical_chapters": 31,
+      "illustrated_release_studies": 117
+    },
+    "chapter_indexes": "Markdown and root HTML both list all 24 reviewed 1 Samuel studies with correct titles and targets.",
+    "actual_clicked_routes": "Contents -> 1 Samuel -> each of 24 studies -> its complete KJV chapter -> chapter index, in both viewports. Boundary 20 -> 21 and 21 -> 20 clicked. Study navigation stops at 24 with no study 25 link. All 31 canonical chapter options remain available.",
+    "html_documents": 7,
+    "loaded_image_placements": 540,
+    "loaded_font_face_checks": 35,
+    "charts_checked_at_130_percent_each_viewport": 220,
+    "print_media_chart_dimensions_unchanged": 220,
+    "print_media_document_count": 5,
+    "runtime_inputs_bound_to_git_blobs_and_sha256": 323,
+    "protected_baseline_paths_identical": 1381,
+    "complete_historical_byte_suffixes_preserved": 7,
+    "later_study_sources_25_to_31_absent": true,
+    "actual_pngs_directly_inspected": 57,
+    "samuel_png_reviewer": "/root/content_review",
+    "samuel_png_count": 22,
+    "other_png_reviewer": "/root/reader_auditor",
+    "other_png_count": 35,
+    "network_attempts": 0,
+    "failed_requests": 0,
+    "script_errors": 0,
+    "console_errors": 0,
+    "missing_images": 0,
+    "layout_findings": 0,
+    "capture_discrepancies": 0,
+    "document_widths": {
+      "desktop": 1440,
+      "mobile_root_reader": 391,
+      "mobile_viewport": 390,
+      "unchanged_geometry_tolerance_css_px": 2
+    }
+  },
+  "browser": {
+    "product": "Chromium",
+    "version": "158.0.8127.0",
+    "playwright": "1.62.1",
+    "retained_executable": "/workspace/scratch/808507d69bc9/evidence/audit/browser-local/chromium",
+    "executable_sha256": "1f698044a68e18c1ce0cce74be25413f176806f19f15a44de5bb02cd578996af",
+    "downloaded_for_this_milestone": false
+  },
+  "viewports": [
+    {
+      "width": 1440,
+      "height": 1000
+    },
+    {
+      "width": 390,
+      "height": 844
+    }
+  ],
+  "capture_method": "Ordinary font readiness, currently visible image decode, and two animation frames precede each capture. Original captures and per-capture settlements are retained. Both chapter-24 ending screenshots visibly render the adjacent 2 Samuel painting, as directly reviewed by the separate reviewer.",
+  "previous_capture_record": "PR #11 original discrepancy and independently reviewed stable supplemental capture preserved exactly; not rewritten or silently replaced.",
+  "preservation": {
+    "protected_starting_paths": 1381,
+    "complete_historical_suffixes": 7,
+    "earlier_book_handoff_suffix_bytes": 42557,
+    "earlier_book_handoff_suffix_sha256": "b6dadc815cbbeaab9a4fcc249ca98d7f8daeefe722cabdcb0376ca81212cd48d",
+    "retained_items_initial_inventory": 16278,
+    "retained_full_rescan": "Required in the fresh actual-published phase; candidate scan explicitly skipped it.",
+    "six_historical_nonancestor_navigation_visual_bible_heads": "Untouched and unaccepted; empty PR queue does not accept them.",
+    "missing_metadata": "Preserved as unavailable, without repair/prune/reset/recovery claim."
+  },
+  "separate_gates": {
+    "planned_opening_paintings": 4,
+    "planned_charts": 4,
+    "proposed_register_records": 10,
+    "accepted_new_production_artwork": 0,
+    "new_canonical_register_entries": 0,
+    "new_teacher_material_reviewed": 0,
+    "full_teacher_series_comparison": "Pending separately",
+    "pdf_and_release": "No new PDF or release certification",
+    "historical_deferred_source_findings": 10,
+    "private_second_copy_gaps": 6,
+    "deferred_navigation_maps_visual_bible": "Unchanged separate gates"
+  },
+  "limits": [
+    "Candidate runtime evidence does not substitute for testing actual published main.",
+    "Chromium viewport simulations and print-media dimensions only; no physical-device, Safari, Firefox or PDF verification.",
+    "Structural PASS does not substitute for separate actual ten-file content review."
+  ],
+  "reports": [
+    {
+      "path": "independent-review.json",
+      "sha256": "613e167bb6b52f1aee3f9037001799bb383e525d6563330286defb5e89dd95d9",
+      "bytes": 37334,
+      "status": "PASS"
+    },
+    {
+      "path": "final-file-freeze.json",
+      "sha256": "962256e25d68cc23afefcf998f7861ff2c45c7dbd3f47a9b59702b0c95332225",
+      "bytes": 6645,
+      "status": "PASS"
+    },
+    {
+      "path": "coordinator-validation-binding.json",
+      "sha256": "aef1f1a04a66091bc7122d0275ae1ace343f0054295ca5e76489d451a74cbf26",
+      "bytes": 2138,
+      "status": "PASS"
+    },
+    {
+      "path": "bound-files.json",
+      "sha256": "b7a6fceacecefed8cb05845e041ef0ddc0d813dc3b448a07a669c268be4cb546",
+      "bytes": 4040,
+      "status": "PASS"
+    },
+    {
+      "path": "validation.json",
+      "sha256": "ba23922bd2982479e82cd25b594aed219a3a7cba14c7391c7a42177a566a9849",
+      "bytes": 5093,
+      "status": "PASS"
+    },
+    {
+      "path": "source-publication.json",
+      "sha256": "f3b00842bcb0d1d4873f1d3316c215120ecd390912059e6ee6f7ea6256316145",
+      "bytes": 3215,
+      "status": "PASS"
+    },
+    {
+      "path": "source-validation.json",
+      "sha256": "323e7ab98f272e8fa3f4bf0b4926e40266473c91a8c7e6cee19f7bd5d663183e",
+      "bytes": 4928,
+      "status": "PASS"
+    },
+    {
+      "path": "html-review-tests.json",
+      "sha256": "ce974aa01c46f55db42d76eea955477daf84b24f753d2c126ec8abf775387e7a",
+      "bytes": 1337,
+      "status": "PASS"
+    },
+    {
+      "path": "candidate-source-to-html.json",
+      "sha256": "753e71c96810d21aa1f120fa17072a329a5349fcaef2396b3c04c21bc1c23778",
+      "bytes": 151570,
+      "status": "PASS"
+    },
+    {
+      "path": "candidate-samuel/samuel-reader.json",
+      "sha256": "3f7ed6a342796278cfa8e2c2ecab4b5076762cd071af101ae1d9404d35dc1dc5",
+      "bytes": 46687,
+      "status": "PASS"
+    },
+    {
+      "path": "candidate-offline/offline-report.json",
+      "sha256": "a02843abf21a226d3968a40056852924111bef6fdce28777b1c9f24819e99df9",
+      "bytes": 35097,
+      "status": "PASS"
+    },
+    {
+      "path": "candidate-charts/samuel-chart-captures.json",
+      "sha256": "eccf76023e620149f3ec10207bffa1074129e26f8f98217c896398d445772992",
+      "bytes": 5494,
+      "status": "PASS"
+    },
+    {
+      "path": "candidate-preservation.json",
+      "sha256": "23f7d7cab79efc15a1a7be5f2d4ca4d45148d73ffbe9f8ed420096ed23557322",
+      "bytes": 368089,
+      "status": "PASS"
+    },
+    {
+      "path": "candidate-runtime-input-identities.json",
+      "sha256": "64adbf47ffd8f2abc31c75074fe36a3510eba32fe059796ee082bc9baa1a2e19",
+      "bytes": 108218,
+      "status": "PASS"
+    },
+    {
+      "path": "candidate-samuel-visual-review.json",
+      "sha256": "04ef4d9d1e1d2ce98fcf0eedff2bd7b86715548ad3763b838ea0ab2a1befa58d",
+      "bytes": 20621,
+      "status": "PASS"
+    },
+    {
+      "path": "candidate-other-visual-review.json",
+      "sha256": "d04fabf0b07383f724cf0b6c42d7e8434acbd53bb4517865729376b82dd58318",
+      "bytes": 35053,
+      "status": "PASS"
+    },
+    {
+      "path": "candidate-editorial-identity-review.json",
+      "sha256": "3b21b28864dfd6b8f7a2e7fcd81a7ea9bf8edc18482acef8dc1d9b6354c422a8",
+      "bytes": 5938,
+      "status": "PASS"
+    },
+    {
+      "path": "integration-candidate-review.json",
+      "sha256": "612680d330d01a0edc8c03900ebba1cec9fdecc559d1f065e060eb151bc56a31",
+      "bytes": 14897,
+      "status": "PASS"
+    },
+    {
+      "path": "integration-continuity-review.json",
+      "sha256": "3eab64e25be262a71be16a3f9d06141c6e07c450ba120980eb636a406074acce",
+      "bytes": 16021,
+      "status": "PASS"
+    },
+    {
+      "path": "candidate-reader-verification-summary.json",
+      "sha256": "79525982a33bb350c675e2d286dbf0781eb57d9c685ac33bfa5ae7dbd6d5cd5d",
+      "bytes": 7484,
+      "status": "PASS"
+    }
+  ],
+  "next_assignment": "docs/handoffs/Bible-Study-Guide-After-1-Samuel-21-24-Review.txt"
+}

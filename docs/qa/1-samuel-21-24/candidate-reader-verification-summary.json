@@ -1,0 +1,178 @@
+{
+  "reviewer": "/root/reader_auditor",
+  "phase": "candidate",
+  "result": "PASS",
+  "tested_head": "0d1e939d9e0c2a49bd467fdbff689ee441a9feb0",
+  "tested_tree": "4bb0b3138ed53a4817a3728fc16aaf37890876bd",
+  "parents": [
+    "6925d32ea280b3225ae3509df4de735b3b261d99"
+  ],
+  "checkout": "/workspace/scratch/0f406fc0fb70/audit",
+  "fresh_contexts": true,
+  "rebuilt_tested_checkout": false,
+  "file_urls_with_network_offline": true,
+  "browser": {
+    "product": "Chromium",
+    "version": "158.0.8127.0",
+    "playwright": "1.62.1",
+    "retained_executable": "/workspace/scratch/808507d69bc9/evidence/audit/browser-local/chromium",
+    "executable_sha256": "1f698044a68e18c1ce0cce74be25413f176806f19f15a44de5bb02cd578996af",
+    "downloaded_for_this_milestone": false
+  },
+  "viewports": [
+    {
+      "width": 1440,
+      "height": 1000
+    },
+    {
+      "width": 390,
+      "height": 844
+    }
+  ],
+  "results": {
+    "source_articles_expected": 260,
+    "source_articles_matched": 260,
+    "samuel_studies_per_viewport": 24,
+    "samuel_study_verses_per_viewport": 649,
+    "samuel_canonical_chapters_per_viewport": 31,
+    "samuel_canonical_verses_per_viewport": 810,
+    "complete_canonical_text_matches_each_viewport": true,
+    "new_chapters": {
+      "21": 15,
+      "22": 23,
+      "23": 29,
+      "24": 22
+    },
+    "new_chapter_questions_each": 8,
+    "actual_metadata": {
+      "html_total_studies": 260,
+      "samuel_studies": 24,
+      "samuel_canonical_chapters": 31,
+      "illustrated_release_studies": 117
+    },
+    "chapter_indexes": "Markdown and root HTML both list all 24 reviewed 1 Samuel studies with correct titles and targets.",
+    "actual_clicked_routes": "Contents -> 1 Samuel -> each of 24 studies -> its complete KJV chapter -> chapter index, in both viewports. Boundary 20 -> 21 and 21 -> 20 clicked. Study navigation stops at 24 with no study 25 link. All 31 canonical chapter options remain available.",
+    "html_documents": 7,
+    "loaded_image_placements": 540,
+    "loaded_font_face_checks": 35,
+    "charts_checked_at_130_percent_each_viewport": 220,
+    "print_media_chart_dimensions_unchanged": 220,
+    "print_media_document_count": 5,
+    "runtime_inputs_bound_to_git_blobs_and_sha256": 323,
+    "protected_baseline_paths_identical": 1381,
+    "complete_historical_byte_suffixes_preserved": 7,
+    "later_study_sources_25_to_31_absent": true,
+    "actual_pngs_directly_inspected": 57,
+    "samuel_png_reviewer": "/root/content_review",
+    "samuel_png_count": 22,
+    "other_png_reviewer": "/root/reader_auditor",
+    "other_png_count": 35,
+    "network_attempts": 0,
+    "failed_requests": 0,
+    "script_errors": 0,
+    "console_errors": 0,
+    "missing_images": 0,
+    "layout_findings": 0,
+    "capture_discrepancies": 0,
+    "document_widths": {
+      "desktop": 1440,
+      "mobile_root_reader": 391,
+      "mobile_viewport": 390,
+      "unchanged_geometry_tolerance_css_px": 2
+    }
+  },
+  "capture_method": "Ordinary font readiness, currently visible image decode, and two animation frames precede each capture. Original captures and per-capture settlements are retained. Both chapter-24 ending screenshots visibly render the adjacent 2 Samuel painting, as directly reviewed by the separate reviewer.",
+  "retained_historical_files": {
+    "source_inventory": {
+      "sha256": "8eea384433eca7d4077f0d2d0764f6ee7e01e7d52573fb8ceca07c48f11843cd",
+      "bytes": 3860891
+    },
+    "expected_count": 16278,
+    "checked_count": 0,
+    "mismatches": [],
+    "skipped": true,
+    "limits": "Checks the retained items that actually existed at initial observation, excluding dependency node_modules as recorded. No absent worktree/metadata repair, pruning, recovery or independent private backup is claimed."
+  },
+  "scripts": [
+    {
+      "path": "/workspace/scratch/0f406fc0fb70/evidence/audit/verify-samuel-reader.mjs",
+      "sha256": "6e7c8dc1e7f5431e24b78c5a6fb1c40f2aa9352c0b5c2e232533483c99d7ef74",
+      "bytes": 18442
+    },
+    {
+      "path": "/workspace/scratch/0f406fc0fb70/evidence/audit/check-source-to-html.mjs",
+      "sha256": "8f062896b69367b009064e2bba588ff33403b97b6b552ca5760d38fe3179cfed",
+      "bytes": 7782
+    },
+    {
+      "path": "/workspace/scratch/0f406fc0fb70/evidence/audit/check-offline.mjs",
+      "sha256": "b098f18d677d890481563670b737bcd75398d9a10e467ad8745b62f05a15ed65",
+      "bytes": 23600
+    },
+    {
+      "path": "/workspace/scratch/0f406fc0fb70/evidence/audit/capture-samuel-chart.mjs",
+      "sha256": "1e133e6dc16a213c273030a9c577b95c999a2592aa54e4f9c4537602de07719f",
+      "bytes": 6986
+    },
+    {
+      "path": "/workspace/scratch/0f406fc0fb70/evidence/audit/check-preservation.py",
+      "sha256": "453b46c2b20c915c1ca74c3f6c7680b3dcf3b568481bf0fa5fbb5aa5c3e46953",
+      "bytes": 6806
+    },
+    {
+      "path": "/workspace/scratch/0f406fc0fb70/evidence/audit/bind-runtime-inputs.py",
+      "sha256": "5df52fcd2330e476553c284191a5c65ec3c052153b7e5c070f6f5c4ce7b67e78",
+      "bytes": 3713
+    }
+  ],
+  "bound_reports": [
+    {
+      "path": "/workspace/scratch/0f406fc0fb70/evidence/audit/candidate-source-to-html.json",
+      "sha256": "753e71c96810d21aa1f120fa17072a329a5349fcaef2396b3c04c21bc1c23778",
+      "bytes": 151570
+    },
+    {
+      "path": "/workspace/scratch/0f406fc0fb70/evidence/audit/candidate-samuel/samuel-reader.json",
+      "sha256": "3f7ed6a342796278cfa8e2c2ecab4b5076762cd071af101ae1d9404d35dc1dc5",
+      "bytes": 46687
+    },
+    {
+      "path": "/workspace/scratch/0f406fc0fb70/evidence/audit/candidate-offline/offline-report.json",
+      "sha256": "a02843abf21a226d3968a40056852924111bef6fdce28777b1c9f24819e99df9",
+      "bytes": 35097
+    },
+    {
+      "path": "/workspace/scratch/0f406fc0fb70/evidence/audit/candidate-charts/samuel-chart-captures.json",
+      "sha256": "eccf76023e620149f3ec10207bffa1074129e26f8f98217c896398d445772992",
+      "bytes": 5494
+    },
+    {
+      "path": "/workspace/scratch/0f406fc0fb70/evidence/audit/candidate-preservation.json",
+      "sha256": "23f7d7cab79efc15a1a7be5f2d4ca4d45148d73ffbe9f8ed420096ed23557322",
+      "bytes": 368089
+    },
+    {
+      "path": "/workspace/scratch/0f406fc0fb70/evidence/audit/candidate-runtime-input-identities.json",
+      "sha256": "64adbf47ffd8f2abc31c75074fe36a3510eba32fe059796ee082bc9baa1a2e19",
+      "bytes": 108218
+    },
+    {
+      "path": "/workspace/scratch/0f406fc0fb70/evidence/audit/candidate-other-visual-review.json",
+      "sha256": "d04fabf0b07383f724cf0b6c42d7e8434acbd53bb4517865729376b82dd58318",
+      "bytes": 35053
+    },
+    {
+      "path": "/workspace/scratch/0f406fc0fb70/evidence/review/candidate-samuel-visual-review.json",
+      "sha256": "04ef4d9d1e1d2ce98fcf0eedff2bd7b86715548ad3763b838ea0ab2a1befa58d",
+      "bytes": 20621
+    }
+  ],
+  "findings": [],
+  "worktree_status_after_tests": "",
+  "limits": [
+    "Candidate acceptance only; fresh actual published checkout must be tested separately, without rebuilding.",
+    "The final published preservation check must include all 16,278 retained items; this candidate check explicitly skipped them.",
+    "Chromium desktop/mobile viewport testing is not physical-device, Safari, Firefox or PDF verification. Print checks concern browser print-media dimensions only.",
+    "No new artwork, proposed-register promotion, teacher-series completion, PDF/release, deferred navigation, map/Visual Bible, historical deferred-source or private-archive gate is accepted by this runtime report."
+  ]
+}

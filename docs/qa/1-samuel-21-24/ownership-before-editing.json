@@ -1,0 +1,49 @@
+{
+  "recorded_before_editorial_edits": true,
+  "recorded_at_utc": "2026-12-08T13:29:09.595758+00:00",
+  "starting_main": "bc4578086a203fb790bee0dc0b80a1ee783b3677",
+  "starting_tree": "6b31c8daaec96f26ffea8d1e022fb2ca8426e9d9",
+  "author": {
+    "identity": "/root/author",
+    "worktree": "/workspace/scratch/0f406fc0fb70/author",
+    "branch": "book/1-samuel-21-24",
+    "owned_paths": [
+      "source/1-samuel-chapters/21.md",
+      "source/1-samuel-chapters/22.md",
+      "source/1-samuel-chapters/23.md",
+      "source/1-samuel-chapters/24.md",
+      "source/data/1-samuel-audit-21-24.json",
+      "source/data/research-1-samuel-21-24.json",
+      "source/data/prophecy-1-samuel-21-24.json",
+      "source/data/artwork-plan-1-samuel-21-24.json",
+      "source/data/visuals-1-samuel-21-24.json",
+      "docs/handoffs/09-1-samuel.md"
+    ]
+  },
+  "reviewer": {
+    "identity": "/root/content_review",
+    "worktree": "/workspace/scratch/0f406fc0fb70/review",
+    "ownership": "Read-only editorial review; evidence/review only"
+  },
+  "reader_auditor": {
+    "identity": "/root/reader_auditor",
+    "worktree": "/workspace/scratch/0f406fc0fb70/audit",
+    "ownership": "Read-only reader and preservation audit; evidence/audit only"
+  },
+  "coordinator": {
+    "identity": "/root",
+    "worktree": "/workspace/scratch/0f406fc0fb70/repository",
+    "branch": "integration/1-samuel-21-24",
+    "ownership": "Shared configuration, generated reading outputs, chapter indexes, continuity prepend, exact-file binding, QA package and publication; does not author editorial manuscripts"
+  },
+  "baseline": {
+    "worktree": "/workspace/scratch/0f406fc0fb70/baseline",
+    "ownership": "Read-only unchanged current-main validator and preservation/print comparison"
+  },
+  "prior_handoff": {
+    "bytes": 42557,
+    "sha256": "b6dadc815cbbeaab9a4fcc249ca98d7f8daeefe722cabdcb0376ca81212cd48d"
+  },
+  "worktrees": "worktree /workspace/scratch/0f406fc0fb70/repository\nHEAD bc4578086a203fb790bee0dc0b80a1ee783b3677\nbranch refs/heads/integration/1-samuel-21-24\n\nworktree /workspace/scratch/0f406fc0fb70/audit\nHEAD bc4578086a203fb790bee0dc0b80a1ee783b3677\ndetached\n\nworktree /workspace/scratch/0f406fc0fb70/author\nHEAD bc4578086a203fb790bee0dc0b80a1ee783b3677\nbranch refs/heads/book/1-samuel-21-24\n\nworktree /workspace/scratch/0f406fc0fb70/baseline\nHEAD bc4578086a203fb790bee0dc0b80a1ee783b3677\ndetached\n\nworktree /workspace/scratch/0f406fc0fb70/review\nHEAD bc4578086a203fb790bee0dc0b80a1ee783b3677\ndetached",
+  "scope": "1 Samuel 21-24 only; pause before 25"
+}

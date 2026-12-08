@@ -1,0 +1,1046 @@
+{
+  "reviewer": "/root/reader_auditor",
+  "role": "Independent runtime auditor; no editorial or production-file authorship",
+  "phase": "candidate",
+  "result": "PASS",
+  "tested_head": "0d1e939d9e0c2a49bd467fdbff689ee441a9feb0",
+  "tested_tree": "4bb0b3138ed53a4817a3728fc16aaf37890876bd",
+  "method": "Direct inspection of each actual PNG through view_image, after the fresh offline Chromium run. Image hashes bind the inspected files; hashes or geometry did not substitute for direct visual inspection. No screenshots were regenerated, replaced or edited during visual review.",
+  "browser": "Chromium 158.0.8127.0",
+  "playwright_version": "1.62.1",
+  "viewports": [
+    {
+      "width": 1440,
+      "height": 1000
+    },
+    {
+      "width": 390,
+      "height": 844
+    }
+  ],
+  "screenshot_count": 35,
+  "findings": [],
+  "screenshots": [
+    {
+      "file": "candidate-offline/Exodus-Study-desktop.png",
+      "sha256": "5ad5a6a258741363e41d74c93387e77909edd36a943821076504fbd2f0257708",
+      "bytes": 797666,
+      "width": 1440,
+      "height": 1000,
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "directly_viewed": true,
+      "observation": "The Exodus volume cover, title, subtitle and sidebar or responsive navigation display without overlap. The desktop artwork is loaded; the mobile capture shows the artwork entering below the cover heading.",
+      "result": "PASS",
+      "capture_settlement": {
+        "filename": "Exodus-Study-desktop.png",
+        "scroll_x": 0,
+        "scroll_y": 0,
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        },
+        "images": [
+          {
+            "src": "assets/paintings/book-02-exodus.jpg",
+            "complete": true,
+            "natural_width": 1672,
+            "natural_height": 941
+          }
+        ],
+        "font_status": "loaded"
+      }
+    },
+    {
+      "file": "candidate-offline/Exodus-Study-mobile.png",
+      "sha256": "2f7c777dedf2e0e4eff9fd6a380b2c722f5d35f272bfdae86f68a620fd20fa85",
+      "bytes": 55934,
+      "width": 390,
+      "height": 844,
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "directly_viewed": true,
+      "observation": "The Exodus volume cover, title, subtitle and sidebar or responsive navigation display without overlap. The desktop artwork is loaded; the mobile capture shows the artwork entering below the cover heading.",
+      "result": "PASS",
+      "capture_settlement": {
+        "filename": "Exodus-Study-mobile.png",
+        "scroll_x": 0,
+        "scroll_y": 0,
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "images": [
+          {
+            "src": "assets/paintings/book-02-exodus.jpg",
+            "complete": true,
+            "natural_width": 1672,
+            "natural_height": 941
+          }
+        ],
+        "font_status": "loaded"
+      }
+    },
+    {
+      "file": "candidate-offline/Exodus-Study-reading-desktop.png",
+      "sha256": "a22a54ba2288a7e787652abe41b93876ba28254e3bce31c52da5b9c45488abd2",
+      "bytes": 1336799,
+      "width": 1440,
+      "height": 1000,
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "directly_viewed": true,
+      "observation": "Exodus overview title, chapter-study link, book painting, caption and KJV quotation render together with readable text and a contained image.",
+      "result": "PASS",
+      "capture_settlement": {
+        "filename": "Exodus-Study-reading-desktop.png",
+        "scroll_x": 0,
+        "scroll_y": 8583,
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        },
+        "images": [
+          {
+            "src": "assets/paintings/book-02-exodus.jpg",
+            "complete": true,
+            "natural_width": 1672,
+            "natural_height": 941
+          }
+        ],
+        "font_status": "loaded"
+      }
+    },
+    {
+      "file": "candidate-offline/Exodus-Study-reading-mobile.png",
+      "sha256": "c4bd4d2c5aa513c84b4f7252fe70cadb6c8380c73bc1f5bac77bb83f4de1f352",
+      "bytes": 174521,
+      "width": 390,
+      "height": 844,
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "directly_viewed": true,
+      "observation": "Exodus overview title, chapter-study link, book painting, caption and KJV quotation render together with readable text and a contained image.",
+      "result": "PASS",
+      "capture_settlement": {
+        "filename": "Exodus-Study-reading-mobile.png",
+        "scroll_x": 0,
+        "scroll_y": 14998,
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "images": [
+          {
+            "src": "assets/paintings/book-02-exodus.jpg",
+            "complete": true,
+            "natural_width": 1672,
+            "natural_height": 941
+          }
+        ],
+        "font_status": "loaded"
+      }
+    },
+    {
+      "file": "candidate-offline/Exodus-Study-scripture-desktop.png",
+      "sha256": "255af46d3fcafd74379bf36fa060894150c096d740113f8a1eafe8b8a9a87fbc",
+      "bytes": 168998,
+      "width": 1440,
+      "height": 1000,
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "directly_viewed": true,
+      "observation": "The Genesis 49 Scripture dialog has a clear title, reachable close button, legible verse text and horizontal fit. This viewport shows only the visible portion of the vertically scrollable complete dialog; it is not a screenshot of every verse.",
+      "result": "PASS",
+      "capture_settlement": {
+        "filename": "Exodus-Study-scripture-desktop.png",
+        "scroll_x": 0,
+        "scroll_y": 1333,
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        },
+        "images": [],
+        "font_status": "loaded"
+      }
+    },
+    {
+      "file": "candidate-offline/Exodus-Study-scripture-mobile.png",
+      "sha256": "6a258ceeb58347688cc8d57b74679af4813244d7a0cf3faee58298753b8a85f2",
+      "bytes": 59420,
+      "width": 390,
+      "height": 844,
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "directly_viewed": true,
+      "observation": "The Genesis 49 Scripture dialog has a clear title, reachable close button, legible verse text and horizontal fit. This viewport shows only the visible portion of the vertically scrollable complete dialog; it is not a screenshot of every verse.",
+      "result": "PASS",
+      "capture_settlement": {
+        "filename": "Exodus-Study-scripture-mobile.png",
+        "scroll_x": 0,
+        "scroll_y": 2143,
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "images": [],
+        "font_status": "loaded"
+      }
+    },
+    {
+      "file": "candidate-offline/Genesis-Study-desktop.png",
+      "sha256": "937da937cd6e90d4a7b1566f77788534869057adaf398dd9e6a62a2061197536",
+      "bytes": 862097,
+      "width": 1440,
+      "height": 1000,
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "directly_viewed": true,
+      "observation": "The Genesis volume cover, title, subtitle and sidebar or responsive navigation display without overlap. The desktop artwork is loaded; the mobile capture shows the artwork entering below the cover heading.",
+      "result": "PASS",
+      "capture_settlement": {
+        "filename": "Genesis-Study-desktop.png",
+        "scroll_x": 0,
+        "scroll_y": 0,
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        },
+        "images": [
+          {
+            "src": "assets/paintings/book-01-genesis.jpg",
+            "complete": true,
+            "natural_width": 1672,
+            "natural_height": 941
+          }
+        ],
+        "font_status": "loaded"
+      }
+    },
+    {
+      "file": "candidate-offline/Genesis-Study-mobile.png",
+      "sha256": "d097aa84497446b8b737e919e862255c9480a87e31135ef0072aa85b2e7f472f",
+      "bytes": 59191,
+      "width": 390,
+      "height": 844,
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "directly_viewed": true,
+      "observation": "The Genesis volume cover, title, subtitle and sidebar or responsive navigation display without overlap. The desktop artwork is loaded; the mobile capture shows the artwork entering below the cover heading.",
+      "result": "PASS",
+      "capture_settlement": {
+        "filename": "Genesis-Study-mobile.png",
+        "scroll_x": 0,
+        "scroll_y": 0,
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "images": [
+          {
+            "src": "assets/paintings/book-01-genesis.jpg",
+            "complete": true,
+            "natural_width": 1672,
+            "natural_height": 941
+          }
+        ],
+        "font_status": "loaded"
+      }
+    },
+    {
+      "file": "candidate-offline/Genesis-Study-reading-desktop.png",
+      "sha256": "fa9997a60d104803ee2bba5ae013bd257723e5d60e1d94ebeabc3b31776c07d9",
+      "bytes": 1464906,
+      "width": 1440,
+      "height": 1000,
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "directly_viewed": true,
+      "observation": "Genesis overview title, chapter-study link, book painting, caption and KJV quotation render together with readable text and a contained image.",
+      "result": "PASS",
+      "capture_settlement": {
+        "filename": "Genesis-Study-reading-desktop.png",
+        "scroll_x": 0,
+        "scroll_y": 8576,
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        },
+        "images": [
+          {
+            "src": "assets/paintings/book-01-genesis.jpg",
+            "complete": true,
+            "natural_width": 1672,
+            "natural_height": 941
+          }
+        ],
+        "font_status": "loaded"
+      }
+    },
+    {
+      "file": "candidate-offline/Genesis-Study-reading-mobile.png",
+      "sha256": "e43d40827d5331378336cde6e2b1c3e1d5da506edd6aba306e3dec4096924098",
+      "bytes": 181225,
+      "width": 390,
+      "height": 844,
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "directly_viewed": true,
+      "observation": "Genesis overview title, chapter-study link, book painting, caption and KJV quotation render together with readable text and a contained image.",
+      "result": "PASS",
+      "capture_settlement": {
+        "filename": "Genesis-Study-reading-mobile.png",
+        "scroll_x": 0,
+        "scroll_y": 15044,
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "images": [
+          {
+            "src": "assets/paintings/book-01-genesis.jpg",
+            "complete": true,
+            "natural_width": 1672,
+            "natural_height": 941
+          }
+        ],
+        "font_status": "loaded"
+      }
+    },
+    {
+      "file": "candidate-offline/Genesis-Study-scripture-desktop.png",
+      "sha256": "3ea176c2706a21286cbcf24f337a59876097aed0b353dd08b8a381d6d823f72e",
+      "bytes": 168423,
+      "width": 1440,
+      "height": 1000,
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "directly_viewed": true,
+      "observation": "The Genesis 49 Scripture dialog has a clear title, reachable close button, legible verse text and horizontal fit. This viewport shows only the visible portion of the vertically scrollable complete dialog; it is not a screenshot of every verse.",
+      "result": "PASS",
+      "capture_settlement": {
+        "filename": "Genesis-Study-scripture-desktop.png",
+        "scroll_x": 0,
+        "scroll_y": 1327,
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        },
+        "images": [],
+        "font_status": "loaded"
+      }
+    },
+    {
+      "file": "candidate-offline/Genesis-Study-scripture-mobile.png",
+      "sha256": "2ea5f05ea2ea1cf229bf2c1b83facf94f357c8880e723b3a7568412b6d29219b",
+      "bytes": 59744,
+      "width": 390,
+      "height": 844,
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "directly_viewed": true,
+      "observation": "The Genesis 49 Scripture dialog has a clear title, reachable close button, legible verse text and horizontal fit. This viewport shows only the visible portion of the vertically scrollable complete dialog; it is not a screenshot of every verse.",
+      "result": "PASS",
+      "capture_settlement": {
+        "filename": "Genesis-Study-scripture-mobile.png",
+        "scroll_x": 0,
+        "scroll_y": 2189,
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "images": [],
+        "font_status": "loaded"
+      }
+    },
+    {
+      "file": "candidate-offline/KJV-Prophecy-Passages-desktop.png",
+      "sha256": "c23b314370f7dce0f7be627740d3e21d035b8cabbfa3f5602ff6375985309389",
+      "bytes": 91780,
+      "width": 1440,
+      "height": 1000,
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "directly_viewed": true,
+      "observation": "The companion heading, 1,313-entry/7,775-verse counts and qualification text are legible; links and paragraphs wrap within the page. The desktop three-column book list aligns correctly.",
+      "result": "PASS",
+      "capture_settlement": {
+        "filename": "KJV-Prophecy-Passages-desktop.png",
+        "scroll_x": 0,
+        "scroll_y": 0,
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        },
+        "images": [],
+        "font_status": "loaded"
+      }
+    },
+    {
+      "file": "candidate-offline/KJV-Prophecy-Passages-mobile.png",
+      "sha256": "236377304009c32b354f626e9ebbf70317e66679f4e3e5402a129e164c76cb89",
+      "bytes": 51689,
+      "width": 390,
+      "height": 844,
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "directly_viewed": true,
+      "observation": "The companion heading, 1,313-entry/7,775-verse counts and qualification text are legible; links and paragraphs wrap within the page. The desktop three-column book list aligns correctly.",
+      "result": "PASS",
+      "capture_settlement": {
+        "filename": "KJV-Prophecy-Passages-mobile.png",
+        "scroll_x": 0,
+        "scroll_y": 0,
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "images": [],
+        "font_status": "loaded"
+      }
+    },
+    {
+      "file": "candidate-offline/Leviticus-Study-desktop.png",
+      "sha256": "d24e7c430f64eccaad5779e4b1e88cbd6b2d5e2b0df301851a547cb011f309f9",
+      "bytes": 810555,
+      "width": 1440,
+      "height": 1000,
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "directly_viewed": true,
+      "observation": "The Leviticus volume cover, title, subtitle and sidebar or responsive navigation display without overlap. The desktop artwork is loaded; the mobile capture shows the artwork entering below the cover heading.",
+      "result": "PASS",
+      "capture_settlement": {
+        "filename": "Leviticus-Study-desktop.png",
+        "scroll_x": 0,
+        "scroll_y": 0,
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        },
+        "images": [
+          {
+            "src": "assets/paintings/book-03-leviticus.jpg",
+            "complete": true,
+            "natural_width": 1672,
+            "natural_height": 941
+          }
+        ],
+        "font_status": "loaded"
+      }
+    },
+    {
+      "file": "candidate-offline/Leviticus-Study-mobile.png",
+      "sha256": "79f92809e62b6ea14e30c2b9d6752916c431824592fda6937ad48c657244426a",
+      "bytes": 57413,
+      "width": 390,
+      "height": 844,
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "directly_viewed": true,
+      "observation": "The Leviticus volume cover, title, subtitle and sidebar or responsive navigation display without overlap. The desktop artwork is loaded; the mobile capture shows the artwork entering below the cover heading.",
+      "result": "PASS",
+      "capture_settlement": {
+        "filename": "Leviticus-Study-mobile.png",
+        "scroll_x": 0,
+        "scroll_y": 0,
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "images": [
+          {
+            "src": "assets/paintings/book-03-leviticus.jpg",
+            "complete": true,
+            "natural_width": 1672,
+            "natural_height": 941
+          }
+        ],
+        "font_status": "loaded"
+      }
+    },
+    {
+      "file": "candidate-offline/Leviticus-Study-reading-desktop.png",
+      "sha256": "f451cf8002c20e598b481c958bfb6c420f99164d9549333c5f81a9f49b237e10",
+      "bytes": 1369759,
+      "width": 1440,
+      "height": 1000,
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "directly_viewed": true,
+      "observation": "Leviticus overview title, chapter-study link, book painting, caption and KJV quotation render together with readable text and a contained image.",
+      "result": "PASS",
+      "capture_settlement": {
+        "filename": "Leviticus-Study-reading-desktop.png",
+        "scroll_x": 0,
+        "scroll_y": 8528,
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        },
+        "images": [
+          {
+            "src": "assets/paintings/book-03-leviticus.jpg",
+            "complete": true,
+            "natural_width": 1672,
+            "natural_height": 941
+          }
+        ],
+        "font_status": "loaded"
+      }
+    },
+    {
+      "file": "candidate-offline/Leviticus-Study-reading-mobile.png",
+      "sha256": "4eed924aabddb0928686f5ca1dd47c0919664cd2e1a2207319b984f8e6c3b976",
+      "bytes": 175729,
+      "width": 390,
+      "height": 844,
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "directly_viewed": true,
+      "observation": "Leviticus overview title, chapter-study link, book painting, caption and KJV quotation render together with readable text and a contained image.",
+      "result": "PASS",
+      "capture_settlement": {
+        "filename": "Leviticus-Study-reading-mobile.png",
+        "scroll_x": 0,
+        "scroll_y": 14998,
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "images": [
+          {
+            "src": "assets/paintings/book-03-leviticus.jpg",
+            "complete": true,
+            "natural_width": 1672,
+            "natural_height": 941
+          }
+        ],
+        "font_status": "loaded"
+      }
+    },
+    {
+      "file": "candidate-offline/Leviticus-Study-scripture-desktop.png",
+      "sha256": "8fc888fb3c5922e7980815e091eb98b73fb795da27b2c795b989e0ed43af47ae",
+      "bytes": 168618,
+      "width": 1440,
+      "height": 1000,
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "directly_viewed": true,
+      "observation": "The Genesis 49 Scripture dialog has a clear title, reachable close button, legible verse text and horizontal fit. This viewport shows only the visible portion of the vertically scrollable complete dialog; it is not a screenshot of every verse.",
+      "result": "PASS",
+      "capture_settlement": {
+        "filename": "Leviticus-Study-scripture-desktop.png",
+        "scroll_x": 0,
+        "scroll_y": 1278,
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        },
+        "images": [],
+        "font_status": "loaded"
+      }
+    },
+    {
+      "file": "candidate-offline/Leviticus-Study-scripture-mobile.png",
+      "sha256": "6a258ceeb58347688cc8d57b74679af4813244d7a0cf3faee58298753b8a85f2",
+      "bytes": 59420,
+      "width": 390,
+      "height": 844,
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "directly_viewed": true,
+      "observation": "The Genesis 49 Scripture dialog has a clear title, reachable close button, legible verse text and horizontal fit. This viewport shows only the visible portion of the vertically scrollable complete dialog; it is not a screenshot of every verse.",
+      "result": "PASS",
+      "capture_settlement": {
+        "filename": "Leviticus-Study-scripture-mobile.png",
+        "scroll_x": 0,
+        "scroll_y": 2143,
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "images": [],
+        "font_status": "loaded"
+      }
+    },
+    {
+      "file": "candidate-offline/Leviticus-Visual-Atlas-desktop.png",
+      "sha256": "38ccb8cfb4cf58c9faf9450368ebb84810a7a1ab3f5adf6b9dd09e2a40f1bf96",
+      "bytes": 947492,
+      "width": 1440,
+      "height": 1000,
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "directly_viewed": true,
+      "observation": "The atlas heading, descriptive paragraphs, complete visible book painting and navigation links render clearly and wrap within the page.",
+      "result": "PASS",
+      "capture_settlement": {
+        "filename": "Leviticus-Visual-Atlas-desktop.png",
+        "scroll_x": 0,
+        "scroll_y": 0,
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        },
+        "images": [
+          {
+            "src": "assets/paintings/book-03-leviticus.jpg",
+            "complete": true,
+            "natural_width": 1672,
+            "natural_height": 941
+          }
+        ],
+        "font_status": "loaded"
+      }
+    },
+    {
+      "file": "candidate-offline/Leviticus-Visual-Atlas-mobile.png",
+      "sha256": "6c9268c2b772a3286a2b325d2030ae0faa489484f965a75fecfdec388cb6971b",
+      "bytes": 186911,
+      "width": 390,
+      "height": 844,
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "directly_viewed": true,
+      "observation": "The atlas heading, descriptive paragraphs, complete visible book painting and navigation links render clearly and wrap within the page.",
+      "result": "PASS",
+      "capture_settlement": {
+        "filename": "Leviticus-Visual-Atlas-mobile.png",
+        "scroll_x": 0,
+        "scroll_y": 0,
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "images": [
+          {
+            "src": "assets/paintings/book-03-leviticus.jpg",
+            "complete": true,
+            "natural_width": 1672,
+            "natural_height": 941
+          }
+        ],
+        "font_status": "loaded"
+      }
+    },
+    {
+      "file": "candidate-offline/README-commands-mobile.png",
+      "sha256": "9f7b185d937a0ce11252bf13f72275766c3263f80efc847d7c6a2504be15ebca",
+      "bytes": 73224,
+      "width": 390,
+      "height": 844,
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "directly_viewed": true,
+      "observation": "The surrounding explanatory prose wraps within the narrow page. Long command lines extend past the visible code pane, while the pane remains inside the viewport; the automated geometry assertion separately verifies the page width.",
+      "result": "PASS",
+      "capture_settlement": {
+        "filename": "README-commands-mobile.png",
+        "scroll_x": 0,
+        "scroll_y": 7987,
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "images": [],
+        "font_status": "loaded"
+      }
+    },
+    {
+      "file": "candidate-offline/README-desktop.png",
+      "sha256": "a846d0a4e3fcb48b9bd43eec86f17099bc382d8ca5fb8f5a58ba64da31ec4c1f",
+      "bytes": 132815,
+      "width": 1440,
+      "height": 1000,
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "directly_viewed": true,
+      "observation": "The reader instructions visibly distinguish 260 HTML studies, 24 reviewed 1 Samuel studies, 31 complete KJV chapters and the 117-study illustrated/PDF edition. Heading, links and prose fit the desktop or mobile page.",
+      "result": "PASS",
+      "capture_settlement": {
+        "filename": "README-desktop.png",
+        "scroll_x": 0,
+        "scroll_y": 0,
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        },
+        "images": [],
+        "font_status": "loaded"
+      }
+    },
+    {
+      "file": "candidate-offline/README-mobile.png",
+      "sha256": "43f01d068196b85214bbf445f0fe49b0de34a8835732eb24819f27b24cfca4ce",
+      "bytes": 63266,
+      "width": 390,
+      "height": 844,
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "directly_viewed": true,
+      "observation": "The reader instructions visibly distinguish 260 HTML studies, 24 reviewed 1 Samuel studies, 31 complete KJV chapters and the 117-study illustrated/PDF edition. Heading, links and prose fit the desktop or mobile page.",
+      "result": "PASS",
+      "capture_settlement": {
+        "filename": "README-mobile.png",
+        "scroll_x": 0,
+        "scroll_y": 0,
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "images": [],
+        "font_status": "loaded"
+      }
+    },
+    {
+      "file": "candidate-offline/index-desktop.png",
+      "sha256": "46eebdc66371cb6d96993068ac53255a20f4f8627321f9250d278ca725d3e085",
+      "bytes": 121601,
+      "width": 1440,
+      "height": 1000,
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "directly_viewed": true,
+      "observation": "The local reference reader displays 1 Samuel 31, chapter controls and verse text within the desktop content column.",
+      "result": "PASS",
+      "capture_settlement": {
+        "filename": "index-desktop.png",
+        "scroll_x": 0,
+        "scroll_y": 2136670,
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        },
+        "images": [],
+        "font_status": "loaded"
+      }
+    },
+    {
+      "file": "candidate-offline/index-mobile.png",
+      "sha256": "ff6473be0f7ec0679163f3b9e64462fb0f1d76b819c9ffa4cc7f29a18a5b667f",
+      "bytes": 37337,
+      "width": 390,
+      "height": 844,
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "directly_viewed": true,
+      "observation": "The mobile navigation, search field, cover heading and beginning of the cover artwork fit the narrow column without overlap.",
+      "result": "PASS",
+      "capture_settlement": {
+        "filename": "index-mobile.png",
+        "scroll_x": 0,
+        "scroll_y": 0,
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "images": [],
+        "font_status": "loaded"
+      }
+    },
+    {
+      "file": "candidate-offline/index-reading-desktop.png",
+      "sha256": "4f1f3c21222231d19cf89aa3bfbbabb7ec3c993c8e0e3b3b480098e33717cd3d",
+      "bytes": 1464651,
+      "width": 1440,
+      "height": 1000,
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "directly_viewed": true,
+      "observation": "Genesis overview title, chapter-study link, book painting, caption and KJV quotation render together with readable text and a contained image.",
+      "result": "PASS",
+      "capture_settlement": {
+        "filename": "index-reading-desktop.png",
+        "scroll_x": 0,
+        "scroll_y": 10341,
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        },
+        "images": [
+          {
+            "src": "assets/paintings/book-01-genesis.jpg",
+            "complete": true,
+            "natural_width": 1672,
+            "natural_height": 941
+          }
+        ],
+        "font_status": "loaded"
+      }
+    },
+    {
+      "file": "candidate-offline/index-reading-mobile.png",
+      "sha256": "bb49222fd248d4479b72002a661f0023c76257d5960532703031b852428a9508",
+      "bytes": 181472,
+      "width": 390,
+      "height": 844,
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "directly_viewed": true,
+      "observation": "Genesis overview title, chapter-study link, book painting, caption and KJV quotation render together with readable text and a contained image.",
+      "result": "PASS",
+      "capture_settlement": {
+        "filename": "index-reading-mobile.png",
+        "scroll_x": 0,
+        "scroll_y": 18781,
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "images": [
+          {
+            "src": "assets/paintings/book-01-genesis.jpg",
+            "complete": true,
+            "natural_width": 1672,
+            "natural_height": 941
+          }
+        ],
+        "font_status": "loaded"
+      }
+    },
+    {
+      "file": "candidate-offline/index-scripture-desktop.png",
+      "sha256": "c89ae6067d727f4cafab8a7bc216c784c43d327d2c19e15c3aa4ff5dee0b5019",
+      "bytes": 168811,
+      "width": 1440,
+      "height": 1000,
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "directly_viewed": true,
+      "observation": "The Genesis 49 Scripture dialog has a clear title, reachable close button, legible verse text and horizontal fit. This viewport shows only the visible portion of the vertically scrollable complete dialog; it is not a screenshot of every verse.",
+      "result": "PASS",
+      "capture_settlement": {
+        "filename": "index-scripture-desktop.png",
+        "scroll_x": 0,
+        "scroll_y": 3092,
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        },
+        "images": [],
+        "font_status": "loaded"
+      }
+    },
+    {
+      "file": "candidate-offline/index-scripture-mobile.png",
+      "sha256": "9890b2999b8440a6fbdfedec3ba188ce0a73a518411755c5e25563b92ad33ae6",
+      "bytes": 59342,
+      "width": 390,
+      "height": 844,
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "directly_viewed": true,
+      "observation": "The Genesis 49 Scripture dialog has a clear title, reachable close button, legible verse text and horizontal fit. This viewport shows only the visible portion of the vertically scrollable complete dialog; it is not a screenshot of every verse.",
+      "result": "PASS",
+      "capture_settlement": {
+        "filename": "index-scripture-mobile.png",
+        "scroll_x": 0,
+        "scroll_y": 5926,
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "images": [],
+        "font_status": "loaded"
+      }
+    },
+    {
+      "file": "candidate-charts/1-samuel-chart-initial-1440.png",
+      "sha256": "fb4703607c472a481d4d8825a16bd223bc5222a3bceb4c1e80acebb6b4bb55f0",
+      "bytes": 116878,
+      "width": 1440,
+      "height": 1000,
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "directly_viewed": true,
+      "observation": "1 Samuel outline at its initial left edge: diagram text and rows render, its enlarged image stays within the horizontal panning frame, and the caption remains in the text column. Intentional clipping inside the chart frame is consistent with the recorded scroll position.",
+      "result": "PASS",
+      "capture_settlement": {
+        "filename": "1-samuel-chart-initial-1440.png",
+        "scroll_x": 0,
+        "scroll_y": 1207284,
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        },
+        "images": [
+          {
+            "src": "assets/outline-09-1-samuel.svg",
+            "complete": true,
+            "natural_width": 248,
+            "natural_height": 150
+          }
+        ],
+        "font_status": "loaded"
+      }
+    },
+    {
+      "file": "candidate-charts/1-samuel-chart-initial-390.png",
+      "sha256": "4aa23f1e7a5da61abafb44288b8a877fb6dc0abc84076a6e2fcb1848f40e1a41",
+      "bytes": 54742,
+      "width": 390,
+      "height": 844,
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "directly_viewed": true,
+      "observation": "1 Samuel outline at its initial left edge: diagram text and rows render, its enlarged image stays within the horizontal panning frame, and the caption remains in the text column. Intentional clipping inside the chart frame is consistent with the recorded scroll position.",
+      "result": "PASS",
+      "capture_settlement": {
+        "filename": "1-samuel-chart-initial-390.png",
+        "scroll_x": 0,
+        "scroll_y": 2389314,
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "images": [
+          {
+            "src": "assets/outline-09-1-samuel.svg",
+            "complete": true,
+            "natural_width": 248,
+            "natural_height": 150
+          }
+        ],
+        "font_status": "loaded"
+      }
+    },
+    {
+      "file": "candidate-charts/1-samuel-chart-right-1440.png",
+      "sha256": "39811237d1415cda04860e0de606cb315e0e1ac68e8fcddad91ca013313d5f19",
+      "bytes": 108603,
+      "width": 1440,
+      "height": 1000,
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "directly_viewed": true,
+      "observation": "1 Samuel outline at its right edge: diagram text and rows render, its enlarged image stays within the horizontal panning frame, and the caption remains in the text column. Intentional clipping inside the chart frame is consistent with the recorded scroll position.",
+      "result": "PASS",
+      "capture_settlement": {
+        "filename": "1-samuel-chart-right-1440.png",
+        "scroll_x": 0,
+        "scroll_y": 1207284,
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        },
+        "images": [
+          {
+            "src": "assets/outline-09-1-samuel.svg",
+            "complete": true,
+            "natural_width": 248,
+            "natural_height": 150
+          }
+        ],
+        "font_status": "loaded"
+      }
+    },
+    {
+      "file": "candidate-charts/1-samuel-chart-right-390.png",
+      "sha256": "37c4e59eaac7df4ec5cc99900cd7ea259dc597138d903127e5da9ae3d7e77e20",
+      "bytes": 51015,
+      "width": 390,
+      "height": 844,
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "directly_viewed": true,
+      "observation": "1 Samuel outline at its right edge: diagram text and rows render, its enlarged image stays within the horizontal panning frame, and the caption remains in the text column. Intentional clipping inside the chart frame is consistent with the recorded scroll position.",
+      "result": "PASS",
+      "capture_settlement": {
+        "filename": "1-samuel-chart-right-390.png",
+        "scroll_x": 0,
+        "scroll_y": 2389314,
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "images": [
+          {
+            "src": "assets/outline-09-1-samuel.svg",
+            "complete": true,
+            "natural_width": 248,
+            "natural_height": 150
+          }
+        ],
+        "font_status": "loaded"
+      }
+    }
+  ],
+  "limits": [
+    "These are viewport screenshots and desktop/mobile viewport simulations, not physical-device, Safari, Firefox or PDF verification.",
+    "Complete source-text and all-verse coverage are separate automated comparisons; the screenshots show selected visible portions.",
+    "The 22 Samuel reader screenshots are directly reviewed in a separate report by /root/content_review.",
+    "The candidate phase does not constitute actual-published acceptance; a fresh checkout and a separate published runtime pass remain required."
+  ]
+}

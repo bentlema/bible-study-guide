@@ -1,0 +1,154 @@
+{
+  "status": "PASS",
+  "kind": "Independent final source-commit identity and actual-read snapshot freeze",
+  "reviewer": "/root/content_review",
+  "author": "/root/author",
+  "starting_main": "bc4578086a203fb790bee0dc0b80a1ee783b3677",
+  "reviewed_local_source_commit": "b67fd7d724c6ba968e8c7613cb396fd845a3eacd",
+  "reviewed_source_tree": "32a83c149b274c2a46857044db8f59f7d1c05356",
+  "reviewed_source_parents": [
+    "bc4578086a203fb790bee0dc0b80a1ee783b3677"
+  ],
+  "author_worktree_clean": true,
+  "only_exact_ten_owned_paths_changed": true,
+  "final_files": {
+    "source/1-samuel-chapters/21.md": {
+      "git_blob": "744a6203e98b22c42faeb831fff11d48f85233fe",
+      "sha256": "e81eb608810c224aeb479a014bfe091b5f44f4155cee6a1868ee9ea85a38af44",
+      "bytes": 20165
+    },
+    "source/1-samuel-chapters/22.md": {
+      "git_blob": "6388f75d1fff5bcb86550a04f9b513e3e0dc146d",
+      "sha256": "3b0a3f581b5e6ad918d8074a89041077cf7ebe40cf230205d2516891bff84b02",
+      "bytes": 21236
+    },
+    "source/1-samuel-chapters/23.md": {
+      "git_blob": "b9d4f94893436e2a5957e5b6d3dd46d50b6ad93d",
+      "sha256": "9486e6bfb4531263dccb3917ff7e3ee9af8f650a3bb1d06ba94725b8469837b7",
+      "bytes": 21303
+    },
+    "source/1-samuel-chapters/24.md": {
+      "git_blob": "7f44e076deb2fb1c8abbff1c3cf2f23427e6fadd",
+      "sha256": "d76e1609a6c22fdbffef6f77577f174e60974f8ecf64f5c5347cf22d523f3c6f",
+      "bytes": 20891
+    },
+    "source/data/1-samuel-audit-21-24.json": {
+      "git_blob": "c1d431ff58698827790b48b43f8445789ed4158f",
+      "sha256": "f13addc9bdf6570e03a18e1244bc35025ffe58bb50764224451bbfbe0ac847a1",
+      "bytes": 31983
+    },
+    "source/data/research-1-samuel-21-24.json": {
+      "git_blob": "adf293fedec2be9f592a5f102f773314df4dc8bd",
+      "sha256": "fc81f7074c17d932a946720f4b775c12ad3818c084404e5f27445f9bb293da89",
+      "bytes": 5456
+    },
+    "source/data/prophecy-1-samuel-21-24.json": {
+      "git_blob": "ab1d3f7f61af6bb67778b6d2ce44257d30d824f6",
+      "sha256": "7b34c802a8bb267b4c904b397f6d1db3d3823b7c1d7e98f660e66a4b9da93d8f",
+      "bytes": 13969
+    },
+    "source/data/artwork-plan-1-samuel-21-24.json": {
+      "git_blob": "43a0bd9a14dc22fe3f82d9525ab2ed4738542d6f",
+      "sha256": "8ca7ea03a569a8a438befc401a689410cc53b9cfb669774a2437bc3bff8e5fbb",
+      "bytes": 8698
+    },
+    "source/data/visuals-1-samuel-21-24.json": {
+      "git_blob": "39ae817fb99f268f44634d25c6c3a4ff89153235",
+      "sha256": "36d07f685da5612eb7ce8a8c205e5921a109243b5dee559af9c071b1873f3c2d",
+      "bytes": 6308
+    },
+    "docs/handoffs/09-1-samuel.md": {
+      "git_blob": "cd6c27662fba949a370cd5d3ea8df9690d186c69",
+      "sha256": "e72e05617231f54b8d4401e970918ff9f2a9e2a98d2d1f062775b7bf0acb31a6",
+      "bytes": 57008
+    }
+  },
+  "identity_checks": {
+    "source/1-samuel-chapters/21.md": {
+      "committed_equals_worktree": true,
+      "committed_equals_independently_read_snapshot": true,
+      "author_freeze_matches": true,
+      "author_final_validation_identity_matches": true
+    },
+    "source/1-samuel-chapters/22.md": {
+      "committed_equals_worktree": true,
+      "committed_equals_independently_read_snapshot": true,
+      "author_freeze_matches": true,
+      "author_final_validation_identity_matches": true
+    },
+    "source/1-samuel-chapters/23.md": {
+      "committed_equals_worktree": true,
+      "committed_equals_independently_read_snapshot": true,
+      "author_freeze_matches": true,
+      "author_final_validation_identity_matches": true
+    },
+    "source/1-samuel-chapters/24.md": {
+      "committed_equals_worktree": true,
+      "committed_equals_independently_read_snapshot": true,
+      "author_freeze_matches": true,
+      "author_final_validation_identity_matches": true
+    },
+    "source/data/1-samuel-audit-21-24.json": {
+      "committed_equals_worktree": true,
+      "committed_equals_independently_read_snapshot": true,
+      "author_freeze_matches": true,
+      "author_final_validation_identity_matches": true
+    },
+    "source/data/research-1-samuel-21-24.json": {
+      "committed_equals_worktree": true,
+      "committed_equals_independently_read_snapshot": true,
+      "author_freeze_matches": true,
+      "author_final_validation_identity_matches": true
+    },
+    "source/data/prophecy-1-samuel-21-24.json": {
+      "committed_equals_worktree": true,
+      "committed_equals_independently_read_snapshot": true,
+      "author_freeze_matches": true,
+      "author_final_validation_identity_matches": true
+    },
+    "source/data/artwork-plan-1-samuel-21-24.json": {
+      "committed_equals_worktree": true,
+      "committed_equals_independently_read_snapshot": true,
+      "author_freeze_matches": true,
+      "author_final_validation_identity_matches": true
+    },
+    "source/data/visuals-1-samuel-21-24.json": {
+      "committed_equals_worktree": true,
+      "committed_equals_independently_read_snapshot": true,
+      "author_freeze_matches": true,
+      "author_final_validation_identity_matches": true
+    },
+    "docs/handoffs/09-1-samuel.md": {
+      "committed_equals_worktree": true,
+      "committed_equals_independently_read_snapshot": true,
+      "author_freeze_matches": true,
+      "author_final_validation_identity_matches": false
+    }
+  },
+  "preservation": {
+    "starting_tree_file_count": 1401,
+    "source_tree_file_count": 1410,
+    "unchanged_protected_starting_files": 1400,
+    "all_other_starting_blobs_identical": true,
+    "prior_handoff_exact_suffix": true,
+    "prior_handoff_bytes": 42557,
+    "prior_handoff_sha256": "b6dadc815cbbeaab9a4fcc249ca98d7f8daeefe722cabdcb0376ca81212cd48d",
+    "prior_handoff_git_blob": "1588d2d65e23c412790c3a478d19521d132163e4",
+    "chapters_25_to_31_absent": true
+  },
+  "author_final_validation": {
+    "path": "/workspace/scratch/0f406fc0fb70/evidence/author/final-validation/pilot-1-samuel-21-24.json",
+    "sha256": "ba23922bd2982479e82cd25b594aed219a3a7cba14c7391c7a42177a566a9849",
+    "status": "PASS",
+    "nine_editorial_inputs_match": true,
+    "handoff_tenth_bound_by_independent_review": true,
+    "expected_verses": 89,
+    "reading_map_verses": 89,
+    "reviewed_verses": 89,
+    "reference_strings_checked": 478,
+    "issues": [],
+    "unchanged_validator_sha256": "7570968a9635ed95c0386bcca1116672a3a670a9329fc4019c3267b072928c62",
+    "unchanged_validator_git_blob": "875d460d2803f919effd137461c8fbdabeea4268"
+  },
+  "scope": "This identity proof binds actual content reading and the author final structural report to local committed source. Coordinator final validation and remote publication require their own exact-identity readback; no browser or remote acceptance is asserted here."
+}
