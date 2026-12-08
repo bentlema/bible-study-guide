@@ -1,3 +1,17 @@
+# Ruth 1–4 and HTML chart sizing
+
+**Ownership before edits.** The coordinator inspected main at `7e77aeea8b794440155fd67cbdf4843edf5e19eb`, PRs, remote refs and registered worktrees. No Ruth author branch or open PR existed. The new `book/08-ruth` worktree belongs to `/root/ruth_author` for four manuscripts, five book-specific fragments and the Ruth handoff. `/root/ruth_review` owns the separate content review. The coordinator owns the reader configuration and build, default HTML chart presentation, related tests, review index, project status and publication on `integration/ruth-reader`.
+
+**Completed.** Ruth 1–4 contributes 8,669 manuscript words, 32 study questions and contiguous coverage of all 85 verses. Each chapter is available in the [chapter index](../CHAPTER-STUDIES.md#ruth) and the root HTML under the Ruth overview. Matthew’s genealogy and the Christian typological reading of Boaz are distinguished in the fourth study. [Reviewed source commit](https://github.com/bentlema/bible-study-guide/commit/c0589303b20886b4f4c254c56c6a470e270be1a6) · [Ruth handoff](08-ruth.md).
+
+**Source checks.** The separate reviewer checked each manuscript, its questions and supporting passages, the five records and the book handoff. Five minor findings were corrected and verified. No new content finding remained open. The focused validator from the inspected starting main ran with explicit root, book and chapter range. The coordinator matched both checks to the same ten final files before publishing the book branch. [Review and corrections](../qa/ruth-01-04/independent-review.json) · [Final file identities](../qa/ruth-01-04/bound-files.json) · [Focused validator output](../qa/ruth-01-04/validation.json).
+
+**Reader and chart checks.** The book uses the existing chapter navigation, full-chapter local KJV lookup and source links. The common chart renderer applies 130% screen sizing with a keyboard- and touch-scrollable frame. No SVG artwork needed regeneration. See [offline reader verification](../qa/ruth-01-04/reader.json) for chapter navigation, source-to-HTML checks and chart measurements.
+
+**Preservation and next action.** The separate published 1.3.0 edition, accepted Numbers pilot, deferred navigation, teacher access, art and second-copy history retain their recorded scopes. Ruth’s new visual assets are plans. Pause before 1 Samuel. Use [the next assignment](Bible-Study-Guide-After-Ruth-Review.txt) after Mark resumes, integrate all open PR work into main at that checkpoint, and supply the next prompt.
+
+---
+
 # Offline HTML reading checkpoint through Judges
 
 **Starting point and ownership.** The coordinator owns the shared HTML builder, chapter renderer, reader configuration, generated reading outputs, related validation and navigation documentation in the isolated `reader/through-judges` worktree. The inspected starting main was `73758d8c532d3d24ed51872046227c2404cedb4e` with no open PRs. Mark reported that the Numbers book link reached only its survey.

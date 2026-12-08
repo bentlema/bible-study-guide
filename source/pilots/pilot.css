@@ -123,3 +123,7 @@ main.pilot-main { width: 100%; max-width: 1060px; margin: 0 auto; padding: 0 44p
   .chapter-navigation { font-size: 12px; gap: 12px; }
   .source-link { font-size: 10px; }
 }
+
+@media screen {
+  .diagram-frame img { width: 130%; min-width: 1222px; }
+}

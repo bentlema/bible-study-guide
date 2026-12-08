@@ -1,0 +1,130 @@
+{
+  "validation_mode": "pilot-draft",
+  "status": "PASS",
+  "book": "Ruth",
+  "input_root": "/workspace/scratch/7b80e1643acb/ruth-work/author",
+  "chapters": {
+    "start": 1,
+    "end": 4
+  },
+  "expected_verses": 85,
+  "reading_map_verses": 85,
+  "reviewed_verses": 85,
+  "complete_book": false,
+  "release_ready": false,
+  "reference_strings_checked": 293,
+  "kjv_sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5",
+  "files_checked": [
+    {
+      "path": "assets/kjv-data.js",
+      "bytes": 4409101,
+      "sha256": "bb35796b232a41e23c8e323092873a45889063383ce5d44ebc70a34d4b20e26d"
+    },
+    {
+      "path": "source/data/artwork-plan-ruth-01-04.json",
+      "bytes": 6863,
+      "sha256": "c5d499702e76e592dd9276f8efff21c188e3f9d2bb68957c19ad65b2807538d7"
+    },
+    {
+      "path": "source/data/artwork-plan.json",
+      "bytes": 239558,
+      "sha256": "8687f3670baa028c4d5020f2a1ba8153bd6ec785e0e05000d0d58a344f850267"
+    },
+    {
+      "path": "source/data/prophecy-register.json",
+      "bytes": 723860,
+      "sha256": "8957f1ad1c238a739ace157d789e3fb7c3d1f96beb53439584f3f0b8c80695c6"
+    },
+    {
+      "path": "source/data/prophecy-ruth-01-04.json",
+      "bytes": 6665,
+      "sha256": "0c3b6ddf079a3347430949d48f180de751288a5d34190b4b4d7c4cef087f2c33"
+    },
+    {
+      "path": "source/data/research-ruth-01-04.json",
+      "bytes": 4066,
+      "sha256": "2c59b4739c4c79fd5a8ad1618a7b136cdd84a9f524bdd6b04a1be92050ab5b52"
+    },
+    {
+      "path": "source/data/ruth-audit-01-04.json",
+      "bytes": 18670,
+      "sha256": "b62f90401caa8dc468bcad7b5152f57f4d694b37dca9eaa8748e157190c33aa0"
+    },
+    {
+      "path": "source/data/TEXT-PCE.txt",
+      "bytes": 4492936,
+      "sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5"
+    },
+    {
+      "path": "source/data/visuals-ruth-01-04.json",
+      "bytes": 1678,
+      "sha256": "c8e3af915eef5f47ccfd61c71d87a6ed945210d4be4c9f1ee045623a3cfd71bc"
+    },
+    {
+      "path": "source/ruth-chapters/01.md",
+      "bytes": 10632,
+      "sha256": "822c0c523b208c7a1895c692c9a2a110d6732ea9ab816c4ab13204d659427cdf"
+    },
+    {
+      "path": "source/ruth-chapters/02.md",
+      "bytes": 11809,
+      "sha256": "cfdb24c356a3d72b54352a61d04835db5093c27aed8f115c2acb5c18730449ec"
+    },
+    {
+      "path": "source/ruth-chapters/03.md",
+      "bytes": 11839,
+      "sha256": "4e2a048b46a0c9ad00c6235665c7473bc0b021789d3ff4293e817dc32e17063c"
+    },
+    {
+      "path": "source/ruth-chapters/04.md",
+      "bytes": 15623,
+      "sha256": "90ed65cb42144259ba93152f47138ab66bacb16a30ea0d05222cee35fbb64497"
+    },
+    {
+      "path": "validator:assets/app.js",
+      "bytes": 7180,
+      "sha256": "d1272a6f1bf2013af78d3c5514268b4c5cac4285f84e3f878beb4ae9e731068c"
+    }
+  ],
+  "pending": [
+    "teacher_comparison",
+    "independent_editorial_review",
+    "chapter_edition_rendering",
+    "private_asset_backup_restore",
+    "artwork_generation_review"
+  ],
+  "scope": "Structural validation of only the selected manuscript, initial audit, source records, register proposals and visual plans. An initial author audit is not independent editorial review. Source metadata cannot prove a source was read or that an attribution is accurate. Reference scanning covers fully named citations and their numeric continuations; ambiguous shorthand still needs human review. Asset metadata does not certify visual accuracy, backup copies or restoration. No edition, release or completed book is asserted.",
+  "issues": [],
+  "errors": [],
+  "assigned_chapters": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "valid_reading_maps": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "valid_audits": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "draft_fragments": {
+    "audit": "source/data/ruth-audit-01-04.json",
+    "research": "source/data/research-ruth-01-04.json",
+    "prophecy": "source/data/prophecy-ruth-01-04.json",
+    "art": "source/data/artwork-plan-ruth-01-04.json",
+    "visuals": "source/data/visuals-ruth-01-04.json",
+    "review": "source/data/artwork-validation-ruth-01-04.json"
+  },
+  "artwork_status_counts": {
+    "planned": 4,
+    "generated": 0,
+    "reviewed": 0
+  }
+}

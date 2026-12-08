@@ -1,6 +1,7 @@
 // Shared chapter-study and standalone-volume assembly for expanded books.
 import fs from 'node:fs';
 import path from 'node:path';
+import {chartFigure} from './chart-figure.mjs';
 import {renderReviewNotes} from './html-review.mjs';
 import {EDITION,getBookConfig,chapterFilename} from './edition-config.mjs';
 export {EDITION,EXPANDED_BOOKS} from './edition-config.mjs';
@@ -40,11 +41,14 @@ export function loadBookChapters(root,book,marked,esc,art,strict=true,review=nul
   if(strict&&!review&&!picture)throw Error('Missing opening artwork for '+book+' '+chapter);
   html=html.replace(/(<h2[^>]*>[\s\S]*?<\/h2>)/,`$1${artFigure(picture,esc,'chapter')}<p class="screen-only chapter-read-link"><a href="#scripture" data-ref="${book} ${chapter}">Read the complete chapter in the KJV</a></p>`);
   for(const {filename:diagram,caption} of config.chapter_figures.filter(figure=>figure.chapter===chapter)){
-   html+=`<figure class="diagram"><img src="assets/${diagram}" alt="${esc(caption)}" loading="lazy"><figcaption>${esc(caption)}</figcaption></figure>`;
+   html+=chartFigure(diagram,caption,esc(caption),esc);
   }
   const chapterVisuals=review?review.diagrams.filter(v=>v.chapter_placements.includes(chapter)):visuals.filter(v=>primaryPlacements[v.filename]===chapter);
   if(chapterVisuals.length){
-   const figures=chapterVisuals.map(v=>`<figure class="diagram"><img src="assets/${esc(v.filename)}" alt="${esc(v.title+'. '+v.caption)}" loading="lazy"><figcaption><strong>${esc(v.title)}</strong> · ${esc(v.caption)} ${esc((v.limits||[]).join(' '))}</figcaption></figure>`).join('');
+   const figures=chapterVisuals.map(v=>{
+    const caption=`<strong>${esc(v.title)}</strong> · ${esc(v.caption)} ${esc((v.limits||[]).join(' '))}`;
+    return chartFigure(v.filename,v.title+'. '+v.caption,caption,esc);
+   }).join('');
    const sourceAt=html.search(/<h3[^>]*>Source notes/);
    html=sourceAt>=0?html.slice(0,sourceAt)+figures+html.slice(sourceAt):html+figures;
   }

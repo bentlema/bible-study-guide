@@ -1,3 +1,13 @@
+# Current reading checkpoint · Ruth 4
+
+The working offline guide now includes 236 detailed studies across Genesis through Ruth. Ruth’s four manuscripts cover 85 verses and include 32 study questions. Read them in `index.html` under **Contents → Ruth → Browse all 4 chapter studies**, or use the [Markdown chapter index](CHAPTER-STUDIES.md#ruth). The KJV reader opens the complete text of each chapter locally.
+
+Screen charts use the shared 130% scale, including book outlines, chapter diagrams and the Leviticus Visual Atlas. Narrow screens allow sideways panning. The released 1.3.0 PDF contains 117 detailed Genesis–Leviticus studies.
+
+The next available range is 1 Samuel 1–4 after Mark’s review. [Coordinator handoff](handoffs/00-coordination.md) · [Ruth verification](qa/ruth-01-04/reader.json)
+
+---
+
 # Reading the studies offline
 
 Mark reviews the manuscripts in the root `index.html`. Use Contents → book → chapter index. All 232 Genesis–Judges studies are readable there, including the 115 studies beyond the published illustrated edition. Future review checkpoints must make their new chapters reachable by the same route and verify it from a local file.

@@ -1,0 +1,189 @@
+{
+  "scope": "Independent editorial review of the complete Ruth 1–4 source batch before HTML integration",
+  "reviewer": "/root/ruth_review",
+  "author": "/root/ruth_author",
+  "starting_main": "7e77aeea8b794440155fd67cbdf4843edf5e19eb",
+  "reading_method": "I read the four complete chapters from the project's KJV Pure Cambridge Edition with source/scripts/scripture.mjs createResolver. I compared the verse movements, speaker and addressee, actions, interpretive claims, study questions and all source-fragment/visual anchors against the text, read the supporting references, and separately checked the corrections on disk.",
+  "source_comparisons": [
+    "The inherited Ruth overview, book-opening painting and outline, selected research-ot-narrative records, and canonical entries P0705–P0712.",
+    "The Koinonia House article The Kinsman-Redeemer, Chuck Missler, December 1, 2006, especially A Closer Look, paragraphs 2–4. The original article proposes Boaz/Christ, Naomi/Israel and Ruth/the Gentile bride. I checked this attribution directly. This documents one article, without generalizing it to an entire teacher series.",
+    "Judges 20:26-48 and Judges 21 as literary context, including the notice about Phinehas and the scope of Judges 21:25. Neither passage dates the family's journey to a specific judgeship."
+  ],
+  "teacher_article": "https://www.khouse.org/personal_update/articles/2006/kinsman-redeemer",
+  "first_reads": {
+    "Ruth 1": "66c20680fb5ef0dacee6ceedb905b17dd2ed708883e05fba364b1b560f4aeba3",
+    "Ruth 2": "59191a21a4a4e525ac4988f92540fc302e256798bc006735d064b806f4afb309",
+    "Ruth 3": "ef0a7418a18cdf09fee7cc8b3d70b7cf8ea3026b739fa983215c213d03716d62",
+    "Ruth 4": "bc837e33e83aded09f519e207cf69f859cb4e9a4c3b600b367df8f532f250785"
+  },
+  "findings": [
+    {
+      "id": "RUT-HTMLREV-01",
+      "severity": "minor",
+      "location": "Ruth 1 manuscript, Bethlehem arrival and Messianic-connections paragraphs",
+      "observation": "The original draft placed both women at a city gate and suggested a shared burial. Ruth 1:19–22 names the town; 1:17 commits Ruth to burial in the same place.",
+      "correction": "The paragraph now places the women in Bethlehem, and the later discussion refers to the land where Ruth expects to die and be buried.",
+      "readback": true,
+      "disposition": "corrected and verified"
+    },
+    {
+      "id": "RUT-HTMLREV-02",
+      "severity": "minor",
+      "location": "Ruth 2 manuscript, 2:14–16 map row and 2:12 blessing",
+      "observation": "Boaz speaks to Ruth when he invokes the LORD in 2:12. The instruction in 2:15–16 follows Ruth's return to gleaning and names its recipients, but the account does not say the conversation was private.",
+      "correction": "The prayer is addressed to Ruth and invokes the LORD, and the map now identifies when Boaz gives the instruction and to whom.",
+      "readback": true,
+      "disposition": "corrected and verified"
+    },
+    {
+      "id": "RUT-HTMLREV-03",
+      "severity": "minor",
+      "location": "Ruth 3 manuscript, recall of first meeting and attribution to Hebrews",
+      "observation": "The overseer described Ruth to Boaz in Ruth 2:5–7. Hebrews 2:14–18 describes Christ being made like his brethren; the specific language about calling them brethren is in 2:11–12. The phrase “Long before the land changes hands” overstated the interval between the dawn gift and the anticipated gate proceedings that day.",
+      "correction": "The text now follows the overseer speaking to Boaz. It accurately describes the scope of Hebrews 2:14–18 and uses “Before the land changes hands” for the dawn sequence.",
+      "readback": true,
+      "disposition": "corrected and verified"
+    },
+    {
+      "id": "RUT-HTMLREV-04",
+      "severity": "minor",
+      "location": "Ruth 4 manuscript, unnamed relative and family estate paragraphs",
+      "observation": "The narrator tells that Boaz informed Ruth of a nearer relative but does not establish whether she knew him. The family lived in Moab; the Bethlehem transaction makes the administration of the estate during their absence, rather than “in Moab,” the unknown.",
+      "correction": "The narrative now refers to the man Boaz had mentioned to Ruth and to the estate’s administration while the family lived in Moab.",
+      "readback": true,
+      "disposition": "corrected and verified"
+    },
+    {
+      "id": "RUT-HTMLREV-05",
+      "severity": "minor",
+      "location": "Ruth 3 artwork-plan anchor and Ruth 4:13–17 proposed register entry for P0711",
+      "observation": "The artwork caption includes Boaz’s undertaking, explicit in 3:12–13, while its original anchor began at 3:14. The register proposal described Naomi as “grandmother by marriage”; the narrative expressly names Ruth as Naomi’s daughter-in-law and Obed’s mother and describes Naomi receiving and nursing the child.",
+      "correction": "The painting cites Ruth 3:12–17 including the undertaking. The P0711 proposal now identifies Naomi as Ruth’s mother-in-law and describes her receiving Obed.",
+      "readback": true,
+      "disposition": "corrected and verified"
+    }
+  ],
+  "chapter_review": {
+    "1": "All 22 verses and eight questions. Verified the order of the three deaths, the move set broadly in the judges period, both daughters’ initial answers, Naomi’s first prayer for rest, the direction and force of Ruth’s oath, Naomi’s grief, ethnic designation, and arrival at barley harvest. Deuteronomy 23 and 28 are appropriately qualified. The later genealogy is distinguished from prediction by Ruth.",
+    "2": "All 23 verses and eight questions. Compared the overseer's report, instructions to maidens/young men and Ruth's report, the invitation to eat, reserve of prepared food, the approximate ephah she beat out, the gleaning law and extra handfuls, Naomi's blessing and the narrator's two-harvest close. Checked the possible antecedents of the relative clause in 2:20, the prayer in 2:12, and Ephesians 2's separate Christian context.",
+    "3": "All 18 verses and eight questions. Compared the order of Naomi’s instructions and Ruth’s response, the request and its motive, Boaz’s two-branch oath and the nearer relative’s priority. Verified that “measures” is supplied in the KJV for the six of barley, the unit is unspecified, “empty” echoes Naomi and the naming of the relationship leaves its precise degree open. The study locates the narrated sexual union after the gate and marriage in 4:13; it uses Hebrews for a qualified Christological analogy.",
+    "4": "All 22 verses and eight questions. Followed the two offers, stated reason to decline, identity of the person removing the shoe, role of the ten elders and other people, sale and marriage declarations, Rachel/Leah/Tamar/Pharez blessing, divine gift of conception, care for Naomi and distinction from biological motherhood. Counted ten recorded names and compared them with Matthew 1. The Christian analogy, selected teacher interpretation, expressed Davidic promise and direct Gospel genealogy are distinguished."
+  },
+  "fragment_review": {
+    "audit": "Verified the four chapter titles and explicit 22/23/18/22 verse enumerations. The 24 classified movements correspond to the four maps. Each source/cross-reference was inspected, including the separate attribution and source scope in the fourth audit.",
+    "research": "Verified the Windows-1252 source and checksum, the resolver list, its 229 distinct verses, every named supporting range, and the limited publication/source locator for the teacher attribution. Separately read the selected article passage in its original provider context.",
+    "proposed_register": "Compared all eight local proposals and referenced canonical IDs P0705–P0712 in order with the existing register and with the assigned passages: confession, prayer, kinship background, conditional promise, public undertaking, communal blessing, care at Obed’s birth, and the genealogy.",
+    "artwork_plans": "Read all four scenes, Scripture anchors, prompts, captions, alt text and limitations. Checked the two widows at the barley harvest, the meal with the reapers, the barley measured for Naomi and the child in her arms. All four are proposals for new artwork.",
+    "chart_plans": "Compared both planned chart sequences with their listed Scriptures. The gate procedural chart separates Israelite legal contexts and the witnesses; the Pharez-to-David visual distinguishes the ten names in Ruth from the Gospel’s endpoint and spelling.",
+    "handoff": "Verified all six continuity fields, the clean base, ten proposed file paths, previous 8 register rows, 85+144 verse counts, 32 questions and the respective source/review/illustration/HTML states."
+  },
+  "date": "2026-12-07",
+  "KJV_sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5",
+  "assigned_verses": {
+    "1": 22,
+    "2": 23,
+    "3": 18,
+    "4": 22
+  },
+  "assigned_total": 85,
+  "supporting_unique_verses": 144,
+  "reviewed_batch_passages": [
+    "Ruth 1:1-4:22",
+    "Judges 21",
+    "Leviticus 19:9-10",
+    "Leviticus 23:22",
+    "Leviticus 25:23-28",
+    "Deuteronomy 10:17-19",
+    "Deuteronomy 23:3-6",
+    "Deuteronomy 24:17-22",
+    "Deuteronomy 25:5-10",
+    "Deuteronomy 28:1-2",
+    "Deuteronomy 28:15-18",
+    "Genesis 35:16-20",
+    "Genesis 38:6-11",
+    "Genesis 38:24-30",
+    "Genesis 49:8-10",
+    "1 Samuel 16:1-13",
+    "2 Samuel 7:12-16",
+    "Matthew 1:1-6",
+    "Matthew 1:16",
+    "Luke 1:30-33",
+    "Hebrews 2:14-18",
+    "Ephesians 1:7",
+    "Ephesians 2:11-22",
+    "Ephesians 5:25-32",
+    "Psalms 36:5-9",
+    "Exodus 16:35-36",
+    "1 Samuel 1:19-20"
+  ],
+  "additional_reviewer_context": [
+    "Judges 20:26-48",
+    "Leviticus 25:23-34",
+    "Deuteronomy 19:15",
+    "Matthew 1:1-17",
+    "Ephesians 1:7-10",
+    "Genesis 38",
+    "Genesis 49:8-12",
+    "Psalms 36:5-10",
+    "Psalms 57:1-3",
+    "Ezekiel 16:6-8",
+    "1 Peter 1:17-21",
+    "Luke 1:30-35",
+    "2 Samuel 7:8-16"
+  ],
+  "status": "PASS",
+  "unresolved_new_findings": 0,
+  "final_files": {
+    "source/ruth-chapters/01.md": {
+      "git_blob": "e3825df6a4b1716e21db9aedf33bb6a7124b162b",
+      "sha256": "822c0c523b208c7a1895c692c9a2a110d6732ea9ab816c4ab13204d659427cdf",
+      "bytes": 10632
+    },
+    "source/ruth-chapters/02.md": {
+      "git_blob": "cb5be4b215f307161509083f1b48edcbef240978",
+      "sha256": "cfdb24c356a3d72b54352a61d04835db5093c27aed8f115c2acb5c18730449ec",
+      "bytes": 11809
+    },
+    "source/ruth-chapters/03.md": {
+      "git_blob": "ad57823d3386da9ee89a0a840465ffdd3af7ac9a",
+      "sha256": "4e2a048b46a0c9ad00c6235665c7473bc0b021789d3ff4293e817dc32e17063c",
+      "bytes": 11839
+    },
+    "source/ruth-chapters/04.md": {
+      "git_blob": "0bb87277b3db4463c160b32760cca2ff91bc10e3",
+      "sha256": "90ed65cb42144259ba93152f47138ab66bacb16a30ea0d05222cee35fbb64497",
+      "bytes": 15623
+    },
+    "source/data/ruth-audit-01-04.json": {
+      "git_blob": "bfd2ac2b21224589073a62a651a1abc2350be9f6",
+      "sha256": "b62f90401caa8dc468bcad7b5152f57f4d694b37dca9eaa8748e157190c33aa0",
+      "bytes": 18670
+    },
+    "source/data/research-ruth-01-04.json": {
+      "git_blob": "5e028fe9e4c64aabc2f1f058a23d940310c87b52",
+      "sha256": "2c59b4739c4c79fd5a8ad1618a7b136cdd84a9f524bdd6b04a1be92050ab5b52",
+      "bytes": 4066
+    },
+    "source/data/prophecy-ruth-01-04.json": {
+      "git_blob": "d301282b8759dd7f7d47152ae6178913d9305411",
+      "sha256": "0c3b6ddf079a3347430949d48f180de751288a5d34190b4b4d7c4cef087f2c33",
+      "bytes": 6665
+    },
+    "source/data/artwork-plan-ruth-01-04.json": {
+      "git_blob": "b903813f4a0898cea724168811510b65590d5799",
+      "sha256": "c5d499702e76e592dd9276f8efff21c188e3f9d2bb68957c19ad65b2807538d7",
+      "bytes": 6863
+    },
+    "source/data/visuals-ruth-01-04.json": {
+      "git_blob": "1b17a5757a8a06af62b52c03e71786041a183031",
+      "sha256": "c8e3af915eef5f47ccfd61c71d87a6ed945210d4be4c9f1ee045623a3cfd71bc",
+      "bytes": 1678
+    },
+    "docs/handoffs/08-ruth.md": {
+      "git_blob": "417734f76cd1f21dabc380b0bf2d05d1d062188a",
+      "sha256": "3a4b9bdaf3c8ddf74a5037e9fec6b74ce920b39b01baf9b78132e0604719072b",
+      "bytes": 4681
+    }
+  },
+  "scope_limit": "This is editorial content review of the ten identified book files. HTML behavior, chart sizing and source-validator results have their own coordinator checks."
+}
