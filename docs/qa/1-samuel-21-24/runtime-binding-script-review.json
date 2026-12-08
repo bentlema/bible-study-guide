@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "reviewer": "/root",
+  "review_date": "2026-12-08",
+  "script": "bind-runtime-inputs.py",
+  "sha256": "5df52fcd2330e476553c284191a5c65ec3c052153b7e5c070f6f5c4ce7b67e78",
+  "bytes": 3713,
+  "scope": "Entire helper read: requires four PASS execution reports at the exact same tested head/tree, reconciles shared input hashes, includes visible relative image inputs, checks every input byte against execution SHA-256 and actual Git blob, writes only external evidence.",
+  "findings": [],
+  "limits": "Runtime input subset identity complements full protected-tree/publication readback; it does not independently certify content or screenshot appearance."
+}

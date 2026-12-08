@@ -1,0 +1,129 @@
+{
+  "status": "PASS",
+  "reviewer": "/root/content_review",
+  "type": "Independent candidate/source editorial identity bridge",
+  "accepted_local_source": "b67fd7d724c6ba968e8c7613cb396fd845a3eacd",
+  "published_source_commit_reported_by_coordinator": "6925d32ea280b3225ae3509df4de735b3b261d99",
+  "candidate_commit": "0d1e939d9e0c2a49bd467fdbff689ee441a9feb0",
+  "records": {
+    "6925d32ea280b3225ae3509df4de735b3b261d99": {
+      "tree": "32a83c149b274c2a46857044db8f59f7d1c05356",
+      "parents": [
+        "bc4578086a203fb790bee0dc0b80a1ee783b3677"
+      ],
+      "all_ten_match_frozen_content_review": true,
+      "final_files": {
+        "source/1-samuel-chapters/21.md": {
+          "git_blob": "744a6203e98b22c42faeb831fff11d48f85233fe",
+          "sha256": "e81eb608810c224aeb479a014bfe091b5f44f4155cee6a1868ee9ea85a38af44",
+          "bytes": 20165
+        },
+        "source/1-samuel-chapters/22.md": {
+          "git_blob": "6388f75d1fff5bcb86550a04f9b513e3e0dc146d",
+          "sha256": "3b0a3f581b5e6ad918d8074a89041077cf7ebe40cf230205d2516891bff84b02",
+          "bytes": 21236
+        },
+        "source/1-samuel-chapters/23.md": {
+          "git_blob": "b9d4f94893436e2a5957e5b6d3dd46d50b6ad93d",
+          "sha256": "9486e6bfb4531263dccb3917ff7e3ee9af8f650a3bb1d06ba94725b8469837b7",
+          "bytes": 21303
+        },
+        "source/1-samuel-chapters/24.md": {
+          "git_blob": "7f44e076deb2fb1c8abbff1c3cf2f23427e6fadd",
+          "sha256": "d76e1609a6c22fdbffef6f77577f174e60974f8ecf64f5c5347cf22d523f3c6f",
+          "bytes": 20891
+        },
+        "source/data/1-samuel-audit-21-24.json": {
+          "git_blob": "c1d431ff58698827790b48b43f8445789ed4158f",
+          "sha256": "f13addc9bdf6570e03a18e1244bc35025ffe58bb50764224451bbfbe0ac847a1",
+          "bytes": 31983
+        },
+        "source/data/research-1-samuel-21-24.json": {
+          "git_blob": "adf293fedec2be9f592a5f102f773314df4dc8bd",
+          "sha256": "fc81f7074c17d932a946720f4b775c12ad3818c084404e5f27445f9bb293da89",
+          "bytes": 5456
+        },
+        "source/data/prophecy-1-samuel-21-24.json": {
+          "git_blob": "ab1d3f7f61af6bb67778b6d2ce44257d30d824f6",
+          "sha256": "7b34c802a8bb267b4c904b397f6d1db3d3823b7c1d7e98f660e66a4b9da93d8f",
+          "bytes": 13969
+        },
+        "source/data/artwork-plan-1-samuel-21-24.json": {
+          "git_blob": "43a0bd9a14dc22fe3f82d9525ab2ed4738542d6f",
+          "sha256": "8ca7ea03a569a8a438befc401a689410cc53b9cfb669774a2437bc3bff8e5fbb",
+          "bytes": 8698
+        },
+        "source/data/visuals-1-samuel-21-24.json": {
+          "git_blob": "39ae817fb99f268f44634d25c6c3a4ff89153235",
+          "sha256": "36d07f685da5612eb7ce8a8c205e5921a109243b5dee559af9c071b1873f3c2d",
+          "bytes": 6308
+        },
+        "docs/handoffs/09-1-samuel.md": {
+          "git_blob": "cd6c27662fba949a370cd5d3ea8df9690d186c69",
+          "sha256": "e72e05617231f54b8d4401e970918ff9f2a9e2a98d2d1f062775b7bf0acb31a6",
+          "bytes": 57008
+        }
+      }
+    },
+    "0d1e939d9e0c2a49bd467fdbff689ee441a9feb0": {
+      "tree": "4bb0b3138ed53a4817a3728fc16aaf37890876bd",
+      "parents": [
+        "6925d32ea280b3225ae3509df4de735b3b261d99"
+      ],
+      "all_ten_match_frozen_content_review": true,
+      "final_files": {
+        "source/1-samuel-chapters/21.md": {
+          "git_blob": "744a6203e98b22c42faeb831fff11d48f85233fe",
+          "sha256": "e81eb608810c224aeb479a014bfe091b5f44f4155cee6a1868ee9ea85a38af44",
+          "bytes": 20165
+        },
+        "source/1-samuel-chapters/22.md": {
+          "git_blob": "6388f75d1fff5bcb86550a04f9b513e3e0dc146d",
+          "sha256": "3b0a3f581b5e6ad918d8074a89041077cf7ebe40cf230205d2516891bff84b02",
+          "bytes": 21236
+        },
+        "source/1-samuel-chapters/23.md": {
+          "git_blob": "b9d4f94893436e2a5957e5b6d3dd46d50b6ad93d",
+          "sha256": "9486e6bfb4531263dccb3917ff7e3ee9af8f650a3bb1d06ba94725b8469837b7",
+          "bytes": 21303
+        },
+        "source/1-samuel-chapters/24.md": {
+          "git_blob": "7f44e076deb2fb1c8abbff1c3cf2f23427e6fadd",
+          "sha256": "d76e1609a6c22fdbffef6f77577f174e60974f8ecf64f5c5347cf22d523f3c6f",
+          "bytes": 20891
+        },
+        "source/data/1-samuel-audit-21-24.json": {
+          "git_blob": "c1d431ff58698827790b48b43f8445789ed4158f",
+          "sha256": "f13addc9bdf6570e03a18e1244bc35025ffe58bb50764224451bbfbe0ac847a1",
+          "bytes": 31983
+        },
+        "source/data/research-1-samuel-21-24.json": {
+          "git_blob": "adf293fedec2be9f592a5f102f773314df4dc8bd",
+          "sha256": "fc81f7074c17d932a946720f4b775c12ad3818c084404e5f27445f9bb293da89",
+          "bytes": 5456
+        },
+        "source/data/prophecy-1-samuel-21-24.json": {
+          "git_blob": "ab1d3f7f61af6bb67778b6d2ce44257d30d824f6",
+          "sha256": "7b34c802a8bb267b4c904b397f6d1db3d3823b7c1d7e98f660e66a4b9da93d8f",
+          "bytes": 13969
+        },
+        "source/data/artwork-plan-1-samuel-21-24.json": {
+          "git_blob": "43a0bd9a14dc22fe3f82d9525ab2ed4738542d6f",
+          "sha256": "8ca7ea03a569a8a438befc401a689410cc53b9cfb669774a2437bc3bff8e5fbb",
+          "bytes": 8698
+        },
+        "source/data/visuals-1-samuel-21-24.json": {
+          "git_blob": "39ae817fb99f268f44634d25c6c3a4ff89153235",
+          "sha256": "36d07f685da5612eb7ce8a8c205e5921a109243b5dee559af9c071b1873f3c2d",
+          "bytes": 6308
+        },
+        "docs/handoffs/09-1-samuel.md": {
+          "git_blob": "cd6c27662fba949a370cd5d3ea8df9690d186c69",
+          "sha256": "e72e05617231f54b8d4401e970918ff9f2a9e2a98d2d1f062775b7bf0acb31a6",
+          "bytes": 57008
+        }
+      }
+    }
+  },
+  "scope": "Complete local Git byte readback and identity comparison for the ten accepted editorial files. Remote API provenance belongs to coordinator evidence. This record does not certify candidate runtime or final published main."
+}

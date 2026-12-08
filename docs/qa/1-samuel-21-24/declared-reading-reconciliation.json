@@ -1,0 +1,115 @@
+{
+  "status": "PASS",
+  "method": "Independent resolution of every declared range and reconciliation with full actual author and reviewer resolver outputs; supplementary to the actual complete content reading.",
+  "assigned_count": 89,
+  "declared_supporting_range_count": 63,
+  "declared_supporting_unique_verses": 362,
+  "declared_assigned_plus_supporting_unique_verses": 451,
+  "source_counts_match": true,
+  "readers": {
+    "reviewer": {
+      "unique_verses": 530,
+      "verse_instances": 531,
+      "range_calls": 71,
+      "missing_declared": [],
+      "extra_context_verses": 79,
+      "captures": [
+        {
+          "path": "passages-025c78ade690.json",
+          "sha256": "a731831e8002fed5f12eefb23d7da98a722d90eb1531d7034db3dba456b1a97a",
+          "bytes": 12549
+        },
+        {
+          "path": "passages-0be22f6b504c.json",
+          "sha256": "ca59d8d5e0a86433b0ea0b0477a359aeab348d9c4d3a8767f49224ba90927408",
+          "bytes": 9298
+        },
+        {
+          "path": "passages-6552fe70f7c8.json",
+          "sha256": "a0ddc78543e78d6369d5f5b582ce8dbda3fbbdfaac5d18b7f54b6c1c7072e792",
+          "bytes": 6061
+        },
+        {
+          "path": "passages-75b033655d92.json",
+          "sha256": "07094eb101f4450d9fd3a4de541e6c083bb6a4aef48963cb609c22684b62a960",
+          "bytes": 3388
+        },
+        {
+          "path": "passages-7b17473e3a4c.json",
+          "sha256": "faf716d63047281c7ca42b3304e9611fccef210f6d2803f076036148a1f92558",
+          "bytes": 13196
+        },
+        {
+          "path": "passages-85ccf72fd30d.json",
+          "sha256": "481cfb602a2f03155f5119b4f9a7def48b25c637bcd5bf6ef003ae6e40655e42",
+          "bytes": 17599
+        },
+        {
+          "path": "passages-902e58c44e51.json",
+          "sha256": "b4583225356386d202ac8bf01f3a523d94b1519c8172c09c8695dc6788cdbbbd",
+          "bytes": 746
+        },
+        {
+          "path": "passages-a41118be990e.json",
+          "sha256": "a79dec8317d969e766eb5afaf9a894b913a31c66f038138e647407837fac7fe3",
+          "bytes": 24496
+        },
+        {
+          "path": "passages-c88e666e9e7c.json",
+          "sha256": "a54d6dc2e38d51d8093a0cdbc828894ff02f71002af0f4d1f003d1bad722fd6f",
+          "bytes": 24665
+        },
+        {
+          "path": "passages-ed96ced07b0c.json",
+          "sha256": "14a3126a1e0e47e714ef07e1db5c816d477e2d02534e9041d35381f38145eed5",
+          "bytes": 23201
+        },
+        {
+          "path": "passages-fc5ef1c688f7.json",
+          "sha256": "9c6dbd4932ae0c75bfbc9f90845bdb78171de323d0366892b517c37d1b2b3132",
+          "bytes": 6169
+        }
+      ]
+    },
+    "author": {
+      "unique_verses": 451,
+      "verse_instances": 452,
+      "range_calls": 64,
+      "missing_declared": [],
+      "extra_context_verses": 0,
+      "captures": [
+        {
+          "path": "assigned-21-24.json",
+          "sha256": "4c05298639325bffc8581f5b5e52b902196e12e0b77bf26ea307701a17ce265e",
+          "bytes": 24534
+        },
+        {
+          "path": "supporting-21.json",
+          "sha256": "3963f0c31d48bbdf2fe9436d5aa1eb25e226a188af9793f37758d7c912a95c11",
+          "bytes": 23260
+        },
+        {
+          "path": "supporting-22-genealogy.json",
+          "sha256": "60132e6ebc9317b04e0252b4d96608cb4f5fba0137a48fe2f0b2e34d0e7a2ded",
+          "bytes": 4366
+        },
+        {
+          "path": "supporting-22.json",
+          "sha256": "0c48c8ca2744a1c9f977c390f7c7c5874854016210bc0b4e382f36246bfd17c7",
+          "bytes": 25796
+        },
+        {
+          "path": "supporting-23.json",
+          "sha256": "63f7da1369caa502c2170b7716d43fd5361fa5988be6e6b4470b7f0eecf3eefb",
+          "bytes": 18729
+        },
+        {
+          "path": "supporting-24.json",
+          "sha256": "dd0791d64e9dec1bd0e161604d2485ae342b7c196908c3f3e012355b997a707d",
+          "bytes": 23092
+        }
+      ]
+    }
+  },
+  "broader_reference_note": "Chapter 21 question 1 names the end of 1 Samuel 20. Its intended scope is the expressly declared 20:30–42, actually read by both agents. The reviewer also independently read the complete chapter 20 as additional context; no unlisted author full-chapter reading is claimed."
+}

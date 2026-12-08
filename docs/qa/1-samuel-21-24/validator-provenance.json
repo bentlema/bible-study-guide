@@ -1,0 +1,39 @@
+{
+  "status": "PASS",
+  "starting_main": "bc4578086a203fb790bee0dc0b80a1ee783b3677",
+  "validator_checkout": "/workspace/scratch/0f406fc0fb70/baseline",
+  "files": [
+    {
+      "path": "source/scripts/validate-pilot.mjs",
+      "git_blob": "875d460d2803f919effd137461c8fbdabeea4268",
+      "sha256": "7570968a9635ed95c0386bcca1116672a3a670a9329fc4019c3267b072928c62",
+      "bytes": 35160
+    },
+    {
+      "path": "source/scripts/scripture.mjs",
+      "git_blob": "3b4d40cb71f3a3a05ebf796de0b67da5c027a8c8",
+      "sha256": "d090114eecbec53138aaa3924ea74702c20856df59f349ff10689c2d0e6cf6b9",
+      "bytes": 1112
+    },
+    {
+      "path": "assets/app.js",
+      "git_blob": "adbae2eb7d8abdfea4e4ebff378ba5e64a3ed3cb",
+      "sha256": "d1272a6f1bf2013af78d3c5514268b4c5cac4285f84e3f878beb4ae9e731068c",
+      "bytes": 7180
+    },
+    {
+      "path": "source/data/TEXT-PCE.txt",
+      "git_blob": "6d599524ddd617893056b37e66894ac87430d06d",
+      "sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5",
+      "bytes": 4492936
+    },
+    {
+      "path": "assets/kjv-data.js",
+      "git_blob": "f64f7f1f820dc53816ebc4fac3afe47feb983f76",
+      "sha256": "bb35796b232a41e23c8e323092873a45889063383ce5d44ebc70a34d4b20e26d",
+      "bytes": 4409101
+    }
+  ],
+  "command_template": "node /workspace/scratch/0f406fc0fb70/baseline/source/scripts/validate-pilot.mjs --root /workspace/scratch/0f406fc0fb70/author --book \"1 Samuel\" --chapters 21-24 --report-dir /workspace/scratch/0f406fc0fb70/evidence/validation-final",
+  "limits": "Implementation identity established before final execution; no content or structural PASS claimed until actual finalized inputs are checked."
+}

@@ -1,0 +1,88 @@
+{
+  "status": "PASS",
+  "starting_main": "bc4578086a203fb790bee0dc0b80a1ee783b3677",
+  "root_read_records": [
+    {
+      "path": "AGENTS.md",
+      "git_blob": "9d2f0ce1ca11a6ac463791d07d56f46b9d229bda",
+      "sha256": "ee23eab818a843ad971268c6dbcd88a5c9ce0a1556df9ca7d494021a7affff8c",
+      "bytes": 8063,
+      "reader": "/root",
+      "scope": "complete"
+    },
+    {
+      "path": "docs/PILOT-VALIDATION.md",
+      "git_blob": "85e7b35fb6332d10d7b1a39e7d126d48edaa44a1",
+      "sha256": "336834259a2bf3d81e888c4ea792c717d470ce5fea9fd4491adc254b1ea5cf40",
+      "bytes": 11160,
+      "reader": "/root",
+      "scope": "complete"
+    },
+    {
+      "path": "docs/handoffs/Bible-Study-Guide-After-1-Samuel-17-20-Review.txt",
+      "git_blob": "f42ffa9f7ff614cf0321862bd104824bfcc63f25",
+      "sha256": "70edbe609c8bc5c86413d8128d747fcda5a590129385795cce135354b8ef47ab",
+      "bytes": 5279,
+      "reader": "/root",
+      "scope": "complete"
+    },
+    {
+      "path": "docs/handoffs/TEMPLATE.md",
+      "git_blob": "7115ec39a352b6cff129efaf9f5709159b861817",
+      "sha256": "a80d8b03348db339e9c55758d9419c879322bf19ac54b30f1dbca705f7967255",
+      "bytes": 3925,
+      "reader": "/root",
+      "scope": "complete"
+    },
+    {
+      "path": "README.md",
+      "git_blob": "c4de17d643e93c06dfb1cd1131318fd749d76500",
+      "sha256": "972549af5a6559fe243bae44006ff6c0fd920cc6c0ad942224e28a400f1a3b1c",
+      "bytes": 11108,
+      "reader": "/root",
+      "scope": "complete"
+    },
+    {
+      "path": "docs/qa/1-samuel-17-20/bound-files.json",
+      "git_blob": "517b189c4aac97fa6e6358df87b1ebc9cdb5a968",
+      "sha256": "cec2513c59011934f4bdff54ab374e15b9532ff26cd67766ebdf709f8d806f9e",
+      "bytes": 4034,
+      "reader": "/root",
+      "scope": "complete"
+    },
+    {
+      "path": "docs/qa/1-samuel-17-20/source-publication.json",
+      "git_blob": "8e2aa1063cb424980563d49ae85d9e92afb800f3",
+      "sha256": "0615e33c4b8446cfd7669232313f7827d4cf1906f0db4da3547a3a81190939d7",
+      "bytes": 3084,
+      "reader": "/root",
+      "scope": "complete"
+    },
+    {
+      "path": "docs/handoffs/00-coordination.md",
+      "git_blob": "af6838fcdd4fe6ab0d8bb150e7bdee900373fca3",
+      "sha256": "b00dafa44699424e904220e57a3e70c3ba598607b089c6025072b98feb8ac27a",
+      "bytes": 213355,
+      "readers": {
+        "/root": "lines1\u2013310 in full",
+        "/root/reader_auditor": "lines311\u20131501 in full; evidence/audit/coordination-continuity-review.json"
+      },
+      "scope": "entire file across named independent tasks"
+    }
+  ],
+  "team_reading_assignments": {
+    "/root/author": [
+      "Complete twenty earlier studies, actual overview/outline/painting/register and source records",
+      "Complete CHAPTER-EXPANSION-PRIORITY, source/PROJECT-PLAN and book handoff; current shared requirements"
+    ],
+    "/root/content_review": [
+      "Complete PROJECT-CONTEXT, STATUS, WORKFLOW, PILOT-TEACHER-COMPARISON and prior content/review/validation/reader/PR11 acceptance",
+      "Entire prior book handoff and every assigned/supporting Scripture used in actual review"
+    ],
+    "/root/reader_auditor": [
+      "Coordinator remaining full historical text",
+      "Prior reader/runtime/identity evidence, actual book painting/SVG, and all ten live Samuel branch inventories"
+    ]
+  },
+  "scope_limit": "A team reading record and actual source capture, not a claim that every team member separately read every historical document. Current source review is distinct from historical context inspection."
+}

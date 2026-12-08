@@ -1,0 +1,359 @@
+{
+  "reviewer": "/root/author",
+  "role_disclosure": "Source author separately reviewing coordinator integration documentation only; not independent acceptance of own source.",
+  "status": "PASS",
+  "stage": "Actual six-prefix continuity and next-assignment reading; final QA and committed-tree closure pending",
+  "reviewed_at_utc": "2026-12-08T14:09:13.077845+00:00",
+  "starting_published_source": "6925d32ea280b3225ae3509df4de735b3b261d99",
+  "files": [
+    {
+      "path": "docs/PROJECT-CONTEXT.md",
+      "complete_new_prefix_actually_read": true,
+      "new_prefix_bytes": 2729,
+      "new_prefix_sha256": "691b32012d7eeeceed1e22f7ff05009581a39b89b057119a10b5b9b8734a05b9",
+      "full_bytes": 85636,
+      "full_sha256": "8e85c64c44bbfc972737d2a3539ecd436b9f6e352633a2b25e1dc9e92dd0b5a6",
+      "old_suffix_bytes": 82907,
+      "old_suffix_sha256": "27fc9da1bdcf1df17c561a000004b2840c105593b15bbd92fd2ab88361e93ca3",
+      "old_suffix_exact": true
+    },
+    {
+      "path": "docs/STATUS.md",
+      "complete_new_prefix_actually_read": true,
+      "new_prefix_bytes": 2723,
+      "new_prefix_sha256": "bfb0771cc86895ecf590f41c4f17855b18f64ab9df67127687a87a1bd14617e2",
+      "full_bytes": 87896,
+      "full_sha256": "fb96bf59e111d127f338b1ad1171b7b3d58513dec007b03b2c42ab39f8f86644",
+      "old_suffix_bytes": 85173,
+      "old_suffix_sha256": "6bc29175ee15222d7c6b03d3a7a1d5a44ae8e13ea44e8e28827cd50f33ec2350",
+      "old_suffix_exact": true
+    },
+    {
+      "path": "docs/WORKFLOW.md",
+      "complete_new_prefix_actually_read": true,
+      "new_prefix_bytes": 4444,
+      "new_prefix_sha256": "79a3072eb601e5de87beafaa1b4a147657b34bc2d4189222f6e4b4b5de934278",
+      "full_bytes": 53999,
+      "full_sha256": "5178c929875ce2bbd1c8bbb22f6a3c365e16060cc0167706df0fa99d8a0bdb0f",
+      "old_suffix_bytes": 49555,
+      "old_suffix_sha256": "dd50ffafa8b2c6736ae2566ac75f48272b1039bd2693c2e9089254e4355c53c5",
+      "old_suffix_exact": true
+    },
+    {
+      "path": "docs/CHAPTER-EXPANSION-PRIORITY.md",
+      "complete_new_prefix_actually_read": true,
+      "new_prefix_bytes": 1443,
+      "new_prefix_sha256": "4543919b574ad1a5d1fd0a5fd2bef8df897c652664733cc56792579748eac177",
+      "full_bytes": 21416,
+      "full_sha256": "085e8381b956f8f2958315d4ea7ead81372a10d61e18112fdaa85d0a1fe2adf9",
+      "old_suffix_bytes": 19973,
+      "old_suffix_sha256": "98aca87b10d6ebf094fbee70cfb8ad3ceee45172c41a389c7bf3f7fb6cbc37fe",
+      "old_suffix_exact": true
+    },
+    {
+      "path": "source/PROJECT-PLAN.md",
+      "complete_new_prefix_actually_read": true,
+      "new_prefix_bytes": 2050,
+      "new_prefix_sha256": "cd250024e0facf9f192298be4f3932f53ea28153b163b48a9e5412560d676ba2",
+      "full_bytes": 37891,
+      "full_sha256": "36f26e60285e5ba90868cabb4b33aae72eca3f22cf82e80c3f23d470ba2213a4",
+      "old_suffix_bytes": 35841,
+      "old_suffix_sha256": "e6e05b8185b04fb121f907ce789b3311aa990b4052326915ad4d59b630302908",
+      "old_suffix_exact": true
+    },
+    {
+      "path": "docs/handoffs/00-coordination.md",
+      "complete_new_prefix_actually_read": true,
+      "new_prefix_bytes": 8175,
+      "new_prefix_sha256": "02e8eff6130f289919fbeb6bec4ecf1fac70214951767a8ed9cacfc1dd7f4b5a",
+      "full_bytes": 221530,
+      "full_sha256": "8bda5e0cea193a96d0d85ab755b3c69dfbf7d24f7ccac02066ca45770179e758",
+      "old_suffix_bytes": 213355,
+      "old_suffix_sha256": "b00dafa44699424e904220e57a3e70c3ba598607b089c6025072b98feb8ac27a",
+      "old_suffix_exact": true
+    }
+  ],
+  "next_assignment": {
+    "path": "docs/handoffs/Bible-Study-Guide-After-1-Samuel-21-24-Review.txt",
+    "complete_file_actually_read": true,
+    "bytes": 5583,
+    "sha256": "119e9964baf53569a8651f5e3471ef1d01968a501ac57b8c1f76e08034f5f421",
+    "next_range": "1 Samuel 25–28",
+    "stop_before": 29,
+    "preserve_newer_work": true
+  },
+  "findings": [],
+  "actual_review_notes": [
+    "Read every new paragraph of all six prefixes and the complete next assignment. Compared current 260/24/31/810/649 and 117 illustrated counts with actual candidate metadata and Scripture bundle; 89/13511/32 and63/362/451 author counts with frozen source, and530/79 reviewer counts with separate actual review report.",
+    "Read the actual source-publication report. The local b67fd7d and published6925d32 source commits explicitly retain equal parent/tree and identical accepted blobs. Documentation does not invent a containing commit hash or claim actual merged-main execution before its required fresh checkout.",
+    "Checked initial live-state claims against initial-inspection, advertised refs, initial PR state and retained inventory:29branches,43refs,11merged PRs,12retained worktrees with metadata,16278retained items; all10Samuel heads are main ancestors. No repair/prune/recovery or acceptance of historical navigation/Visual Bible branches is implied.",
+    "Read the complete preceding PR11 acceptance record, including the original capture discrepancy, stable supplement, SHA bindings, inference limit and58fresh versus57intended image positions. The new prefixes preserve that history and require fresh testing rather than reuse historical success.",
+    "Read actual candidate Samuel-reader and runtime-preflight records:Chromium158.0.8127.0/Playwright1.62.1,1440x1000and390x844,24study routes,31completeKJVchapters,220printplacements,zero reported browser/network/resource failures. No physical-device,Safari orPDF certification is asserted. General seven-document and57-image evidence will be reconciled in finalQA closure.",
+    "All six complete old byte suffixes remain exact. All local non-QA links resolve. QA references have correct normalized paths and are intentionally pending population at this review stage.",
+    "The next assignment preserves required continuity, supplied resolver, separate ten-file content review, exact identities, unchanged focused validator,31KJVchapters,actual-study metadata,130%sharedSVG/pan/print requirements,all separate gates,expected-head/nonforce integration,published readback,fresh offline testing and automatic next prompt. It authorizes25–28onlyafter user resumption and stops before29."
+  ],
+  "links": [
+    {
+      "source": "docs/PROJECT-CONTEXT.md",
+      "target": "CHAPTER-STUDIES.md#1-samuel",
+      "resolved_path": "docs/CHAPTER-STUDIES.md",
+      "exists_now": true,
+      "scope": "Existing local continuity/source path"
+    },
+    {
+      "source": "docs/PROJECT-CONTEXT.md",
+      "target": "qa/1-samuel-21-24/bound-files.json",
+      "resolved_path": "docs/qa/1-samuel-21-24/bound-files.json",
+      "exists_now": true,
+      "scope": "QA population pending"
+    },
+    {
+      "source": "docs/PROJECT-CONTEXT.md",
+      "target": "handoffs/09-1-samuel.md",
+      "resolved_path": "docs/handoffs/09-1-samuel.md",
+      "exists_now": true,
+      "scope": "Existing local continuity/source path"
+    },
+    {
+      "source": "docs/PROJECT-CONTEXT.md",
+      "target": "qa/1-samuel-21-24/reader.json",
+      "resolved_path": "docs/qa/1-samuel-21-24/reader.json",
+      "exists_now": false,
+      "scope": "QA population pending"
+    },
+    {
+      "source": "docs/PROJECT-CONTEXT.md",
+      "target": "handoffs/Bible-Study-Guide-After-1-Samuel-21-24-Review.txt",
+      "resolved_path": "docs/handoffs/Bible-Study-Guide-After-1-Samuel-21-24-Review.txt",
+      "exists_now": true,
+      "scope": "Existing local continuity/source path"
+    },
+    {
+      "source": "docs/STATUS.md",
+      "target": "CHAPTER-STUDIES.md#1-samuel",
+      "resolved_path": "docs/CHAPTER-STUDIES.md",
+      "exists_now": true,
+      "scope": "Existing local continuity/source path"
+    },
+    {
+      "source": "docs/STATUS.md",
+      "target": "qa/1-samuel-21-24/bound-files.json",
+      "resolved_path": "docs/qa/1-samuel-21-24/bound-files.json",
+      "exists_now": true,
+      "scope": "QA population pending"
+    },
+    {
+      "source": "docs/STATUS.md",
+      "target": "handoffs/09-1-samuel.md",
+      "resolved_path": "docs/handoffs/09-1-samuel.md",
+      "exists_now": true,
+      "scope": "Existing local continuity/source path"
+    },
+    {
+      "source": "docs/STATUS.md",
+      "target": "qa/1-samuel-21-24/reader.json",
+      "resolved_path": "docs/qa/1-samuel-21-24/reader.json",
+      "exists_now": false,
+      "scope": "QA population pending"
+    },
+    {
+      "source": "docs/STATUS.md",
+      "target": "handoffs/Bible-Study-Guide-After-1-Samuel-21-24-Review.txt",
+      "resolved_path": "docs/handoffs/Bible-Study-Guide-After-1-Samuel-21-24-Review.txt",
+      "exists_now": true,
+      "scope": "Existing local continuity/source path"
+    },
+    {
+      "source": "docs/WORKFLOW.md",
+      "target": "qa/1-samuel-21-24/ownership-before-editing.json",
+      "resolved_path": "docs/qa/1-samuel-21-24/ownership-before-editing.json",
+      "exists_now": true,
+      "scope": "QA population pending"
+    },
+    {
+      "source": "docs/WORKFLOW.md",
+      "target": "qa/1-samuel-21-24/coordinator-ownership-before-editing.json",
+      "resolved_path": "docs/qa/1-samuel-21-24/coordinator-ownership-before-editing.json",
+      "exists_now": true,
+      "scope": "QA population pending"
+    },
+    {
+      "source": "docs/WORKFLOW.md",
+      "target": "qa/1-samuel-21-24/initial-inspection.json",
+      "resolved_path": "docs/qa/1-samuel-21-24/initial-inspection.json",
+      "exists_now": true,
+      "scope": "QA population pending"
+    },
+    {
+      "source": "docs/WORKFLOW.md",
+      "target": "qa/1-samuel-21-24/bound-files.json",
+      "resolved_path": "docs/qa/1-samuel-21-24/bound-files.json",
+      "exists_now": true,
+      "scope": "QA population pending"
+    },
+    {
+      "source": "docs/WORKFLOW.md",
+      "target": "qa/1-samuel-21-24/source-publication.json",
+      "resolved_path": "docs/qa/1-samuel-21-24/source-publication.json",
+      "exists_now": true,
+      "scope": "QA population pending"
+    },
+    {
+      "source": "docs/WORKFLOW.md",
+      "target": "qa/1-samuel-21-24/runtime-preflight.json",
+      "resolved_path": "docs/qa/1-samuel-21-24/runtime-preflight.json",
+      "exists_now": true,
+      "scope": "QA population pending"
+    },
+    {
+      "source": "docs/CHAPTER-EXPANSION-PRIORITY.md",
+      "target": "qa/1-samuel-21-24/reader.json",
+      "resolved_path": "docs/qa/1-samuel-21-24/reader.json",
+      "exists_now": false,
+      "scope": "QA population pending"
+    },
+    {
+      "source": "source/PROJECT-PLAN.md",
+      "target": "https://github.com/bentlema/bible-study-guide/commit/6925d32ea280b3225ae3509df4de735b3b261d99",
+      "scope": "Known published source commit link",
+      "current_resolution": "source publication independently recorded"
+    },
+    {
+      "source": "source/PROJECT-PLAN.md",
+      "target": "../docs/qa/1-samuel-21-24/reader.json",
+      "resolved_path": "docs/qa/1-samuel-21-24/reader.json",
+      "exists_now": false,
+      "scope": "QA population pending"
+    },
+    {
+      "source": "source/PROJECT-PLAN.md",
+      "target": "../docs/handoffs/00-coordination.md",
+      "resolved_path": "docs/handoffs/00-coordination.md",
+      "exists_now": true,
+      "scope": "Existing local continuity/source path"
+    },
+    {
+      "source": "source/PROJECT-PLAN.md",
+      "target": "../docs/CHAPTER-STUDIES.md#1-samuel",
+      "resolved_path": "docs/CHAPTER-STUDIES.md",
+      "exists_now": true,
+      "scope": "Existing local continuity/source path"
+    },
+    {
+      "source": "source/PROJECT-PLAN.md",
+      "target": "../docs/handoffs/Bible-Study-Guide-After-1-Samuel-21-24-Review.txt",
+      "resolved_path": "docs/handoffs/Bible-Study-Guide-After-1-Samuel-21-24-Review.txt",
+      "exists_now": true,
+      "scope": "Existing local continuity/source path"
+    },
+    {
+      "source": "docs/handoffs/00-coordination.md",
+      "target": "../qa/1-samuel-21-24/initial-inspection.json",
+      "resolved_path": "docs/qa/1-samuel-21-24/initial-inspection.json",
+      "exists_now": true,
+      "scope": "QA population pending"
+    },
+    {
+      "source": "docs/handoffs/00-coordination.md",
+      "target": "../qa/1-samuel-21-24/ownership-before-editing.json",
+      "resolved_path": "docs/qa/1-samuel-21-24/ownership-before-editing.json",
+      "exists_now": true,
+      "scope": "QA population pending"
+    },
+    {
+      "source": "docs/handoffs/00-coordination.md",
+      "target": "../qa/1-samuel-21-24/coordinator-ownership-before-editing.json",
+      "resolved_path": "docs/qa/1-samuel-21-24/coordinator-ownership-before-editing.json",
+      "exists_now": true,
+      "scope": "QA population pending"
+    },
+    {
+      "source": "docs/handoffs/00-coordination.md",
+      "target": "https://github.com/bentlema/bible-study-guide/commit/6925d32ea280b3225ae3509df4de735b3b261d99",
+      "scope": "Known published source commit link",
+      "current_resolution": "source publication independently recorded"
+    },
+    {
+      "source": "docs/handoffs/00-coordination.md",
+      "target": "../../source/1-samuel-chapters/21.md",
+      "resolved_path": "source/1-samuel-chapters/21.md",
+      "exists_now": true,
+      "scope": "Existing local continuity/source path"
+    },
+    {
+      "source": "docs/handoffs/00-coordination.md",
+      "target": "../../source/1-samuel-chapters/22.md",
+      "resolved_path": "source/1-samuel-chapters/22.md",
+      "exists_now": true,
+      "scope": "Existing local continuity/source path"
+    },
+    {
+      "source": "docs/handoffs/00-coordination.md",
+      "target": "../../source/1-samuel-chapters/23.md",
+      "resolved_path": "source/1-samuel-chapters/23.md",
+      "exists_now": true,
+      "scope": "Existing local continuity/source path"
+    },
+    {
+      "source": "docs/handoffs/00-coordination.md",
+      "target": "../../source/1-samuel-chapters/24.md",
+      "resolved_path": "source/1-samuel-chapters/24.md",
+      "exists_now": true,
+      "scope": "Existing local continuity/source path"
+    },
+    {
+      "source": "docs/handoffs/00-coordination.md",
+      "target": "../CHAPTER-STUDIES.md#1-samuel",
+      "resolved_path": "docs/CHAPTER-STUDIES.md",
+      "exists_now": true,
+      "scope": "Existing local continuity/source path"
+    },
+    {
+      "source": "docs/handoffs/00-coordination.md",
+      "target": "../qa/1-samuel-21-24/independent-review.json",
+      "resolved_path": "docs/qa/1-samuel-21-24/independent-review.json",
+      "exists_now": true,
+      "scope": "QA population pending"
+    },
+    {
+      "source": "docs/handoffs/00-coordination.md",
+      "target": "../qa/1-samuel-21-24/bound-files.json",
+      "resolved_path": "docs/qa/1-samuel-21-24/bound-files.json",
+      "exists_now": true,
+      "scope": "QA population pending"
+    },
+    {
+      "source": "docs/handoffs/00-coordination.md",
+      "target": "../qa/1-samuel-21-24/validation.json",
+      "resolved_path": "docs/qa/1-samuel-21-24/validation.json",
+      "exists_now": true,
+      "scope": "QA population pending"
+    },
+    {
+      "source": "docs/handoffs/00-coordination.md",
+      "target": "../qa/1-samuel-21-24/source-publication.json",
+      "resolved_path": "docs/qa/1-samuel-21-24/source-publication.json",
+      "exists_now": true,
+      "scope": "QA population pending"
+    },
+    {
+      "source": "docs/handoffs/00-coordination.md",
+      "target": "../qa/1-samuel-21-24/reader.json",
+      "resolved_path": "docs/qa/1-samuel-21-24/reader.json",
+      "exists_now": false,
+      "scope": "QA population pending"
+    },
+    {
+      "source": "docs/handoffs/00-coordination.md",
+      "target": "Bible-Study-Guide-After-1-Samuel-21-24-Review.txt",
+      "resolved_path": "docs/handoffs/Bible-Study-Guide-After-1-Samuel-21-24-Review.txt",
+      "exists_now": true,
+      "scope": "Existing local continuity/source path"
+    }
+  ],
+  "remaining": [
+    "Populate and inspect the complete current-rangeQA package.",
+    "Bind exact accepted prefixes and integration outputs to the final coordinator commit.",
+    "Actual published post-merge readback/runtime/screenshot acceptance remains a later distinct gate."
+  ]
+}

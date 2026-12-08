@@ -1,0 +1,11 @@
+{
+  "reviewer": "/root/content_review",
+  "kind": "Citation scanner compatibility correction, independently verified",
+  "path": "source/1-samuel-chapters/21.md",
+  "initial_sha256": "8564282f3332b05a96f9941a602497927d3bc5ff6c77879e3401336a187faebb",
+  "final_verified_sha256": "e81eb608810c224aeb479a014bfe091b5f44f4155cee6a1868ee9ea85a38af44",
+  "actual_diff_read": true,
+  "changed_occurrences": 3,
+  "interpretive_content_or_reference_scope_changed": false,
+  "verification": "Actually read all three complete diff contexts and compared actual initial snapshot with actual revised author bytes. All three Gospel citation sequences retain Matthew 12:1–8, Mark 2:23–28 and Luke 6:1–5; semicolons and two short Gospel-accounts phrasings remove numeric-continuation ambiguity for the unchanged resolver. Exposition, classification and question meaning remain intact."
+}

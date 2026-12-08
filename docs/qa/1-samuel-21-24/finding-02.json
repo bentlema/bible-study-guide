@@ -1,0 +1,19 @@
+{
+  "id": "1SA-21-24-REVIEW-02",
+  "severity": "minor",
+  "status": "corrected and independently verified",
+  "reviewer": "/root/content_review",
+  "path": "source/data/visuals-1-samuel-21-24.json",
+  "first_read_sha256": "cbd8716a2428f9b509fd2d23faab7cf57612ec65460758e8b723ba421e8064cb",
+  "section": "1-samuel-23-keilah-warning-and-departure.svg scripture_basis",
+  "excerpt": "Approximate company numbers at different stages must not be treated as a single disputed census.",
+  "finding": "The chart plan retains a comparison of the company at different stages, but its explicit Scripture anchors contain only the later six-hundred stage in 23:13. The earlier about-four-hundred stage is 22:2 and should be explicitly available to future production. This is a small plan-source scope issue, not a defect in the manuscript or an objection to the comparison.",
+  "requested_change": "Add 1 Samuel 22:2 to this chart’s scripture_basis. No new author or reviewer reading is required because the verse is part of the fully read assigned range.",
+  "scripture_actually_read": [
+    "1 Samuel 22:2",
+    "1 Samuel 23:13"
+  ],
+  "origin": "Coordinator independently raised this possible precision point after reviewer’s complete first reading of the plan; reviewer assessed the actual wording and adopted the narrowly scoped finding.",
+  "final_verified_sha256": "36d07f685da5612eb7ce8a8c205e5921a109243b5dee559af9c071b1873f3c2d",
+  "verification": "Read the actual one-line diff and the complete chapter-23 chart object in its prior first-reading context. The only change adds 1 Samuel 22:2 alongside 23:1–15; the earlier about-four-hundred stage and later about-six-hundred stage are now both explicitly anchored. Both passages were independently read in full as assigned text. No production asset is created or accepted."
+}

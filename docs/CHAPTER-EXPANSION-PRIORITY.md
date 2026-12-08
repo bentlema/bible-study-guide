@@ -1,3 +1,13 @@
+# Current bounded range · 1 Samuel 21–24
+
+The four substantial studies are independently source-reviewed and published at `6925d32ea280b3225ae3509df4de735b3b261d99`: **89 assigned verses, 13,511 manuscript words and 32 questions**. All ten final editorial files are bound to unchanged focused validation and publication after independent verification of the final revisions. Earlier 1–20 studies and their evidence retain their exact bytes.
+
+Both indexes and the root offline HTML expose twenty-four Samuel studies, bringing the guide to **260 studies**. All 31 complete KJV chapters and the 117-study illustrated registration remain separate. Candidate runtime evidence and actual merged-main acceptance have distinct scopes; the latter requires a fresh published checkout without rebuilding. [Range evidence](qa/1-samuel-21-24/reader.json).
+
+**Pause before drafting 1 Samuel 25.** The next source range is **1 Samuel 25–28**, recorded only for a later user resumption; stop before 29. Four paintings and four charts remain plans; ten register entries remain proposals. Preserve every teacher/source, deferred navigation, map/Visual Bible, PDF/release and private-copy gate. An empty PR queue does not accept the six historical navigation/Visual Bible heads. Always inspect live state and preserve newer work; recorded SHAs are references, never reset targets. Earlier scheduling statements below retain their historical scopes.
+
+---
+
 # Current bounded range · 1 Samuel 17–20
 
 The four substantial studies are independently source-reviewed and published at `250f55314b2ba8156e9bded8075086c15f24164d`: **154 assigned verses, 13,855 manuscript words and 32 questions**. All ten final editorial files are bound to the unchanged focused validation and publication after three minor corrections. Earlier 1–16 studies and their evidence retain their exact bytes.

@@ -1,0 +1,35 @@
+{
+  "status": "PASS",
+  "command": "node --test source/scripts/tests/html-review.test.mjs",
+  "worktree": "/workspace/scratch/0f406fc0fb70/repository",
+  "starting_main": "bc4578086a203fb790bee0dc0b80a1ee783b3677",
+  "date": "2026-12-08",
+  "node_version": "v24.22.3",
+  "tests": 9,
+  "passed": 9,
+  "failed": 0,
+  "duration_ms": 179.704521,
+  "scope": "Existing unchanged selection/navigation behaviors, with only current range expectation extended from1\u201320 to1\u201324. Disposable fixtures are not manuscript/content or browser acceptance.",
+  "inputs": {
+    "source/scripts/tests/html-review.test.mjs": {
+      "sha256": "2318ab94aba5e20b99358f476eaf4fd27ca304a3becaee3f57fe3621971e3988",
+      "bytes": 5172
+    },
+    "source/scripts/edition-config.mjs": {
+      "sha256": "6059d9ac45053305c751356bcba3740ad0d9df662c5458ad9cb847ccd5c28774",
+      "bytes": 7585
+    },
+    "source/data/edition-config.json": {
+      "sha256": "7b7c330959cc6aefc53c6b7de69e3ed2ed82061375fee4387b45eae114f6f16d",
+      "bytes": 5149
+    },
+    "source/scripts/expansion.mjs": {
+      "sha256": "143f0ce5e5c72fff43a709aadc4d4dd702df62d34c5a89d8f37788678aa34684",
+      "bytes": 10744
+    },
+    "source/scripts/chart-figure.mjs": {
+      "sha256": "bc291a9f1ee57602bac1e712e481aa8dbead42e5db332236e125397898b539b4",
+      "bytes": 464
+    }
+  }
+}

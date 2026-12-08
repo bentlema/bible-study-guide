@@ -1,0 +1,40 @@
+{
+  "reviewer": "/root",
+  "review_date": "2026-12-08",
+  "date_timezone": "America/Boise",
+  "status": "PASS",
+  "scope": "All four exact external QA scripts read in full; source fidelity, local-file/offline contexts, range/count checks, live navigation, source/asset identities, source preservation, chart screen/print/panning and stable screenshots inspected. Candidate execution not yet claimed.",
+  "scripts": [
+    {
+      "path": "verify-samuel-reader.mjs",
+      "sha256": "6e7c8dc1e7f5431e24b78c5a6fb1c40f2aa9352c0b5c2e232533483c99d7ef74",
+      "bytes": 18442,
+      "syntax_check_exit": 0
+    },
+    {
+      "path": "check-source-to-html.mjs",
+      "sha256": "8f062896b69367b009064e2bba588ff33403b97b6b552ca5760d38fe3179cfed",
+      "bytes": 7782,
+      "syntax_check_exit": 0
+    },
+    {
+      "path": "check-offline.mjs",
+      "sha256": "b098f18d677d890481563670b737bcd75398d9a10e467ad8745b62f05a15ed65",
+      "bytes": 23600,
+      "syntax_check_exit": 0
+    },
+    {
+      "path": "capture-samuel-chart.mjs",
+      "sha256": "1e133e6dc16a213c273030a9c577b95c999a2592aa54e4f9c4537602de07719f",
+      "bytes": 6986,
+      "syntax_check_exit": 0
+    }
+  ],
+  "findings": [],
+  "limits": [
+    "Tests use Chromium viewports; no physical-device/Safari/PDF claim.",
+    "Machine geometry and pixel identity do not substitute for independent direct visual review.",
+    "These tests leave production files unchanged.",
+    "Historical navigation/Visual Bible gates remain separate."
+  ]
+}

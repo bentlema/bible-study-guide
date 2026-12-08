@@ -1,0 +1,126 @@
+{
+  "reviewer": "/root/reader_auditor",
+  "prior_published_main": "bc4578086a203fb790bee0dc0b80a1ee783b3677",
+  "result": "PASS",
+  "scope": "Prior reader scope, source binding and validation inspected; source acceptance remains historical and independent new-range tests still required",
+  "prior_candidate_scope": {
+    "studies": 256,
+    "samuel_studies": 20,
+    "canonical_chapters": 31,
+    "viewports": [
+      [
+        1440,
+        1000
+      ],
+      [
+        390,
+        844
+      ]
+    ],
+    "charts_per_viewport": 220
+  },
+  "original_capture_discrepancy": "PR11 acceptance preserves the original chapter-20-ending PNG and separately identifies a stable supplemental rendering of the adjacent 2 Samuel painting. New captures wait for visible image decode and fonts/layout settlement. No claim to observe the original transient is made.",
+  "prior_editorial_files": [
+    {
+      "path": "source/1-samuel-chapters/17.md",
+      "git_blob": "fa774041d40c534965eaf3705b022689b1d28678",
+      "sha256": "84c29ae0de072006b1466440ba2f0c9edbe529ce7996be80783c062604afc274",
+      "bytes": 21744,
+      "matches_bound_files": true
+    },
+    {
+      "path": "source/1-samuel-chapters/18.md",
+      "git_blob": "b1061675a4c13b9fe22da4ce2b0f4c31d7b00172",
+      "sha256": "08960f1988dcc73d3a1d0dbf128ba995c7953487f68d3e80144d60ca0905e4f6",
+      "bytes": 21774,
+      "matches_bound_files": true
+    },
+    {
+      "path": "source/1-samuel-chapters/19.md",
+      "git_blob": "12b9dd6a6bac205dc9c48f9b4a0dd760d23f52fe",
+      "sha256": "d5f473c80e2638f15303c56956eaec25663e812f15cb43e682a0aec52fce2df5",
+      "bytes": 21431,
+      "matches_bound_files": true
+    },
+    {
+      "path": "source/1-samuel-chapters/20.md",
+      "git_blob": "257cd33eff05688d123beeababf69f900eaa37b4",
+      "sha256": "363852a612e377c713097a6af9a7d581bba4a4d2db8e3a2c211eeb3b55aa576f",
+      "bytes": 22698,
+      "matches_bound_files": true
+    },
+    {
+      "path": "source/data/1-samuel-audit-17-20.json",
+      "git_blob": "5a63c31757f0a37546bc54dfa8f7b5182f7fc214",
+      "sha256": "97abe89e57de6a68cf32eccfd73f88b6663d9af690b52b06b038dd6f9d5ba969",
+      "bytes": 33728,
+      "matches_bound_files": true
+    },
+    {
+      "path": "source/data/research-1-samuel-17-20.json",
+      "git_blob": "6943c317fa69242c4941386ff639d274270b266e",
+      "sha256": "95e25eb442d25c3b8de2d74a136c5bae6574d20c089a29a78142a688fbd1c9aa",
+      "bytes": 4528,
+      "matches_bound_files": true
+    },
+    {
+      "path": "source/data/prophecy-1-samuel-17-20.json",
+      "git_blob": "5e2884e2aa8333bb634712efdc50daf7407fe7e2",
+      "sha256": "88ac38cd64544fe213988fc631538096d36e448f76b74a4b4f86c8284658b412",
+      "bytes": 8396,
+      "matches_bound_files": true
+    },
+    {
+      "path": "source/data/artwork-plan-1-samuel-17-20.json",
+      "git_blob": "1f7ca6bd4e80577d68b4c97f3ab1aeb6a65336ad",
+      "sha256": "32a6c2c3fb2e8e6ef17ad42a762f03edf78f25b15b4ad5f68b872b8a08915e42",
+      "bytes": 8412,
+      "matches_bound_files": true
+    },
+    {
+      "path": "source/data/visuals-1-samuel-17-20.json",
+      "git_blob": "a4442d054052f18547bd42db3c35c006b4128f97",
+      "sha256": "50810c9250869bb33869df262d9834fa0f7d10693fac742e8d9af309a10c6167",
+      "bytes": 4800,
+      "matches_bound_files": true
+    },
+    {
+      "path": "docs/handoffs/09-1-samuel.md",
+      "git_blob": "1588d2d65e23c412790c3a478d19521d132163e4",
+      "sha256": "b6dadc815cbbeaab9a4fcc249ca98d7f8daeefe722cabdcb0376ca81212cd48d",
+      "bytes": 42557,
+      "matches_bound_files": true
+    }
+  ],
+  "records_read": [
+    {
+      "path": "docs/qa/1-samuel-17-20/reader.json",
+      "sha256": "0f3abbfbb467b2935445232db3f380f24e99e317095a33dab868ed21507025a2"
+    },
+    {
+      "path": "docs/qa/1-samuel-17-20/candidate-review-summary.json",
+      "sha256": "fd47e2404a59eb46dae04ce646b03e7b2ca1e03c5357ce1eb57b44c8344971e5"
+    },
+    {
+      "path": "docs/qa/1-samuel-17-20/candidate-runtime-input-identities.json",
+      "sha256": "0a86c2db2438ea471e8fad537d25f54421c06620a00662997e051d521911ce8e"
+    },
+    {
+      "path": "docs/qa/1-samuel-17-20/bound-files.json",
+      "sha256": "cec2513c59011934f4bdff54ab374e15b9532ff26cd67766ebdf709f8d806f9e"
+    },
+    {
+      "path": "docs/qa/1-samuel-17-20/validation.json",
+      "sha256": "9bb4003996705869c900f7f7b63d1108bf0b10f9d7bbb6e3a1166c20741c4f15"
+    },
+    {
+      "path": "docs/qa/1-samuel-17-20/qa-script-review.json",
+      "sha256": "a0d1160cbca2da5614451e9be7d94662eeab1a6f8c0bf1f60a59e3ac434acadd"
+    },
+    {
+      "path": "docs/qa/1-samuel-17-20/browser-local-preflight.json",
+      "sha256": "af59156944de75f440416c906d6f6549b6225b5f12d41a07921fe68deb43c41f"
+    }
+  ],
+  "new_range_result": "NOT YET RUN"
+}

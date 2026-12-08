@@ -1,0 +1,105 @@
+{
+  "reader": "/root/content_review",
+  "method": "Exact duplicate paragraphs are read once; all unique paragraphs of every complete file are retained in continuity-reading.txt.",
+  "files": [
+    {
+      "path": "AGENTS.md",
+      "bytes": 8063,
+      "sha256": "ee23eab818a843ad971268c6dbcd88a5c9ce0a1556df9ca7d494021a7affff8c",
+      "total_paragraphs": 19,
+      "unique_paragraphs_read": 19
+    },
+    {
+      "path": "docs/PROJECT-CONTEXT.md",
+      "bytes": 82907,
+      "sha256": "27fc9da1bdcf1df17c561a000004b2840c105593b15bbd92fd2ab88361e93ca3",
+      "total_paragraphs": 210,
+      "unique_paragraphs_read": 195
+    },
+    {
+      "path": "docs/STATUS.md",
+      "bytes": 85173,
+      "sha256": "6bc29175ee15222d7c6b03d3a7a1d5a44ae8e13ea44e8e28827cd50f33ec2350",
+      "total_paragraphs": 199,
+      "unique_paragraphs_read": 61
+    },
+    {
+      "path": "docs/WORKFLOW.md",
+      "bytes": 49555,
+      "sha256": "dd50ffafa8b2c6736ae2566ac75f48272b1039bd2693c2e9089254e4355c53c5",
+      "total_paragraphs": 137,
+      "unique_paragraphs_read": 89
+    },
+    {
+      "path": "docs/PILOT-TEACHER-COMPARISON.md",
+      "bytes": 82933,
+      "sha256": "6852363ff2a7162ad4beae6ac45ec0c325832019aeec2cfd66cfb192d5d9a1be",
+      "total_paragraphs": 139,
+      "unique_paragraphs_read": 101
+    },
+    {
+      "path": "docs/PILOT-VALIDATION.md",
+      "bytes": 11160,
+      "sha256": "336834259a2bf3d81e888c4ea792c717d470ce5fea9fd4491adc254b1ea5cf40",
+      "total_paragraphs": 36,
+      "unique_paragraphs_read": 36
+    },
+    {
+      "path": "docs/handoffs/Bible-Study-Guide-After-1-Samuel-17-20-Review.txt",
+      "bytes": 5279,
+      "sha256": "70edbe609c8bc5c86413d8128d747fcda5a590129385795cce135354b8ef47ab",
+      "total_paragraphs": 9,
+      "unique_paragraphs_read": 9
+    },
+    {
+      "path": "docs/qa/1-samuel-17-20/independent-review.json",
+      "bytes": 33144,
+      "sha256": "381b8b3ee70046ca16560528bf1bde444c7f93ee762036c22ac9593df61673fc",
+      "total_paragraphs": 1,
+      "unique_paragraphs_read": 1
+    },
+    {
+      "path": "docs/qa/1-samuel-17-20/bound-files.json",
+      "bytes": 4034,
+      "sha256": "cec2513c59011934f4bdff54ab374e15b9532ff26cd67766ebdf709f8d806f9e",
+      "total_paragraphs": 1,
+      "unique_paragraphs_read": 1
+    },
+    {
+      "path": "docs/qa/1-samuel-17-20/validation.json",
+      "bytes": 4922,
+      "sha256": "9bb4003996705869c900f7f7b63d1108bf0b10f9d7bbb6e3a1166c20741c4f15",
+      "total_paragraphs": 1,
+      "unique_paragraphs_read": 1
+    },
+    {
+      "path": "docs/qa/1-samuel-17-20/reader.json",
+      "bytes": 12170,
+      "sha256": "0f3abbfbb467b2935445232db3f380f24e99e317095a33dab868ed21507025a2",
+      "total_paragraphs": 1,
+      "unique_paragraphs_read": 1
+    }
+  ],
+  "total_unique_characters": 306523,
+  "all_unique_paragraphs_actually_read": true,
+  "unique_text_sha256": "a6a05b340753905eb91e9279ac1df7988be455cf057389b1acf858d6dc68d978",
+  "preceding_pr11_acceptance": {
+    "source": "Coordinator live GitHub fetch; retained full body actually read by reviewer",
+    "path": "../previous-pr11-acceptance.md",
+    "sha256": "ee662dce9329813857e893850720c81b1288ff8330695f1033b26e0f6da36863",
+    "accepted_main": "bc4578086a203fb790bee0dc0b80a1ee783b3677",
+    "historical_only": true
+  },
+  "additional_complete_context_read": [
+    {
+      "path": "source/books/09-1-samuel.md",
+      "bytes": 6751,
+      "sha256": "68d98a27e28e6f5521df94c82f21aa29da467b108d33efa23b601f63f9ca2881"
+    },
+    {
+      "path": "docs/handoffs/09-1-samuel.md",
+      "bytes": 42557,
+      "sha256": "b6dadc815cbbeaab9a4fcc249ca98d7f8daeefe722cabdcb0376ca81212cd48d"
+    }
+  ]
+}

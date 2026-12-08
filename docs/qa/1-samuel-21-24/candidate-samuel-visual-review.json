@@ -1,0 +1,433 @@
+{
+  "status": "PASS",
+  "reviewer": "/root/content_review",
+  "review_type": "Independent direct inspection of all candidate Samuel screenshots",
+  "phase": "candidate",
+  "review_date": "2026-12-08",
+  "timezone": "America/Boise",
+  "tested_commit": "0d1e939d9e0c2a49bd467fdbff689ee441a9feb0",
+  "tested_tree": "4bb0b3138ed53a4817a3728fc16aaf37890876bd",
+  "browser": {
+    "product": "Chromium",
+    "version": "158.0.8127.0",
+    "playwright_version": "1.62.1",
+    "source": "Actual reader-auditor runtime report; reviewer directly inspected its resulting PNGs."
+  },
+  "viewports": [
+    {
+      "width": 1440,
+      "height": 1000
+    },
+    {
+      "width": 390,
+      "height": 844
+    }
+  ],
+  "capture_manifest": "/workspace/scratch/0f406fc0fb70/evidence/audit/candidate-samuel/samuel-reader.json",
+  "capture_manifest_sha256": "3f7ed6a342796278cfa8e2c2ecab4b5076762cd071af101ae1d9404d35dc1dc5",
+  "actual_image_count": 22,
+  "all_actual_pngs_directly_inspected": true,
+  "all_png_hashes_match_capture_manifest": true,
+  "all_png_dimensions_match_recorded_viewports": true,
+  "captured_index_sha256_matches_tested_commit": true,
+  "method": "Opened every one of the 22 actual PNG files with the image-viewing tool, inspected the visible rendered content and layout, then independently verified each PNG hash, byte count and IHDR dimensions against the runtime capture manifest. Reviewed all capture settlement records. No montage, pixel hash comparison or runtime PASS was substituted for direct image inspection.",
+  "images": [
+    {
+      "filename": "1-samuel-chapter-index-1440.png",
+      "tested_commit": "0d1e939d9e0c2a49bd467fdbff689ee441a9feb0",
+      "sha256": "e3d36fe9d4d2fca3b4a03a15353fa1becbe9e7b3444e1df4e035f79e98340e75",
+      "bytes": 117150,
+      "pixel_width": 1440,
+      "pixel_height": 1000,
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "directly_opened_and_visually_inspected": true,
+      "font_status": "loaded",
+      "visible_image_settlement": [],
+      "result": "PASS",
+      "observations": "Visible count explicitly distinguishes 24 available studies from all 31 KJV chapters. All twenty-four chapter links, including all four new titles, are visible in two columns, with no chapter-25 study link. Sidebar and chapter-1 transition render cleanly."
+    },
+    {
+      "filename": "1-samuel-chapter-20-1440.png",
+      "tested_commit": "0d1e939d9e0c2a49bd467fdbff689ee441a9feb0",
+      "sha256": "8309aa9a32461e698a8310ce31fe8796bbceb693bb83287ea571d3ef1f1556e6",
+      "bytes": 130191,
+      "pixel_width": 1440,
+      "pixel_height": 1000,
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "directly_opened_and_visually_inspected": true,
+      "font_status": "loaded",
+      "visible_image_settlement": [],
+      "result": "PASS",
+      "observations": "Correct chapter 20 title, complete-KJV link and reading-map table. Reading map and opening exposition are visible with no overlap or missing text."
+    },
+    {
+      "filename": "1-samuel-chapter-21-1440.png",
+      "tested_commit": "0d1e939d9e0c2a49bd467fdbff689ee441a9feb0",
+      "sha256": "534160896db9165072dafbf3810cb6b0d961b6c558ade6cffae18aaca1ee5604",
+      "bytes": 135348,
+      "pixel_width": 1440,
+      "pixel_height": 1000,
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "directly_opened_and_visually_inspected": true,
+      "font_status": "loaded",
+      "visible_image_settlement": [],
+      "result": "PASS",
+      "observations": "Correct chapter 21 title, complete-KJV link and reading-map table. Reading map and opening exposition are visible with no overlap or missing text."
+    },
+    {
+      "filename": "1-samuel-21-kjv-1440.png",
+      "tested_commit": "0d1e939d9e0c2a49bd467fdbff689ee441a9feb0",
+      "sha256": "d4336996808f7df2bdf6be768c463c5b5afc907b32ad56263892a642716d8649",
+      "bytes": 160377,
+      "pixel_width": 1440,
+      "pixel_height": 1000,
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "directly_opened_and_visually_inspected": true,
+      "font_status": "loaded",
+      "visible_image_settlement": [],
+      "result": "PASS",
+      "observations": "Correct 1 Samuel 21 dialog title, visible numbered KJV text, italics and close control. Centered dialog and text are legible above a dimmed study page. This viewport capture shows the opening portion of a scrollable complete-chapter dialog; complete verse coverage is established by the separate runtime text comparison, not by pretending all verses are visible here."
+    },
+    {
+      "filename": "1-samuel-chapter-22-1440.png",
+      "tested_commit": "0d1e939d9e0c2a49bd467fdbff689ee441a9feb0",
+      "sha256": "1563cb54808f7421c4f595469e17847663af78b37740715e936dfb35d7f57404",
+      "bytes": 129010,
+      "pixel_width": 1440,
+      "pixel_height": 1000,
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "directly_opened_and_visually_inspected": true,
+      "font_status": "loaded",
+      "visible_image_settlement": [],
+      "result": "PASS",
+      "observations": "Correct chapter 22 title, complete-KJV link and reading-map table. Reading map and opening exposition are visible with no overlap or missing text."
+    },
+    {
+      "filename": "1-samuel-22-kjv-1440.png",
+      "tested_commit": "0d1e939d9e0c2a49bd467fdbff689ee441a9feb0",
+      "sha256": "9f2dccf174ec39347e9b1b6c86e296d8ce9a6e9de0fabe3d5fe77e6271febf15",
+      "bytes": 146464,
+      "pixel_width": 1440,
+      "pixel_height": 1000,
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "directly_opened_and_visually_inspected": true,
+      "font_status": "loaded",
+      "visible_image_settlement": [],
+      "result": "PASS",
+      "observations": "Correct 1 Samuel 22 dialog title, visible numbered KJV text, italics and close control. Centered dialog and text are legible above a dimmed study page. This viewport capture shows the opening portion of a scrollable complete-chapter dialog; complete verse coverage is established by the separate runtime text comparison, not by pretending all verses are visible here."
+    },
+    {
+      "filename": "1-samuel-chapter-23-1440.png",
+      "tested_commit": "0d1e939d9e0c2a49bd467fdbff689ee441a9feb0",
+      "sha256": "163945bf991cfe6fc12b6fcd7c61ac2c51e970342f429314956b77e9bfce46d3",
+      "bytes": 127889,
+      "pixel_width": 1440,
+      "pixel_height": 1000,
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "directly_opened_and_visually_inspected": true,
+      "font_status": "loaded",
+      "visible_image_settlement": [],
+      "result": "PASS",
+      "observations": "Correct chapter 23 title, complete-KJV link and reading-map table. Reading map and opening exposition are visible with no overlap or missing text."
+    },
+    {
+      "filename": "1-samuel-23-kjv-1440.png",
+      "tested_commit": "0d1e939d9e0c2a49bd467fdbff689ee441a9feb0",
+      "sha256": "22ec2e493801378f6cdbbf45c8dbbc09a9202e42db4c8f984f06f1332b95d428",
+      "bytes": 139961,
+      "pixel_width": 1440,
+      "pixel_height": 1000,
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "directly_opened_and_visually_inspected": true,
+      "font_status": "loaded",
+      "visible_image_settlement": [],
+      "result": "PASS",
+      "observations": "Correct 1 Samuel 23 dialog title, visible numbered KJV text, italics and close control. Centered dialog and text are legible above a dimmed study page. This viewport capture shows the opening portion of a scrollable complete-chapter dialog; complete verse coverage is established by the separate runtime text comparison, not by pretending all verses are visible here."
+    },
+    {
+      "filename": "1-samuel-chapter-24-1440.png",
+      "tested_commit": "0d1e939d9e0c2a49bd467fdbff689ee441a9feb0",
+      "sha256": "1daa3cb11a12d6d33472f76c23a8e781b1ab4a6e9279968f345dfdad61bf9d46",
+      "bytes": 129702,
+      "pixel_width": 1440,
+      "pixel_height": 1000,
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "directly_opened_and_visually_inspected": true,
+      "font_status": "loaded",
+      "visible_image_settlement": [],
+      "result": "PASS",
+      "observations": "Correct chapter 24 title, complete-KJV link and reading-map table. Reading map and opening exposition are visible with no overlap or missing text. A few reference cells wrap after the range hyphen; the full references remain visible and readable."
+    },
+    {
+      "filename": "1-samuel-study-stop-24-1440.png",
+      "tested_commit": "0d1e939d9e0c2a49bd467fdbff689ee441a9feb0",
+      "sha256": "c540aa74833b6f32b0c14b2d48c15d5a3522db3bd27def568288bbef255adc04",
+      "bytes": 530093,
+      "pixel_width": 1440,
+      "pixel_height": 1000,
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "directly_opened_and_visually_inspected": true,
+      "font_status": "loaded",
+      "visible_image_settlement": [
+        {
+          "src": "assets/paintings/book-10-2-samuel.jpg",
+          "complete": true,
+          "natural_width": 1672,
+          "natural_height": 941
+        }
+      ],
+      "result": "PASS",
+      "observations": "Chapter-24 source-note tail and terminal navigation are legible. Only previous chapter 23 and chapter index are offered; no next-study link. The following 2 Samuel heading and its actual opening painting are visibly rendered. No missing-painting discrepancy in this settled capture."
+    },
+    {
+      "filename": "1-samuel-24-kjv-1440.png",
+      "tested_commit": "0d1e939d9e0c2a49bd467fdbff689ee441a9feb0",
+      "sha256": "d474d094065138b7aa9a04bb09c5377f44b7868883bd8bf59755ab994f98a0c0",
+      "bytes": 169916,
+      "pixel_width": 1440,
+      "pixel_height": 1000,
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "directly_opened_and_visually_inspected": true,
+      "font_status": "loaded",
+      "visible_image_settlement": [],
+      "result": "PASS",
+      "observations": "Correct 1 Samuel 24 dialog title, visible numbered KJV text, italics and close control. Centered dialog and text are legible above a dimmed study page. This viewport capture shows the opening portion of a scrollable complete-chapter dialog; complete verse coverage is established by the separate runtime text comparison, not by pretending all verses are visible here."
+    },
+    {
+      "filename": "1-samuel-chapter-index-390.png",
+      "tested_commit": "0d1e939d9e0c2a49bd467fdbff689ee441a9feb0",
+      "sha256": "0438304ff828b7a75ff4af678ee5000b6019513d7bfdf3d6058ba2fa68a39d2e",
+      "bytes": 47624,
+      "pixel_width": 390,
+      "pixel_height": 844,
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "directly_opened_and_visually_inspected": true,
+      "font_status": "loaded",
+      "visible_image_settlement": [],
+      "result": "PASS",
+      "observations": "Visible count explicitly distinguishes 24 available studies from all 31 KJV chapters. Single-column index and explanatory text wrap within the viewport; entries 1–10 are visible, with later entries below the captured fold."
+    },
+    {
+      "filename": "1-samuel-chapter-20-390.png",
+      "tested_commit": "0d1e939d9e0c2a49bd467fdbff689ee441a9feb0",
+      "sha256": "46390bb1397677fcebef35600e03d5a27cecaa4515d1d7c65fae9aec8ee9fa2e",
+      "bytes": 51604,
+      "pixel_width": 390,
+      "pixel_height": 844,
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "directly_opened_and_visually_inspected": true,
+      "font_status": "loaded",
+      "visible_image_settlement": [],
+      "result": "PASS",
+      "observations": "Correct chapter 20 title, complete-KJV link and reading-map table. Heading and table cells wrap legibly within the narrow viewport; lower rows or exposition continue below the captured fold."
+    },
+    {
+      "filename": "1-samuel-chapter-21-390.png",
+      "tested_commit": "0d1e939d9e0c2a49bd467fdbff689ee441a9feb0",
+      "sha256": "624db57008242c3295db21be38d6e352e280adc528d60bd9b2cd488000721fb9",
+      "bytes": 48082,
+      "pixel_width": 390,
+      "pixel_height": 844,
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "directly_opened_and_visually_inspected": true,
+      "font_status": "loaded",
+      "visible_image_settlement": [],
+      "result": "PASS",
+      "observations": "Correct chapter 21 title, complete-KJV link and reading-map table. Heading and table cells wrap legibly within the narrow viewport; lower rows or exposition continue below the captured fold."
+    },
+    {
+      "filename": "1-samuel-21-kjv-390.png",
+      "tested_commit": "0d1e939d9e0c2a49bd467fdbff689ee441a9feb0",
+      "sha256": "acd32d0488b8a3942e9db12764d220a453023afc6a386f2f2da8c31334923b1c",
+      "bytes": 52719,
+      "pixel_width": 390,
+      "pixel_height": 844,
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "directly_opened_and_visually_inspected": true,
+      "font_status": "loaded",
+      "visible_image_settlement": [],
+      "result": "PASS",
+      "observations": "Correct 1 Samuel 21 dialog title, visible numbered KJV text, italics and close control. Narrow dialog fits the viewport and text wraps cleanly. This viewport capture shows the opening portion of a scrollable complete-chapter dialog; complete verse coverage is established by the separate runtime text comparison, not by pretending all verses are visible here."
+    },
+    {
+      "filename": "1-samuel-chapter-22-390.png",
+      "tested_commit": "0d1e939d9e0c2a49bd467fdbff689ee441a9feb0",
+      "sha256": "cdd9de8ab3449529de1f65782b161fe0815631a6c7e58f0c772a67fdac91be29",
+      "bytes": 52746,
+      "pixel_width": 390,
+      "pixel_height": 844,
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "directly_opened_and_visually_inspected": true,
+      "font_status": "loaded",
+      "visible_image_settlement": [],
+      "result": "PASS",
+      "observations": "Correct chapter 22 title, complete-KJV link and reading-map table. Heading and table cells wrap legibly within the narrow viewport; lower rows or exposition continue below the captured fold."
+    },
+    {
+      "filename": "1-samuel-22-kjv-390.png",
+      "tested_commit": "0d1e939d9e0c2a49bd467fdbff689ee441a9feb0",
+      "sha256": "2c81c3deb6ae3f218475ff4ee598312d65c61aa88c4659e793974433f9538207",
+      "bytes": 55418,
+      "pixel_width": 390,
+      "pixel_height": 844,
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "directly_opened_and_visually_inspected": true,
+      "font_status": "loaded",
+      "visible_image_settlement": [],
+      "result": "PASS",
+      "observations": "Correct 1 Samuel 22 dialog title, visible numbered KJV text, italics and close control. Narrow dialog fits the viewport and text wraps cleanly. This viewport capture shows the opening portion of a scrollable complete-chapter dialog; complete verse coverage is established by the separate runtime text comparison, not by pretending all verses are visible here."
+    },
+    {
+      "filename": "1-samuel-chapter-23-390.png",
+      "tested_commit": "0d1e939d9e0c2a49bd467fdbff689ee441a9feb0",
+      "sha256": "19ae0f78b7199ad677587fff1ce43fee4b4f4902af653c4dae71b226bcd333ff",
+      "bytes": 54324,
+      "pixel_width": 390,
+      "pixel_height": 844,
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "directly_opened_and_visually_inspected": true,
+      "font_status": "loaded",
+      "visible_image_settlement": [],
+      "result": "PASS",
+      "observations": "Correct chapter 23 title, complete-KJV link and reading-map table. Heading and table cells wrap legibly within the narrow viewport; lower rows or exposition continue below the captured fold."
+    },
+    {
+      "filename": "1-samuel-23-kjv-390.png",
+      "tested_commit": "0d1e939d9e0c2a49bd467fdbff689ee441a9feb0",
+      "sha256": "cd543f4dfe9d2336c6d8ab424310ce51d467feb7c787e72b87ec1bea29477be2",
+      "bytes": 54140,
+      "pixel_width": 390,
+      "pixel_height": 844,
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "directly_opened_and_visually_inspected": true,
+      "font_status": "loaded",
+      "visible_image_settlement": [],
+      "result": "PASS",
+      "observations": "Correct 1 Samuel 23 dialog title, visible numbered KJV text, italics and close control. Narrow dialog fits the viewport and text wraps cleanly. This viewport capture shows the opening portion of a scrollable complete-chapter dialog; complete verse coverage is established by the separate runtime text comparison, not by pretending all verses are visible here."
+    },
+    {
+      "filename": "1-samuel-chapter-24-390.png",
+      "tested_commit": "0d1e939d9e0c2a49bd467fdbff689ee441a9feb0",
+      "sha256": "5a6392da4ce3055bd580c576ca8fe183d3972133dccfbb0d1d9574d2f9176ce5",
+      "bytes": 52213,
+      "pixel_width": 390,
+      "pixel_height": 844,
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "directly_opened_and_visually_inspected": true,
+      "font_status": "loaded",
+      "visible_image_settlement": [],
+      "result": "PASS",
+      "observations": "Correct chapter 24 title, complete-KJV link and reading-map table. Heading and table cells wrap legibly within the narrow viewport; lower rows or exposition continue below the captured fold."
+    },
+    {
+      "filename": "1-samuel-study-stop-24-390.png",
+      "tested_commit": "0d1e939d9e0c2a49bd467fdbff689ee441a9feb0",
+      "sha256": "022315e9d82c9fb872752b75b4f542f161d6e749e81474a3d6bd2010f9c4fd30",
+      "bytes": 140525,
+      "pixel_width": 390,
+      "pixel_height": 844,
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "directly_opened_and_visually_inspected": true,
+      "font_status": "loaded",
+      "visible_image_settlement": [
+        {
+          "src": "assets/paintings/book-10-2-samuel.jpg",
+          "complete": true,
+          "natural_width": 1672,
+          "natural_height": 941
+        }
+      ],
+      "result": "PASS",
+      "observations": "Chapter-24 source-note tail and terminal navigation are legible. Only previous chapter 23 and chapter index are offered; no next-study link. The following 2 Samuel heading and its actual opening painting are visibly rendered. No missing-painting discrepancy in this settled capture."
+    },
+    {
+      "filename": "1-samuel-24-kjv-390.png",
+      "tested_commit": "0d1e939d9e0c2a49bd467fdbff689ee441a9feb0",
+      "sha256": "d03bdf32b9a2b12285fd65c8abd0b086cef20fff0424d5f10dbcf27c1684e250",
+      "bytes": 64582,
+      "pixel_width": 390,
+      "pixel_height": 844,
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "directly_opened_and_visually_inspected": true,
+      "font_status": "loaded",
+      "visible_image_settlement": [],
+      "result": "PASS",
+      "observations": "Correct 1 Samuel 24 dialog title, visible numbered KJV text, italics and close control. Narrow dialog fits the viewport and text wraps cleanly. This viewport capture shows the opening portion of a scrollable complete-chapter dialog; complete verse coverage is established by the separate runtime text comparison, not by pretending all verses are visible here."
+    }
+  ],
+  "discrepancies": [],
+  "decision": "Accept the visual presentation visible in these exact candidate captures. No unresolved capture discrepancy or layout defect was observed.",
+  "historical_capture_boundary": "The prior milestone’s original chapter-20 missing-adjacent-painting capture and supplemental stable view remain historical evidence. The current chapter-24 ending captures both visibly show the adjacent 2 Samuel painting; this is a fresh direct observation, not an extrapolation from the old acceptance.",
+  "scope_limits": [
+    "Candidate screenshots do not establish final published-main behavior; a fresh published phase remains required.",
+    "The runtime auditor owns actual browser execution, click paths, all-verse DOM comparisons, resource/error counts, chart panning and print-media dimensions. This reviewer directly reviewed the visible screenshot states only.",
+    "The index screenshot at mobile width and the KJV dialogs show viewport-sized portions of longer scrollable content. Complete lists and chapters are not claimed to fit in one screenshot.",
+    "No physical-device, Safari, Firefox or PDF verification is implied. No new artwork or visual plan is accepted as production."
+  ]
+}
