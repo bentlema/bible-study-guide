@@ -1,3 +1,17 @@
+# Current reading checkpoint · 1 Samuel 20
+
+The working offline guide contains **256 chapter studies through 1 Samuel 20**. The four new studies cover all **154 assigned verses**, with **13,855 whitespace-delimited manuscript words and 32 study questions**. The twenty completed 1 Samuel studies cover 560 verses. Chapters 1–16 and their source/review evidence retain their exact bytes.
+
+Open `index.html` and follow **Contents → 1 Samuel → Browse 20 chapter studies**. The [Markdown chapter index](CHAPTER-STUDIES.md#1-samuel) links the same twenty studies. All 31 complete KJV chapters remain available. Manifest, book, reading-plan, runtime and visible reader metadata distinguish actual studies from canonical chapters. The shared 130% default, horizontal panning and ordinary print dimensions remain intact for existing and future SVG charts.
+
+A separate actual content review accepted all ten final editorial files after three minor corrections: explicit supporting reading/citations in chapter 17, Saul’s unconfirmed ritual-cleanness assumption in chapter 20, and David’s one empty seat on two days in the audit. The unchanged starting-main focused validator passed with 154 expected, mapped and audited verses, 459 reference strings and zero issues. Final Git blobs and SHA-256 digests bind review, validation and published source. [Exact evidence](qa/1-samuel-17-20/bound-files.json) · [Book handoff](handoffs/09-1-samuel.md).
+
+The independently tested candidate runs from local files with networking disabled in Chromium 158.0.8127.0 / Playwright 1.62.1, at desktop 1440 × 1000 and mobile 390 × 844. It checks all twenty study/KJV/index routes, the 16/17 boundary, the stop at study 20, all 31 complete KJV chapters, source text, metadata, resources/errors/layout, chart scaling, panning and print-media dimensions. Actual merged-main acceptance will be separately repeated from a fresh checkout without rebuilding and recorded in the integration PR and completion prompt; candidate evidence is not substituted for that step. [Reader evidence](qa/1-samuel-17-20/reader.json). These are Chromium viewport and print-media checks, without physical-device, Safari or PDF certification.
+
+**Pause before drafting 1 Samuel 21.** The next bounded range is [1 Samuel 21–24 after Mark resumes](handoffs/Bible-Study-Guide-After-1-Samuel-17-20-Review.txt). Four paintings and three charts remain plans; eight register entries remain proposals. Full teacher-series comparison, illustrated/PDF/release work, deferred navigation, maps/Visual Bible, ten historical deferred source findings and six private second-copy gaps remain separate. The illustrated 1.3.0 registration remains 117 Genesis–Leviticus studies. Earlier checkpoints below retain their historical scopes.
+
+---
+
 # Current reading checkpoint · 1 Samuel 16
 
 The working offline guide contains **252 chapter studies through 1 Samuel 16**. The new 1 Samuel 13–16 batch covers all **133 assigned verses**, with **14,662 manuscript words** and **32 study questions**. The sixteen completed 1 Samuel studies cover 406 verses. Chapters 1–12 and their review evidence retain their exact bytes.

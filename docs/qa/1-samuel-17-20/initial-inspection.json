@@ -1,0 +1,99 @@
+{
+  "assignment": "1 Samuel 17–20 only",
+  "coordinator": "/root",
+  "starting_main": "4e47b5cf59063f9971ca3494cfb58317b10c1f8a",
+  "starting_tree": "c60c01f07ee3bd85b755dea04c67e0de22b2f9bd",
+  "prior_pr": 10,
+  "prior_task_head": "2703ed040746afa0c29560fe75c3f587c54464de",
+  "prior_source_head": "3f6cbc0295db0646d60b7b0bba47c2adf6eb9b9f",
+  "branch_count": 27,
+  "advertised_ref_count": 40,
+  "all_prs": [
+    {
+      "number": 10,
+      "state": "closed",
+      "merged_at": "2026-12-08T04:47:51Z"
+    },
+    {
+      "number": 9,
+      "state": "closed",
+      "merged_at": "2026-12-08T03:28:59Z"
+    },
+    {
+      "number": 8,
+      "state": "closed",
+      "merged_at": "2026-12-08T02:20:03Z"
+    },
+    {
+      "number": 7,
+      "state": "closed",
+      "merged_at": "2026-12-08T01:48:23Z"
+    },
+    {
+      "number": 6,
+      "state": "closed",
+      "merged_at": "2026-12-08T01:20:13Z"
+    },
+    {
+      "number": 5,
+      "state": "closed",
+      "merged_at": "2026-12-08T00:44:04Z"
+    },
+    {
+      "number": 4,
+      "state": "closed",
+      "merged_at": "2026-12-07T23:19:13Z"
+    },
+    {
+      "number": 3,
+      "state": "closed",
+      "merged_at": "2026-12-07T23:14:22Z"
+    },
+    {
+      "number": 2,
+      "state": "closed",
+      "merged_at": "2026-12-05T03:10:52Z"
+    },
+    {
+      "number": 1,
+      "state": "closed",
+      "merged_at": "2026-12-05T02:30:16Z"
+    }
+  ],
+  "open_prs": [],
+  "every_live_samuel_tip_already_in_main": true,
+  "historical_unaccepted_heads": [
+    {
+      "branch": "tooling/numbers-pilot-scripture-navigation-01-04",
+      "sha": "65dd1aba10f92d595a2d646888fa03f2b0986c16"
+    },
+    {
+      "branch": "visual-bible/01-genesis",
+      "sha": "fe4e410b89faf5182616017880c99a3a4f230ba0"
+    },
+    {
+      "branch": "visual-bible/02-exodus",
+      "sha": "6a33da2585bac5bcfc4f312f2af7f71bfa387742"
+    },
+    {
+      "branch": "visual-bible/03-leviticus",
+      "sha": "f030af18721321b6ae28bea66e6760925206d0ff"
+    },
+    {
+      "branch": "visual-bible/04-numbers",
+      "sha": "d52dff8d2b8946dbfdb7183ae04335e6bdf7907d"
+    },
+    {
+      "branch": "visual-bible/05-deuteronomy",
+      "sha": "3e08cd942177269bb2c4f1927bed7f5117b96166"
+    }
+  ],
+  "previous_ten_editorial_files_exact_binding_verified": true,
+  "initial_api_tree_entries": 1309,
+  "initial_api_blob_count": 1264,
+  "initial_api_full_tree_matches_local": true,
+  "ownership_file": "ownership-before-editing.json",
+  "independent_audit_file": "live-audit-initial.json",
+  "preservation": "All observed earlier worktrees/files and local metadata siblings preserved. No reset, pruning or repairing; absent historical locations not claimed recovered. Initial retained review-copy modifications and untracked editorial files left untouched.",
+  "publication_method": "Direct git push dry-run lacks credentials; use the already connected GitHub Git Data API with expected-head updates and force false, then read back via API and normal git fetch."
+}

@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "tests_passed": 9,
+  "tests_failed": 0,
+  "command": "node --test --test-reporter=tap source/scripts/tests/html-review.test.mjs",
+  "test_file": "source/scripts/tests/html-review.test.mjs",
+  "test_sha256": "db313e58813c87d821ef899f7f565567d27062793b1930caabb6c2c0a24c5e1d",
+  "change_scope": "Only the current selection expectation and its label extend from16 to20. The existing regression assertions remain.",
+  "tap_output": "TAP version 13\n# Subtest: the current partial review registers twenty studies while keeping the canonical and edition counts\nok 1 - the current partial review registers twenty studies while keeping the canonical and edition counts\n  ---\n  duration_ms: 2.224788\n  type: 'test'\n  ...\n# Subtest: only selected sources are rendered and chapter four has no next chapter five\nok 2 - only selected sources are rendered and chapter four has no next chapter five\n  ---\n  duration_ms: 17.925986\n  type: 'test'\n  ...\n# Subtest: neighbour links follow the explicit selection and a complete review keeps its full index\nok 3 - neighbour links follow the explicit selection and a complete review keeps its full index\n  ---\n  duration_ms: 2.705907\n  type: 'test'\n  ...\n# Subtest: chapter declarations reject empty, duplicate, unordered, fractional and unknown-book selections\n    # Subtest: []\n    ok 1 - []\n      ---\n      duration_ms: 3.202931\n      type: 'test'\n      ...\n    # Subtest: [1,1]\n    ok 2 - [1,1]\n      ---\n      duration_ms: 2.480917\n      type: 'test'\n      ...\n    # Subtest: [2,1]\n    ok 3 - [2,1]\n      ---\n      duration_ms: 2.755117\n      type: 'test'\n      ...\n    # Subtest: [0,1]\n    ok 4 - [0,1]\n      ---\n      duration_ms: 2.872983\n      type: 'test'\n      ...\n    # Subtest: [1,2.5]\n    ok 5 - [1,2.5]\n      ---\n      duration_ms: 3.041482\n      type: 'test'\n      ...\n    1..5\nok 4 - chapter declarations reject empty, duplicate, unordered, fractional and unknown-book selections\n  ---\n  duration_ms: 20.19561\n  type: 'test'\n  ...\n1..4\n# tests 9\n# suites 0\n# pass 9\n# fail 0\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 208.483288\n"
+}

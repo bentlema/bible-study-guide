@@ -1,0 +1,63 @@
+{
+  "reviewer": "/root/reader_audit",
+  "phase": "corrected-candidate",
+  "tested_head": "63c351ff42bdd05fb16854f290d94b9a26ea9e50",
+  "tested_tree": "92b41d6ad59cffc9c83d7b993f0327f7f16a5803",
+  "status": "PASS",
+  "actual_images_directly_inspected": 4,
+  "capture_report_sha256": "a5c9bca2f446d97823defde3fd8fc7d04d02b691a25d93bf1ad8ab1b9d6a9ce9",
+  "qa_script_sha256": "ce6a3ff5ffce8934c77304a2d261575df406b3831009f7662a091420dabc26b6",
+  "images": [
+    {
+      "path": "candidate-final-charts/1-samuel-chart-initial-1440.png",
+      "filename": "1-samuel-chart-initial-1440.png",
+      "bytes": 116878,
+      "sha256": "fb4703607c472a481d4d8825a16bd223bc5222a3bceb4c1e80acebb6b4bb55f0",
+      "width": 1440,
+      "height": 1000,
+      "reviewer": "/root/reader_audit",
+      "directly_inspected": true,
+      "result": "PASS",
+      "observation": "All six outline rows and enlarged text are readable inside the frame at the initial scroll position."
+    },
+    {
+      "path": "candidate-final-charts/1-samuel-chart-right-1440.png",
+      "filename": "1-samuel-chart-right-1440.png",
+      "bytes": 108603,
+      "sha256": "39811237d1415cda04860e0de606cb315e0e1ac68e8fcddad91ca013313d5f19",
+      "width": 1440,
+      "height": 1000,
+      "reviewer": "/root/reader_audit",
+      "directly_inspected": true,
+      "result": "PASS",
+      "observation": "Right-edge capture shows all row descriptions and the reachable right boundary; left-side labels are intentionally outside the horizontally panned frame. No page-width expansion or missing SVG is visible."
+    },
+    {
+      "path": "candidate-final-charts/1-samuel-chart-initial-390.png",
+      "filename": "1-samuel-chart-initial-390.png",
+      "bytes": 54742,
+      "sha256": "4aa23f1e7a5da61abafb44288b8a877fb6dc0abc84076a6e2fcb1848f40e1a41",
+      "width": 390,
+      "height": 844,
+      "reviewer": "/root/reader_audit",
+      "directly_inspected": true,
+      "result": "PASS",
+      "observation": "All six outline rows and enlarged text are readable inside the frame at the initial scroll position."
+    },
+    {
+      "path": "candidate-final-charts/1-samuel-chart-right-390.png",
+      "filename": "1-samuel-chart-right-390.png",
+      "bytes": 51015,
+      "sha256": "37c4e59eaac7df4ec5cc99900cd7ea259dc597138d903127e5da9ae3d7e77e20",
+      "width": 390,
+      "height": 844,
+      "reviewer": "/root/reader_audit",
+      "directly_inspected": true,
+      "result": "PASS",
+      "observation": "Right-edge capture shows all row descriptions and the reachable right boundary; left-side labels are intentionally outside the horizontally panned frame. No page-width expansion or missing SVG is visible."
+    }
+  ],
+  "limitations": [
+    "These are actual Chromium viewport screenshots. Programmatic right-edge capture supplements the independent actual keyboard-panning check. No PDF or physical-device claim."
+  ]
+}

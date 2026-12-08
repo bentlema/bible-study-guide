@@ -1,0 +1,25 @@
+{
+  "reviewer": "/root",
+  "producer": "/root/reader_audit",
+  "result": "PASS",
+  "scope": "Pre-execution inspection of separate supplemental outline-chart capture helper; no tracked runtime changes",
+  "script": "capture-samuel-chart.mjs",
+  "sha256": "ce6a3ff5ffce8934c77304a2d261575df406b3831009f7662a091420dabc26b6",
+  "checks": [
+    "Only local file index loads in networking-disabled Chromium at the two required viewports.",
+    "Original index, CSS, app and outline SVG bytes are bound; clean committed checkout is required before and after.",
+    "Initial and programmatically positioned right-edge views are captured at both sizes with individual image hashes.",
+    "Frame containment, right-edge reachability, resources/network/browser errors are checked.",
+    "Keyboard panning remains separately tested by the unchanged primary Samuel reader suite.",
+    "Output path guard rejects both the checkout itself and its descendants.",
+    "Recenter after image decoding stabilizes the final chart height and includes all six rows in the desktop capture."
+  ],
+  "pre_execution_correction": [
+    "External-output guard rejects output equal to root or inside root; actual output already external.",
+    "One additional scrollIntoView after lazy-image decode centers the complete chart. Earlier diagnostic captures remain separate."
+  ],
+  "limitations": [
+    "Code review only; actual captures and independent image inspection are separate evidence.",
+    "No physical-device, Safari or PDF claim."
+  ]
+}

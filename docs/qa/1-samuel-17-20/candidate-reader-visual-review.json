@@ -1,0 +1,426 @@
+{
+  "status": "PASS",
+  "stage": "corrected candidate visual review",
+  "reviewer": "/root/content_review",
+  "capture_and_browser_test_author": "/root/reader_audit",
+  "review_date": "2026-12-08",
+  "timezone": "America/Boise",
+  "tested_commit": "63c351ff42bdd05fb16854f290d94b9a26ea9e50",
+  "tested_tree": "92b41d6ad59cffc9c83d7b993f0327f7f16a5803",
+  "capture_directory": "/workspace/scratch/808507d69bc9/evidence/audit/candidate-final-samuel",
+  "runtime_report": "/workspace/scratch/808507d69bc9/evidence/audit/candidate-final-samuel/samuel-reader.json",
+  "runtime_report_sha256": "5f78dd9f5ca73220243c8facd4a2d3602353544bbe2aa050892e600b64f866cb",
+  "actual_browser": {
+    "name": "Chromium",
+    "version": "158.0.8127.0",
+    "playwright_version": "1.62.1",
+    "execution_method_reported_by_capture_owner": "Actual local file with offline Chromium contexts at desktop 1440×1000 and mobile 390×844; UI clicks and exact rendered verse text comparison."
+  },
+  "viewports": [
+    {
+      "width": 1440,
+      "height": 1000
+    },
+    {
+      "width": 390,
+      "height": 844
+    }
+  ],
+  "actual_images_directly_inspected": 22,
+  "desktop_images": 11,
+  "mobile_images": 11,
+  "method": "Opened every listed original PNG individually through view_image, in six batches. Evaluated actual visible text, title accuracy, wrapping, table column separation, navigation, dialog fit/close controls, legibility, page boundaries and artwork expectations. Recomputed each original PNG SHA-256/byte count/dimensions and matched the completed runtime capture manifest. No screenshot was inferred from another or accepted only from its filename/hash.",
+  "screenshots": [
+    {
+      "filename": "1-samuel-chapter-index-1440.png",
+      "path": "/workspace/scratch/808507d69bc9/evidence/audit/candidate-final-samuel/1-samuel-chapter-index-1440.png",
+      "sha256": "824d0449e7d787c445e0d6600487c7dedf83cfe393c798b18c233aff41a454a2",
+      "bytes": 112230,
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "png_dimensions": {
+        "width": 1440,
+        "height": 1000
+      },
+      "directly_inspected_with_view_image": true,
+      "result": "PASS",
+      "observations": "The root HTML Samuel chapter index shows all twenty study links in two clear columns, accurate 20-of-31 count and all-31-KJV link; all four new titles are visible and separated."
+    },
+    {
+      "filename": "1-samuel-chapter-16-1440.png",
+      "path": "/workspace/scratch/808507d69bc9/evidence/audit/candidate-final-samuel/1-samuel-chapter-16-1440.png",
+      "sha256": "59536d3d2ac137f7ad9244ef3ef105b00d8aa339297549f4e7c4bbc10a752437",
+      "bytes": 111796,
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "png_dimensions": {
+        "width": 1440,
+        "height": 1000
+      },
+      "directly_inspected_with_view_image": true,
+      "result": "PASS",
+      "observations": "Chapter 16 starts with the correct title, complete-chapter KJV link and striped two-column reading map. The title, table rows and opening exposition are clear; passage links and observations remain visually distinct without overlap."
+    },
+    {
+      "filename": "1-samuel-chapter-17-1440.png",
+      "path": "/workspace/scratch/808507d69bc9/evidence/audit/candidate-final-samuel/1-samuel-chapter-17-1440.png",
+      "sha256": "50369c16eb21fb407ceadae3d17c886b5325649770ce17923b6fea23876a6764",
+      "bytes": 124945,
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "png_dimensions": {
+        "width": 1440,
+        "height": 1000
+      },
+      "directly_inspected_with_view_image": true,
+      "result": "PASS",
+      "observations": "Chapter 17 starts with the correct title, complete-chapter KJV link and striped two-column reading map. The title, table rows and opening exposition are clear; passage links and observations remain visually distinct without overlap."
+    },
+    {
+      "filename": "1-samuel-17-kjv-1440.png",
+      "path": "/workspace/scratch/808507d69bc9/evidence/audit/candidate-final-samuel/1-samuel-17-kjv-1440.png",
+      "sha256": "3f82c9c311292dadc944ec530c611017c240e5d37a6108e2e8557af694a4360c",
+      "bytes": 150706,
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "png_dimensions": {
+        "width": 1440,
+        "height": 1000
+      },
+      "directly_inspected_with_view_image": true,
+      "result": "PASS",
+      "observations": "The 1 Samuel 17 Scripture dialog has the correct title and visible opening KJV text, clear verse numerals/italics, readable line spacing, a visible close control, contained width and a dimmed background. The dialog is centered with generous readable width and surrounding margins. Text continuing beyond the bottom is the normal scrollable dialog viewport; this screenshot does not show the entire chapter at once."
+    },
+    {
+      "filename": "1-samuel-chapter-18-1440.png",
+      "path": "/workspace/scratch/808507d69bc9/evidence/audit/candidate-final-samuel/1-samuel-chapter-18-1440.png",
+      "sha256": "58d9e9987d43ee54c60566c1c2d1337fa2bd158a22419deafad72aa72adfb561",
+      "bytes": 134046,
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "png_dimensions": {
+        "width": 1440,
+        "height": 1000
+      },
+      "directly_inspected_with_view_image": true,
+      "result": "PASS",
+      "observations": "Chapter 18 starts with the correct title, complete-chapter KJV link and striped two-column reading map. The title, table rows and opening exposition are clear; passage links and observations remain visually distinct without overlap."
+    },
+    {
+      "filename": "1-samuel-18-kjv-1440.png",
+      "path": "/workspace/scratch/808507d69bc9/evidence/audit/candidate-final-samuel/1-samuel-18-kjv-1440.png",
+      "sha256": "badbc16843bda4694815d751ca5c8aadcec8299d6908cd40c1b8a536b415007a",
+      "bytes": 149339,
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "png_dimensions": {
+        "width": 1440,
+        "height": 1000
+      },
+      "directly_inspected_with_view_image": true,
+      "result": "PASS",
+      "observations": "The 1 Samuel 18 Scripture dialog has the correct title and visible opening KJV text, clear verse numerals/italics, readable line spacing, a visible close control, contained width and a dimmed background. The dialog is centered with generous readable width and surrounding margins. Text continuing beyond the bottom is the normal scrollable dialog viewport; this screenshot does not show the entire chapter at once."
+    },
+    {
+      "filename": "1-samuel-chapter-19-1440.png",
+      "path": "/workspace/scratch/808507d69bc9/evidence/audit/candidate-final-samuel/1-samuel-chapter-19-1440.png",
+      "sha256": "f344099dc398697f322b4be177be6121ab838821f6094bf3b60d7952380ce447",
+      "bytes": 130633,
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "png_dimensions": {
+        "width": 1440,
+        "height": 1000
+      },
+      "directly_inspected_with_view_image": true,
+      "result": "PASS",
+      "observations": "Chapter 19 starts with the correct title, complete-chapter KJV link and striped two-column reading map. The title, table rows and opening exposition are clear; passage links and observations remain visually distinct without overlap. The questioned reference/observation spacing was directly inspected: the longest references leave a visible gap; no text touches or collides."
+    },
+    {
+      "filename": "1-samuel-19-kjv-1440.png",
+      "path": "/workspace/scratch/808507d69bc9/evidence/audit/candidate-final-samuel/1-samuel-19-kjv-1440.png",
+      "sha256": "4f6f4bf049c0f7ef31e2d9fbe8439776388b635430a67564c4ea9d3311f400dd",
+      "bytes": 149615,
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "png_dimensions": {
+        "width": 1440,
+        "height": 1000
+      },
+      "directly_inspected_with_view_image": true,
+      "result": "PASS",
+      "observations": "The 1 Samuel 19 Scripture dialog has the correct title and visible opening KJV text, clear verse numerals/italics, readable line spacing, a visible close control, contained width and a dimmed background. The dialog is centered with generous readable width and surrounding margins. Text continuing beyond the bottom is the normal scrollable dialog viewport; this screenshot does not show the entire chapter at once."
+    },
+    {
+      "filename": "1-samuel-chapter-20-1440.png",
+      "path": "/workspace/scratch/808507d69bc9/evidence/audit/candidate-final-samuel/1-samuel-chapter-20-1440.png",
+      "sha256": "e7ed14831b848999d6b06ceb7d9c34d052464549a4e5c221660c9d0b54b415f2",
+      "bytes": 130164,
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "png_dimensions": {
+        "width": 1440,
+        "height": 1000
+      },
+      "directly_inspected_with_view_image": true,
+      "result": "PASS",
+      "observations": "Chapter 20 starts with the correct title, complete-chapter KJV link and striped two-column reading map. The title, table rows and opening exposition are clear; passage links and observations remain visually distinct without overlap."
+    },
+    {
+      "filename": "1-samuel-study-stop-20-1440.png",
+      "path": "/workspace/scratch/808507d69bc9/evidence/audit/candidate-final-samuel/1-samuel-study-stop-20-1440.png",
+      "sha256": "3ecafb3cae7375049fe345d287899650975f4454401b6a0d61d1a8314f3e6e4c",
+      "bytes": 522095,
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "png_dimensions": {
+        "width": 1440,
+        "height": 1000
+      },
+      "directly_inspected_with_view_image": true,
+      "result": "PASS",
+      "observations": "Chapter 20 closing questions/source note and the two terminal navigation links are legible. Navigation offers Chapter 19 and Chapter index only; the following 2 Samuel book section and existing painting are visibly distinct."
+    },
+    {
+      "filename": "1-samuel-20-kjv-1440.png",
+      "path": "/workspace/scratch/808507d69bc9/evidence/audit/candidate-final-samuel/1-samuel-20-kjv-1440.png",
+      "sha256": "35a80d4c8a440ab4940bcf7ae9b47403f091fb4b40a2842cee4490f98c1d3080",
+      "bytes": 164603,
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "png_dimensions": {
+        "width": 1440,
+        "height": 1000
+      },
+      "directly_inspected_with_view_image": true,
+      "result": "PASS",
+      "observations": "The 1 Samuel 20 Scripture dialog has the correct title and visible opening KJV text, clear verse numerals/italics, readable line spacing, a visible close control, contained width and a dimmed background. The dialog is centered with generous readable width and surrounding margins. Text continuing beyond the bottom is the normal scrollable dialog viewport; this screenshot does not show the entire chapter at once."
+    },
+    {
+      "filename": "1-samuel-chapter-index-390.png",
+      "path": "/workspace/scratch/808507d69bc9/evidence/audit/candidate-final-samuel/1-samuel-chapter-index-390.png",
+      "sha256": "18411048f63ee0d92934d0763f20b086e66b83774baf500cebd3d0c30d106cf8",
+      "bytes": 47722,
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "png_dimensions": {
+        "width": 390,
+        "height": 844
+      },
+      "directly_inspected_with_view_image": true,
+      "result": "PASS",
+      "observations": "The root HTML Samuel chapter index shows the correct 20-of-31 study count and all-31-KJV link. The mobile title and explanatory text wrap cleanly; a single column of chapter links continues below the viewport."
+    },
+    {
+      "filename": "1-samuel-chapter-16-390.png",
+      "path": "/workspace/scratch/808507d69bc9/evidence/audit/candidate-final-samuel/1-samuel-chapter-16-390.png",
+      "sha256": "d0199a02cf9cb19da9ad3b43e17cddfe068b444126a9465a917b4b482ebe22bb",
+      "bytes": 52498,
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "png_dimensions": {
+        "width": 390,
+        "height": 844
+      },
+      "directly_inspected_with_view_image": true,
+      "result": "PASS",
+      "observations": "Chapter 16 starts with the correct title, complete-chapter KJV link and striped two-column reading map. The title and passage references wrap cleanly at the narrow viewport, and observation text stays in its own column with readable spacing."
+    },
+    {
+      "filename": "1-samuel-chapter-17-390.png",
+      "path": "/workspace/scratch/808507d69bc9/evidence/audit/candidate-final-samuel/1-samuel-chapter-17-390.png",
+      "sha256": "7cea117862a4d42a8f6d3da01202eda82e15ba1d30de774c570f34609db97070",
+      "bytes": 51447,
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "png_dimensions": {
+        "width": 390,
+        "height": 844
+      },
+      "directly_inspected_with_view_image": true,
+      "result": "PASS",
+      "observations": "Chapter 17 starts with the correct title, complete-chapter KJV link and striped two-column reading map. The title and passage references wrap cleanly at the narrow viewport, and observation text stays in its own column with readable spacing."
+    },
+    {
+      "filename": "1-samuel-17-kjv-390.png",
+      "path": "/workspace/scratch/808507d69bc9/evidence/audit/candidate-final-samuel/1-samuel-17-kjv-390.png",
+      "sha256": "5eba016a080d6170d221738b927d38dc6c3f9d3c17d23f56df8f7921e78bb00b",
+      "bytes": 53833,
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "png_dimensions": {
+        "width": 390,
+        "height": 844
+      },
+      "directly_inspected_with_view_image": true,
+      "result": "PASS",
+      "observations": "The 1 Samuel 17 Scripture dialog has the correct title and visible opening KJV text, clear verse numerals/italics, readable line spacing, a visible close control, contained width and a dimmed background. The dialog fits the narrow viewport with margins and wraps verses cleanly. Text continuing beyond the bottom is the normal scrollable dialog viewport; this screenshot does not show the entire chapter at once."
+    },
+    {
+      "filename": "1-samuel-chapter-18-390.png",
+      "path": "/workspace/scratch/808507d69bc9/evidence/audit/candidate-final-samuel/1-samuel-chapter-18-390.png",
+      "sha256": "1c649b5c228d8895e6a8eb0ca35aa92b1b1804852812126b8704747d8dd41945",
+      "bytes": 53566,
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "png_dimensions": {
+        "width": 390,
+        "height": 844
+      },
+      "directly_inspected_with_view_image": true,
+      "result": "PASS",
+      "observations": "Chapter 18 starts with the correct title, complete-chapter KJV link and striped two-column reading map. The title and passage references wrap cleanly at the narrow viewport, and observation text stays in its own column with readable spacing."
+    },
+    {
+      "filename": "1-samuel-18-kjv-390.png",
+      "path": "/workspace/scratch/808507d69bc9/evidence/audit/candidate-final-samuel/1-samuel-18-kjv-390.png",
+      "sha256": "53c7c992c35e1e5433fa3bafd904118a9f2cf57a8da9bd265997ccf2b69115bb",
+      "bytes": 53517,
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "png_dimensions": {
+        "width": 390,
+        "height": 844
+      },
+      "directly_inspected_with_view_image": true,
+      "result": "PASS",
+      "observations": "The 1 Samuel 18 Scripture dialog has the correct title and visible opening KJV text, clear verse numerals/italics, readable line spacing, a visible close control, contained width and a dimmed background. The dialog fits the narrow viewport with margins and wraps verses cleanly. Text continuing beyond the bottom is the normal scrollable dialog viewport; this screenshot does not show the entire chapter at once."
+    },
+    {
+      "filename": "1-samuel-chapter-19-390.png",
+      "path": "/workspace/scratch/808507d69bc9/evidence/audit/candidate-final-samuel/1-samuel-chapter-19-390.png",
+      "sha256": "7b2bebe7a150d443436b462c1f91cf2dfc2e86f8d2ba3a352b1f7b3f7922a024",
+      "bytes": 52152,
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "png_dimensions": {
+        "width": 390,
+        "height": 844
+      },
+      "directly_inspected_with_view_image": true,
+      "result": "PASS",
+      "observations": "Chapter 19 starts with the correct title, complete-chapter KJV link and striped two-column reading map. The title and passage references wrap cleanly at the narrow viewport, and observation text stays in its own column with readable spacing."
+    },
+    {
+      "filename": "1-samuel-19-kjv-390.png",
+      "path": "/workspace/scratch/808507d69bc9/evidence/audit/candidate-final-samuel/1-samuel-19-kjv-390.png",
+      "sha256": "7382c02b2235d378807243c4d4d84c602b94e80212d5a83775d65dfb3c31e03f",
+      "bytes": 53672,
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "png_dimensions": {
+        "width": 390,
+        "height": 844
+      },
+      "directly_inspected_with_view_image": true,
+      "result": "PASS",
+      "observations": "The 1 Samuel 19 Scripture dialog has the correct title and visible opening KJV text, clear verse numerals/italics, readable line spacing, a visible close control, contained width and a dimmed background. The dialog fits the narrow viewport with margins and wraps verses cleanly. Text continuing beyond the bottom is the normal scrollable dialog viewport; this screenshot does not show the entire chapter at once."
+    },
+    {
+      "filename": "1-samuel-chapter-20-390.png",
+      "path": "/workspace/scratch/808507d69bc9/evidence/audit/candidate-final-samuel/1-samuel-chapter-20-390.png",
+      "sha256": "86e8e22cfa0687c60c180e44e3054aa5a348819a7f9f096b6eeffbd2a7b37e2c",
+      "bytes": 51607,
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "png_dimensions": {
+        "width": 390,
+        "height": 844
+      },
+      "directly_inspected_with_view_image": true,
+      "result": "PASS",
+      "observations": "Chapter 20 starts with the correct title, complete-chapter KJV link and striped two-column reading map. The title and passage references wrap cleanly at the narrow viewport, and observation text stays in its own column with readable spacing."
+    },
+    {
+      "filename": "1-samuel-study-stop-20-390.png",
+      "path": "/workspace/scratch/808507d69bc9/evidence/audit/candidate-final-samuel/1-samuel-study-stop-20-390.png",
+      "sha256": "97203c6f762085f079e37002aa117bc8663cee63c0cef808f2e7dae0473ae0fe",
+      "bytes": 138403,
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "png_dimensions": {
+        "width": 390,
+        "height": 844
+      },
+      "directly_inspected_with_view_image": true,
+      "result": "PASS",
+      "observations": "Chapter 20 source-note text wraps without horizontal clipping. Only Chapter 19 and Chapter index links appear in study navigation; the next visible section is 2 Samuel with its existing book painting. No chapter21 study control is shown."
+    },
+    {
+      "filename": "1-samuel-20-kjv-390.png",
+      "path": "/workspace/scratch/808507d69bc9/evidence/audit/candidate-final-samuel/1-samuel-20-kjv-390.png",
+      "sha256": "7c89c5b93028170c1a53dadf07d57c7ce5c7e0f1b701b67e44622ee4c3d0e779",
+      "bytes": 62020,
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "png_dimensions": {
+        "width": 390,
+        "height": 844
+      },
+      "directly_inspected_with_view_image": true,
+      "result": "PASS",
+      "observations": "The 1 Samuel 20 Scripture dialog has the correct title and visible opening KJV text, clear verse numerals/italics, readable line spacing, a visible close control, contained width and a dimmed background. The dialog fits the narrow viewport with margins and wraps verses cleanly. Text continuing beyond the bottom is the normal scrollable dialog viewport; this screenshot does not show the entire chapter at once."
+    }
+  ],
+  "findings": [],
+  "conclusions": [
+    "Both viewport captures of the root HTML Samuel chapter index visibly distinguish twenty completed studies from thirty-one canonical KJV chapters.",
+    "The chapter16 and chapter17 openings retain coherent titles, typography, complete-chapter links and reading-map layout. Their actual interactive boundary is tested by the reader auditor; the images provide visual context.",
+    "All four new study openings are legible at both sizes. Desktop tables keep separate columns; narrow tables wrap references and observations cleanly.",
+    "All eight complete-chapter dialog captures display the intended chapter title and opening Scripture with fitted dialog bounds and visible close controls. Whole-chapter content equality and scrolling/navigation behavior rely on the separate actual runtime report.",
+    "Both chapter20 ending captures visibly stop study navigation at Chapter19/Chapter index and then continue to the separate 2 Samuel book section.",
+    "The new chapter artwork and charts are correctly still plans; there is no broken-image placeholder in these study openings. The retained next-book painting is visible and fits its container.",
+    "No visual correction is required in the inspected candidate captures. The questioned chapter19 desktop table spacing is visibly clear."
+  ],
+  "scope_limits": [
+    "These twenty-two images are candidate evidence, not published-reader acceptance. Actual published captures require their own direct inspection and report.",
+    "Screenshots are viewport-sized; they do not display every manuscript paragraph or every KJV verse simultaneously.",
+    "The two index screenshots show the root HTML Samuel chapter index at two sizes. Access through the separate Markdown chapter index is covered by the reader auditor’s markdown_index/runtime checks, not a separate Markdown screenshot in this set.",
+    "Chart scale/panning/print metrics, resource requests, browser errors and complete source-text equality are runtime/preservation checks owned by the reader auditor; this visual report does not independently claim those executions.",
+    "No physical-device, Safari, PDF or new-artwork approval is asserted. No source-review record or manuscript was changed."
+  ]
+}

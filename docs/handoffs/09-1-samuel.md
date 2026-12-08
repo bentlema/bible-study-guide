@@ -1,3 +1,60 @@
+# 1 Samuel 17–20 · book source handoff
+
+## 1. Starting version and ownership
+
+Author `/root/author` owns this bounded continuation on `book/1-samuel-17-20`, in isolated `author`, starting from inspected live main `4e47b5cf59063f9971ca3494cfb58317b10c1f8a`. Separate content reviewer `/root/content_review` uses isolated `review` from that same starting main. Coordinator `/root` owns shared integration and publication on `integration/1-samuel-17-20` in isolated `repository`; `/root/reader_audit` owns independent preservation and reader evidence in isolated `audit`. Author, separate reviewer, starting heads, isolated worktrees and exact ownership were recorded externally and in an initial six-field additive handoff before manuscript edits.
+
+The coordinator verified all ten existing PRs merged and no open PR at the initial inspection, with 27 live branches and 40 advertised refs. The separate auditor inspects all live 1 Samuel branches, local worktrees and retained files. Prior files and any unavailable historical Git metadata retain their separate preservation status; this assignment does not repair, prune or claim recovery of absent worktrees. Historical hashes are references, never reset targets.
+
+The exact ten author-owned paths are `source/1-samuel-chapters/17.md` through `20.md`, `source/data/1-samuel-audit-17-20.json`, `source/data/research-1-samuel-17-20.json`, `source/data/prophecy-1-samuel-17-20.json`, `source/data/artwork-plan-1-samuel-17-20.json`, `source/data/visuals-1-samuel-17-20.json` and this additive handoff. Chapters 1–16 and all earlier evidence, the overview, outline, painting, canonical register, shared scripts and output paths remain outside author ownership. The complete **31,463-byte earlier handoff** is preserved as an exact suffix below.
+
+## 2. Completed source
+
+| Chapter | Verses | Study |
+|---|---:|---|
+| [1 Samuel 17](../../source/1-samuel-chapters/17.md) | 58 | The battle is the LORD’s |
+| [1 Samuel 18](../../source/1-samuel-chapters/18.md) | 30 | Love, envy and the king’s concealed snare |
+| [1 Samuel 19](../../source/1-samuel-chapters/19.md) | 24 | The hunted servant and the LORD’s restraint |
+| [1 Samuel 20](../../source/1-samuel-chapters/20.md) | 42 | Covenant kindness when the king’s table becomes dangerous |
+
+The four substantial manuscripts contain **13,855 whitespace-delimited words** and **32 study questions**, with complete contiguous reading maps covering all **154 assigned verses**. The author actually read every assigned verse and **227 distinct supporting verses across 47 declared contextual ranges**, **381 unique verses** in total, through the supplied repository resolver. The five matching fragments contain 34 initial passage classifications, actual reading provenance, eight local register proposals, four opening-painting plans and three explanatory-chart plans.
+
+The separate reviewer actually read all four manuscripts and their questions against every assigned and supporting passage. Three minor findings were corrected: explicit source scope for the earlier royal-war expectation and Samuel’s heart/appearance correction, an overstatement of David’s known ritual cleanness, and an audit focus that now accurately describes David’s one empty place on two days. Additional required Scripture was actually read and recorded; Saul’s assumption is now explicitly left unconfirmed. Final independent revision verification and the complete ten-file review also cover all five fragments and this entire additive handoff. Their actual result, any further corrections, unchanged focused validation and final exact identities are established in the coordinator’s [range QA](../qa/1-samuel-17-20/) and [coordinator handoff](00-coordination.md). Author reading and a structural PASS do not substitute for that acceptance, and this file does not claim its own containing commit’s hash.
+
+## 3. Outstanding work
+
+Chapters 21–31 are not drafted by this assignment. Limited later passages, including chapter 23, were read only as supporting context. The four new paintings and three charts remain plans, and the eight register entries remain book-local proposals. No complete teacher-series comparison, full illustrated 1 Samuel volume, new PDF, release ZIP or private research bundle is claimed. Preserve the accepted earlier pilot, separate deferred and unaccepted navigation candidate, map/Visual Bible ownership, historical deferred-source findings and all six private second-copy gaps.
+
+The coordinator makes all twenty completed studies available through both chapter indexes and root offline HTML, extending only the explicit `html_review_chapters` selection while retaining all 31 complete canonical KJV chapters and the illustrated-release registration. The resulting working-guide study count is 256, distinct from 1 Samuel’s twenty available studies and 31 canonical chapters. Reader acceptance must exercise each new study, complete KJV chapter and index return, the 16/17 boundary and the stop at study 20 at desktop and mobile sizes.
+
+The planned SVG paths are `assets/1-samuel-17-challenge-confession-deliverance.svg`, `assets/1-samuel-18-19-favor-threat-restraint.svg` and `assets/1-samuel-20-covenant-table-signal-farewell.svg`. They are reserved future paths, not generated assets. Future rendering uses the shared `chartFigure` helper, the 130% screen default and horizontal panning, with ordinary print sizing preserved. Existing paintings, charts, fonts and Scripture bytes are unchanged.
+
+## 4. Editorial decisions
+
+Chapter 17 retains the supplied six-cubits-and-span height and equipment weights without an exact modern conversion or ancient-version substitution. Goliath’s challenge, reported rewards, Eliab’s accusation, David’s confident announcement and narrator-confirmed events have distinct authority. David’s responsible errands, the stated reason for removing unproved armor and the five actual stones are preserved without age invention or numerology. The summary of the death and detailed sword action remain together without a medical sequence. Jerusalem’s notice and the final return to Saul’s earlier question retain their real chronological limits. Representative deliverance is a qualified comparison; explicit New Testament redemption teaching is cited separately.
+
+Chapter 18 distinguishes Jonathan’s covenant gifts from a formally narrated abdication, and affection from an invented sexual event. Public praise is not an independently verified casualty ledger. Saul’s prophesying, spiritual trouble and agency in attempted murder remain visible without diagnosis or a final salvation verdict. The narrator distinguishes Saul’s hidden intent, the daughters’ stated or unstated motives, David’s answers and the servants’ messages. The hundred demanded and two hundred delivered remain intact, with no modern rule of courtship or private vengeance inferred.
+
+Chapter 19 distinguishes Jonathan’s truthful intercession and Saul’s real oath from its later violation. Michal’s help, false illness report and claimed threat are evaluated separately; an unreported threat from David is not asserted as fact. The image does not establish an invented household worship history. Psalm 59’s supplied heading and text inform the house-watch scene without a composition timetable. The three groups and Saul experience Spirit-attributed restraint, but the content of their prophesying and final moral condition are not supplied. Saul’s nakedness is neither erased nor sensationalized. The two proverb occasions and the direction of Samuel’s earlier visits remain distinct.
+
+Chapter 20 keeps David’s actual field hiding separate from the Bethlehem cover report. Saul’s uncleanness assumption and degrading insult remain his statements, not narrator-confirmed facts. The new-moon sequence, third-day wording and arrows remain explicit without a reconstructed calendar or symbolic count. Jonathan’s providential interpretation and future expectation are human covenant speech under the LORD’s witness, distinct from a newly quoted divine oracle. The farewell’s love and grief lead to actual later kindness toward Mephibosheth. The Davidic and New Covenants are grounded in their own explicit passages rather than merged with this human oath.
+
+All canonical register entries remain unchanged. The user’s KJV, young-earth, dispensational, pretribulational and premillennial framework is preserved without deriving unsupported end-time details from these narratives or attributing original synthesis to unreviewed teachers.
+
+## 5. Source records
+
+The primary source is `source/data/TEXT-PCE.txt`, Windows-1252, SHA-256 `ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5`, read through the checked offline bundle and `source/scripts/scripture.mjs`. The [research fragment](../../source/data/research-1-samuel-17-20.json) records the actual author, date, medium, all assigned and supporting locators, reading counts and limits. External author evidence retains the complete resolver output. Existing context inspected includes the book overview, all sixteen earlier study structures and source notes, preceding exposition, outline, opening painting, canonical Samuel register and previous range’s record schema. This is context inspection, not a new re-review of the earlier accepted chapters.
+
+No new Breaker, Missler, Morris or CMI article, transcript, captions, audio or video was acquired or compared. No vidIQ call is claimed. Existing general records do not establish a new Samuel-specific teacher interpretation. These four studies are original biblical synthesis. No ancient-version collation, measured military route, metrological study, exact court chronology, technical Hebrew word study, medical diagnosis, surveyed Ezel location, lunar reconstruction or exhaustive moral theory of deception was produced. Public source publication does not supply a new private archive or close any existing second-copy gap.
+
+## 6. Next action
+
+Complete final independent ten-file content acceptance, exact-file binding, unchanged focused validation and publication. Read back the actual published parents, full trees and final files, then test a fresh checkout of the published reader from local files with networking disabled without rebuilding. Retain the twenty-study boundary, all 31 complete KJV chapters, actual-study metadata and all chart, text, resource and layout checks. Report the actual browser and viewports without implying physical-device, Safari or PDF verification. Pause before drafting chapter 21.
+
+The next bounded source range is **1 Samuel 21–24**, recorded only and not begun. It requires a fresh live-state inspection, exact ownership, complete assigned/supporting Scripture reading and separate actual content review. The coordinator automatically supplies the actual published checkpoint, last inspected task branch/PR, required continuity records, verification results and next ready-to-paste prompt at completion. Preserve newer work and every earlier evidence record.
+
+---
+
 # 1 Samuel 13–16 · book source handoff
 
 ## 1. Starting version and ownership

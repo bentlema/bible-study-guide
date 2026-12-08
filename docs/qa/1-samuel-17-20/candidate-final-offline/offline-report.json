@@ -1,0 +1,993 @@
+{
+  "reviewer": "/root/reader_audit",
+  "tested_head": "63c351ff42bdd05fb16854f290d94b9a26ea9e50",
+  "tested_tree": "92b41d6ad59cffc9c83d7b993f0327f7f16a5803",
+  "edition": "1.3.0",
+  "qa_script_sha256": "822d5aebfae998f0d3ade1bd792c4f199a04f90587712eee2259caff6af28799",
+  "extension": "For 1 Samuel, click every registered chapter regardless of selected count; tracked checker remains unchanged.",
+  "method": "Fresh browser contexts; file:// documents; browser network offline; actual UI controls; desktop and mobile geometry. Screenshots require separate visual review.",
+  "playwright_version": "1.62.1",
+  "html_inventory": [
+    "index.html",
+    "Genesis-Study.html",
+    "Exodus-Study.html",
+    "Leviticus-Study.html",
+    "Leviticus-Visual-Atlas.html",
+    "KJV-Prophecy-Passages.html",
+    "README.html"
+  ],
+  "viewports": [
+    {
+      "width": 1440,
+      "height": 1000
+    },
+    {
+      "width": 390,
+      "height": 844
+    }
+  ],
+  "documents": [
+    {
+      "file": "index.html",
+      "stem": "index",
+      "sha256": "402a7a2388026f15aeeb2dc9502dce67f349e1b0c3ac00f709259e535d915408",
+      "checks": [
+        "file:// loading with network offline, all local images and five bundled fonts",
+        "Contents → book → every registered study target; bounded previous/next links, short available ranges and final studies of larger books, questions, KJV text and return; all KJV chapter options in partial books at 1440px",
+        "book navigation and search",
+        "offline Scripture ranges, invalid-range message, chapter selector, final canonical chapter",
+        "Scripture modal content and keyboard/button dismissal",
+        "passage-register combined filters, no-result state, clear and count",
+        "local reading-progress persistence and JSON export/import",
+        "mobile Scripture modal fits viewport",
+        "Contents → book → every registered study target; bounded previous/next links, short available ranges and final studies of larger books, questions, KJV text and return; all KJV chapter options in partial books at 390px",
+        "desktop and mobile document widths fit viewport"
+      ],
+      "errors": [],
+      "network_attempts": [],
+      "failed_requests": [],
+      "console_errors": [],
+      "resources": {
+        "online": false,
+        "image_count": 325,
+        "missing_images": [],
+        "font_faces": [
+          {
+            "family": "GuideSerif",
+            "style": "normal",
+            "weight": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "GuideSerif",
+            "style": "normal",
+            "weight": "700",
+            "status": "loaded"
+          },
+          {
+            "family": "GuideSerif",
+            "style": "italic",
+            "weight": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "GuideSans",
+            "style": "normal",
+            "weight": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "GuideSans",
+            "style": "normal",
+            "weight": "700",
+            "status": "loaded"
+          }
+        ],
+        "loaded_stylesheets": [
+          "file:///workspace/scratch/808507d69bc9/audit/assets/style.css"
+        ]
+      },
+      "reviewed_books": [
+        {
+          "book": "Numbers",
+          "canonical_chapters": 36,
+          "available_studies": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36
+          ],
+          "exercised_studies": [
+            36
+          ],
+          "viewport_width": 1440
+        },
+        {
+          "book": "Deuteronomy",
+          "canonical_chapters": 34,
+          "available_studies": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34
+          ],
+          "exercised_studies": [
+            34
+          ],
+          "viewport_width": 1440
+        },
+        {
+          "book": "Joshua",
+          "canonical_chapters": 24,
+          "available_studies": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24
+          ],
+          "exercised_studies": [
+            24
+          ],
+          "viewport_width": 1440
+        },
+        {
+          "book": "Judges",
+          "canonical_chapters": 21,
+          "available_studies": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21
+          ],
+          "exercised_studies": [
+            21
+          ],
+          "viewport_width": 1440
+        },
+        {
+          "book": "Ruth",
+          "canonical_chapters": 4,
+          "available_studies": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "exercised_studies": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "viewport_width": 1440
+        },
+        {
+          "book": "1 Samuel",
+          "canonical_chapters": 31,
+          "available_studies": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "exercised_studies": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "viewport_width": 1440
+        },
+        {
+          "book": "Numbers",
+          "canonical_chapters": 36,
+          "available_studies": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36
+          ],
+          "exercised_studies": [
+            36
+          ],
+          "viewport_width": 390
+        },
+        {
+          "book": "Deuteronomy",
+          "canonical_chapters": 34,
+          "available_studies": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34
+          ],
+          "exercised_studies": [
+            34
+          ],
+          "viewport_width": 390
+        },
+        {
+          "book": "Joshua",
+          "canonical_chapters": 24,
+          "available_studies": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24
+          ],
+          "exercised_studies": [
+            24
+          ],
+          "viewport_width": 390
+        },
+        {
+          "book": "Judges",
+          "canonical_chapters": 21,
+          "available_studies": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21
+          ],
+          "exercised_studies": [
+            21
+          ],
+          "viewport_width": 390
+        },
+        {
+          "book": "Ruth",
+          "canonical_chapters": 4,
+          "available_studies": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "exercised_studies": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "viewport_width": 390
+        },
+        {
+          "book": "1 Samuel",
+          "canonical_chapters": 31,
+          "available_studies": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "exercised_studies": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "viewport_width": 390
+        }
+      ],
+      "desktop_chart_count": 129,
+      "desktop": {
+        "viewport_width": 1440,
+        "document_width": 1440,
+        "horizontal_overflow": false,
+        "overflowing_elements": []
+      },
+      "register_entries": 1313,
+      "mobile_chart_count": 129,
+      "mobile": {
+        "viewport_width": 390,
+        "document_width": 391,
+        "horizontal_overflow": false,
+        "overflowing_elements": []
+      },
+      "status": "PASS"
+    },
+    {
+      "file": "Genesis-Study.html",
+      "stem": "Genesis-Study",
+      "sha256": "6b4d70fa850edef0fc3f0d35b0a344b7c23dbf9b35e00698ceb636a17afaf08f",
+      "checks": [
+        "file:// loading with network offline, all local images and five bundled fonts",
+        "book navigation and search",
+        "offline Scripture ranges, invalid-range message, chapter selector, final canonical chapter",
+        "Scripture modal content and keyboard/button dismissal",
+        "passage-register combined filters, no-result state, clear and count",
+        "local reading-progress persistence and JSON export/import",
+        "mobile Scripture modal fits viewport",
+        "desktop and mobile document widths fit viewport"
+      ],
+      "errors": [],
+      "network_attempts": [],
+      "failed_requests": [],
+      "console_errors": [],
+      "resources": {
+        "online": false,
+        "image_count": 75,
+        "missing_images": [],
+        "font_faces": [
+          {
+            "family": "GuideSerif",
+            "style": "normal",
+            "weight": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "GuideSerif",
+            "style": "normal",
+            "weight": "700",
+            "status": "loaded"
+          },
+          {
+            "family": "GuideSerif",
+            "style": "italic",
+            "weight": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "GuideSans",
+            "style": "normal",
+            "weight": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "GuideSans",
+            "style": "normal",
+            "weight": "700",
+            "status": "loaded"
+          }
+        ],
+        "loaded_stylesheets": [
+          "file:///workspace/scratch/808507d69bc9/audit/assets/style.css"
+        ]
+      },
+      "desktop_chart_count": 23,
+      "desktop": {
+        "viewport_width": 1440,
+        "document_width": 1440,
+        "horizontal_overflow": false,
+        "overflowing_elements": []
+      },
+      "register_entries": 271,
+      "mobile_chart_count": 23,
+      "mobile": {
+        "viewport_width": 390,
+        "document_width": 390,
+        "horizontal_overflow": false,
+        "overflowing_elements": []
+      },
+      "status": "PASS"
+    },
+    {
+      "file": "Exodus-Study.html",
+      "stem": "Exodus-Study",
+      "sha256": "7ddad94761a2230e9dfe1b8a158ed7e29daeafbd1e6019703a611a8f2e122a70",
+      "checks": [
+        "file:// loading with network offline, all local images and five bundled fonts",
+        "book navigation and search",
+        "offline Scripture ranges, invalid-range message, chapter selector, final canonical chapter",
+        "Scripture modal content and keyboard/button dismissal",
+        "passage-register combined filters, no-result state, clear and count",
+        "local reading-progress persistence and JSON export/import",
+        "mobile Scripture modal fits viewport",
+        "desktop and mobile document widths fit viewport"
+      ],
+      "errors": [],
+      "network_attempts": [],
+      "failed_requests": [],
+      "console_errors": [],
+      "resources": {
+        "online": false,
+        "image_count": 63,
+        "missing_images": [],
+        "font_faces": [
+          {
+            "family": "GuideSerif",
+            "style": "normal",
+            "weight": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "GuideSerif",
+            "style": "normal",
+            "weight": "700",
+            "status": "loaded"
+          },
+          {
+            "family": "GuideSerif",
+            "style": "italic",
+            "weight": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "GuideSans",
+            "style": "normal",
+            "weight": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "GuideSans",
+            "style": "normal",
+            "weight": "700",
+            "status": "loaded"
+          }
+        ],
+        "loaded_stylesheets": [
+          "file:///workspace/scratch/808507d69bc9/audit/assets/style.css"
+        ]
+      },
+      "desktop_chart_count": 21,
+      "desktop": {
+        "viewport_width": 1440,
+        "document_width": 1440,
+        "horizontal_overflow": false,
+        "overflowing_elements": []
+      },
+      "register_entries": 210,
+      "mobile_chart_count": 21,
+      "mobile": {
+        "viewport_width": 390,
+        "document_width": 390,
+        "horizontal_overflow": false,
+        "overflowing_elements": []
+      },
+      "status": "PASS"
+    },
+    {
+      "file": "Leviticus-Study.html",
+      "stem": "Leviticus-Study",
+      "sha256": "afd2775f2df5d44f3b36b0539b8ab661e0a50af73ee3caf0721604e0214ca712",
+      "checks": [
+        "file:// loading with network offline, all local images and five bundled fonts",
+        "book navigation and search",
+        "offline Scripture ranges, invalid-range message, chapter selector, final canonical chapter",
+        "Scripture modal content and keyboard/button dismissal",
+        "passage-register combined filters, no-result state, clear and count",
+        "local reading-progress persistence and JSON export/import",
+        "mobile Scripture modal fits viewport",
+        "desktop and mobile document widths fit viewport"
+      ],
+      "errors": [],
+      "network_attempts": [],
+      "failed_requests": [],
+      "console_errors": [],
+      "resources": {
+        "online": false,
+        "image_count": 61,
+        "missing_images": [],
+        "font_faces": [
+          {
+            "family": "GuideSerif",
+            "style": "normal",
+            "weight": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "GuideSerif",
+            "style": "normal",
+            "weight": "700",
+            "status": "loaded"
+          },
+          {
+            "family": "GuideSerif",
+            "style": "italic",
+            "weight": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "GuideSans",
+            "style": "normal",
+            "weight": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "GuideSans",
+            "style": "normal",
+            "weight": "700",
+            "status": "loaded"
+          }
+        ],
+        "loaded_stylesheets": [
+          "file:///workspace/scratch/808507d69bc9/audit/assets/style.css"
+        ]
+      },
+      "desktop_chart_count": 32,
+      "desktop": {
+        "viewport_width": 1440,
+        "document_width": 1440,
+        "horizontal_overflow": false,
+        "overflowing_elements": []
+      },
+      "register_entries": 179,
+      "mobile_chart_count": 32,
+      "mobile": {
+        "viewport_width": 390,
+        "document_width": 390,
+        "horizontal_overflow": false,
+        "overflowing_elements": []
+      },
+      "status": "PASS"
+    },
+    {
+      "file": "Leviticus-Visual-Atlas.html",
+      "stem": "Leviticus-Visual-Atlas",
+      "sha256": "b93971128c2b0cda8d5e15dd5d82a0bd6589a08755f779752e6a2d71aa756424",
+      "checks": [
+        "file:// loading with network offline, all local images and five bundled fonts",
+        "desktop and mobile document widths fit viewport"
+      ],
+      "errors": [],
+      "network_attempts": [],
+      "failed_requests": [],
+      "console_errors": [],
+      "resources": {
+        "online": false,
+        "image_count": 16,
+        "missing_images": [],
+        "font_faces": [
+          {
+            "family": "GuideSerif",
+            "style": "normal",
+            "weight": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "GuideSerif",
+            "style": "normal",
+            "weight": "700",
+            "status": "loaded"
+          },
+          {
+            "family": "GuideSerif",
+            "style": "italic",
+            "weight": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "GuideSans",
+            "style": "normal",
+            "weight": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "GuideSans",
+            "style": "normal",
+            "weight": "700",
+            "status": "loaded"
+          }
+        ],
+        "loaded_stylesheets": [
+          "file:///workspace/scratch/808507d69bc9/audit/assets/style.css"
+        ]
+      },
+      "desktop_chart_count": 15,
+      "desktop": {
+        "viewport_width": 1440,
+        "document_width": 1440,
+        "horizontal_overflow": false,
+        "overflowing_elements": []
+      },
+      "mobile_chart_count": 15,
+      "mobile": {
+        "viewport_width": 390,
+        "document_width": 390,
+        "horizontal_overflow": false,
+        "overflowing_elements": []
+      },
+      "status": "PASS"
+    },
+    {
+      "file": "KJV-Prophecy-Passages.html",
+      "stem": "KJV-Prophecy-Passages",
+      "sha256": "0e496cf4cb8033c244cf1c3e32708f7ecbd56003293a85d0e41728b10cf9aefe",
+      "checks": [
+        "file:// loading with network offline, all local images and five bundled fonts",
+        "desktop and mobile document widths fit viewport"
+      ],
+      "errors": [],
+      "network_attempts": [],
+      "failed_requests": [],
+      "console_errors": [],
+      "resources": {
+        "online": false,
+        "image_count": 0,
+        "missing_images": [],
+        "font_faces": [
+          {
+            "family": "GuideSerif",
+            "style": "normal",
+            "weight": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "GuideSerif",
+            "style": "normal",
+            "weight": "700",
+            "status": "loaded"
+          },
+          {
+            "family": "GuideSerif",
+            "style": "italic",
+            "weight": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "GuideSans",
+            "style": "normal",
+            "weight": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "GuideSans",
+            "style": "normal",
+            "weight": "700",
+            "status": "loaded"
+          }
+        ],
+        "loaded_stylesheets": [
+          "file:///workspace/scratch/808507d69bc9/audit/assets/style.css"
+        ]
+      },
+      "desktop_chart_count": 0,
+      "desktop": {
+        "viewport_width": 1440,
+        "document_width": 1440,
+        "horizontal_overflow": false,
+        "overflowing_elements": []
+      },
+      "mobile_chart_count": 0,
+      "mobile": {
+        "viewport_width": 390,
+        "document_width": 390,
+        "horizontal_overflow": false,
+        "overflowing_elements": []
+      },
+      "status": "PASS"
+    },
+    {
+      "file": "README.html",
+      "stem": "README",
+      "sha256": "40aaad00b31cd8e02e36f0f5bb3f481e4bae086545fca78acdf2728faed42ddd",
+      "checks": [
+        "file:// loading with network offline, all local images and five bundled fonts",
+        "desktop and mobile document widths fit viewport"
+      ],
+      "errors": [],
+      "network_attempts": [],
+      "failed_requests": [],
+      "console_errors": [],
+      "resources": {
+        "online": false,
+        "image_count": 0,
+        "missing_images": [],
+        "font_faces": [
+          {
+            "family": "GuideSerif",
+            "style": "normal",
+            "weight": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "GuideSerif",
+            "style": "normal",
+            "weight": "700",
+            "status": "loaded"
+          },
+          {
+            "family": "GuideSerif",
+            "style": "italic",
+            "weight": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "GuideSans",
+            "style": "normal",
+            "weight": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "GuideSans",
+            "style": "normal",
+            "weight": "700",
+            "status": "loaded"
+          }
+        ],
+        "loaded_stylesheets": [
+          "file:///workspace/scratch/808507d69bc9/audit/assets/style.css"
+        ]
+      },
+      "desktop_chart_count": 0,
+      "desktop": {
+        "viewport_width": 1440,
+        "document_width": 1440,
+        "horizontal_overflow": false,
+        "overflowing_elements": []
+      },
+      "mobile_chart_count": 0,
+      "mobile": {
+        "viewport_width": 390,
+        "document_width": 390,
+        "horizontal_overflow": false,
+        "overflowing_elements": []
+      },
+      "status": "PASS"
+    }
+  ],
+  "limitations": [
+    "Chromium only; no claim of Safari or Firefox verification.",
+    "Geometry and loaded-resource checks do not replace visual review of screenshots or PDFs."
+  ],
+  "reading_asset_sha256": {
+    "assets/app.js": "d1272a6f1bf2013af78d3c5514268b4c5cac4285f84e3f878beb4ae9e731068c",
+    "assets/style.css": "990ded62b274ed9bf78801abd2380a0e16e95c2857981c1a1f957e07a61523fe",
+    "assets/guide-data.js": "4527f8d36636e70af6862ed938ed85111d48704152bddde47c88f764358b2c14",
+    "assets/kjv-data.js": "bb35796b232a41e23c8e323092873a45889063383ce5d44ebc70a34d4b20e26d"
+  },
+  "browser_version": "158.0.8127.0",
+  "status": "PASS"
+}

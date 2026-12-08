@@ -1,0 +1,150 @@
+{
+  "validation_mode": "pilot-draft",
+  "status": "PASS",
+  "book": "1 Samuel",
+  "input_root": "/workspace/scratch/808507d69bc9/author",
+  "chapters": {
+    "start": 17,
+    "end": 20
+  },
+  "expected_verses": 154,
+  "reading_map_verses": 154,
+  "reviewed_verses": 154,
+  "complete_book": false,
+  "release_ready": false,
+  "reference_strings_checked": 459,
+  "kjv_sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5",
+  "files_checked": [
+    {
+      "path": "assets/kjv-data.js",
+      "bytes": 4409101,
+      "sha256": "bb35796b232a41e23c8e323092873a45889063383ce5d44ebc70a34d4b20e26d"
+    },
+    {
+      "path": "source/1-samuel-chapters/17.md",
+      "bytes": 21744,
+      "sha256": "84c29ae0de072006b1466440ba2f0c9edbe529ce7996be80783c062604afc274"
+    },
+    {
+      "path": "source/1-samuel-chapters/18.md",
+      "bytes": 21774,
+      "sha256": "08960f1988dcc73d3a1d0dbf128ba995c7953487f68d3e80144d60ca0905e4f6"
+    },
+    {
+      "path": "source/1-samuel-chapters/19.md",
+      "bytes": 21431,
+      "sha256": "d5f473c80e2638f15303c56956eaec25663e812f15cb43e682a0aec52fce2df5"
+    },
+    {
+      "path": "source/1-samuel-chapters/20.md",
+      "bytes": 22698,
+      "sha256": "363852a612e377c713097a6af9a7d581bba4a4d2db8e3a2c211eeb3b55aa576f"
+    },
+    {
+      "path": "source/data/1-samuel-audit-01-04.json",
+      "bytes": 23520,
+      "sha256": "18ba637792315edf0e5dee4b7755d35184241ec44f577932d6091ebebb06fa1d"
+    },
+    {
+      "path": "source/data/1-samuel-audit-05-08.json",
+      "bytes": 23063,
+      "sha256": "60e7c2a8f6c428fd363523f4287c4e74e6b16c3dc7e98b7bca8fe4dc744d203d"
+    },
+    {
+      "path": "source/data/1-samuel-audit-09-12.json",
+      "bytes": 27572,
+      "sha256": "975e150239dea4b6bb3ed011daf752751a87b297fec6e836d59bb93cf33afa2a"
+    },
+    {
+      "path": "source/data/1-samuel-audit-13-16.json",
+      "bytes": 32716,
+      "sha256": "79833eacc3ee5ff8b3a25fc9ffc46298db6f9f2e9c01bed7fb18ed376e7791fd"
+    },
+    {
+      "path": "source/data/1-samuel-audit-17-20.json",
+      "bytes": 33728,
+      "sha256": "97abe89e57de6a68cf32eccfd73f88b6663d9af690b52b06b038dd6f9d5ba969"
+    },
+    {
+      "path": "source/data/artwork-plan-1-samuel-17-20.json",
+      "bytes": 8412,
+      "sha256": "32a6c2c3fb2e8e6ef17ad42a762f03edf78f25b15b4ad5f68b872b8a08915e42"
+    },
+    {
+      "path": "source/data/artwork-plan.json",
+      "bytes": 239558,
+      "sha256": "8687f3670baa028c4d5020f2a1ba8153bd6ec785e0e05000d0d58a344f850267"
+    },
+    {
+      "path": "source/data/prophecy-1-samuel-17-20.json",
+      "bytes": 8396,
+      "sha256": "88ac38cd64544fe213988fc631538096d36e448f76b74a4b4f86c8284658b412"
+    },
+    {
+      "path": "source/data/prophecy-register.json",
+      "bytes": 723860,
+      "sha256": "8957f1ad1c238a739ace157d789e3fb7c3d1f96beb53439584f3f0b8c80695c6"
+    },
+    {
+      "path": "source/data/research-1-samuel-17-20.json",
+      "bytes": 4528,
+      "sha256": "95e25eb442d25c3b8de2d74a136c5bae6574d20c089a29a78142a688fbd1c9aa"
+    },
+    {
+      "path": "source/data/TEXT-PCE.txt",
+      "bytes": 4492936,
+      "sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5"
+    },
+    {
+      "path": "source/data/visuals-1-samuel-17-20.json",
+      "bytes": 4800,
+      "sha256": "50810c9250869bb33869df262d9834fa0f7d10693fac742e8d9af309a10c6167"
+    },
+    {
+      "path": "validator:assets/app.js",
+      "bytes": 7180,
+      "sha256": "d1272a6f1bf2013af78d3c5514268b4c5cac4285f84e3f878beb4ae9e731068c"
+    }
+  ],
+  "pending": [
+    "teacher_comparison",
+    "independent_editorial_review",
+    "chapter_edition_rendering",
+    "private_asset_backup_restore",
+    "artwork_generation_review"
+  ],
+  "scope": "Structural validation of only the selected manuscript, initial audit, source records, register proposals and visual plans. An initial author audit is not independent editorial review. Source metadata cannot prove a source was read or that an attribution is accurate. Reference scanning covers fully named citations and their numeric continuations; ambiguous shorthand still needs human review. Asset metadata does not certify visual accuracy, backup copies or restoration. No edition, release or completed book is asserted.",
+  "issues": [],
+  "errors": [],
+  "assigned_chapters": [
+    17,
+    18,
+    19,
+    20
+  ],
+  "valid_reading_maps": [
+    17,
+    18,
+    19,
+    20
+  ],
+  "valid_audits": [
+    17,
+    18,
+    19,
+    20
+  ],
+  "draft_fragments": {
+    "audit": "source/data/1-samuel-audit-17-20.json",
+    "research": "source/data/research-1-samuel-17-20.json",
+    "prophecy": "source/data/prophecy-1-samuel-17-20.json",
+    "art": "source/data/artwork-plan-1-samuel-17-20.json",
+    "visuals": "source/data/visuals-1-samuel-17-20.json",
+    "review": "source/data/artwork-validation-1-samuel-17-20.json"
+  },
+  "artwork_status_counts": {
+    "planned": 4,
+    "generated": 0,
+    "reviewed": 0
+  }
+}

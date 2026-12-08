@@ -1,0 +1,45 @@
+{
+  "reviewer": "/root/reader_audit",
+  "scope": "Read and independently bind preceding milestone evidence; this is not a fresh rerun of its reader tests",
+  "result": "PASS",
+  "starting_main": "4e47b5cf59063f9971ca3494cfb58317b10c1f8a",
+  "prior_pr": 10,
+  "prior_task_head": "2703ed040746afa0c29560fe75c3f587c54464de",
+  "prior_content_source": "3f6cbc0295db0646d60b7b0bba47c2adf6eb9b9f",
+  "final_editorial_files_matched": 10,
+  "qa_recorded_digests_matched": 87,
+  "validator_inputs_matched": 17,
+  "prior_actual_content_review": "PASS",
+  "prior_actual_findings_resolved": 2,
+  "prior_unresolved_findings": 0,
+  "prior_published_browser_summary": {
+    "head": "4e47b5cf59063f9971ca3494cfb58317b10c1f8a",
+    "browser": "Chromium 158.0.8127.0",
+    "playwright": "1.62.1",
+    "viewports": [
+      {
+        "width": 1440,
+        "height": 1000
+      },
+      {
+        "width": 390,
+        "height": 844
+      }
+    ],
+    "visual_review": {
+      "captured": 49,
+      "directly_inspected": 37,
+      "result": "PASS",
+      "findings": []
+    }
+  },
+  "post_merge_evidence_sha256_confirmed_in_current_pr": {
+    "published-review-summary.json": "6141cba49670e3de3feb8e55443c8fcf892a33122f0efcd9520bffd00ae32f13",
+    "published-runtime-input-identities.json": "93a5641caa1e0079822d133b1f95a40604c45c577cec73fa1643118ce6225ab7",
+    "published-visual-review.json": "225350095bf37e57bb095ed3cffab10d64420bd3109603cf77b199a4ab92766d"
+  },
+  "failures": [],
+  "limits": [
+    "Prior PASS remains historical for13\u201316. New17\u201320 runtime and content acceptance must be newly performed."
+  ]
+}

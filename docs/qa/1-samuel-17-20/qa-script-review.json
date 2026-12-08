@@ -1,0 +1,41 @@
+{
+  "reviewer": "/root",
+  "author_of_external_reader_scripts": "/root/reader_audit",
+  "scope": "Independent pre-execution inspection of new-range QA adaptations, unchanged shared chart/runtime source and preservation checker",
+  "result": "PASS",
+  "findings": [],
+  "scripts": {
+    "verify-samuel-reader.mjs": {
+      "sha256": "d52453b1aacf941b7e97300852c54db7a1bf611b1bb125164c0c65132185a972",
+      "bytes": 16892
+    },
+    "check-source-to-html.mjs": {
+      "sha256": "b40775e4267a77c83c606c217f822c357aa5b8b691091b254c18fa8171295bbe",
+      "bytes": 7780
+    },
+    "check-offline.mjs": {
+      "sha256": "822d5aebfae998f0d3ade1bd792c4f199a04f90587712eee2259caff6af28799",
+      "bytes": 22428
+    },
+    "check-preservation.py": {
+      "sha256": "845ddd7650605948aab594fa0dd392c9a40a3d82be2c49290cb20fcb1f3da26c",
+      "bytes": 6142
+    }
+  },
+  "checks": [
+    "Exact explicit 20 selected studies and 256 guide studies cannot pass with prior 16/252 output.",
+    "Manifest actual 256 and illustrated 117 remain separate; source book and reading-plan actual 20 / canonical 31 match runtime and visible metadata.",
+    "Markdown index titles match each selected source; all 20 study/KJV/index routes are checked by UI interaction at 1440 × 1000 and 390 × 844.",
+    "Both 16-to-17 and 17-to-16 navigation are exercised; study 20 has no next study and no 21 manuscript/link.",
+    "Complete KJV modal text for studies 1–20 and all 31 canonical chapters remain checked against preserved bundle; all four new chapter modals are captured at both viewports.",
+    "Earlier 1–16 manuscripts, immutable corpus/bundle and shared chart helper/style checked against current-main baseline.",
+    "Existing offline script unchanged: seven HTML entry documents, network/resource/browser errors, fonts/layout, all 220 SVG placements at 130%, panning and print-media baseline.",
+    "All 256 source articles compared to actual Chromium DOM with exact normalized text digests; limits on generated decoration/source-note normalization explicit.",
+    "Preservation checker uses exact pre-recorded ownership and seven full historical byte suffixes, complete prior retained-file/cache/metadata inventories, and absence of 21–24 manuscripts."
+  ],
+  "limits": [
+    "Code inspection is distinct from actual candidate/published execution and independent screenshot inspection.",
+    "No physical-device, Safari or PDF verification is inferred.",
+    "No absent historical worktree is recovered or private second-copy gate closed."
+  ]
+}

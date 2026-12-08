@@ -1,3 +1,15 @@
+# Current chapter checkpoint · 1 Samuel 20
+
+The working HTML contains **256 studies**: the 236 from Genesis through Ruth and 1 Samuel 1–20. The new 17–20 range accounts for **154 verses, 13,855 manuscript words and 32 questions**. Both chapter indexes expose all twenty completed studies while the Scripture reader retains all 31 canonical chapters. Earlier manuscripts and review records remain unchanged.
+
+Separate actual content review accepted all ten final editorial files after three minor corrections. The unchanged focused validator passed with complete verse coverage and zero issues. Final review, validation and published source [`250f55314b2ba8156e9bded8075086c15f24164d`](https://github.com/bentlema/bible-study-guide/commit/250f55314b2ba8156e9bded8075086c15f24164d) share the same Git blobs and SHA-256 digests. The working-reader candidate passed independent source-preservation, route, count, resource/error, chart/panning/print and screenshot checks; actual merged-main testing is a distinct post-merge step recorded in the PR and completion handoff. [Reader evidence](../docs/qa/1-samuel-17-20/reader.json).
+
+The four new paintings and three explanatory charts remain plans; eight register entries remain proposals. Full teacher-series comparison, complete illustrated 1 Samuel, PDF/release production and all historical navigation, source, map/Visual Bible and private-archive gates retain their separate requirements. Shared 130% SVG sizing, panning and print dimensions are preserved; illustrated registration remains 117 studies.
+
+Pause before drafting chapter 21. The next bounded assignment is **1 Samuel 21–24**, recorded only, after Mark resumes. [Coordinator handoff](../docs/handoffs/00-coordination.md) · [Chapter index](../docs/CHAPTER-STUDIES.md#1-samuel) · [Next assignment](../docs/handoffs/Bible-Study-Guide-After-1-Samuel-17-20-Review.txt). Preserve newer work; checkpoints are references, never reset targets. Earlier records below remain historical.
+
+---
+
 # Current chapter checkpoint · 1 Samuel 16
 
 The working offline HTML contains **252 studies**: the 236 from Genesis through Ruth and 1 Samuel 1–16. The new 13–16 range accounts for 133 verses, 14,662 manuscript words and 32 questions. Both chapter indexes expose all sixteen completed 1 Samuel studies, and the Scripture reader retains all 31 canonical chapters. Earlier studies and review records remain unchanged.

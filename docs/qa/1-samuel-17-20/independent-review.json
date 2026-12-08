@@ -1,0 +1,612 @@
+{
+  "status": "PASS",
+  "review_type": "Separate actual content review and final independent revision verification",
+  "book": "1 Samuel",
+  "chapters": {
+    "start": 17,
+    "end": 20
+  },
+  "review_date": "2026-12-08",
+  "date_timezone": "America/Boise",
+  "author": "/root/author",
+  "reviewer": "/root/content_review",
+  "editorial_authorship_by_reviewer": false,
+  "starting_main": "4e47b5cf59063f9971ca3494cfb58317b10c1f8a",
+  "reviewed_local_source_commit": "b09054ce7c91715318d5fd1e68c7f18c7da3f78b",
+  "reviewed_source_state": "Accepted final author files independently read back from the actual local source commit. Its parent, tree and all ten Git blobs/SHA-256 digests/byte counts match the frozen content review.",
+  "worktrees": {
+    "author": {
+      "path": "/workspace/scratch/808507d69bc9/author",
+      "branch": "book/1-samuel-17-20",
+      "starting_head": "4e47b5cf59063f9971ca3494cfb58317b10c1f8a"
+    },
+    "reviewer": {
+      "path": "/workspace/scratch/808507d69bc9/review",
+      "state": "detached read-only baseline",
+      "starting_head": "4e47b5cf59063f9971ca3494cfb58317b10c1f8a"
+    },
+    "coordinator": {
+      "path": "/workspace/scratch/808507d69bc9/repository",
+      "branch": "integration/1-samuel-17-20",
+      "starting_head": "4e47b5cf59063f9971ca3494cfb58317b10c1f8a"
+    },
+    "evidence": "/workspace/scratch/808507d69bc9/evidence/review"
+  },
+  "ownership_preflight": {
+    "path": "../ownership-before-editing.json",
+    "sha256": "3de5f0829a8f73f0b709b8cd653dd0be8c739fd98818d8a6c4bff9a69ed7a1ce",
+    "recorded_before_editorial_edits": true,
+    "reviewer_owned_paths": "External evidence/review only; no manuscript, fragment or handoff authorship."
+  },
+  "decision": "Accept all ten exact editorial files for integration. Three minor findings were corrected by the author and independently verified. No unresolved content finding remains. This acceptance does not itself assert publication, browser execution, artwork approval, teacher-series completion or release readiness.",
+  "actual_review_method": [
+    "Read the complete four studies, including every exposition section, difficult passage, classification, cross-reference, question and source note; read every line of all five fragments and the complete additive six-field handoff, including its preserved prior suffix.",
+    "Independently invoked the supplied unchanged KJV createResolver against the preserved repository KJV bundle. Read the actual returned text for every assigned verse and every declared or substantive supporting citation; saved the returned text in ten external reading captures.",
+    "Compared claims with narrator wording, reported speech, immediate context and the actual supporting passages. Evaluated chronology, motives, spiritual and ethical claims, prophecy/type/inference classifications, questions, artwork captions, visual-plan anchors and source attribution rather than substituting structural checks for interpretation.",
+    "Issued three specific findings without editing editorial files. Independently reread the author’s corrections in context, checked their research incorporation and read the final audit/handoff diffs.",
+    "Bound the accepted final bytes using Git blob SHA-1, SHA-256 and byte count; compared with author freeze, final snapshots and the nine editorial inputs in the corrected focused validation report. Independently bound the tenth handoff outside that validator.",
+    "Used coverage/reference scans and baseline-file comparisons only as supporting evidence. The content acceptance rests on the actual complete source and Scripture reading described above."
+  ],
+  "continuity_inspection": {
+    "authority": "Current-main AGENTS.md, the After-1-Samuel-13-16 assignment, and the required project, status, workflow, priority, plan, pilot, teacher, coordinator and book continuity records were consulted.",
+    "prior_material": "Inspected the actual Samuel overview, earlier study structure and source notes for chapters 1–16, complete chapter 16, outline, opening painting, canonical register and source records. Read the prior range’s review, file-binding, validation, source-publication and reader records. This was continuity inspection and preservation, not a new acceptance of all historical source work or separate branches.",
+    "prior_handoff": "Read the complete earlier book handoff; preserved as an exact byte suffix.",
+    "published_acceptance_boundary": "The coordinator owns direct PR and publication acceptance inspection. This reviewer’s report makes no new remote-state or runtime claim."
+  },
+  "scripture_reading": {
+    "resolver_path": "source/scripts/scripture.mjs",
+    "source_corpus": "source/data/TEXT-PCE.txt",
+    "source_corpus_sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5",
+    "source_bundle_sha256": "bb35796b232a41e23c8e323092873a45889063383ce5d44ebc70a34d4b20e26d",
+    "resolver_sha256": "d090114eecbec53138aaa3924ea74702c20856df59f349ff10689c2d0e6cf6b9",
+    "assigned_verses": 154,
+    "assigned_counts": {
+      "17": 58,
+      "18": 30,
+      "19": 24,
+      "20": 42
+    },
+    "declared_supporting_ranges": 47,
+    "declared_supporting_unique_verses": 227,
+    "assigned_plus_declared_supporting_unique_verses": 381,
+    "independently_read_unique_verses": 434,
+    "additional_context_unique_verses": 53,
+    "verse_instances_read_including_repeated_ranges": 520,
+    "range_calls_including_repeated_ranges": 72,
+    "missing_declared_verses": [],
+    "all_assigned_and_supporting_passages_actually_read": true,
+    "declared_reading_ranges": [
+      "1 Samuel 17:1-20:42",
+      "1 Samuel 16:6-7",
+      "1 Samuel 8:19-22",
+      "1 Samuel 16:11-23",
+      "1 Samuel 14:6",
+      "Deuteronomy 20:1-4",
+      "Psalm 33:16-22",
+      "2 Samuel 5:6-9",
+      "2 Samuel 7:8-16",
+      "Luke 1:30-33",
+      "Hebrews 2:14-15",
+      "Colossians 2:13-15",
+      "Romans 5:12-19",
+      "1 Corinthians 15:20-26",
+      "Hebrews 11:32-34",
+      "1 Samuel 8:11-18",
+      "1 Samuel 15:28-29",
+      "1 Samuel 23:16-18",
+      "2 Samuel 1:25-27",
+      "James 3:13-18",
+      "Proverbs 14:30",
+      "Proverbs 27:4",
+      "1 Corinthians 13:4-7",
+      "John 15:18-25",
+      "Mark 15:9-15",
+      "Romans 12:17-21",
+      "Deuteronomy 17:14-20",
+      "1 Samuel 10:5-13",
+      "1 Samuel 15:35",
+      "Psalm 59:1-17",
+      "Acts 5:27-32",
+      "Proverbs 24:11-12",
+      "Exodus 20:13-16",
+      "James 1:13-17",
+      "1 Kings 22:19-23",
+      "1 Peter 2:21-23",
+      "Luke 4:28-30",
+      "John 7:30",
+      "Numbers 10:10",
+      "Numbers 28:11-15",
+      "Leviticus 7:19-21",
+      "2 Samuel 9:1-13",
+      "2 Samuel 21:7",
+      "Proverbs 17:17",
+      "Psalm 15:1-5",
+      "John 15:12-15",
+      "Jeremiah 31:31-34",
+      "Hebrews 8:6-13"
+    ],
+    "reading_capture_files": [
+      {
+        "path": "passages-36c42973461d.json",
+        "sha256": "ad151dfd7bb7f21725e9ced8047cbbc08a798b922bfd81fa2619c78a9590aca7",
+        "bytes": 13755,
+        "reference_ranges": [
+          "1 Samuel 10:5-13",
+          "1 Samuel 15:35",
+          "Psalm 59:1-17",
+          "Acts 5:27-32",
+          "Proverbs 24:11-12",
+          "Exodus 20:13-16",
+          "James 1:13-17",
+          "1 Kings 22:19-23",
+          "1 Peter 2:21-23",
+          "Luke 4:28-30",
+          "John 7:30"
+        ],
+        "verse_instances": 56
+      },
+      {
+        "path": "passages-4136e5035110.json",
+        "sha256": "6b81a0d47071f2bfcac03ff491a1b110d204834dcc32289a1db1767e9072f6c3",
+        "bytes": 13165,
+        "reference_ranges": [
+          "Numbers 10:10",
+          "Numbers 28:11-15",
+          "Leviticus 7:19-21",
+          "2 Samuel 9:1-13",
+          "2 Samuel 21:7",
+          "Proverbs 17:17",
+          "Psalm 15:1-5",
+          "John 15:12-15",
+          "Jeremiah 31:31-34",
+          "Hebrews 8:6-13"
+        ],
+        "verse_instances": 45
+      },
+      {
+        "path": "passages-78466797fa19.json",
+        "sha256": "62588a6175f9fb54fa95b3a121cef6de06680d542a52a8e87ad969f02b25438b",
+        "bytes": 13807,
+        "reference_ranges": [
+          "1 Samuel 8:11-18",
+          "1 Samuel 15:28-29",
+          "1 Samuel 23:16-18",
+          "2 Samuel 1:25-27",
+          "James 3:13-18",
+          "Proverbs 14:30",
+          "Proverbs 27:4",
+          "1 Corinthians 13:4-7",
+          "John 15:18-25",
+          "Mark 15:9-15",
+          "Romans 12:17-21",
+          "Deuteronomy 17:14-20"
+        ],
+        "verse_instances": 55
+      },
+      {
+        "path": "passages-845779b90501.json",
+        "sha256": "06cb047100843390ba8bb543385a1206e7d994faede8f39ae5d49437057d0449",
+        "bytes": 17208,
+        "reference_ranges": [
+          "1 Samuel 16:11-23",
+          "1 Samuel 14:6",
+          "Deuteronomy 20:1-4",
+          "Psalm 33:16-22",
+          "2 Samuel 5:6-9",
+          "2 Samuel 7:8-16",
+          "Luke 1:30-33",
+          "Hebrews 2:14-15",
+          "Colossians 2:13-15",
+          "Romans 5:12-19",
+          "1 Corinthians 15:20-26",
+          "Hebrews 11:32-34"
+        ],
+        "verse_instances": 65
+      },
+      {
+        "path": "passages-9618fb56c27c.json",
+        "sha256": "6aa6d81e8c7d1292157b31bb139cdb9dd3e0263a644975f380bd8ee48508ba77",
+        "bytes": 1277,
+        "reference_ranges": [
+          "1 Samuel 8:19-22"
+        ],
+        "verse_instances": 4
+      },
+      {
+        "path": "passages-a2053bc59f56.json",
+        "sha256": "3c2d91eef647202def4f789f0c84159bca8d9d2392f6b02ae9aae2591d587654",
+        "bytes": 23426,
+        "reference_ranges": [
+          "1 Samuel 17:1-58",
+          "1 Samuel 18:1-30"
+        ],
+        "verse_instances": 88
+      },
+      {
+        "path": "passages-b0d941572561.json",
+        "sha256": "cc487d530f40661891e8f31d9cda6d89ead344396d175c65de6c5421178ce257",
+        "bytes": 15942,
+        "reference_ranges": [
+          "1 Samuel 16:1-23",
+          "2 Samuel 5:1-10",
+          "2 Samuel 7:8-16",
+          "2 Samuel 9:1-13",
+          "1 Samuel 23:16-18"
+        ],
+        "verse_instances": 58
+      },
+      {
+        "path": "passages-c19904bcea73.json",
+        "sha256": "ee2b4ee25f73cfafbfb9bc042b0d0ef0d1f60f07fcaf5e61a5a321abe352ed39",
+        "bytes": 17972,
+        "reference_ranges": [
+          "1 Samuel 19:1-24",
+          "1 Samuel 20:1-42"
+        ],
+        "verse_instances": 66
+      },
+      {
+        "path": "passages-ec4b44db3b5c.json",
+        "sha256": "ddd6c634ef6d398165897d27ec5b2fa60d4ec1334c954ba6851dd1c641c548d2",
+        "bytes": 13659,
+        "reference_ranges": [
+          "1 Samuel 10:6-13",
+          "1 Samuel 14:6-15",
+          "1 Samuel 15:28-29",
+          "Deuteronomy 17:14-20",
+          "Matthew 1:1",
+          "Luke 1:30-33",
+          "John 15:12-17",
+          "Hebrews 2:14-18",
+          "Colossians 2:13-15",
+          "1 Corinthians 15:54-57"
+        ],
+        "verse_instances": 50
+      },
+      {
+        "path": "passages-fff465d87750.json",
+        "sha256": "e21e75864be91b15c8f530f3250b29e0dd4ad039851b498af0e42c92eb2d07c4",
+        "bytes": 7841,
+        "reference_ranges": [
+          "Hebrews 11:35-40",
+          "James 1:13-17",
+          "Proverbs 14:30",
+          "Proverbs 27:4",
+          "James 3:13-18",
+          "Philippians 2:3-11",
+          "John 3:26-30"
+        ],
+        "verse_instances": 33
+      }
+    ],
+    "psalm_59_heading": "The supplied resolver’s first verse includes the historical heading; the heading and all seventeen verses were actually read before evaluating the chapter-19 comparison."
+  },
+  "chapter_metrics": {
+    "17": {
+      "words": 3417,
+      "questions": 8,
+      "reading_map_refs": [
+        "1 Samuel 17:1-11",
+        "1 Samuel 17:12-19",
+        "1 Samuel 17:20-27",
+        "1 Samuel 17:28-31",
+        "1 Samuel 17:32-37",
+        "1 Samuel 17:38-40",
+        "1 Samuel 17:41-47",
+        "1 Samuel 17:48-51",
+        "1 Samuel 17:52-54",
+        "1 Samuel 17:55-58"
+      ],
+      "expected_verses": 58,
+      "map_count": 58,
+      "map_unique": 58,
+      "map_missing": [],
+      "map_extra": [],
+      "map_exact_order": true
+    },
+    "18": {
+      "words": 3382,
+      "questions": 8,
+      "reading_map_refs": [
+        "1 Samuel 18:1-4",
+        "1 Samuel 18:5-9",
+        "1 Samuel 18:10-11",
+        "1 Samuel 18:12-16",
+        "1 Samuel 18:17-19",
+        "1 Samuel 18:20-24",
+        "1 Samuel 18:25-27",
+        "1 Samuel 18:28-30"
+      ],
+      "expected_verses": 30,
+      "map_count": 30,
+      "map_unique": 30,
+      "map_missing": [],
+      "map_extra": [],
+      "map_exact_order": true
+    },
+    "19": {
+      "words": 3432,
+      "questions": 8,
+      "reading_map_refs": [
+        "1 Samuel 19:1-3",
+        "1 Samuel 19:4-7",
+        "1 Samuel 19:8-10",
+        "1 Samuel 19:11-12",
+        "1 Samuel 19:13-17",
+        "1 Samuel 19:18-19",
+        "1 Samuel 19:20-21",
+        "1 Samuel 19:22-24"
+      ],
+      "expected_verses": 24,
+      "map_count": 24,
+      "map_unique": 24,
+      "map_missing": [],
+      "map_extra": [],
+      "map_exact_order": true
+    },
+    "20": {
+      "words": 3624,
+      "questions": 8,
+      "reading_map_refs": [
+        "1 Samuel 20:1-4",
+        "1 Samuel 20:5-11",
+        "1 Samuel 20:12-17",
+        "1 Samuel 20:18-23",
+        "1 Samuel 20:24-29",
+        "1 Samuel 20:30-34",
+        "1 Samuel 20:35-40",
+        "1 Samuel 20:41-42"
+      ],
+      "expected_verses": 42,
+      "map_count": 42,
+      "map_unique": 42,
+      "map_missing": [],
+      "map_extra": [],
+      "map_exact_order": true
+    }
+  },
+  "total_manuscript_words": 13855,
+  "total_questions": 32,
+  "chapter_content_review": {
+    "17": {
+      "read_sha256": "84c29ae0de072006b1466440ba2f0c9edbe529ce7996be80783c062604afc274",
+      "words": 3417,
+      "content_review": "Read all 58 assigned verses, complete study and eight questions. Checked actual field names and supplied dimensions without unsupported modern conversions; Goliath proposed representation versus ratified treaty, narrator versus reported reward/motive, sheep and carriage keepers, Eliab accusation versus narration, lion/bear experience under divine help, proved armor and five stones without symbolic invention, specific confidence versus a separately quoted oracle, death summary/detail, pursuit, Jerusalem and parentage difficulty without invented chronology. Checked qualified typological pattern against explicit later Davidic and NT doctrine. The minor support-scope finding is corrected in the explicit prose citations and final research locators; both extra ranges were actually read by author and reviewer. Final file accepted."
+    },
+    "18": {
+      "read_sha256": "08960f1988dcc73d3a1d0dbf128ba995c7953487f68d3e80144d60ca0905e4f6",
+      "words": 3382,
+      "content_review": "Read all 30 assigned verses, complete study and eight questions. Checked covenant and gifts without formal abdication, later explicit Jonathan testimony, affection without an invented erotic episode, praise without certified casualty counts, envy versus narrator-confirmed wisdom/presence, KJV prophesied wording and evil spirit beside accountable choice, twice escaping without invented throw sequence, transfer to captaincy, Merab versus Michal and concealed intent, hundred requested/two hundred supplied, and recognition without repentance. Christian application and Messianic comparison preserve differences. No new content finding."
+    },
+    "19": {
+      "read_sha256": "d5f473c80e2638f15303c56956eaec25663e812f15cb43e682a0aec52fce2df5",
+      "words": 3432,
+      "content_review": "Read all 24 assigned verses, complete study and eight questions. Checked Jonathan’s warning and truthful defense of innocence; Saul’s actual oath and later violation; narrated spiritual attribution beside purposeful human violence; the window escape without invented route or dimensions; Psalm 59’s actual supplied heading and all 17 verses without an invented composition clock or messenger ethnicity; Michal’s image and explanations without inferred household worship history or treating a reported threat as confirmed; ethical distinction between rescue and all means used; Ramah/Naioth, Samuel’s oversight and 15:35 without invented speech or institution; three groups, unrecorded prophesying content, Saul’s exposure and the earlier proverb; no inferred full repentance or final spiritual verdict. Checked explicit Davidic and Christ passages with limited comparison. No new content finding."
+    },
+    "20": {
+      "read_sha256": "363852a612e377c713097a6af9a7d581bba4a4d2db8e3a2c211eeb3b55aa576f",
+      "words": 3624,
+      "content_review": "Read all 42 assigned verses, complete study and eight questions. Checked David’s danger and Jonathan’s limited knowledge, the field location versus Bethlehem report, New Moon law and limited calendar reconstruction, covenant warning/kindness to descendants versus a divine royal oracle, later Jonathan expectation, arrow code/plan versus narrated execution, stone and seating limits, Saul’s abuse and dynastic demand, javelin against his own son, grief and departure under peace, later explicit kindness to Mephibosheth, and distinction from Davidic/New Covenant/Messianic promises. The minor ritual-status overstatement is corrected: the account does not establish that David possessed the condition. Independently reread the revised full paragraph against the assigned passage and Leviticus 7:19–21. Final file accepted."
+    }
+  },
+  "fragment_content_review": {
+    "source/data/1-samuel-audit-17-20.json": "Read all four chapter objects and all 34 initial classifications against the assigned passage and actual supporting references. All 154 reviewed verse entries and primary ranges are complete and contiguous. Initial author audit is correctly distinguished from this separate review. The one-empty-place/two-days label was corrected; explanations, classifications and teacher-status limits are accepted.",
+    "source/data/research-1-samuel-17-20.json": "Read the complete record, source scope, locators, provenance and limitations. All 47 supporting ranges were actually read by the reviewer. The source-scope finding’s 16:6–7 and 8:19–22 locators are present, and author capture confirms actual additional reads. The 154 assigned plus 227 distinct supporting count is accurate. No teacher sermon, caption, audio, vidIQ, lexical, archaeological or medical research is falsely claimed.",
+    "source/data/prophecy-1-samuel-17-20.json": "Read all eight book-local proposed entries and their contexts, classifications, cross-references and cautions. David’s battle assurance, victory pattern, Jonathan’s covenant, divine presence, intercession/oath, prophetic restraint, kindness to posterity and farewell are distinguished from explicit later Davidic/New Covenant promises. Immediate narrative fulfillment, literary anticipation and qualified Christ comparison are not flattened into eight direct Messianic predictions. No canonical IDs are allocated or canonical register acceptance implied.",
+    "source/data/artwork-plan-1-samuel-17-20.json": "Read all four planned paintings, captions, anchors, prompt details, historical limits and review gates. The global style matches exactly. Chapter 17 remains before the strike; chapter 18 gifts do not portray an unrecorded coronation; chapter 19’s nighttime escape does not invent measured architecture or a medical explanation; chapter 20’s farewell respects the boy’s departure. No generated or reviewed artwork is claimed.",
+    "source/data/visuals-1-samuel-17-20.json": "Read all three planned chart records and every narrative and cross-reference anchor. Plans preserve narrative order and speaker categories, the distinction between Psalm 59’s supplied heading and an invented composition timeline, and the real field location versus Bethlehem report. No exact calendar or geography is asserted without evidence. The shared 130% chart default, horizontal panning and normal print dimensions remain explicit future implementation requirements; no chart production or runtime acceptance is claimed.",
+    "docs/handoffs/09-1-samuel.md": "Read all six new fields and the complete preserved earlier handoff. Starting heads, ownership, source completion counts, three corrected findings, original-synthesis attribution, planned artwork/charts and local proposals, twenty-study/31-KJV distinction, remaining gates and pause before chapter21 are accurate. The next 21–24 range is a planning label only. Independently verified the entire prior 31,463-byte handoff remains an exact suffix."
+  },
+  "findings": [
+    {
+      "id": "1SA-17-20-REVIEW-01",
+      "severity": "minor",
+      "status": "corrected and independently verified",
+      "reviewer": "/root/content_review",
+      "path": "source/1-samuel-chapters/17.md",
+      "first_read_sha256": "b758824eb8bbe1efd2db67a4adb5727fe19b5afccef008464a845642491d15c0",
+      "finding": "The chapter 17 Eliab discussion depends on the Samuel-impression/divine-heart correction in 1 Samuel 16:6–7, which is outside the declared 16:11–23 supporting range. Earlier king-leading-wars expectations invoke 1 Samuel 8:19–22, not present in the declared twelve-range support capture.",
+      "requested_change": "Read the actual contextual passages through the supplied resolver, add accurate locators to the final research/reading records, and explicitly locate 16:6–7 in the discussion. No interpretive reversal is requested.",
+      "supporting_readback": "Reviewer independently read 1 Samuel 16:1–23 and 1 Samuel 8:19–22 through the supplied resolver; those passages support the existing interpretation.",
+      "prose_corrected_sha256": "84c29ae0de072006b1466440ba2f0c9edbe529ce7996be80783c062604afc274",
+      "final_verified_sha256": "84c29ae0de072006b1466440ba2f0c9edbe529ce7996be80783c062604afc274",
+      "final_research_sha256": "95e25eb442d25c3b8de2d74a136c5bae6574d20c089a29a78142a688fbd1c9aa",
+      "verification": "Read the two final explicit prose citations and corresponding research locators; the author separately captured actual resolver readings. Reviewer independently read the full chapter 16 context and 8:19–22. Both sources support the unchanged interpretation."
+    },
+    {
+      "id": "1SA-17-20-REVIEW-02",
+      "severity": "minor",
+      "status": "corrected and independently verified",
+      "reviewer": "/root/content_review",
+      "path": "source/1-samuel-chapters/20.md",
+      "first_read_sha256": "6513e922d83236d5cfc50ca487cc4f3c25d79981d3fff0e5c78411cde97e1b72",
+      "finding": "The uncleanness paragraph says David does not in fact possess the condition. 1 Samuel 20:26 reports Saul’s assumption but does not confirm David’s actual ritual status. The manuscript otherwise correctly leaves that assumption unconfirmed.",
+      "requested_change": "Describe the condition as not established by the account, without asserting David’s actual cleanness.",
+      "supporting_readback": "Independent resolver reading of 1 Samuel 20:24–27, within the complete assigned chapter, and Leviticus 7:19–21. The law supplies background, not a narrated diagnosis of David.",
+      "final_verified_sha256": "363852a612e377c713097a6af9a7d581bba4a4d2db8e3a2c211eeb3b55aa576f",
+      "verification": "Read the complete revised paragraph against 1 Samuel 20:24–27 and Leviticus 7:19–21; final wording leaves David’s actual ritual status unconfirmed."
+    },
+    {
+      "id": "1SA-17-20-REVIEW-03",
+      "severity": "minor",
+      "status": "corrected and independently verified",
+      "reviewer": "/root/content_review",
+      "path": "source/data/1-samuel-audit-17-20.json",
+      "first_read_sha256": "198199673022593bf68b91c7b69fdb9e1b521ac58824f924e96ef1f11196bf93",
+      "finding": "The focus label for 1 Samuel 20:24–29 says Two empty places at the meal. The passage describes David’s one place empty on two successive days, not two places at one meal.",
+      "requested_change": "Make the label explicitly refer to David’s empty place on two days. The explanatory paragraph and manuscript already preserve the correct sequence.",
+      "supporting_readback": "Independent actual reading of 1 Samuel 20:24–29 within the full assigned chapter.",
+      "final_verified_sha256": "97abe89e57de6a68cf32eccfd73f88b6663d9af690b52b06b038dd6f9d5ba969",
+      "final_handoff_sha256": "b6dadc815cbbeaab9a4fcc249ca98d7f8daeefe722cabdcb0376ca81212cd48d",
+      "verification": "Read the exact final audit diff: David’s empty place on two days. This accurately identifies one place empty at two successive meals in 1 Samuel 20:24–29. Read the handoff’s matching update from two to three corrected findings; all other final bytes remain unchanged except those two approved edits."
+    }
+  ],
+  "findings_summary": {
+    "total": 3,
+    "minor": 3,
+    "corrected_and_independently_verified": 3,
+    "unresolved": 0
+  },
+  "reference_check": {
+    "scope": "All ten editorial files, with only the new additive handoff prefix scanned; historical suffix is independently preserved rather than counted as new source work.",
+    "fully_named_reference_occurrences": 528,
+    "parse_failures": [],
+    "unread_substantive_supporting_references": [],
+    "planning_label_exceptions": [
+      {
+        "path": "docs/handoffs/09-1-samuel.md",
+        "reference": "1 Samuel 21–24",
+        "reason": "Explicit next bounded range, not begun. It is not evidence for current exposition and is not counted as read."
+      }
+    ],
+    "scope_limit": "Automated scans supplement actual reading; repeated verse shorthand, implied supporting claims and captions/plans were evaluated in the human-level content review."
+  },
+  "source_and_attribution_limits": {
+    "synthesis": "Original editorial synthesis grounded in the actually read KJV passages.",
+    "teacher_attribution": "No relevant Breaker, Missler, Morris or CMI material was actually reviewed for these four studies; no original synthesis is assigned to those teachers. Full relevant teacher-series comparison remains pending.",
+    "copyright": "No unreviewed teacher transcript, copyrighted sermon paragraph or unsupported third-party wording was introduced. Scripture handling remains within the project’s supplied KJV and existing source limits.",
+    "claims_rejected": "No new lexical/archaeological/medical source claim, exact ancient conversion, invented motive, unrecorded oracle, final spiritual-state diagnosis, or direct-prediction inflation was accepted."
+  },
+  "preservation": {
+    "baseline_tracked_files_compared": 1264,
+    "baseline_tracked_paths_changed_in_author_worktree": [
+      "docs/handoffs/09-1-samuel.md"
+    ],
+    "unchanged_other_baseline_tracked_files": 1263,
+    "prior_handoff_exact_byte_suffix": true,
+    "prior_handoff_suffix_bytes": 31463,
+    "prior_handoff_sha256": "ac361065ff34c0910129a62c652da48fada63cfaf7a6eb126f4dba8dcb31b80c",
+    "chapters_1_to_16_and_prior_evidence_unchanged": true,
+    "chapter_21_manuscript_absent": true,
+    "unchanged_validator_resolver_and_scripture_files": {
+      "source/scripts/validate-pilot.mjs": {
+        "git_blob": "875d460d2803f919effd137461c8fbdabeea4268",
+        "sha256": "7570968a9635ed95c0386bcca1116672a3a670a9329fc4019c3267b072928c62",
+        "bytes": 35160
+      },
+      "source/scripts/scripture.mjs": {
+        "git_blob": "3b4d40cb71f3a3a05ebf796de0b67da5c027a8c8",
+        "sha256": "d090114eecbec53138aaa3924ea74702c20856df59f349ff10689c2d0e6cf6b9",
+        "bytes": 1112
+      },
+      "assets/app.js": {
+        "git_blob": "adbae2eb7d8abdfea4e4ebff378ba5e64a3ed3cb",
+        "sha256": "d1272a6f1bf2013af78d3c5514268b4c5cac4285f84e3f878beb4ae9e731068c",
+        "bytes": 7180
+      },
+      "source/data/TEXT-PCE.txt": {
+        "git_blob": "6d599524ddd617893056b37e66894ac87430d06d",
+        "sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5",
+        "bytes": 4492936
+      },
+      "assets/kjv-data.js": {
+        "git_blob": "f64f7f1f820dc53816ebc4fac3afe47feb983f76",
+        "sha256": "bb35796b232a41e23c8e323092873a45889063383ce5d44ebc70a34d4b20e26d",
+        "bytes": 4409101
+      }
+    }
+  },
+  "structural_validation_binding": {
+    "report": "../author/corrected-validation/pilot-1-samuel-17-20.json",
+    "report_sha256": "9bb4003996705869c900f7f7b63d1108bf0b10f9d7bbb6e3a1166c20741c4f15",
+    "report_status": "PASS",
+    "expected_reading_map_reviewed_verses": [
+      154,
+      154,
+      154
+    ],
+    "reference_strings_checked": 459,
+    "editorial_inputs_bound": [
+      "source/1-samuel-chapters/17.md",
+      "source/1-samuel-chapters/18.md",
+      "source/1-samuel-chapters/19.md",
+      "source/1-samuel-chapters/20.md",
+      "source/data/1-samuel-audit-17-20.json",
+      "source/data/research-1-samuel-17-20.json",
+      "source/data/prophecy-1-samuel-17-20.json",
+      "source/data/artwork-plan-1-samuel-17-20.json",
+      "source/data/visuals-1-samuel-17-20.json"
+    ],
+    "all_nine_editorial_input_sha256_and_bytes_match": true,
+    "tenth_handoff_independently_bound": true,
+    "reviewer_execution_claim": "Read the existing author-run corrected report and independently compared its inputs; the coordinator owns the required separate unchanged trusted-baseline validator execution.",
+    "content_review_is_separate": true
+  },
+  "final_files": {
+    "source/1-samuel-chapters/17.md": {
+      "git_blob": "fa774041d40c534965eaf3705b022689b1d28678",
+      "sha256": "84c29ae0de072006b1466440ba2f0c9edbe529ce7996be80783c062604afc274",
+      "bytes": 21744
+    },
+    "source/1-samuel-chapters/18.md": {
+      "git_blob": "b1061675a4c13b9fe22da4ce2b0f4c31d7b00172",
+      "sha256": "08960f1988dcc73d3a1d0dbf128ba995c7953487f68d3e80144d60ca0905e4f6",
+      "bytes": 21774
+    },
+    "source/1-samuel-chapters/19.md": {
+      "git_blob": "12b9dd6a6bac205dc9c48f9b4a0dd760d23f52fe",
+      "sha256": "d5f473c80e2638f15303c56956eaec25663e812f15cb43e682a0aec52fce2df5",
+      "bytes": 21431
+    },
+    "source/1-samuel-chapters/20.md": {
+      "git_blob": "257cd33eff05688d123beeababf69f900eaa37b4",
+      "sha256": "363852a612e377c713097a6af9a7d581bba4a4d2db8e3a2c211eeb3b55aa576f",
+      "bytes": 22698
+    },
+    "source/data/1-samuel-audit-17-20.json": {
+      "git_blob": "5a63c31757f0a37546bc54dfa8f7b5182f7fc214",
+      "sha256": "97abe89e57de6a68cf32eccfd73f88b6663d9af690b52b06b038dd6f9d5ba969",
+      "bytes": 33728
+    },
+    "source/data/research-1-samuel-17-20.json": {
+      "git_blob": "6943c317fa69242c4941386ff639d274270b266e",
+      "sha256": "95e25eb442d25c3b8de2d74a136c5bae6574d20c089a29a78142a688fbd1c9aa",
+      "bytes": 4528
+    },
+    "source/data/prophecy-1-samuel-17-20.json": {
+      "git_blob": "5e2884e2aa8333bb634712efdc50daf7407fe7e2",
+      "sha256": "88ac38cd64544fe213988fc631538096d36e448f76b74a4b4f86c8284658b412",
+      "bytes": 8396
+    },
+    "source/data/artwork-plan-1-samuel-17-20.json": {
+      "git_blob": "1f7ca6bd4e80577d68b4c97f3ab1aeb6a65336ad",
+      "sha256": "32a6c2c3fb2e8e6ef17ad42a762f03edf78f25b15b4ad5f68b872b8a08915e42",
+      "bytes": 8412
+    },
+    "source/data/visuals-1-samuel-17-20.json": {
+      "git_blob": "a4442d054052f18547bd42db3c35c006b4128f97",
+      "sha256": "50810c9250869bb33869df262d9834fa0f7d10693fac742e8d9af309a10c6167",
+      "bytes": 4800
+    },
+    "docs/handoffs/09-1-samuel.md": {
+      "git_blob": "1588d2d65e23c412790c3a478d19521d132163e4",
+      "sha256": "b6dadc815cbbeaab9a4fcc249ca98d7f8daeefe722cabdcb0376ca81212cd48d",
+      "bytes": 42557
+    }
+  },
+  "final_snapshot_identities_match": true,
+  "author_freeze_identities_match": true,
+  "remaining_gates": [
+    "Coordinator must bind the committed source and actual published files to these exact accepted identities, independently run unchanged focused validation, inspect publication and perform the requested published offline reader acceptance.",
+    "Four new paintings and three charts remain planned, eight proposed register entries remain local, and the illustrated release retains its separate accepted registration.",
+    "Full teacher-series comparison, artwork review, illustrated/PDF/release production, deferred navigation, map/Visual Bible work, historical deferred-source findings and six private second-copy gaps remain separate.",
+    "Pause before drafting 1 Samuel 21; 21–24 is only the next bounded assignment label."
+  ],
+  "not_claimed": [
+    "runtime or browser testing",
+    "remote publication or PR acceptance",
+    "physical-device, Safari or PDF verification",
+    "teacher-series completion",
+    "artwork completion",
+    "book completion or release readiness"
+  ],
+  "local_source_commit_binding": {
+    "path": "source-commit-binding.json",
+    "sha256": "e0c937573ab4494ef497cd76ef3e48d2aeaeb65d02f794065585c942998ff94f",
+    "commit": "b09054ce7c91715318d5fd1e68c7f18c7da3f78b",
+    "parent": "4e47b5cf59063f9971ca3494cfb58317b10c1f8a",
+    "tree": "d8a5f5dd399d4434ff44284d49c148267d3c6371",
+    "all_ten_committed_files_match": true,
+    "remote_publication_binding_owner": "/root"
+  }
+}

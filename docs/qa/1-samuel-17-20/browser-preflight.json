@@ -1,0 +1,24 @@
+{
+  "reviewer": "/root/reader_audit",
+  "scope": "Initial executable-only local browser preflight and failed standard download; retained as historical observation within this task",
+  "result": "BLOCKED",
+  "playwright_version": "1.62.1",
+  "node_version": "24.22.3",
+  "browser_binary_available": false,
+  "observations": [
+    "Playwright's configured Chromium executable /home/agent/.cache/ms-playwright/chromium-1234/chrome-linux64/chrome is absent.",
+    "/usr/bin/chromium is a launcher; /usr/lib/chromium points to absent /opt/codex/browsers/chromium. The runtime browser directory is empty.",
+    "Search of the existing local runtime/workspace locations found no chrome, chromium, chrome-headless-shell or headless_shell binary.",
+    "The standard Playwright install command requested Chrome for Testing 151.0.7922.34, chromium revision 1234, from https://cdn.playwright.dev/builds/cft/151.0.7922.34/linux64/chrome-linux64.zip.",
+    "The download returned HTTP 403: Site Unavailable; Unable to access this site. Automatic repeated attempts were interrupted, exit 130.",
+    "No alternative network route, proxy, connected/cloud browser surface or security restriction bypass was attempted."
+  ],
+  "command": "PLAYWRIGHT_BROWSERS_PATH=/workspace/scratch/808507d69bc9/evidence/audit/browser node /opt/codex/runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright/cli.js install chromium",
+  "actual_browser_version": null,
+  "candidate_tests_run": false,
+  "published_tests_run": false,
+  "actual_screenshots": 0,
+  "pending": "An independently permitted local Chromium runtime is required for fresh candidate and actual-published file:// offline desktop/mobile acceptance. Historical evidence and static checks cannot replace those tests.",
+  "superseded_for_runtime_availability_by": "browser-local-preflight.json",
+  "later_resolution": "A separately discovered, already retained compressed Chromium package was extracted into new task scratch and passed a real local-file offline launch. No denied download route was retried or bypassed."
+}
