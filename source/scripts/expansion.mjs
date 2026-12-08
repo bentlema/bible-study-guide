@@ -28,9 +28,13 @@ export function loadBookChapters(root,book,marked,esc,art,strict=true,review=nul
  if(!Array.isArray(visuals))throw Error('Visual ledger must contain an array for '+book);
  const primaryPlacements=config.visuals?.primary_placements||{};
  for(const filename of Object.keys(primaryPlacements))if(!visuals.some(visual=>visual.filename===filename))throw Error('Missing configured visual '+filename+' for '+book);
- const files=fs.existsSync(dir)?fs.readdirSync(dir).filter(f=>/^\d+\.md$/.test(f)).sort((a,b)=>Number.parseInt(a)-Number.parseInt(b)):[];
- if(strict&&(files.length!==count||files.some((f,i)=>f!==chapterFilename(config,i+1))))throw Error(`Expected ${count} complete chapter sources for ${book}.`);
- const chapters=files.map(file=>{
+ const available=fs.existsSync(dir)?fs.readdirSync(dir).filter(f=>/^\d+\.md$/.test(f)).sort((a,b)=>Number.parseInt(a)-Number.parseInt(b)):[];
+ const selected=review?config.chapters:Array.from({length:count},(_,index)=>index+1);
+ if(!Array.isArray(selected)||!selected.length||selected.some((chapter,index)=>!Number.isInteger(chapter)||chapter<1||chapter>count||(index>0&&chapter<=selected[index-1])))throw Error('Invalid selected chapters for '+book+'.');
+ const expected=selected.map(chapter=>chapterFilename(config,chapter));
+ const files=review?expected.filter(file=>available.includes(file)):available;
+ if(strict&&(files.length!==expected.length||files.some((file,index)=>file!==expected[index])))throw Error(`Expected ${expected.length} ${review?'reviewed':'complete'} chapter sources for ${book}.`);
+ const chapters=files.map((file,index)=>{
   const chapter=Number(path.basename(file,'.md')),md=fs.readFileSync(path.join(dir,file),'utf8');
   if(chapter<1||chapter>count||file!==chapterFilename(config,chapter))throw Error('Invalid chapter filename '+book+' '+file);
   const title=md.match(/^# (.+)$/m)?.[1];if(!title?.startsWith(book+' '+chapter+':'))throw Error('Chapter title mismatch '+book+' '+file);
@@ -52,13 +56,15 @@ export function loadBookChapters(root,book,marked,esc,art,strict=true,review=nul
    const sourceAt=html.search(/<h3[^>]*>Source notes/);
    html=sourceAt>=0?html.slice(0,sourceAt)+figures+html.slice(sourceAt):html+figures;
   }
-  const prev=chapter>1?`<a href="#${slug}-chapter-${chapter-1}">← Chapter ${chapter-1}</a>`:'';
-  const next=chapter<count?`<a href="#${slug}-chapter-${chapter+1}">Chapter ${chapter+1} →</a>`:'';
+  const previous=index>0?Number.parseInt(files[index-1]):null;
+  const following=index<files.length-1?Number.parseInt(files[index+1]):null;
+  const prev=previous?`<a href="#${slug}-chapter-${previous}">← Chapter ${previous}</a>`:'';
+  const next=following?`<a href="#${slug}-chapter-${following}">Chapter ${following} →</a>`:'';
   const related=config.related_reading.filter(link=>link.chapter===chapter).map(link=>`<p class="chapter-related">${esc(link.prefix||'')}<a href="${esc(link.href)}">${esc(link.text)}</a>${esc(link.suffix||'')}</p>`).join('');
   return {book,chapter,title,source:source_dir+'/'+file,words:md.split(/\s+/).length,html:`<article class="chapter-study" id="${slug}-chapter-${chapter}" data-study-book="${book}" data-chapter="${chapter}"><div class="chapter-kicker">${book.toUpperCase()} · CHAPTER ${String(chapter).padStart(2,'0')}</div>${html}${related}<nav class="chapter-navigation screen-only" aria-label="Chapter navigation">${prev}<a href="#${slug}-chapter-index">Chapter index</a>${next}</nav></article>`};
  });
  const indexIntro=review
-  ? `<p>Choose a chapter to read its study, open the KJV passages, and work through the questions.</p>`
+  ? `<p>Choose a chapter to read its study, open the KJV passages, and work through the questions.</p>${chapters.length<count?`<p>${chapters.length} of ${count} chapter studies are available. Read all ${count} KJV chapters in the <a href="#scripture">Scripture reader</a>.</p>`:''}`
   : `<p>Read the ${count} chapters in sequence or choose a chapter below. Each study accounts for the chapter's contents, explains its setting, and identifies prophetic and Messianic connections with their supporting passages. The initial chapter review is recorded in the coverage ledger. Comparison with accessible published teaching and full recorded-series comparison have separate review statuses.</p><p class="screen-only"><a href="${volumeHTML}">Open ${book} as a separate volume</a> · <a href="${volumePDF}">Open the ${book} PDF</a></p>`;
  const index=`<section id="${slug}-chapter-index" class="chapter-index"><p class="eyebrow">${review?"CHAPTER STUDIES":"THE EXPANDED "+book.toUpperCase()+" STUDY"}</p><h2>${book}, chapter by chapter</h2>${indexIntro}<nav class="chapter-toc" aria-label="${book} chapters">${chapters.map(c=>`<a href="#${slug}-chapter-${c.chapter}"><span>${String(c.chapter).padStart(2,'0')}</span>${esc(c.title.replace(new RegExp('^'+book+' \\d+:\\s*'),''))}</a>`).join('')}</nav></section>`;
  return {book,chapters,html:index+chapters.map(c=>c.html).join('\n'),words:chapters.reduce((n,c)=>n+c.words,0)};

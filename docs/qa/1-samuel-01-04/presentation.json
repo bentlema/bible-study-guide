@@ -1,0 +1,115 @@
+{
+  "status": "PASS",
+  "browser": "158.0.8127.0",
+  "scope": "Targeted 1 Samuel reading presentation, keyboard chart panning and unchanged print chart sizes",
+  "screenshots": [
+    {
+      "filename": "1-samuel-chapter-index-1440.png",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "sha256": "124d4aade78db5aa5b9931c7aafbeb27b11fcb4bd01f7ac14b3a61f49b8be260"
+    },
+    {
+      "filename": "1-samuel-chapter-1-1440.png",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "sha256": "c6c62d509e7167c2ede29dc72092fdc588924e243b6343efb2d4e66574442356"
+    },
+    {
+      "filename": "1-samuel-chapter-4-1440.png",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "sha256": "e0a9cfebc456e022a34364a6c5063a6ffb5d7a685db16b98af78f9f62f2085e6"
+    },
+    {
+      "filename": "1-samuel-4-kjv-1440.png",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "sha256": "c28002156de9f59844a112b3ec7d80c941b3523c80e183265d172928b366ba51"
+    },
+    {
+      "filename": "1-samuel-chapter-index-390.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "sha256": "59e5a5bf7ee6eeea2027c08f194cc9faf3cb731599cad570529ed8abc916cccb"
+    },
+    {
+      "filename": "1-samuel-chapter-1-390.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "sha256": "95787c8f6baedc168e3aba9362ec4070b12e5261c5f82e715b4c94db0fc11314"
+    },
+    {
+      "filename": "1-samuel-chapter-4-390.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "sha256": "ad46df7e759bdf17f6dd0180c30119cad9106000f18eae736118fa8bfed61c0e"
+    },
+    {
+      "filename": "1-samuel-4-kjv-390.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "sha256": "78f9a0dafc538f5a4363e7606d497671a5f7d416104aacdd58c2a5888d4f05da"
+    }
+  ],
+  "print_comparisons": [
+    {
+      "file": "index.html",
+      "charts": 129,
+      "result": "PASS"
+    },
+    {
+      "file": "Genesis-Study.html",
+      "charts": 23,
+      "result": "PASS"
+    },
+    {
+      "file": "Exodus-Study.html",
+      "charts": 21,
+      "result": "PASS"
+    },
+    {
+      "file": "Leviticus-Study.html",
+      "charts": 32,
+      "result": "PASS"
+    },
+    {
+      "file": "Leviticus-Visual-Atlas.html",
+      "charts": 15,
+      "result": "PASS"
+    }
+  ],
+  "network_attempts": [],
+  "keyboard_pan_1440": {
+    "left": 33,
+    "frame": 1146,
+    "chart": 1360
+  },
+  "keyboard_pan_390": {
+    "left": 13,
+    "frame": 366,
+    "chart": 455
+  },
+  "index_sha256": "aa7b2cb3352c9d334ba58e8bcd9e664370bb8321116ce6819f054f6e5a095449",
+  "limitations": [
+    "Chromium viewport checks; no Safari or physical-device claim.",
+    "Print-media dimensions only; no new PDF produced.",
+    "Screenshot visual review is recorded separately by the reviewer who views them."
+  ]
+}

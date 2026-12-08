@@ -1,0 +1,194 @@
+{
+  "date": "2026-12-07",
+  "timezone": "America/Boise",
+  "starting_main": "13a9636d9db255402c3c6729d8a9c9a6681bea14",
+  "starting_tree": "49776adadae9f9aee56bc88a80fd2e21516f510d",
+  "open_pull_requests": [],
+  "prior_checkpoint_matches_live": true,
+  "initial_workspace": "No checkout or project files existed in this turn workspace before clone. Fresh clone was clean on live main.",
+  "refs": [
+    {
+      "sha": "13a9636d9db255402c3c6729d8a9c9a6681bea14",
+      "ref": "HEAD"
+    },
+    {
+      "sha": "f0adceed3592ce7bbf604e798c92a7acdfc50b95",
+      "ref": "refs/heads/book/04-numbers"
+    },
+    {
+      "sha": "872ece9d612addceff31261c4e722915518db824",
+      "ref": "refs/heads/book/05-deuteronomy"
+    },
+    {
+      "sha": "a187dee10c2ce01bf6b44bade97e4bec50ccd8e8",
+      "ref": "refs/heads/book/06-joshua"
+    },
+    {
+      "sha": "8e727aafd5b540a5d4505eb22ad1fb823f172515",
+      "ref": "refs/heads/book/07-judges"
+    },
+    {
+      "sha": "c0589303b20886b4f4c254c56c6a470e270be1a6",
+      "ref": "refs/heads/book/08-ruth"
+    },
+    {
+      "sha": "2234e00ec48c9dd77e051ad3bc826fce22748272",
+      "ref": "refs/heads/coordinator/pilot-readiness"
+    },
+    {
+      "sha": "d91fe0713c557c0465b465bddb785ab78c256c59",
+      "ref": "refs/heads/docs/painted-atlas-v1"
+    },
+    {
+      "sha": "23898990e1b4afa6c13a8c9d35b6adfae86b0df4",
+      "ref": "refs/heads/integration/review-through-judges"
+    },
+    {
+      "sha": "7c194905e92c1c0fb4e895348d6768eb96f463b6",
+      "ref": "refs/heads/integration/ruth-reader"
+    },
+    {
+      "sha": "13a9636d9db255402c3c6729d8a9c9a6681bea14",
+      "ref": "refs/heads/main"
+    },
+    {
+      "sha": "fc485cb97771868731d108150aee085178c0468a",
+      "ref": "refs/heads/migration/v1.3.0"
+    },
+    {
+      "sha": "cf743a9aaf255922180472240d25d71dcfed70a4",
+      "ref": "refs/heads/reader/through-judges"
+    },
+    {
+      "sha": "d38cb1cd5a2a70f4a9089702cfab9b67cdf1c30c",
+      "ref": "refs/heads/tooling/numbers-html-pilot-01-04"
+    },
+    {
+      "sha": "65dd1aba10f92d595a2d646888fa03f2b0986c16",
+      "ref": "refs/heads/tooling/numbers-pilot-scripture-navigation-01-04"
+    },
+    {
+      "sha": "fe4e410b89faf5182616017880c99a3a4f230ba0",
+      "ref": "refs/heads/visual-bible/01-genesis"
+    },
+    {
+      "sha": "6a33da2585bac5bcfc4f312f2af7f71bfa387742",
+      "ref": "refs/heads/visual-bible/02-exodus"
+    },
+    {
+      "sha": "f030af18721321b6ae28bea66e6760925206d0ff",
+      "ref": "refs/heads/visual-bible/03-leviticus"
+    },
+    {
+      "sha": "d52dff8d2b8946dbfdb7183ae04335e6bdf7907d",
+      "ref": "refs/heads/visual-bible/04-numbers"
+    },
+    {
+      "sha": "3e08cd942177269bb2c4f1927bed7f5117b96166",
+      "ref": "refs/heads/visual-bible/05-deuteronomy"
+    },
+    {
+      "sha": "fc485cb97771868731d108150aee085178c0468a",
+      "ref": "refs/pull/1/head"
+    },
+    {
+      "sha": "2234e00ec48c9dd77e051ad3bc826fce22748272",
+      "ref": "refs/pull/2/head"
+    },
+    {
+      "sha": "d91fe0713c557c0465b465bddb785ab78c256c59",
+      "ref": "refs/pull/3/head"
+    },
+    {
+      "sha": "23898990e1b4afa6c13a8c9d35b6adfae86b0df4",
+      "ref": "refs/pull/4/head"
+    },
+    {
+      "sha": "cf743a9aaf255922180472240d25d71dcfed70a4",
+      "ref": "refs/pull/5/head"
+    },
+    {
+      "sha": "7c194905e92c1c0fb4e895348d6768eb96f463b6",
+      "ref": "refs/pull/6/head"
+    },
+    {
+      "sha": "56433c805834a151bf970dae9e9d2596bd91df5a",
+      "ref": "refs/tags/v1.3.0"
+    },
+    {
+      "sha": "9de1d979154857b741279bcd55511ee9fa8fd272",
+      "ref": "refs/tags/v1.3.0-rebuild-2026-12-04"
+    }
+  ],
+  "worktrees": [
+    {
+      "owner": "/root",
+      "branch": "integration/1-samuel-reader",
+      "worktree": "samuel-integration",
+      "scope": [
+        "docs/qa/1-samuel-01-04/*",
+        "docs/handoffs/00-coordination.md",
+        "docs/handoffs/Bible-Study-Guide-After-1-Samuel-01-04-Review.txt",
+        "docs/PROJECT-CONTEXT.md",
+        "docs/STATUS.md",
+        "docs/WORKFLOW.md",
+        "docs/CHAPTER-EXPANSION-PRIORITY.md",
+        "docs/CHAPTER-STUDIES.md",
+        "source/PROJECT-PLAN.md",
+        "index.html",
+        "README.html",
+        "README.md",
+        "assets/guide-data.js",
+        "source/data/books.json",
+        "source/data/reading-plan.json",
+        "manifest.json",
+        "Genesis-Study.html",
+        "Exodus-Study.html",
+        "Leviticus-Study.html"
+      ]
+    },
+    {
+      "owner": "/root/samuel_author",
+      "reviewer": "/root/samuel_review",
+      "branch": "book/09-1-samuel",
+      "worktree": "samuel-author",
+      "scope": [
+        "source/1-samuel-chapters/01.md",
+        "source/1-samuel-chapters/02.md",
+        "source/1-samuel-chapters/03.md",
+        "source/1-samuel-chapters/04.md",
+        "source/data/1-samuel-audit-01-04.json",
+        "source/data/research-1-samuel-01-04.json",
+        "source/data/prophecy-1-samuel-01-04.json",
+        "source/data/artwork-plan-1-samuel-01-04.json",
+        "source/data/visuals-1-samuel-01-04.json",
+        "docs/handoffs/09-1-samuel.md"
+      ]
+    },
+    {
+      "owner": "/root/reader_engineer",
+      "branch": "tooling/partial-book-reader",
+      "worktree": "samuel-reader",
+      "scope": [
+        "source/data/edition-config.json",
+        "source/scripts/edition-config.mjs",
+        "source/scripts/expansion.mjs",
+        "source/scripts/build.mjs",
+        "source/scripts/validate.mjs",
+        "source/scripts/check_offline.mjs",
+        "source/scripts/tests/html-review.test.mjs"
+      ]
+    },
+    {
+      "owner": "/root/samuel_review",
+      "branch": "review/1-samuel-01-04",
+      "worktree": "samuel-review",
+      "scope": [
+        "External independent-review evidence; no author manuscript edits."
+      ]
+    }
+  ],
+  "chapter_boundary": "Complete and independently review 1 Samuel 1\u20134; publish offline HTML; stop before chapter 5.",
+  "preservation": "Original KJV, prior manuscripts/assets, earlier handoff bytes, historical QA, separate Visual Bible/map refs, release and deferred gates are preserved.",
+  "build_scope": "Normal HTML build may update its existing derived metadata and standalone HTML shared status; no canonical register, source corpus or existing artwork changes are intended."
+}

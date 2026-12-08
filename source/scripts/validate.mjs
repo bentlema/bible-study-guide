@@ -8,7 +8,7 @@ import crypto from 'node:crypto';
 import {fileURLToPath} from 'node:url';
 import {loadReviewMaterial} from './html-review.mjs';
 import {createResolver} from './scripture.mjs';
-import {EDITION,EDITION_DATE,KJV_SHA256,EXPANDED_BOOKS,HTML_REVIEW_BOOKS,REQUIRED_HTML,REQUIRED_PDFS,ARTWORK_REVIEWS,chapterFilename} from './edition-config.mjs';
+import {EDITION,EDITION_DATE,KJV_SHA256,EXPANDED_BOOKS,HTML_REVIEW_BOOKS,getHTMLReviewChapters,REQUIRED_HTML,REQUIRED_PDFS,ARTWORK_REVIEWS,chapterFilename} from './edition-config.mjs';
 
 const ROOT=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'../..');
 const DATA=path.join(ROOT,'source/data');
@@ -398,7 +398,10 @@ for(const cssFile of linkedCSS){
 requireThat(missingLocalFiles.size===0,'Missing local references: '+[...missingLocalFiles].join(', '),'html');
 const illustrationCounts={};
 const bookSlugFor=book=>books.find(row=>row.name===book).slug;
-const reviewPaintings=HTML_REVIEW_BOOKS.flatMap(book=>loadReviewMaterial(ROOT,bookSlugFor(book)).paintings);
+const reviewPaintings=HTML_REVIEW_BOOKS.flatMap(book=>{
+  const selected=getHTMLReviewChapters(book,D.chapters[D.books.indexOf(book)]);
+  return loadReviewMaterial(ROOT,bookSlugFor(book)).paintings.filter(painting=>selected.includes(painting.chapter));
+});
 for(const name of ['index.html',...EXPANDED_BOOKS.map(book=>book.html)]){
   const doc=readDocument(path.join(ROOT,name));if(!doc)continue;
   const figures=doc.nodes.filter(n=>n.tag==='figure'&&hasClass(n,'opening-art'));
@@ -434,12 +437,15 @@ for(const name of ['index.html',...EXPANDED_BOOKS.map(book=>book.html)]){
     requireThat(doc.ids.has(slug+'-chapter-'+chapter),name+' is missing the '+book+' '+chapter+' article anchor.','html');
   }
   if(!standalone)for(const book of HTML_REVIEW_BOOKS){
-    const bookSlug=bookSlugFor(book), count=D.chapters[D.books.indexOf(book)];
+    const bookSlug=bookSlugFor(book), selected=getHTMLReviewChapters(book,D.chapters[D.books.indexOf(book)]);
     const articles=doc.nodes.filter(n=>n.tag==='article'&&n.attrs['data-study-book']===book);
     const chapterIndex=doc.nodes.find(n=>n.attrs.id===bookSlug+'-chapter-index');
-    requireThat(articles.length===count&&chapterIndex,name+' must include the complete HTML chapter index and studies for '+book+'.','html');
-    const choices=new Set(doc.nodes.filter(n=>n.tag==='a'&&descendant(n,chapterIndex)).map(n=>n.attrs.href));
-    for(let chapter=1;chapter<=count;chapter++){
+    requireThat(articles.length===selected.length&&chapterIndex,name+' must include exactly the registered HTML chapter studies for '+book+'.','html');
+    const toc=doc.nodes.find(n=>hasClass(n,'chapter-toc')&&descendant(n,chapterIndex));
+    const links=doc.nodes.filter(n=>n.tag==='a'&&descendant(n,toc));
+    const choices=new Set(links.map(n=>n.attrs.href));
+    requireThat(links.length===selected.length&&choices.size===selected.length,name+' must index exactly the registered chapter studies for '+book+'.','html');
+    for(const chapter of selected){
       const id=bookSlug+'-chapter-'+chapter, article=articles.find(n=>n.attrs.id===id);
       requireThat(choices.has('#'+id)&&article?.attrs['data-chapter']===String(chapter)&&
         ancestor(article,n=>n.attrs['data-book']===book),name+' lacks the indexed study in its book: '+id,'html');

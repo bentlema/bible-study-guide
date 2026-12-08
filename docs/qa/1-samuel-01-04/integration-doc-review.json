@@ -1,0 +1,231 @@
+{
+  "reviewer": "/root/samuel_review",
+  "date": "2026-12-07",
+  "timezone": "America/Boise",
+  "status": "PASS",
+  "scope": "Independent review of current integration documentation and its source/runtime evidence, without modifying coordinator files. Complete earlier shared-document bodies were checked for exact preservation; their historical assertions were not reclassified as new current evidence.",
+  "starting_main": "13a9636d9db255402c3c6729d8a9c9a6681bea14",
+  "integration_head_before_document_commit": "9dafdfaf82e875cf5f8479f9ca1b4e36442ac0f5",
+  "source_publication": {
+    "commit": "82fd4a45fa6d66ad7323b6fbf870a0f879249619",
+    "parent": "13a9636d9db255402c3c6729d8a9c9a6681bea14",
+    "tree": "96b2f30b49f0ef27a7eaf688f7ea7c6612beccae",
+    "ten_reviewed_blob_and_sha256_matches": true
+  },
+  "counts": {
+    "chapter_studies": 240,
+    "books_with_studies": 9,
+    "new_assigned_verses": 107,
+    "new_manuscript_words": 11423,
+    "new_study_questions": 32,
+    "new_source_files": 10,
+    "focused_manuscript_and_fragment_inputs": 9,
+    "separately_bound_handoff": 1
+  },
+  "findings": [
+    {
+      "id": "1SA-DOC-001",
+      "severity": "minor",
+      "location": "Current prefixes of docs/PROJECT-CONTEXT.md and docs/STATUS.md; section 5 of the current coordinator handoff",
+      "observation": "Initial wording said the focused validator and independent reviewer covered the same ten files, although the validator reads the nine manuscript/fragment inputs and the handoff is separately identity-bound.",
+      "correction": "The revised documents explicitly distinguish the ten-file editorial review, nine structural source inputs and separately bound handoff.",
+      "resolution": "Corrected and verified against bound-files.json, validation.json and independent-review.json.",
+      "readback": true
+    }
+  ],
+  "unresolved_findings": 0,
+  "document_checks": [
+    "All four new study titles and paths match the reviewed manuscripts. The Markdown index contains 240 existing chapter-source links, with only 1 Samuel 1\u20134 added to its new partial-book section.",
+    "The current counts distinguish the working 240-study HTML reader from the 117-study illustrated 1.3.0 edition. Four paintings and two charts remain plans; seven register records remain proposals.",
+    "Current task stops before chapter 5. The next prompt authorizes only 1 Samuel 5\u20138 upon Mark\u2019s resumption, extends the study selection to 1\u20138, retains all 31 KJV chapters, requires fresh inspection/review/publication and stops before chapter 9.",
+    "The existing 130% shared chart default, panning and print dimensions are preserved. Historical navigation acceptance, visual/map ownership, full teacher-series comparisons, private-copy gaps, PDF and release stages retain separate scopes.",
+    "All relative links in the reviewed new current prefixes, README and chapter index resolve. The expected runtime evidence files now exist; no future test was accepted merely because an earlier draft described it."
+  ],
+  "preservation": {
+    "prefix_preservation": {
+      "docs/PROJECT-CONTEXT.md": {
+        "baseline_bytes": 72502,
+        "current_bytes": 74143,
+        "baseline_sha256": "9edfe28780cc70e21eaeb65440546923f18cc99d696e2606c80e91a9bc014e1b",
+        "exact_suffix_preserved": true,
+        "current_sha256": "560480028b5b62c4ff526aae34c8d024756fcf65b72ff53f6f1ad22d23168bc7"
+      },
+      "docs/STATUS.md": {
+        "baseline_bytes": 74798,
+        "current_bytes": 76433,
+        "baseline_sha256": "46436f9d73387255780bebabf9453be588031317916db34615a046bd0ffbeaa5",
+        "exact_suffix_preserved": true,
+        "current_sha256": "64c7364638b2b7d93bb38f71d10251b4c290683a81c005a1622460c5446ad43c"
+      },
+      "docs/WORKFLOW.md": {
+        "baseline_bytes": 37381,
+        "current_bytes": 39204,
+        "baseline_sha256": "e1f5ba3ded4c134693c28c08337d05bb413e2a3daa01ef076132cda058415c9c",
+        "exact_suffix_preserved": true,
+        "current_sha256": "b88fc17e77dfc5cbdaa14417fa2ce25658bf954683e3f9de17b9f4e77cfc64d5"
+      },
+      "docs/CHAPTER-EXPANSION-PRIORITY.md": {
+        "baseline_bytes": 15521,
+        "current_bytes": 16168,
+        "baseline_sha256": "e7a89acec2a5d6160d4e68f529952e5d53e5066e50ce43607e88a5612dd2b32e",
+        "exact_suffix_preserved": true,
+        "current_sha256": "427b1df7da6c77a68f327bdb64823c0ace802e1d307533ee49a957b19d872290"
+      },
+      "source/PROJECT-PLAN.md": {
+        "baseline_bytes": 29369,
+        "current_bytes": 30337,
+        "baseline_sha256": "696329eefca7c1111df8c65e2ff66b14052d5dd840320e1b5ad899d9258e49f3",
+        "exact_suffix_preserved": true,
+        "current_sha256": "70e8e453a1361837d57998d1231523189934df1459f38a6053d34f4808f5e74b"
+      },
+      "docs/handoffs/00-coordination.md": {
+        "baseline_bytes": 184201,
+        "current_bytes": 188712,
+        "baseline_sha256": "c8cb3f8d5ebe5b9c2f77a472ee9adbd1e911f400ed2056b1d56bfc1d9531d9bc",
+        "exact_suffix_preserved": true,
+        "current_sha256": "db695a5eaf0a059dfd88407823c76a63eb3a52608f6b7546ac5c68b8aaa579bf"
+      }
+    },
+    "prior_handoffs_count": 18,
+    "prior_handoff_mismatches": [],
+    "source_commit_parent_tree": [
+      "82fd4a45fa6d66ad7323b6fbf870a0f879249619",
+      "13a9636d9db255402c3c6729d8a9c9a6681bea14",
+      "96b2f30b49f0ef27a7eaf688f7ea7c6612beccae"
+    ],
+    "reviewed_source_mismatches": [],
+    "chapter_index_sources": 240
+  },
+  "runtime_evidence_checks": {
+    "source_to_html": {
+      "status": "PASS",
+      "matched_studies": 240,
+      "input_identities_rechecked": 278,
+      "mismatches": 0
+    },
+    "offline": {
+      "status": "PASS",
+      "documents": 7,
+      "document_and_reading_asset_hashes_match": true,
+      "desktop": [
+        1440,
+        1000
+      ],
+      "mobile": [
+        390,
+        844
+      ],
+      "errors_or_external_requests": 0
+    },
+    "charts": {
+      "placements_each_viewport": 220,
+      "screen_measurements": 440,
+      "print_comparison_count": 220,
+      "keyboard_panning_reported_at_widths": [
+        1440,
+        390
+      ]
+    },
+    "screenshots": {
+      "recorded": 8,
+      "all_file_digests_match": true,
+      "visual_inspector": "/root",
+      "reviewer_scope": "Verified identity and recorded review scope; this documentation review does not claim a second independent inspection of the eight screenshots."
+    },
+    "source_validator": "PASS; source mode, not PDF/release acceptance"
+  },
+  "reviewed_evidence_files": {
+    "docs/qa/1-samuel-01-04/reader.json": {
+      "sha256": "94e8c61eb07745fa82b99910d6ca62f330911d3d1a48341d020ca0febe082ec3",
+      "bytes": 5607
+    },
+    "docs/qa/1-samuel-01-04/source-to-html.json": {
+      "sha256": "32386f9a4b700c29035cb917bca592f1692806e313764884e282edd88d8528c6",
+      "bytes": 139560
+    },
+    "docs/qa/1-samuel-01-04/offline-report.json": {
+      "sha256": "fc5f0b6414037f06b74adfa902e013af83d4276f96db400c6e083404c9bb59ac",
+      "bytes": 23504
+    },
+    "docs/qa/1-samuel-01-04/presentation.json": {
+      "sha256": "c33a50fee53016fc3ce9dd9184bb1357a3a36930d46b446709913731b5ed9693",
+      "bytes": 2935
+    },
+    "docs/qa/1-samuel-01-04/source-validation.json": {
+      "sha256": "141242b1d07fabb8d9ccc4f6393757b56dc22c660d2d65125e652af4326e798c",
+      "bytes": 4928
+    },
+    "docs/qa/1-samuel-01-04/bound-files.json": {
+      "sha256": "eac0c41e9603705807357c52d8004866feb357a3ea9363cbc5d58146829573f7",
+      "bytes": 3881
+    },
+    "docs/qa/1-samuel-01-04/independent-review.json": {
+      "sha256": "95107b106534820c024addb6239e90ae6abdb2dd36781a96567849f668c1580e",
+      "bytes": 12308
+    },
+    "docs/qa/1-samuel-01-04/validation.json": {
+      "sha256": "f01562233e57692bf7eaa5d4119a038297e797b8504c6f7e6cf5c9b17dae715a",
+      "bytes": 4223
+    }
+  },
+  "final_document_files": {
+    "docs/PROJECT-CONTEXT.md": {
+      "git_blob": "8a454b515a90473b93d2624d30936d62f8b267dd",
+      "sha256": "560480028b5b62c4ff526aae34c8d024756fcf65b72ff53f6f1ad22d23168bc7",
+      "bytes": 74143
+    },
+    "docs/STATUS.md": {
+      "git_blob": "a48ea3ca2341b689edc282b45327c114d523d2bb",
+      "sha256": "64c7364638b2b7d93bb38f71d10251b4c290683a81c005a1622460c5446ad43c",
+      "bytes": 76433
+    },
+    "docs/WORKFLOW.md": {
+      "git_blob": "a1afa08170d499deb2d56b603f3a71853eecc93d",
+      "sha256": "b88fc17e77dfc5cbdaa14417fa2ce25658bf954683e3f9de17b9f4e77cfc64d5",
+      "bytes": 39204
+    },
+    "docs/CHAPTER-EXPANSION-PRIORITY.md": {
+      "git_blob": "3249a89eb2a2c2d5829debe9fb29f67ee70e5790",
+      "sha256": "427b1df7da6c77a68f327bdb64823c0ace802e1d307533ee49a957b19d872290",
+      "bytes": 16168
+    },
+    "source/PROJECT-PLAN.md": {
+      "git_blob": "fd57d28738ad5e1d4e477bfed1eb682839f14414",
+      "sha256": "70e8e453a1361837d57998d1231523189934df1459f38a6053d34f4808f5e74b",
+      "bytes": 30337
+    },
+    "docs/handoffs/00-coordination.md": {
+      "git_blob": "724a684e066dcb354cc154704abec8f48ac1a881",
+      "sha256": "db695a5eaf0a059dfd88407823c76a63eb3a52608f6b7546ac5c68b8aaa579bf",
+      "bytes": 188712
+    },
+    "README.md": {
+      "git_blob": "43eaa7eda34ef04f3a255db171fc35a58fe03eda",
+      "sha256": "5241c8668926d9954ffc9c317643240b1c6db837b5ffa5fc87f51e2932dc1ffd",
+      "bytes": 11104
+    },
+    "docs/CHAPTER-STUDIES.md": {
+      "git_blob": "14d9eb791ad99215d6b0486d258abc10754f8b96",
+      "sha256": "8df81ec92b84ed4970bc50887231ad29163142a0d68fb67d73ad89cc415d766d",
+      "bytes": 23577
+    },
+    "docs/handoffs/Bible-Study-Guide-After-1-Samuel-01-04-Review.txt": {
+      "git_blob": "47a838747dc18c6e1fc4f344cd6088667ac1c8df",
+      "sha256": "d99cad4098ae4af412784eb70b7b6fc2f18db5d3c5655f6974e62494628393ad",
+      "bytes": 3159
+    }
+  },
+  "limitations": [
+    "This record precedes the containing documentation commit and final merge. The coordinator must verify the published full tree, PR outcome and final main reader identities separately.",
+    "No new PDF, artwork-generation acceptance, complete teacher comparison, historical navigation acceptance or private backup closure is asserted."
+  ],
+  "final_wording_readback": {
+    "file": "docs/qa/1-samuel-01-04/reader.json",
+    "fields": [
+      "visual_review.scope",
+      "next_range"
+    ],
+    "observation": "Read back the spacing and grammar cleanup: chapters 1 and 4, chapter 4 Scripture modal, desktop and mobile; next range 1 Samuel 5\u20138 after Mark resumes, stop before chapter 9, no chapter 5 manuscript written. The wording retains the reviewed scope and stopping boundaries.",
+    "result": "PASS; updated only this evidence-file identity. No unchanged source/runtime checks were rerun."
+  }
+}

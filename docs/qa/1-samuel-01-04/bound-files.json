@@ -1,0 +1,72 @@
+{
+  "assignment": "1 Samuel 1\u20134",
+  "base": "13a9636d9db255402c3c6729d8a9c9a6681bea14",
+  "owner": "/root/samuel_author",
+  "reviewer": "/root/samuel_review",
+  "local_reviewed_source_commit": "c0707783d0b9a6e583511ac9cb0eeea4cf8412dd",
+  "local_reviewed_source_tree": "96b2f30b49f0ef27a7eaf688f7ea7c6612beccae",
+  "validator_file": "source/scripts/validate-pilot.mjs",
+  "validator_git_blob": "875d460d2803f919effd137461c8fbdabeea4268",
+  "validator_sha256": "7570968a9635ed95c0386bcca1116672a3a670a9329fc4019c3267b072928c62",
+  "validator_command": "node <verified-main>/source/scripts/validate-pilot.mjs --root <isolated-1-samuel-worktree> --book \"1 Samuel\" --chapters 1-4 --report-dir <outside-checkouts>",
+  "validator_result": "PASS",
+  "validator_report_sha256": "f01562233e57692bf7eaa5d4119a038297e797b8504c6f7e6cf5c9b17dae715a",
+  "validation_binding": "The coordinator rechecked all ten final SHA-256 and Git blobs against independent review after running the unchanged starting-main validator. All nine structural source inputs match validator identities; the complete book handoff is bound separately as the tenth reviewed file.",
+  "review_evidence_sha256": "95107b106534820c024addb6239e90ae6abdb2dd36781a96567849f668c1580e",
+  "final_files": {
+    "source/1-samuel-chapters/01.md": {
+      "git_blob": "0b37f99c8127aa236cad5851251cc4cbc97ae73a",
+      "sha256": "216d0f0242ea254066a60256887a08d02be77d6607477acad7fa36368e982935",
+      "bytes": 16400
+    },
+    "source/1-samuel-chapters/02.md": {
+      "git_blob": "8f8359886f4ca8cf70129cfcaa1a2dceebfc087d",
+      "sha256": "e35ad3cca571c75be63e233dd804444f2e89f35f8d2c4a918e52de5964da760e",
+      "bytes": 18635
+    },
+    "source/1-samuel-chapters/03.md": {
+      "git_blob": "bd6207e70790c56f51790233bc7ec3885ed81825",
+      "sha256": "8a4cdada218eb1be54a7b34ce1caad4703451eb233a6e91ac7054ae178a00f16",
+      "bytes": 17202
+    },
+    "source/1-samuel-chapters/04.md": {
+      "git_blob": "a2165594a38e173b089fba9fecb4116b0ede268e",
+      "sha256": "178672996a49250f632491b2aaba32c359287c81497f018c0d8bc3401e6bd8a6",
+      "bytes": 18460
+    },
+    "source/data/1-samuel-audit-01-04.json": {
+      "git_blob": "07c45103fed113051656e8a759a04f2c667daf5d",
+      "sha256": "18ba637792315edf0e5dee4b7755d35184241ec44f577932d6091ebebb06fa1d",
+      "bytes": 23520
+    },
+    "source/data/research-1-samuel-01-04.json": {
+      "git_blob": "5c4b915e44e39eb1e4f07720f1bb0e234f2cc4c2",
+      "sha256": "520afe68682bf4347c6f0a573a8dc9c48d02736b52c93f0e1cf1feb1e389c076",
+      "bytes": 3475
+    },
+    "source/data/prophecy-1-samuel-01-04.json": {
+      "git_blob": "6f99e247c117ec3f48ac2e4c3cb8beeda1eec264",
+      "sha256": "b5781df8bddfd85d804b6d4aef61f518f35d9b2c24d79db531ac1e5813e34af1",
+      "bytes": 6653
+    },
+    "source/data/artwork-plan-1-samuel-01-04.json": {
+      "git_blob": "867574bafb220cb53c878c6c5d26d15401a567ef",
+      "sha256": "2de7776e430beaf31081baf48dbf43a1d77708d44bd718f794b5c529905574e8",
+      "bytes": 8470
+    },
+    "source/data/visuals-1-samuel-01-04.json": {
+      "git_blob": "999b5a0889695245006fd8c3df4ef349efef6a95",
+      "sha256": "44d2e4dfed4042de371103cd246a3e3c3e59f050c2f05be16fca645f6b04b93f",
+      "bytes": 2757
+    },
+    "docs/handoffs/09-1-samuel.md": {
+      "git_blob": "0336c9c129cf9337284dd30c1b4f04261d109964",
+      "sha256": "f4fbbb23840d1ec81a3b0cc7fcaeb0489715e9597b44691ed465ff5bd903ea3d",
+      "bytes": 6349
+    }
+  },
+  "published_source_commit": "82fd4a45fa6d66ad7323b6fbf870a0f879249619",
+  "published_source_parent": "13a9636d9db255402c3c6729d8a9c9a6681bea14",
+  "published_source_tree": "96b2f30b49f0ef27a7eaf688f7ea7c6612beccae",
+  "publication_binding": "Fetched the actual published book branch and verified its parent, full tree and all ten Git blobs against the exact reviewed local sibling; integrated bytes also match every SHA-256."
+}
