@@ -1,0 +1,418 @@
+{
+  "schema_version": 1,
+  "scope": "Read-only GitHub live-state audit for 1 Samuel 5–8 continuation",
+  "main_sha": "394a352093d525b9b129cdfc1e8ba74f4a4f1bbe",
+  "open_pr_count": 0,
+  "branches": [
+    {
+      "name": "book/04-numbers",
+      "sha": "f0adceed3592ce7bbf604e798c92a7acdfc50b95",
+      "status": "behind",
+      "ahead_by": 0,
+      "behind_by": 60,
+      "changed_paths": []
+    },
+    {
+      "name": "book/05-deuteronomy",
+      "sha": "872ece9d612addceff31261c4e722915518db824",
+      "status": "behind",
+      "ahead_by": 0,
+      "behind_by": 60,
+      "changed_paths": []
+    },
+    {
+      "name": "book/06-joshua",
+      "sha": "a187dee10c2ce01bf6b44bade97e4bec50ccd8e8",
+      "status": "behind",
+      "ahead_by": 0,
+      "behind_by": 63,
+      "changed_paths": []
+    },
+    {
+      "name": "book/07-judges",
+      "sha": "8e727aafd5b540a5d4505eb22ad1fb823f172515",
+      "status": "behind",
+      "ahead_by": 0,
+      "behind_by": 47,
+      "changed_paths": []
+    },
+    {
+      "name": "book/08-ruth",
+      "sha": "c0589303b20886b4f4c254c56c6a470e270be1a6",
+      "status": "behind",
+      "ahead_by": 0,
+      "behind_by": 5,
+      "changed_paths": []
+    },
+    {
+      "name": "book/09-1-samuel",
+      "sha": "82fd4a45fa6d66ad7323b6fbf870a0f879249619",
+      "status": "behind",
+      "ahead_by": 0,
+      "behind_by": 2,
+      "changed_paths": []
+    },
+    {
+      "name": "coordinator/pilot-readiness",
+      "sha": "2234e00ec48c9dd77e051ad3bc826fce22748272",
+      "status": "behind",
+      "ahead_by": 0,
+      "behind_by": 74,
+      "changed_paths": []
+    },
+    {
+      "name": "docs/painted-atlas-v1",
+      "sha": "d91fe0713c557c0465b465bddb785ab78c256c59",
+      "status": "behind",
+      "ahead_by": 0,
+      "behind_by": 51,
+      "changed_paths": []
+    },
+    {
+      "name": "integration/review-through-judges",
+      "sha": "23898990e1b4afa6c13a8c9d35b6adfae86b0df4",
+      "status": "behind",
+      "ahead_by": 0,
+      "behind_by": 10,
+      "changed_paths": []
+    },
+    {
+      "name": "integration/ruth-reader",
+      "sha": "7c194905e92c1c0fb4e895348d6768eb96f463b6",
+      "status": "behind",
+      "ahead_by": 0,
+      "behind_by": 4,
+      "changed_paths": []
+    },
+    {
+      "name": "integration/1-samuel-reader",
+      "sha": "473c82bbf37a3d0d5670ea4eca6a51418a0dc345",
+      "status": "behind",
+      "ahead_by": 0,
+      "behind_by": 1,
+      "changed_paths": []
+    },
+    {
+      "name": "main",
+      "sha": "394a352093d525b9b129cdfc1e8ba74f4a4f1bbe",
+      "status": "main",
+      "ahead_by": 0,
+      "behind_by": 0,
+      "changed_paths": []
+    },
+    {
+      "name": "migration/v1.3.0",
+      "sha": "fc485cb97771868731d108150aee085178c0468a",
+      "status": "behind",
+      "ahead_by": 0,
+      "behind_by": 77,
+      "changed_paths": []
+    },
+    {
+      "name": "reader/through-judges",
+      "sha": "cf743a9aaf255922180472240d25d71dcfed70a4",
+      "status": "behind",
+      "ahead_by": 0,
+      "behind_by": 7,
+      "changed_paths": []
+    },
+    {
+      "name": "tooling/numbers-html-pilot-01-04",
+      "sha": "d38cb1cd5a2a70f4a9089702cfab9b67cdf1c30c",
+      "status": "behind",
+      "ahead_by": 0,
+      "behind_by": 62,
+      "changed_paths": []
+    },
+    {
+      "name": "tooling/numbers-pilot-scripture-navigation-01-04",
+      "sha": "65dd1aba10f92d595a2d646888fa03f2b0986c16",
+      "status": "diverged",
+      "ahead_by": 1,
+      "behind_by": 60,
+      "changed_paths": [
+        "source/pilots/pilot.css",
+        "source/scripts/build-pilot.mjs",
+        "source/scripts/check-pilot-offline.mjs",
+        "source/scripts/tests/build-pilot.test.mjs"
+      ]
+    },
+    {
+      "name": "visual-bible/01-genesis",
+      "sha": "fe4e410b89faf5182616017880c99a3a4f230ba0",
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 57,
+      "changed_paths": [
+        "assets/visual-bible/candidates/genesis/genesis-005-v006-v017-0d8da982-viewing.jpg",
+        "docs/handoffs/visual-bible-01-genesis.md",
+        "docs/visual-bible/candidates/genesis/genesis-005-v006-v017-0d8da982.json"
+      ]
+    },
+    {
+      "name": "visual-bible/02-exodus",
+      "sha": "6a33da2585bac5bcfc4f312f2af7f71bfa387742",
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 58,
+      "changed_paths": [
+        "docs/handoffs/visual-bible-02-exodus.md",
+        "source/visual-bible/reuse-exodus.json"
+      ]
+    },
+    {
+      "name": "visual-bible/03-leviticus",
+      "sha": "f030af18721321b6ae28bea66e6760925206d0ff",
+      "status": "diverged",
+      "ahead_by": 1,
+      "behind_by": 58,
+      "changed_paths": [
+        "docs/handoffs/visual-bible-03-leviticus.md"
+      ]
+    },
+    {
+      "name": "visual-bible/04-numbers",
+      "sha": "d52dff8d2b8946dbfdb7183ae04335e6bdf7907d",
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 57,
+      "changed_paths": [
+        "docs/handoffs/visual-bible-04-numbers.md",
+        "docs/visual-bible/numbers-scene-inventory-01.json"
+      ]
+    },
+    {
+      "name": "visual-bible/05-deuteronomy",
+      "sha": "3e08cd942177269bb2c4f1927bed7f5117b96166",
+      "status": "diverged",
+      "ahead_by": 2,
+      "behind_by": 57,
+      "changed_paths": [
+        "assets/paintings/deuteronomy-01.jpg",
+        "assets/paintings/deuteronomy-02.jpg",
+        "assets/paintings/deuteronomy-03.jpg",
+        "assets/paintings/deuteronomy-04.jpg",
+        "assets/visual-bible/originals/deuteronomy-001-v006-v008.png.part-001",
+        "assets/visual-bible/originals/deuteronomy-001-v006-v008.png.part-002",
+        "assets/visual-bible/paintings/deuteronomy-001-v006-v008.jpg",
+        "docs/handoffs/visual-bible-05-deuteronomy.md",
+        "source/visual-bible/staging/deuteronomy/artwork-batch-01.json",
+        "source/visual-bible/staging/deuteronomy/scene-plan.json"
+      ]
+    }
+  ],
+  "pull_requests": [
+    {
+      "number": 7,
+      "state": "closed",
+      "title": "Publish reviewed 1 Samuel 1–4 in the offline guide",
+      "merged_at": "2026-12-08T01:48:23Z",
+      "head": "integration/1-samuel-reader",
+      "head_sha": "473c82bbf37a3d0d5670ea4eca6a51418a0dc345",
+      "base": "main",
+      "merge_commit_sha": "394a352093d525b9b129cdfc1e8ba74f4a4f1bbe"
+    },
+    {
+      "number": 6,
+      "state": "closed",
+      "title": "Publish Ruth 1–4 and enlarge SVG charts in the offline guide",
+      "merged_at": "2026-12-08T01:20:13Z",
+      "head": "integration/ruth-reader",
+      "head_sha": "7c194905e92c1c0fb4e895348d6768eb96f463b6",
+      "base": "main",
+      "merge_commit_sha": "13a9636d9db255402c3c6729d8a9c9a6681bea14"
+    },
+    {
+      "number": 5,
+      "state": "closed",
+      "title": "Make all 232 chapter studies through Judges readable in the offline guide",
+      "merged_at": "2026-12-08T00:44:04Z",
+      "head": "reader/through-judges",
+      "head_sha": "cf743a9aaf255922180472240d25d71dcfed70a4",
+      "base": "main",
+      "merge_commit_sha": "7e77aeea8b794440155fd67cbdf4843edf5e19eb"
+    },
+    {
+      "number": 4,
+      "state": "closed",
+      "title": "Collect the reviewed Genesis–Judges chapter studies on main",
+      "merged_at": "2026-12-07T23:19:13Z",
+      "head": "integration/review-through-judges",
+      "head_sha": "23898990e1b4afa6c13a8c9d35b6adfae86b0df4",
+      "base": "main",
+      "merge_commit_sha": "cb48b0ed376b6fe8698743b101c816b92897124d"
+    },
+    {
+      "number": 3,
+      "state": "closed",
+      "title": "Preserve approved Painted Atlas v1 map style and reference",
+      "merged_at": "2026-12-07T23:14:22Z",
+      "head": "docs/painted-atlas-v1",
+      "head_sha": "d91fe0713c557c0465b465bddb785ab78c256c59",
+      "base": "main",
+      "merge_commit_sha": "00591f920c70f1fe9a116a9337f6fd79a685de47"
+    },
+    {
+      "number": 2,
+      "state": "closed",
+      "title": "Validate assigned chapter pilots and preserve edition boundaries",
+      "merged_at": "2026-12-05T03:10:52Z",
+      "head": "coordinator/pilot-readiness",
+      "head_sha": "2234e00ec48c9dd77e051ad3bc826fce22748272",
+      "base": "main",
+      "merge_commit_sha": "954519ecdcd92d25eb2121eedff5fa07a17d6e98"
+    },
+    {
+      "number": 1,
+      "state": "closed",
+      "title": "Migrate verified Bible Study Guide v1.3.0 source and durable project context",
+      "merged_at": "2026-12-05T02:30:16Z",
+      "head": "migration/v1.3.0",
+      "head_sha": "fc485cb97771868731d108150aee085178c0468a",
+      "base": "main",
+      "merge_commit_sha": "2d580dc1f0c2f819d7e196d1d40e283d6363155e"
+    }
+  ],
+  "recent_main_commits": [
+    {
+      "sha": "394a352093d525b9b129cdfc1e8ba74f4a4f1bbe",
+      "message": "Merge pull request #7: reviewed 1 Samuel 1–4 offline studies",
+      "committed_at": "2026-12-08T01:48:23Z",
+      "parents": [
+        "13a9636d9db255402c3c6729d8a9c9a6681bea14",
+        "473c82bbf37a3d0d5670ea4eca6a51418a0dc345"
+      ]
+    },
+    {
+      "sha": "473c82bbf37a3d0d5670ea4eca6a51418a0dc345",
+      "message": "Publish reviewed 1 Samuel 1–4 in the offline guide",
+      "committed_at": "2026-12-08T01:47:21Z",
+      "parents": [
+        "82fd4a45fa6d66ad7323b6fbf870a0f879249619"
+      ]
+    },
+    {
+      "sha": "82fd4a45fa6d66ad7323b6fbf870a0f879249619",
+      "message": "Add the four independently reviewed 1 Samuel chapter studies and book records",
+      "committed_at": "2026-12-08T01:41:17Z",
+      "parents": [
+        "13a9636d9db255402c3c6729d8a9c9a6681bea14"
+      ]
+    },
+    {
+      "sha": "13a9636d9db255402c3c6729d8a9c9a6681bea14",
+      "message": "Merge pull request #6 from bentlema/integration/ruth-reader",
+      "committed_at": "2026-12-08T01:20:12Z",
+      "parents": [
+        "7e77aeea8b794440155fd67cbdf4843edf5e19eb",
+        "7c194905e92c1c0fb4e895348d6768eb96f463b6"
+      ]
+    },
+    {
+      "sha": "7c194905e92c1c0fb4e895348d6768eb96f463b6",
+      "message": "Publish the Ruth studies in the offline guide and enlarge SVG charts by 30 percent",
+      "committed_at": "2026-12-08T01:19:38Z",
+      "parents": [
+        "c0589303b20886b4f4c254c56c6a470e270be1a6"
+      ]
+    },
+    {
+      "sha": "c0589303b20886b4f4c254c56c6a470e270be1a6",
+      "message": "Add the four reviewed Ruth chapter studies and book records",
+      "committed_at": "2026-12-08T01:17:19Z",
+      "parents": [
+        "7e77aeea8b794440155fd67cbdf4843edf5e19eb"
+      ]
+    },
+    {
+      "sha": "7e77aeea8b794440155fd67cbdf4843edf5e19eb",
+      "message": "Merge pull request #5 from bentlema/reader/through-judges",
+      "committed_at": "2026-12-08T00:44:04Z",
+      "parents": [
+        "73758d8c532d3d24ed51872046227c2404cedb4e",
+        "cf743a9aaf255922180472240d25d71dcfed70a4"
+      ]
+    },
+    {
+      "sha": "cf743a9aaf255922180472240d25d71dcfed70a4",
+      "message": "Expose all reviewed chapter studies through Judges in the offline HTML guide",
+      "committed_at": "2026-12-08T00:43:29Z",
+      "parents": [
+        "73758d8c532d3d24ed51872046227c2404cedb4e"
+      ]
+    },
+    {
+      "sha": "73758d8c532d3d24ed51872046227c2404cedb4e",
+      "message": "Track the Ruth continuation prompt and main review checkpoint",
+      "committed_at": "2026-12-07T23:32:30Z",
+      "parents": [
+        "cb48b0ed376b6fe8698743b101c816b92897124d"
+      ]
+    },
+    {
+      "sha": "cb48b0ed376b6fe8698743b101c816b92897124d",
+      "message": "Merge reviewed chapter studies through Judges (#4)",
+      "committed_at": "2026-12-07T23:19:13Z",
+      "parents": [
+        "00591f920c70f1fe9a116a9337f6fd79a685de47",
+        "23898990e1b4afa6c13a8c9d35b6adfae86b0df4"
+      ]
+    },
+    {
+      "sha": "23898990e1b4afa6c13a8c9d35b6adfae86b0df4",
+      "message": "Collect every reviewed chapter through Judges for owner review",
+      "committed_at": "2026-12-07T23:18:37Z",
+      "parents": [
+        "00591f920c70f1fe9a116a9337f6fd79a685de47",
+        "f0adceed3592ce7bbf604e798c92a7acdfc50b95",
+        "872ece9d612addceff31261c4e722915518db824",
+        "a187dee10c2ce01bf6b44bade97e4bec50ccd8e8",
+        "8e727aafd5b540a5d4505eb22ad1fb823f172515"
+      ]
+    },
+    {
+      "sha": "00591f920c70f1fe9a116a9337f6fd79a685de47",
+      "message": "Merge approved Painted Atlas map reference and style (#3)",
+      "committed_at": "2026-12-07T23:14:22Z",
+      "parents": [
+        "939416a6136bac92840e316a81ddcf6c2f218fe5",
+        "d91fe0713c557c0465b465bddb785ab78c256c59"
+      ]
+    },
+    {
+      "sha": "d91fe0713c557c0465b465bddb785ab78c256c59",
+      "message": "Resolve Painted Atlas PR against current chapter-study checkpoints",
+      "committed_at": "2026-12-07T23:13:56Z",
+      "parents": [
+        "0183157f789c8561a362081a8da187958d96b794",
+        "939416a6136bac92840e316a81ddcf6c2f218fe5"
+      ]
+    },
+    {
+      "sha": "872ece9d612addceff31261c4e722915518db824",
+      "message": "Publish reviewed Deuteronomy 33–34 chapter studies",
+      "committed_at": "2026-12-07T23:13:30Z",
+      "parents": [
+        "3ef6390e023c70dc50ae67fc18b76659e7638267"
+      ]
+    },
+    {
+      "sha": "f0adceed3592ce7bbf604e798c92a7acdfc50b95",
+      "message": "Publish reviewed Numbers 33–36 chapter studies",
+      "committed_at": "2026-12-07T23:13:06Z",
+      "parents": [
+        "5115cb1bcac866f3822c3890220bc47dd0efee70"
+      ]
+    }
+  ],
+  "limitations": [
+    "Local worktree and dirty-file inspection is recorded separately by coordinator.",
+    "Six historical divergent branches have no open PR; preserve them and their distinct deferred scopes."
+  ],
+  "source_endpoints": [
+    "https://api.github.com/repos/bentlema/bible-study-guide/branches?per_page=100&page=1",
+    "https://api.github.com/repos/bentlema/bible-study-guide/pulls?state=all&per_page=100&page=1&sort=updated&direction=desc",
+    "https://api.github.com/repos/bentlema/bible-study-guide/commits?sha=main&per_page=15&page=1"
+  ],
+  "read_only": true
+}

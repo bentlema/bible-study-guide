@@ -1,0 +1,169 @@
+{
+  "status": "PASS",
+  "reviewer": "/root/live_audit",
+  "author": "/root",
+  "date": "2026-12-07",
+  "timezone": "America/Boise",
+  "scope": "Independent review of final shared continuity documents, chapter index, continuation assignment, reader summary, source binding, preservation summary and prepared PR description; source theology remains under the separate content review.",
+  "baseline_main": "394a352093d525b9b129cdfc1e8ba74f4a4f1bbe",
+  "published_book_commit": "5bc1054c2de1c4265acd2ca5324942a28084fb1a",
+  "published_book_parent": "394a352093d525b9b129cdfc1e8ba74f4a4f1bbe",
+  "published_book_tree": "060007fc33db2befb279b887ad52293de00e51a6",
+  "findings": [
+    {
+      "id": "1SA-05-08-DOC-001",
+      "severity": "minor",
+      "locations": [
+        "docs/PROJECT-CONTEXT.md current prefix",
+        "docs/STATUS.md current prefix"
+      ],
+      "observation": "The phrase every completed study could be read as claiming all 244 study-to-KJV UI routes were clicked. The runtime interaction scope is the eight completed 1 Samuel studies; all 244 have a separate source-to-HTML comparison.",
+      "correction": "Both prefixes now explicitly say all eight completed 1 Samuel studies, their complete KJV chapters and returns.",
+      "disposition": "corrected and independently verified",
+      "readback": true
+    }
+  ],
+  "nonfinding_editorial_adjustments": [
+    "Replaced the awkward singular finding(s) wording with One source finding was in the two current status prefixes and coordinator prefix. Historical bytes were retained."
+  ],
+  "unresolved_findings": 0,
+  "verified_counts": {
+    "new_manuscript_words": 11638,
+    "new_assigned_verses": 72,
+    "new_questions": 32,
+    "source_findings_corrected": 1,
+    "source_findings_unresolved": 0,
+    "total_reader_studies": 244,
+    "reviewed_1_samuel_studies": 8,
+    "canonical_1_samuel_chapters": 31,
+    "canonical_1_samuel_verses_each_viewport": 810,
+    "screen_chart_measurements": 440,
+    "print_chart_comparisons": 220,
+    "screenshots_viewed": 16,
+    "new_painting_plans": 4,
+    "new_chart_plans": 3,
+    "new_register_proposals": 6
+  },
+  "verified_bindings": {
+    "final_source_files": 10,
+    "same_files_in_independent_review": 10,
+    "unchanged_focused_validator_inputs": 9,
+    "source_html_input_hashes": 283,
+    "actual_HTML_hashes": 7,
+    "screenshot_hashes": 16,
+    "implementation_file_hashes": 7
+  },
+  "historical_suffixes": {
+    "docs/PROJECT-CONTEXT.md": {
+      "historical_bytes": 74143,
+      "historical_sha256": "560480028b5b62c4ff526aae34c8d024756fcf65b72ff53f6f1ad22d23168bc7",
+      "preserved_as_exact_suffix": true
+    },
+    "docs/STATUS.md": {
+      "historical_bytes": 76433,
+      "historical_sha256": "64c7364638b2b7d93bb38f71d10251b4c290683a81c005a1622460c5446ad43c",
+      "preserved_as_exact_suffix": true
+    },
+    "docs/WORKFLOW.md": {
+      "historical_bytes": 39204,
+      "historical_sha256": "b88fc17e77dfc5cbdaa14417fa2ce25658bf954683e3f9de17b9f4e77cfc64d5",
+      "preserved_as_exact_suffix": true
+    },
+    "docs/CHAPTER-EXPANSION-PRIORITY.md": {
+      "historical_bytes": 16168,
+      "historical_sha256": "427b1df7da6c77a68f327bdb64823c0ace802e1d307533ee49a957b19d872290",
+      "preserved_as_exact_suffix": true
+    },
+    "source/PROJECT-PLAN.md": {
+      "historical_bytes": 30337,
+      "historical_sha256": "70e8e453a1361837d57998d1231523189934df1459f38a6053d34f4808f5e74b",
+      "preserved_as_exact_suffix": true
+    },
+    "docs/handoffs/00-coordination.md": {
+      "historical_bytes": 188712,
+      "historical_sha256": "db695a5eaf0a059dfd88407823c76a63eb3a52608f6b7546ac5c68b8aaa579bf",
+      "preserved_as_exact_suffix": true
+    },
+    "docs/handoffs/09-1-samuel.md": {
+      "historical_bytes": 6349,
+      "historical_sha256": "f4fbbb23840d1ec81a3b0cc7fcaeb0489715e9597b44691ed465ff5bd903ea3d",
+      "preserved_as_exact_suffix": true
+    }
+  },
+  "scope_observations": [
+    "Current milestone stops before drafting chapter 9; next assignment is 1 Samuel 9\u201312 and stops before chapter 13. No chapter 9 manuscript exists.",
+    "Current source branch publication, parent and full tree are verified. Documents do not name a new already-merged PR; merged main identity and final reader readback remain a required publication step.",
+    "Offline Chromium viewport evidence is kept separate from physical-device, Safari, Firefox and PDF acceptance.",
+    "Four paintings, three charts and six register proposals remain planned/proposed. No new teacher-series comparison, illustrated release, ZIP or private archive acceptance is claimed.",
+    "The shared 130% helper and stylesheet are unchanged; the source metadata correction preserves canonical count 31 while reporting eight available studies.",
+    "PR description accurately distinguishes the initial problem, changed behavior, verified source/runtime scope and remaining separate milestones. Its preservation counts match preservation.json."
+  ],
+  "final_files": {
+    "README.md": {
+      "sha256": "f076e47bdd2797fbc1e47c0de0464c3f729ac49e4869bcc1679f6a880c59c796",
+      "git_blob": "2e4e6eb171ecccd8ace2c6697f93af414abd3e8e",
+      "bytes": 11105
+    },
+    "docs/CHAPTER-STUDIES.md": {
+      "sha256": "ac5d9c6b25dc5703d17e3716f5338c509435adb43e69546fc028a528ba58f479",
+      "git_blob": "84b1aa7f4589a21c04372147236ef001100ba789",
+      "bytes": 23929
+    },
+    "docs/PROJECT-CONTEXT.md": {
+      "sha256": "df096b57608769d6d2b536a408735099ac354015fcabed4270230242646a7f62",
+      "git_blob": "b8c1b5fe2050f40d8791e41f098cf31e428759c1",
+      "bytes": 76037
+    },
+    "docs/STATUS.md": {
+      "sha256": "911e9a9499bc445b93de9c402fc6589bf5218dc05ae104be75b0d38eb236cd35",
+      "git_blob": "216efe6a76c701afa268909fec450c35164b3b56",
+      "bytes": 78321
+    },
+    "docs/WORKFLOW.md": {
+      "sha256": "6dd91e01daeb25985ee670922af31fe55a8264457f871e6ca23586ae0752a2e0",
+      "git_blob": "d3b440d92067b6e950fd08b81b7c5fc41d107267",
+      "bytes": 41314
+    },
+    "docs/CHAPTER-EXPANSION-PRIORITY.md": {
+      "sha256": "13b7aeead7a63ff7581ba9b3e45b7f738562cd9b5a1df9edcf776526909f27d9",
+      "git_blob": "1c6ba554d23fd514bd11bfb5e9a1b24b52b40b30",
+      "bytes": 16844
+    },
+    "source/PROJECT-PLAN.md": {
+      "sha256": "b3f26a7159e8d4e2d4cb0ca4a7e0fa1d2518a11509ce6fcf47d44e52e80d6671",
+      "git_blob": "5fb58557307894daad843c652f9fb086a6396330",
+      "bytes": 31406
+    },
+    "docs/handoffs/00-coordination.md": {
+      "sha256": "c6b3e2e7076d3bc4e8d3d44917ebf53cef1877c0300f38cb03396bb60a052f6e",
+      "git_blob": "98accb177d9b7960d9478914cf44832166fac391",
+      "bytes": 193906
+    },
+    "docs/handoffs/Bible-Study-Guide-After-1-Samuel-05-08-Review.txt": {
+      "sha256": "08ea9fd6a9ac154a6e837823a8e24cf0f38a05d723a0abe9711c01cd14ccf24a",
+      "git_blob": "b40d4b63ef9cceb699eef3c1f58112188a73494d",
+      "bytes": 3436
+    },
+    "docs/qa/1-samuel-05-08/reader.json": {
+      "sha256": "97fb4aac7e1e65e07be6f7c41e0cedf612306e2fbdfea96eae065eda74dcc553",
+      "git_blob": "2b5dbdf44a79ec86e4497363c5aac35e536fdfae",
+      "bytes": 6612
+    },
+    "docs/qa/1-samuel-05-08/bound-files.json": {
+      "sha256": "9cf89a82a9cf7e58317d47b0f572d28c5b6e3fb37e1abc595dd1389f298dd507",
+      "git_blob": "8dc07659b30d29fc48f1520e9e5814588441a57d",
+      "bytes": 4168
+    },
+    "docs/qa/1-samuel-05-08/preservation.json": {
+      "sha256": "0b0317f351568f3a252de661f341429608678476f986b15344dccf44e8ccc100",
+      "git_blob": "9c2a0e1d7c42015e1da59b176c46b19a48f64739",
+      "bytes": 5991
+    }
+  },
+  "prepared_PR_description": {
+    "sha256": "b0ea51e2664ef80f23c794107fcabb80dca244c631722ac720dea41a6bf546e9",
+    "bytes": 2547,
+    "status": "PASS"
+  },
+  "remaining_publication_gate": "Publish reviewed integration with expected head, verify the fresh merged main tree and reader, and recheck the PR queue. This record does not claim that future step has already occurred."
+}

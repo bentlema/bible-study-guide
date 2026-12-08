@@ -1,3 +1,11 @@
+# Review point · 1 Samuel 8
+
+All 244 completed chapter studies through 1 Samuel 8 are available in the working offline HTML. This assignment ends here. Pause for Mark before drafting chapter 9. The next bounded range is 1 Samuel 9–12, recorded but not begun.
+
+The new four-study range covers 72 assigned verses, 11,638 manuscript words and 32 questions. Separate content review and the unchanged focused validator are bound to the same final files. Preserve the earlier 1–4 manuscripts and evidence, the 31-chapter KJV book and the shared 130% SVG default. [Coordinator handoff](handoffs/00-coordination.md) · [Reader verification](qa/1-samuel-05-08/reader.json).
+
+---
+
 # Review point · 1 Samuel 4
 
 All 240 chapter studies through 1 Samuel 4 are now available in the working offline HTML. The current assignment ends here. Pause for Mark’s review before drafting chapter 5; the next bounded range is 1 Samuel 5–8, recorded but not begun.

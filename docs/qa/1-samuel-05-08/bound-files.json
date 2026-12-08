@@ -1,0 +1,73 @@
+{
+  "assignment": "1 Samuel 5\u20138",
+  "base": "394a352093d525b9b129cdfc1e8ba74f4a4f1bbe",
+  "owner": "/root/samuel_author",
+  "reviewer": "/root/samuel_review",
+  "local_reviewed_source_commit": "3093d8f5c59ca46e97fd5f381579b5fb503ee990",
+  "local_reviewed_source_tree": "060007fc33db2befb279b887ad52293de00e51a6",
+  "validator_file": "source/scripts/validate-pilot.mjs",
+  "validator_git_blob": "875d460d2803f919effd137461c8fbdabeea4268",
+  "validator_sha256": "7570968a9635ed95c0386bcca1116672a3a670a9329fc4019c3267b072928c62",
+  "validator_command": "node <verified-starting-main>/source/scripts/validate-pilot.mjs --root <isolated-author-worktree> --book \"1 Samuel\" --chapters 5-8 --report-dir <outside-checkouts>",
+  "validator_result": "PASS",
+  "validator_report_sha256": "c9a683df122fe471ac04701c6bb471961d4dc874e99988add565d556d93e6654",
+  "review_evidence_sha256": "ea9a7f1b15dacb44ddcf95961cee5108a881ef2c6e1e8e9a15399437dbbfa94b",
+  "validation_binding": "All ten final Git blobs, byte lengths and SHA-256 digests match the independent reviewer. The nine manuscript/fragment inputs also match the unchanged focused validator; the complete handoff is the separately bound tenth editorial file. Generic validator pending-stage labels remain unchanged and are not acceptance claims.",
+  "final_files": {
+    "source/1-samuel-chapters/05.md": {
+      "git_blob": "ab02d22a6af0fddc6e2cb75d9313d2513a627360",
+      "sha256": "680a5be7de4ce62bc72ed4b120517073d6cad7f294233c0c8946ff78ea71f96d",
+      "bytes": 16468
+    },
+    "source/1-samuel-chapters/06.md": {
+      "git_blob": "fc1f81e95980719a0d4aad4e8610daf97d0db3c2",
+      "sha256": "3dd2a26dd24d60b519983b657d6b976cbf9fba6d4dd7b5dc4b7e09f5b1680f5c",
+      "bytes": 18457
+    },
+    "source/1-samuel-chapters/07.md": {
+      "git_blob": "2c61399efe9f29d283d259b744d9ca08e9d78bdb",
+      "sha256": "dea559c5bbd85c197b1ae962d5ffacf8cbd648fb070d9dc4b6d94443d566c281",
+      "bytes": 18166
+    },
+    "source/1-samuel-chapters/08.md": {
+      "git_blob": "5ea20b1cf00fb07f9b96b6ec79240516b9dc8ca9",
+      "sha256": "b7d5f805a30b5dff7173ef1a959845350e2d69f6e6877ad1ac88cab5f745e48a",
+      "bytes": 19619
+    },
+    "source/data/1-samuel-audit-05-08.json": {
+      "git_blob": "0acc508a6d18a3e621f597744807f3a9a32cccf9",
+      "sha256": "60e7c2a8f6c428fd363523f4287c4e74e6b16c3dc7e98b7bca8fe4dc744d203d",
+      "bytes": 23063
+    },
+    "source/data/research-1-samuel-05-08.json": {
+      "git_blob": "8342679f10e80d28d95ba1c05aa6c6a6098c9078",
+      "sha256": "7ec5534633b243fcbd6b9fca2b8a5bddd1f475e5ea81a6e9a17a9a97a55cccca",
+      "bytes": 4044
+    },
+    "source/data/prophecy-1-samuel-05-08.json": {
+      "git_blob": "6fde898dec78a37d60d9fd16530ddcbdba62af18",
+      "sha256": "527282c53739a4497b0a94eac2e5170d9ddddd8b7424e554f5b9845b6afc62a1",
+      "bytes": 5984
+    },
+    "source/data/artwork-plan-1-samuel-05-08.json": {
+      "git_blob": "acad2bc1571b0615d2797c86d32a0bd9815bfefc",
+      "sha256": "e2a80c5283370e0c5cf8681c28919bd0c3e9ebd63db4ef1975af95ea7b3a964a",
+      "bytes": 8930
+    },
+    "source/data/visuals-1-samuel-05-08.json": {
+      "git_blob": "81cd5456321ba0d2a4960ade24feaa2ba4344541",
+      "sha256": "93b48497246b6b22bc053231ce63badce9e199b077d4884009992b1839a9bda4",
+      "bytes": 4121
+    },
+    "docs/handoffs/09-1-samuel.md": {
+      "git_blob": "72bd116a37ae1fd1cfd87e397be8b6cfe3ce0745",
+      "sha256": "0a8f3cb5ae1f0e2878b64c3c228a92e35acd6be960f37c8f919badcbea61298e",
+      "bytes": 13098
+    }
+  },
+  "published_source_commit": "5bc1054c2de1c4265acd2ca5324942a28084fb1a",
+  "published_source_parent": "394a352093d525b9b129cdfc1e8ba74f4a4f1bbe",
+  "published_source_tree": "060007fc33db2befb279b887ad52293de00e51a6",
+  "published_source_branch": "book/1-samuel-05-08",
+  "publication_binding": "Connected GitHub blobs and full tree match the independently reviewed local tree. The new book branch advanced from its inspected starting main with expected_sha and force false. API parent/tree and a complete Git fetch readback match; git diff between local reviewed source and published source is empty. Integrated final files match all ten reviewed identities."
+}

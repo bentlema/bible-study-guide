@@ -1,3 +1,15 @@
+# Chapter-study status · 1 Samuel 8
+
+The working offline guide contains **244 chapter studies through 1 Samuel 8**. The new 1 Samuel 5–8 batch covers all **72 assigned verses**, with **11,638 manuscript words** and **32 study questions**. The eight completed 1 Samuel studies cover 179 verses in total. Chapters 1–4 and their review records remain unchanged.
+
+Open `index.html` and follow **Contents → 1 Samuel → Browse 8 chapter studies**. The [Markdown chapter index](CHAPTER-STUDIES.md#1-samuel) links to the same eight studies. All 31 KJV chapters remain available. Book metadata distinguishes eight available studies from the canonical 31-chapter count. Existing and future SVG charts retain the shared 130% screen default, horizontal panning and print sizing.
+
+The separate source review covers all ten final editorial files. The unchanged focused validator checks the nine manuscript and fragment inputs; the additive book handoff is separately bound as the tenth reviewed file. One source finding was corrected and independently verified; no new source finding remains open. Local-file offline checks cover all eight completed 1 Samuel studies, their complete KJV chapters and returns to the chapter index at desktop and mobile sizes, the 4/5 boundary, the stop at chapter 8, and every one of the 31 KJV chapters. [Source and reader evidence](qa/1-samuel-05-08/reader.json) · [Book handoff](handoffs/09-1-samuel.md).
+
+**Pause before drafting 1 Samuel 9.** The next bounded assignment is [1 Samuel 9–12 after Mark resumes](handoffs/Bible-Study-Guide-After-1-Samuel-05-08-Review.txt). New paintings and charts remain plans. Full teacher-series comparison, a new PDF/release, the separate navigation candidate and historical private-copy gaps retain their own recorded scopes. The published illustrated 1.3.0 edition still contains 117 Genesis–Leviticus studies.
+
+---
+
 # Chapter-study status · 1 Samuel 4
 
 The working offline guide now includes **240 chapter studies through 1 Samuel 4**. The new four-study batch covers all **107 verses**, with **11,423 manuscript words** and **32 study questions**. The 1 Samuel chapter index lists only the four reviewed studies; all 31 chapters remain available in the local KJV reader.

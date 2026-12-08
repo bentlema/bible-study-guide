@@ -1,0 +1,165 @@
+{
+  "status": "PASS",
+  "reviewer": "/root/live_audit",
+  "scope": "Direct visual inspection of all 16 targeted Chromium screenshots: chapter index, study openings 4\u20138, and KJV panels for chapters 5 and 8 at desktop and mobile widths.",
+  "index_sha256": "240822dffebb9c4f1ad82bd58537b97d4c7168c51a804043577f560f55b98fa2",
+  "screenshots": [
+    {
+      "filename": "1-samuel-chapter-index-1440.png",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "sha256": "f61d11c545898775eaf033f0ae9e514050de1c9b87f12946736f9b479cc993d1",
+      "status": "PASS"
+    },
+    {
+      "filename": "1-samuel-chapter-4-1440.png",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "sha256": "8b944e911d67f668e96b312a018caf19943eb1a7cec05f5e1a80028c3a244d0c",
+      "status": "PASS"
+    },
+    {
+      "filename": "1-samuel-chapter-5-1440.png",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "sha256": "6a0a79e598ef622ec9d9f3e6ca10176354426e30d6a25da2edf7ca804d64d5de",
+      "status": "PASS"
+    },
+    {
+      "filename": "1-samuel-5-kjv-1440.png",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "sha256": "5496472e88fa2b75696fd449af69bc70d8de0aa2d1843a6252f81828c295b1ca",
+      "status": "PASS"
+    },
+    {
+      "filename": "1-samuel-chapter-6-1440.png",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "sha256": "90e41108f6adc6316af963b93e67820c3737eb4e493d111256e9a3ce7fac5347",
+      "status": "PASS"
+    },
+    {
+      "filename": "1-samuel-chapter-7-1440.png",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "sha256": "186a9556e8383b7d67096257a963a9496d15907f46e9a3a01a8b084ec49e7af4",
+      "status": "PASS"
+    },
+    {
+      "filename": "1-samuel-chapter-8-1440.png",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "sha256": "e31d52c2b1d8c2365f3c8c6b6be93a73872d9a2e4dbf62f322e185c3b3033ef2",
+      "status": "PASS"
+    },
+    {
+      "filename": "1-samuel-8-kjv-1440.png",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "sha256": "386575ee43a4df52015556cb84dd659924d04e97bd5e018048f479aa873c0c18",
+      "status": "PASS"
+    },
+    {
+      "filename": "1-samuel-chapter-index-390.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "sha256": "02ad6adcf0e5ac736626103a929f7cec83cc9a39e5ef3c9dbf7f23ffe59f39de",
+      "status": "PASS"
+    },
+    {
+      "filename": "1-samuel-chapter-4-390.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "sha256": "9dfca2e9202add2337c7ec557186dd6d28386dde06717dbee1b9e38a5a7f76b3",
+      "status": "PASS"
+    },
+    {
+      "filename": "1-samuel-chapter-5-390.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "sha256": "920cfddb0bb35b1a1fc30ecfc93af47b301f2a3128ef3779393a0c1bae8f70a8",
+      "status": "PASS"
+    },
+    {
+      "filename": "1-samuel-5-kjv-390.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "sha256": "abdb14c5bcf1b022cf002e2b454397cd7ff8c16245f1719f33552699c967fcd9",
+      "status": "PASS"
+    },
+    {
+      "filename": "1-samuel-chapter-6-390.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "sha256": "ff46ac9d187b638abc7a4396dfb0b5dfd560b853fc40b1c658d10140ea600374",
+      "status": "PASS"
+    },
+    {
+      "filename": "1-samuel-chapter-7-390.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "sha256": "3bcedc7121d2c0f1cc948cb620df1fc66fca8e75c247559fb70a5824d8f843cd",
+      "status": "PASS"
+    },
+    {
+      "filename": "1-samuel-chapter-8-390.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "sha256": "21298edd53c40559b4a6f39e0c23f37c79337ce6ffbff476173a724ee52b4dc7",
+      "status": "PASS"
+    },
+    {
+      "filename": "1-samuel-8-kjv-390.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "sha256": "05e2b46b8eab914f8331698182847f81e6f5dbdb2f1cbb4170442f6f93d4977c",
+      "status": "PASS"
+    }
+  ],
+  "observations": [
+    "Desktop chapter index lists all eight studies clearly in two columns; mobile index stacks the eight links without clipping, including the long chapter 8 title.",
+    "Chapter 4 remains readable at both widths. New chapter titles 5\u20138, complete-chapter links and reading-map tables are legible and fit their reading columns. Long mobile titles and table cells wrap without overlap.",
+    "The four captured KJV panels fit their viewports; chapter headings, close controls, verse numbers and supplied-word italics are readable. Vertical continuation is expected inside these long chapter panels.",
+    "No horizontal text clipping, broken image placeholders or overlapping elements are visible in the 16 captured regions."
+  ],
+  "findings": [],
+  "unresolved_findings": 0,
+  "limitations": [
+    "These are screenshots of the specified regions, not visual inspection of every paragraph in all 244 studies.",
+    "Exact full text and every 1 Samuel chapter are checked by separate DOM/runtime evidence.",
+    "Chromium viewport simulation; no physical mobile device, Safari, Firefox or new PDF review claim."
+  ]
+}

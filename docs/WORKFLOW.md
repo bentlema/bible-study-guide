@@ -1,3 +1,15 @@
+# Reviewed source and offline reading · 1 Samuel 5–8
+
+The inspected starting main was `394a352093d525b9b129cdfc1e8ba74f4a4f1bbe`, with PR #7 merged and no open PRs. Inspection covered all 21 live branches, recent commits and 41 preexisting clean local worktrees across three repositories. Three isolated worktrees were added. `/root/samuel_author` owned the four manuscripts, five range fragments and additive book handoff; `/root/samuel_review` performed the separate ten-file source review. `/root/live_audit` independently inspected live state, reader implementation and actual offline behavior. `/root` owned shared configuration, working-reader generation, documentation, exact-file binding and publication. [Initial inspection](qa/1-samuel-05-08/initial-inspection.json) · [Live branch audit](qa/1-samuel-05-08/live-audit-initial.json).
+
+The unchanged starting-main focused validator ran with explicit `--root`, `--book "1 Samuel"`, `--chapters 5-8` and a report directory outside all checkouts. Final review, validation and source publication identify the same Git blobs and SHA-256 digests. Reviewed source is `5bc1054c2de1c4265acd2ca5324942a28084fb1a`. [Final source binding](qa/1-samuel-05-08/bound-files.json).
+
+The HTML selection is now 1–8 while the canonical chapter count stays 31. A related metadata correction reports the actual available study count; it retains the status text for complete books. The chapter navigation joins 4 and 5 and ends at 8. Every one of the 31 KJV chapters remains readable. Shared chart code and CSS remain unchanged, with 130% screen sizing, keyboard panning and preserved print dimensions checked against the starting main. [Reader evidence](qa/1-samuel-05-08/reader.json).
+
+Final publication uses an expected-head, non-forced PR integration into main, followed by readback of the published full tree and reader. Existing historical Visual Bible and deferred navigation branches retain their separate ownership and acceptance gates. Recheck all open PRs before another batch. Supply the next prompt automatically, then stop before drafting chapter 9.
+
+---
+
 # Reviewed source and offline reading · 1 Samuel 1–4
 
 Starting main was `13a9636d9db255402c3c6729d8a9c9a6681bea14`; the initial PR queue was empty. `/root/samuel_author` owned the four manuscripts, five book fragments and book handoff. `/root/samuel_review` separately read all ten files against the assigned and supporting KJV passages and verified corrections. `/root/reader_engineer` implemented partial-book HTML selection in an isolated worktree; the reviewer also inspected its seven changed files. `/root` owned integration, shared documentation, generated HTML, verification and publication. [Initial heads and exact ownership](qa/1-samuel-01-04/initial-inspection.json).

@@ -1,3 +1,13 @@
+# Current chapter checkpoint · 1 Samuel 8
+
+The working offline HTML contains 244 studies: all 236 from Genesis through Ruth and 1 Samuel 1–8. This new 5–8 range accounts for 72 verses, 11,638 manuscript words and 32 questions. The two chapter indexes expose all eight reviewed studies, while the Scripture reader retains all 31 canonical chapters. Earlier 1–4 manuscripts and review records remain unchanged.
+
+Source drafting, separate content review, focused validation and working HTML verification are complete for this range. The four new opening paintings and 3 chart plans remain future visual work. Full teacher-series comparison and illustrated/PDF release requirements remain separate. The shared 130% SVG screen default, horizontal panning and print sizing are preserved.
+
+Pause before drafting chapter 9. The next bounded assignment is 1 Samuel 9–12 after Mark resumes. [Coordinator handoff](../docs/handoffs/00-coordination.md) · [Chapter index](../docs/CHAPTER-STUDIES.md#1-samuel) · [Verification](../docs/qa/1-samuel-05-08/reader.json).
+
+---
+
 # Current chapter checkpoint · 1 Samuel 4
 
 The working offline HTML contains 240 chapter studies: all 236 from Genesis through Ruth, plus 1 Samuel 1–4. The new range accounts for all 107 verses, 11,423 manuscript words and 32 questions. The chapter index exposes only those four studies while the Scripture reader retains all 31 canonical chapters.

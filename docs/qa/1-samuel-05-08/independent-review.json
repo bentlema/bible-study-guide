@@ -1,0 +1,223 @@
+{
+  "reviewer": "/root/samuel_review",
+  "author": "/root/samuel_author",
+  "date": "2026-12-07",
+  "timezone": "America/Boise",
+  "starting_main": "394a352093d525b9b129cdfc1e8ba74f4a4f1bbe",
+  "status": "PASS",
+  "scope": "Independent actual editorial review of all ten 1 Samuel 5–8 source files before HTML integration.",
+  "first_complete_source_commit": "66d4b3812b48f698ea44ec4f44bb77cae770a3cc",
+  "local_reviewed_source_commit": "3093d8f5c59ca46e97fd5f381579b5fb503ee990",
+  "local_reviewed_source_parent": "66d4b3812b48f698ea44ec4f44bb77cae770a3cc",
+  "local_reviewed_source_tree": "060007fc33db2befb279b887ad52293de00e51a6",
+  "findings": [
+    {
+      "id": "1SA-05-08-REV-001",
+      "severity": "minor",
+      "location": "source/data/1-samuel-audit-05-08.json, chapter 8 passage 1 Samuel 8:21-22, explanation",
+      "observation": "The initial audit described the people as returning home, although verse 22 records Samuel’s dismissal instruction without separately narrating completed compliance.",
+      "requested_correction": "Describe Samuel dismissing the men to their cities, preserving the distinction between the stated instruction and a subsequently completed action.",
+      "disposition": "corrected and verified",
+      "correction": "The explanation now says: The command to make a king is given; Samuel dismisses the men to their cities before any candidate is introduced in this chapter.",
+      "readback": true,
+      "correction_commit": "3093d8f5c59ca46e97fd5f381579b5fb503ee990",
+      "final_audit_sha256": "60e7c2a8f6c428fd363523f4287c4e74e6b16c3dc7e98b7bca8fe4dc744d203d"
+    }
+  ],
+  "unresolved_new_findings": 0,
+  "chapter_review": {
+    "5": "Read all 12 assigned verses and full manuscript/eight questions. Verified captured-ark continuity, two distinct morning discoveries, Dagon’s severed head/palms and threshold custom, repeated hand language, Ashdod/Gath/Ekron movements, narrator versus frightened inhabitants, destruction and survivor affliction, and no unrecorded Philistine conversion. Medical, statue-form and unseen-mechanism claims remain appropriately qualified. NT idolatry and Christ-lordship connections are explicitly distinguished from direct prophecy. Complete reading map covers 1–12 once.",
+    "6": "Read all 21 assigned verses and full manuscript/eight questions. Verified seven months without a fabricated subdivision; priest/diviner forecast, tentative hope and proposed test retain their speaker; gold offerings are distinguished from Mosaic trespass offerings; calves remain home, kine go directly while lowing, and lords follow. Checked reception/sacrifice sequence, Aaronite-city support, both mice descriptions, continued stone witness, full KJV fifty-thousand-and-seventy wording, stated looking-into-ark cause and request to Kirjathjearim. No universal healing, modern diagnosis, population estimate or textual emendation is invented. Later due-order transport and Hebrews access are grounded in the declared sources. Complete reading map covers 1–21 once.",
+    "7": "Read all 17 assigned verses and full manuscript/eight questions. Verified Abinadab/Eleazar custody without invented lineage or high-priest office; twenty-year statement remains distinct from full residence chronology; conditional call, actual idol removal, water-pouring/fasting/confession, Philistine threat, intercession, lamb, thunder, pursuit and memorial keep their sequence and proper attribution. Checked distinct Ebenezer location claims, victory-summary tension with later conflict, restored territory and Amorite peace, circuit and Ramah altar. Specific national assurance is not generalized into guaranteed temporal success; Christ’s priesthood and Christian turning/confession remain NT comparisons. Complete reading map covers 1–17 once.",
+    "8": "Read all 22 assigned verses and full manuscript/eight questions. Verified sons’ real judicial corruption, elders’ complaint, prayer, explicit divine diagnosis and permission with warning, lawful kingship in Deuteronomy versus this rejection, the KJV’s complete personnel/property/produce inventory, future cry’s stated scope and people’s refusal. Distinguished warning from rights to abuse, later royal burdens from exhaustive clause-by-clause fulfillment, and Christ’s service/Davidic promise from direct predictions in this chapter. The chapter ends with dismissal before a candidate appears. Complete reading map covers 1–22 once."
+  },
+  "fragment_review": {
+    "audit": "Read all four chapter objects, 72 individual verse IDs, 27 complete passage entries, titles/classifications/explanations/cross-references and source/teacher scope. The chapter maps and initial passage audit correspond to every assigned verse. One minor command-versus-completed-action wording issue was corrected and re-read.",
+    "research": "Read complete corpus provenance, encoding/hash, all 41 supporting ranges and both locator arrays, actual reader/date/medium and no-new-teacher/no-medical/no-textual-collation/no-geographical-reconstruction limitations. Independently read all declared passages through the supplied resolver. Counts are 72 assigned + 271 distinct supporting = 343.",
+    "proposed_register": "Read six complete local proposals. Checked historical Dagon judgment, reported Philistine forecast/test, historical holiness judgment, conditional deliverance assurance, thunder/intercession correspondence and royal taking warning. Existing P0713 and P0716 are retained as overlaps; no new canonical IDs are assigned. Messianic connections use explicit NT sources without claiming that every narrative detail is predictive.",
+    "artwork_plans": "Read all four complete scene/prompt/caption/alt-text/limit records: morning Dagon discovery, two-kine harvest arrival, Ebenezer memorial, and Samuel’s warning assembly. All are planned; the exact global style is preserved. Unstated architecture, ages, faces and terrain are marked artistic. Plans exclude an invented visible divine fighter, Israelite cart driver, calves on cart, ark atop memorial, Saul’s presence at this assembly, and premature enthronement.",
+    "chart_plans": "Read all three complete planned SVG records, placements and sources: ark-return sequence with speaker distinctions, return/prayer/deliverance/memorial sequence, and kingship-law/warning comparison. Plans preserve disputed/unstated details, separate later Christian comparison panels, and explicitly retain chartFigure, 130% screen default, horizontal panning and ordinary print sizing.",
+    "handoff": "Read all six additive fields and the entire preserved 1–4 handoff. Verified starting/ownership boundaries, source metrics, 41 support ranges, 27 classifications, six proposals, four paintings/three charts, source limits, eight-study HTML selection with 31 KJV chapters, chapter-8 stop and recorded-only 9–12 continuation. Prior handoff bytes remain an exact suffix."
+  },
+  "reading_method": "Actual complete assigned and supporting KJV verse output through source/scripts/scripture.mjs createResolver. Reviewer compared every manuscript, question, fragment and handoff to those texts. Final cross-reference rewrites were re-read and reconstructed back to captured first-read hashes to prove no other manuscript text changed; the single final audit correction was inspected as the complete commit diff.",
+  "KJV_sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5",
+  "assigned_verses": {
+    "5": 12,
+    "6": 21,
+    "7": 17,
+    "8": 22
+  },
+  "assigned_total": 72,
+  "supporting_unique_verses": 271,
+  "reviewed_batch_total_unique_verses": 343,
+  "reviewed_batch_passages": [
+    "1 Samuel 5:1-8:22",
+    "1 Samuel 4:1-22",
+    "Exodus 25:10-22",
+    "Exodus 20:1-6",
+    "Psalms 115:1-8",
+    "Isaiah 46:1-10",
+    "1 Corinthians 8:4-6",
+    "1 Corinthians 10:19-22",
+    "Philippians 2:5-11",
+    "1 Samuel 2:2-10",
+    "Psalms 78:56-66",
+    "Exodus 8:8-15",
+    "Exodus 9:27-35",
+    "Exodus 12:31-33",
+    "Numbers 4:5-20",
+    "Leviticus 5:14-19",
+    "Joshua 21:13-16",
+    "1 Chronicles 13:5-14",
+    "1 Chronicles 15:11-15",
+    "Hebrews 4:14-16",
+    "Hebrews 10:19-22",
+    "Deuteronomy 6:4-15",
+    "Judges 10:10-16",
+    "1 Samuel 12:23",
+    "2 Samuel 6:2-4",
+    "Acts 13:20-23",
+    "Hebrews 7:24-28",
+    "Psalms 99:5-9",
+    "1 Thessalonians 1:9-10",
+    "1 John 1:8-9",
+    "1 Samuel 13:1-7",
+    "Deuteronomy 16:18-20",
+    "Deuteronomy 17:14-20",
+    "Exodus 23:6-8",
+    "Judges 8:22-23",
+    "1 Samuel 12:12-19",
+    "1 Kings 12:1-16",
+    "Hosea 13:9-11",
+    "Mark 10:42-45",
+    "Romans 13:1-7",
+    "2 Samuel 7:12-16",
+    "Luke 1:30-33"
+  ],
+  "additional_reviewer_context": [
+    "1 Samuel 2:1-10",
+    "2 Samuel 6:1-15",
+    "Leviticus 1:1-9",
+    "Numbers 4:4-20",
+    "Numbers 7:1-9",
+    "Leviticus 10:1-3"
+  ],
+  "additional_reviewer_unique_verses": 35,
+  "total_unique_verses_read_including_reviewer_context": 378,
+  "metrics": {
+    "5": {
+      "assigned_verses": 12,
+      "markdown_words": 2634,
+      "study_questions": 8
+    },
+    "6": {
+      "assigned_verses": 21,
+      "markdown_words": 2948,
+      "study_questions": 8
+    },
+    "7": {
+      "assigned_verses": 17,
+      "markdown_words": 2876,
+      "study_questions": 8
+    },
+    "8": {
+      "assigned_verses": 22,
+      "markdown_words": 3180,
+      "study_questions": 8
+    }
+  },
+  "manuscript_words": 11638,
+  "study_questions": 32,
+  "source_comparisons": [
+    "Current assignment, editorial/fragment/source-attribution requirements, current coordinator and book handoffs; previous manuscripts 1–4 read as established precedent.",
+    "Existing 1 Samuel overview, whole-book outline SVG source and opening painting, canonical P0713–P0723 entries, and research-ot-narrative inventory inspected as project context.",
+    "No new teacher publication, captions, audio or video reviewed; original Scripture synthesis and the explicit teacher-source limitations remain aligned."
+  ],
+  "nonfinding_adjustments": [
+    "The author split four comma-joined cross-reference bullets into separate bullets for the unchanged resolver before the first complete source commit. Each rewritten bullet was independently read; all original substantive prose was shown unchanged by reconstructing the first-read byte hashes."
+  ],
+  "manuscript_final_readback": {
+    "source/1-samuel-chapters/05.md": {
+      "only_reviewed_cross_reference_bullet_rewrite": true,
+      "first_read": "7a78bb993a31b1b766999c54cc9d31c70170786e3a26e04fb3bac6dd801b8023",
+      "final": "680a5be7de4ce62bc72ed4b120517073d6cad7f294233c0c8946ff78ea71f96d"
+    },
+    "source/1-samuel-chapters/06.md": {
+      "only_reviewed_cross_reference_bullet_rewrite": true,
+      "first_read": "42c51888d280cce5722dc098efd91961ce9403fa29a868c60f0c16d97fb6b1b2",
+      "final": "3dd2a26dd24d60b519983b657d6b976cbf9fba6d4dd7b5dc4b7e09f5b1680f5c"
+    },
+    "source/1-samuel-chapters/07.md": {
+      "only_reviewed_cross_reference_bullet_rewrite": true,
+      "first_read": "5a46d6c9088d603f7089220a8ec3a18ad89ad6f01298488ce2f38dafbcb489b8",
+      "final": "dea559c5bbd85c197b1ae962d5ffacf8cbd648fb070d9dc4b6d94443d566c281"
+    },
+    "source/1-samuel-chapters/08.md": {
+      "only_reviewed_cross_reference_bullet_rewrite": true,
+      "first_read": "49656486bc9ff4acfd7c1bfc34ecdbb3791673402370773279ff98b82da736da",
+      "final": "b7d5f805a30b5dff7173ef1a959845350e2d69f6e6877ad1ac88cab5f745e48a"
+    }
+  },
+  "preservation_checks": {
+    "exact_ten_owned_paths_only": true,
+    "prior_handoff_exact_suffix": true,
+    "all_other_starting_tracked_files_unchanged": true,
+    "canonical_KJV_hash_unchanged": true,
+    "all_final_disk_files_equal_reviewed_commit_blobs": true,
+    "global_art_style_copied_exactly": true
+  },
+  "final_files": {
+    "source/1-samuel-chapters/05.md": {
+      "git_blob": "ab02d22a6af0fddc6e2cb75d9313d2513a627360",
+      "sha256": "680a5be7de4ce62bc72ed4b120517073d6cad7f294233c0c8946ff78ea71f96d",
+      "bytes": 16468
+    },
+    "source/1-samuel-chapters/06.md": {
+      "git_blob": "fc1f81e95980719a0d4aad4e8610daf97d0db3c2",
+      "sha256": "3dd2a26dd24d60b519983b657d6b976cbf9fba6d4dd7b5dc4b7e09f5b1680f5c",
+      "bytes": 18457
+    },
+    "source/1-samuel-chapters/07.md": {
+      "git_blob": "2c61399efe9f29d283d259b744d9ca08e9d78bdb",
+      "sha256": "dea559c5bbd85c197b1ae962d5ffacf8cbd648fb070d9dc4b6d94443d566c281",
+      "bytes": 18166
+    },
+    "source/1-samuel-chapters/08.md": {
+      "git_blob": "5ea20b1cf00fb07f9b96b6ec79240516b9dc8ca9",
+      "sha256": "b7d5f805a30b5dff7173ef1a959845350e2d69f6e6877ad1ac88cab5f745e48a",
+      "bytes": 19619
+    },
+    "source/data/1-samuel-audit-05-08.json": {
+      "git_blob": "0acc508a6d18a3e621f597744807f3a9a32cccf9",
+      "sha256": "60e7c2a8f6c428fd363523f4287c4e74e6b16c3dc7e98b7bca8fe4dc744d203d",
+      "bytes": 23063
+    },
+    "source/data/research-1-samuel-05-08.json": {
+      "git_blob": "8342679f10e80d28d95ba1c05aa6c6a6098c9078",
+      "sha256": "7ec5534633b243fcbd6b9fca2b8a5bddd1f475e5ea81a6e9a17a9a97a55cccca",
+      "bytes": 4044
+    },
+    "source/data/prophecy-1-samuel-05-08.json": {
+      "git_blob": "6fde898dec78a37d60d9fd16530ddcbdba62af18",
+      "sha256": "527282c53739a4497b0a94eac2e5170d9ddddd8b7424e554f5b9845b6afc62a1",
+      "bytes": 5984
+    },
+    "source/data/artwork-plan-1-samuel-05-08.json": {
+      "git_blob": "acad2bc1571b0615d2797c86d32a0bd9815bfefc",
+      "sha256": "e2a80c5283370e0c5cf8681c28919bd0c3e9ebd63db4ef1975af95ea7b3a964a",
+      "bytes": 8930
+    },
+    "source/data/visuals-1-samuel-05-08.json": {
+      "git_blob": "81cd5456321ba0d2a4960ade24feaa2ba4344541",
+      "sha256": "93b48497246b6b22bc053231ce63badce9e199b077d4884009992b1839a9bda4",
+      "bytes": 4121
+    },
+    "docs/handoffs/09-1-samuel.md": {
+      "git_blob": "72bd116a37ae1fd1cfd87e397be8b6cfe3ce0745",
+      "sha256": "0a8f3cb5ae1f0e2878b64c3c228a92e35acd6be960f37c8f919badcbea61298e",
+      "bytes": 13098
+    }
+  },
+  "scope_limit": "PASS covers editorial content of these ten exact source files. It is separate from structural-validator PASS, HTML rendering and interaction, chart geometry, remote publication, new image production, complete teacher-series comparison and illustrated/PDF release. The coordinator binds actual validator/publication/runtime evidence separately.",
+  "final_source_commit": "3093d8f5c59ca46e97fd5f381579b5fb503ee990"
+}

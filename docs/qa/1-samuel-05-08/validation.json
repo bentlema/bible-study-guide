@@ -1,0 +1,135 @@
+{
+  "validation_mode": "pilot-draft",
+  "status": "PASS",
+  "book": "1 Samuel",
+  "input_root": "/workspace/scratch/de785d97cc36/author",
+  "chapters": {
+    "start": 5,
+    "end": 8
+  },
+  "expected_verses": 72,
+  "reading_map_verses": 72,
+  "reviewed_verses": 72,
+  "complete_book": false,
+  "release_ready": false,
+  "reference_strings_checked": 334,
+  "kjv_sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5",
+  "files_checked": [
+    {
+      "path": "assets/kjv-data.js",
+      "bytes": 4409101,
+      "sha256": "bb35796b232a41e23c8e323092873a45889063383ce5d44ebc70a34d4b20e26d"
+    },
+    {
+      "path": "source/1-samuel-chapters/05.md",
+      "bytes": 16468,
+      "sha256": "680a5be7de4ce62bc72ed4b120517073d6cad7f294233c0c8946ff78ea71f96d"
+    },
+    {
+      "path": "source/1-samuel-chapters/06.md",
+      "bytes": 18457,
+      "sha256": "3dd2a26dd24d60b519983b657d6b976cbf9fba6d4dd7b5dc4b7e09f5b1680f5c"
+    },
+    {
+      "path": "source/1-samuel-chapters/07.md",
+      "bytes": 18166,
+      "sha256": "dea559c5bbd85c197b1ae962d5ffacf8cbd648fb070d9dc4b6d94443d566c281"
+    },
+    {
+      "path": "source/1-samuel-chapters/08.md",
+      "bytes": 19619,
+      "sha256": "b7d5f805a30b5dff7173ef1a959845350e2d69f6e6877ad1ac88cab5f745e48a"
+    },
+    {
+      "path": "source/data/1-samuel-audit-01-04.json",
+      "bytes": 23520,
+      "sha256": "18ba637792315edf0e5dee4b7755d35184241ec44f577932d6091ebebb06fa1d"
+    },
+    {
+      "path": "source/data/1-samuel-audit-05-08.json",
+      "bytes": 23063,
+      "sha256": "60e7c2a8f6c428fd363523f4287c4e74e6b16c3dc7e98b7bca8fe4dc744d203d"
+    },
+    {
+      "path": "source/data/artwork-plan-1-samuel-05-08.json",
+      "bytes": 8930,
+      "sha256": "e2a80c5283370e0c5cf8681c28919bd0c3e9ebd63db4ef1975af95ea7b3a964a"
+    },
+    {
+      "path": "source/data/artwork-plan.json",
+      "bytes": 239558,
+      "sha256": "8687f3670baa028c4d5020f2a1ba8153bd6ec785e0e05000d0d58a344f850267"
+    },
+    {
+      "path": "source/data/prophecy-1-samuel-05-08.json",
+      "bytes": 5984,
+      "sha256": "527282c53739a4497b0a94eac2e5170d9ddddd8b7424e554f5b9845b6afc62a1"
+    },
+    {
+      "path": "source/data/prophecy-register.json",
+      "bytes": 723860,
+      "sha256": "8957f1ad1c238a739ace157d789e3fb7c3d1f96beb53439584f3f0b8c80695c6"
+    },
+    {
+      "path": "source/data/research-1-samuel-05-08.json",
+      "bytes": 4044,
+      "sha256": "7ec5534633b243fcbd6b9fca2b8a5bddd1f475e5ea81a6e9a17a9a97a55cccca"
+    },
+    {
+      "path": "source/data/TEXT-PCE.txt",
+      "bytes": 4492936,
+      "sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5"
+    },
+    {
+      "path": "source/data/visuals-1-samuel-05-08.json",
+      "bytes": 4121,
+      "sha256": "93b48497246b6b22bc053231ce63badce9e199b077d4884009992b1839a9bda4"
+    },
+    {
+      "path": "validator:assets/app.js",
+      "bytes": 7180,
+      "sha256": "d1272a6f1bf2013af78d3c5514268b4c5cac4285f84e3f878beb4ae9e731068c"
+    }
+  ],
+  "pending": [
+    "teacher_comparison",
+    "independent_editorial_review",
+    "chapter_edition_rendering",
+    "private_asset_backup_restore",
+    "artwork_generation_review"
+  ],
+  "scope": "Structural validation of only the selected manuscript, initial audit, source records, register proposals and visual plans. An initial author audit is not independent editorial review. Source metadata cannot prove a source was read or that an attribution is accurate. Reference scanning covers fully named citations and their numeric continuations; ambiguous shorthand still needs human review. Asset metadata does not certify visual accuracy, backup copies or restoration. No edition, release or completed book is asserted.",
+  "issues": [],
+  "errors": [],
+  "assigned_chapters": [
+    5,
+    6,
+    7,
+    8
+  ],
+  "valid_reading_maps": [
+    5,
+    6,
+    7,
+    8
+  ],
+  "valid_audits": [
+    5,
+    6,
+    7,
+    8
+  ],
+  "draft_fragments": {
+    "audit": "source/data/1-samuel-audit-05-08.json",
+    "research": "source/data/research-1-samuel-05-08.json",
+    "prophecy": "source/data/prophecy-1-samuel-05-08.json",
+    "art": "source/data/artwork-plan-1-samuel-05-08.json",
+    "visuals": "source/data/visuals-1-samuel-05-08.json",
+    "review": "source/data/artwork-validation-1-samuel-05-08.json"
+  },
+  "artwork_status_counts": {
+    "planned": 4,
+    "generated": 0,
+    "reviewed": 0
+  }
+}

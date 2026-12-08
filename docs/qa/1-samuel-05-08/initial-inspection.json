@@ -1,0 +1,513 @@
+{
+  "date": "2026-12-07",
+  "timezone": "America/Boise",
+  "starting_main": "394a352093d525b9b129cdfc1e8ba74f4a4f1bbe",
+  "live_main_confirmed_by": "GitHub connector branch and audit plus successful git fetch origin",
+  "open_prs": [],
+  "all_7_existing_prs_merged": true,
+  "original_worktrees_all_clean_when_first_inspected": true,
+  "existing_repositories": [
+    {
+      "repository": "61aef0351da6/bible-study-guide",
+      "head": "13a9636d9db255402c3c6729d8a9c9a6681bea14",
+      "worktrees": [
+        {
+          "worktree": "bible-study-guide",
+          "HEAD": "13a9636d9db255402c3c6729d8a9c9a6681bea14",
+          "branch": "refs/heads/main",
+          "status": "",
+          "task_worktree": false
+        },
+        {
+          "worktree": "samuel-author",
+          "HEAD": "c0707783d0b9a6e583511ac9cb0eeea4cf8412dd",
+          "branch": "refs/heads/book/09-1-samuel",
+          "status": "",
+          "task_worktree": false
+        },
+        {
+          "worktree": "samuel-integration",
+          "HEAD": "07026c105c9073e6f3675ba512b1d900dce1379f",
+          "branch": "refs/heads/integration/1-samuel-reader",
+          "status": "",
+          "task_worktree": false
+        },
+        {
+          "worktree": "samuel-published",
+          "HEAD": "394a352093d525b9b129cdfc1e8ba74f4a4f1bbe",
+          "detached": true,
+          "status": "",
+          "task_worktree": false
+        },
+        {
+          "worktree": "samuel-reader",
+          "HEAD": "510c2d24c0253005c8f8fa258959139d0b54ff57",
+          "branch": "refs/heads/tooling/partial-book-reader",
+          "status": "",
+          "task_worktree": false
+        },
+        {
+          "worktree": "samuel-review",
+          "HEAD": "13a9636d9db255402c3c6729d8a9c9a6681bea14",
+          "branch": "refs/heads/review/1-samuel-01-04",
+          "status": "",
+          "task_worktree": false
+        },
+        {
+          "worktree": "author",
+          "HEAD": "394a352093d525b9b129cdfc1e8ba74f4a4f1bbe",
+          "branch": "refs/heads/book/1-samuel-05-08",
+          "status": "M docs/handoffs/09-1-samuel.md",
+          "task_worktree": true
+        },
+        {
+          "worktree": "integration",
+          "HEAD": "394a352093d525b9b129cdfc1e8ba74f4a4f1bbe",
+          "branch": "refs/heads/integration/1-samuel-05-08",
+          "status": "",
+          "task_worktree": true
+        },
+        {
+          "worktree": "review",
+          "HEAD": "394a352093d525b9b129cdfc1e8ba74f4a4f1bbe",
+          "branch": "refs/heads/review/1-samuel-05-08",
+          "status": "",
+          "task_worktree": true
+        }
+      ],
+      "refs": [
+        "refs/heads/book/09-1-samuel c0707783d0b9a6e583511ac9cb0eeea4cf8412dd",
+        "refs/heads/book/1-samuel-05-08 394a352093d525b9b129cdfc1e8ba74f4a4f1bbe",
+        "refs/heads/integration/1-samuel-05-08 394a352093d525b9b129cdfc1e8ba74f4a4f1bbe",
+        "refs/heads/integration/1-samuel-reader 07026c105c9073e6f3675ba512b1d900dce1379f",
+        "refs/heads/main 13a9636d9db255402c3c6729d8a9c9a6681bea14",
+        "refs/heads/review/1-samuel-01-04 13a9636d9db255402c3c6729d8a9c9a6681bea14",
+        "refs/heads/review/1-samuel-05-08 394a352093d525b9b129cdfc1e8ba74f4a4f1bbe",
+        "refs/heads/tooling/partial-book-reader 510c2d24c0253005c8f8fa258959139d0b54ff57",
+        "refs/remotes/origin/HEAD 394a352093d525b9b129cdfc1e8ba74f4a4f1bbe",
+        "refs/remotes/origin/book/04-numbers f0adceed3592ce7bbf604e798c92a7acdfc50b95",
+        "refs/remotes/origin/book/05-deuteronomy 872ece9d612addceff31261c4e722915518db824",
+        "refs/remotes/origin/book/06-joshua a187dee10c2ce01bf6b44bade97e4bec50ccd8e8",
+        "refs/remotes/origin/book/07-judges 8e727aafd5b540a5d4505eb22ad1fb823f172515",
+        "refs/remotes/origin/book/08-ruth c0589303b20886b4f4c254c56c6a470e270be1a6",
+        "refs/remotes/origin/book/09-1-samuel 82fd4a45fa6d66ad7323b6fbf870a0f879249619",
+        "refs/remotes/origin/coordinator/pilot-readiness 2234e00ec48c9dd77e051ad3bc826fce22748272",
+        "refs/remotes/origin/docs/painted-atlas-v1 d91fe0713c557c0465b465bddb785ab78c256c59",
+        "refs/remotes/origin/integration/1-samuel-reader 473c82bbf37a3d0d5670ea4eca6a51418a0dc345",
+        "refs/remotes/origin/integration/review-through-judges 23898990e1b4afa6c13a8c9d35b6adfae86b0df4",
+        "refs/remotes/origin/integration/ruth-reader 7c194905e92c1c0fb4e895348d6768eb96f463b6",
+        "refs/remotes/origin/main 394a352093d525b9b129cdfc1e8ba74f4a4f1bbe",
+        "refs/remotes/origin/migration/v1.3.0 fc485cb97771868731d108150aee085178c0468a",
+        "refs/remotes/origin/reader/through-judges cf743a9aaf255922180472240d25d71dcfed70a4",
+        "refs/remotes/origin/tooling/numbers-html-pilot-01-04 d38cb1cd5a2a70f4a9089702cfab9b67cdf1c30c",
+        "refs/remotes/origin/tooling/numbers-pilot-scripture-navigation-01-04 65dd1aba10f92d595a2d646888fa03f2b0986c16",
+        "refs/remotes/origin/visual-bible/01-genesis fe4e410b89faf5182616017880c99a3a4f230ba0",
+        "refs/remotes/origin/visual-bible/02-exodus 6a33da2585bac5bcfc4f312f2af7f71bfa387742",
+        "refs/remotes/origin/visual-bible/03-leviticus f030af18721321b6ae28bea66e6760925206d0ff",
+        "refs/remotes/origin/visual-bible/04-numbers d52dff8d2b8946dbfdb7183ae04335e6bdf7907d",
+        "refs/remotes/origin/visual-bible/05-deuteronomy 3e08cd942177269bb2c4f1927bed7f5117b96166",
+        "refs/tags/v1.3.0 56433c805834a151bf970dae9e9d2596bd91df5a",
+        "refs/tags/v1.3.0-rebuild-2026-12-04 9de1d979154857b741279bcd55511ee9fa8fd272"
+      ]
+    },
+    {
+      "repository": "7b80e1643acb/repository",
+      "head": "83c1a175cdcb13d01125eba6d1d1a7320b07bd8d",
+      "worktrees": [
+        {
+          "worktree": "repository",
+          "HEAD": "83c1a175cdcb13d01125eba6d1d1a7320b07bd8d",
+          "branch": "refs/heads/main",
+          "status": "",
+          "task_worktree": false
+        },
+        {
+          "worktree": "coord",
+          "HEAD": "939416a6136bac92840e316a81ddcf6c2f218fe5",
+          "branch": "refs/heads/coordinator/chapter-expansion-21-24",
+          "status": "",
+          "task_worktree": false
+        },
+        {
+          "worktree": "deuteronomy",
+          "HEAD": "0be5e82fc09f0dd526d3a50b000bc6cc36f09165",
+          "branch": "refs/heads/expand/deuteronomy-21-24",
+          "status": "",
+          "task_worktree": false
+        },
+        {
+          "worktree": "joshua",
+          "HEAD": "a187dee10c2ce01bf6b44bade97e4bec50ccd8e8",
+          "branch": "refs/heads/expand/joshua-21-24",
+          "status": "",
+          "task_worktree": false
+        },
+        {
+          "worktree": "numbers",
+          "HEAD": "6b756b4f027ba8ac58d643cd8427d59054b916f5",
+          "branch": "refs/heads/expand/numbers-21-24",
+          "status": "",
+          "task_worktree": false
+        }
+      ],
+      "refs": [
+        "refs/heads/coordinator/chapter-expansion-21-24 939416a6136bac92840e316a81ddcf6c2f218fe5",
+        "refs/heads/expand/deuteronomy-21-24 0be5e82fc09f0dd526d3a50b000bc6cc36f09165",
+        "refs/heads/expand/joshua-21-24 a187dee10c2ce01bf6b44bade97e4bec50ccd8e8",
+        "refs/heads/expand/numbers-21-24 6b756b4f027ba8ac58d643cd8427d59054b916f5",
+        "refs/heads/main 83c1a175cdcb13d01125eba6d1d1a7320b07bd8d",
+        "refs/inspection/published/deuteronomy-21-24 0be5e82fc09f0dd526d3a50b000bc6cc36f09165",
+        "refs/inspection/published/joshua-21-24 a187dee10c2ce01bf6b44bade97e4bec50ccd8e8",
+        "refs/inspection/published/main-21-24 939416a6136bac92840e316a81ddcf6c2f218fe5",
+        "refs/inspection/published/numbers-21-24 6b756b4f027ba8ac58d643cd8427d59054b916f5",
+        "refs/inspection/starting/pull/1/head fc485cb97771868731d108150aee085178c0468a",
+        "refs/inspection/starting/pull/2/head 2234e00ec48c9dd77e051ad3bc826fce22748272",
+        "refs/inspection/starting/pull/3/head 0183157f789c8561a362081a8da187958d96b794",
+        "refs/inspection/starting/pull/3/merge 261bdf43542a60dd796eb059c916e3616849e569",
+        "refs/remotes/origin/HEAD 83c1a175cdcb13d01125eba6d1d1a7320b07bd8d",
+        "refs/remotes/origin/book/04-numbers a31451c583d928ff4bc2660ce8c20381573aa4fc",
+        "refs/remotes/origin/book/05-deuteronomy 07654b7a42a9ad2f1be07a617299007a4224e083",
+        "refs/remotes/origin/book/06-joshua 85b130da50b5ed03e7e9d1972bea59af6c5a749c",
+        "refs/remotes/origin/coordinator/pilot-readiness 2234e00ec48c9dd77e051ad3bc826fce22748272",
+        "refs/remotes/origin/docs/painted-atlas-v1 0183157f789c8561a362081a8da187958d96b794",
+        "refs/remotes/origin/main 83c1a175cdcb13d01125eba6d1d1a7320b07bd8d",
+        "refs/remotes/origin/migration/v1.3.0 fc485cb97771868731d108150aee085178c0468a",
+        "refs/remotes/origin/tooling/numbers-html-pilot-01-04 d38cb1cd5a2a70f4a9089702cfab9b67cdf1c30c",
+        "refs/remotes/origin/tooling/numbers-pilot-scripture-navigation-01-04 65dd1aba10f92d595a2d646888fa03f2b0986c16",
+        "refs/remotes/origin/visual-bible/01-genesis fe4e410b89faf5182616017880c99a3a4f230ba0",
+        "refs/remotes/origin/visual-bible/02-exodus 6a33da2585bac5bcfc4f312f2af7f71bfa387742",
+        "refs/remotes/origin/visual-bible/03-leviticus f030af18721321b6ae28bea66e6760925206d0ff",
+        "refs/remotes/origin/visual-bible/04-numbers d52dff8d2b8946dbfdb7183ae04335e6bdf7907d",
+        "refs/remotes/origin/visual-bible/05-deuteronomy 3e08cd942177269bb2c4f1927bed7f5117b96166",
+        "refs/tags/v1.3.0 56433c805834a151bf970dae9e9d2596bd91df5a",
+        "refs/tags/v1.3.0-rebuild-2026-12-04 9de1d979154857b741279bcd55511ee9fa8fd272"
+      ]
+    },
+    {
+      "repository": "7b80e1643acb/through-judges/repository",
+      "head": "13a9636d9db255402c3c6729d8a9c9a6681bea14",
+      "worktrees": [
+        {
+          "worktree": "repository",
+          "HEAD": "13a9636d9db255402c3c6729d8a9c9a6681bea14",
+          "branch": "refs/heads/main",
+          "status": "",
+          "task_worktree": false
+        },
+        {
+          "worktree": "html-review",
+          "HEAD": "cf743a9aaf255922180472240d25d71dcfed70a4",
+          "branch": "refs/heads/reader/through-judges",
+          "status": "",
+          "task_worktree": false
+        },
+        {
+          "worktree": "checkout",
+          "HEAD": "73758d8c532d3d24ed51872046227c2404cedb4e",
+          "detached": true,
+          "status": "",
+          "task_worktree": false
+        },
+        {
+          "worktree": "author",
+          "HEAD": "c0589303b20886b4f4c254c56c6a470e270be1a6",
+          "branch": "refs/heads/book/08-ruth",
+          "status": "",
+          "task_worktree": false
+        },
+        {
+          "worktree": "integration",
+          "HEAD": "7c194905e92c1c0fb4e895348d6768eb96f463b6",
+          "branch": "refs/heads/integration/ruth-reader",
+          "status": "",
+          "task_worktree": false
+        },
+        {
+          "worktree": "pilot-test",
+          "HEAD": "0da1b2550a09d8af8ffdb718fd7c1cb62374f0f4",
+          "detached": true,
+          "status": "",
+          "task_worktree": false
+        },
+        {
+          "worktree": "pinned-numbers",
+          "HEAD": "26bc82b0fc09135e85557f21bd5e6f650559f686",
+          "detached": true,
+          "status": "",
+          "task_worktree": false
+        },
+        {
+          "worktree": "deuteronomy-25-28",
+          "HEAD": "682c5a66287811370d9b0bbd69d931cd7bf12359",
+          "detached": true,
+          "status": "",
+          "task_worktree": false
+        },
+        {
+          "worktree": "deuteronomy-29-32",
+          "HEAD": "aaa61a79a2e1e1dd681fd6f6493fa6303c6fd947",
+          "detached": true,
+          "status": "",
+          "task_worktree": false
+        },
+        {
+          "worktree": "deuteronomy-33-34",
+          "HEAD": "f4eb806a1dabe4a65899a395be42b445ff26cf0e",
+          "detached": true,
+          "status": "",
+          "task_worktree": false
+        },
+        {
+          "worktree": "judges-01-04",
+          "HEAD": "1b9b811be6ad32af5c41c587186cb7075b462355",
+          "detached": true,
+          "status": "",
+          "task_worktree": false
+        },
+        {
+          "worktree": "judges-05-08",
+          "HEAD": "a3f18f30f9eceb89c2d49a707b1eef968bdfebfa",
+          "detached": true,
+          "status": "",
+          "task_worktree": false
+        },
+        {
+          "worktree": "judges-09-12",
+          "HEAD": "340c39201c7fef9a008db4effcd4d8f50e04c30e",
+          "detached": true,
+          "status": "",
+          "task_worktree": false
+        },
+        {
+          "worktree": "judges-13-16",
+          "HEAD": "67478e17d02dd907ae73d7a7fb271973502efe91",
+          "detached": true,
+          "status": "",
+          "task_worktree": false
+        },
+        {
+          "worktree": "judges-17-21",
+          "HEAD": "0254c289321b11e2a3eb950621a9949298d81c8c",
+          "detached": true,
+          "status": "",
+          "task_worktree": false
+        },
+        {
+          "worktree": "numbers-25-28",
+          "HEAD": "2f25d846444e5251af822ac049390f73ba05d308",
+          "detached": true,
+          "status": "",
+          "task_worktree": false
+        },
+        {
+          "worktree": "numbers-29-32",
+          "HEAD": "9fad8bca43343ad3de270e47c59555fe57d74d0c",
+          "detached": true,
+          "status": "",
+          "task_worktree": false
+        },
+        {
+          "worktree": "numbers-33-36",
+          "HEAD": "69512fb5f16ae62f12bec0db2c11b24148842bc7",
+          "detached": true,
+          "status": "",
+          "task_worktree": false
+        },
+        {
+          "worktree": "candidate-b905effca2",
+          "HEAD": "b905effca2dfbeab41ce06ceed70397dda2210ce",
+          "detached": true,
+          "status": "",
+          "task_worktree": false
+        },
+        {
+          "worktree": "published-cb48b0ed37",
+          "HEAD": "cb48b0ed376b6fe8698743b101c816b92897124d",
+          "detached": true,
+          "status": "",
+          "task_worktree": false
+        },
+        {
+          "worktree": "deuteronomy",
+          "HEAD": "f4eb806a1dabe4a65899a395be42b445ff26cf0e",
+          "branch": "refs/heads/through-judges/deuteronomy",
+          "status": "",
+          "task_worktree": false
+        },
+        {
+          "worktree": "deuteronomy",
+          "HEAD": "0be5e82fc09f0dd526d3a50b000bc6cc36f09165",
+          "detached": true,
+          "status": "",
+          "task_worktree": false
+        },
+        {
+          "worktree": "joshua",
+          "HEAD": "a187dee10c2ce01bf6b44bade97e4bec50ccd8e8",
+          "detached": true,
+          "status": "",
+          "task_worktree": false
+        },
+        {
+          "worktree": "numbers",
+          "HEAD": "6b756b4f027ba8ac58d643cd8427d59054b916f5",
+          "detached": true,
+          "status": "",
+          "task_worktree": false
+        },
+        {
+          "worktree": "integration",
+          "HEAD": "23898990e1b4afa6c13a8c9d35b6adfae86b0df4",
+          "branch": "refs/heads/through-judges/integration",
+          "status": "",
+          "task_worktree": false
+        },
+        {
+          "worktree": "judges-01",
+          "HEAD": "a3f18f30f9eceb89c2d49a707b1eef968bdfebfa",
+          "branch": "refs/heads/through-judges/judges-01",
+          "status": "",
+          "task_worktree": false
+        },
+        {
+          "worktree": "judges-09",
+          "HEAD": "340c39201c7fef9a008db4effcd4d8f50e04c30e",
+          "branch": "refs/heads/through-judges/judges-09",
+          "status": "",
+          "task_worktree": false
+        },
+        {
+          "worktree": "judges-13",
+          "HEAD": "67478e17d02dd907ae73d7a7fb271973502efe91",
+          "branch": "refs/heads/through-judges/judges-13",
+          "status": "",
+          "task_worktree": false
+        },
+        {
+          "worktree": "judges-17",
+          "HEAD": "0254c289321b11e2a3eb950621a9949298d81c8c",
+          "branch": "refs/heads/through-judges/judges-17",
+          "status": "",
+          "task_worktree": false
+        },
+        {
+          "worktree": "numbers",
+          "HEAD": "69512fb5f16ae62f12bec0db2c11b24148842bc7",
+          "branch": "refs/heads/through-judges/numbers",
+          "status": "",
+          "task_worktree": false
+        }
+      ],
+      "refs": [
+        "refs/heads/book/08-ruth c0589303b20886b4f4c254c56c6a470e270be1a6",
+        "refs/heads/integration/ruth-reader 7c194905e92c1c0fb4e895348d6768eb96f463b6",
+        "refs/heads/main 13a9636d9db255402c3c6729d8a9c9a6681bea14",
+        "refs/heads/reader/through-judges cf743a9aaf255922180472240d25d71dcfed70a4",
+        "refs/heads/through-judges/deuteronomy f4eb806a1dabe4a65899a395be42b445ff26cf0e",
+        "refs/heads/through-judges/integration 23898990e1b4afa6c13a8c9d35b6adfae86b0df4",
+        "refs/heads/through-judges/judges-01 a3f18f30f9eceb89c2d49a707b1eef968bdfebfa",
+        "refs/heads/through-judges/judges-09 340c39201c7fef9a008db4effcd4d8f50e04c30e",
+        "refs/heads/through-judges/judges-13 67478e17d02dd907ae73d7a7fb271973502efe91",
+        "refs/heads/through-judges/judges-17 0254c289321b11e2a3eb950621a9949298d81c8c",
+        "refs/heads/through-judges/numbers 69512fb5f16ae62f12bec0db2c11b24148842bc7",
+        "refs/inspection/starting/pull/1/head fc485cb97771868731d108150aee085178c0468a",
+        "refs/inspection/starting/pull/2/head 2234e00ec48c9dd77e051ad3bc826fce22748272",
+        "refs/inspection/starting/pull/3/head 0183157f789c8561a362081a8da187958d96b794",
+        "refs/inspection/starting/pull/3/merge 261bdf43542a60dd796eb059c916e3616849e569",
+        "refs/inspection/verified/book-04-numbers-5115cb1bcac8 5115cb1bcac866f3822c3890220bc47dd0efee70",
+        "refs/inspection/verified/book-04-numbers-e42d11b7aa81 e42d11b7aa81e66a5342fe15873f6a475870fadc",
+        "refs/inspection/verified/book-04-numbers-f0adceed3592 f0adceed3592ce7bbf604e798c92a7acdfc50b95",
+        "refs/inspection/verified/book-05-deuteronomy-3ef6390e023c 3ef6390e023c70dc50ae67fc18b76659e7638267",
+        "refs/inspection/verified/book-05-deuteronomy-872ece9d612a 872ece9d612addceff31261c4e722915518db824",
+        "refs/inspection/verified/book-05-deuteronomy-fe9279d21658 fe9279d21658ad633bbca0633dc1f0442c783a50",
+        "refs/inspection/verified/book-07-judges-25592ef39311 25592ef39311ca1717426d9cdf13a69eaae47cee",
+        "refs/inspection/verified/book-07-judges-4f4f6433278e 4f4f6433278e34ef8c1a70f2ca546a8f89adc301",
+        "refs/inspection/verified/book-07-judges-8e727aafd5b5 8e727aafd5b540a5d4505eb22ad1fb823f172515",
+        "refs/inspection/verified/book-07-judges-9b5e68316b52 9b5e68316b52dbbd0b1395e54d598fdfb8d91e04",
+        "refs/inspection/verified/book-07-judges-b48d4f5ac064 b48d4f5ac064c24c0f18e8ca17e01944b6265b8c",
+        "refs/inspection/verified/book-07-judges-c432397cddb5 c432397cddb542a3db252a6795d890dcb0835fb0",
+        "refs/inspection/verified/docs-painted-atlas-v1-d91fe0713c55 d91fe0713c557c0465b465bddb785ab78c256c59",
+        "refs/inspection/verified/integration-review-through-judges-23898990e1b4 23898990e1b4afa6c13a8c9d35b6adfae86b0df4",
+        "refs/inspection/verified/main-00591f920c70 00591f920c70f1fe9a116a9337f6fd79a685de47",
+        "refs/inspection/verified/main-cb48b0ed376b cb48b0ed376b6fe8698743b101c816b92897124d",
+        "refs/remotes/origin/HEAD 13a9636d9db255402c3c6729d8a9c9a6681bea14",
+        "refs/remotes/origin/book/04-numbers f0adceed3592ce7bbf604e798c92a7acdfc50b95",
+        "refs/remotes/origin/book/05-deuteronomy 872ece9d612addceff31261c4e722915518db824",
+        "refs/remotes/origin/book/06-joshua a187dee10c2ce01bf6b44bade97e4bec50ccd8e8",
+        "refs/remotes/origin/book/07-judges 8e727aafd5b540a5d4505eb22ad1fb823f172515",
+        "refs/remotes/origin/book/08-ruth c0589303b20886b4f4c254c56c6a470e270be1a6",
+        "refs/remotes/origin/coordinator/pilot-readiness 2234e00ec48c9dd77e051ad3bc826fce22748272",
+        "refs/remotes/origin/docs/painted-atlas-v1 d91fe0713c557c0465b465bddb785ab78c256c59",
+        "refs/remotes/origin/integration/review-through-judges 23898990e1b4afa6c13a8c9d35b6adfae86b0df4",
+        "refs/remotes/origin/integration/ruth-reader 7c194905e92c1c0fb4e895348d6768eb96f463b6",
+        "refs/remotes/origin/main 13a9636d9db255402c3c6729d8a9c9a6681bea14",
+        "refs/remotes/origin/migration/v1.3.0 fc485cb97771868731d108150aee085178c0468a",
+        "refs/remotes/origin/reader/through-judges cf743a9aaf255922180472240d25d71dcfed70a4",
+        "refs/remotes/origin/tooling/numbers-html-pilot-01-04 d38cb1cd5a2a70f4a9089702cfab9b67cdf1c30c",
+        "refs/remotes/origin/tooling/numbers-pilot-scripture-navigation-01-04 65dd1aba10f92d595a2d646888fa03f2b0986c16",
+        "refs/remotes/origin/visual-bible/01-genesis fe4e410b89faf5182616017880c99a3a4f230ba0",
+        "refs/remotes/origin/visual-bible/02-exodus 6a33da2585bac5bcfc4f312f2af7f71bfa387742",
+        "refs/remotes/origin/visual-bible/03-leviticus f030af18721321b6ae28bea66e6760925206d0ff",
+        "refs/remotes/origin/visual-bible/04-numbers d52dff8d2b8946dbfdb7183ae04335e6bdf7907d",
+        "refs/remotes/origin/visual-bible/05-deuteronomy 3e08cd942177269bb2c4f1927bed7f5117b96166",
+        "refs/tags/v1.3.0 56433c805834a151bf970dae9e9d2596bd91df5a",
+        "refs/tags/v1.3.0-rebuild-2026-12-04 9de1d979154857b741279bcd55511ee9fa8fd272"
+      ]
+    }
+  ],
+  "ownership": [
+    {
+      "owner": "/root/samuel_author",
+      "reviewer": "/root/samuel_review",
+      "start": "394a352093d525b9b129cdfc1e8ba74f4a4f1bbe",
+      "branch": "book/1-samuel-05-08",
+      "worktree": "author",
+      "paths": [
+        "source/1-samuel-chapters/05.md",
+        "source/1-samuel-chapters/06.md",
+        "source/1-samuel-chapters/07.md",
+        "source/1-samuel-chapters/08.md",
+        "source/data/1-samuel-audit-05-08.json",
+        "source/data/research-1-samuel-05-08.json",
+        "source/data/prophecy-1-samuel-05-08.json",
+        "source/data/artwork-plan-1-samuel-05-08.json",
+        "source/data/visuals-1-samuel-05-08.json",
+        "docs/handoffs/09-1-samuel.md"
+      ]
+    },
+    {
+      "owner": "/root",
+      "start": "394a352093d525b9b129cdfc1e8ba74f4a4f1bbe",
+      "branch": "integration/1-samuel-05-08",
+      "worktree": "integration",
+      "paths": [
+        "source/data/edition-config.json",
+        "docs/CHAPTER-STUDIES.md",
+        "index.html",
+        "docs/PROJECT-CONTEXT.md",
+        "docs/STATUS.md",
+        "docs/WORKFLOW.md",
+        "docs/CHAPTER-EXPANSION-PRIORITY.md",
+        "source/PROJECT-PLAN.md",
+        "docs/handoffs/00-coordination.md",
+        "docs/handoffs/Bible-Study-Guide-After-1-Samuel-05-08-Review.txt",
+        "docs/qa/1-samuel-05-08/*",
+        "README.md",
+        "README.html",
+        "Genesis-Study.html",
+        "Exodus-Study.html",
+        "Leviticus-Study.html",
+        "assets/guide-data.js",
+        "manifest.json",
+        "source/data/books.json",
+        "source/data/reading-plan.json",
+        "source/scripts/build.mjs",
+        "source/scripts/tests/html-review.test.mjs"
+      ],
+      "additional_generated_output_policy": "Inspect rebuild changes and retain only required working-reader outputs; preserve registered illustrated edition scope.",
+      "additional_scope_note": "Root inspected build outputs and took ownership of the related partial-study metadata correction and generated working-reader metadata before editing; the independently reviewed helper and CSS remain unchanged."
+    }
+  ],
+  "scope": "1 Samuel 5\u20138 manuscripts and working offline reader through chapter 8; stop before drafting chapter 9",
+  "preservation": "No existing refs reset, worktrees cleaned, pruned or removed; all historical files and separate branch scopes retained."
+}
