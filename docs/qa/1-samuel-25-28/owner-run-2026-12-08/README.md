@@ -1,3 +1,32 @@
+# Accepted fresh runtime evidence: 1 Samuel 25–28
+
+**The missing fresh published offline runtime and independent screenshot gates PASS.** The owner executed the prepared runner on the exact published reader at `ec7c08355ece901a23327d09c8dcba411e83a8ea`, tree `7461c22bfe5584722844805b60f3eeda7d9cb5fe`. Three separate evidence reviewers verified the provenance/reports and directly inspected all 57 original screenshots. The complete [acceptance summary](summary.json), [public-copy audit](reviews/publication-copy-review.json), [unchanged tested inputs](unchanged-tested-inputs.json) and [separately reviewed publication metadata](reviews/final-publication-review.json) bind their actual scopes.
+
+The source/reader was not rebuilt or redrafted. Google Chrome **158.0.8127.108** ran on macOS (Darwin **25.6.0 arm64**) at **1440 × 1000** and **390 × 844**, using local `file://` URLs in offline browser contexts. The nine owner commands exited zero. Captures followed normal image decode, loaded fonts and layout settlement. The reviewers did not claim to execute the owner run.
+
+| Accepted check | Actual scope |
+|---|---|
+| Study text | 264/264 source/rendered studies; 28 Samuel studies |
+| Navigation | All 28 Samuel study → full KJV → index routes at both sizes; 24 ↔ 25; stop study navigation at 28 |
+| Canonical text | All 31 complete Samuel KJV chapters / 810 verses |
+| Resources and layout | Seven documents; 540 loaded image placements; five loaded font faces per document; zero recorded network/resource/script/console errors or page overflow |
+| Charts | 220 placements at shared 130% screen sizing; positive keyboard panning; original/right-edge captures at both sizes |
+| Print media | 220 chart placements compared with the proper baseline with less than 0.1 CSS-pixel dimension tolerance |
+| Independent pixel review | All 57 originals inspected individually: 26 Samuel/chart and 31 general captures; no blocking defect or required supplement |
+| Exact identity | Entire 1,791-file tested publication, 328 direct runtime inputs and 627 broader static inputs; all 20 earlier validator inputs remain unchanged |
+
+The compact mobile outline labels remain a nonblocking readability observation and may need zoom for comfortable reading. Exact capture descriptions and limits are retained below and in each per-image receipt. This is Chrome viewport/print-media evidence; no physical-device, Safari, Firefox, PDF or accessibility-conformance verification is claimed.
+
+Nine editorial source files are whole-file identical. The original ten-file accepted payload remains bound at the tested commit; the entire 74,912-byte book handoff is retained as an exact suffix beneath new acceptance metadata. [Four additive prefix identities](continuity-prefixes.json) make this distinction explicit. The original owner summary remains review-pending as historical input; the independent acceptance record above resolves that status without altering its bytes.
+
+The first evidence checkpoint is published at `8c68a94445076ea45fad95c63023bd7dc15cd690` and has a [complete 1,875-file readback](checkpoint-1-publication.json). [PR #15](https://github.com/bentlema/bible-study-guide/pull/15) records actual final main/task/tree identities, final published-file readback and the PR-queue check after merge. No runtime rerun of a later documentation-only acceptance commit is claimed. All tested reader inputs remain exact. After that final publication check, supply the next **1 Samuel 29–31 only** prompt and pause; the later assignment stops before **2 Samuel 1**.
+
+## Preserved initial evidence-checkpoint record
+
+The complete first checkpoint's README follows unchanged, with its then-pending publication wording retained in its historical scope.
+
+---
+
 # 1 Samuel 25–28: owner-run offline evidence
 
 This checkpoint preserves the fresh owner-run evidence from the actual published reader at `ec7c08355ece901a23327d09c8dcba411e83a8ea`, tree `7461c22bfe5584722844805b60f3eeda7d9cb5fe`. It was not rebuilt. Google Chrome 158.0.8127.108 ran on macOS (Darwin 25.6.0 arm64) at 1440 × 1000 and 390 × 844, opening local files in offline browser contexts. The run finished at 2026-12-08T20:48:38.041Z.

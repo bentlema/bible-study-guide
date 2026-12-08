@@ -1,0 +1,174 @@
+{
+  "status": "PASS",
+  "tested_commit": "ec7c08355ece901a23327d09c8dcba411e83a8ea",
+  "tested_tree": "7461c22bfe5584722844805b60f3eeda7d9cb5fe",
+  "verification": "Exact file identity checks after adding acceptance prefixes; no runtime, content review or validator rerun.",
+  "scopes": {
+    "broad_static": {
+      "count": 627,
+      "all_whole_file_identities_match": true,
+      "changed_prefix_documents_in_scope": [],
+      "ordered_identity_digest_sha256": "0c9a43d3a60a93f64354474eedded561148bebd6f94a95f6545da00ddb03e3cf"
+    },
+    "direct_runtime": {
+      "count": 328,
+      "all_whole_file_identities_match": true,
+      "changed_prefix_documents_in_scope": [],
+      "ordered_identity_digest_sha256": "b15fb4cc758956ecd75c853e0997e9d75eefb755ccb817ffe53ae77d3a1aa48b"
+    },
+    "original_validator": {
+      "count": 20,
+      "all_whole_file_identities_match": true,
+      "changed_prefix_documents_in_scope": [],
+      "ordered_identity_digest_sha256": "c1e6ff40b4aab1546477ff30bc87010f50bb443bd463359ab1b6020826015279"
+    }
+  },
+  "runtime_subset_of_static": true,
+  "static_additional_assets": 299,
+  "editorial_files": [
+    {
+      "path": "source/1-samuel-chapters/25.md",
+      "original_accepted": {
+        "git_blob": "eaac4800fbf85badd9d20e0802e647e836c09d4e",
+        "sha256": "445dfce0018a8bc5264d7a3514f1b193757b784316cae683d896960b3d8c71c6",
+        "bytes": 21444
+      },
+      "current": {
+        "bytes": 21444,
+        "sha256": "445dfce0018a8bc5264d7a3514f1b193757b784316cae683d896960b3d8c71c6",
+        "git_blob": "eaac4800fbf85badd9d20e0802e647e836c09d4e"
+      },
+      "preservation": "whole file unchanged"
+    },
+    {
+      "path": "source/1-samuel-chapters/26.md",
+      "original_accepted": {
+        "git_blob": "b23fd89bd3ce8b1aa3caa3e5d084bb1a5221c6ce",
+        "sha256": "a9fc6f5a5cc6f415852755991807fb33c31bea2150087ef0c748d09537546ac7",
+        "bytes": 20260
+      },
+      "current": {
+        "bytes": 20260,
+        "sha256": "a9fc6f5a5cc6f415852755991807fb33c31bea2150087ef0c748d09537546ac7",
+        "git_blob": "b23fd89bd3ce8b1aa3caa3e5d084bb1a5221c6ce"
+      },
+      "preservation": "whole file unchanged"
+    },
+    {
+      "path": "source/1-samuel-chapters/27.md",
+      "original_accepted": {
+        "git_blob": "41e5c5e287fcde997fe2960df6aca4d7cb853f3c",
+        "sha256": "96e15ca6c362b49c2ae26811a3546aeb84e8d8b3eff66ff22724195c40b745a6",
+        "bytes": 20622
+      },
+      "current": {
+        "bytes": 20622,
+        "sha256": "96e15ca6c362b49c2ae26811a3546aeb84e8d8b3eff66ff22724195c40b745a6",
+        "git_blob": "41e5c5e287fcde997fe2960df6aca4d7cb853f3c"
+      },
+      "preservation": "whole file unchanged"
+    },
+    {
+      "path": "source/1-samuel-chapters/28.md",
+      "original_accepted": {
+        "git_blob": "861af0cec6b1c12872ecdc52ac44139b62cdc985",
+        "sha256": "f70bb2b74bba9b4b81a3a73c263569470c2aa31a1f3a9e3c54ea9095eec3ef3e",
+        "bytes": 21823
+      },
+      "current": {
+        "bytes": 21823,
+        "sha256": "f70bb2b74bba9b4b81a3a73c263569470c2aa31a1f3a9e3c54ea9095eec3ef3e",
+        "git_blob": "861af0cec6b1c12872ecdc52ac44139b62cdc985"
+      },
+      "preservation": "whole file unchanged"
+    },
+    {
+      "path": "source/data/1-samuel-audit-25-28.json",
+      "original_accepted": {
+        "git_blob": "2511ba51ed66f2977757e5032b875488b6457926",
+        "sha256": "e721d82594cf6fa202075f901239f980699a4202dd0467f3999f22299ceae16e",
+        "bytes": 32030
+      },
+      "current": {
+        "bytes": 32030,
+        "sha256": "e721d82594cf6fa202075f901239f980699a4202dd0467f3999f22299ceae16e",
+        "git_blob": "2511ba51ed66f2977757e5032b875488b6457926"
+      },
+      "preservation": "whole file unchanged"
+    },
+    {
+      "path": "source/data/research-1-samuel-25-28.json",
+      "original_accepted": {
+        "git_blob": "f6fbcfce200a1afcc5bbe7a9ea6cbe3ed7b98a8e",
+        "sha256": "490c5d7414f277b9b21e69ab9d62792a399a6489f897ae4d188f8c3217405be9",
+        "bytes": 5878
+      },
+      "current": {
+        "bytes": 5878,
+        "sha256": "490c5d7414f277b9b21e69ab9d62792a399a6489f897ae4d188f8c3217405be9",
+        "git_blob": "f6fbcfce200a1afcc5bbe7a9ea6cbe3ed7b98a8e"
+      },
+      "preservation": "whole file unchanged"
+    },
+    {
+      "path": "source/data/prophecy-1-samuel-25-28.json",
+      "original_accepted": {
+        "git_blob": "deeb6996830e80d47b44b8af6d6a61a7385f6e93",
+        "sha256": "e7329a4cf474586eca3a88464830846f1659fd98ec72603e0489768c902f777d",
+        "bytes": 11750
+      },
+      "current": {
+        "bytes": 11750,
+        "sha256": "e7329a4cf474586eca3a88464830846f1659fd98ec72603e0489768c902f777d",
+        "git_blob": "deeb6996830e80d47b44b8af6d6a61a7385f6e93"
+      },
+      "preservation": "whole file unchanged"
+    },
+    {
+      "path": "source/data/artwork-plan-1-samuel-25-28.json",
+      "original_accepted": {
+        "git_blob": "5cd34d81912d6c453473faa499fb4fedddba0845",
+        "sha256": "19813e545b71954e24a942b44397dca63ddd39eb893207df2b79e840518d3e20",
+        "bytes": 8575
+      },
+      "current": {
+        "bytes": 8575,
+        "sha256": "19813e545b71954e24a942b44397dca63ddd39eb893207df2b79e840518d3e20",
+        "git_blob": "5cd34d81912d6c453473faa499fb4fedddba0845"
+      },
+      "preservation": "whole file unchanged"
+    },
+    {
+      "path": "source/data/visuals-1-samuel-25-28.json",
+      "original_accepted": {
+        "git_blob": "bdddb280b3e8c2b34b155a19f66a7168e9356fbb",
+        "sha256": "8ffa3e8008eae654aa22ac83147548fd24743c4235a63617dd8decbb59870f5a",
+        "bytes": 6308
+      },
+      "current": {
+        "bytes": 6308,
+        "sha256": "8ffa3e8008eae654aa22ac83147548fd24743c4235a63617dd8decbb59870f5a",
+        "git_blob": "bdddb280b3e8c2b34b155a19f66a7168e9356fbb"
+      },
+      "preservation": "whole file unchanged"
+    },
+    {
+      "path": "docs/handoffs/09-1-samuel.md",
+      "original_accepted": {
+        "git_blob": "f82676919c387ae9acceba05748c3ab28d85cd44",
+        "sha256": "cb26dc67ff1c46d44b1f7a4049dfb8a18361b678afde56794b80f50f848276d3",
+        "bytes": 74912
+      },
+      "current": {
+        "bytes": 81453,
+        "sha256": "8daa5099a7661ceca4f02e4dcfc6e68dc11efdc7a2e3116938359b266866530e",
+        "git_blob": "bab15c5eb465a7e232b83a8c81092448c349b9dd"
+      },
+      "preservation": "complete accepted payload retained as exact suffix; new acceptance prefix independently reviewed"
+    }
+  ],
+  "accepted_payload_files": 10,
+  "current_whole_editorial_files_unchanged": 9,
+  "chapter_29_31_manuscripts_absent": true,
+  "immutable_kjv_preserved": true
+}
