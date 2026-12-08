@@ -1,0 +1,561 @@
+{
+  "observed_date": "2026-12-08",
+  "main": "ec7c08355ece901a23327d09c8dcba411e83a8ea",
+  "tree": "7461c22bfe5584722844805b60f3eeda7d9cb5fe",
+  "branches": [
+    {
+      "name": "acceptance/1-samuel-25-28",
+      "sha": "96e8b8d445391ebecd540149e3e836db49130133"
+    },
+    {
+      "name": "book/1-samuel-05-08",
+      "sha": "5bc1054c2de1c4265acd2ca5324942a28084fb1a"
+    },
+    {
+      "name": "book/1-samuel-09-12",
+      "sha": "8e52d7279fcd0462fb685025b72d53b39a3d46e3"
+    },
+    {
+      "name": "book/1-samuel-13-16",
+      "sha": "3f6cbc0295db0646d60b7b0bba47c2adf6eb9b9f"
+    },
+    {
+      "name": "book/1-samuel-17-20",
+      "sha": "250f55314b2ba8156e9bded8075086c15f24164d"
+    },
+    {
+      "name": "book/1-samuel-21-24",
+      "sha": "6925d32ea280b3225ae3509df4de735b3b261d99"
+    },
+    {
+      "name": "book/1-samuel-25-28",
+      "sha": "bddee02daca6aff4f8674cc79e7601e107588e7c"
+    },
+    {
+      "name": "book/04-numbers",
+      "sha": "f0adceed3592ce7bbf604e798c92a7acdfc50b95"
+    },
+    {
+      "name": "book/05-deuteronomy",
+      "sha": "872ece9d612addceff31261c4e722915518db824"
+    },
+    {
+      "name": "book/06-joshua",
+      "sha": "a187dee10c2ce01bf6b44bade97e4bec50ccd8e8"
+    },
+    {
+      "name": "book/07-judges",
+      "sha": "8e727aafd5b540a5d4505eb22ad1fb823f172515"
+    },
+    {
+      "name": "book/08-ruth",
+      "sha": "c0589303b20886b4f4c254c56c6a470e270be1a6"
+    },
+    {
+      "name": "book/09-1-samuel",
+      "sha": "82fd4a45fa6d66ad7323b6fbf870a0f879249619"
+    },
+    {
+      "name": "coordinator/pilot-readiness",
+      "sha": "2234e00ec48c9dd77e051ad3bc826fce22748272"
+    },
+    {
+      "name": "docs/painted-atlas-v1",
+      "sha": "d91fe0713c557c0465b465bddb785ab78c256c59"
+    },
+    {
+      "name": "integration/review-through-judges",
+      "sha": "23898990e1b4afa6c13a8c9d35b6adfae86b0df4"
+    },
+    {
+      "name": "integration/ruth-reader",
+      "sha": "7c194905e92c1c0fb4e895348d6768eb96f463b6"
+    },
+    {
+      "name": "integration/1-samuel-05-08",
+      "sha": "0bb22f3fb3f418775dd25667a6da92e4214a0011"
+    },
+    {
+      "name": "integration/1-samuel-09-12",
+      "sha": "46b4121c78bd6b2988507c751a4e8a67ba3ae865"
+    },
+    {
+      "name": "integration/1-samuel-13-16",
+      "sha": "2703ed040746afa0c29560fe75c3f587c54464de"
+    },
+    {
+      "name": "integration/1-samuel-17-20",
+      "sha": "9e0a92781eea42c096f28b22fdda57e7dfc31816"
+    },
+    {
+      "name": "integration/1-samuel-21-24",
+      "sha": "7c681bd089d3efa014f059b570e2c629f8cfa1cf"
+    },
+    {
+      "name": "integration/1-samuel-25-28",
+      "sha": "20391e5993233e21574ff4df4b5cdb078c4f253f"
+    },
+    {
+      "name": "integration/1-samuel-reader",
+      "sha": "473c82bbf37a3d0d5670ea4eca6a51418a0dc345"
+    },
+    {
+      "name": "main",
+      "sha": "ec7c08355ece901a23327d09c8dcba411e83a8ea"
+    },
+    {
+      "name": "migration/v1.3.0",
+      "sha": "fc485cb97771868731d108150aee085178c0468a"
+    },
+    {
+      "name": "reader/through-judges",
+      "sha": "cf743a9aaf255922180472240d25d71dcfed70a4"
+    },
+    {
+      "name": "tooling/numbers-html-pilot-01-04",
+      "sha": "d38cb1cd5a2a70f4a9089702cfab9b67cdf1c30c"
+    },
+    {
+      "name": "tooling/numbers-pilot-scripture-navigation-01-04",
+      "sha": "65dd1aba10f92d595a2d646888fa03f2b0986c16"
+    },
+    {
+      "name": "visual-bible/01-genesis",
+      "sha": "fe4e410b89faf5182616017880c99a3a4f230ba0"
+    },
+    {
+      "name": "visual-bible/02-exodus",
+      "sha": "6a33da2585bac5bcfc4f312f2af7f71bfa387742"
+    },
+    {
+      "name": "visual-bible/03-leviticus",
+      "sha": "f030af18721321b6ae28bea66e6760925206d0ff"
+    },
+    {
+      "name": "visual-bible/04-numbers",
+      "sha": "d52dff8d2b8946dbfdb7183ae04335e6bdf7907d"
+    },
+    {
+      "name": "visual-bible/05-deuteronomy",
+      "sha": "3e08cd942177269bb2c4f1927bed7f5117b96166"
+    }
+  ],
+  "pull_requests": [
+    {
+      "number": 14,
+      "state": "closed",
+      "merged_at": "2026-12-08T20:30:40Z",
+      "merge_commit_sha": "ec7c08355ece901a23327d09c8dcba411e83a8ea",
+      "head": "96e8b8d445391ebecd540149e3e836db49130133",
+      "base": "45c51126c79d83f6e707997f3d847f2eeff32bee",
+      "url": "https://github.com/bentlema/bible-study-guide/pull/14"
+    },
+    {
+      "number": 13,
+      "state": "closed",
+      "merged_at": "2026-12-08T20:10:12Z",
+      "merge_commit_sha": "45c51126c79d83f6e707997f3d847f2eeff32bee",
+      "head": "20391e5993233e21574ff4df4b5cdb078c4f253f",
+      "base": "130cefd6037169a55eb02e8e9c9fa96e87862172",
+      "url": "https://github.com/bentlema/bible-study-guide/pull/13"
+    },
+    {
+      "number": 12,
+      "state": "closed",
+      "merged_at": "2026-12-08T14:17:58Z",
+      "merge_commit_sha": "130cefd6037169a55eb02e8e9c9fa96e87862172",
+      "head": "7c681bd089d3efa014f059b570e2c629f8cfa1cf",
+      "base": "bc4578086a203fb790bee0dc0b80a1ee783b3677",
+      "url": "https://github.com/bentlema/bible-study-guide/pull/12"
+    },
+    {
+      "number": 11,
+      "state": "closed",
+      "merged_at": "2026-12-08T13:10:54Z",
+      "merge_commit_sha": "bc4578086a203fb790bee0dc0b80a1ee783b3677",
+      "head": "9e0a92781eea42c096f28b22fdda57e7dfc31816",
+      "base": "4e47b5cf59063f9971ca3494cfb58317b10c1f8a",
+      "url": "https://github.com/bentlema/bible-study-guide/pull/11"
+    },
+    {
+      "number": 10,
+      "state": "closed",
+      "merged_at": "2026-12-08T04:47:51Z",
+      "merge_commit_sha": "4e47b5cf59063f9971ca3494cfb58317b10c1f8a",
+      "head": "2703ed040746afa0c29560fe75c3f587c54464de",
+      "base": "ce746680d44159957f7e84dd792287caaaccb053",
+      "url": "https://github.com/bentlema/bible-study-guide/pull/10"
+    },
+    {
+      "number": 9,
+      "state": "closed",
+      "merged_at": "2026-12-08T03:28:59Z",
+      "merge_commit_sha": "ce746680d44159957f7e84dd792287caaaccb053",
+      "head": "46b4121c78bd6b2988507c751a4e8a67ba3ae865",
+      "base": "efac74eeb6afca7f8519bb3d637674679003356f",
+      "url": "https://github.com/bentlema/bible-study-guide/pull/9"
+    },
+    {
+      "number": 8,
+      "state": "closed",
+      "merged_at": "2026-12-08T02:20:03Z",
+      "merge_commit_sha": "efac74eeb6afca7f8519bb3d637674679003356f",
+      "head": "0bb22f3fb3f418775dd25667a6da92e4214a0011",
+      "base": "394a352093d525b9b129cdfc1e8ba74f4a4f1bbe",
+      "url": "https://github.com/bentlema/bible-study-guide/pull/8"
+    },
+    {
+      "number": 7,
+      "state": "closed",
+      "merged_at": "2026-12-08T01:48:23Z",
+      "merge_commit_sha": "394a352093d525b9b129cdfc1e8ba74f4a4f1bbe",
+      "head": "473c82bbf37a3d0d5670ea4eca6a51418a0dc345",
+      "base": "13a9636d9db255402c3c6729d8a9c9a6681bea14",
+      "url": "https://github.com/bentlema/bible-study-guide/pull/7"
+    },
+    {
+      "number": 6,
+      "state": "closed",
+      "merged_at": "2026-12-08T01:20:13Z",
+      "merge_commit_sha": "13a9636d9db255402c3c6729d8a9c9a6681bea14",
+      "head": "7c194905e92c1c0fb4e895348d6768eb96f463b6",
+      "base": "7e77aeea8b794440155fd67cbdf4843edf5e19eb",
+      "url": "https://github.com/bentlema/bible-study-guide/pull/6"
+    },
+    {
+      "number": 5,
+      "state": "closed",
+      "merged_at": "2026-12-08T00:44:04Z",
+      "merge_commit_sha": "7e77aeea8b794440155fd67cbdf4843edf5e19eb",
+      "head": "cf743a9aaf255922180472240d25d71dcfed70a4",
+      "base": "73758d8c532d3d24ed51872046227c2404cedb4e",
+      "url": "https://github.com/bentlema/bible-study-guide/pull/5"
+    },
+    {
+      "number": 4,
+      "state": "closed",
+      "merged_at": "2026-12-07T23:19:13Z",
+      "merge_commit_sha": "cb48b0ed376b6fe8698743b101c816b92897124d",
+      "head": "23898990e1b4afa6c13a8c9d35b6adfae86b0df4",
+      "base": "00591f920c70f1fe9a116a9337f6fd79a685de47",
+      "url": "https://github.com/bentlema/bible-study-guide/pull/4"
+    },
+    {
+      "number": 3,
+      "state": "closed",
+      "merged_at": "2026-12-07T23:14:22Z",
+      "merge_commit_sha": "00591f920c70f1fe9a116a9337f6fd79a685de47",
+      "head": "d91fe0713c557c0465b465bddb785ab78c256c59",
+      "base": "939416a6136bac92840e316a81ddcf6c2f218fe5",
+      "url": "https://github.com/bentlema/bible-study-guide/pull/3"
+    },
+    {
+      "number": 2,
+      "state": "closed",
+      "merged_at": "2026-12-05T03:10:52Z",
+      "merge_commit_sha": "954519ecdcd92d25eb2121eedff5fa07a17d6e98",
+      "head": "2234e00ec48c9dd77e051ad3bc826fce22748272",
+      "base": "b4778c0d1ba9b0c906697cc5321ade9ace6b03b9",
+      "url": "https://github.com/bentlema/bible-study-guide/pull/2"
+    },
+    {
+      "number": 1,
+      "state": "closed",
+      "merged_at": "2026-12-05T02:30:16Z",
+      "merge_commit_sha": "2d580dc1f0c2f819d7e196d1d40e283d6363155e",
+      "head": "fc485cb97771868731d108150aee085178c0468a",
+      "base": "7e3ff89bea71abc5f227aa39898169e9be7b6197",
+      "url": "https://github.com/bentlema/bible-study-guide/pull/1"
+    }
+  ],
+  "open_pull_requests": [],
+  "recorded_utc": "2026-12-08T23:18:30.937994+00:00",
+  "advertised_refs": [
+    {
+      "sha": "ec7c08355ece901a23327d09c8dcba411e83a8ea",
+      "ref": "HEAD"
+    },
+    {
+      "sha": "96e8b8d445391ebecd540149e3e836db49130133",
+      "ref": "refs/heads/acceptance/1-samuel-25-28"
+    },
+    {
+      "sha": "f0adceed3592ce7bbf604e798c92a7acdfc50b95",
+      "ref": "refs/heads/book/04-numbers"
+    },
+    {
+      "sha": "872ece9d612addceff31261c4e722915518db824",
+      "ref": "refs/heads/book/05-deuteronomy"
+    },
+    {
+      "sha": "a187dee10c2ce01bf6b44bade97e4bec50ccd8e8",
+      "ref": "refs/heads/book/06-joshua"
+    },
+    {
+      "sha": "8e727aafd5b540a5d4505eb22ad1fb823f172515",
+      "ref": "refs/heads/book/07-judges"
+    },
+    {
+      "sha": "c0589303b20886b4f4c254c56c6a470e270be1a6",
+      "ref": "refs/heads/book/08-ruth"
+    },
+    {
+      "sha": "82fd4a45fa6d66ad7323b6fbf870a0f879249619",
+      "ref": "refs/heads/book/09-1-samuel"
+    },
+    {
+      "sha": "5bc1054c2de1c4265acd2ca5324942a28084fb1a",
+      "ref": "refs/heads/book/1-samuel-05-08"
+    },
+    {
+      "sha": "8e52d7279fcd0462fb685025b72d53b39a3d46e3",
+      "ref": "refs/heads/book/1-samuel-09-12"
+    },
+    {
+      "sha": "3f6cbc0295db0646d60b7b0bba47c2adf6eb9b9f",
+      "ref": "refs/heads/book/1-samuel-13-16"
+    },
+    {
+      "sha": "250f55314b2ba8156e9bded8075086c15f24164d",
+      "ref": "refs/heads/book/1-samuel-17-20"
+    },
+    {
+      "sha": "6925d32ea280b3225ae3509df4de735b3b261d99",
+      "ref": "refs/heads/book/1-samuel-21-24"
+    },
+    {
+      "sha": "bddee02daca6aff4f8674cc79e7601e107588e7c",
+      "ref": "refs/heads/book/1-samuel-25-28"
+    },
+    {
+      "sha": "2234e00ec48c9dd77e051ad3bc826fce22748272",
+      "ref": "refs/heads/coordinator/pilot-readiness"
+    },
+    {
+      "sha": "d91fe0713c557c0465b465bddb785ab78c256c59",
+      "ref": "refs/heads/docs/painted-atlas-v1"
+    },
+    {
+      "sha": "0bb22f3fb3f418775dd25667a6da92e4214a0011",
+      "ref": "refs/heads/integration/1-samuel-05-08"
+    },
+    {
+      "sha": "46b4121c78bd6b2988507c751a4e8a67ba3ae865",
+      "ref": "refs/heads/integration/1-samuel-09-12"
+    },
+    {
+      "sha": "2703ed040746afa0c29560fe75c3f587c54464de",
+      "ref": "refs/heads/integration/1-samuel-13-16"
+    },
+    {
+      "sha": "9e0a92781eea42c096f28b22fdda57e7dfc31816",
+      "ref": "refs/heads/integration/1-samuel-17-20"
+    },
+    {
+      "sha": "7c681bd089d3efa014f059b570e2c629f8cfa1cf",
+      "ref": "refs/heads/integration/1-samuel-21-24"
+    },
+    {
+      "sha": "20391e5993233e21574ff4df4b5cdb078c4f253f",
+      "ref": "refs/heads/integration/1-samuel-25-28"
+    },
+    {
+      "sha": "473c82bbf37a3d0d5670ea4eca6a51418a0dc345",
+      "ref": "refs/heads/integration/1-samuel-reader"
+    },
+    {
+      "sha": "23898990e1b4afa6c13a8c9d35b6adfae86b0df4",
+      "ref": "refs/heads/integration/review-through-judges"
+    },
+    {
+      "sha": "7c194905e92c1c0fb4e895348d6768eb96f463b6",
+      "ref": "refs/heads/integration/ruth-reader"
+    },
+    {
+      "sha": "ec7c08355ece901a23327d09c8dcba411e83a8ea",
+      "ref": "refs/heads/main"
+    },
+    {
+      "sha": "fc485cb97771868731d108150aee085178c0468a",
+      "ref": "refs/heads/migration/v1.3.0"
+    },
+    {
+      "sha": "cf743a9aaf255922180472240d25d71dcfed70a4",
+      "ref": "refs/heads/reader/through-judges"
+    },
+    {
+      "sha": "d38cb1cd5a2a70f4a9089702cfab9b67cdf1c30c",
+      "ref": "refs/heads/tooling/numbers-html-pilot-01-04"
+    },
+    {
+      "sha": "65dd1aba10f92d595a2d646888fa03f2b0986c16",
+      "ref": "refs/heads/tooling/numbers-pilot-scripture-navigation-01-04"
+    },
+    {
+      "sha": "fe4e410b89faf5182616017880c99a3a4f230ba0",
+      "ref": "refs/heads/visual-bible/01-genesis"
+    },
+    {
+      "sha": "6a33da2585bac5bcfc4f312f2af7f71bfa387742",
+      "ref": "refs/heads/visual-bible/02-exodus"
+    },
+    {
+      "sha": "f030af18721321b6ae28bea66e6760925206d0ff",
+      "ref": "refs/heads/visual-bible/03-leviticus"
+    },
+    {
+      "sha": "d52dff8d2b8946dbfdb7183ae04335e6bdf7907d",
+      "ref": "refs/heads/visual-bible/04-numbers"
+    },
+    {
+      "sha": "3e08cd942177269bb2c4f1927bed7f5117b96166",
+      "ref": "refs/heads/visual-bible/05-deuteronomy"
+    },
+    {
+      "sha": "fc485cb97771868731d108150aee085178c0468a",
+      "ref": "refs/pull/1/head"
+    },
+    {
+      "sha": "2703ed040746afa0c29560fe75c3f587c54464de",
+      "ref": "refs/pull/10/head"
+    },
+    {
+      "sha": "9e0a92781eea42c096f28b22fdda57e7dfc31816",
+      "ref": "refs/pull/11/head"
+    },
+    {
+      "sha": "7c681bd089d3efa014f059b570e2c629f8cfa1cf",
+      "ref": "refs/pull/12/head"
+    },
+    {
+      "sha": "20391e5993233e21574ff4df4b5cdb078c4f253f",
+      "ref": "refs/pull/13/head"
+    },
+    {
+      "sha": "96e8b8d445391ebecd540149e3e836db49130133",
+      "ref": "refs/pull/14/head"
+    },
+    {
+      "sha": "2234e00ec48c9dd77e051ad3bc826fce22748272",
+      "ref": "refs/pull/2/head"
+    },
+    {
+      "sha": "d91fe0713c557c0465b465bddb785ab78c256c59",
+      "ref": "refs/pull/3/head"
+    },
+    {
+      "sha": "23898990e1b4afa6c13a8c9d35b6adfae86b0df4",
+      "ref": "refs/pull/4/head"
+    },
+    {
+      "sha": "cf743a9aaf255922180472240d25d71dcfed70a4",
+      "ref": "refs/pull/5/head"
+    },
+    {
+      "sha": "7c194905e92c1c0fb4e895348d6768eb96f463b6",
+      "ref": "refs/pull/6/head"
+    },
+    {
+      "sha": "473c82bbf37a3d0d5670ea4eca6a51418a0dc345",
+      "ref": "refs/pull/7/head"
+    },
+    {
+      "sha": "0bb22f3fb3f418775dd25667a6da92e4214a0011",
+      "ref": "refs/pull/8/head"
+    },
+    {
+      "sha": "46b4121c78bd6b2988507c751a4e8a67ba3ae865",
+      "ref": "refs/pull/9/head"
+    },
+    {
+      "sha": "56433c805834a151bf970dae9e9d2596bd91df5a",
+      "ref": "refs/tags/v1.3.0"
+    },
+    {
+      "sha": "9de1d979154857b741279bcd55511ee9fa8fd272",
+      "ref": "refs/tags/v1.3.0-rebuild-2026-12-04"
+    }
+  ],
+  "advertised_ref_count": 51,
+  "existing_worktrees": [
+    {
+      "label": "current-clone",
+      "available": true,
+      "head": "45c51126c79d83f6e707997f3d847f2eeff32bee",
+      "tree": "69dac6268854d316a704e8ce662b90f1782a9376",
+      "clean": true,
+      "action": "read-only inspection; retained"
+    },
+    {
+      "label": "prior-acceptance",
+      "available": true,
+      "head": "41381173b4365734cfb795104de0cdbe9157a5db",
+      "tree": "7461c22bfe5584722844805b60f3eeda7d9cb5fe",
+      "clean": true,
+      "action": "read-only inspection; retained"
+    },
+    {
+      "label": "fixed-publication",
+      "available": true,
+      "head": "ec7c08355ece901a23327d09c8dcba411e83a8ea",
+      "tree": "7461c22bfe5584722844805b60f3eeda7d9cb5fe",
+      "clean": true,
+      "action": "read-only inspection; retained"
+    },
+    {
+      "label": "retained-repository",
+      "available": false,
+      "action": "Record current absence; do not repair, prune, recover or claim current retained-file verification."
+    },
+    {
+      "label": "retained-baseline",
+      "available": false,
+      "action": "Record current absence; do not repair, prune, recover or claim current retained-file verification."
+    },
+    {
+      "label": "retained-content-review",
+      "available": false,
+      "action": "Record current absence; do not repair, prune, recover or claim current retained-file verification."
+    },
+    {
+      "label": "retained-reader-audit",
+      "available": false,
+      "action": "Record current absence; do not repair, prune, recover or claim current retained-file verification."
+    },
+    {
+      "label": "retained-integration",
+      "available": false,
+      "action": "Record current absence; do not repair, prune, recover or claim current retained-file verification."
+    },
+    {
+      "label": "retained-publication",
+      "available": false,
+      "action": "Record current absence; do not repair, prune, recover or claim current retained-file verification."
+    }
+  ],
+  "recent_commits": [
+    "ec7c08355ece901a23327d09c8dcba411e83a8ea Merge PR #14: preserve 1 Samuel 25–28 acceptance checkpoint and runtime blocker",
+    "96e8b8d445391ebecd540149e3e836db49130133 Bind independent acceptance-checkpoint review and exact publication receipts",
+    "41381173b4365734cfb795104de0cdbe9157a5db Bind independent acceptance-checkpoint review and exact publication receipts",
+    "d0818fdeddc0d3042951d94c7c951e1f6c0853f8 Record current 1 Samuel 25–28 acceptance blocker without changing accepted work",
+    "063d79835c27cfcc367d9b517e7f433fe6833185 Record current 1 Samuel 25–28 acceptance blocker without changing accepted work",
+    "45c51126c79d83f6e707997f3d847f2eeff32bee Merge PR #13: publish reviewed 1 Samuel 25–28 with browser acceptance pending",
+    "20391e5993233e21574ff4df4b5cdb078c4f253f Record publication handoff and the remaining offline browser gate",
+    "f4e188644e545cca1bc235b877ce138629acf9f4 Checkpoint resumed 1 Samuel 25–28 review and static reader evidence",
+    "be61f2545ffcf7230ebc5500d8863388c7a5c906 Bind final integration review and preserve acceptance limits",
+    "d5b2f116c3f0d933ce5a378a73ac68d721a83737 Integrate reviewed 1 Samuel 25–28; retain pending browser acceptance",
+    "bddee02daca6aff4f8674cc79e7601e107588e7c Add independently reviewed 1 Samuel 25–28 source studies",
+    "130cefd6037169a55eb02e8e9c9fa96e87862172 Merge PR #12: complete reviewed 1 Samuel 21–24 offline reader",
+    "7c681bd089d3efa014f059b570e2c629f8cfa1cf Publish independently reviewed 1 Samuel 21–24 studies and offline reader",
+    "6925d32ea280b3225ae3509df4de735b3b261d99 Complete reviewed 1 Samuel 21–24 source studies",
+    "bc4578086a203fb790bee0dc0b80a1ee783b3677 Merge PR #11: complete reviewed 1 Samuel 17–20 offline reader"
+  ],
+  "historical_nonancestor_branches_remain_unaccepted": [
+    "tooling/numbers-pilot-scripture-navigation-01-04",
+    "visual-bible/01-genesis",
+    "visual-bible/02-exodus",
+    "visual-bible/03-leviticus",
+    "visual-bible/04-numbers",
+    "visual-bible/05-deuteronomy"
+  ]
+}
