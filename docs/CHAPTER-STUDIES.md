@@ -1,4 +1,4 @@
-# Chapter studies · through 1 Samuel 8
+# Chapter studies · through 1 Samuel 12
 
 For offline reading, open [the HTML guide](../index.html), choose a book in Contents, then use the chapter-index link beneath the book title.
 
@@ -8,8 +8,8 @@ To read the Markdown sources here, choose a book, then select a chapter to open 
 
 | Review milestone | Coverage |
 |---|---|
-| Chapters collected on main | 244 studies across nine books |
-| Added in this milestone | 1 Samuel 5–8, all 72 verses |
+| Chapters collected on main | 248 studies across nine books |
+| Added in this milestone | 1 Samuel 9–12, all 94 verses |
 | Existing expanded offline edition | Genesis, Exodus and Leviticus, 117 studies |
 | Approved map reference | [Exodus map](../source/maps/painted-atlas-v1/output/exodus-map-sample.png) · [Painted Atlas style and sources](maps/STYLE-GUIDE.md) |
 
@@ -291,7 +291,7 @@ To read the Markdown sources here, choose a book, then select a chapter to open 
 
 ## 1 Samuel
 
-Eight of the book’s 31 chapter studies are available. All 31 KJV chapters remain readable offline.
+Twelve of the book’s 31 chapter studies are available. All 31 KJV chapters remain readable offline.
 
 | Chapter | Study |
 |---|---|
@@ -303,3 +303,7 @@ Eight of the book’s 31 chapter studies are available. All 31 KJV chapters rema
 | 6 | [The ark returns before the holy LORD](../source/1-samuel-chapters/06.md) |
 | 7 | [Return to the LORD and remember his help](../source/1-samuel-chapters/07.md) |
 | 8 | [The king they demand and the cost they refuse to hear](../source/1-samuel-chapters/08.md) |
+| 9 | [The lost asses and the appointed meeting](../source/1-samuel-chapters/09.md) |
+| 10 | [Anointed, confirmed and presented before the LORD](../source/1-samuel-chapters/10.md) |
+| 11 | [Deliverance at Jabesh and mercy after victory](../source/1-samuel-chapters/11.md) |
+| 12 | [The king and the people under the LORD’s word](../source/1-samuel-chapters/12.md) |

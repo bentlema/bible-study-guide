@@ -1,0 +1,36 @@
+{
+  "status": "PREPARATION_REVIEW_PASS",
+  "reviewer": "/root/reader_audit",
+  "baseline_main": "efac74eeb6afca7f8519bb3d637674679003356f",
+  "scripts": [
+    {
+      "path": "/workspace/scratch/bb80d9a24259/evidence/prepare-reader.py",
+      "sha256": "ce1fe96a88787c48355a61288ed6c045d2d35fd53695593a4a67de943aa0e7d9",
+      "python_syntax": "PASS",
+      "reviewed": true,
+      "executed": false
+    },
+    {
+      "path": "/workspace/scratch/bb80d9a24259/evidence/prepare-continuity.py",
+      "sha256": "34dd26a5e4988ef4b3335e6f7c82c4576c27247f6d3217b465a0a3948bfdcba8",
+      "python_syntax": "PASS",
+      "reviewed": true,
+      "executed": false
+    }
+  ],
+  "facts_verified": {
+    "new_verses": 94,
+    "verses_in_twelve_studies": 273,
+    "book_studies": 12,
+    "canonical_chapters": 31,
+    "total_studies": 248,
+    "prior_completed_books_studies": 236,
+    "working_html_does_not_change_illustrated_release_117": true
+  },
+  "findings": [],
+  "advisories": [
+    "Assert eight questions in each chapter, in addition to aggregate32; focused validation and reader QA already check this independently.",
+    "Require actual independent review PASS and ten exact identities in the facts gate; zero unresolved findings alone does not establish completed review."
+  ],
+  "scope": "Read-only review of preparation scripts against current main and assignment. No script execution, source mutation, final-content review or publication claim. Actual generated docs require subsequent readback after successful candidate QA."
+}

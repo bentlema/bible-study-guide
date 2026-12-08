@@ -1,3 +1,15 @@
+# Current reading checkpoint · 1 Samuel 12
+
+The working offline guide contains **248 chapter studies through 1 Samuel 12**. The new 1 Samuel 9–12 batch covers all **94 assigned verses**, with **12,931 manuscript words** and **32 study questions**. The twelve completed 1 Samuel studies cover 273 verses. Chapters 1–8 and their review evidence retain their exact bytes.
+
+Open `index.html` and follow **Contents → 1 Samuel → Browse 12 chapter studies**. The [Markdown chapter index](CHAPTER-STUDIES.md#1-samuel) links to the same twelve studies. All 31 KJV chapters remain available. Book metadata reports twelve available studies separately from the canonical chapter count. Existing and future SVG charts retain the shared 130% screen default, horizontal panning and print sizing.
+
+The separate actual content review covers all ten final editorial files. The unchanged focused validator checks the nine manuscript and fragment inputs; the additive handoff is separately bound as the tenth reviewed file. One minor citation finding was corrected and independently verified; no new source finding remains open. Local-file offline checks cover each completed 1 Samuel study, its full KJV chapter and chapter-index return at desktop and mobile sizes, the 8/9 boundary, the stop at chapter 12, and all 31 KJV chapters. [Source and reader evidence](qa/1-samuel-09-12/reader.json) · [Book handoff](handoffs/09-1-samuel.md).
+
+**Pause before drafting 1 Samuel 13.** The next bounded assignment is [1 Samuel 13–16 after Mark resumes](handoffs/Bible-Study-Guide-After-1-Samuel-09-12-Review.txt). New paintings and charts remain plans. Full teacher-series comparison, PDF/release, the deferred navigation candidate, maps/Visual Bible and the six private second-copy gaps retain their separate scopes. The published illustrated 1.3.0 edition still contains 117 Genesis–Leviticus studies.
+
+---
+
 # Current reading checkpoint · 1 Samuel 8
 
 The working offline guide contains **244 chapter studies through 1 Samuel 8**. The new 1 Samuel 5–8 batch covers all **72 assigned verses**, with **11,638 manuscript words** and **32 study questions**. The eight completed 1 Samuel studies cover 179 verses in total. Chapters 1–4 and their review records remain unchanged.
