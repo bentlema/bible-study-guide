@@ -1,0 +1,74 @@
+{
+  "reviewer": "/root/reader_audit",
+  "scope": "Read all six exact additive continuity prefixes against actual candidate QA and source-review/publication evidence, without changing tracked source.",
+  "result": "PASS",
+  "findings": [],
+  "candidate_head": "fd1ca90a0851074aae85e874576283ebb459aae9",
+  "source_commit": "3f6cbc0295db0646d60b7b0bba47c2adf6eb9b9f",
+  "prefixes": [
+    {
+      "path": "docs/PROJECT-CONTEXT.md",
+      "prefix_bytes": 2185,
+      "prefix_sha256": "3c5de3f77a427784108bd4beaefddf255ef9643e095f4d1820a1a749426e8266",
+      "file_sha256": "ba444aaaef4d0b9056b529aa1a16f66c9d97978191fc6277fa5e20110d3dae7a",
+      "earlier_suffix_sha256": "de916d1f5770fce0f11564bae151edee3f3b04e7f808068428e6a9ec65f58f1e",
+      "earlier_suffix_exact": true
+    },
+    {
+      "path": "docs/STATUS.md",
+      "prefix_bytes": 2179,
+      "prefix_sha256": "4b96f17d6e759f20171629c5127de7c20b4a01d349c16de0667d9fbccee4b060",
+      "file_sha256": "4e55e7e5ad28f45a47184df5c4637471455be864faa356685ef09c1ca25e679e",
+      "earlier_suffix_sha256": "592b54ecda79213291cfb46b763ccd8b9be683854a3f3e551cda1e6d93b61896",
+      "earlier_suffix_exact": true
+    },
+    {
+      "path": "docs/WORKFLOW.md",
+      "prefix_bytes": 2698,
+      "prefix_sha256": "604e00f7c9cc7d6f5f6396ee87c54cdb9785aab811df5595914b07eaf5a66bee",
+      "file_sha256": "cf99766255ece90b74a7ee87a82f065056bd4d883c1a777a2be34e3759cbadd4",
+      "earlier_suffix_sha256": "b8b511db3379186305cd8341521f56d870ae71e24addbd65bcfa673f97fa2464",
+      "earlier_suffix_exact": true
+    },
+    {
+      "path": "docs/CHAPTER-EXPANSION-PRIORITY.md",
+      "prefix_bytes": 953,
+      "prefix_sha256": "fc2c469252bef49b879ca684108de7da48a353a5bf3fd5e21ff732352bd5c438",
+      "file_sha256": "1028cb2d7e4820dbc8f6e8b82a2a76b14044a3cde20821e4d06811a3cb3d9672",
+      "earlier_suffix_sha256": "ce32c7beb3adcee8129a4b9da5cdd8bf7b3895cba39960200dd02c6bb1446e54",
+      "earlier_suffix_exact": true
+    },
+    {
+      "path": "source/PROJECT-PLAN.md",
+      "prefix_bytes": 1330,
+      "prefix_sha256": "26298503df154e10287f7a6612d09b6a86e6d492e15cd4d3c62f549034995826",
+      "file_sha256": "90c3560629687b2ebd320e47ecad3f8db101616a9ba7b3379407b0ac17b5e416",
+      "earlier_suffix_sha256": "f48be68ef4db5d866115860146c951be3090aa68b72227f071729edb09b0f620",
+      "earlier_suffix_exact": true
+    },
+    {
+      "path": "docs/handoffs/00-coordination.md",
+      "prefix_bytes": 6694,
+      "prefix_sha256": "a8bab42ae461f24e806007441fec3f1d69d6171bdbaebb422ce533fba631b76b",
+      "file_sha256": "ad7fdd637ad0514423747d930465b4ef42a46d1c42b7f60b9032e88821e39aa9",
+      "earlier_suffix_sha256": "df7bb845f4b3e5ea0e8c711c206eadd151d032f3755e9b2de962ceba32ced4a5",
+      "earlier_suffix_exact": true
+    }
+  ],
+  "checked_claims": [
+    "252 total HTML studies;16 Samuel studies versus31 KJV chapters;406 verses in the sixteen studies and133 in the new range.",
+    "14,662 manuscript words,32 new questions,two minor corrected review findings,542 distinct resolver-read verses and506 focused-validator reference strings match the separate reviewer/validation evidence.",
+    "Four planned paintings,three planned charts,seven proposed register entries; source-only publication is explicitly identified separately from integration.",
+    "Prior local inventory is accurately limited to five retained directories with5,692 tracked files plus five unchanged dangling metadata pointers.",
+    "All prior suffixes remain exact; shared charts/runtime/parser/builder and all separate artwork,teacher,PDF/release,navigation,map/Visual Bible,private-copy gates are preserved.",
+    "Chromium viewport tests,18 directly inspected Samuel screenshots,220 print placements,and stop16 are consistent with actual candidate results.",
+    "Next17\u201320 assignment remains pending user resumption,with no chapter17 drafting."
+  ],
+  "all_307_frozen_runtime_inputs_unchanged": true,
+  "all_ten_accepted_editorial_files_unchanged": true,
+  "only_six_expected_tracked_paths_changed": true,
+  "limits": [
+    "This review covers the exact prefixes hashed here. Final newly added QA/reader.json/continuation files will receive a separate final-doc check.",
+    "Actual merged publication and post-merge offline execution remain pending; the prefixes do not substitute for those gates."
+  ]
+}

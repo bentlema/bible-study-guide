@@ -1,0 +1,272 @@
+{
+  "reviewer": "/root/reader_audit",
+  "scope": "Independent live branch and retained-file preflight; not a content review or new reader acceptance",
+  "starting_main": "ce746680d44159957f7e84dd792287caaaccb053",
+  "audit_worktree": "/workspace/scratch/292f2b8eb515/audit",
+  "audit_status": "",
+  "fresh_registrations": "worktree /workspace/scratch/292f2b8eb515/bible-study-guide\nHEAD ce746680d44159957f7e84dd792287caaaccb053\nbranch refs/heads/main\n\nworktree /workspace/scratch/292f2b8eb515/audit\nHEAD ce746680d44159957f7e84dd792287caaaccb053\ndetached\n\nworktree /workspace/scratch/292f2b8eb515/author\nHEAD ce746680d44159957f7e84dd792287caaaccb053\nbranch refs/heads/book/1-samuel-13-16\n\nworktree /workspace/scratch/292f2b8eb515/integration\nHEAD ce746680d44159957f7e84dd792287caaaccb053\nbranch refs/heads/integration/1-samuel-13-16\n\nworktree /workspace/scratch/292f2b8eb515/review\nHEAD ce746680d44159957f7e84dd792287caaaccb053\ndetached\n\n",
+  "advertised_ref_count": 37,
+  "branches": [
+    {
+      "branch": "book/04-numbers",
+      "sha": "f0adceed3592ce7bbf604e798c92a7acdfc50b95",
+      "main_only_commits": 66,
+      "branch_only_commits": 0,
+      "tip_is_main_ancestor": true,
+      "latest_message": "Publish reviewed Numbers 33\u201336 chapter studies"
+    },
+    {
+      "branch": "book/05-deuteronomy",
+      "sha": "872ece9d612addceff31261c4e722915518db824",
+      "main_only_commits": 66,
+      "branch_only_commits": 0,
+      "tip_is_main_ancestor": true,
+      "latest_message": "Publish reviewed Deuteronomy 33\u201334 chapter studies"
+    },
+    {
+      "branch": "book/06-joshua",
+      "sha": "a187dee10c2ce01bf6b44bade97e4bec50ccd8e8",
+      "main_only_commits": 69,
+      "branch_only_commits": 0,
+      "tip_is_main_ancestor": true,
+      "latest_message": "Expand Joshua 21\u201324 with reviewed chapter studies"
+    },
+    {
+      "branch": "book/07-judges",
+      "sha": "8e727aafd5b540a5d4505eb22ad1fb823f172515",
+      "main_only_commits": 53,
+      "branch_only_commits": 0,
+      "tip_is_main_ancestor": true,
+      "latest_message": "Collect the five reviewed Judges source ranges"
+    },
+    {
+      "branch": "book/08-ruth",
+      "sha": "c0589303b20886b4f4c254c56c6a470e270be1a6",
+      "main_only_commits": 11,
+      "branch_only_commits": 0,
+      "tip_is_main_ancestor": true,
+      "latest_message": "Add the four reviewed Ruth chapter studies and book records"
+    },
+    {
+      "branch": "book/09-1-samuel",
+      "sha": "82fd4a45fa6d66ad7323b6fbf870a0f879249619",
+      "main_only_commits": 8,
+      "branch_only_commits": 0,
+      "tip_is_main_ancestor": true,
+      "latest_message": "Add the four independently reviewed 1 Samuel chapter studies and book records"
+    },
+    {
+      "branch": "book/1-samuel-05-08",
+      "sha": "5bc1054c2de1c4265acd2ca5324942a28084fb1a",
+      "main_only_commits": 5,
+      "branch_only_commits": 0,
+      "tip_is_main_ancestor": true,
+      "latest_message": "Add independently reviewed 1 Samuel 5\u20138 studies and source records"
+    },
+    {
+      "branch": "book/1-samuel-09-12",
+      "sha": "8e52d7279fcd0462fb685025b72d53b39a3d46e3",
+      "main_only_commits": 2,
+      "branch_only_commits": 0,
+      "tip_is_main_ancestor": true,
+      "latest_message": "Add independently reviewed 1 Samuel 9\u201312 studies and source records"
+    },
+    {
+      "branch": "coordinator/pilot-readiness",
+      "sha": "2234e00ec48c9dd77e051ad3bc826fce22748272",
+      "main_only_commits": 80,
+      "branch_only_commits": 0,
+      "tip_is_main_ancestor": true,
+      "latest_message": "Validate assigned chapter pilots and isolate unfinished edition fragments"
+    },
+    {
+      "branch": "docs/painted-atlas-v1",
+      "sha": "d91fe0713c557c0465b465bddb785ab78c256c59",
+      "main_only_commits": 57,
+      "branch_only_commits": 0,
+      "tip_is_main_ancestor": true,
+      "latest_message": "Resolve Painted Atlas PR against current chapter-study checkpoints"
+    },
+    {
+      "branch": "integration/1-samuel-05-08",
+      "sha": "0bb22f3fb3f418775dd25667a6da92e4214a0011",
+      "main_only_commits": 4,
+      "branch_only_commits": 0,
+      "tip_is_main_ancestor": true,
+      "latest_message": "Publish reviewed 1 Samuel 5\u20138 in the offline guide"
+    },
+    {
+      "branch": "integration/1-samuel-09-12",
+      "sha": "46b4121c78bd6b2988507c751a4e8a67ba3ae865",
+      "main_only_commits": 1,
+      "branch_only_commits": 0,
+      "tip_is_main_ancestor": true,
+      "latest_message": "Publish reviewed 1 Samuel 9\u201312 in the offline guide"
+    },
+    {
+      "branch": "integration/1-samuel-reader",
+      "sha": "473c82bbf37a3d0d5670ea4eca6a51418a0dc345",
+      "main_only_commits": 7,
+      "branch_only_commits": 0,
+      "tip_is_main_ancestor": true,
+      "latest_message": "Publish reviewed 1 Samuel 1\u20134 in the offline guide"
+    },
+    {
+      "branch": "integration/review-through-judges",
+      "sha": "23898990e1b4afa6c13a8c9d35b6adfae86b0df4",
+      "main_only_commits": 16,
+      "branch_only_commits": 0,
+      "tip_is_main_ancestor": true,
+      "latest_message": "Collect every reviewed chapter through Judges for owner review"
+    },
+    {
+      "branch": "integration/ruth-reader",
+      "sha": "7c194905e92c1c0fb4e895348d6768eb96f463b6",
+      "main_only_commits": 10,
+      "branch_only_commits": 0,
+      "tip_is_main_ancestor": true,
+      "latest_message": "Publish the Ruth studies in the offline guide and enlarge SVG charts by 30 percent"
+    },
+    {
+      "branch": "main",
+      "sha": "ce746680d44159957f7e84dd792287caaaccb053",
+      "main_only_commits": 0,
+      "branch_only_commits": 0,
+      "tip_is_main_ancestor": true,
+      "latest_message": "Merge reviewed 1 Samuel 9\u201312 and offline reader (#9)"
+    },
+    {
+      "branch": "migration/v1.3.0",
+      "sha": "fc485cb97771868731d108150aee085178c0468a",
+      "main_only_commits": 83,
+      "branch_only_commits": 0,
+      "tip_is_main_ancestor": true,
+      "latest_message": "Require a next-chat continuation prompt at milestone handoffs"
+    },
+    {
+      "branch": "reader/through-judges",
+      "sha": "cf743a9aaf255922180472240d25d71dcfed70a4",
+      "main_only_commits": 13,
+      "branch_only_commits": 0,
+      "tip_is_main_ancestor": true,
+      "latest_message": "Expose all reviewed chapter studies through Judges in the offline HTML guide"
+    },
+    {
+      "branch": "tooling/numbers-html-pilot-01-04",
+      "sha": "d38cb1cd5a2a70f4a9089702cfab9b67cdf1c30c",
+      "main_only_commits": 68,
+      "branch_only_commits": 0,
+      "tip_is_main_ancestor": true,
+      "latest_message": "Implement reviewed isolated Numbers 1-4 offline HTML pilot tooling"
+    },
+    {
+      "branch": "tooling/numbers-pilot-scripture-navigation-01-04",
+      "sha": "65dd1aba10f92d595a2d646888fa03f2b0986c16",
+      "main_only_commits": 66,
+      "branch_only_commits": 1,
+      "tip_is_main_ancestor": false,
+      "latest_message": "Refine Numbers pilot Scripture navigation as an incomplete candidate"
+    },
+    {
+      "branch": "visual-bible/01-genesis",
+      "sha": "fe4e410b89faf5182616017880c99a3a4f230ba0",
+      "main_only_commits": 63,
+      "branch_only_commits": 2,
+      "tip_is_main_ancestor": false,
+      "latest_message": "Preserve Genesis 5:6\u201317 viewing candidate and recovery evidence"
+    },
+    {
+      "branch": "visual-bible/02-exodus",
+      "sha": "6a33da2585bac5bcfc4f312f2af7f71bfa387742",
+      "main_only_commits": 64,
+      "branch_only_commits": 2,
+      "tip_is_main_ancestor": false,
+      "latest_message": "Record Exodus visual checkpoint and exact recovery gap"
+    },
+    {
+      "branch": "visual-bible/03-leviticus",
+      "sha": "f030af18721321b6ae28bea66e6760925206d0ff",
+      "main_only_commits": 64,
+      "branch_only_commits": 1,
+      "tip_is_main_ancestor": false,
+      "latest_message": "Record Leviticus Visual Bible recovery and verified reading-map inventory"
+    },
+    {
+      "branch": "visual-bible/04-numbers",
+      "sha": "d52dff8d2b8946dbfdb7183ae04335e6bdf7907d",
+      "main_only_commits": 63,
+      "branch_only_commits": 2,
+      "tip_is_main_ancestor": false,
+      "latest_message": "Record Numbers Visual Bible partial artwork handoff and recovery limits"
+    },
+    {
+      "branch": "visual-bible/05-deuteronomy",
+      "sha": "3e08cd942177269bb2c4f1927bed7f5117b96166",
+      "main_only_commits": 63,
+      "branch_only_commits": 2,
+      "tip_is_main_ancestor": false,
+      "latest_message": "Record verified Deuteronomy batch 01 publication and private archive restore"
+    }
+  ],
+  "retained_prior_directories": [
+    {
+      "path": "/workspace/scratch/bb80d9a24259/published",
+      "git_metadata_target": "/workspace/scratch/61aef0351da6/bible-study-guide/.git/worktrees/published1",
+      "git_metadata_available": false,
+      "comparison_reference": "ce746680d44159957f7e84dd792287caaaccb053",
+      "tracked_count": 1166,
+      "missing": [],
+      "changed": [],
+      "extra": [],
+      "actual_git_status_available": false
+    },
+    {
+      "path": "/workspace/scratch/bb80d9a24259/integration",
+      "git_metadata_target": "/workspace/scratch/61aef0351da6/bible-study-guide/.git/worktrees/integration1",
+      "git_metadata_available": false,
+      "comparison_reference": "46b4121c78bd6b2988507c751a4e8a67ba3ae865",
+      "tracked_count": 1166,
+      "missing": [],
+      "changed": [],
+      "extra": [],
+      "actual_git_status_available": false
+    },
+    {
+      "path": "/workspace/scratch/bb80d9a24259/author",
+      "git_metadata_target": "/workspace/scratch/61aef0351da6/bible-study-guide/.git/worktrees/author1",
+      "git_metadata_available": false,
+      "comparison_reference": "8e52d7279fcd0462fb685025b72d53b39a3d46e3",
+      "tracked_count": 1123,
+      "missing": [],
+      "changed": [],
+      "extra": [],
+      "actual_git_status_available": false
+    },
+    {
+      "path": "/workspace/scratch/bb80d9a24259/review",
+      "git_metadata_target": "/workspace/scratch/61aef0351da6/bible-study-guide/.git/worktrees/review1",
+      "git_metadata_available": false,
+      "comparison_reference": "8e52d7279fcd0462fb685025b72d53b39a3d46e3",
+      "tracked_count": 1123,
+      "missing": [],
+      "changed": [],
+      "extra": [],
+      "actual_git_status_available": false
+    },
+    {
+      "path": "/workspace/scratch/bb80d9a24259/audit",
+      "git_metadata_target": "/workspace/scratch/61aef0351da6/bible-study-guide/.git/worktrees/audit",
+      "git_metadata_available": false,
+      "comparison_reference": "efac74eeb6afca7f8519bb3d637674679003356f",
+      "tracked_count": 1114,
+      "missing": [],
+      "changed": [],
+      "extra": [],
+      "actual_git_status_available": false
+    }
+  ],
+  "prior_git_metadata_missing": true,
+  "prior_45_worktree_count_not_reasserted": true,
+  "no_old_tree_repairs_or_deletions": true,
+  "pending": "Historical-constraint reading and later integration/reader review"
+}

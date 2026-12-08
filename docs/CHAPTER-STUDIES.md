@@ -1,4 +1,4 @@
-# Chapter studies · through 1 Samuel 12
+# Chapter studies · through 1 Samuel 16
 
 For offline reading, open [the HTML guide](../index.html), choose a book in Contents, then use the chapter-index link beneath the book title.
 
@@ -8,8 +8,8 @@ To read the Markdown sources here, choose a book, then select a chapter to open 
 
 | Review milestone | Coverage |
 |---|---|
-| Chapters collected on main | 248 studies across nine books |
-| Added in this milestone | 1 Samuel 9–12, all 94 verses |
+| Chapters collected on main | 252 studies across nine books |
+| Added in this milestone | 1 Samuel 13–16, all 133 verses |
 | Existing expanded offline edition | Genesis, Exodus and Leviticus, 117 studies |
 | Approved map reference | [Exodus map](../source/maps/painted-atlas-v1/output/exodus-map-sample.png) · [Painted Atlas style and sources](maps/STYLE-GUIDE.md) |
 
@@ -291,7 +291,7 @@ To read the Markdown sources here, choose a book, then select a chapter to open 
 
 ## 1 Samuel
 
-Twelve of the book’s 31 chapter studies are available. All 31 KJV chapters remain readable offline.
+Sixteen of the book’s 31 chapter studies are available. All 31 KJV chapters remain readable offline.
 
 | Chapter | Study |
 |---|---|
@@ -307,3 +307,7 @@ Twelve of the book’s 31 chapter studies are available. All 31 KJV chapters rem
 | 10 | [Anointed, confirmed and presented before the LORD](../source/1-samuel-chapters/10.md) |
 | 11 | [Deliverance at Jabesh and mercy after victory](../source/1-samuel-chapters/11.md) |
 | 12 | [The king and the people under the LORD’s word](../source/1-samuel-chapters/12.md) |
+| 13 | [The kingdom tested by the word it must obey](../source/1-samuel-chapters/13.md) |
+| 14 | [The LORD saves, and a rash oath endangers the deliverer](../source/1-samuel-chapters/14.md) |
+| 15 | [To obey is better than sacrifice](../source/1-samuel-chapters/15.md) |
+| 16 | [The LORD sees the heart and provides his king](../source/1-samuel-chapters/16.md) |

@@ -1,3 +1,50 @@
+# 1 Samuel 13–16 · reviewed offline reading checkpoint
+
+## 1. Starting version and ownership
+
+Live main started at `ce746680d44159957f7e84dd792287caaaccb053`, with PR #9 merged and no open PRs. Inspection covered all 25 live branches, 37 advertised refs, all PRs, recent commits and available local state. Every earlier Samuel branch tip was already an ancestor of main. The author `/root/samuel_author`, separate content reviewer `/root/samuel_review`, reader/preservation auditor `/root/reader_audit` and coordinator `/root` used isolated worktrees based on that verified main, with exact ownership recorded before edits. [Initial inspection](../qa/1-samuel-13-16/initial-inspection.json) · [Independent live audit](../qa/1-samuel-13-16/live-audit-initial.json).
+
+The five retained previous directories have dangling Git metadata links, but their 5,692 tracked files and five pointer files match their historical snapshots exactly. They were preserved without repair or pruning. The old 45-worktree inventory and absent objects are not claimed newly verified or recovered.
+
+## 2. Completed work
+
+Four substantial studies contain **14,662 whitespace-delimited manuscript words and 32 questions**, with contiguous maps for all **133 verses**. Reviewed source is published at [`3f6cbc0295db0646d60b7b0bba47c2adf6eb9b9f`](https://github.com/bentlema/bible-study-guide/commit/3f6cbc0295db0646d60b7b0bba47c2adf6eb9b9f).
+
+| Chapter | Study |
+|---|---|
+| [13](../../source/1-samuel-chapters/13.md) | The kingdom tested by the word it must obey |
+| [14](../../source/1-samuel-chapters/14.md) | The LORD saves, and a rash oath endangers the deliverer |
+| [15](../../source/1-samuel-chapters/15.md) | To obey is better than sacrifice |
+| [16](../../source/1-samuel-chapters/16.md) | The LORD sees the heart and provides his king |
+
+The root offline HTML contains **252 studies**. Both the [Markdown index](../CHAPTER-STUDIES.md#1-samuel) and Contents → 1 Samuel → Browse 16 chapter studies expose 1–16. All 31 complete KJV chapters remain available. Manifest, book, reading-plan and runtime metadata report actual study counts separately from canonical chapters and the unchanged 117-study illustrated edition. Earlier Samuel sources and evidence retain their exact bytes.
+
+## 3. Outstanding scope
+
+Pause before chapter 17. Four new paintings and three charts remain plans; seven register entries remain proposals. Full teacher-series comparison, complete illustrated 1 Samuel, new PDF/release production, the deferred Numbers navigation candidate, map/Visual Bible work, ten historical deferred source findings and six private second-copy gaps remain separate. Six historical navigation/Visual Bible heads remain outside main with their existing ownership and acceptance requirements; an empty PR queue is not their acceptance.
+
+## 4. Editorial decisions
+
+The studies preserve the supplied reign notices and troop numbers, the difference between waiting a stated number of days and obeying Samuel’s instruction, and the distinction between loss of royal continuance and immediate abdication. Jonathan’s confidence, proposed sign, Saul’s oath, divine silence, lot and demanded death sentence retain their separate speakers and evidential force. The chart plan explicitly follows narrative reading order without moving the earlier oath after the salvation summary.
+
+The Amalek judgment retains its severe scope and stated historical grounds without invented individual biographies or a modern authorization to wage such a campaign. Divine repentance language and the firmness of the royal verdict are read together. David’s anointing, the LORD’s knowledge of the heart, the Spirit’s empowering and the troubling spirit are treated without an unsupported chronology, medical diagnosis or final verdict about Saul’s eternal state. Later explicit Davidic and New Testament passages ground Messianic connections. No unreviewed teacher attribution is claimed; canonical P0720–P0722 remain unchanged.
+
+Study navigation joins 12 and 13 and stops at 16. The full KJV book remains 31 chapters. Shared build/parser/chart code, stylesheet, SVG sources, 130% default, panning and print sizing are preserved.
+
+## 5. Review, validation and publication evidence
+
+The separate reviewer actually read all ten complete editorial files and all assigned/supporting Scripture through the supplied resolver: 133 assigned verses, 257 declared supporting verses and 152 additional context verses, 542 distinct verses in total. Two minor findings were corrected and independently verified; no new source finding remains open. The unchanged focused validator passed with 133 expected/mapped/audited verses and 506 reference strings. All final review, validation and published-source identities agree. [Actual review](../qa/1-samuel-13-16/independent-review.json) · [Exact binding](../qa/1-samuel-13-16/bound-files.json) · [Validation](../qa/1-samuel-13-16/validation.json) · [Published source readback](../qa/1-samuel-13-16/source-publication.json).
+
+All 252 source studies match their rendered articles. Offline local-file Chromium checks at desktop 1440 × 1000 and mobile 390 × 844 exercise all sixteen study/KJV/index routes, the 12/13 boundary, the stop at 16, every complete KJV chapter, count metadata and keyboard chart panning. Print-media comparison preserves 220 chart placements. A separate reviewer directly inspects all eighteen Samuel screenshots. Seven HTML entry documents receive local-resource, page-width, interaction and error checks. These scopes do not imply physical-device, Safari or new PDF verification. [Reader evidence](../qa/1-samuel-13-16/reader.json).
+
+Final integration uses a reviewed PR and verified expected head with force disabled. Actual published parents, full trees and final files are read back, then the reader is checked again from the actual merged checkout. The final merged main SHA, PR outcome and post-publication verification are reported in the completion response and next prompt, avoiding a self-referential containing-commit hash.
+
+## 6. Next assignment
+
+Use [the 1 Samuel 17–20 continuation](Bible-Study-Guide-After-1-Samuel-13-16-Review.txt) after Mark resumes. Inspect live main, branches/refs/PRs, recent commits, local state and continuity records; preserve newer work and every reviewed 1–16 source and evidence file. Complete and independently review 17–20, extend both indexes and working HTML while retaining all 31 KJV chapters, integrate reviewed open PR work, verify actual published offline reading at both sizes and stop before chapter 21. Automatically give the next ready-to-paste prompt at every completed milestone.
+
+---
+
 # 1 Samuel 9–12 · reviewed offline reading checkpoint
 
 ## 1. Starting version and ownership

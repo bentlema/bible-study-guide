@@ -1,0 +1,305 @@
+{
+  "reviewer": "/root/reader_audit",
+  "phase": "candidate",
+  "result": "PASS",
+  "tested_head": "fd1ca90a0851074aae85e874576283ebb459aae9",
+  "tested_tree": "408529bba13753b868d241e8c5a0b8f75a4d84bf",
+  "worktree_status": "",
+  "baseline_head": "ce746680d44159957f7e84dd792287caaaccb053",
+  "browser": "Chromium 158.0.8127.0",
+  "playwright_version": "1.62.1",
+  "viewports": [
+    {
+      "width": 1440,
+      "height": 1000
+    },
+    {
+      "width": 390,
+      "height": 844
+    }
+  ],
+  "local_file_network_offline": true,
+  "source_text": {
+    "expected": 252,
+    "rendered": 252,
+    "matched": 252,
+    "bound_runtime_input_files": 307
+  },
+  "samuel": {
+    "reviewed_studies": 16,
+    "canonical_kjv_chapters": 31,
+    "full_kjv_verses_per_viewport": 810,
+    "study_kjv_verses_per_viewport": 406,
+    "new_study_verses": 133,
+    "questions_per_study": 8,
+    "all16_routes_and_index_returns": true,
+    "bidirectional_12_13": true,
+    "stop_at_16": true,
+    "no_17_study_or_link": true
+  },
+  "metadata": {
+    "html_chapter_studies": 252,
+    "expanded_chapter_studies": 117,
+    "samuel_reading_plan": {
+      "number": 9,
+      "book": "1 Samuel",
+      "chapters": 31,
+      "overview_complete": true,
+      "expanded_commentary": "16 of 31 reviewed chapter studies available in HTML",
+      "html_chapter_studies": 16,
+      "all_chapters_audited": false,
+      "teacher_passage_review": "See each source record for reviewed teaching; full teacher-series comparison pending",
+      "exhaustive_prophecy_inventory": false,
+      "next_action": "Continue the remaining chapter studies after owner review; illustrated-edition work remains separate."
+    },
+    "result": "PASS"
+  },
+  "documents": [
+    {
+      "file": "index.html",
+      "images_loaded": 325,
+      "svg_charts_each_viewport": 129,
+      "desktop": {
+        "viewport_width": 1440,
+        "document_width": 1440,
+        "horizontal_overflow": false,
+        "overflowing_elements": []
+      },
+      "mobile": {
+        "viewport_width": 390,
+        "document_width": 391,
+        "horizontal_overflow": false,
+        "overflowing_elements": []
+      },
+      "result": "PASS"
+    },
+    {
+      "file": "Genesis-Study.html",
+      "images_loaded": 75,
+      "svg_charts_each_viewport": 23,
+      "desktop": {
+        "viewport_width": 1440,
+        "document_width": 1440,
+        "horizontal_overflow": false,
+        "overflowing_elements": []
+      },
+      "mobile": {
+        "viewport_width": 390,
+        "document_width": 390,
+        "horizontal_overflow": false,
+        "overflowing_elements": []
+      },
+      "result": "PASS"
+    },
+    {
+      "file": "Exodus-Study.html",
+      "images_loaded": 63,
+      "svg_charts_each_viewport": 21,
+      "desktop": {
+        "viewport_width": 1440,
+        "document_width": 1440,
+        "horizontal_overflow": false,
+        "overflowing_elements": []
+      },
+      "mobile": {
+        "viewport_width": 390,
+        "document_width": 390,
+        "horizontal_overflow": false,
+        "overflowing_elements": []
+      },
+      "result": "PASS"
+    },
+    {
+      "file": "Leviticus-Study.html",
+      "images_loaded": 61,
+      "svg_charts_each_viewport": 32,
+      "desktop": {
+        "viewport_width": 1440,
+        "document_width": 1440,
+        "horizontal_overflow": false,
+        "overflowing_elements": []
+      },
+      "mobile": {
+        "viewport_width": 390,
+        "document_width": 390,
+        "horizontal_overflow": false,
+        "overflowing_elements": []
+      },
+      "result": "PASS"
+    },
+    {
+      "file": "Leviticus-Visual-Atlas.html",
+      "images_loaded": 16,
+      "svg_charts_each_viewport": 15,
+      "desktop": {
+        "viewport_width": 1440,
+        "document_width": 1440,
+        "horizontal_overflow": false,
+        "overflowing_elements": []
+      },
+      "mobile": {
+        "viewport_width": 390,
+        "document_width": 390,
+        "horizontal_overflow": false,
+        "overflowing_elements": []
+      },
+      "result": "PASS"
+    },
+    {
+      "file": "KJV-Prophecy-Passages.html",
+      "images_loaded": 0,
+      "svg_charts_each_viewport": 0,
+      "desktop": {
+        "viewport_width": 1440,
+        "document_width": 1440,
+        "horizontal_overflow": false,
+        "overflowing_elements": []
+      },
+      "mobile": {
+        "viewport_width": 390,
+        "document_width": 390,
+        "horizontal_overflow": false,
+        "overflowing_elements": []
+      },
+      "result": "PASS"
+    },
+    {
+      "file": "README.html",
+      "images_loaded": 0,
+      "svg_charts_each_viewport": 0,
+      "desktop": {
+        "viewport_width": 1440,
+        "document_width": 1440,
+        "horizontal_overflow": false,
+        "overflowing_elements": []
+      },
+      "mobile": {
+        "viewport_width": 390,
+        "document_width": 390,
+        "horizontal_overflow": false,
+        "overflowing_elements": []
+      },
+      "result": "PASS"
+    }
+  ],
+  "resources": {
+    "document_count": 7,
+    "image_placements_loaded": 540,
+    "bundled_font_faces_per_document": 5,
+    "missing_images": 0,
+    "network_attempts": 0,
+    "failed_requests": 0,
+    "console_errors": 0,
+    "script_errors": 0
+  },
+  "charts": {
+    "screen_percent": 130,
+    "placements_each_viewport": 220,
+    "focusable_panning_and_scroll_to_end_checked": true,
+    "samuel_keyboard_pan": [
+      {
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        },
+        "left": 7,
+        "frame": 1146,
+        "chart": 1360
+      },
+      {
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "left": 8,
+        "frame": 366,
+        "chart": 455
+      }
+    ],
+    "print_placements": 220,
+    "print_dimensions_tolerance_px": 0.1,
+    "print_dimensions_unchanged": true,
+    "print_comparisons": [
+      {
+        "file": "index.html",
+        "charts": 129,
+        "baseline_sha256": "da5d35df647a11f149b63673b83a75dc886411654f457ac5274533411690f27e",
+        "current_sha256": "1e247fe98ea5439129980ef65ecd74082a7f2fa880a77c73ad989410f2f9ca83",
+        "result": "PASS"
+      },
+      {
+        "file": "Genesis-Study.html",
+        "charts": 23,
+        "baseline_sha256": "b97cbc406b8d2272bb2af1eda1a0a04f3dbd62d49e95e33d2585ad0fed817f94",
+        "current_sha256": "6d10d84f65eaf408a35228d6734779552e3a8a38ce6bd8d0c259647fe463ecde",
+        "result": "PASS"
+      },
+      {
+        "file": "Exodus-Study.html",
+        "charts": 21,
+        "baseline_sha256": "f400cdee8ceb6ac69f2e0d87e51646decd13dcda7bf50e7d6f85a297334724b3",
+        "current_sha256": "9efb014087b1004b0a38c05f00c49aad10ee4e2866ebf3af8ec09f918b433103",
+        "result": "PASS"
+      },
+      {
+        "file": "Leviticus-Study.html",
+        "charts": 32,
+        "baseline_sha256": "0931b336d3891d5f3135eb996868ab3d87b640fd6447c8c25af6e94f28e1835f",
+        "current_sha256": "d122b129db2857e505e13cddbb56e67412a9a24d1ea2d202973cd93a0dc4a493",
+        "result": "PASS"
+      },
+      {
+        "file": "Leviticus-Visual-Atlas.html",
+        "charts": 15,
+        "baseline_sha256": "b93971128c2b0cda8d5e15dd5d82a0bd6589a08755f779752e6a2d71aa756424",
+        "current_sha256": "b93971128c2b0cda8d5e15dd5d82a0bd6589a08755f779752e6a2d71aa756424",
+        "result": "PASS"
+      }
+    ]
+  },
+  "visual_review": {
+    "captured": 49,
+    "directly_inspected": 37,
+    "result": "PASS",
+    "findings": []
+  },
+  "preservation": {
+    "protected_paths_unchanged": 1145,
+    "retained_prior_files_checked": 5697,
+    "historical_suffixes_intact": true,
+    "ownership_deviations": 0
+  },
+  "evidence": [
+    {
+      "path": "candidate-source-to-html.json",
+      "sha256": "aa970f05a28353bc90282768f18cf3bb6e01b05a8891e7b39d84288968742fc4"
+    },
+    {
+      "path": "candidate-samuel/samuel-reader.json",
+      "sha256": "628f6dc9c989c8702aaf5adcd16e8a6f7622984dcd3526ecc1e837073f839b97"
+    },
+    {
+      "path": "candidate-offline/offline-report.json",
+      "sha256": "9c2f5f69e727cbab7049660d774a9fddf52057b2b3528aac16d3e983664817f6"
+    },
+    {
+      "path": "candidate-preservation.json",
+      "sha256": "be5d3a2237ebc24b95f95900a09f0f9b99715f9ee04c173931a0efe5b0cd16f6"
+    },
+    {
+      "path": "candidate-runtime-input-identities.json",
+      "sha256": "3583a558d5ebcc0d686ac465a9fc1bf135a260cd34294beabf8e8c20c95971f2"
+    },
+    {
+      "path": "candidate-visual-review.json",
+      "sha256": "3e4f1d0bf610b3e2a03f25c34435dc5f5e3eab14aca905c8169b95220c9798f5"
+    }
+  ],
+  "limits": [
+    "Candidate acceptance only. Actual published merge must be read back and tested separately.",
+    "Chromium viewport emulation, not physical-device or Safari verification.",
+    "Print-media dimensions, not a new PDF verification.",
+    "Root mobile scrollWidth is391px at390px viewport, within the unchanged2px geometry tolerance; inspected screens showed no visible clipping.",
+    "Content/Scripture interpretation acceptance belongs to the separate content reviewer."
+  ]
+}

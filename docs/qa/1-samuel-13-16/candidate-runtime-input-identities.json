@@ -1,0 +1,1852 @@
+{
+  "reviewer": "/root/reader_audit",
+  "phase": "candidate",
+  "tested_head": "fd1ca90a0851074aae85e874576283ebb459aae9",
+  "tested_tree": "408529bba13753b868d241e8c5a0b8f75a4d84bf",
+  "worktree_status": "",
+  "result": "PASS",
+  "files": [
+    {
+      "path": "Exodus-Study.html",
+      "bytes": 744466,
+      "git_blob": "9f422734cbb74258479ba333ae807866c8822dae",
+      "sha256": "9efb014087b1004b0a38c05f00c49aad10ee4e2866ebf3af8ec09f918b433103"
+    },
+    {
+      "path": "Genesis-Study.html",
+      "bytes": 933995,
+      "git_blob": "6dda4e942d3947079837d3bea285feeb35f150f0",
+      "sha256": "6d10d84f65eaf408a35228d6734779552e3a8a38ce6bd8d0c259647fe463ecde"
+    },
+    {
+      "path": "KJV-Prophecy-Passages.html",
+      "bytes": 1710563,
+      "git_blob": "61ec64be2388b8ed899ccb0f7bdbbf622a86c088",
+      "sha256": "0e496cf4cb8033c244cf1c3e32708f7ecbd56003293a85d0e41728b10cf9aefe"
+    },
+    {
+      "path": "Leviticus-Study.html",
+      "bytes": 669795,
+      "git_blob": "2ba3134d005daf035abceeb0e69f4df337e53ad6",
+      "sha256": "d122b129db2857e505e13cddbb56e67412a9a24d1ea2d202973cd93a0dc4a493"
+    },
+    {
+      "path": "Leviticus-Visual-Atlas.html",
+      "bytes": 31015,
+      "git_blob": "c35605306afc1ec2fd09f693a1fd2e9f9c574199",
+      "sha256": "b93971128c2b0cda8d5e15dd5d82a0bd6589a08755f779752e6a2d71aa756424"
+    },
+    {
+      "path": "README.html",
+      "bytes": 12635,
+      "git_blob": "286f4b21fd13dfcfcf3c5782928a9eae34262462",
+      "sha256": "7db46bdf9a664e858a8648cd3ab68b06e79de894dce2197399d860f65dd35343"
+    },
+    {
+      "path": "assets/app.js",
+      "bytes": 7180,
+      "git_blob": "adbae2eb7d8abdfea4e4ebff378ba5e64a3ed3cb",
+      "sha256": "d1272a6f1bf2013af78d3c5514268b4c5cac4285f84e3f878beb4ae9e731068c"
+    },
+    {
+      "path": "assets/guide-data.js",
+      "bytes": 665261,
+      "git_blob": "96e17100c277300187c97b886af114eed2f00094",
+      "sha256": "5cd0fb57d6e0c57d8f5fbb0a3bf351e07db8b3e6237edddabc78d2a275848ab2"
+    },
+    {
+      "path": "assets/kjv-data.js",
+      "bytes": 4409101,
+      "git_blob": "f64f7f1f820dc53816ebc4fac3afe47feb983f76",
+      "sha256": "bb35796b232a41e23c8e323092873a45889063383ce5d44ebc70a34d4b20e26d"
+    },
+    {
+      "path": "assets/style.css",
+      "bytes": 15394,
+      "git_blob": "0d58d403618a3b4b1507b9394e5a9386b36c574b",
+      "sha256": "990ded62b274ed9bf78801abd2380a0e16e95c2857981c1a1f957e07a61523fe"
+    },
+    {
+      "path": "docs/CHAPTER-STUDIES.md",
+      "bytes": 24666,
+      "git_blob": "d96350569595c98598e247e863670870d0cc2024",
+      "sha256": "9e699ef04ceb97d646cb52470ea2d2b74ed466c70079455a4931cc8a3192476f"
+    },
+    {
+      "path": "index.html",
+      "bytes": 5703615,
+      "git_blob": "6f6de6d0081a576404e08774a6f2d2239cdf9ebc",
+      "sha256": "1e247fe98ea5439129980ef65ecd74082a7f2fa880a77c73ad989410f2f9ca83"
+    },
+    {
+      "path": "manifest.json",
+      "bytes": 1167,
+      "git_blob": "7a934b87e05552041b59b1a0d335e1ee76a912ce",
+      "sha256": "749e6ba523ecd6a3d4bb93ee78fe7fd89ad7740bb9163811fc2c60b240a98322"
+    },
+    {
+      "path": "source/1-samuel-chapters/01.md",
+      "bytes": 16400,
+      "git_blob": "0b37f99c8127aa236cad5851251cc4cbc97ae73a",
+      "sha256": "216d0f0242ea254066a60256887a08d02be77d6607477acad7fa36368e982935"
+    },
+    {
+      "path": "source/1-samuel-chapters/02.md",
+      "bytes": 18635,
+      "git_blob": "8f8359886f4ca8cf70129cfcaa1a2dceebfc087d",
+      "sha256": "e35ad3cca571c75be63e233dd804444f2e89f35f8d2c4a918e52de5964da760e"
+    },
+    {
+      "path": "source/1-samuel-chapters/03.md",
+      "bytes": 17202,
+      "git_blob": "bd6207e70790c56f51790233bc7ec3885ed81825",
+      "sha256": "8a4cdada218eb1be54a7b34ce1caad4703451eb233a6e91ac7054ae178a00f16"
+    },
+    {
+      "path": "source/1-samuel-chapters/04.md",
+      "bytes": 18460,
+      "git_blob": "a2165594a38e173b089fba9fecb4116b0ede268e",
+      "sha256": "178672996a49250f632491b2aaba32c359287c81497f018c0d8bc3401e6bd8a6"
+    },
+    {
+      "path": "source/1-samuel-chapters/05.md",
+      "bytes": 16468,
+      "git_blob": "ab02d22a6af0fddc6e2cb75d9313d2513a627360",
+      "sha256": "680a5be7de4ce62bc72ed4b120517073d6cad7f294233c0c8946ff78ea71f96d"
+    },
+    {
+      "path": "source/1-samuel-chapters/06.md",
+      "bytes": 18457,
+      "git_blob": "fc1f81e95980719a0d4aad4e8610daf97d0db3c2",
+      "sha256": "3dd2a26dd24d60b519983b657d6b976cbf9fba6d4dd7b5dc4b7e09f5b1680f5c"
+    },
+    {
+      "path": "source/1-samuel-chapters/07.md",
+      "bytes": 18166,
+      "git_blob": "2c61399efe9f29d283d259b744d9ca08e9d78bdb",
+      "sha256": "dea559c5bbd85c197b1ae962d5ffacf8cbd648fb070d9dc4b6d94443d566c281"
+    },
+    {
+      "path": "source/1-samuel-chapters/08.md",
+      "bytes": 19619,
+      "git_blob": "5ea20b1cf00fb07f9b96b6ec79240516b9dc8ca9",
+      "sha256": "b7d5f805a30b5dff7173ef1a959845350e2d69f6e6877ad1ac88cab5f745e48a"
+    },
+    {
+      "path": "source/1-samuel-chapters/09.md",
+      "bytes": 19504,
+      "git_blob": "6397c030810ebc176ac5f235245adf6fb676a902",
+      "sha256": "4f67f1575ccabe5215fe873263f662925e7218a32d23c181f5da8391b65b9207"
+    },
+    {
+      "path": "source/1-samuel-chapters/10.md",
+      "bytes": 19819,
+      "git_blob": "41ad58534a4044ca7c1999500156dca981c5edad",
+      "sha256": "1686e7bfa28053c47c87db3c9f86df3b2c4f81aea5e1eff5016f6537b2845c9a"
+    },
+    {
+      "path": "source/1-samuel-chapters/11.md",
+      "bytes": 18907,
+      "git_blob": "2fe8795c9e7bf2b58278fb6d88a8e01e1f8efed3",
+      "sha256": "2b6aae112695cd4beb854b3315430fbfa1a92a24c9ec07cf641300c5482b96b2"
+    },
+    {
+      "path": "source/1-samuel-chapters/12.md",
+      "bytes": 23161,
+      "git_blob": "5f971a7f7bb3fd4856c2218a4f8ed0102ff7e323",
+      "sha256": "12dbcadb9611e41d951875f70b23a7f1a84029e266cdafcb602454ac5881bdb6"
+    },
+    {
+      "path": "source/1-samuel-chapters/13.md",
+      "bytes": 20695,
+      "git_blob": "18ccb5cfaa681905b2e0e11551e16e542941012c",
+      "sha256": "73a9e1a243d4d00de451f338986da3ca3974564ac24ac4c723db5e49ea9bdb9b"
+    },
+    {
+      "path": "source/1-samuel-chapters/14.md",
+      "bytes": 23748,
+      "git_blob": "a1e3899fbd7596c11b1d8358ea2a9465b57298cf",
+      "sha256": "79139902c64742351da02019ac47c32cc38bbe5c09f05e5d410b264c430995ad"
+    },
+    {
+      "path": "source/1-samuel-chapters/15.md",
+      "bytes": 24744,
+      "git_blob": "c753742227e05b2a4c837bbfc5117681b78cb2c2",
+      "sha256": "c28f72d07f6abe4acf66064dcf37d82eccc57c29b46d3a743e992bc37b4ac85f"
+    },
+    {
+      "path": "source/1-samuel-chapters/16.md",
+      "bytes": 24455,
+      "git_blob": "f5609bca8e9faf48f5e37baf3090c837c8345b84",
+      "sha256": "9d9b081ab44e8e8cc35c2bad4aff70669be1f4c31640b381bd95c650bbe3f9cc"
+    },
+    {
+      "path": "source/data/books.json",
+      "bytes": 18348,
+      "git_blob": "7738c21401356704364d18fe20334d83dcf6a314",
+      "sha256": "15bbc886a906ecb93efe40ad7e4b846646ffa640297716c2d55eb7b4e8240adf"
+    },
+    {
+      "path": "source/data/edition-config.json",
+      "bytes": 5117,
+      "git_blob": "238214b9e14a7ab57bef7b44f4702797a380bd09",
+      "sha256": "1b3438870412c2b619842fe1ef17df03f34b16fee393e06605d72414153092d4"
+    },
+    {
+      "path": "source/data/reading-plan.json",
+      "bytes": 31878,
+      "git_blob": "c68cbea7e133a4aad6fe2672a20ef436d19736c0",
+      "sha256": "ac755ab4cec98f6d479c943ffbdda5c722ec7c1940bb597b73688c10f18669b6"
+    },
+    {
+      "path": "source/data/research-1-samuel-01-04.json",
+      "bytes": 3475,
+      "git_blob": "5c4b915e44e39eb1e4f07720f1bb0e234f2cc4c2",
+      "sha256": "520afe68682bf4347c6f0a573a8dc9c48d02736b52c93f0e1cf1feb1e389c076"
+    },
+    {
+      "path": "source/data/research-1-samuel-05-08.json",
+      "bytes": 4044,
+      "git_blob": "8342679f10e80d28d95ba1c05aa6c6a6098c9078",
+      "sha256": "7ec5534633b243fcbd6b9fca2b8a5bddd1f475e5ea81a6e9a17a9a97a55cccca"
+    },
+    {
+      "path": "source/data/research-1-samuel-09-12.json",
+      "bytes": 3928,
+      "git_blob": "05ef0cc0ba63d004d751bfdb1eccfc2ba085e5b3",
+      "sha256": "0b76ed23c157891ae05e89c9622554f088690039389a3b125acccae355ee5c12"
+    },
+    {
+      "path": "source/data/research-1-samuel-13-16.json",
+      "bytes": 4925,
+      "git_blob": "6b670a01185699d4c2c9c5af9277fb937ae8ebaf",
+      "sha256": "fe3641b0b0b2998f90477fbf739369df66ed1a6b662f6e440510b03eb53e836e"
+    },
+    {
+      "path": "source/data/research-deuteronomy-01-04.json",
+      "bytes": 9779,
+      "git_blob": "b67001fde1a07302499ea8d2cb890caa2c5747cf",
+      "sha256": "4b7bc721cff47d2a9dcf81433327b3b7735b7640eab0511f4998a71adbd02e3b"
+    },
+    {
+      "path": "source/data/research-deuteronomy-05-08.json",
+      "bytes": 4094,
+      "git_blob": "27428b9e358dad6954a3939dbb9eaeae7da32712",
+      "sha256": "38edd55d580a8c165525cdd47f2717a8eba6fddb7c00a969bd4e7c9f70fcf047"
+    },
+    {
+      "path": "source/data/research-deuteronomy-09-12.json",
+      "bytes": 7049,
+      "git_blob": "f3d9c378912496768c825446b889e68c813befe2",
+      "sha256": "91af1544da6b1550878ab9bee5943aa198b5415209ebff13a40178829823894c"
+    },
+    {
+      "path": "source/data/research-deuteronomy-13-16.json",
+      "bytes": 6766,
+      "git_blob": "ebfe67203f3a6af7abe0496e4860c6623f544aba",
+      "sha256": "10a4be8ddee87fd816ce0185bc2db51a1df05094f2e043efe08ba2ecbcbd0cf8"
+    },
+    {
+      "path": "source/data/research-deuteronomy-17-20.json",
+      "bytes": 3741,
+      "git_blob": "675b1fd9dfd4cdd0509eb2f44788a771f3952ff6",
+      "sha256": "1f74f9d9c23e1fd09bbed818791a7c823e0d7104bcfb4eaa9c42a31cb65b3f5e"
+    },
+    {
+      "path": "source/data/research-deuteronomy-21-24.json",
+      "bytes": 3068,
+      "git_blob": "0c914c7942be7e30b4c948e0abbbc8f3aa1ddfec",
+      "sha256": "16157c103643c3eeccb36599fc23805749fc2f74d93bd4c99d1110321e65a6e6"
+    },
+    {
+      "path": "source/data/research-deuteronomy-25-28.json",
+      "bytes": 2031,
+      "git_blob": "3357f847c29682f007a41c57eb62f7d41fc241b1",
+      "sha256": "6db680a1571c57be97b26014d33759797378483e8edf7c86541be0aebbb8cd0d"
+    },
+    {
+      "path": "source/data/research-deuteronomy-29-32.json",
+      "bytes": 2003,
+      "git_blob": "a2ec7021b67c23ca825b1f902d1b3bc2ec077ca8",
+      "sha256": "cc622f76b570323e47793afe2a6b10c2bf56c2e548283c8ee79f6646f81dd445"
+    },
+    {
+      "path": "source/data/research-deuteronomy-33-34.json",
+      "bytes": 1954,
+      "git_blob": "f36c9a21f191f81c0e1f2debdbbfc3a5032a19e8",
+      "sha256": "4dac24422239f320cd83ba971895262e9bd83ac11b90a2322f1165f0ca70f175"
+    },
+    {
+      "path": "source/data/research-joshua-01-04.json",
+      "bytes": 11882,
+      "git_blob": "dfde94aed97781c3eb0b1015f1813342e827c055",
+      "sha256": "dad8a83e85d1fd7c7c9223c46581de7f78b1617e39629693960a1a9b23d36718"
+    },
+    {
+      "path": "source/data/research-joshua-05-08.json",
+      "bytes": 4421,
+      "git_blob": "3545ccc5a082e7e506b9b36b01f145eb7138f309",
+      "sha256": "7a43b1f220e469f5e2cd23dace1e4f000cb4c3235da1ff300297cfa1a35aabcf"
+    },
+    {
+      "path": "source/data/research-joshua-09-12.json",
+      "bytes": 6487,
+      "git_blob": "97fba0ebded06cc89fa4ae02cfe98bf3e3b5d109",
+      "sha256": "9fd4d454d16696dce4504bd7b4b5a4650af6699b86db8c6c84355f7e627306cc"
+    },
+    {
+      "path": "source/data/research-joshua-13-16.json",
+      "bytes": 6629,
+      "git_blob": "ff8ad3c88556397026abd8f0180fd64b48458b56",
+      "sha256": "59720845136495235d090dff167503c24e6257ae13405fb8a4abef2bda5318e2"
+    },
+    {
+      "path": "source/data/research-joshua-17-20.json",
+      "bytes": 3557,
+      "git_blob": "94521941e386e894e2304b99a723e882b1f16400",
+      "sha256": "0d5b15cd5a715a78a60e60ab2e2cee8747dfe46669dcf6b014e25e6a693b1d85"
+    },
+    {
+      "path": "source/data/research-joshua-21-24.json",
+      "bytes": 3905,
+      "git_blob": "e3b3b74f322a15eeffad6efef93175e5d358cc37",
+      "sha256": "94529ee833be59f82b2319ae44ff2f6050275a59d7dc4530dd721ea903de09b1"
+    },
+    {
+      "path": "source/data/research-judges-01-04.json",
+      "bytes": 2186,
+      "git_blob": "b302993a954efc46b25c201db7f93a89f20c8a6e",
+      "sha256": "3113a1c9786fd217cfb34f0e47bf574fb277c78846a6908d821cbb5350a6352e"
+    },
+    {
+      "path": "source/data/research-judges-05-08.json",
+      "bytes": 2102,
+      "git_blob": "ccbd27648ff67e0b4ed98723a7d926b18fe71e0f",
+      "sha256": "6ce47d6291c25c3e702c7ea6a1adc7e4cf4301032119603192e0d90fd7631dea"
+    },
+    {
+      "path": "source/data/research-judges-09-12.json",
+      "bytes": 1569,
+      "git_blob": "71285df6edd965d045616a0719b3edd78c4eb5bc",
+      "sha256": "4d349778b3a9b44c4794be2c64b5aaf380ce6705de0a39f7e220d3a3f9dc9094"
+    },
+    {
+      "path": "source/data/research-judges-13-16.json",
+      "bytes": 1830,
+      "git_blob": "c87004f23ec77f277b472258ae06ae0431002704",
+      "sha256": "dd6fcf0d62833b6da1b255fcd5fcb07846b07387523f4df3addff5f378631ddf"
+    },
+    {
+      "path": "source/data/research-judges-17-21.json",
+      "bytes": 2378,
+      "git_blob": "23368b4b2d66a28aeb1dfd2614ee0646faf98a9f",
+      "sha256": "dd3bb68cc05f0d46f6baf9e25451e28e035af12918ff6bc0ef6b3f556595c58b"
+    },
+    {
+      "path": "source/data/research-numbers-01-04.json",
+      "bytes": 10869,
+      "git_blob": "335393e39831670fe73efac2e9af45b7ce0b9770",
+      "sha256": "832e3d305ed02e982f67b83c78bf0bcec7d6642af29bdfb32adc83a77b74c46a"
+    },
+    {
+      "path": "source/data/research-numbers-05-08.json",
+      "bytes": 6237,
+      "git_blob": "769227242f7fde4aa46ef1e23ffbcaf6e9a907e8",
+      "sha256": "4c7de3970d25350a14ad90c885eb0fb165d364f1f5a4e364b46510b1fffcfeef"
+    },
+    {
+      "path": "source/data/research-numbers-09-12.json",
+      "bytes": 6258,
+      "git_blob": "f0b4dffbf94bc880b875922133ef7ad05f8db6ed",
+      "sha256": "caa4e497a25c6d4ca624acda567205384f72fcb95b82d02e9f8415ae9a784970"
+    },
+    {
+      "path": "source/data/research-numbers-13-16.json",
+      "bytes": 4778,
+      "git_blob": "422b855919a48ce08af4299184c6673244f2424a",
+      "sha256": "93beb208ae173249a5f759c959da877fecb2210a0850686025314877cf0bfcb5"
+    },
+    {
+      "path": "source/data/research-numbers-17-20.json",
+      "bytes": 3089,
+      "git_blob": "b604db79fb06ec71af50d77b2b50ee831a17e53d",
+      "sha256": "8a2eac226de664a0a36477d62f57d8f623536b96de638a2c45668bc594b8a657"
+    },
+    {
+      "path": "source/data/research-numbers-21-24.json",
+      "bytes": 3582,
+      "git_blob": "eef53766d8db4016271fba01c2f0d74b31b2b877",
+      "sha256": "47fb1b9ebb263f6517a8930edac4064407556013552a94a948e07807d6ee066c"
+    },
+    {
+      "path": "source/data/research-numbers-25-28.json",
+      "bytes": 4267,
+      "git_blob": "a6b8e19f92b9f4e689926ffdc3414ba531a86898",
+      "sha256": "94f554bec85b4d546b9800bb1244e3ee96a64c06e484cea779cb02ca1d34d1eb"
+    },
+    {
+      "path": "source/data/research-numbers-29-32.json",
+      "bytes": 3725,
+      "git_blob": "e120a78fe6eb270db2c4318a71dd358bafdc63b3",
+      "sha256": "92d8417da47546901a0fb9c86496be43e118871261c8581f86e8067ca3a18c50"
+    },
+    {
+      "path": "source/data/research-numbers-33-36.json",
+      "bytes": 4061,
+      "git_blob": "7e1468fda56dbba9ffbe31fa1b5ac2cc50caf8c8",
+      "sha256": "7eb9cd7a4e8bed21020bb25b1fade4bc0a58bebe78af13a25e590bc537424733"
+    },
+    {
+      "path": "source/data/research-ruth-01-04.json",
+      "bytes": 4066,
+      "git_blob": "5e028fe9e4c64aabc2f1f058a23d940310c87b52",
+      "sha256": "2c59b4739c4c79fd5a8ad1618a7b136cdd84a9f524bdd6b04a1be92050ab5b52"
+    },
+    {
+      "path": "source/deuteronomy-chapters/01.md",
+      "bytes": 11071,
+      "git_blob": "7ebfe8b6142c6cb313f8f0b4053a265dba5062f5",
+      "sha256": "34751ca1a694ca30e7bb16bc8380a674e0b2baa639a34258c465c531f6539e0b"
+    },
+    {
+      "path": "source/deuteronomy-chapters/02.md",
+      "bytes": 11815,
+      "git_blob": "007e17e6c465d8e4f19d1f708c902969e5678476",
+      "sha256": "d839fd5233fe1a0199577bbc592b50247e0c0b7e6147a7fac030f12ed5e1caed"
+    },
+    {
+      "path": "source/deuteronomy-chapters/03.md",
+      "bytes": 10875,
+      "git_blob": "9b526a56e2d697233401e358d74dde2e2ff59595",
+      "sha256": "ab2cba156d098a589e361e02a7562654216ede1fa03b8243140c7b1a5f44e2f1"
+    },
+    {
+      "path": "source/deuteronomy-chapters/04.md",
+      "bytes": 15429,
+      "git_blob": "ae3397f500d9736a33c03fa23531e74af3d790f4",
+      "sha256": "e7839adbbd822a8ca18c2d9b2e201a7c21d412666cf01dcc56e4a069d6f4dfdd"
+    },
+    {
+      "path": "source/deuteronomy-chapters/05.md",
+      "bytes": 14316,
+      "git_blob": "b0775834ab84ca9d037ec573f89d4ef5f88b4826",
+      "sha256": "bc892c99c299900be637082cc117af6c8a5b785cb952078fb7cdf22d5970119e"
+    },
+    {
+      "path": "source/deuteronomy-chapters/06.md",
+      "bytes": 13957,
+      "git_blob": "0c55623cc270b45fbbe3c44d50dc7b0e5d449bf5",
+      "sha256": "2e8b8b3627957084cec670278fb82dc539ecefac3235852f0e2e5282a2b81f21"
+    },
+    {
+      "path": "source/deuteronomy-chapters/07.md",
+      "bytes": 15237,
+      "git_blob": "152d024f4367af22ccefee5165161026224400ce",
+      "sha256": "c8fb60626cdfd058d40e51483130311ad6ca38d4f9887696c9b2990438d3cc7d"
+    },
+    {
+      "path": "source/deuteronomy-chapters/08.md",
+      "bytes": 15276,
+      "git_blob": "31e35ba9daaa9baab5a4b09e4e57d372d7a41243",
+      "sha256": "862dd5d09a55f26153e32689676c658d61e622b11bdbb6ab3d0d5cd7a51cb69f"
+    },
+    {
+      "path": "source/deuteronomy-chapters/09.md",
+      "bytes": 16972,
+      "git_blob": "92081541165a182d199b776e9c63cb3a4db2b574",
+      "sha256": "823991d4ddd4a5a8e63fe7c7cc8201d8c5a83abf2a03c16b82f35201de95b6df"
+    },
+    {
+      "path": "source/deuteronomy-chapters/10.md",
+      "bytes": 18474,
+      "git_blob": "e37d64bae92c4c1822192fdf694a61d471441f3c",
+      "sha256": "3c9c97d9eb0b79487cc7c59358e3464c47de2d20e1a6d94deae719b0a6b0de9e"
+    },
+    {
+      "path": "source/deuteronomy-chapters/11.md",
+      "bytes": 18024,
+      "git_blob": "3f123aad056e70fde18389bbb0e25e2a4f3fc4e3",
+      "sha256": "1ab126ec54446676bd6b5a06c36f41e5714e00323e303456b6a913ea18db382d"
+    },
+    {
+      "path": "source/deuteronomy-chapters/12.md",
+      "bytes": 19804,
+      "git_blob": "47bc1728783516b1a45fa5316c4754971076c833",
+      "sha256": "fac9c9707727af479d9a6bb5353b53138b4fd21401aec30eafecb8ea4408126b"
+    },
+    {
+      "path": "source/deuteronomy-chapters/13.md",
+      "bytes": 18542,
+      "git_blob": "7875033979970a11a741a2751654a4cf9f68e471",
+      "sha256": "f7143f316a54a96ce1ecb2bdbd0e97c63672288d9d0c02867319d31b8c73c2cb"
+    },
+    {
+      "path": "source/deuteronomy-chapters/14.md",
+      "bytes": 19986,
+      "git_blob": "b381c9f4a8ba7a55a72266f861be9e4c3ef2db9a",
+      "sha256": "d109bda87dfd52a028bcc0ccabdfd688320c965998a44793938fe2780a7229c7"
+    },
+    {
+      "path": "source/deuteronomy-chapters/15.md",
+      "bytes": 20663,
+      "git_blob": "3fd059cbd4a9d55c2f01456fef05d0dc55b3d5b3",
+      "sha256": "890508c28d06a7728e405d7f8b1dc63ea3932a4e996a16cbc3cc79d257c4d8da"
+    },
+    {
+      "path": "source/deuteronomy-chapters/16.md",
+      "bytes": 20861,
+      "git_blob": "589763b7138dec11080d41bed08adf74f486a812",
+      "sha256": "bdc7f01a4dcf2b28fa9b57f92f91e963dfd649a950160d94315f57842a1ce1d4"
+    },
+    {
+      "path": "source/deuteronomy-chapters/17.md",
+      "bytes": 15014,
+      "git_blob": "c814fd020b99c3e2c2a3acae3db3527fc372680e",
+      "sha256": "e10ef4976773cb778a6ed25f19cccb422a373c5e8b7c95abb8d0a0cb5ba79ffe"
+    },
+    {
+      "path": "source/deuteronomy-chapters/18.md",
+      "bytes": 15698,
+      "git_blob": "4cdd512db5cdfac0fd99609fcc70035aea639fdb",
+      "sha256": "598519113b19cc27a1f58d33fd3678574f3561321d64b5e978cbc39d1550e67b"
+    },
+    {
+      "path": "source/deuteronomy-chapters/19.md",
+      "bytes": 15136,
+      "git_blob": "fcbcb475b6bfab162892bdf78de82d105a055b53",
+      "sha256": "ff480ff28c724fe6815e6830c9caecbb2472c1fbf180e79ed2b53a19d8500732"
+    },
+    {
+      "path": "source/deuteronomy-chapters/20.md",
+      "bytes": 16020,
+      "git_blob": "455884e0d64e600c881c0da7d3943595d148d231",
+      "sha256": "b4a9ff781d9486065b8eeeb214f4f0083f66780a2e85e87a66380d0f3f328815"
+    },
+    {
+      "path": "source/deuteronomy-chapters/21.md",
+      "bytes": 13500,
+      "git_blob": "1d31a30311254024a940dfc67c35223eb465b17e",
+      "sha256": "0cf067db063a3b2655cba3d26363b664d6d8612744b0a82446e90d58de0a9161"
+    },
+    {
+      "path": "source/deuteronomy-chapters/22.md",
+      "bytes": 14430,
+      "git_blob": "36f64404d3f3f31c9f4751ec63ebc99748fdc561",
+      "sha256": "5b86de0b457c58f2cb1be67c784bf31457d1fb3f54e07bd04a6f0c694f438b34"
+    },
+    {
+      "path": "source/deuteronomy-chapters/23.md",
+      "bytes": 14583,
+      "git_blob": "cbeaef3091820efa1be8c0184716685c4c16bca3",
+      "sha256": "c9ec305adfb5ecb207ea210d91baac966ca144431cd2d7475c8d446cc4824523"
+    },
+    {
+      "path": "source/deuteronomy-chapters/24.md",
+      "bytes": 15318,
+      "git_blob": "4a99b33591c408f40c1155e1354a39e03f399098",
+      "sha256": "3144d4ce480a8d0410425ef4a685d551e504c535bb1e61b4bc66b47d9b67a03c"
+    },
+    {
+      "path": "source/deuteronomy-chapters/25.md",
+      "bytes": 11130,
+      "git_blob": "88a29fe7fa8ac6e7daaf2b75dde471909b1c30ca",
+      "sha256": "183f8ab17f041d71ee53533bac583a7fea5bfc1202fb9ead81ca222b06aac5fe"
+    },
+    {
+      "path": "source/deuteronomy-chapters/26.md",
+      "bytes": 10398,
+      "git_blob": "9f9916bb890ed77f3ab8aefa9fd63ba42e1a015e",
+      "sha256": "37ab438f5426462e841785214146115bf0d6b84b89424eae0ea829b1186d7b72"
+    },
+    {
+      "path": "source/deuteronomy-chapters/27.md",
+      "bytes": 10915,
+      "git_blob": "c1cb615273d0e7fbbdfc5985de691eb367f170aa",
+      "sha256": "1a84052556591887c0eb940b30a9d841b97de1917ece6c566fa8a8aa23a3b5c3"
+    },
+    {
+      "path": "source/deuteronomy-chapters/28.md",
+      "bytes": 13247,
+      "git_blob": "82b565c1559b3c9cc5f290445ebc408c77b0e485",
+      "sha256": "69f3ae026d7e620f34efdd63b32672d6e32a6c1bce1465a97da298eedaaaf6ba"
+    },
+    {
+      "path": "source/deuteronomy-chapters/29.md",
+      "bytes": 10733,
+      "git_blob": "0ea94b33fe62785ad63c0d1fe9567ddbf82e1e95",
+      "sha256": "b61cd1c6b7c90b33938e513ac6eb69e088031900f75118b538ba0c7259079bf4"
+    },
+    {
+      "path": "source/deuteronomy-chapters/30.md",
+      "bytes": 11181,
+      "git_blob": "d60d9eb6b1ef53d71463224f8e89d82371310115",
+      "sha256": "7c13e5e5a76162e3b0ae62f2e94a8d2a2b1c21fe4a23aaee19181c805dcdee87"
+    },
+    {
+      "path": "source/deuteronomy-chapters/31.md",
+      "bytes": 11369,
+      "git_blob": "02a9d028b98e257927276f52b72339befd908be2",
+      "sha256": "836ec093043d0e06a7a27f7fcd193771449dff38ed9fd989900ff78024d91236"
+    },
+    {
+      "path": "source/deuteronomy-chapters/32.md",
+      "bytes": 13690,
+      "git_blob": "fe55295d8c9438a06fad678b9939d2e83c7d23d4",
+      "sha256": "d86430b9b9b40cbfce608b589e3f24aea05b3a0f86e273fa153798e7a28ee97d"
+    },
+    {
+      "path": "source/deuteronomy-chapters/33.md",
+      "bytes": 13419,
+      "git_blob": "742fe0d5c1de3483a50ba8937e0fc12791a88ea6",
+      "sha256": "c103be8a6582b759fea7f29d291279c4fda42d5eb5a47f38617ed1275fdbd587"
+    },
+    {
+      "path": "source/deuteronomy-chapters/34.md",
+      "bytes": 11111,
+      "git_blob": "f55a7888d80c4fea7f6313eea2fc69b1593f9030",
+      "sha256": "a2e86fa0500e0386dddb951d42c23e85d3cb7afc2199e56dc1143f1e31fd715d"
+    },
+    {
+      "path": "source/exodus-chapters/01.md",
+      "bytes": 6584,
+      "git_blob": "734910573e04192a3bcaa2c993b7e5d9d149502e",
+      "sha256": "a26c56cec050c8995c351627a8c0ee6365ad3a36d5f9e09bf0b3fb3b91b6a68b"
+    },
+    {
+      "path": "source/exodus-chapters/02.md",
+      "bytes": 6868,
+      "git_blob": "5cebf118d15d43a95154019137c1502e72d289e4",
+      "sha256": "669485a8a6acf1421f1c39654369315dd09a02f7013f9c0ac50a0265e3f6d0c2"
+    },
+    {
+      "path": "source/exodus-chapters/03.md",
+      "bytes": 6530,
+      "git_blob": "013002ddc11e527d6a88f21cac5cc16ef9c0269f",
+      "sha256": "8f32635fb78b2edfdc88ed267257d7811a275623e3feb7f36dbec59aa2dfce13"
+    },
+    {
+      "path": "source/exodus-chapters/04.md",
+      "bytes": 6702,
+      "git_blob": "52fb3dce4ba4c9702b23a0028828dbd635016311",
+      "sha256": "890393e16b12940c3417694cb93c1c6eb2ab432b9d3fa545f1fc14c2966958f7"
+    },
+    {
+      "path": "source/exodus-chapters/05.md",
+      "bytes": 6827,
+      "git_blob": "6d2c2c6bac91a2e52ba175e82b526ba3b00a6c14",
+      "sha256": "4ac7c58c0cbbefafa4206ffb1f1d1c1dcac05290691019e84252f15cd88d6811"
+    },
+    {
+      "path": "source/exodus-chapters/06.md",
+      "bytes": 7104,
+      "git_blob": "5e5daa21551e34da38b45cfeed7d02eb7be15a88",
+      "sha256": "a32b32856f35f4ddb0e135b8984f99f442eec57969bc1cedd2e6656348693ac5"
+    },
+    {
+      "path": "source/exodus-chapters/07.md",
+      "bytes": 6683,
+      "git_blob": "466c62e4630eec753e790c34a74cbe7c07bcc2ea",
+      "sha256": "decf46f14adfc0168356329b08321f32ab1fa4674aa6e6fb6b8ffa4530e0879b"
+    },
+    {
+      "path": "source/exodus-chapters/08.md",
+      "bytes": 6792,
+      "git_blob": "c5dee7289b66a90a498eab1e250262f3dc1ee245",
+      "sha256": "477c26bafbba8f05d9eeed73b782fd3cbaa9d79c6b4c9110a3ff4198e0b427e5"
+    },
+    {
+      "path": "source/exodus-chapters/09.md",
+      "bytes": 6686,
+      "git_blob": "331d32573957eaf7753ebf1d519422ef018ae6cf",
+      "sha256": "d20bb4762f7e73814c93d8123225cead4d14034e33a3ef4cf528f903d4f4877a"
+    },
+    {
+      "path": "source/exodus-chapters/10.md",
+      "bytes": 6959,
+      "git_blob": "ce88eef9c74c9eaa8194aa8ddb5335761deabfa3",
+      "sha256": "adad959131ceb4d330a91fb98ec2a7e8c654d3fc7b127b5d1e5ac12d2cde4832"
+    },
+    {
+      "path": "source/exodus-chapters/11.md",
+      "bytes": 6838,
+      "git_blob": "5e9e11fb6318929026c79021743ff67f67b651be",
+      "sha256": "86293b7c36634e050a9d0f9982532b2d120f544e17e0e034e1b5c4ee80455ce8"
+    },
+    {
+      "path": "source/exodus-chapters/12.md",
+      "bytes": 8013,
+      "git_blob": "b95eb8929ff3c06d937330903bcbb59a30decc85",
+      "sha256": "a79ce07fdab798154b22476bd2436050baf95cd0e72cb3ce192bcc47aae296f6"
+    },
+    {
+      "path": "source/exodus-chapters/13.md",
+      "bytes": 6966,
+      "git_blob": "86101567fd9bdf6a336e01ca2291de52314cec53",
+      "sha256": "f62274ff2c1b18b730ab5817e1525ad600968d85dd3dc8018a4572fb8da9b10c"
+    },
+    {
+      "path": "source/exodus-chapters/14.md",
+      "bytes": 6797,
+      "git_blob": "4f963d08078d7e7f8ff5543838638677d5d6f51e",
+      "sha256": "0851b89eb6eebcafdc6b33edf2122e9a562ba7a539fa3ed67a75d685ad8904ba"
+    },
+    {
+      "path": "source/exodus-chapters/15.md",
+      "bytes": 7048,
+      "git_blob": "600ccc41d0cda892549e6b2abf29f2b11a0756f0",
+      "sha256": "1d6655b2169aa35b479131cb6f0cfaf6991aad947e142b8cad31b6b99e8176e4"
+    },
+    {
+      "path": "source/exodus-chapters/16.md",
+      "bytes": 7395,
+      "git_blob": "96f19158a3f835cc1757b54f49e9e10ceabdaf29",
+      "sha256": "1b4eb13f8bd638198a8ac846d2cc4edc5cba620c56cd8bdccb79411a453f35d6"
+    },
+    {
+      "path": "source/exodus-chapters/17.md",
+      "bytes": 7160,
+      "git_blob": "0f1146a25ab8b9d7539a4509b84bc24f00f9f54f",
+      "sha256": "7853896e579a0ebb2d161f9de983e4698502848be6e78bfaae0bd0d9e1931add"
+    },
+    {
+      "path": "source/exodus-chapters/18.md",
+      "bytes": 7269,
+      "git_blob": "ee79525d59ef506c54e1820ae1e0ce652d8db342",
+      "sha256": "250144807764b63ed86aa78de7bc92eba57cab8f4d0965edc2d74d0e4b343a14"
+    },
+    {
+      "path": "source/exodus-chapters/19.md",
+      "bytes": 7009,
+      "git_blob": "5f8481e7c6c976f3ef0c292ccf3bc0827ac7b883",
+      "sha256": "eb7124e3f7486cb84564b719033a38ab42796a4cf5d689ad18cc5852b595153a"
+    },
+    {
+      "path": "source/exodus-chapters/20.md",
+      "bytes": 7518,
+      "git_blob": "2fa84429da206d52526ed4680c6d36c9cd7238b3",
+      "sha256": "4de7a779e39543b0bc7d148ffa0ea68aebe16449b1c60fd7bd925e2ea8583afb"
+    },
+    {
+      "path": "source/exodus-chapters/21.md",
+      "bytes": 7007,
+      "git_blob": "eadc3d1f4d0a5752a7b6013ce1ca6f594004a8cd",
+      "sha256": "7bfd12faf8bf7531574b4a3fe97cf682fb7b4ee6524e436cca7e02450d683cc3"
+    },
+    {
+      "path": "source/exodus-chapters/22.md",
+      "bytes": 7285,
+      "git_blob": "4509df53441a3c711813f335ad7d5938ca270dc1",
+      "sha256": "c4ca83943f1fedc97fdfcf6a21b40a37a3bd9c1377d78c4fad19966b2cff64b3"
+    },
+    {
+      "path": "source/exodus-chapters/23.md",
+      "bytes": 7368,
+      "git_blob": "8fd1d5861c5c86cec82ef2a4aaa68eb272424e97",
+      "sha256": "bee23f92bf2fb1edcf2ed41f0bcc36c5de900a4316b41f2d94f15e8604158121"
+    },
+    {
+      "path": "source/exodus-chapters/24.md",
+      "bytes": 7168,
+      "git_blob": "c2535ee25426921b1974f08cb168de04a080ed3e",
+      "sha256": "717ed5b734acdca0b7a6ae9a171ceb3d0e6545b793486cb61d7ebef4c309b13b"
+    },
+    {
+      "path": "source/exodus-chapters/25.md",
+      "bytes": 7493,
+      "git_blob": "8d4596e3ad7bc1aadb41fedd09294cd36b985daf",
+      "sha256": "f5a4f011b90e34e96090bb0c8e90681f8740cfbd5877fce531b274728dbfcb36"
+    },
+    {
+      "path": "source/exodus-chapters/26.md",
+      "bytes": 7550,
+      "git_blob": "9dad265ca8142260d66a194698bc870a79a50ac9",
+      "sha256": "b8214c1ce960fa1b9d84dd6ec7e87a23f14392f8a84867a96f48c864aadd8a72"
+    },
+    {
+      "path": "source/exodus-chapters/27.md",
+      "bytes": 7052,
+      "git_blob": "8de5e94c5924256db55f541904642c2ab6103ce9",
+      "sha256": "6e4076311d67a91f2f1f31d44c3919a2ea88bb49fb70b5056bb0831bf2dcbfa2"
+    },
+    {
+      "path": "source/exodus-chapters/28.md",
+      "bytes": 7395,
+      "git_blob": "a70f14992fe5c34c2021be96df3c35e508379182",
+      "sha256": "2a9caed922e9d9c0701578666d1077a22d0d6838685279eabfb5b38c14d1c7b6"
+    },
+    {
+      "path": "source/exodus-chapters/29.md",
+      "bytes": 7433,
+      "git_blob": "1fab2d57b7666a91e5b2824969e0ff0f2f7c7d12",
+      "sha256": "125f7a108ea9ed1a7c64d13720043d1779117a2c7279085daae21353277f3655"
+    },
+    {
+      "path": "source/exodus-chapters/30.md",
+      "bytes": 7211,
+      "git_blob": "b51d0b766a2f0ab0ee5d9f4f9ef5e49c83f70af0",
+      "sha256": "2ce64733c953f8e3ecab40da94a69f9c2145d939baa77ab736e4a2cc19ea18d7"
+    },
+    {
+      "path": "source/exodus-chapters/31.md",
+      "bytes": 7109,
+      "git_blob": "1df3cb7f68ac17bfb79422c1f98f8ccedc23d3ab",
+      "sha256": "866d3e4c3c06c63eb15fe6a49e7af2cc7826fd48b5d2dd2515d818d1a7cbed59"
+    },
+    {
+      "path": "source/exodus-chapters/32.md",
+      "bytes": 7220,
+      "git_blob": "aea46d7c1e75625ab3c603fec03432fd0cac0203",
+      "sha256": "ec1a4793bee2309fd165918e258780e09eb56da15b24adfc544836b27d49a228"
+    },
+    {
+      "path": "source/exodus-chapters/33.md",
+      "bytes": 7294,
+      "git_blob": "db7a8198aa38d345bc9fcf2a2b6f8fd1b2bb5a04",
+      "sha256": "b1b997eff2d17d34087924eb72a844191877e98072ba5e99d6ba2cea6ef6435b"
+    },
+    {
+      "path": "source/exodus-chapters/34.md",
+      "bytes": 7514,
+      "git_blob": "9f5bcc113aeecb5d8fcc8638a13c7abb0686ef4f",
+      "sha256": "711f84cd47b35a2a44c08519238db879cbd3bdbe416c6ad0efbd7e258e4811f3"
+    },
+    {
+      "path": "source/exodus-chapters/35.md",
+      "bytes": 7404,
+      "git_blob": "c2602fe9c64149442eb1befcf4e26e88c5368a0d",
+      "sha256": "25aaffa6f77dda8cce06b5c60ebe02bec4a7610fc5e3ad062770a9803a59e642"
+    },
+    {
+      "path": "source/exodus-chapters/36.md",
+      "bytes": 7283,
+      "git_blob": "547ef5b01d4749bad549495d609fddb1dfae0fc9",
+      "sha256": "0c6e26f6b5c08c6597e4c2a710b2af489039ec1e2acb0b797a20b2defddaa34e"
+    },
+    {
+      "path": "source/exodus-chapters/37.md",
+      "bytes": 7659,
+      "git_blob": "1650992e8b1d6dae827a6485b44c702059a8af40",
+      "sha256": "1d73a0bdd95c7485b6b59f425894db07bc78ac9879f50cd747073c291b8de4fd"
+    },
+    {
+      "path": "source/exodus-chapters/38.md",
+      "bytes": 8222,
+      "git_blob": "b367046abcf6c8d76be9e40e890f898ceee8df37",
+      "sha256": "330e47b543b74c091de0f8701d14342a45cc29bbbe54391c0e259f63a7daddb9"
+    },
+    {
+      "path": "source/exodus-chapters/39.md",
+      "bytes": 8480,
+      "git_blob": "abfb54230901fe5b341d30916e1771bc2328ad99",
+      "sha256": "5fb0c99b38e89894627c83007aa190dc8c4847c056c5ab0a3a41f26904b2a6b9"
+    },
+    {
+      "path": "source/exodus-chapters/40.md",
+      "bytes": 8940,
+      "git_blob": "6a821eb731fb2ec5a638d68afa5eca24f7c4b6e1",
+      "sha256": "5e7ea342c923dc970198bf82e307a8dc684f5167d06e4f64b116c20011750f5b"
+    },
+    {
+      "path": "source/genesis-chapters/01.md",
+      "bytes": 8056,
+      "git_blob": "c71ab4e9cc3dc568d3ef67c0172ca8fc0022bd7d",
+      "sha256": "3b2b38efe734026f4ba5168032de54994e72c2fa117397b93c471c7ba1ec29fd"
+    },
+    {
+      "path": "source/genesis-chapters/02.md",
+      "bytes": 6482,
+      "git_blob": "7ae6cfe67db43fccd3eec51072776869ef48babd",
+      "sha256": "b8d6e490eddefe1f1336b10d5ddcd54d13f24528035d27baee320bfd33a6cd05"
+    },
+    {
+      "path": "source/genesis-chapters/03.md",
+      "bytes": 7317,
+      "git_blob": "66795ba3940cbe58cf52e19bd4fba5b8c830ec6d",
+      "sha256": "a74c953c51c5244de6ff33f374e31a6a123a162653d6ebad808cce7fddf8fffa"
+    },
+    {
+      "path": "source/genesis-chapters/04.md",
+      "bytes": 7095,
+      "git_blob": "2942c3fdf7003e75234e058eb8fba4f209ac2cf7",
+      "sha256": "47911758ee156b01b2211000e8835d6efadd1bf5b261a05afb6cf3d5d3b5621c"
+    },
+    {
+      "path": "source/genesis-chapters/05.md",
+      "bytes": 7740,
+      "git_blob": "960e5799c2cc2815529d04f6e255a81391e666f7",
+      "sha256": "0d7d50fbfed0c4ad7ffe3dcf1e910fcc62e46a5401d2fb512205fadf0896ef8d"
+    },
+    {
+      "path": "source/genesis-chapters/06.md",
+      "bytes": 7610,
+      "git_blob": "80d18173684e48f985c7c40ce2959a119b1f7d12",
+      "sha256": "3aa8a94c523b9bf7600d2ea294fcad60def3b44e4e89ed7f4c9a29a499282219"
+    },
+    {
+      "path": "source/genesis-chapters/07.md",
+      "bytes": 6588,
+      "git_blob": "0342b5b3a227f41ce65c09c14b2319409146d905",
+      "sha256": "6210f586e2569c745396371fe7cee7d99b6f0fb95d71eb5193b3a5691a8b3c30"
+    },
+    {
+      "path": "source/genesis-chapters/08.md",
+      "bytes": 6810,
+      "git_blob": "44563b6d93125cfeb15ae78bee83d5c751e73690",
+      "sha256": "77d030d6ffbc011e7fe3d92a77ad98e29807b6c728fa5c6d9b39d6484f3f3a01"
+    },
+    {
+      "path": "source/genesis-chapters/09.md",
+      "bytes": 7593,
+      "git_blob": "d00a0d3e8ebcbddc19ea205890ed7a9c07ef42b2",
+      "sha256": "aeb71017724a8337f39a3d996f9e0b14ac6551163239c70de92853d4624a7174"
+    },
+    {
+      "path": "source/genesis-chapters/10.md",
+      "bytes": 6754,
+      "git_blob": "4c2b7cb4bdf2724f77a0c9f180b1c5d89014f285",
+      "sha256": "4bfccbb8584ebf2d10b01a3ec4e67387bb05124a0fa54093978164bda47ca460"
+    },
+    {
+      "path": "source/genesis-chapters/11.md",
+      "bytes": 6467,
+      "git_blob": "b8ff5856d985e9adc28e2b1d21ae9a72aaf8d675",
+      "sha256": "0acfd969c027b7bf71b39ce3fdba4323d1c33d03ab95b25cf892df25c0e3ef7a"
+    },
+    {
+      "path": "source/genesis-chapters/12.md",
+      "bytes": 6431,
+      "git_blob": "3dfc1424ef346b9e04b5e4731d9002ad02410b0e",
+      "sha256": "14d523353e403c2cb6abe3366ad7df1c13b8d71c984f4379c5ce222af2859df0"
+    },
+    {
+      "path": "source/genesis-chapters/13.md",
+      "bytes": 6106,
+      "git_blob": "13d1b977af7259f11bc0fe2ebcb4d72a7a13b43f",
+      "sha256": "3e5fe805f514bee1edb1fde646ab901fecae0f791e774fa1382bfa3674004ecd"
+    },
+    {
+      "path": "source/genesis-chapters/14.md",
+      "bytes": 7687,
+      "git_blob": "bdacb87434598645a2c4bcb950f774fdca99161b",
+      "sha256": "2accbc9e88f3ee7f924f16a66b5b717fac39d35f22aa9967fc1572cc160a1743"
+    },
+    {
+      "path": "source/genesis-chapters/15.md",
+      "bytes": 9807,
+      "git_blob": "c6f1df91218c875a880669506e90ee3332e8b150",
+      "sha256": "4f0a9a2bf093d8bc1731e7e52b0ba7779c6c7b31e8007638724ff8e0b48a712e"
+    },
+    {
+      "path": "source/genesis-chapters/16.md",
+      "bytes": 6361,
+      "git_blob": "ca15bf02892786096df9fb9f238e402da5051740",
+      "sha256": "390855d3feb4801c8b077769c1ed3e196369a01ae1a645afae1d2dd76584a6ff"
+    },
+    {
+      "path": "source/genesis-chapters/17.md",
+      "bytes": 6672,
+      "git_blob": "97b7ae99faa3db3cc3659c48cb7a006c7a4fa3a2",
+      "sha256": "fb3941aa0aaa046f4a80865568f1930bf635d9771ae1801312034b822ee75064"
+    },
+    {
+      "path": "source/genesis-chapters/18.md",
+      "bytes": 7482,
+      "git_blob": "99f28729d0ed22767c722054a2772259797ec736",
+      "sha256": "63a2c704a4bfb4e2414e56d8ca7e5dbece8de925e944784337d3b5ecf3be6325"
+    },
+    {
+      "path": "source/genesis-chapters/19.md",
+      "bytes": 7902,
+      "git_blob": "7e47f46bf97a53e737100d3f23e9e822a32eb5d4",
+      "sha256": "b361de45d38a9ecd4a86c8b1a78e132e8db2704736e01d2d15cd7244c40ce309"
+    },
+    {
+      "path": "source/genesis-chapters/20.md",
+      "bytes": 6360,
+      "git_blob": "6c73d0c417604fbb31751ed9541ad9394ba17d30",
+      "sha256": "6f62371768cc7ad4278aa4cad6a6f58785c02a50c48d5d9cc92d0b9e6e40eed1"
+    },
+    {
+      "path": "source/genesis-chapters/21.md",
+      "bytes": 6723,
+      "git_blob": "b94761ba112c14d868b14db7c153e6ed9bc6d2e2",
+      "sha256": "12508d6d1c512b4a591c9a0af57da7b0443ef38672dee6de79c164f36922d9bf"
+    },
+    {
+      "path": "source/genesis-chapters/22.md",
+      "bytes": 7771,
+      "git_blob": "ef2feb8de963fead3b5a80bed80d8086c487604a",
+      "sha256": "1d326ffd911bf10eb2b766e984552f69159f77da214bf76cbdfdd734af8df1c8"
+    },
+    {
+      "path": "source/genesis-chapters/23.md",
+      "bytes": 6576,
+      "git_blob": "0f2745b5b3abfa778a842a0458c3c5461babd7bc",
+      "sha256": "0d3a9ba21ad4bb0bf213ec2f9228d6876a1bda3118589831dcf42de2a9bbdf91"
+    },
+    {
+      "path": "source/genesis-chapters/24.md",
+      "bytes": 7774,
+      "git_blob": "bb30f08572f21dc049443d866b34b5d9d84cc0f5",
+      "sha256": "91d8a1f8195703d25e8ec988a1baedf4fa4366661ed6077be1e05a5ff177aef1"
+    },
+    {
+      "path": "source/genesis-chapters/25.md",
+      "bytes": 6420,
+      "git_blob": "8f7d2d6600a2776b30da8d600c240ad8c2a697a2",
+      "sha256": "770b2913dc178a13f39951e984e48e19358274c8f67d12b0344b06e47c0f456b"
+    },
+    {
+      "path": "source/genesis-chapters/26.md",
+      "bytes": 7056,
+      "git_blob": "219c24aee80929f2758c6ad36c2825081d80bdcd",
+      "sha256": "19c87077c04f2a190b755a432b9f1201dc19ef03a690bd7f6d8b1fcd35782aa3"
+    },
+    {
+      "path": "source/genesis-chapters/27.md",
+      "bytes": 6824,
+      "git_blob": "c2f0ba967a534fa74910bad7da618e8bba42780e",
+      "sha256": "0525a4a71d73dcba048da8e273955c28d421d97015f878d1854fbeb7bf755fe6"
+    },
+    {
+      "path": "source/genesis-chapters/28.md",
+      "bytes": 7195,
+      "git_blob": "473924c142dfd2b24f6514d8399c5745e2c21963",
+      "sha256": "74ac259e63b74218dc8a926365d1f94007f23a9b40930f36e5eba8abde1056ab"
+    },
+    {
+      "path": "source/genesis-chapters/29.md",
+      "bytes": 7070,
+      "git_blob": "90b42b6b9012a708982a72148acf18f97c956a21",
+      "sha256": "14c0a47bd1719f2c1684e84e7e7013bd84635a37db9e0c24d5a8c06706732a11"
+    },
+    {
+      "path": "source/genesis-chapters/30.md",
+      "bytes": 6590,
+      "git_blob": "5cbd0293bf6c67c346878044346bfb33392bab5f",
+      "sha256": "d190dec90c64a492b76af36e0bf8f52bd3af6e1ccd21518e7f157e48b5fe2f08"
+    },
+    {
+      "path": "source/genesis-chapters/31.md",
+      "bytes": 7311,
+      "git_blob": "eb8eceebab441400d9f06112ca601275ccc45be3",
+      "sha256": "97ea0ec154cc867b867479d10c00f01a85089b59121e91a4a4e8421e6abd96ee"
+    },
+    {
+      "path": "source/genesis-chapters/32.md",
+      "bytes": 6823,
+      "git_blob": "7719293dda9781b28b03453ded6541f3a4324a69",
+      "sha256": "5376377eb68ce02d891e62f62a2cd4270d857012839df6e7281dd377ae28e40d"
+    },
+    {
+      "path": "source/genesis-chapters/33.md",
+      "bytes": 6836,
+      "git_blob": "7913970eb89fce27246ac715462c7aebfcafeb79",
+      "sha256": "fe1ec008edb93878919c2f4b7806ea9d4e2879176a5a8e16a5ad0f91deebdf5c"
+    },
+    {
+      "path": "source/genesis-chapters/34.md",
+      "bytes": 7062,
+      "git_blob": "ce10d4deed4e16928be10cb49b6da7c583eca445",
+      "sha256": "a91beab13a9c01ab140c01d949fe85dafc6751ae921b76ccd08842661514f1f9"
+    },
+    {
+      "path": "source/genesis-chapters/35.md",
+      "bytes": 6858,
+      "git_blob": "9f3eae6c520cabf96fd438e428ed225be42b15a5",
+      "sha256": "030dc49827887b146cdfcb413ae2741b12532f8f3e7755d3faffd00c693125a3"
+    },
+    {
+      "path": "source/genesis-chapters/36.md",
+      "bytes": 6309,
+      "git_blob": "2ff7aa83dab73af52049d656ad3d1f84e4cb53f2",
+      "sha256": "7c3392da136c28aeda938aa9cb38fc006bacde18624ad73255cc9c4e443a90b7"
+    },
+    {
+      "path": "source/genesis-chapters/37.md",
+      "bytes": 6658,
+      "git_blob": "371df594aa650ee1715446ff94758bbb5c304447",
+      "sha256": "0100171b87a2ef1f3bd6c96aef7cc8b33c9d2cafa43fca59387d9e8490e6bef9"
+    },
+    {
+      "path": "source/genesis-chapters/38.md",
+      "bytes": 7378,
+      "git_blob": "c6df08a390d887ee0edd6dbb0b00361bebfb45cc",
+      "sha256": "527bed99e743b75f1c8341c1d87151c44084b6bb06812104ca5f3619b824ee06"
+    },
+    {
+      "path": "source/genesis-chapters/39.md",
+      "bytes": 5976,
+      "git_blob": "4d5e1ebdd342ffa0d1ef21c27009c95c0de9ec54",
+      "sha256": "a52762167b672e0ac508aee14fc133fa922928c2f541e6670221add5305094e8"
+    },
+    {
+      "path": "source/genesis-chapters/40.md",
+      "bytes": 6351,
+      "git_blob": "f2f1d6b4a1e9b63e8ffb1e56d44db864a249c128",
+      "sha256": "c563807b864990a03d2e77d9b4cdfd115836ebceeed240b0e05383f351991d0c"
+    },
+    {
+      "path": "source/genesis-chapters/41.md",
+      "bytes": 7105,
+      "git_blob": "3ef64a9c296622c7af4e46e8682a81bde53be144",
+      "sha256": "44ef36f4d6bd5e1b1fce47f6ac06de2167ad3efdb03609767cdf2310fa3fc936"
+    },
+    {
+      "path": "source/genesis-chapters/42.md",
+      "bytes": 6517,
+      "git_blob": "2b1b947579108c0576c51e8df0c7dad82d4398d9",
+      "sha256": "662980e831cf685dd98b0ba6828278cd13828ed7e66f77778de5823c8d53434c"
+    },
+    {
+      "path": "source/genesis-chapters/43.md",
+      "bytes": 5998,
+      "git_blob": "2fc5696972f4e848d6a2c4efbdcd564f9670ecfb",
+      "sha256": "d211801f1d18536e6d4c9c4683f910dabd47423747052df42b99f7c7b122f5c0"
+    },
+    {
+      "path": "source/genesis-chapters/44.md",
+      "bytes": 6087,
+      "git_blob": "3b45115922fa61135dddb6d5500f1487f8fe139d",
+      "sha256": "05852c645baad1230cd7974477ff6e64110c0a03f66539e894c11abddb0790d7"
+    },
+    {
+      "path": "source/genesis-chapters/45.md",
+      "bytes": 6776,
+      "git_blob": "2f70da6d02fbd7be2d09ab7e4cadd1188e8102c1",
+      "sha256": "3f159aaf343e1585a8269e828c36f2a3adaa54dc906f4436683ff78e996c91f4"
+    },
+    {
+      "path": "source/genesis-chapters/46.md",
+      "bytes": 6341,
+      "git_blob": "b6cd53dcf2fbb7f8a2b94f666f10a7d029ec0ab2",
+      "sha256": "f669cc61dc7c1ae5cada2bdeee7bd3b776a9d7eabd72aedc54167e6542464eb9"
+    },
+    {
+      "path": "source/genesis-chapters/47.md",
+      "bytes": 6520,
+      "git_blob": "3aa60258f849297f3e54a4cdb91c50e6e5427a39",
+      "sha256": "b2c562eb14d54ce6664d851c4f8cf318d1a553a749cdb268a1dde396514c7ae0"
+    },
+    {
+      "path": "source/genesis-chapters/48.md",
+      "bytes": 7276,
+      "git_blob": "d0388d70a95795a9d21af228528a2e45e3d2035c",
+      "sha256": "79a3b98fc5fe2ce22f2dc8bd17f632136e0c34eb9c434ff182bbc231bf88ec74"
+    },
+    {
+      "path": "source/genesis-chapters/49.md",
+      "bytes": 14758,
+      "git_blob": "766d6c99fcc2a0ce98945f371700c8a24fa03685",
+      "sha256": "dc16a8097c452afaada21ffbd13d81041b8e305b4f3a3aca5ac24e1d8dd0b5a3"
+    },
+    {
+      "path": "source/genesis-chapters/50.md",
+      "bytes": 7715,
+      "git_blob": "9b76aef21b2cf38a1569107fcb8b9a86213b1093",
+      "sha256": "17309bcf09b1a1d2fcaa17107c62f0445e975a4cda8619b5c3ad97f55b422cea"
+    },
+    {
+      "path": "source/joshua-chapters/01.md",
+      "bytes": 11363,
+      "git_blob": "f24c363d10a93b9b0f04dfb239830501816476f0",
+      "sha256": "4c66efd922fa3b934c8fb486dc83606a4f0765bc479404d4b4e92ef0a9701089"
+    },
+    {
+      "path": "source/joshua-chapters/02.md",
+      "bytes": 12133,
+      "git_blob": "84e7ea52e7ab347349d27f964beb03808479a271",
+      "sha256": "76e9121822a0af51c28eba7d506707a910dd35f9e6b1e6d6a44e9f1ffce00af5"
+    },
+    {
+      "path": "source/joshua-chapters/03.md",
+      "bytes": 11951,
+      "git_blob": "f2a1d6319c28b1785469d297f620c77d0fde9449",
+      "sha256": "900be3188ddb742aecf0f1fe3cf62dee4020f0cd6fc13e30d7c0614b05058cd1"
+    },
+    {
+      "path": "source/joshua-chapters/04.md",
+      "bytes": 12309,
+      "git_blob": "91a69f9a7213ac5ba26d66834f56ffb616014fa5",
+      "sha256": "65bf4b567f5f2fbdb1d81faf0f12f0b6cce91d53046747aa9c7726b9179bc60c"
+    },
+    {
+      "path": "source/joshua-chapters/05.md",
+      "bytes": 13652,
+      "git_blob": "398c9da327ecdc89a132f9a3467e9b8a6ee4ee62",
+      "sha256": "755dc51c3960bf3d73fc175bc1137d8c9a12025ec4cb8a8c3529b2871e7d6cef"
+    },
+    {
+      "path": "source/joshua-chapters/06.md",
+      "bytes": 14077,
+      "git_blob": "df9c0561fa1f0ba99b5fe385b6c82fbeb173516c",
+      "sha256": "e69b691c15e2282aaf4a441992fc5492b328047e9a65aa598adb993121b91f7b"
+    },
+    {
+      "path": "source/joshua-chapters/07.md",
+      "bytes": 15533,
+      "git_blob": "0f5ff64247d61dc27ebf386c3e1a6cb727148166",
+      "sha256": "aa2f26457c8c58392617ca08699c3eee2416b65f8012eb84baacdeb3514d3b7e"
+    },
+    {
+      "path": "source/joshua-chapters/08.md",
+      "bytes": 16504,
+      "git_blob": "dc84927def01aca28fc27a95d72177264e136d4d",
+      "sha256": "55a2d21bd362d736480e38bc02294876ce845ab1bd3fa2c90e047e55c50a1d0e"
+    },
+    {
+      "path": "source/joshua-chapters/09.md",
+      "bytes": 15762,
+      "git_blob": "2a80c12c1a0ab5485b4205cb11860695931edaaf",
+      "sha256": "130beff0e396f7d5bf6ea87d1d0787c17d6a5443a30139f2196ae6a9cc34898f"
+    },
+    {
+      "path": "source/joshua-chapters/10.md",
+      "bytes": 18213,
+      "git_blob": "77dca74ee8ae5580eaf00c2bf89444c79b129208",
+      "sha256": "30251683f3173a785f9488751aff442d509272263d30ece1e04d17e97d7ac52b"
+    },
+    {
+      "path": "source/joshua-chapters/11.md",
+      "bytes": 19474,
+      "git_blob": "b61fa38594637c5c79f5c1f84bce2584f7f5f9bc",
+      "sha256": "abf287d1544b6a18acb64f5c107603b3c37c3b9bcbd2791a4baaeed19ee0f054"
+    },
+    {
+      "path": "source/joshua-chapters/12.md",
+      "bytes": 17680,
+      "git_blob": "b4eddb4b6021ec55ece167c8ac4fa6e75100e68d",
+      "sha256": "8586c827a83f6504a06486125d1742ac38892dbf3b37bcbc7fa2536106253b59"
+    },
+    {
+      "path": "source/joshua-chapters/13.md",
+      "bytes": 19033,
+      "git_blob": "6c74cbef7955243b3aaf5eb3a3d6a34bae6f2a5b",
+      "sha256": "85b673b9738bb67f6c1a23645f28e7085eb64248aa2be8ef40ff77e18538eeca"
+    },
+    {
+      "path": "source/joshua-chapters/14.md",
+      "bytes": 18250,
+      "git_blob": "54570dce6b1a721bc0410fcdd12e166a13c301dc",
+      "sha256": "4dc1d88a65ee917edacc7115b81593e8b2b7df5655857171b01eb37068b2b722"
+    },
+    {
+      "path": "source/joshua-chapters/15.md",
+      "bytes": 20578,
+      "git_blob": "b64f984888539bdd3d6fe9736bd210da5bd3e6a5",
+      "sha256": "b188b0e28f32661c793238be9a5c9fc74e9c6acb376a7d5dcf377a51251e75cc"
+    },
+    {
+      "path": "source/joshua-chapters/16.md",
+      "bytes": 17521,
+      "git_blob": "cf2ebf96f5fdd41fe776c0042b9c60b282c632fd",
+      "sha256": "fc83d1b15b060abe7c130d5457bea5aa6af1e8216a9049678c82844d77fa630f"
+    },
+    {
+      "path": "source/joshua-chapters/17.md",
+      "bytes": 15228,
+      "git_blob": "960f0f3a3d381fd3e2b9549e264f736bc6e66587",
+      "sha256": "1f265e36973ddd89df9ab724945d1598c88b0ddd7e5b3b0d455d34b967f7c80d"
+    },
+    {
+      "path": "source/joshua-chapters/18.md",
+      "bytes": 15522,
+      "git_blob": "45836756a9126ebea0a6696d2c51646dd1277083",
+      "sha256": "f9cf9dea9ceb6491aabd1f9acb7b8002e5673388df4313fc705a17ef2d3f0945"
+    },
+    {
+      "path": "source/joshua-chapters/19.md",
+      "bytes": 18215,
+      "git_blob": "a0e689af288fe9651a88099d39c4a797bb8cade4",
+      "sha256": "aa7c2f9c52c4aa9e29b70b46252091a3c7dc26359ea30363c93d93efb1124244"
+    },
+    {
+      "path": "source/joshua-chapters/20.md",
+      "bytes": 16631,
+      "git_blob": "9e45fd738c97b9c4d0171de4dae807883faea22f",
+      "sha256": "cc9ce647daa9ecd1d6983735f33bce0f1522035aa0abdacc14c90c49f13441f0"
+    },
+    {
+      "path": "source/joshua-chapters/21.md",
+      "bytes": 14088,
+      "git_blob": "6f77035ff21a4e1db130c60a131225761ee381a8",
+      "sha256": "ff5d6ada26d2811bc1c9e249b2be998b36701d5b5e7cd19eb1b0275c5f91006c"
+    },
+    {
+      "path": "source/joshua-chapters/22.md",
+      "bytes": 15162,
+      "git_blob": "66353dd0b2f3667161d17bf4d774a3a5718b665c",
+      "sha256": "930626aa82251189d2d4b984545685ee65bad38d0c4028ba1d352cc32cec0a0a"
+    },
+    {
+      "path": "source/joshua-chapters/23.md",
+      "bytes": 14814,
+      "git_blob": "cf106d81ac54ef9e1df7109b3752fd0d54e231c0",
+      "sha256": "9c609e54e6aa7f1aeec730868ece04d661c4570664d3bd54705b42e764dafc8f"
+    },
+    {
+      "path": "source/joshua-chapters/24.md",
+      "bytes": 18053,
+      "git_blob": "24d2676a1660c5e1bd1c52abb04ccce1b81fcfab",
+      "sha256": "7984640ffab72baf0a7ea89ca8a250e65dffd1b322f2118e58316240dee00a49"
+    },
+    {
+      "path": "source/judges-chapters/01.md",
+      "bytes": 13243,
+      "git_blob": "be77a50c9264c82cceea445acb4b6491da7eac36",
+      "sha256": "daf65061e6f90e02c14c5d2b5553777f420dc089df990cb4d35598f9dabe4424"
+    },
+    {
+      "path": "source/judges-chapters/02.md",
+      "bytes": 13182,
+      "git_blob": "1961321c5938dc5e3226ac4c9508a8159f4d6501",
+      "sha256": "22a61149afe90748e3f33f5c6b5dbe142ffccdbb972984a20da0ec99555b8e11"
+    },
+    {
+      "path": "source/judges-chapters/03.md",
+      "bytes": 13782,
+      "git_blob": "650aab3a1f0775d18800be3fb4e7eca2da950b91",
+      "sha256": "18d8f5520f0b0c6add35fea38087c23068ffd616b8d2b7de9ec7eb21830ff28e"
+    },
+    {
+      "path": "source/judges-chapters/04.md",
+      "bytes": 12769,
+      "git_blob": "4740f07555e10bff017c75644d88739171aa1ccb",
+      "sha256": "009f3f7c4de2aee6d3e56e2737a3e217a5599e67e4ae0e3eb40e04b1010e472a"
+    },
+    {
+      "path": "source/judges-chapters/05.md",
+      "bytes": 13320,
+      "git_blob": "8443a253d22c71e4b550a6ff6198b85463f0a35d",
+      "sha256": "e4028b57741c6778b0b0f8e98c7fa202f31acb63ac2799815a019d6906cc209a"
+    },
+    {
+      "path": "source/judges-chapters/06.md",
+      "bytes": 14151,
+      "git_blob": "f5ebaf9e57cea30c0eeec5e427fdaa676fa46814",
+      "sha256": "8a1337ff5b2c9c5dcc546e04ca9cd8e32eeca6d835bae45309de1257e04f9d83"
+    },
+    {
+      "path": "source/judges-chapters/07.md",
+      "bytes": 13130,
+      "git_blob": "da9cf320e6ac04f953c45a635cf1ad0fe1a95da0",
+      "sha256": "824f49dcf5c68d183222758d2e5a8dc30349f2889a2b0884a16313bcc90f1a19"
+    },
+    {
+      "path": "source/judges-chapters/08.md",
+      "bytes": 15835,
+      "git_blob": "fe7aebfe729b1ea81ed5cfebb4180156413c2803",
+      "sha256": "aaf9ebbd63a1b812fbf14c1f1d1c4bfa526a039f01c4937fff24b37986b8dd4f"
+    },
+    {
+      "path": "source/judges-chapters/09.md",
+      "bytes": 11702,
+      "git_blob": "bb45f25e0339053b8c00964b83d6a0f59365d806",
+      "sha256": "7808b0cabed94186d8754f64ffe962f1763d5f331e71ce36675aaf1271a6b56e"
+    },
+    {
+      "path": "source/judges-chapters/10.md",
+      "bytes": 11814,
+      "git_blob": "1ee308aec2f03eef30b7e178c1c5f4a727dc5d6c",
+      "sha256": "026d4846a8acc2b4b8e53dcbbf3c169e4ad1f2f7484f2af049b239f4f5321e0b"
+    },
+    {
+      "path": "source/judges-chapters/11.md",
+      "bytes": 15780,
+      "git_blob": "47eb86817193826ff3ae8687e3e7365ad38b75e8",
+      "sha256": "469f6ee7f92c0976ca5a71e8682fed0401b368525a92fe69da5c2f287e5e2ecf"
+    },
+    {
+      "path": "source/judges-chapters/12.md",
+      "bytes": 12328,
+      "git_blob": "99972c65ccab12c0c12fdd4cc22140d2747a4a91",
+      "sha256": "b0e6c19f6236b961b6841de82f82d44ca6ad20e6fb5197e1c2e5524471b39ea1"
+    },
+    {
+      "path": "source/judges-chapters/13.md",
+      "bytes": 11818,
+      "git_blob": "3ed23613c75ee7ad9933e1b004dd3ab01eee64b9",
+      "sha256": "63ec785652a1dfce3a105465509580b438259553b5358b73b86db925dde17016"
+    },
+    {
+      "path": "source/judges-chapters/14.md",
+      "bytes": 12085,
+      "git_blob": "f92834ba402611921010e267589538cebfd2aea5",
+      "sha256": "0c757684891a65ca55fb20cf14196ae7e87e028105fd586cf8621cf06be9be8b"
+    },
+    {
+      "path": "source/judges-chapters/15.md",
+      "bytes": 11464,
+      "git_blob": "d7edfb446443632f1334a9d2bb6397a88f040379",
+      "sha256": "83f3a09d79e4e0e3754fe3a712d6407335b85183384c6b4865c0cc9328b2f218"
+    },
+    {
+      "path": "source/judges-chapters/16.md",
+      "bytes": 12938,
+      "git_blob": "d4c285946b2e2c2834686d58d618efa593f89791",
+      "sha256": "5d4f72a293a7e04c2a93fba35a65324365275b2fe57114f2f208cb9d195b3dcd"
+    },
+    {
+      "path": "source/judges-chapters/17.md",
+      "bytes": 12135,
+      "git_blob": "f9336f35bd75c5fa4eb618d92afefd278e38e0e3",
+      "sha256": "a160eb3925e4b8c3487cd40ae00d09e12a6c238a1e1dc0a11e3213b05e8a89c6"
+    },
+    {
+      "path": "source/judges-chapters/18.md",
+      "bytes": 13030,
+      "git_blob": "23f544fc10b3af23ae836195660d0c062dd65701",
+      "sha256": "c3935a3667ca4ca7cc79485be6ab19140a57c813d04dc7399d9fbe851318d8bd"
+    },
+    {
+      "path": "source/judges-chapters/19.md",
+      "bytes": 13489,
+      "git_blob": "38a20fe931b70cb9a5d2338fb19a80031b4d1eb5",
+      "sha256": "d32dfa0784b76b955f011c43b26b84e0036a037a5640dd210007247938fa54c9"
+    },
+    {
+      "path": "source/judges-chapters/20.md",
+      "bytes": 14992,
+      "git_blob": "e7353ec1a9983af506a65f1f7fe95b4c313d66f3",
+      "sha256": "b294749991c502b976d516b176281a1e86365dd4ed3212ad28edd7386023fcfc"
+    },
+    {
+      "path": "source/judges-chapters/21.md",
+      "bytes": 14804,
+      "git_blob": "2209ae8cfa3d678008026d538fefaae85630cb62",
+      "sha256": "48bbced49751b269402cc60b817507314c0d88961007f7a11c70fc933866cbd0"
+    },
+    {
+      "path": "source/leviticus-chapters/01.md",
+      "bytes": 8007,
+      "git_blob": "670bd7d366c00e64d8cb6056b1c2971a85039ec3",
+      "sha256": "67b4101773f35cd2d4af69096a692394b0ccfe9d57a3f2aeca20b8a1fd81ac11"
+    },
+    {
+      "path": "source/leviticus-chapters/02.md",
+      "bytes": 8063,
+      "git_blob": "340450b6359189eb81a47cbc4146094ec2033ce9",
+      "sha256": "33bf9d80b02f119756511e3599fc01abf0e17f083df38c5c53de0a45245ca5a0"
+    },
+    {
+      "path": "source/leviticus-chapters/03.md",
+      "bytes": 7933,
+      "git_blob": "81f8095537d658632a6431721dd706c0fecd022c",
+      "sha256": "149c239f7a3bef07d26754d80bb9367412a387d047ddd8db9df4721392efde2f"
+    },
+    {
+      "path": "source/leviticus-chapters/04.md",
+      "bytes": 8136,
+      "git_blob": "746343c4a4dd00799b3b71a9dd3de75e44bbb6ed",
+      "sha256": "07b1f425b595735818a1978e1ea61d3d25e47d9ead91a2fecbec534e9dd46f24"
+    },
+    {
+      "path": "source/leviticus-chapters/05.md",
+      "bytes": 8224,
+      "git_blob": "a2c71936609ec1de7f7b918feccc8759f2ba2d8a",
+      "sha256": "2eb7307213e9e4d7b8517154a9a78ed4d2fd4a57bfa3a6e363419f2ee21e611b"
+    },
+    {
+      "path": "source/leviticus-chapters/06.md",
+      "bytes": 8453,
+      "git_blob": "d107c42ff1e0b175bf386470d2337dd7793b07cf",
+      "sha256": "1535d6fc6941a82d15f8d4880874929978c7561d836414717a9a8c555694757d"
+    },
+    {
+      "path": "source/leviticus-chapters/07.md",
+      "bytes": 8922,
+      "git_blob": "9d363ae22ed0eb6125286e6b86ca882c5609435e",
+      "sha256": "04e0703407a98011992f547bed31ce10dfabd3187b975310661348047cc3fd98"
+    },
+    {
+      "path": "source/leviticus-chapters/08.md",
+      "bytes": 8398,
+      "git_blob": "4a3f70cccdd8fac7876b8150f0a58662c8e0461f",
+      "sha256": "3bd08f8b7cff7cf349cae1388f57ee08119bc80856acef99b8464dd6ee4155aa"
+    },
+    {
+      "path": "source/leviticus-chapters/09.md",
+      "bytes": 7956,
+      "git_blob": "e5b4b54ecc6bbd068af2b3ccf55bbd0dcba9082e",
+      "sha256": "32dcc45f28c8e852437168b55f791cd545f53614e5dc76cac812208f80f9db55"
+    },
+    {
+      "path": "source/leviticus-chapters/10.md",
+      "bytes": 8553,
+      "git_blob": "999c2c94577a06c30312fa4b58bfe5c16e65bec9",
+      "sha256": "532612a8d79bd48bee7fb78e3570e7037b87470444aba0c02a7ae5e2a2bf0b77"
+    },
+    {
+      "path": "source/leviticus-chapters/11.md",
+      "bytes": 8580,
+      "git_blob": "4985f440cd739255f9aca08f789b70a39fe5fd2e",
+      "sha256": "9f5397725be25e6df33b6942d502347af705499aafb3e45b4c1e53430fbb161f"
+    },
+    {
+      "path": "source/leviticus-chapters/12.md",
+      "bytes": 8183,
+      "git_blob": "0cf5b889e4757f10fd73627e7f736ddd1cd94237",
+      "sha256": "6bdb658c2daf766beaba794f961a143dae4898486c373f2b36b6f3e5b1b4218e"
+    },
+    {
+      "path": "source/leviticus-chapters/13.md",
+      "bytes": 8764,
+      "git_blob": "e92b691438b48eb413a53f997dd7bf25ae4f3970",
+      "sha256": "2b482c4f57a3c5af3f3116d1a9e130c65733fa9baaa2d3959eefaf4d5d523239"
+    },
+    {
+      "path": "source/leviticus-chapters/14.md",
+      "bytes": 9289,
+      "git_blob": "e8677184e86ed2dd734b8522ea2c6b247bf8056b",
+      "sha256": "7af200ceccd769c2632367fd45717de99839ffd162de9d1e2c9123f6b49beca1"
+    },
+    {
+      "path": "source/leviticus-chapters/15.md",
+      "bytes": 8674,
+      "git_blob": "0644975eda5689c831901a1b00a253b081232ee3",
+      "sha256": "e6a02e299aa7a912b0514b2a1deb5764338f4333892d949a4d19a1d271433fd2"
+    },
+    {
+      "path": "source/leviticus-chapters/16.md",
+      "bytes": 10300,
+      "git_blob": "8ecc7f7a4c721a832e199d82c694ba31587b1816",
+      "sha256": "99c08f5a552a2994ef8d9ca03920cfec0ffff75c8f77d294a43190b4a2eaf0f2"
+    },
+    {
+      "path": "source/leviticus-chapters/17.md",
+      "bytes": 8618,
+      "git_blob": "d28b361bec8aad254db75b8cf2f040d68ccff42a",
+      "sha256": "b0892b38ba2330b7b1507baa258603103008e6bba42d76e9cd17ebe9119f0747"
+    },
+    {
+      "path": "source/leviticus-chapters/18.md",
+      "bytes": 8906,
+      "git_blob": "f708f742509298d34ddc37adf7c8207b27db7010",
+      "sha256": "5a002736c24956fae345812c237c0ffc95a4f19f10c4a3ffb6c9c793973b90ef"
+    },
+    {
+      "path": "source/leviticus-chapters/19.md",
+      "bytes": 9032,
+      "git_blob": "ab337aad9de8c6b2c54a7ce3202e082e7d1a4f02",
+      "sha256": "bbe055c83b96626e5d3779d0f29bec1c37ae4a97d6435d6aff1f3f259758482a"
+    },
+    {
+      "path": "source/leviticus-chapters/20.md",
+      "bytes": 9135,
+      "git_blob": "bafab6436d86d237eaa67eb659499891b1d97b69",
+      "sha256": "143d338e1f3d7f2002a81d0cd4523f768debb8f2a5da0033296dd65062358507"
+    },
+    {
+      "path": "source/leviticus-chapters/21.md",
+      "bytes": 8626,
+      "git_blob": "f45897745e9e25bc79d95985825b390267362142",
+      "sha256": "8cb20277aeb40a16373a600e3bf373b87cb5958491fed85a437c26ffdd15319b"
+    },
+    {
+      "path": "source/leviticus-chapters/22.md",
+      "bytes": 8787,
+      "git_blob": "64ee34513713b0af7e4c1e371d5a0a8ae5acaa3e",
+      "sha256": "b29ac4bb74561a92bc3f41c87e66ff2d50d3daca7400f983a49b5085c2d7b318"
+    },
+    {
+      "path": "source/leviticus-chapters/23.md",
+      "bytes": 12144,
+      "git_blob": "8ab8fbe00eba8c62e6ff8f8e1119f327ad01cbb4",
+      "sha256": "8fee3a2150595206afbcfc3acc1b47da3df504ff546091499e9fe04f4390271c"
+    },
+    {
+      "path": "source/leviticus-chapters/24.md",
+      "bytes": 8579,
+      "git_blob": "6b533b44f7d106704f11888caf03a36ec10e41fa",
+      "sha256": "ff88ef71b41c7417421cd8a45a2d206701e7892d8e88a32b9a221243e81064ee"
+    },
+    {
+      "path": "source/leviticus-chapters/25.md",
+      "bytes": 11369,
+      "git_blob": "f88fef9ea9df533f7fa298679eeabb7e128274f1",
+      "sha256": "35fa7f9880ab93abfdeec9583b1fe39885047ed82e886b856a8fbff6a5e459ba"
+    },
+    {
+      "path": "source/leviticus-chapters/26.md",
+      "bytes": 11995,
+      "git_blob": "0f8ad4d6c889376370c7d882f896861aba7dd90a",
+      "sha256": "cdcf5c52d1e9f69cff9266e9ac89df9230ab4001d14553fd3f5aa9b2911b9783"
+    },
+    {
+      "path": "source/leviticus-chapters/27.md",
+      "bytes": 10538,
+      "git_blob": "bb2f466f040478e7bb003d8e94d35bd38e0f2fa4",
+      "sha256": "b3bf6144b56b932626050828a8238627a68d87696aaa9b69ec0dd09d416d228a"
+    },
+    {
+      "path": "source/numbers-chapters/01.md",
+      "bytes": 11632,
+      "git_blob": "9cda7f47caff4beb66f33430dba1b00bec567d9a",
+      "sha256": "b4a4af921ccdca9b81c9eb2435c2d739606863e5c0dc5c175e4c055b37313457"
+    },
+    {
+      "path": "source/numbers-chapters/02.md",
+      "bytes": 12476,
+      "git_blob": "ba0e7d43f0ed1c929fb4526ef1c75cc8cd32a7a8",
+      "sha256": "63e7a6c0fa4d7bad0666ef5e8192ebf25d73ef4a18bad92f7c70dcd2ca3d6731"
+    },
+    {
+      "path": "source/numbers-chapters/03.md",
+      "bytes": 13146,
+      "git_blob": "7e526d605c13b71ada9dbead979b503f18e47955",
+      "sha256": "633c64e2e1381d9e3dc23d007ba3712512231318fad5747f5de8336ec389a4db"
+    },
+    {
+      "path": "source/numbers-chapters/04.md",
+      "bytes": 12998,
+      "git_blob": "283d8b341b7befbf9c6e281310899a02d84475ed",
+      "sha256": "5b414801b74a305f0f2d5d6dd620c46aa9e90c67e8913014f199ddc46b76060a"
+    },
+    {
+      "path": "source/numbers-chapters/05.md",
+      "bytes": 11877,
+      "git_blob": "7e8e859c60543d70cdf98b90885d8c5149eca838",
+      "sha256": "cbdd981a83f9229880690145ba64d2311b5760ae7e6ede90db6085f32fd6051e"
+    },
+    {
+      "path": "source/numbers-chapters/06.md",
+      "bytes": 12238,
+      "git_blob": "e538244430328c8eb68d2b2dbb2a4669e9c74676",
+      "sha256": "68d74ec27e508b5adc51ab57364eea7fbfea952c757086c3621546ba593abf37"
+    },
+    {
+      "path": "source/numbers-chapters/07.md",
+      "bytes": 13406,
+      "git_blob": "bbe23293c88b0f5301365fc24436e3fe1a82a8d3",
+      "sha256": "e9abeed0ca55a15200e0df5c6dc7381a20073bbe90ef614b0cd34e0320392b41"
+    },
+    {
+      "path": "source/numbers-chapters/08.md",
+      "bytes": 12795,
+      "git_blob": "6af237bb5adf51bf6d6d4c856fc9d8ce391da2ad",
+      "sha256": "c2efa02bbecaff9a28f8171e761d785207bf374ba2d03718b99e89094487875e"
+    },
+    {
+      "path": "source/numbers-chapters/09.md",
+      "bytes": 14888,
+      "git_blob": "b815aceaaa62bc296878742360c50a6971085068",
+      "sha256": "e6c8d0d71d9b88fcd404b16c31e830e08256bb382ea6ba6d8e3484a02abe4aac"
+    },
+    {
+      "path": "source/numbers-chapters/10.md",
+      "bytes": 15916,
+      "git_blob": "84ac1c684c2cb217357bad8524a2f230c7a6d99e",
+      "sha256": "176c1b430f480e154232141880a9d418f51e8cdc0378ed3f70be51643c296656"
+    },
+    {
+      "path": "source/numbers-chapters/11.md",
+      "bytes": 17676,
+      "git_blob": "e00dbc8ade6d02899fc86a882646fd69c62f415f",
+      "sha256": "c28c2403ffcb4267d3e9e1a36609190004b423892fd0922ae83359e316cbcd3b"
+    },
+    {
+      "path": "source/numbers-chapters/12.md",
+      "bytes": 15217,
+      "git_blob": "5cdf9dd5f26bad61ea3b511399080c3f55053a91",
+      "sha256": "155829f8d03d5a0e1cd6a70c8df4237a5c6705acae98a200b91a2ee9bba985ef"
+    },
+    {
+      "path": "source/numbers-chapters/13.md",
+      "bytes": 17829,
+      "git_blob": "422110b0546db7c47fa441f9be4d02532d10a9a4",
+      "sha256": "d0ed72c7c56c32de1f6b5cd710eddbbb15657468f12cedd4ab905d07ca11a47a"
+    },
+    {
+      "path": "source/numbers-chapters/14.md",
+      "bytes": 18714,
+      "git_blob": "75c0eec68aa1f21875e198d2c431777acab9b5b3",
+      "sha256": "01feeccf63cb3eeb23d36d3d3ac33053d08e70b52fb3635ae5a4c95bbacb4639"
+    },
+    {
+      "path": "source/numbers-chapters/15.md",
+      "bytes": 20557,
+      "git_blob": "6a6f9e30241baa3556b26034779c22c0e3affae5",
+      "sha256": "6989d74128958c205f68cf313e74d4768a6832d403857c59169f8815220cd44a"
+    },
+    {
+      "path": "source/numbers-chapters/16.md",
+      "bytes": 20691,
+      "git_blob": "21f394d0f973badf4c0be39e1aa613c9e6a6899d",
+      "sha256": "6bac83f1da24fa363c6a17582dad2922be77b7599b7941c8bf86d3189f79a273"
+    },
+    {
+      "path": "source/numbers-chapters/17.md",
+      "bytes": 12785,
+      "git_blob": "cb19cc48df64618941391fe5710ae08d9a7b9a72",
+      "sha256": "4dccfa1b54125790b1c3964dc9542eadf65d815ba356ef16d5e47a3720df7ab2"
+    },
+    {
+      "path": "source/numbers-chapters/18.md",
+      "bytes": 16028,
+      "git_blob": "889af9b106c9f0ef95066a970b5a8f248a254d86",
+      "sha256": "6f31620481939ee8baffd82e72522c63178b003d875d7a38b9561db80f02e7d1"
+    },
+    {
+      "path": "source/numbers-chapters/19.md",
+      "bytes": 14934,
+      "git_blob": "8e277debe9885eb9e74196ca81186e8d088fa621",
+      "sha256": "da6b9336a3b60e3b09ca1b4c787ca3b15ba4ace2cc736bb0f54d9880dff0bede"
+    },
+    {
+      "path": "source/numbers-chapters/20.md",
+      "bytes": 17001,
+      "git_blob": "b7c6d6b4e63117734216f486d6f425457c6dd440",
+      "sha256": "c6cc037135719c030ab2f19908b8ab4303c608ae439698b90c98fc0ec68a111a"
+    },
+    {
+      "path": "source/numbers-chapters/21.md",
+      "bytes": 15157,
+      "git_blob": "bfa0346e3849f0da36ad5e2d74233bd1b400517d",
+      "sha256": "d38bc719f02e103f1cd03cae0a05a7846fdbbffd3f35b0f64ea0a8f50e7953a0"
+    },
+    {
+      "path": "source/numbers-chapters/22.md",
+      "bytes": 14948,
+      "git_blob": "2a78c8591fe6f25e0bf7837218d34a39fd35a87b",
+      "sha256": "461bccdc785e805b36c0f42423765a0f99ca600197e722b64874b6aadf1bd9b9"
+    },
+    {
+      "path": "source/numbers-chapters/23.md",
+      "bytes": 14641,
+      "git_blob": "992828c32b848052a045b3bae481da39ba30e07b",
+      "sha256": "7bbdf56b610e7aeeefb8654cb4895e4c7d1f8bb750b9640ec8962eef0202ec71"
+    },
+    {
+      "path": "source/numbers-chapters/24.md",
+      "bytes": 16183,
+      "git_blob": "83f937f3b07b221a7400e4ada258f7e5703554d6",
+      "sha256": "de23ddb193952f752e0756f891d0e27e71cc6fe7a6155c6931f043444b62d25d"
+    },
+    {
+      "path": "source/numbers-chapters/25.md",
+      "bytes": 10792,
+      "git_blob": "c47ee5de27c653cfd7d5b600a5bb7f732a3c909e",
+      "sha256": "178e1e160c80cacfec49dd2264b4c9000759074078dbda7443a606ec7dec4cce"
+    },
+    {
+      "path": "source/numbers-chapters/26.md",
+      "bytes": 12406,
+      "git_blob": "1fe6e30ee227787a02d243fae253b88b4efc2c5c",
+      "sha256": "4a9523f1b6376f6cf1e5cad166434e9df26816f452a9903a4777a55ec0c3f0fe"
+    },
+    {
+      "path": "source/numbers-chapters/27.md",
+      "bytes": 12149,
+      "git_blob": "efd306ba191cdf93cff213f3987d127fa4217086",
+      "sha256": "f1bb16a96a5d570dfb04ee26dba4e7fa4f2a6a46122f8dc43e84f7f27e1a160a"
+    },
+    {
+      "path": "source/numbers-chapters/28.md",
+      "bytes": 12048,
+      "git_blob": "9435984c00b7b012114b2af38dece816bdad8609",
+      "sha256": "bb1aff025fdce21d5a11bb91840bb456864f24238c2a8922de05b501cf257e5b"
+    },
+    {
+      "path": "source/numbers-chapters/29.md",
+      "bytes": 11118,
+      "git_blob": "af46461997fc8a3ced2499f79770b0f44069e837",
+      "sha256": "7be929dca50db48b356924060adbe5d57b03fbddeb7995a78f08f7eba8dcffe0"
+    },
+    {
+      "path": "source/numbers-chapters/30.md",
+      "bytes": 11857,
+      "git_blob": "e5c87fc0b1601abf7efb3ad45aa7f2479fd32116",
+      "sha256": "55a87f97735bde6dd58ecc7df83af0dec5d8f12a05acd7b0257d14ec7b33ab61"
+    },
+    {
+      "path": "source/numbers-chapters/31.md",
+      "bytes": 13705,
+      "git_blob": "740eb55b3db0b6235176a77305317d45fcadcccd",
+      "sha256": "44e8eaf6fddac887a32c9b69c04f335178e72a4f098fec01879dc7275e720f7a"
+    },
+    {
+      "path": "source/numbers-chapters/32.md",
+      "bytes": 12815,
+      "git_blob": "d09839e7e89330af906636a297f51ff7925c1602",
+      "sha256": "b1cb8a73266b7d023595a2c9f83ee7e19d2796844dc21497a445e70ce181bdec"
+    },
+    {
+      "path": "source/numbers-chapters/33.md",
+      "bytes": 12738,
+      "git_blob": "4c9cf6d8af954d79749a2c8f2ec952db2ef03ef5",
+      "sha256": "8333b86376feccb6a723ca490b28dc696c8e2471125e62d4346d4b70320a3fe4"
+    },
+    {
+      "path": "source/numbers-chapters/34.md",
+      "bytes": 12014,
+      "git_blob": "4f1dd7cfcbeeaf291f6355fcfc259babfa561c05",
+      "sha256": "38266c43e39743214b9c488c3f0ba2a57868d75bdf353cb3fd4ad9f49e488e59"
+    },
+    {
+      "path": "source/numbers-chapters/35.md",
+      "bytes": 12981,
+      "git_blob": "5d0cc72d5ea7cca7e2ce27f11c9a5c24217c6b7b",
+      "sha256": "c2b29a44b2622c542eefc1cd2d1e131777c5230104eeafd60bfa4b34acc46f09"
+    },
+    {
+      "path": "source/numbers-chapters/36.md",
+      "bytes": 12410,
+      "git_blob": "19bde73d3871acaa78cb21aa39fef23d4a89edb0",
+      "sha256": "955dd02d8904618383ad1bda35bfe60b5578ac385df43e698916087b4f3f48d4"
+    },
+    {
+      "path": "source/ruth-chapters/01.md",
+      "bytes": 10632,
+      "git_blob": "e3825df6a4b1716e21db9aedf33bb6a7124b162b",
+      "sha256": "822c0c523b208c7a1895c692c9a2a110d6732ea9ab816c4ab13204d659427cdf"
+    },
+    {
+      "path": "source/ruth-chapters/02.md",
+      "bytes": 11809,
+      "git_blob": "cb5be4b215f307161509083f1b48edcbef240978",
+      "sha256": "cfdb24c356a3d72b54352a61d04835db5093c27aed8f115c2acb5c18730449ec"
+    },
+    {
+      "path": "source/ruth-chapters/03.md",
+      "bytes": 11839,
+      "git_blob": "ad57823d3386da9ee89a0a840465ffdd3af7ac9a",
+      "sha256": "4e2a048b46a0c9ad00c6235665c7473bc0b021789d3ff4293e817dc32e17063c"
+    },
+    {
+      "path": "source/ruth-chapters/04.md",
+      "bytes": 15623,
+      "git_blob": "0bb87277b3db4463c160b32760cca2ff91bc10e3",
+      "sha256": "90ed65cb42144259ba93152f47138ab66bacb16a30ea0d05222cee35fbb64497"
+    },
+    {
+      "path": "source/scripts/build.mjs",
+      "bytes": 35900,
+      "git_blob": "262a677769350f812f8a6ce4e75a482be9998c73",
+      "sha256": "9cb2a07116ff8fe581aa040376be8f04d1cdb7745692bdc593b438a2fde2a89b"
+    },
+    {
+      "path": "source/scripts/chart-figure.mjs",
+      "bytes": 464,
+      "git_blob": "3fe0fd9f383e8546e0158ece6249623489b8d02c",
+      "sha256": "bc291a9f1ee57602bac1e712e481aa8dbead42e5db332236e125397898b539b4"
+    },
+    {
+      "path": "source/scripts/edition-config.mjs",
+      "bytes": 7585,
+      "git_blob": "a128e37bcabbe8ea13be457d5a32388adf3373de",
+      "sha256": "6059d9ac45053305c751356bcba3740ad0d9df662c5458ad9cb847ccd5c28774"
+    },
+    {
+      "path": "source/scripts/expansion.mjs",
+      "bytes": 10744,
+      "git_blob": "52dd94f5f4ac1ae5d417b469888cafa02c37e651",
+      "sha256": "143f0ce5e5c72fff43a709aadc4d4dd702df62d34c5a89d8f37788678aa34684"
+    },
+    {
+      "path": "source/scripts/html-review.mjs",
+      "bytes": 2342,
+      "git_blob": "df641ba8b86caa811953a459d88c90926f32340d",
+      "sha256": "cf1a0ea0b5ff33ba54060ce9306bdb14746862d61ba69c0ec51e63c7df531cde"
+    }
+  ]
+}
