@@ -1,3 +1,9 @@
+# Offline HTML reader · Genesis through Judges
+
+Open `index.html` and choose a book, then its chapter index. All 232 chapter studies through Judges are available in the working HTML. The published 1.3.0 PDF covers the 117 Genesis–Leviticus studies. Manuscript expansion is paused for Mark’s review.
+
+---
+
 # Source status · Genesis through Judges
 
 The 43 new manuscripts cover 1,343 verses and include 344 study questions. All 232 chapter studies from Genesis through Judges are collected on main. Mark’s requested review point is Judges 21.

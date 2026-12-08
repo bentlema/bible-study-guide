@@ -165,18 +165,20 @@ test('configuration cannot shorten a complete canonical book to hide absent chap
 });
 
 test('a newly configured book must supply its own chapters, audits, paintings and standalone volume',()=>{
+  const unused=JSON.parse(read('source/data/books.json')).find(row=>!fs.existsSync(path.join(fixture,'source',row.slug+'-chapters')));
+  const {name:book,slug,chapters:count,number}=unused;
   withChange('source/data/edition-config.json',text=>{
     const config=JSON.parse(text);
-    config.expanded_books.push({book:'Numbers',slug:'numbers',count:36,number:4,subtitle:'Validation fixture',heading:'Validation fixture'});
+    config.expanded_books.push({book,slug,count,number,subtitle:'Validation fixture',heading:'Validation fixture'});
     return JSON.stringify(config);
   },()=>{
     const result=run('--source');
     assert.equal(result.status,1);
-    assert.equal(result.report.expanded_books.Numbers.audit_records,0);
-    assert.equal(result.report.expanded_books.Numbers.missing_audit_chapters.length,36);
-    assert.equal(result.report.expanded_books.Numbers.missing_source_files.length,36);
-    assert.ok(result.report.errors.includes('Missing release HTML file Numbers-Study.html.'));
-    assert.ok(result.report.errors.some(message=>message.includes('one opening for each Numbers chapter')));
+    assert.equal(result.report.expanded_books[book].audit_records,0);
+    assert.equal(result.report.expanded_books[book].missing_audit_chapters.length,count);
+    assert.equal(result.report.expanded_books[book].missing_source_files.length,count);
+    assert.ok(result.report.errors.includes('Missing release HTML file '+book+'-Study.html.'));
+    assert.ok(result.report.errors.some(message=>message.includes('one opening for each '+book+' chapter')));
   });
 });
 

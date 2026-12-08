@@ -1,3 +1,9 @@
+# Reading the studies offline
+
+Mark reviews the manuscripts in the root `index.html`. Use Contents → book → chapter index. All 232 Genesis–Judges studies are readable there, including the 115 studies beyond the published illustrated edition. Future review checkpoints must make their new chapters reachable by the same route and verify it from a local file.
+
+---
+
 # Project context · Genesis through Judges
 
 The 43 new manuscripts cover 1,343 verses and include 344 study questions. All 232 chapter studies from Genesis through Judges are collected on main. Mark’s requested review point is Judges 21.

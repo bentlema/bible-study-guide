@@ -3,7 +3,7 @@
 
 **[Read the chapter studies from Genesis through Judges](docs/CHAPTER-STUDIES.md)**
 
-The review index links all 232 detailed studies on main. The downloadable reading edition described below covers Genesis, Exodus and Leviticus.
+Open **index.html** from the current repository to read all 232 chapter studies from Genesis through Judges offline. Choose a book in Contents, then the **Browse all … chapter studies** link under its title. The numbered chapter index opens the full study and its KJV passages. The published 1.3.0 PDF and earlier downloads cover 117 chapter studies across Genesis, Exodus and Leviticus.
 
 An illustrated KJV survey of all sixty-six biblical books, with fifty detailed Genesis, forty detailed Exodus, and twenty-seven detailed Leviticus chapter studies, a prophecy and Messianic passage register, and a young-earth creationist, pretribulational, premillennial, dispensational framework. **Edition 1.3.0.**
 

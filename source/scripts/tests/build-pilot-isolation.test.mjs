@@ -23,7 +23,7 @@ test('range discovery preserves integrated and survey segments, excludes unregis
   assert.ok(selectEditionFragments(files,'prophecy',canonical,[...expanded,'numbers']).includes('prophecy-numbers-01-04.json'));
 });
 
-test('real edition rebuild stays byte-identical with all three unregistered pilot fragment pairs',()=>{
+test('real edition rebuild stays byte-identical with unregistered book fragments and HTML-review register proposals',()=>{
   const temporary=fs.mkdtempSync(path.join(os.tmpdir(),'bible-pilot-build-'));
   const fixture=path.join(temporary,'guide');
   try {
@@ -55,7 +55,11 @@ test('real edition rebuild stays byte-identical with all three unregistered pilo
     };
     build();
     assert.deepEqual(hashes(),before,'Baseline build changed existing output or protected data');
-    for(const slug of ['numbers','deuteronomy','joshua']) for(const kind of ['research','prophecy']) {
+    const registered=JSON.parse(fs.readFileSync(path.join(fixture,'source/data/edition-config.json')));
+    const books=JSON.parse(fs.readFileSync(path.join(fixture,'source/data/books.json')));
+    const unregistered=books.find(row=>!registered.html_review_books.includes(row.name)&&!registered.expanded_books.some(config=>config.book===row.name));
+    const proposals=books.filter(row=>registered.html_review_books.includes(row.name)).map(row=>[row.slug,'prophecy']);
+    for(const [slug,kind] of [...proposals,[unregistered.slug,'prophecy'],[unregistered.slug,'research']]) {
       // Invalid JSON proves that an unregistered fragment is never even consumed.
       fs.writeFileSync(path.join(fixture,'source/data',kind+'-'+slug+'-01-04.json'),'unregistered pilot fixture; deliberately not JSON\n');
     }
