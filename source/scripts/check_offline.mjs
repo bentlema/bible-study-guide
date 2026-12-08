@@ -22,7 +22,7 @@ for (let i = 2; i < process.argv.length; i++) {
   }
   options[key] = path.resolve(process.argv[++i]);
 }
-const {REQUIRED_HTML, EDITION, HTML_REVIEW_BOOKS} = await import(pathToFileURL(path.join(options.root, 'source/scripts/edition-config.mjs')).href);
+const {REQUIRED_HTML, EDITION, HTML_REVIEW_BOOKS, getHTMLReviewChapters} = await import(pathToFileURL(path.join(options.root, 'source/scripts/edition-config.mjs')).href);
 const require = createRequire(path.join(options.root, 'source/package.json'));
 const {chromium} = require('playwright');
 const playwrightVersion = require('playwright/package.json').version;
@@ -78,27 +78,39 @@ async function geometry(page) {
 }
 
 async function checkReviewChapters(page, row) {
+  // Numbered Bible books have valid HTML ids that are not bare CSS identifiers.
+  const fragment = href => page.locator('[id=' + JSON.stringify(href.slice(1)) + ']');
   for (const book of HTML_REVIEW_BOOKS) {
     const bookLink = page.locator('#contents .toc-grid a').filter({has:page.getByText(book, {exact:true})});
     await bookLink.click();
-    const overview = page.locator(await bookLink.getAttribute('href'));
-    const jump = overview.getByRole('link', {name:/^Browse all \d+ chapter studies$/});
+    const overview = fragment(await bookLink.getAttribute('href'));
+    const jump = overview.getByRole('link', {name:/^Browse (?:all )?\d+ chapter studies$/});
     await jump.click();
-    const chapterIndex = page.locator(await jump.getAttribute('href'));
+    const chapterIndex = fragment(await jump.getAttribute('href'));
     const choices = chapterIndex.locator('.chapter-toc a');
     const count = await page.evaluate(book => window.KJV_DATA.chapters[window.KJV_DATA.books.indexOf(book)], book);
-    assert.equal(await choices.count(), count);
+    const selected = getHTMLReviewChapters(book,count);
+    assert.equal(await choices.count(), selected.length);
     const targets = await choices.evaluateAll(links => links.map(link => {
-      const study = document.querySelector(link.hash);
+      const study = document.getElementById(decodeURIComponent(link.hash.slice(1)));
       return [study?.dataset.studyBook, Number(study?.dataset.chapter), Boolean(study?.querySelector('table')), Boolean(study?.querySelector('ol'))];
     }));
-    assert.deepEqual(targets, Array.from({length:count}, (_, index) => [book, index+1, true, true]));
-    // Exercise each study in a short book and the final one in each longer book.
-    const chapters = count <= 4 ? Array.from({length:count}, (_, i) => i + 1) : [count];
+    assert.deepEqual(targets, selected.map(chapter => [book, chapter, true, true]));
+    const navigation = await choices.evaluateAll(links => links.map(link => {
+      const study = document.getElementById(decodeURIComponent(link.hash.slice(1)));
+      return [...study.querySelectorAll('.chapter-navigation a')].map(anchor => anchor.hash);
+    }));
+    const slug = book.toLowerCase().replace(/[^a-z0-9]+/g,'-');
+    assert.deepEqual(navigation, selected.map((chapter,index) => [
+      ...(index?[`#${slug}-chapter-${selected[index-1]}`]:[]), `#${slug}-chapter-index`,
+      ...(index<selected.length-1?[`#${slug}-chapter-${selected[index+1]}`]:[]),
+    ]));
+    // Exercise every study in a short available range and the last of a full book.
+    const chapters = selected.length <= 4 ? selected : [selected.at(-1)];
     for (const chapter of chapters) {
-      const choice = choices.nth(chapter - 1);
+      const choice = choices.nth(selected.indexOf(chapter));
       await choice.click();
-      const study = page.locator(await choice.getAttribute('href'));
+      const study = fragment(await choice.getAttribute('href'));
       assert.equal(await study.locator('h2').first().innerText(), (await choice.innerText()).replace(/^\d+\s*/,book+' '+chapter+': '));
       assert.ok(await study.getByRole('heading', {name:'Study questions', exact:true}).count());
       await study.locator('.chapter-read-link a').click();
@@ -109,8 +121,22 @@ async function checkReviewChapters(page, row) {
       await study.getByRole('link',{name:'Chapter index',exact:true}).click();
       assert.equal(new URL(page.url()).hash, await jump.getAttribute('href'));
     }
+    if(selected.length<count){
+      await page.locator('#bible-book').selectOption(book);
+      assert.deepEqual(await page.locator('#bible-chapter option').evaluateAll(options=>options.map(option=>Number(option.value))),
+        Array.from({length:count},(_,index)=>index+1));
+      const unreviewed=Array.from({length:count},(_,index)=>index+1).filter(chapter=>!selected.includes(chapter));
+      for(const chapter of new Set([unreviewed[0],unreviewed.at(-1)])){
+        await page.locator('#bible-chapter').selectOption(String(chapter));
+        await page.locator('#read-chapter').click();
+        const verses=await page.evaluate(({book,chapter})=>Object.keys(window.KJV_DATA.verses[book][chapter]).length,{book,chapter});
+        assert.equal(await page.locator('#reference-result .reference-line').count(),verses,'KJV chapter outside the study range remains complete');
+      }
+    }
+    row.reviewed_books??=[];
+    row.reviewed_books.push({book,canonical_chapters:count,available_studies:selected,exercised_studies:chapters,viewport_width:page.viewportSize().width});
   }
-  row.checks.push('Contents → book → every reviewed chapter target; full short books and final chapter of larger books, questions, KJV text and return at '+page.viewportSize().width+'px');
+  row.checks.push('Contents → book → every registered study target; bounded previous/next links, short available ranges and final studies of larger books, questions, KJV text and return; all KJV chapter options in partial books at '+page.viewportSize().width+'px');
 }
 
 async function checkChartScale(page) {

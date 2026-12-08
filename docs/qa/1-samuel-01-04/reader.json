@@ -1,0 +1,164 @@
+{
+  "date": "2026-12-07",
+  "timezone": "America/Boise",
+  "starting_main": "13a9636d9db255402c3c6729d8a9c9a6681bea14",
+  "published_book_commit": "82fd4a45fa6d66ad7323b6fbf870a0f879249619",
+  "source_tree": "96b2f30b49f0ef27a7eaf688f7ea7c6612beccae",
+  "scope": "Reviewed 1 Samuel 1\u20134 manuscripts and the working offline HTML reader; partial-book support and continued 130% chart presentation.",
+  "status": "PASS",
+  "manuscript_words": 11423,
+  "assigned_verses": 107,
+  "study_questions": 32,
+  "source_review": {
+    "files": 10,
+    "minor_findings_corrected": 1,
+    "unresolved": 0,
+    "record": "independent-review.json"
+  },
+  "focused_validator": {
+    "status": "PASS",
+    "manuscript_and_fragment_inputs": 9,
+    "separate_bound_handoff": 1,
+    "references": 366,
+    "record": "validation.json",
+    "binding": "bound-files.json"
+  },
+  "reader_implementation": {
+    "local_commit": "510c2d24c0253005c8f8fa258959139d0b54ff57",
+    "review": "reader-implementation-review.json",
+    "targeted_regression_tests": 9
+  },
+  "source_html_comparison": {
+    "status": "PASS",
+    "expected": 240,
+    "actual": 240,
+    "matched": 240,
+    "record": "source-to-html.json"
+  },
+  "source_validation": {
+    "status": "PASS",
+    "record": "source-validation.json"
+  },
+  "regression_tests": {
+    "source_validation_and_build_isolation": 20,
+    "html_partial_chapter_selection": 9,
+    "failures": 0,
+    "commands": [
+      "node --test source/scripts/tests/html-review.test.mjs",
+      "node --test source/scripts/tests/validate-source.test.mjs source/scripts/tests/build-pilot-isolation.test.mjs"
+    ]
+  },
+  "browser": {
+    "engine": "Chromium",
+    "version": "158.0.8127.0",
+    "offline": true,
+    "viewports": [
+      {
+        "width": 1440,
+        "height": 1000
+      },
+      {
+        "width": 390,
+        "height": 844
+      }
+    ],
+    "documents": {
+      "index.html": {
+        "sha256": "aa7b2cb3352c9d334ba58e8bcd9e664370bb8321116ce6819f054f6e5a095449",
+        "status": "PASS",
+        "chart_placements": 129
+      },
+      "Genesis-Study.html": {
+        "sha256": "960a146c05edc46a3f493f126ef80450c474125706f6fc5aa15fafe8bcbb676d",
+        "status": "PASS",
+        "chart_placements": 23
+      },
+      "Exodus-Study.html": {
+        "sha256": "76171b405bc3e50c9e904e01f4a35c09aed8a129369fcd715998137ca75f238e",
+        "status": "PASS",
+        "chart_placements": 21
+      },
+      "Leviticus-Study.html": {
+        "sha256": "cccc61822eb851e9aa3fe1429c0c99f0797644c7803f7a86a98bd6ac52436009",
+        "status": "PASS",
+        "chart_placements": 32
+      },
+      "Leviticus-Visual-Atlas.html": {
+        "sha256": "b93971128c2b0cda8d5e15dd5d82a0bd6589a08755f779752e6a2d71aa756424",
+        "status": "PASS",
+        "chart_placements": 15
+      },
+      "KJV-Prophecy-Passages.html": {
+        "sha256": "0e496cf4cb8033c244cf1c3e32708f7ecbd56003293a85d0e41728b10cf9aefe",
+        "status": "PASS",
+        "chart_placements": 0
+      },
+      "README.html": {
+        "sha256": "c7440cb3c840fa2ac9f53f1e5d72e8a560dd936457fa6667a00a96d83c7ad223",
+        "status": "PASS",
+        "chart_placements": 0
+      }
+    },
+    "navigation": "Contents \u2192 1 Samuel \u2192 each of studies 1,2,3,4 \u2192 its complete KJV chapter \u2192 chapter index, at both viewport sizes. All previous/next links stay within the registered selection.",
+    "study_selection": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "KJV_chapter_options": 31,
+    "unexpanded_KJV_chapters_rendered": [
+      5,
+      31
+    ],
+    "network_attempts": 0,
+    "failed_resources": 0,
+    "console_errors": 0,
+    "script_errors": 0,
+    "record": "offline-report.json"
+  },
+  "charts": {
+    "screen_scale": 1.3,
+    "placements_each_viewport": 220,
+    "screen_measurements": 440,
+    "keyboard_pan": {
+      "1440": {
+        "left": 33,
+        "frame": 1146,
+        "chart": 1360
+      },
+      "390": {
+        "left": 13,
+        "frame": 366,
+        "chart": 455
+      }
+    },
+    "print_comparison": {
+      "baseline": "13a9636d9db255402c3c6729d8a9c9a6681bea14",
+      "charts": 220,
+      "result": "PASS; all measured chart boxes retain baseline print dimensions"
+    },
+    "source_preservation": "assets/style.css, source/scripts/chart-figure.mjs and all preexisting SVG sources are unchanged. New charts continue through the shared helper.",
+    "record": "presentation.json"
+  },
+  "visual_review": {
+    "reviewer": "/root",
+    "screenshots_inspected": 8,
+    "scope": "1 Samuel chapter index, chapters 1 and 4 reading maps and opening text, and chapter 4 Scripture modal at desktop and mobile viewports.",
+    "finding": "No clipping or layout defect observed in the inspected views.",
+    "screenshots_directory": "screenshots",
+    "identity_record": "presentation.json"
+  },
+  "preservation": {
+    "KJV_sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5",
+    "published_source_files_match": 10,
+    "historical_prefix_documents_retain_exact_baseline_suffix": 6
+  },
+  "limitations": [
+    "Chromium viewport tests; no Safari, Firefox or physical-device verification claimed.",
+    "New chapter paintings and diagrams remain plans; full teacher-series comparison remains pending.",
+    "This is a working HTML checkpoint. No new PDF, versioned illustrated release or private-archive copy was produced.",
+    "Historical navigation acceptance and all six private second-copy gaps retain their prior states."
+  ],
+  "next_range": "1 Samuel 5\u20138 after Mark resumes; stop before chapter 9. No chapter 5 manuscript has been written."
+}

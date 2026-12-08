@@ -53,6 +53,25 @@ assert(Array.isArray(HTML_REVIEW_BOOKS)&&new Set(HTML_REVIEW_BOOKS).size===HTML_
   HTML_REVIEW_BOOKS.every(book=>nonempty(book)&&!EXPANDED_BOOKS.some(config=>config.book===book)),
   'html_review_books must list distinct books outside the illustrated edition.');
 
+// An omitted selection means a complete book. Explicit selections describe only
+// the working HTML studies; the canonical KJV and illustrated edition stay whole.
+const reviewChapters=data.html_review_chapters??{};
+assert(reviewChapters!==null&&typeof reviewChapters==='object'&&!Array.isArray(reviewChapters),
+  'html_review_chapters must be an object keyed by HTML review book.');
+for(const [book,chapters] of Object.entries(reviewChapters)){
+  assert(HTML_REVIEW_BOOKS.includes(book),'chapter selection has no HTML review book: '+book+'.');
+  assert(Array.isArray(chapters)&&chapters.length>0&&chapters.every((chapter,index)=>
+    Number.isInteger(chapter)&&chapter>=1&&(index===0||chapter>chapters[index-1])),
+    'HTML review chapters must be positive, distinct and ordered: '+book+'.');
+}
+export function getHTMLReviewChapters(book,canonicalCount){
+  assert(HTML_REVIEW_BOOKS.includes(book),'unknown HTML review book: '+book+'.');
+  assert(Number.isInteger(canonicalCount)&&canonicalCount>0,'invalid canonical chapter count for '+book+'.');
+  const chapters=reviewChapters[book]??Array.from({length:canonicalCount},(_,index)=>index+1);
+  assert(chapters.every(chapter=>chapter<=canonicalCount),'HTML review chapter exceeds the canonical book: '+book+'.');
+  return [...chapters];
+}
+
 export const ARTWORK_REVIEWS=data.artwork_reviews.map(review=>{
   assert(localPath(review.file)&&Number.isInteger(review.count)&&review.count>0&&nonempty(review.label),'invalid artwork review.');
   return {...review};

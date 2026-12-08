@@ -1,3 +1,13 @@
+# Current chapter checkpoint · 1 Samuel 4
+
+The working offline HTML contains 240 chapter studies: all 236 from Genesis through Ruth, plus 1 Samuel 1–4. The new range accounts for all 107 verses, 11,423 manuscript words and 32 questions. The chapter index exposes only those four studies while the Scripture reader retains all 31 canonical chapters.
+
+The manuscript batch, separate source review and offline HTML verification are complete for this range. Four new opening paintings and 2 explanatory chart(s) remain plans. Full teacher-series comparison and illustrated/PDF release requirements are still separate. Existing SVG charts retain their shared 130% screen default and print sizing.
+
+Pause before chapter 5. The next bounded assignment is 1 Samuel 5–8 after Mark’s review. [Coordinator handoff](../docs/handoffs/00-coordination.md) · [Chapter index](../docs/CHAPTER-STUDIES.md#1-samuel) · [Verification](../docs/qa/1-samuel-01-04/reader.json).
+
+---
+
 # Review point · Ruth 4
 
 All 236 chapter studies from Genesis through Ruth are available in the working offline HTML. Pause for Mark’s review. The next manageable source range is 1 Samuel 1–4. [Current coordinator handoff](../docs/handoffs/00-coordination.md)

@@ -1,3 +1,11 @@
+# Review point · 1 Samuel 4
+
+All 240 chapter studies through 1 Samuel 4 are now available in the working offline HTML. The current assignment ends here. Pause for Mark’s review before drafting chapter 5; the next bounded range is 1 Samuel 5–8, recorded but not begun.
+
+The source batch covers all 107 assigned verses with 11,423 manuscript words and 32 questions. Its independent review and focused validator identify the same final source. Preserve the shared 130% SVG chart default and partial-book chapter selection. [Current coordinator handoff](handoffs/00-coordination.md) · [Reader verification](qa/1-samuel-01-04/reader.json).
+
+---
+
 # Review point · Ruth 4
 
 All 236 chapter studies from Genesis through Ruth are available in the working offline HTML. Pause for Mark’s review. The next manageable source range is 1 Samuel 1–4. [Current coordinator handoff](handoffs/00-coordination.md)

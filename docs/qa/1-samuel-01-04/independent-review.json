@@ -1,0 +1,195 @@
+{
+  "reviewer": "/root/samuel_review",
+  "author": "/root/samuel_author",
+  "date": "2026-12-07",
+  "timezone": "America/Boise",
+  "starting_main": "13a9636d9db255402c3c6729d8a9c9a6681bea14",
+  "status": "PASS",
+  "first_reads": {
+    "source/1-samuel-chapters/01.md": "746135a6d4870dcb69e764b11d78efdaddf92a8ab572329a3f54b4806e43aabb",
+    "source/1-samuel-chapters/02.md": "e35ad3cca571c75be63e233dd804444f2e89f35f8d2c4a918e52de5964da760e",
+    "source/1-samuel-chapters/03.md": "8a4cdada218eb1be54a7b34ce1caad4703451eb233a6e91ac7054ae178a00f16",
+    "source/1-samuel-chapters/04.md": "178672996a49250f632491b2aaba32c359287c81497f018c0d8bc3401e6bd8a6"
+  },
+  "findings": [
+    {
+      "id": "1SA-REV-001",
+      "severity": "minor",
+      "location": "Chapter 1, Prophecy and Messianic connections; supporting source record",
+      "observation": "The manuscript contrasts Samuel’s marital conception with Jesus’ virgin conception, while the planned supporting list read Luke 1:30–33, which does not state Mary’s virginity.",
+      "requested_correction": "Read and cite Luke 1:26–35; update exact supporting list and distinct verse count.",
+      "disposition": "corrected and verified",
+      "correction": "The author read and cited Luke 1:26–35 at the chapter-1 conception contrast and expanded the source record accordingly; all added verses were independently read. Later chapter-4 Exodus contexts added eleven separate supporting verses, producing the final 210 supporting total.",
+      "readback": true,
+      "final_manuscript_sha256": "216d0f0242ea254066a60256887a08d02be77d6607477acad7fa36368e982935",
+      "final_research_sha256": "520afe68682bf4347c6f0a573a8dc9c48d02736b52c93f0e1cf1feb1e389c076"
+    }
+  ],
+  "chapter_review": {
+    "1": "Read all 28 verses and full manuscript/eight questions. Checked annual worship and provocation, portions, voluntary lifetime vow, Nazarite comparison limitations, Eli’s mistaken accusation and blessing, prayer application, marital conception, Elkanah’s separate unreported vow and agreement, unstated weaning age, three bullocks vs a bullock slain, lifetime loan, closing pronoun and qualified comparison with Christ. Reading map accounts for verses 1–28 exactly once.",
+    "2": "Read all 36 verses, full manuscript and eight questions. Verified poetic reversals and six narrated children versus seven in song; royal horizon and Mary comparison; sacrificial fat and priestly portions versus self-serving custom and threats; Samuel’s linen ephod and mother’s coat; Eli’s rebuke alongside failure to restrain; responsibility alongside particular judicial-hardening statement; oracle’s privilege/charge, arm metaphor, near same-day sign and later household reversal; explicit Abiathar removal fulfillment, Zadok context and distinct Hebrews priesthood. Reading map accounts for 1–36 once. No additional finding.",
+    "3": "Read all 21 assigned verses, full manuscript and eight questions. Checked scarcity vs complete absence of revelation, lamp setting, repeated calls, the narrator’s explanation of Samuel’s prior unawareness versus the sons’ moral refusal, Eli’s correct instruction, the reply’s exact form, judgment as confirmation of prior oracle, known failure to restrain, sworn judgment’s scope, morning fear and complete transmission, limited disclosure of Eli’s heart, national recognition as a growth summary, prophetic reliability and its NT context. Reading map covers 1–21 once; no new finding.",
+    "4": "Read all 22 assigned verses, full manuscript and eight questions. Checked Samuel’s public word vs unreported campaign authorization, elders’ question/proposal, the ark’s holy designation and presumptuous use, enemy speech and Exodus background, first approximate four thousand vs second thirty thousand footmen, same-day sons’ deaths and household sign, unnamed Benjaminite messenger, Eli’s blind anxious watching/age/forty-year tenure and ark-triggered fall, unnamed mother’s birth/death/naming speech, Psalm 78 context without invented destruction chronology, and chapter 7 comparison without continuation drafting. Complete reading map 1–22 once; no new finding."
+  },
+  "scope": "Independent actual editorial review of all ten 1 Samuel 1–4 source files before HTML integration",
+  "unresolved_new_findings": 0,
+  "reading_method": "Read each complete assigned KJV chapter and every declared supporting range through source/scripts/scripture.mjs createResolver, then compared all four manuscripts, questions, full audit/proposals/source/visual plans and handoff against those texts. Re-read changed locator and parser-safe punctuation; verified final disk files against the committed Git blobs.",
+  "source_comparisons": [
+    "Current project assignment and source contracts; 1 Samuel overview; existing whole-book outline SVG source and book-opening painting; inherited research-ot-narrative inventory.",
+    "Canonical 1 Samuel register entries P0713–P0723, with batch proposals referring to preserved P0713–P0715.",
+    "No new teacher publication, caption, audio or video used. The manuscript’s original biblical synthesis and the research record’s explicit no-new-teacher-review limitation agree."
+  ],
+  "local_reviewed_source_commit": "c0707783d0b9a6e583511ac9cb0eeea4cf8412dd",
+  "local_reviewed_source_parent": "13a9636d9db255402c3c6729d8a9c9a6681bea14",
+  "local_reviewed_source_tree": "96b2f30b49f0ef27a7eaf688f7ea7c6612beccae",
+  "KJV_sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5",
+  "assigned_verses": {
+    "1": 28,
+    "2": 36,
+    "3": 21,
+    "4": 22
+  },
+  "assigned_total": 107,
+  "supporting_unique_verses": 210,
+  "reviewed_batch_total_unique_verses": 317,
+  "reviewed_batch_passages": [
+    "1 Samuel 1:1-4:22",
+    "Numbers 6:1-8",
+    "Numbers 30:1-16",
+    "1 Chronicles 6:16-28",
+    "Joshua 18:1",
+    "Exodus 27:20-21",
+    "Exodus 25:10-22",
+    "Leviticus 3:16-17",
+    "Leviticus 7:28-36",
+    "Leviticus 10:1-3",
+    "1 Kings 2:26-27",
+    "1 Kings 2:35",
+    "1 Samuel 22:20",
+    "1 Samuel 7:3-12",
+    "1 Samuel 12:23",
+    "Psalms 113:1-9",
+    "Psalms 78:56-72",
+    "Luke 1:46-55",
+    "Luke 1:26-35",
+    "Luke 2:40-52",
+    "Romans 8:26-27",
+    "1 Peter 5:2-3",
+    "Hebrews 1:1-4",
+    "Hebrews 7:11-28",
+    "1 John 5:14-15",
+    "Deuteronomy 18:15-22",
+    "Deuteronomy 29:19-20",
+    "Numbers 14:39-45",
+    "2 Samuel 7:12-16",
+    "Matthew 1:1",
+    "Acts 3:18-24",
+    "Exodus 12:29-33",
+    "Exodus 14:26-31"
+  ],
+  "metrics": {
+    "1": {
+      "assigned_verses": 28,
+      "markdown_words": 2667,
+      "study_questions": 8
+    },
+    "2": {
+      "assigned_verses": 36,
+      "markdown_words": 2971,
+      "study_questions": 8
+    },
+    "3": {
+      "assigned_verses": 21,
+      "markdown_words": 2776,
+      "study_questions": 8
+    },
+    "4": {
+      "assigned_verses": 22,
+      "markdown_words": 3009,
+      "study_questions": 8
+    }
+  },
+  "manuscript_words": 11423,
+  "study_questions": 32,
+  "fragment_review": {
+    "audit": "Read all four chapter objects, all 107 enumerated verse IDs, 27 passage movements, titles, classifications, substantive explanations, supporting references and honest initial-author-review labels. The maps and audit ranges correspond to the full assigned passages.",
+    "research": "Read exact primary corpus provenance and source hash, all 32 contextual ranges and both locator arrays, 107 assigned plus 210 distinct supporting verses = 317 total, actual medium/date/reader and limitations. Expanded Luke 1:26–35 scope is included. No invented teacher access.",
+    "proposed_register": "Read seven local proposals and their primary/cross references: human vow and dedication; royal song; household sentence; same-day sign; faithful-priest promise; Samuel’s confirmation; narrated fulfillment. Explicitly preserved P0713–P0715 and distinguished near sign, later Abiathar/Zadok transition and Hebrews-based comparison with Christ.",
+    "artwork_plans": "Read all four complete scene/prompt/caption/alt-text/limit records: Samuel brought to Shiloh; yearly coat; night call without divine portrait or reconstructed inner chamber; unnamed Benjaminite reporting to Eli before the fall. Scripture anchors include each scene’s named actions. All four remain planned.",
+    "chart_plans": "Read both complete planned SVG records and anchors. Hannah’s poetic reversals remain distinct from the later Luke comparison and numerical family count. The judgment diagram separates near sign, later priestly transition and the narrator’s additional deaths; no invented one-day exhaustive fulfillment. Both retain 130% shared screen helper and print limits and remain planned.",
+    "handoff": "Read all six continuity sections, exact starting head and ten-path ownership, 107/210/317 reading counts, four manuscripts/32 questions/seven proposals/four paintings/two charts, source limitations, preserved prior gates, partial-book reader requirement and stop before chapter 5."
+  },
+  "final_files": {
+    "source/1-samuel-chapters/01.md": {
+      "git_blob": "0b37f99c8127aa236cad5851251cc4cbc97ae73a",
+      "sha256": "216d0f0242ea254066a60256887a08d02be77d6607477acad7fa36368e982935",
+      "bytes": 16400
+    },
+    "source/1-samuel-chapters/02.md": {
+      "git_blob": "8f8359886f4ca8cf70129cfcaa1a2dceebfc087d",
+      "sha256": "e35ad3cca571c75be63e233dd804444f2e89f35f8d2c4a918e52de5964da760e",
+      "bytes": 18635
+    },
+    "source/1-samuel-chapters/03.md": {
+      "git_blob": "bd6207e70790c56f51790233bc7ec3885ed81825",
+      "sha256": "8a4cdada218eb1be54a7b34ce1caad4703451eb233a6e91ac7054ae178a00f16",
+      "bytes": 17202
+    },
+    "source/1-samuel-chapters/04.md": {
+      "git_blob": "a2165594a38e173b089fba9fecb4116b0ede268e",
+      "sha256": "178672996a49250f632491b2aaba32c359287c81497f018c0d8bc3401e6bd8a6",
+      "bytes": 18460
+    },
+    "source/data/1-samuel-audit-01-04.json": {
+      "git_blob": "07c45103fed113051656e8a759a04f2c667daf5d",
+      "sha256": "18ba637792315edf0e5dee4b7755d35184241ec44f577932d6091ebebb06fa1d",
+      "bytes": 23520
+    },
+    "source/data/research-1-samuel-01-04.json": {
+      "git_blob": "5c4b915e44e39eb1e4f07720f1bb0e234f2cc4c2",
+      "sha256": "520afe68682bf4347c6f0a573a8dc9c48d02736b52c93f0e1cf1feb1e389c076",
+      "bytes": 3475
+    },
+    "source/data/prophecy-1-samuel-01-04.json": {
+      "git_blob": "6f99e247c117ec3f48ac2e4c3cb8beeda1eec264",
+      "sha256": "b5781df8bddfd85d804b6d4aef61f518f35d9b2c24d79db531ac1e5813e34af1",
+      "bytes": 6653
+    },
+    "source/data/artwork-plan-1-samuel-01-04.json": {
+      "git_blob": "867574bafb220cb53c878c6c5d26d15401a567ef",
+      "sha256": "2de7776e430beaf31081baf48dbf43a1d77708d44bd718f794b5c529905574e8",
+      "bytes": 8470
+    },
+    "source/data/visuals-1-samuel-01-04.json": {
+      "git_blob": "999b5a0889695245006fd8c3df4ef349efef6a95",
+      "sha256": "44d2e4dfed4042de371103cd246a3e3c3e59f050c2f05be16fca645f6b04b93f",
+      "bytes": 2757
+    },
+    "docs/handoffs/09-1-samuel.md": {
+      "git_blob": "0336c9c129cf9337284dd30c1b4f04261d109964",
+      "sha256": "f4fbbb23840d1ec81a3b0cc7fcaeb0489715e9597b44691ed465ff5bd903ea3d",
+      "bytes": 6349
+    }
+  },
+  "scope_limit": "PASS covers editorial content of these ten identified source files. It is separate from structural-validator PASS, HTML behavior, chart geometry, source publication, new image production, complete teacher-series comparison and illustrated/PDF release. The coordinator binds actual published objects and runtime checks separately.",
+  "nonfinding_adjustments": [
+    "The chapter-1 cross-reference list replaced the comma between Luke 2:40–52 and Hebrews 1:1–4 with “and” for the unchanged resolver; the meaning and referenced passages remain unchanged and were rechecked."
+  ],
+  "additional_reviewer_context": [
+    "Numbers 6:1-21",
+    "1 Chronicles 6:16-30",
+    "1 Chronicles 6:33-38",
+    "Leviticus 3:1-5",
+    "Leviticus 24:1-4",
+    "Acts 3:18-26",
+    "Hebrews 10:1-14",
+    "Numbers 4:5-6",
+    "Numbers 4:15",
+    "1 Samuel 7:1-14",
+    "Jeremiah 7:1-15",
+    "Deuteronomy 17:14-20",
+    "Genesis 49:8-12"
+  ],
+  "total_unique_verses_read_including_reviewer_context": 397,
+  "additional_reviewer_unique_verses": 80
+}

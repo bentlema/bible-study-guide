@@ -1,15 +1,15 @@
-# Chapter studies · Genesis through Ruth
+# Chapter studies · through 1 Samuel 4
 
 For offline reading, open [the HTML guide](../index.html), choose a book in Contents, then use the chapter-index link beneath the book title.
 
 To read the Markdown sources here, choose a book, then select a chapter to open its complete study. Each study includes a reading map, exposition, Scripture connections and questions.
 
-[Genesis](#genesis) · [Exodus](#exodus) · [Leviticus](#leviticus) · [Numbers](#numbers) · [Deuteronomy](#deuteronomy) · [Joshua](#joshua) · [Judges](#judges) · [Ruth](#ruth)
+[Genesis](#genesis) · [Exodus](#exodus) · [Leviticus](#leviticus) · [Numbers](#numbers) · [Deuteronomy](#deuteronomy) · [Joshua](#joshua) · [Judges](#judges) · [Ruth](#ruth) · [1 Samuel](#1-samuel)
 
 | Review milestone | Coverage |
 |---|---|
-| Chapters collected on main | 236 studies across eight books |
-| Added in this milestone | Ruth 1–4, all 85 verses |
+| Chapters collected on main | 240 studies across nine books |
+| Added in this milestone | 1 Samuel 1–4, all 107 verses |
 | Existing expanded offline edition | Genesis, Exodus and Leviticus, 117 studies |
 | Approved map reference | [Exodus map](../source/maps/painted-atlas-v1/output/exodus-map-sample.png) · [Painted Atlas style and sources](maps/STYLE-GUIDE.md) |
 
@@ -288,3 +288,14 @@ To read the Markdown sources here, choose a book, then select a chapter to open 
 | 2 | [A place among the reapers](../source/ruth-chapters/02.md) |
 | 3 | [A question at the threshing floor](../source/ruth-chapters/03.md) |
 | 4 | [Witnesses at the gate and a child in Naomi’s arms](../source/ruth-chapters/04.md) |
+
+## 1 Samuel
+
+Four of the book’s 31 chapter studies are available. All 31 KJV chapters remain readable offline.
+
+| Chapter | Study |
+|---|---|
+| 1 | [A child asked of the LORD](../source/1-samuel-chapters/01.md) |
+| 2 | [The LORD weighs the house of the priest](../source/1-samuel-chapters/02.md) |
+| 3 | [The servant hears and must speak](../source/1-samuel-chapters/03.md) |
+| 4 | [The ark is taken and Shiloh hears](../source/1-samuel-chapters/04.md) |

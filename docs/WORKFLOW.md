@@ -1,3 +1,15 @@
+# Reviewed source and offline reading · 1 Samuel 1–4
+
+Starting main was `13a9636d9db255402c3c6729d8a9c9a6681bea14`; the initial PR queue was empty. `/root/samuel_author` owned the four manuscripts, five book fragments and book handoff. `/root/samuel_review` separately read all ten files against the assigned and supporting KJV passages and verified corrections. `/root/reader_engineer` implemented partial-book HTML selection in an isolated worktree; the reviewer also inspected its seven changed files. `/root` owned integration, shared documentation, generated HTML, verification and publication. [Initial heads and exact ownership](qa/1-samuel-01-04/initial-inspection.json).
+
+The unchanged current-main focused validator ran with explicit `--root`, `--book "1 Samuel"`, `--chapters 1-4` and an external report directory. Review, validation and publication were bound to final Git blobs and SHA-256 digests. The reviewed book source is `82fd4a45fa6d66ad7323b6fbf870a0f879249619`. [Exact source binding](qa/1-samuel-01-04/bound-files.json).
+
+`html_review_chapters` records the available study numbers without lowering a book’s canonical KJV chapter count or registering an incomplete illustrated volume. For 1 Samuel the study selection is 1–4 and the KJV count is 31. The builder indexes only selected manuscripts and bounds previous/next navigation accordingly. Published-output checks cover text preservation, local-file/offline reading, each new study and full KJV chapter, unexpanded KJV access, 130% SVG sizing, panning and print dimensions. [Reader evidence](qa/1-samuel-01-04/reader.json).
+
+Next assignment after owner review: 1 Samuel 5–8. Inspect live refs and all open PRs again, preserve newer work, retain the original 1–4 records, and provide the next ready-to-paste prompt at completion.
+
+---
+
 # Source integration · Genesis through Judges
 
 Each assigned range was frozen, separately read and validated against the same files. The book branches preserve range publications. The complete source review and book handoffs are now accessible on main. Review schedules for published editions retain their original scope.

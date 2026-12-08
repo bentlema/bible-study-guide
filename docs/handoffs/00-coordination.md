@@ -1,3 +1,46 @@
+# 1 Samuel 1–4 · reviewed offline reading checkpoint
+
+## 1. Starting version and ownership
+
+The inspected live main was `13a9636d9db255402c3c6729d8a9c9a6681bea14`, with PR #6 merged and no open PRs. All advertised refs and the clean fresh checkout were recorded before editing. The separate author, reviewer, reader-engineering and coordinator worktrees and exact owned paths are in [initial inspection](../qa/1-samuel-01-04/initial-inspection.json). Existing branches, assets, manuscripts and prior handoff bytes were preserved.
+
+## 2. Completed work
+
+The four new studies contain 11,423 whitespace-delimited manuscript words and 32 study questions, covering all 107 verses. The author source is published at [`82fd4a45fa6d66ad7323b6fbf870a0f879249619`](https://github.com/bentlema/bible-study-guide/commit/82fd4a45fa6d66ad7323b6fbf870a0f879249619).
+
+| Chapter | Study |
+|---|---|
+| [1](../../source/1-samuel-chapters/01.md) | A child asked of the LORD |
+| [2](../../source/1-samuel-chapters/02.md) | The LORD weighs the house of the priest |
+| [3](../../source/1-samuel-chapters/03.md) | The servant hears and must speak |
+| [4](../../source/1-samuel-chapters/04.md) | The ark is taken and Shiloh hears |
+
+There are now 240 studies in the root offline HTML. Use Contents → 1 Samuel → Browse 4 chapter studies. The 1 Samuel index lists only 1–4; the KJV reader retains chapters 1–31. [Source chapter index](../CHAPTER-STUDIES.md#1-samuel).
+
+## 3. Outstanding scope
+
+Pause for Mark before chapter 5. Four opening paintings and 2 charts remain plans; 7 register entries are proposals. This source/HTML checkpoint does not complete full teacher-series comparison, a standalone illustrated 1 Samuel volume, a new PDF or a release ZIP. Preserve all historical navigation, map/Visual Bible, teacher-source and second-private-copy scopes; no unrelated acceptance gate is closed.
+
+## 4. Editorial decisions
+
+The studies distinguish Hannah’s vow from details not stated about Samuel’s age or the full Nazarite rule, her royal horizon from later explicit Davidic revelation, the judgment on Eli’s house from general claims about forgiveness, and the ark’s sacred significance from an automatic guarantee of military victory. Scripture-grounded Christian connections remain labeled according to their evidence. No new teacher attribution is claimed without reviewed teaching evidence.
+
+The reader uses an explicit list of available chapter studies. Canonical chapter counts remain intact, and previous/next controls stop at the available boundary. SVG charts continue through the unchanged shared `chartFigure` helper at 130% on screen, with horizontal panning and retained print sizing.
+
+## 5. Review, validation and publication evidence
+
+The independent reviewer read all four manuscripts, five fragments and the six-field book handoff against assigned and supporting Scripture. One minor source finding was corrected and verified; no new source-content finding remained unresolved. The unchanged focused validator passed against the nine manuscript and fragment inputs; the complete handoff is separately bound as the tenth editorially reviewed file. [Independent review](../qa/1-samuel-01-04/independent-review.json) · [Bound file identities](../qa/1-samuel-01-04/bound-files.json) · [Focused validation](../qa/1-samuel-01-04/validation.json).
+
+The seven reader implementation files received separate review and nine focused regression tests. Final reader checks compare all 240 manuscripts with the actual HTML and exercise the local offline reader at 1440 × 1000 and 390 × 844, including each new study, full KJV chapters, index returns, chart sizing and keyboard panning. Print-media chart dimensions are compared with the starting main; this is not a new PDF acceptance claim. [Reader verification](../qa/1-samuel-01-04/reader.json).
+
+Final integration uses a reviewed PR into main with an expected head and no force. The actual merged main SHA and PR outcome are read back and reported with the next-chat prompt; the file does not claim its own containing commit hash.
+
+## 6. Next assignment
+
+Use [the 1 Samuel 5–8 continuation](Bible-Study-Guide-After-1-Samuel-01-04-Review.txt) only after Mark resumes. Inspect live main, PRs, branch heads and local changes, preserve newer work, extend both chapter indexes and the explicit HTML selection after separate review, integrate all open PR work, and pause before chapter 9. Always supply the next ready-to-paste prompt at completion.
+
+---
+
 # Ruth 1–4 and HTML chart sizing
 
 **Ownership before edits.** The coordinator inspected main at `7e77aeea8b794440155fd67cbdf4843edf5e19eb`, PRs, remote refs and registered worktrees. No Ruth author branch or open PR existed. The new `book/08-ruth` worktree belongs to `/root/ruth_author` for four manuscripts, five book-specific fragments and the Ruth handoff. `/root/ruth_review` owns the separate content review. The coordinator owns the reader configuration and build, default HTML chart presentation, related tests, review index, project status and publication on `integration/ruth-reader`.

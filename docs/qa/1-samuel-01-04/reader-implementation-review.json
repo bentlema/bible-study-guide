@@ -1,0 +1,69 @@
+{
+  "reviewer": "/root/samuel_review",
+  "author": "/root/reader_engineer",
+  "date": "2026-12-07",
+  "timezone": "America/Boise",
+  "status": "PASS",
+  "scope": "Independent source-level implementation review of reviewed-range HTML integration and regression checks; no new browser runtime or rendering claim by this reviewer.",
+  "base": "13a9636d9db255402c3c6729d8a9c9a6681bea14",
+  "reviewed_commit": "510c2d24c0253005c8f8fa258959139d0b54ff57",
+  "observations": [
+    "Reviewed explicit chapter selection separately from canonical count and illustrated-edition membership. Defaults retain all previously complete review books; 1 Samuel selects only chapters 1\u20134 of 31.",
+    "Verified strict selected-source availability, omission of unreviewed neighbouring manuscripts, selected previous/next links, complete KJV chapter controls and honest partial-book counts.",
+    "Read numbered-ID-safe browser locators and checks for all selected study targets, complete modal chapters, return links, canonical 31 options and actual KJV chapters 5 and 31.",
+    "Read regression tests for malformed selections, missing selected sources, unselected manuscript exclusion, sparse neighbour links and complete-book continuity.",
+    "The shared SVG helper, CSS and immutable source are not changed by these seven files. Actual offline 130% geometry remains a coordinator runtime check."
+  ],
+  "findings": [
+    {
+      "id": "1SA-IMPL-001",
+      "severity": "minor",
+      "location": "source/scripts/build.mjs plan.teacher_passage_review fallback",
+      "observation": "The inherited default asserted selected official sources checked for all unconfigured books, which could misstate the new KJV-only 1 Samuel batch.",
+      "correction": "Changed fallback to direct readers to each source record for actual teaching scope while retaining full-series pending status.",
+      "resolution": "Corrected and verified in 510c2d24c0253005c8f8fa258959139d0b54ff57",
+      "readback": true
+    }
+  ],
+  "unresolved_findings": 0,
+  "final_files": {
+    "source/data/edition-config.json": {
+      "sha256": "2fe182ed004608993d1526fb86dbba84d95640481edca831a30a0e1151141c7b",
+      "git_blob": "9a324ba7ad6322bf6e66b7adc3ac0019d05f2901",
+      "bytes": 5074
+    },
+    "source/scripts/edition-config.mjs": {
+      "sha256": "6059d9ac45053305c751356bcba3740ad0d9df662c5458ad9cb847ccd5c28774",
+      "git_blob": "a128e37bcabbe8ea13be457d5a32388adf3373de",
+      "bytes": 7585
+    },
+    "source/scripts/expansion.mjs": {
+      "sha256": "143f0ce5e5c72fff43a709aadc4d4dd702df62d34c5a89d8f37788678aa34684",
+      "git_blob": "52dd94f5f4ac1ae5d417b469888cafa02c37e651",
+      "bytes": 10744
+    },
+    "source/scripts/build.mjs": {
+      "sha256": "ee3a2bab2bc4cf70e8524d52d561fb6123a849ddf6d8577839141335203a1211",
+      "git_blob": "693cd5154ce7562fce403a0df46499d23a0acbb3",
+      "bytes": 35766
+    },
+    "source/scripts/validate.mjs": {
+      "sha256": "ab73151ee6afa64fd27bd80548ba15e039b48475a78ee5c8cbde9921a4ed9dab",
+      "git_blob": "48f3e1ef108d66f95dae94efce9c33252d32b897",
+      "bytes": 40744
+    },
+    "source/scripts/check_offline.mjs": {
+      "sha256": "9bcf9d564707fb8b58efa1278b0a10790f877bad28517ef963b0f5ee04597a29",
+      "git_blob": "6d8214d900046a9617b97ddec5e2ff50bc1de83b",
+      "bytes": 21837
+    },
+    "source/scripts/tests/html-review.test.mjs": {
+      "sha256": "5361b1789fe4e5ffcd526935771dd3a4e45a0e69aa0466d9f5a8c68d5d38870f",
+      "git_blob": "33ee073df59053b98102f70e5aee492fec74cc4d",
+      "bytes": 5100
+    }
+  },
+  "limitations": [
+    "This record does not certify theological content, browser execution, final assembled HTML or a new illustrated/PDF release. Those have separate review records."
+  ]
+}

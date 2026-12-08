@@ -1,3 +1,15 @@
+# Chapter-study status · 1 Samuel 4
+
+The working offline guide now includes **240 chapter studies through 1 Samuel 4**. The new four-study batch covers all **107 verses**, with **11,423 manuscript words** and **32 study questions**. The 1 Samuel chapter index lists only the four reviewed studies; all 31 chapters remain available in the local KJV reader.
+
+Open `index.html` and follow **Contents → 1 Samuel → Browse 4 chapter studies**. The [Markdown chapter index](CHAPTER-STUDIES.md#1-samuel) links to the same source manuscripts. Screen SVG charts retain the shared 130% default, horizontal panning and unchanged print sizing.
+
+Independent source review covers all ten final files. The unchanged focused range validator checks the nine manuscript and fragment inputs; the handoff is separately bound as the tenth file to the same reviewed source version. The source review resolved 1 minor source finding, with no new content finding left open. The reader was checked from local files offline at desktop and mobile sizes, including each new study, its complete KJV chapter and return to the chapter index. [Source and reader evidence](qa/1-samuel-01-04/reader.json) · [Book handoff](handoffs/09-1-samuel.md).
+
+**Pause before 1 Samuel 5.** The next assignment is [1 Samuel 5–8 after Mark’s review](handoffs/Bible-Study-Guide-After-1-Samuel-01-04-Review.txt). Chapter artwork, full teacher-series comparison, a new PDF/release, the separate navigation candidate and historical private-copy gaps retain their own recorded scopes. The published illustrated 1.3.0 edition still contains 117 Genesis–Leviticus studies.
+
+---
+
 # Chapter-study status · Ruth 4
 
 The working offline guide now includes 236 detailed studies across Genesis through Ruth. Ruth’s four manuscripts cover 85 verses and include 32 study questions. Read them in `index.html` under **Contents → Ruth → Browse all 4 chapter studies**, or use the [Markdown chapter index](CHAPTER-STUDIES.md#ruth). The KJV reader opens the complete text of each chapter locally.
