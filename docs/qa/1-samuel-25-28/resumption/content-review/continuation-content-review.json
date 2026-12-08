@@ -1,0 +1,101 @@
+{
+  "status": "PASS",
+  "reviewer": "/root/retained_content_review",
+  "date": "2026-12-08",
+  "timezone": "America/Boise",
+  "scope": "Independent continuation verification of the already completed actual ten-file content review, with fresh substantive rereading and exact published-source identity checks. This record supplements and preserves the original review; it does not replace the original author or reviewer identities.",
+  "prior_author": "/root/author",
+  "prior_actual_content_reviewer": "/root/content_review",
+  "prior_review": {
+    "path": "docs/qa/1-samuel-25-28/independent-review.json",
+    "sha256": "8501d25375ee91f381be6fc61a7af471704a740ff7372d24e9c485befc967a6e",
+    "status": "PASS",
+    "reviewed_local_source_commit": "ccfccb02d44cdc62ac763169ce9b06471964c999",
+    "published_source_commit": "bddee02daca6aff4f8674cc79e7601e107588e7c",
+    "tree": "bedb93924c54b969d4d06c71845aa95836f7d726"
+  },
+  "current_worktree": "/workspace/scratch/5d982377613b/content-review",
+  "current_head": "bddee02daca6aff4f8674cc79e7601e107588e7c",
+  "current_actual_reading": [
+    "All four complete final chapter manuscripts: every reading-map row, exposition paragraph, difficult-passage section, prophetic/Messianic classification, cross-reference, study question and source note.",
+    "All five complete final audit/research/proposed-register/artwork-plan/visual-plan fragments, including each verse reference, all 30 passage classifications, nine proposals, four full painting prompts and four full chart plans.",
+    "The complete new six-field book handoff prefix. The prior 57,008-byte historical handoff suffix was verified byte-for-byte against fresh main, accepted prior review and current source; this continuation does not claim a new complete rereading of that historical suffix.",
+    "All 106 assigned verses plus all 350 distinct supporting verses across the 68 declared contextual ranges, freshly invoked through the supplied resolver with actual output read in five external captures. Psalm 56 supplied heading was included. No future manuscript was drafted.",
+    "All eleven canonical Samuel register entries P0713 through P0723 as context; no new review of the rest of the global register is claimed.",
+    "Actual prior independent review conclusions, final freeze, ten-file published identity review, validation bindings, original finding records, six complete correction diff files and the final revised wording in its complete current context."
+  ],
+  "current_continuity_scope": "AGENTS.md, linked 25–28 assignment and complete PILOT-VALIDATION read; current book handoff prefix and earlier continuity evidence reviewed in stated scope. Shared project/branch/PR inspection belongs to coordinator and live-state auditor; this record does not relabel their work as independent repeated reading. The unchanged teacher-contract historical limits remain preserved.",
+  "chapter_conclusions": {
+    "25": "Full 44-verse reading map and eight questions are supported. David request is distinct from his unlawful disproportionate threat. David, not an invented narrator assertion, credits the LORD for Abigail. Abigail future expectation remains distinguished from Nathan covenant; Christ mediation is later explicit teaching and limited analogy. Morning collapse, later death and actual feast drunkenness are separated without a diagnosis or invented first-embassy intoxication. Marriage notices retain timing and legal/creation comparison without endorsement of polygamy.",
+    "26": "Full 25-verse map and eight questions are supported. Cave/camp episodes remain separate. Abishai suggestion, narrator-confirmed deep sleep, David judgment of guard duty and prospective alternatives for Saul death keep their different authorities. David challenges Abner; source and painting plan now agree. Respect for anointing is not modern immunity from accountability. Distance and practical caution are not confused with personal vengeance. Christ sinlessness and atonement are grounded in 1 Peter, not transferred to David.",
+    "27": "Full 12-verse map and eight questions are supported. Fearful inward forecast and Achish mistaken perpetual-service expectation remain human speech. Households are additional to the 600 men. Earlier Ziklag allotment does not prove its intervening capture history; residence has duration without fabricated calendar. Narrated killing and deliberate concealment remain visible; earlier Amalek commission is not recast as a fresh mandate for every raid. Both repaired relative locators identify the correct passages. Psalm 56 heading does not establish exact composition during this residence.",
+    "28": "Full 25-verse map and eight questions are supported. David reply stays ambiguous. The narrator identification of Samuel is retained, while the encounter mechanism remains unstated. Earlier kingdom judgment, explicit naming of David and near tomorrow prediction are distinguished. Three named battlefield sons are checked against Ishbosheth survival; with-Samuel wording does not decide eternal destiny. Attempted inquiry and Chronicles moral verdict both remain visible with contextual interpretation marked. Hospitality and food do not authorize the consultation. Christological connections rest on explicitly cited Deuteronomy/Acts, Hebrews and John texts."
+  },
+  "prior_corrections_independently_reverified": [
+    {
+      "id": "1SA-25-28-REVIEW-01",
+      "status": "PASS",
+      "basis": "1 Samuel 25:32–34 is David reported speech; revised prose names him, while verse38 narrator attributes death to LORD."
+    },
+    {
+      "id": "1SA-25-28-REVIEW-02",
+      "status": "PASS",
+      "basis": "New explicit 25:36–42 locator supplies Nabal death/Abigail marriage, and chapter27 verse11 explicitly supplies report suppression."
+    },
+    {
+      "id": "1SA-25-28-REVIEW-03",
+      "status": "PASS",
+      "basis": "Chapter25 verse36 states drunken feast. Revised audit and proposal limit the unknown intoxication claim to first embassy rather than denying the later fact."
+    },
+    {
+      "id": "1SA-25-28-REVIEW-04",
+      "status": "PASS",
+      "basis": "Chapter26 verses14–16 identify David speech to Abner. Both painting-plan prompt and limit now name correct speaker."
+    },
+    {
+      "id": "chapter26-citation-scanner-correction",
+      "status": "PASS",
+      "basis": "Only punctuation/connective structure changes; Exodus20:13, Romans12:17–21 and Romans13:1–7 still support the same restraint/justice distinction. Original FAIL retained."
+    }
+  ],
+  "new_findings": [],
+  "unresolved_content_findings": [],
+  "metrics": {
+    "manuscript_words": 13389,
+    "study_questions": 32,
+    "assigned_verses": 106,
+    "supporting_unique_verses": 350,
+    "initial_audit_classifications": 30,
+    "local_register_proposals": 9,
+    "planned_paintings": 4,
+    "planned_charts": 4
+  },
+  "exact_identity": {
+    "path": "source-identity-verification.json",
+    "sha256": "339f6b3c868c2125ed04c80a53e55b95977fd34c47c93b303fee4670dd85cdbd",
+    "all_ten_blobs_sha256_and_byte_counts_match": true,
+    "accepted_snapshots_and_fresh_git_readback_match": true,
+    "prior_1560_base_paths_preserved": true,
+    "old_handoff_suffix_preserved": true,
+    "twenty_prior_validator_inputs_match": true
+  },
+  "fresh_structural_validation": {
+    "path": "focused-validation/pilot-1-samuel-25-28.json",
+    "sha256": "b11d915a836f1ec0ac54136a3c13687ab32fe3ebe082d0cb519ed4cd5880d442",
+    "status": "PASS",
+    "expected_verses": 106,
+    "reading_map_verses": 106,
+    "audited_verses": 106,
+    "reference_strings_checked": 503,
+    "issues": []
+  },
+  "decision": "The prior independent editorial acceptance is valid for these exact published-source blobs. Fresh continuation rereading finds no additional content problem. The coordinator may integrate these exact source files while preserving original review history and separately handling actual reader acceptance.",
+  "limits": [
+    "No editorial source was edited by this reviewer.",
+    "No teacher source or full teacher series was newly acquired or compared; original Scripture-based synthesis remains accurately labeled.",
+    "Planned art and charts remain ungenerated and unaccepted; register proposals remain distinct from canonical entries.",
+    "No fresh browser, screenshot, physical-device, Safari, PDF/release or final-main publication acceptance is claimed here.",
+    "No old Git metadata was repaired or pruned; original retained files remain unchanged.",
+    "Chapter29 remains undrafted."
+  ]
+}

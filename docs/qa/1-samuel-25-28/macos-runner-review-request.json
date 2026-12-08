@@ -1,0 +1,43 @@
+{
+  "status": "PREPARED_NOT_EXECUTED_REVIEW_REQUESTED",
+  "preparation_owner": "/root/reader_auditor",
+  "scope": "Optional Mac owner runner, existing Google Chrome, exact published checkpoint and clean baseline, locked package install outside checkouts with browser downloads/lifecycle scripts disabled; original browser scripts adapted only for Darwin sandbox and actual protocol/application identity.",
+  "records": [
+    {
+      "path": "verify-samuel-reader.mjs",
+      "before_sha256": "bc95e2fc5aa2917f3b3fd41372ecbaa0ce426317e0c26161ae114bf1f3515c22",
+      "after_sha256": "9ffec1efe190a912fa939cde127059a6842bf20cee0726a078c2ddea5b94b2ba",
+      "bytes": 18858
+    },
+    {
+      "path": "check-source-to-html.mjs",
+      "before_sha256": "c0b396282030cccc06a4a26e209b7c94f5554e2313b96bd54bdec2e807fa2334",
+      "after_sha256": "d174b7016d5a3bcdb980e82f26124aadfe8a7996cee3e67d81481e029992f927",
+      "bytes": 8173
+    },
+    {
+      "path": "check-offline.mjs",
+      "before_sha256": "b098f18d677d890481563670b737bcd75398d9a10e467ad8745b62f05a15ed65",
+      "after_sha256": "4f33226cb4cf412759877592246517c2dc6504f5dc5e077189b9794ba2bdacf8",
+      "bytes": 24025
+    },
+    {
+      "path": "capture-samuel-chart.mjs",
+      "before_sha256": "1e133e6dc16a213c273030a9c577b95c999a2592aa54e4f9c4537602de07719f",
+      "after_sha256": "c0b2e9b6d5b28f67491c3dbd6851a38eab9e49966f184aeb2d62a2b8e970c50c",
+      "bytes": 7387
+    },
+    {
+      "path": "run-macos-offline.mjs",
+      "sha256": "305ea3faf6046731ac7adce2c4e7b5dc2c70633b9d899506e5eba55d78c9845d",
+      "bytes": 13758
+    },
+    {
+      "path": "MACOS-OFFLINE-VERIFICATION.md",
+      "sha256": "a49a9a147fbc98885ade4cde366595a5ef786e86b1e63efeb19715937f501a87",
+      "bytes": 5673
+    }
+  ],
+  "no_runtime_claim": true,
+  "instructions": "Do not infer acceptance until actual execution reports and all real screenshots are independently inspected."
+}

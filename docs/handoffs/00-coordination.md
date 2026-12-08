@@ -1,3 +1,84 @@
+# Resumption checkpoint · 1 Samuel 25–28
+
+The interrupted work has been carried into a fresh independent integration checkout from the actual published source `bddee02daca6aff4f8674cc79e7601e107588e7c`, based on inspected main `130cefd6037169a55eb02e8e9c9fa96e87862172`. The complete retained reader, QA and uncommitted coordinator changes were copied by exact file identity. Retained directories were left untouched; missing earlier Git objects/worktree locations were neither repaired nor claimed recovered.
+
+The separate continuation reviewer reread all four final studies and five fragments, the complete new book-handoff prefix and all 106 assigned plus 350 distinct supporting KJV verses. All ten editorial files match the original accepted Git blobs and SHA-256 digests; no new content finding remains. Fresh unchanged-main focused validation passed with 106 expected/mapped/audited verses, 503 reference strings and zero issues. Original authorship, review and correction evidence retain their own identities.
+
+The reader contains **264 working studies**, including **28 Samuel studies**, and all **31 complete Samuel KJV chapters**; the illustrated release remains 117 studies. Existing candidate static evidence is reusable only because its 627 bound input files are identical. Actual published-tree/file readback and a fresh-checkout static check are separately required after merge, without rebuilding; their final commit and PR results belong in the integration PR.
+
+**The 25–28 milestone is not fully accepted: fresh browser testing remains BLOCKED.** Current read-only preflight again found no usable browser executable. No download, installation, denied-action retry, alternate-browser rerouting or new screenshot occurred. Static verification does not establish browser clicks, image/font decoding, layout, chart dimensions, panning or print geometry. Keep the 130% implementation and every historical source/artwork/teacher/PDF/release/navigation/map/Visual Bible/private-archive gate unchanged. Preserve PR #11's discrepancy/supplement and PR #12's mobile-cover wording correction.
+
+**Pause before chapter 29.** Finish only the outstanding actual published offline desktop/mobile acceptance and independent screenshot inspection when a permitted runtime is available. The next drafting range remains 29–31, recorded only for a later Mark-authorized resumption. [Current continuation evidence](../qa/1-samuel-25-28/resumption/summary.json) distinguishes this observation from the complete earlier records preserved below.
+
+---
+
+# 1 Samuel 25–28 · reviewed source and integrated reader; browser acceptance pending
+
+## 1. Starting version and ownership
+
+Live main started at `130cefd6037169a55eb02e8e9c9fa96e87862172`, tree `2a7f5506510a25ff6de549be541dd146ef903dfc`, with PR #12 merged and no open PR. Initial inspection covered **31 live branches, 46 advertised refs including HEAD**, all PRs, recent commits, local worktrees and existing changes. All twelve then-live Samuel branch heads were main ancestors; their actual contents were inspected. Six separate historical navigation/Visual Bible tips remain outside main and unaccepted. Empty PR queues do not accept those branches. [Initial inspection](../qa/1-samuel-25-28/initial-inspection.json).
+
+Author `/root/author`, separate content reviewer `/root/content_review`, reader/preservation auditor `/root/reader_auditor` and coordinator `/root` used isolated `author`, `review`, `audit` and `repository` worktrees under `/workspace/scratch/784ed9ac58d5`, all starting at inspected main. A separate clean `baseline` retains the unchanged validator and print reference. Exact identities, starting heads and path ownership were recorded before edits. [Editorial ownership](../qa/1-samuel-25-28/ownership-before-editing.json) · [Shared ownership](../qa/1-samuel-25-28/coordinator-ownership-before-editing.json).
+
+The six extant preceding-task worktrees have usable metadata and were clean at initial inspection. The current retained inventory records **9,306 existing files, metadata/pointers and symlinks**, excluding node_modules and without following symlinks. Older missing locations and metadata remain unavailable. No worktree repair, pruning, reset, recovery claim or new private backup occurred. These are current observations, distinct from earlier inventory counts. Every one of the **1,561 starting-main file blobs** was read back and verified.
+
+## 2. Completed work
+
+Four substantial original studies contain **13,389 whitespace-delimited manuscript words and 32 questions**, with complete contiguous coverage of **106 assigned verses**. Reviewed source is published at [`bddee02daca6aff4f8674cc79e7601e107588e7c`](https://github.com/bentlema/bible-study-guide/commit/bddee02daca6aff4f8674cc79e7601e107588e7c).
+
+| Chapter | Study | Verses | Words | Questions |
+|---|---|---:|---:|---:|
+| [25](../../source/1-samuel-chapters/25.md) | Abigail's Counsel and the Bloodshed David Must Refuse | 44 | 3,421 | 8 |
+| [26](../../source/1-samuel-chapters/26.md) | The Spear Taken and the King's Life Spared | 25 | 3,225 | 8 |
+| [27](../../source/1-samuel-chapters/27.md) | Refuge at Ziklag and the Cost of Concealment | 12 | 3,255 | 8 |
+| [28](../../source/1-samuel-chapters/28.md) | Saul at Endor and the Word He Cannot Escape | 25 | 3,488 | 8 |
+
+The five matching fragments contain 30 initial audit classifications, actual source-reading provenance, nine proposed register records, four painting plans and four chart plans. The six-field book handoff retains its complete earlier **57,008 bytes** as an exact suffix, SHA-256 `e72e05617231f54b8d4401e970918ff9f2a9e2a98d2d1f062775b7bf0acb31a6`. No planned art or proposed register record was promoted into accepted production work.
+
+Both the [Markdown chapter index](../CHAPTER-STUDIES.md#1-samuel) and Contents → 1 Samuel → Browse 28 chapter studies expose chapters 1–28. The root HTML contains **264 studies**; the Samuel reading maps cover **755 verses**. All **31 complete KJV chapters / 810 verses** remain available. The explicit HTML selection is 1–28; manifest, book, reading-plan, runtime data and visible metadata distinguish actual studies from canonical chapters. The illustrated 1.3.0 registration remains **117 Genesis–Leviticus studies**. Study navigation joins 24 and 25 and stops at 28.
+
+## 3. Outstanding scope
+
+**Do not draft chapter 29. Fresh actual published browser acceptance remains blocked.** The current environment has no usable browser executable or archive; the retained historical binary is absent and the system launcher targets a missing binary. Read-only discovery and its failed preflight are recorded. No browser download, security workaround or denied action was retried. No new browser session, successful route click, image/font decode, geometry/panning/print measurement or screenshot is claimed.
+
+An [optional existing-Chrome Mac runner](../qa/1-samuel-25-28/MACOS-OFFLINE-VERIFICATION.md) is prepared and separately code-reviewed, but unexecuted. It accepts the exact published SHA, creates fresh clean published/baseline checkouts, installs pinned dependencies outside them with browser downloads disabled, performs local-file offline tests without rebuilding, and packages original reports/screenshots. The execution operator and script author remain distinct; machine success still requires independent actual evidence and screenshot inspection. This is a way to supply the missing evidence, not completed acceptance.
+
+Four new paintings and four charts remain plans; nine register records remain proposals. Full teacher-series comparison, complete illustrated 1 Samuel, new PDF/release work, historical deferred navigation, maps/Visual Bible, ten deferred source findings and six private second-copy/restoration gaps remain separate. Existing branches retain their ownership and gates.
+
+## 4. Editorial decisions
+
+Chapter 25 distinguishes David's threatened vengeance, Abigail's counsel, David's speech crediting the LORD and the narrator's attribution of Nabal's death. No protection contract, earlier intoxication, medical diagnosis or guarantee of every human expectation is invented. The later Davidic covenant is distinguished from Abigail's expectation; Christ's mediation is not equated with her practical intervention.
+
+Chapter 26 distinguishes the cave and camp accounts, Abishai's interpretation from the narrator's divine-sleep statement, and David's possible ways Saul might die from a dated prediction or permission to kill him. David addresses Abner. Respect for the LORD's anointed does not confer immunity from lawful accountability on modern leaders.
+
+Chapter 27 retains the raids, killing of men and women, suppression of witnesses and misleading reports. It does not invent a fresh divine commission for every raid or equate tactical relief with moral approval. Geography, dates, Psalm connections and any causal explanation of the later Ziklag disaster stay within the evidence.
+
+Chapter 28 retains the narrator's identification of Samuel without pretending the mechanism is explained or repeatable. It distinguishes each speaker, the judgment's stated grounds, the next-day prediction and the actual sons killed in battle. The words about being with Samuel do not alone settle Saul's eternal state. The attempted inquiry in 28:6 and Chronicles' moral assessment are both retained. All prophetic, covenantal, Messianic and moral connections remain classified; no original synthesis is credited to unreviewed teachers.
+
+Shared build/parser/chart code, stylesheet, accepted paintings, SVG sources, fonts and immutable Scripture remain unchanged. The 130% screen rule, horizontal panning and print-sizing implementation are preserved; actual fresh browser dimensions remain unverified until the pending runtime phase.
+
+## 5. Review, validation and publication evidence
+
+The separate reviewer actually read all ten final editorial files against every assigned and supporting passage through the supplied resolver. The author recorded 68 supporting ranges / 350 distinct supporting verses, 456 unique assigned-plus-supporting verses; independent reading/reconciliation evidence records the reviewer's actual additional context. Four minor content findings were corrected and independently verified. The chapter-26 citation scanner correction retained its original FAIL and its verified revision. No unresolved new content finding remains. [Actual content review](../qa/1-samuel-25-28/independent-review.json).
+
+The coordinator ran the unchanged starting-main focused validator from the clean `baseline` with explicit `--root`, `--book "1 Samuel"`, `--chapters 25-28` and an external report directory. It passed **106 expected/mapped/audited verses, 503 reference strings and zero issues**. All **20 validator inputs** were independently checked; nine structural editorial inputs and the complete additive handoff are bound as the ten reviewed files. [Exact binding](../qa/1-samuel-25-28/bound-files.json) · [Validation](../qa/1-samuel-25-28/validation.json).
+
+Actual source-publication parent, full recursive tree and decoded final-file readback match the reviewed local source and normal Git fetch. Local and API source commits share the exact parent/tree; their commit metadata may differ. Publication uses verified expected heads with force disabled. [Source publication](../qa/1-samuel-25-28/source-publication.json).
+
+Committed-candidate static checks compare all 264 source studies with rendered text and inspect both indexes, link boundaries, all 31 KJV chapters, exact count metadata and seven HTML documents' bundled-resource paths. Preservation checks inspect every protected starting file and all seven complete historical suffixes. The existing HTML-selection tests pass. These are explicitly static and preservation results, not browser acceptance. [Current reader evidence](../qa/1-samuel-25-28/reader.json).
+
+PR #11's original capture discrepancy and independently reviewed stable supplemental view remain untouched. PR #12's original report/captures remain untouched alongside its explicit correction: the candidate mobile-cover screenshot shows navigation, heading and subtitle, with artwork below the viewport. Its 57 fresh post-merge captures retain their historical acceptance, without supplying evidence for this range.
+
+After merging reviewed integration, read back the actual published parents, complete tree and final files, then inspect a fresh checkout without rebuilding. Final main SHA, inspected task head, PR and current post-merge acceptance/blocker belong in the integration PR and completion response. A future actual browser run must record its own product/version and viewports; no physical-device, Safari or PDF verification is implied. No containing commit claims its own not-yet-known SHA.
+
+## 6. Next assignment
+
+Use [the continuation assignment](Bible-Study-Guide-After-1-Samuel-25-28-Review.txt). Its first task is to finish pending **25–28 actual published reader acceptance only**, independently inspect every fresh screenshot and record the exact tested identities. Preserve original discrepancies and any supplemental captures separately. Do not retry or reroute a denied browser action and do not substitute historical evidence. Then automatically provide the next ready-to-paste **29–31** source prompt and pause for Mark's next bounded continuation. Do not draft 29 during the acceptance continuation.
+
+Every continuation must inspect live main, all branches/advertised refs/PRs, recent commits, local state and the required continuity records; preserve newer work, exact historical suffixes and all separate gates. Checkpoint hashes are references, never reset targets. Recheck the PR queue, report the actual verified state and remaining blocker, and automatically provide a concrete ready-to-paste prompt at a completed milestone.
+
+---
+
 # 1 Samuel 21–24 · reviewed offline reading checkpoint
 
 ## 1. Starting version and ownership

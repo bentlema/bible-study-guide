@@ -1,0 +1,78 @@
+{
+  "status": "REVIEWED_SOURCE_AND_STATIC_READER_READY_RUNTIME_BLOCKED",
+  "continuation_date": "2026-12-08",
+  "date_timezone": "America/Boise",
+  "starting_main": "130cefd6037169a55eb02e8e9c9fa96e87862172",
+  "source_head": "bddee02daca6aff4f8674cc79e7601e107588e7c",
+  "source_tree": "bedb93924c54b969d4d06c71845aa95836f7d726",
+  "original_retained_integration_head": "b044285e20128078cec464c0c709fb8f83063571",
+  "integration_branch": "integration/1-samuel-25-28",
+  "retained_transfer_files": 160,
+  "retained_transfer": "retained-transfer.json",
+  "current_retained_inventory": {
+    "files": 8270,
+    "record": "retained-files-current-before.json",
+    "all_original_bytes_retained": "To be rechecked after actual publication; no edits made in retained workspace.",
+    "earlier_9306_items": "Historical inventory refers to older absent paths. Current inventory is a separate observation, not recovery or substitution."
+  },
+  "source_phase": {
+    "status": "PASS",
+    "original_author": "/root/author",
+    "original_reviewer": "/root/content_review",
+    "supplemental_reviewer": "/root/retained_content_review",
+    "supplemental_review": "content-review/continuation-content-review.json",
+    "ten_editorial_files_unchanged": true,
+    "assigned_verses": 106,
+    "manuscript_words": 13389,
+    "study_questions": 32,
+    "new_findings": 0
+  },
+  "fresh_focused_validation": {
+    "status": "PASS",
+    "record": "validation.json",
+    "binding": "validation-binding.json",
+    "expected_mapped_audited_verses": 106,
+    "reference_strings": 503,
+    "issues": 0,
+    "unchanged_main_validator": true,
+    "external_report_directory": true
+  },
+  "static_reader": {
+    "accepted_historical_candidate": "../candidate-static-verification-summary.json",
+    "unchanged_input_readback": "reader-audit/retained-static-binding-readback.json",
+    "inputs": 627,
+    "working_studies": 264,
+    "samuel_studies": 28,
+    "samuel_study_verses": 755,
+    "samuel_kjv_chapters": 31,
+    "samuel_kjv_verses": 810,
+    "illustrated_release_studies": 117,
+    "fresh_published_check": "Required after actual merge on a clean fresh checkout without rebuilding."
+  },
+  "current_runtime": {
+    "status": "BLOCKED",
+    "record": "reader-audit/runtime-preflight-current.json",
+    "tested_browser": null,
+    "tested_viewports": [],
+    "fresh_sessions": 0,
+    "fresh_screenshots": 0,
+    "fresh_screenshot_reviews": 0,
+    "download_or_install_attempted": false,
+    "denied_action_retried_or_rerouted": false
+  },
+  "publication": "Expected heads checked without force; actual integration/main parents, full tree, final file readback and final PR queue will be recorded in the integration PR after publication.",
+  "historical_evidence": "All original accepted content/validation, prior captures and reports remain unchanged. Preserve PR #11 discrepancy and stable supplement, and PR #12 mobile-cover wording correction.",
+  "next_action": "Acceptance-only continuation; pause before 1 Samuel 29. After fresh runtime acceptance, supply next bounded 29–31 prompt and wait for Mark.",
+  "milestone_complete": false,
+  "reader_runtime_accepted": false,
+  "separate_gates": {
+    "planned_paintings": 4,
+    "planned_charts": 4,
+    "proposed_register_records": 9,
+    "teacher_series": "pending",
+    "pdf_release": "pending",
+    "deferred_navigation_visual_bible_maps": "separate and unchanged",
+    "historical_deferred_source_findings": 10,
+    "private_second_copy_gaps": 6
+  }
+}

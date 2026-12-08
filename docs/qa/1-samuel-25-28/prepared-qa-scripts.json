@@ -1,0 +1,31 @@
+{
+  "status": "PREPARED_NOT_EXECUTED",
+  "scripts": [
+    {
+      "path": "verify-samuel-reader.mjs",
+      "sha256": "bc95e2fc5aa2917f3b3fd41372ecbaa0ce426317e0c26161ae114bf1f3515c22",
+      "bytes": 18443,
+      "syntax_check_exit": 0
+    },
+    {
+      "path": "check-source-to-html.mjs",
+      "sha256": "c0b396282030cccc06a4a26e209b7c94f5554e2313b96bd54bdec2e807fa2334",
+      "bytes": 7782,
+      "syntax_check_exit": 0
+    },
+    {
+      "path": "check-offline.mjs",
+      "sha256": "b098f18d677d890481563670b737bcd75398d9a10e467ad8745b62f05a15ed65",
+      "bytes": 23600,
+      "syntax_check_exit": 0
+    },
+    {
+      "path": "capture-samuel-chart.mjs",
+      "sha256": "1e133e6dc16a213c273030a9c577b95c999a2592aa54e4f9c4537602de07719f",
+      "bytes": 6986,
+      "syntax_check_exit": 0
+    }
+  ],
+  "runtime_blocker": "No current browser executable available; no download/action attempted.",
+  "scope": "Prepared external updated 25\u201328 browser scripts for independent script review; no runtime PASS claimed."
+}

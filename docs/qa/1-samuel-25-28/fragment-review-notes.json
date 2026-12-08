@@ -1,0 +1,58 @@
+{
+  "reviewer": "/root/content_review",
+  "files": {
+    "source/data/1-samuel-audit-25-28.json": {
+      "complete_file_actually_read": true,
+      "first_read_sha256": "c1f89145e3c91548196f0b7da732555f3e89b7113eb0040785e72babdf179e43",
+      "bytes": 31994,
+      "notes": "Read the complete four chapter records, all 106 explicit verse entries and all 30 classifications, including every kind, focus, explanation, cross-reference, status, confidence and source field. Proper distinctions preserve human speech, divine action, prediction and later interpretation. Revised chapter 25 speaker attribution appears correctly. The Nabal earlier-drunkenness phrase needs the narrowly specified correction in finding 03; otherwise no content finding.",
+      "final_decision": "PASS: complete actual content reading and applicable author corrections independently verified; exact final identity is bound in final-file-freeze.json.",
+      "final_sha256": "e721d82594cf6fa202075f901239f980699a4202dd0467f3999f22299ceae16e"
+    },
+    "source/data/research-1-samuel-25-28.json": {
+      "complete_file_actually_read": true,
+      "first_read_sha256": "490c5d7414f277b9b21e69ab9d62792a399a6489f897ae4d188f8c3217405be9",
+      "bytes": 5878,
+      "notes": "Read complete source record, both 68-range support lists, primary locator, all counts and limitations. All 106 assigned and 350 distinct supporting verses have actually been read by this reviewer through the supplied resolver; the full Psalm 56 heading was included. Corpus path, encoding and SHA-256 agree. No false teacher, vidIQ, private archive, original-language, occult mechanism, exact chronology, diagnosis or eternal-destiny claim. Mechanical reconciliation to actual author/reviewer captures will separately bind these reading claims.",
+      "final_decision": "PASS: complete actual content reading and applicable author corrections independently verified; exact final identity is bound in final-file-freeze.json.",
+      "final_sha256": "490c5d7414f277b9b21e69ab9d62792a399a6489f897ae4d188f8c3217405be9"
+    },
+    "source/data/prophecy-1-samuel-25-28.json": {
+      "complete_file_actually_read": true,
+      "first_read_sha256": "860d252341fdb9b0f7c8505efead64a5535902c034eab59e281648f8e907839a",
+      "bytes": 11714,
+      "notes": "Read all nine complete local proposals, primary/supporting references, statuses, source IDs, existing canonical context links and integration cautions. P0721, P0722 and P0723 were actually read from the canonical register. Abigail royal expectation, particular judgment, restraint, prayer, David fear, mistaken Achish expectation and Samuel identification are not relabeled as unqualified new divine prediction. The final chapter 28 judgment and near prediction are retained as actual predictive text. All entries remain proposals; no canonical IDs assigned. Finding 03 also applies to the copied Nabal phrase in PROP-02.",
+      "final_decision": "PASS: complete actual content reading and applicable author corrections independently verified; exact final identity is bound in final-file-freeze.json.",
+      "final_sha256": "e7329a4cf474586eca3a88464830846f1659fd98ec72603e0489768c902f777d"
+    },
+    "source/data/artwork-plan-1-samuel-25-28.json": {
+      "complete_file_actually_read": true,
+      "first_read_sha256": "92e79c89c4f9870bb0c20f8577ca6274cf1fb30787979618a8dcceafdf2747a0",
+      "bytes": 8559,
+      "notes": "Read exact style and all four full painting objects, prompts, Scripture anchors, scenes, filenames, captions, alt text, limits and statuses. Abigail appeal is not merged with marriage or massacre. Distant spear display keeps parties separate. Ziklag households avoid a total census and do not glorify later killings. Endor meal keeps disguise, two companions, event sequence and kindness without inventing occult apparatus or theological approval. Finding 04 corrects the speaker of the chapter 26 challenge in duplicated prompt/limit wording. No image produced or accepted.",
+      "final_decision": "PASS: complete actual content reading and applicable author corrections independently verified; exact final identity is bound in final-file-freeze.json.",
+      "final_sha256": "19813e545b71954e24a942b44397dca63ddd39eb893207df2b79e840518d3e20"
+    },
+    "source/data/visuals-1-samuel-25-28.json": {
+      "complete_file_actually_read": true,
+      "first_read_sha256": "8ffa3e8008eae654aa22ac83147548fd24743c4235a63617dd8decbb59870f5a",
+      "bytes": 6308,
+      "notes": "Read all four complete chart plans, every Scripture anchor, caption, placement, type, limit and status. Sequence and speaker labels keep threatened/actual events distinct. Cave/camp comparison retains distinct objects, sleep and divine/human speech. Parallel actions/reports/expectation chart preserves the stated killing to conceal. Prior judgment/repeated sentence/near prediction/fulfillment sequence keeps named battlefield sons, Ishbosheth, unknown mechanism and inquiry context. Every plan explicitly retains shared chartFigure, 130% screen default, horizontal panning and ordinary print dimensions, and remains ungenerated/unaccepted. No content finding.",
+      "final_decision": "PASS: complete actual content reading and applicable author corrections independently verified; exact final identity is bound in final-file-freeze.json.",
+      "final_sha256": "8ffa3e8008eae654aa22ac83147548fd24743c4235a63617dd8decbb59870f5a"
+    }
+  },
+  "artwork_style_exact_global_match": true,
+  "all_planned_artwork_and_chart_statuses": "planned",
+  "no_assets_generated_or_accepted": true,
+  "new_proposals": 9,
+  "canonical_register_links_actually_read": [
+    "P0721",
+    "P0722",
+    "P0723"
+  ],
+  "findings": [
+    "1SA-25-28-REVIEW-03",
+    "1SA-25-28-REVIEW-04"
+  ]
+}

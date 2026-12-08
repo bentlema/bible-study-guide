@@ -1,0 +1,52 @@
+{
+  "scope": "Read-only archive/executable discovery under workspace, temporary, runtime/dependency and cache roots; known repository content and Git objects excluded. Symlinks not followed. No download or browser action.",
+  "roots": [
+    "/workspace",
+    "/tmp",
+    "/opt/codex/browsers",
+    "/opt/codex/runtimes",
+    "/opt/codex/cua_node",
+    "/home/agent/.cache",
+    "/usr/lib/chromium"
+  ],
+  "matches": [
+    {
+      "path": "/opt/codex/runtimes/codex-primary-runtime/dependencies/native/libreoffice-headless/libreoffice/share/config/images_colibre.zip",
+      "bytes": 2956398,
+      "executable": false
+    },
+    {
+      "path": "/opt/codex/cua_node/lib/node_modules/@oai/browser-desktop/scripts/browser-accessibility.wasm.br",
+      "bytes": 3518837,
+      "executable": false
+    },
+    {
+      "path": "/opt/codex/cua_node/lib/node_modules/@oai/cua/dist/lib/js/oai_js_browser/dist/skill/scripts/browser-accessibility.wasm.br",
+      "bytes": 3518837,
+      "executable": false
+    },
+    {
+      "path": "/opt/codex/cua_node/lib/node_modules/playwright-core/lib/server/bidi/bidiChromium.js",
+      "bytes": 6886,
+      "executable": false
+    },
+    {
+      "path": "/opt/codex/cua_node/lib/node_modules/playwright-core/lib/server/chromium/chromium.js",
+      "bytes": 18277,
+      "executable": false
+    },
+    {
+      "path": "/opt/codex/cua_node/lib/node_modules/playwright-core/lib/server/chromium/chromiumSwitches.js",
+      "bytes": 4539,
+      "executable": false
+    },
+    {
+      "root": "/usr/lib/chromium",
+      "available": false,
+      "symlink": "/opt/codex/browsers/chromium"
+    }
+  ],
+  "errors": [
+    "[Errno 13] Permission denied: '/workspace/library-files/lost+found'"
+  ]
+}

@@ -1,0 +1,1563 @@
+{
+  "status": "PASS_AFTER_ONE_MINOR_WORDING_CORRECTION",
+  "reviewer": "/root/live_pr_audit",
+  "reviewed_at_utc": "2026-12-08T17:08:33.180547+00:00",
+  "scope": "Independent actual reading of all six complete new resumption prefixes and complete summary, exact historical suffix and source identity verification. No source edit or browser execution by this reviewer.",
+  "inspected_main": "130cefd6037169a55eb02e8e9c9fa96e87862172",
+  "published_source": "bddee02daca6aff4f8674cc79e7601e107588e7c",
+  "candidate_worktree": "/workspace/scratch/5d982377613b/repository",
+  "candidate_head_before_commit": "bddee02daca6aff4f8674cc79e7601e107588e7c",
+  "prefix_files": [
+    {
+      "path": "docs/CHAPTER-EXPANSION-PRIORITY.md",
+      "bytes": 28376,
+      "sha256": "bdfc4a5b057c390d6c7a7701d54966c5eb55766360979b4a1aef0393d88901d8",
+      "git_blob": "4071e4bb10a9a9e0a834c64ab0766837fbef1e16",
+      "new_prefix_bytes": 2550,
+      "new_prefix_sha256": "ece2c9ff77175c9b23d869de7ed6a43c9c3a28e7050edbafb1a80443ae51d836",
+      "retained_bytes": 25826,
+      "retained_sha256": "6a8b5beda90ac9622bb73d6a74dc93dcac2f6198156f2ce9624eb8285b1c7350",
+      "main_bytes": 21416,
+      "main_sha256": "085e8381b956f8f2958315d4ea7ead81372a10d61e18112fdaa85d0a1fe2adf9",
+      "checks": {
+        "exact_retained_suffix": true,
+        "exact_main_suffix": true,
+        "source_and_starting_main_named": true,
+        "counts_distinguished": true,
+        "runtime_incomplete_explicit": true,
+        "no29_explicit": true,
+        "original_evidence_preserved": true,
+        "later_publication_checks_explicit": true,
+        "separate_gates_preserved": true,
+        "historical_capture_records_preserved": true
+      }
+    },
+    {
+      "path": "docs/PROJECT-CONTEXT.md",
+      "bytes": 92596,
+      "sha256": "1c101b64c47a74582b3bf188ae66f09dcd391d6bb3e3a79ad824d4b81d3c5554",
+      "git_blob": "ac21a650212c1dd3fe7482be33aa94a3e7becb2d",
+      "new_prefix_bytes": 2550,
+      "new_prefix_sha256": "ece2c9ff77175c9b23d869de7ed6a43c9c3a28e7050edbafb1a80443ae51d836",
+      "retained_bytes": 90046,
+      "retained_sha256": "09cad629bec54241fa6bec328f455f10b364963a523ac50805af1a2f75df5b65",
+      "main_bytes": 85636,
+      "main_sha256": "8e85c64c44bbfc972737d2a3539ecd436b9f6e352633a2b25e1dc9e92dd0b5a6",
+      "checks": {
+        "exact_retained_suffix": true,
+        "exact_main_suffix": true,
+        "source_and_starting_main_named": true,
+        "counts_distinguished": true,
+        "runtime_incomplete_explicit": true,
+        "no29_explicit": true,
+        "original_evidence_preserved": true,
+        "later_publication_checks_explicit": true,
+        "separate_gates_preserved": true,
+        "historical_capture_records_preserved": true
+      }
+    },
+    {
+      "path": "docs/STATUS.md",
+      "bytes": 94856,
+      "sha256": "771e6eb3ed4b1e628539f25692662c9600db681b99c8e30caa16e34077caaffb",
+      "git_blob": "a7b19e22e5e3e1c94cafabba8a8fcd3a9a7d5f00",
+      "new_prefix_bytes": 2550,
+      "new_prefix_sha256": "ece2c9ff77175c9b23d869de7ed6a43c9c3a28e7050edbafb1a80443ae51d836",
+      "retained_bytes": 92306,
+      "retained_sha256": "60779e8dfebc21552a5ef18faaf94c007909056fa18d39ff47b52243fcc05585",
+      "main_bytes": 87896,
+      "main_sha256": "fb96bf59e111d127f338b1ad1171b7b3d58513dec007b03b2c42ab39f8f86644",
+      "checks": {
+        "exact_retained_suffix": true,
+        "exact_main_suffix": true,
+        "source_and_starting_main_named": true,
+        "counts_distinguished": true,
+        "runtime_incomplete_explicit": true,
+        "no29_explicit": true,
+        "original_evidence_preserved": true,
+        "later_publication_checks_explicit": true,
+        "separate_gates_preserved": true,
+        "historical_capture_records_preserved": true
+      }
+    },
+    {
+      "path": "docs/WORKFLOW.md",
+      "bytes": 60959,
+      "sha256": "bb532d26db60cb52ef89639122c9a41fb296a040e891ba74c4c88134141a4f85",
+      "git_blob": "122e804b23b6bdf45ee109ce115c600ab613f102",
+      "new_prefix_bytes": 2550,
+      "new_prefix_sha256": "ece2c9ff77175c9b23d869de7ed6a43c9c3a28e7050edbafb1a80443ae51d836",
+      "retained_bytes": 58409,
+      "retained_sha256": "226f77995a47c56894d95a563e6914b110510c372b3723215d096bc4a22d755f",
+      "main_bytes": 53999,
+      "main_sha256": "5178c929875ce2bbd1c8bbb22f6a3c365e16060cc0167706df0fa99d8a0bdb0f",
+      "checks": {
+        "exact_retained_suffix": true,
+        "exact_main_suffix": true,
+        "source_and_starting_main_named": true,
+        "counts_distinguished": true,
+        "runtime_incomplete_explicit": true,
+        "no29_explicit": true,
+        "original_evidence_preserved": true,
+        "later_publication_checks_explicit": true,
+        "separate_gates_preserved": true,
+        "historical_capture_records_preserved": true
+      }
+    },
+    {
+      "path": "docs/handoffs/00-coordination.md",
+      "bytes": 235424,
+      "sha256": "754c4cb1c53a3c1e2cb976b4215fa4ed2ebd65a8fb9961a9779e6d78b3836074",
+      "git_blob": "e19d5680ca11e92ac44aad322ac0a0aa63e84bcb",
+      "new_prefix_bytes": 2553,
+      "new_prefix_sha256": "233d6d56b2a235fef2af668769841e00343855e4ad4522f8801227da719c622e",
+      "retained_bytes": 232871,
+      "retained_sha256": "fbd782460712bab6b202586036eda37111e26f2634f45b60784baa8f9d2e34f4",
+      "main_bytes": 221530,
+      "main_sha256": "8bda5e0cea193a96d0d85ab755b3c69dfbf7d24f7ccac02066ca45770179e758",
+      "checks": {
+        "exact_retained_suffix": true,
+        "exact_main_suffix": true,
+        "source_and_starting_main_named": true,
+        "counts_distinguished": true,
+        "runtime_incomplete_explicit": true,
+        "no29_explicit": true,
+        "original_evidence_preserved": true,
+        "later_publication_checks_explicit": true,
+        "separate_gates_preserved": true,
+        "historical_capture_records_preserved": true
+      }
+    },
+    {
+      "path": "source/PROJECT-PLAN.md",
+      "bytes": 44915,
+      "sha256": "4558e851ca52936d4f6ecfc43e7ef4a33b7589f0c471ab741e980f5a3e5b8ee7",
+      "git_blob": "9f3ba7857cce534c555358185127acb0fcbf62be",
+      "new_prefix_bytes": 2558,
+      "new_prefix_sha256": "b5f5171a7c1b47ca4239b11936d96793dcdf9ac9e7515e0faab707d0f653a0d1",
+      "retained_bytes": 42357,
+      "retained_sha256": "6da76531b31e45188abc6b47060a34bc527b1de68f8c14188a6fcdf127af5909",
+      "main_bytes": 37891,
+      "main_sha256": "36f26e60285e5ba90868cabb4b33aae72eca3f22cf82e80c3f23d470ba2213a4",
+      "checks": {
+        "exact_retained_suffix": true,
+        "exact_main_suffix": true,
+        "source_and_starting_main_named": true,
+        "counts_distinguished": true,
+        "runtime_incomplete_explicit": true,
+        "no29_explicit": true,
+        "original_evidence_preserved": true,
+        "later_publication_checks_explicit": true,
+        "separate_gates_preserved": true,
+        "historical_capture_records_preserved": true
+      }
+    }
+  ],
+  "summary": {
+    "path": "docs/qa/1-samuel-25-28/resumption/summary.json",
+    "bytes": 3487,
+    "sha256": "735d6bc89129ed890831ad76abb503217636ca05b8bcf1e9bac117e820d21da9",
+    "git_blob": "c1ea6ad5bc7c3a37e4e409aa864af8f295fdffbc",
+    "complete_content_read": true,
+    "corrected_pending_readback": "To be rechecked after actual publication; no edits made in retained workspace."
+  },
+  "findings": [
+    {
+      "id": "CONTINUITY-RESUME-001",
+      "severity": "minor",
+      "file": "docs/qa/1-samuel-25-28/resumption/summary.json",
+      "field": "current_retained_inventory.all_original_bytes_retained",
+      "original_summary_sha256": "365c2cda8eef843cf17035c4a2767bea13a92e476af82edfa3eea5d1350798ca",
+      "original_text": "Rechecked after actual publication; no edits made in retained workspace.",
+      "finding": "Past-tense wording prematurely implied post-publication preservation readback, while integration was still uncommitted.",
+      "requested_change": "State the post-publication check as pending.",
+      "corrected_text": "To be rechecked after actual publication; no edits made in retained workspace.",
+      "corrected_by": "/root",
+      "independently_verified_by": "/root/live_pr_audit",
+      "status": "resolved"
+    }
+  ],
+  "unresolved_findings": [],
+  "source_acceptance": {
+    "original_author": "/root/author",
+    "original_reviewer": "/root/content_review",
+    "continuation_content_reviewer": "/root/retained_content_review",
+    "ten_files_exact": true,
+    "source_reviews_unchanged": true,
+    "files": [
+      {
+        "path": "docs/handoffs/09-1-samuel.md",
+        "bytes": 74912,
+        "git_blob": "f82676919c387ae9acceba05748c3ab28d85cd44",
+        "sha256": "cb26dc67ff1c46d44b1f7a4049dfb8a18361b678afde56794b80f50f848276d3",
+        "published_source_byte_equal": true
+      },
+      {
+        "path": "source/1-samuel-chapters/25.md",
+        "bytes": 21444,
+        "git_blob": "eaac4800fbf85badd9d20e0802e647e836c09d4e",
+        "sha256": "445dfce0018a8bc5264d7a3514f1b193757b784316cae683d896960b3d8c71c6",
+        "published_source_byte_equal": true
+      },
+      {
+        "path": "source/1-samuel-chapters/26.md",
+        "bytes": 20260,
+        "git_blob": "b23fd89bd3ce8b1aa3caa3e5d084bb1a5221c6ce",
+        "sha256": "a9fc6f5a5cc6f415852755991807fb33c31bea2150087ef0c748d09537546ac7",
+        "published_source_byte_equal": true
+      },
+      {
+        "path": "source/1-samuel-chapters/27.md",
+        "bytes": 20622,
+        "git_blob": "41e5c5e287fcde997fe2960df6aca4d7cb853f3c",
+        "sha256": "96e15ca6c362b49c2ae26811a3546aeb84e8d8b3eff66ff22724195c40b745a6",
+        "published_source_byte_equal": true
+      },
+      {
+        "path": "source/1-samuel-chapters/28.md",
+        "bytes": 21823,
+        "git_blob": "861af0cec6b1c12872ecdc52ac44139b62cdc985",
+        "sha256": "f70bb2b74bba9b4b81a3a73c263569470c2aa31a1f3a9e3c54ea9095eec3ef3e",
+        "published_source_byte_equal": true
+      },
+      {
+        "path": "source/data/1-samuel-audit-25-28.json",
+        "bytes": 32030,
+        "git_blob": "2511ba51ed66f2977757e5032b875488b6457926",
+        "sha256": "e721d82594cf6fa202075f901239f980699a4202dd0467f3999f22299ceae16e",
+        "published_source_byte_equal": true
+      },
+      {
+        "path": "source/data/artwork-plan-1-samuel-25-28.json",
+        "bytes": 8575,
+        "git_blob": "5cd34d81912d6c453473faa499fb4fedddba0845",
+        "sha256": "19813e545b71954e24a942b44397dca63ddd39eb893207df2b79e840518d3e20",
+        "published_source_byte_equal": true
+      },
+      {
+        "path": "source/data/prophecy-1-samuel-25-28.json",
+        "bytes": 11750,
+        "git_blob": "deeb6996830e80d47b44b8af6d6a61a7385f6e93",
+        "sha256": "e7329a4cf474586eca3a88464830846f1659fd98ec72603e0489768c902f777d",
+        "published_source_byte_equal": true
+      },
+      {
+        "path": "source/data/research-1-samuel-25-28.json",
+        "bytes": 5878,
+        "git_blob": "f6fbcfce200a1afcc5bbe7a9ea6cbe3ed7b98a8e",
+        "sha256": "490c5d7414f277b9b21e69ab9d62792a399a6489f897ae4d188f8c3217405be9",
+        "published_source_byte_equal": true
+      },
+      {
+        "path": "source/data/visuals-1-samuel-25-28.json",
+        "bytes": 6308,
+        "git_blob": "bdddb280b3e8c2b34b155a19f66a7168e9356fbb",
+        "sha256": "8ffa3e8008eae654aa22ac83147548fd24743c4235a63617dd8decbb59870f5a",
+        "published_source_byte_equal": true
+      }
+    ]
+  },
+  "transfer_preservation": {
+    "files": 160,
+    "unchanged": 154,
+    "additive_prefix_only": 6,
+    "records": [
+      {
+        "path": "Exodus-Study.html",
+        "retained_sha256": "a521e28647329df89949c4d40124373cbb2fc26c7d3a4f80b1964bb6b6993518",
+        "candidate_sha256": "a521e28647329df89949c4d40124373cbb2fc26c7d3a4f80b1964bb6b6993518",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "Genesis-Study.html",
+        "retained_sha256": "9b32e90a01599f13e1f77a79a33151824ceab7840b6d09c408291bb616773951",
+        "candidate_sha256": "9b32e90a01599f13e1f77a79a33151824ceab7840b6d09c408291bb616773951",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "Leviticus-Study.html",
+        "retained_sha256": "645eb1f69041cdd31b6a2064e72a9b48e5e25815c540fb212e0c7c9add460113",
+        "candidate_sha256": "645eb1f69041cdd31b6a2064e72a9b48e5e25815c540fb212e0c7c9add460113",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "README.html",
+        "retained_sha256": "095b5d1712b6cc14afd877f5385c23752ae0ceef988feddb187f856c5d8158fe",
+        "candidate_sha256": "095b5d1712b6cc14afd877f5385c23752ae0ceef988feddb187f856c5d8158fe",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "README.md",
+        "retained_sha256": "15991fb70af0093dd84ca28b5843b1a110c4e32de41ba88b4eff3c58caca9033",
+        "candidate_sha256": "15991fb70af0093dd84ca28b5843b1a110c4e32de41ba88b4eff3c58caca9033",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "assets/guide-data.js",
+        "retained_sha256": "8846386546dc411518823881f14648ebee00ad834cf207c7c1f866d2b460ecb9",
+        "candidate_sha256": "8846386546dc411518823881f14648ebee00ad834cf207c7c1f866d2b460ecb9",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "docs/CHAPTER-EXPANSION-PRIORITY.md",
+        "retained_sha256": "6a8b5beda90ac9622bb73d6a74dc93dcac2f6198156f2ce9624eb8285b1c7350",
+        "candidate_sha256": "bdfc4a5b057c390d6c7a7701d54966c5eb55766360979b4a1aef0393d88901d8",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": false,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "docs/CHAPTER-STUDIES.md",
+        "retained_sha256": "75ea2ed82118d4a62c4d89a67f8d6e3157394f47be0e3e47552caea70651a71e",
+        "candidate_sha256": "75ea2ed82118d4a62c4d89a67f8d6e3157394f47be0e3e47552caea70651a71e",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "docs/PROJECT-CONTEXT.md",
+        "retained_sha256": "09cad629bec54241fa6bec328f455f10b364963a523ac50805af1a2f75df5b65",
+        "candidate_sha256": "1c101b64c47a74582b3bf188ae66f09dcd391d6bb3e3a79ad824d4b81d3c5554",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": false,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "docs/STATUS.md",
+        "retained_sha256": "60779e8dfebc21552a5ef18faaf94c007909056fa18d39ff47b52243fcc05585",
+        "candidate_sha256": "771e6eb3ed4b1e628539f25692662c9600db681b99c8e30caa16e34077caaffb",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": false,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "docs/WORKFLOW.md",
+        "retained_sha256": "226f77995a47c56894d95a563e6914b110510c372b3723215d096bc4a22d755f",
+        "candidate_sha256": "bb532d26db60cb52ef89639122c9a41fb296a040e891ba74c4c88134141a4f85",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": false,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "docs/handoffs/00-coordination.md",
+        "retained_sha256": "fbd782460712bab6b202586036eda37111e26f2634f45b60784baa8f9d2e34f4",
+        "candidate_sha256": "754c4cb1c53a3c1e2cb976b4215fa4ed2ebd65a8fb9961a9779e6d78b3836074",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": false,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "docs/handoffs/Bible-Study-Guide-After-1-Samuel-25-28-Review.txt",
+        "retained_sha256": "01dd58134a3fff0f6b80ca43a3b1eabd1fc97ff507fbb2da9e3196f89a036762",
+        "candidate_sha256": "01dd58134a3fff0f6b80ca43a3b1eabd1fc97ff507fbb2da9e3196f89a036762",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "docs/qa/1-samuel-25-28/MACOS-OFFLINE-VERIFICATION.md",
+        "retained_sha256": "6fe64a0ce89456c67c52a5ab7641fbfdfea43d5dff3eebc866d9b2d2ab1d498d",
+        "candidate_sha256": "6fe64a0ce89456c67c52a5ab7641fbfdfea43d5dff3eebc866d9b2d2ab1d498d",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "docs/qa/1-samuel-25-28/advertised-refs-initial.json",
+        "retained_sha256": "b63e42e6b96717b87d5664b1ab124e2cba8eccf81256d040e83b8dcc6fa402a4",
+        "candidate_sha256": "b63e42e6b96717b87d5664b1ab124e2cba8eccf81256d040e83b8dcc6fa402a4",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "docs/qa/1-samuel-25-28/author-validation-binding.json",
+        "retained_sha256": "3381f1e9e7c869b973a3f924c39c258a321946d5d210d33ca9a1d430520c6076",
+        "candidate_sha256": "3381f1e9e7c869b973a3f924c39c258a321946d5d210d33ca9a1d430520c6076",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "docs/qa/1-samuel-25-28/author/assigned-25-28.json",
+        "retained_sha256": "62add43d9440ae70571e48c73f7cacb56b50180a189328ade8647a0c1d453578",
+        "candidate_sha256": "62add43d9440ae70571e48c73f7cacb56b50180a189328ade8647a0c1d453578",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "docs/qa/1-samuel-25-28/author/committed-source-readback.json",
+        "retained_sha256": "e542b6e4b8d48e20b12fc6c907a2595bc6740af06afe1af2d20f80259a4faecd",
+        "candidate_sha256": "e542b6e4b8d48e20b12fc6c907a2595bc6740af06afe1af2d20f80259a4faecd",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "docs/qa/1-samuel-25-28/author/continuity-read-scope.json",
+        "retained_sha256": "950e3a8c02be25d2f0aa59f6a9fdc0f6ec9007c1012528f0e5a1816698f992ac",
+        "candidate_sha256": "950e3a8c02be25d2f0aa59f6a9fdc0f6ec9007c1012528f0e5a1816698f992ac",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "docs/qa/1-samuel-25-28/author/final-source-readback-before-review.json",
+        "retained_sha256": "1e791fe75185c2c2807ecba0085909041c76e04bb4642779a939d8540b1c050d",
+        "candidate_sha256": "1e791fe75185c2c2807ecba0085909041c76e04bb4642779a939d8540b1c050d",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "docs/qa/1-samuel-25-28/author/read-passages.mjs",
+        "retained_sha256": "50ae5abef83dbd2ff660e23e0dc6b306a2ef6ae1f5dfcc3af1784c32f8fabc93",
+        "candidate_sha256": "50ae5abef83dbd2ff660e23e0dc6b306a2ef6ae1f5dfcc3af1784c32f8fabc93",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "docs/qa/1-samuel-25-28/author/reading-manifest.json",
+        "retained_sha256": "d4ab80978fd155aa57c304a63149b08bb705cfc915887f3390e6cce575ee055f",
+        "candidate_sha256": "d4ab80978fd155aa57c304a63149b08bb705cfc915887f3390e6cce575ee055f",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "docs/qa/1-samuel-25-28/author/supporting-25.json",
+        "retained_sha256": "fe389bea7a2bc584eee3e25084a1d6b3d3179bf40b9a9aefc61f8c1d1ffa6ed1",
+        "candidate_sha256": "fe389bea7a2bc584eee3e25084a1d6b3d3179bf40b9a9aefc61f8c1d1ffa6ed1",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "docs/qa/1-samuel-25-28/author/supporting-26.json",
+        "retained_sha256": "6241b4925663e86237c4a8035282d9e4a40ebb4b0b1b6024a063ec8a78a85b66",
+        "candidate_sha256": "6241b4925663e86237c4a8035282d9e4a40ebb4b0b1b6024a063ec8a78a85b66",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "docs/qa/1-samuel-25-28/author/supporting-27.json",
+        "retained_sha256": "73f76906f0e83830a967d8b0829dce75cd90f60f13095aae21281d7eaf30554a",
+        "candidate_sha256": "73f76906f0e83830a967d8b0829dce75cd90f60f13095aae21281d7eaf30554a",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "docs/qa/1-samuel-25-28/author/supporting-28-prophet.json",
+        "retained_sha256": "ff8388ddc5d4b0184794f32295d48de4b918bbd8bb7bc88f5213e6521c02b0d3",
+        "candidate_sha256": "ff8388ddc5d4b0184794f32295d48de4b918bbd8bb7bc88f5213e6521c02b0d3",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "docs/qa/1-samuel-25-28/author/supporting-28.json",
+        "retained_sha256": "9a20fe59587b7b011d96b9dd7dafcdaa06810f6fc8fdb72636e31aaa9f8426ac",
+        "candidate_sha256": "9a20fe59587b7b011d96b9dd7dafcdaa06810f6fc8fdb72636e31aaa9f8426ac",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "docs/qa/1-samuel-25-28/author/validation-corrected-console.json",
+        "retained_sha256": "2a9abb2570a7f8c3d7afd0734505607fc678a38c8ec2007ff3c21a5ae1476a6b",
+        "candidate_sha256": "2a9abb2570a7f8c3d7afd0734505607fc678a38c8ec2007ff3c21a5ae1476a6b",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "docs/qa/1-samuel-25-28/author/validation-corrected/pilot-1-samuel-25-28.json",
+        "retained_sha256": "2a9abb2570a7f8c3d7afd0734505607fc678a38c8ec2007ff3c21a5ae1476a6b",
+        "candidate_sha256": "2a9abb2570a7f8c3d7afd0734505607fc678a38c8ec2007ff3c21a5ae1476a6b",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "docs/qa/1-samuel-25-28/author/validation-final-source/pilot-1-samuel-25-28.json",
+        "retained_sha256": "55818c484d08739d96a30179fbb037b70b028ccf2abc7a9725253d2c50ab83c3",
+        "candidate_sha256": "55818c484d08739d96a30179fbb037b70b028ccf2abc7a9725253d2c50ab83c3",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "docs/qa/1-samuel-25-28/author/validation-initial/pilot-1-samuel-25-28.json",
+        "retained_sha256": "96ebee8231abb38f5f6640bca7b7e3b96cb309e5bc2f6509f21e8980768be516",
+        "candidate_sha256": "96ebee8231abb38f5f6640bca7b7e3b96cb309e5bc2f6509f21e8980768be516",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "docs/qa/1-samuel-25-28/bind-runtime-inputs.py",
+        "retained_sha256": "5df52fcd2330e476553c284191a5c65ec3c052153b7e5c070f6f5c4ce7b67e78",
+        "candidate_sha256": "5df52fcd2330e476553c284191a5c65ec3c052153b7e5c070f6f5c4ce7b67e78",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "docs/qa/1-samuel-25-28/bound-files.json",
+        "retained_sha256": "7f70c6298815e65217e28ace2e8ad41155370ec84a85fd4f0547446d8c4df718",
+        "candidate_sha256": "7f70c6298815e65217e28ace2e8ad41155370ec84a85fd4f0547446d8c4df718",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "docs/qa/1-samuel-25-28/browser-discovery.json",
+        "retained_sha256": "1fdbfc456e90bf334fa5a3e7373646e31075d47667cb83ff77613c26b9c44955",
+        "candidate_sha256": "1fdbfc456e90bf334fa5a3e7373646e31075d47667cb83ff77613c26b9c44955",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "docs/qa/1-samuel-25-28/candidate-count-reconciliation.json",
+        "retained_sha256": "8403c2fbbd2cc1b27f823124bed5ec2a4d837900dc43aff3ed521aa87d1ad9ee",
+        "candidate_sha256": "8403c2fbbd2cc1b27f823124bed5ec2a4d837900dc43aff3ed521aa87d1ad9ee",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "docs/qa/1-samuel-25-28/candidate-preservation.json",
+        "retained_sha256": "09166f8af11b1543a313f52a3e22893038bbbbe108f8d34262859b21054b54b6",
+        "candidate_sha256": "09166f8af11b1543a313f52a3e22893038bbbbe108f8d34262859b21054b54b6",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "docs/qa/1-samuel-25-28/candidate-reader-status-before-static.json",
+        "retained_sha256": "b693a9b0cab58189ae59bc866e475d6a907d956fcbda9cce4e316dc4e57af36d",
+        "candidate_sha256": "b693a9b0cab58189ae59bc866e475d6a907d956fcbda9cce4e316dc4e57af36d",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "docs/qa/1-samuel-25-28/candidate-static-input-identities.json",
+        "retained_sha256": "cc9feaca058d192c69d17076d9e7602abcbdf75550048131767a5df713842924",
+        "candidate_sha256": "cc9feaca058d192c69d17076d9e7602abcbdf75550048131767a5df713842924",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "docs/qa/1-samuel-25-28/candidate-static-reader.json",
+        "retained_sha256": "4a47d9167b3bc0fec57c22b97867744d2cc19eb1e278d6beee8b8173e0176a99",
+        "candidate_sha256": "4a47d9167b3bc0fec57c22b97867744d2cc19eb1e278d6beee8b8173e0176a99",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "docs/qa/1-samuel-25-28/candidate-static-verification-summary.json",
+        "retained_sha256": "c8e67e9c39c90ca27c42b4a1cc4dda31e09995b95fd03a9c716bbddc0319acf6",
+        "candidate_sha256": "c8e67e9c39c90ca27c42b4a1cc4dda31e09995b95fd03a9c716bbddc0319acf6",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "docs/qa/1-samuel-25-28/candidate-whitespace-review.json",
+        "retained_sha256": "2b6d48cea7de816250ff0595bc00d5a43f10bd473af78879a71ffc8fbc15e54c",
+        "candidate_sha256": "2b6d48cea7de816250ff0595bc00d5a43f10bd473af78879a71ffc8fbc15e54c",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "docs/qa/1-samuel-25-28/capture-samuel-chart.mjs",
+        "retained_sha256": "6c6809ad3f43d20b1541c96835468219299d471bce180078abaff86cfa9eb0f5",
+        "candidate_sha256": "6c6809ad3f43d20b1541c96835468219299d471bce180078abaff86cfa9eb0f5",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "docs/qa/1-samuel-25-28/chapter-25-first-review.json",
+        "retained_sha256": "36c36e4500e3e6632c9d83df7a5bd15f079751545b2dab3ce2e701853732e982",
+        "candidate_sha256": "36c36e4500e3e6632c9d83df7a5bd15f079751545b2dab3ce2e701853732e982",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "docs/qa/1-samuel-25-28/chapter-25-verified-revision.diff",
+        "retained_sha256": "3259aa1611299b217a82f937c35f8b5fd85f48f6cc3cd5f1df34cc7e1664e43d",
+        "candidate_sha256": "3259aa1611299b217a82f937c35f8b5fd85f48f6cc3cd5f1df34cc7e1664e43d",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "docs/qa/1-samuel-25-28/chapter-26-citation-correction.diff",
+        "retained_sha256": "7d7a42c4603d385dd3ad899b65d11d3914a9763bd871326b23c0287bbd4e8253",
+        "candidate_sha256": "7d7a42c4603d385dd3ad899b65d11d3914a9763bd871326b23c0287bbd4e8253",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "docs/qa/1-samuel-25-28/chapter-26-first-review.json",
+        "retained_sha256": "6401b46923bda312aa4e6fed8fabd490fa1bc8d90da0afb8dd8fa8c9be792c30",
+        "candidate_sha256": "6401b46923bda312aa4e6fed8fabd490fa1bc8d90da0afb8dd8fa8c9be792c30",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "docs/qa/1-samuel-25-28/chapter-27-first-review.json",
+        "retained_sha256": "2bf93148cfc092e2678ee354f1e0dd38c8f9146050c40b8197e602cea0084c47",
+        "candidate_sha256": "2bf93148cfc092e2678ee354f1e0dd38c8f9146050c40b8197e602cea0084c47",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "docs/qa/1-samuel-25-28/chapter-27-verified-revision.diff",
+        "retained_sha256": "2a4b71807a207db9967d0cf8a40e5da59e2152ddc97ad8c7e57b33b7c390a3a6",
+        "candidate_sha256": "2a4b71807a207db9967d0cf8a40e5da59e2152ddc97ad8c7e57b33b7c390a3a6",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "docs/qa/1-samuel-25-28/chapter-28-first-review.json",
+        "retained_sha256": "85b3fc076d6c513ed5e1a47639f4c515ea315f406572c0b7aec90ecc86412107",
+        "candidate_sha256": "85b3fc076d6c513ed5e1a47639f4c515ea315f406572c0b7aec90ecc86412107",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "docs/qa/1-samuel-25-28/check-offline.mjs",
+        "retained_sha256": "eff3a6f1b98c362e076ee33e0cc9160946aed7c41948155d964c1c2908d0b17d",
+        "candidate_sha256": "eff3a6f1b98c362e076ee33e0cc9160946aed7c41948155d964c1c2908d0b17d",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "docs/qa/1-samuel-25-28/check-preservation.py",
+        "retained_sha256": "ab893c435555da7dc22c49d1c1add7158527cdc9a66eb151dd7ad3ff7a83bfcc",
+        "candidate_sha256": "ab893c435555da7dc22c49d1c1add7158527cdc9a66eb151dd7ad3ff7a83bfcc",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "docs/qa/1-samuel-25-28/check-source-to-html.mjs",
+        "retained_sha256": "d68398a8b40d22910797f98894c1c42aca5da14e702b51e37fd29d1c88def3e9",
+        "candidate_sha256": "d68398a8b40d22910797f98894c1c42aca5da14e702b51e37fd29d1c88def3e9",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "docs/qa/1-samuel-25-28/check-static-reader.mjs",
+        "retained_sha256": "38491987e168a91f8eb519857c2d9f986b6759421c825664c92151406870eb89",
+        "candidate_sha256": "38491987e168a91f8eb519857c2d9f986b6759421c825664c92151406870eb89",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "docs/qa/1-samuel-25-28/citation-correction-verification.json",
+        "retained_sha256": "f2536a8bb7587fc4d1ffb0125946b6b39b6db59d2fd6712e91059fbf2bf76e68",
+        "candidate_sha256": "f2536a8bb7587fc4d1ffb0125946b6b39b6db59d2fd6712e91059fbf2bf76e68",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "docs/qa/1-samuel-25-28/committed-source-readback.json",
+        "retained_sha256": "df9d04726dc35b3d7feff33358482a09e4a7c618d4b91789c1faa1e8586a7a13",
+        "candidate_sha256": "df9d04726dc35b3d7feff33358482a09e4a7c618d4b91789c1faa1e8586a7a13",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "docs/qa/1-samuel-25-28/continuity-reading-identities.json",
+        "retained_sha256": "2f44034a8bf5234c7b0ddb0d8c4235d1d69f8bd9675543a87d65bce34b7e5e68",
+        "candidate_sha256": "2f44034a8bf5234c7b0ddb0d8c4235d1d69f8bd9675543a87d65bce34b7e5e68",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "docs/qa/1-samuel-25-28/coordination-complete-reading.json",
+        "retained_sha256": "22b28ac743fd32028fb7f85058780344f772639a46e61d5c13e890c1b18d455e",
+        "candidate_sha256": "22b28ac743fd32028fb7f85058780344f772639a46e61d5c13e890c1b18d455e",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "docs/qa/1-samuel-25-28/coordinator-continuity-prefix-identities.json",
+        "retained_sha256": "918b2f0d0c8d2f6c01baa88ac0dbe91bd9bb0ae6415a5aad7794ee3a6511c295",
+        "candidate_sha256": "918b2f0d0c8d2f6c01baa88ac0dbe91bd9bb0ae6415a5aad7794ee3a6511c295",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "docs/qa/1-samuel-25-28/coordinator-ownership-before-editing.json",
+        "retained_sha256": "68eea28b9fc89096dbe116783cecb4c1cdc7576ffa2f8803dc61d6c3324fed38",
+        "candidate_sha256": "68eea28b9fc89096dbe116783cecb4c1cdc7576ffa2f8803dc61d6c3324fed38",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "docs/qa/1-samuel-25-28/coordinator-validation-binding.json",
+        "retained_sha256": "ac5886a7b4d641cc7ac8490983e495b1e53c6e36cfb71c8e0d1e98364f70d464",
+        "candidate_sha256": "ac5886a7b4d641cc7ac8490983e495b1e53c6e36cfb71c8e0d1e98364f70d464",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "docs/qa/1-samuel-25-28/declared-reading-reconciliation.json",
+        "retained_sha256": "bb8131892218b97e8f0e65c0066a590ebd2d2631d6074fa488aa15a016373dac",
+        "candidate_sha256": "bb8131892218b97e8f0e65c0066a590ebd2d2631d6074fa488aa15a016373dac",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "docs/qa/1-samuel-25-28/evidence-copy-identities.json",
+        "retained_sha256": "1f9ea20eddf8be581c57b8c8e8fd2e2a8ae8fa23e5bfc4be1eb5644f45f77f94",
+        "candidate_sha256": "1f9ea20eddf8be581c57b8c8e8fd2e2a8ae8fa23e5bfc4be1eb5644f45f77f94",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "docs/qa/1-samuel-25-28/final-file-freeze.json",
+        "retained_sha256": "cbbe32147bf1ffcdc57ddbc1ab38d37c372811b2ec04f579361226ef04b9540a",
+        "candidate_sha256": "cbbe32147bf1ffcdc57ddbc1ab38d37c372811b2ec04f579361226ef04b9540a",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "docs/qa/1-samuel-25-28/finding-01.json",
+        "retained_sha256": "ea7757a0713e9eb86283a5927b83ad8094cd1863692ad9ccd6bc6e03bea6dd4c",
+        "candidate_sha256": "ea7757a0713e9eb86283a5927b83ad8094cd1863692ad9ccd6bc6e03bea6dd4c",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "docs/qa/1-samuel-25-28/finding-02.json",
+        "retained_sha256": "bb35414d6721a9954980cb0148a06d77aaeba8d0e730eccb470fbe16d31cfdab",
+        "candidate_sha256": "bb35414d6721a9954980cb0148a06d77aaeba8d0e730eccb470fbe16d31cfdab",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "docs/qa/1-samuel-25-28/finding-03-1-samuel-audit-25-28.json.diff",
+        "retained_sha256": "cc21eac23d7978e338d779d569cad656aee98a26426e370cc90683beb0f85be1",
+        "candidate_sha256": "cc21eac23d7978e338d779d569cad656aee98a26426e370cc90683beb0f85be1",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "docs/qa/1-samuel-25-28/finding-03-prophecy-1-samuel-25-28.json.diff",
+        "retained_sha256": "b5e9ffb21a67cbf7662d52f14a94abeee5d88bb88872e76b961d76a537bf3398",
+        "candidate_sha256": "b5e9ffb21a67cbf7662d52f14a94abeee5d88bb88872e76b961d76a537bf3398",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "docs/qa/1-samuel-25-28/finding-03.json",
+        "retained_sha256": "5ec2923eeefec4e25f8a68b356a8abee313fa4cb12017619d3b5cdb03d34025d",
+        "candidate_sha256": "5ec2923eeefec4e25f8a68b356a8abee313fa4cb12017619d3b5cdb03d34025d",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "docs/qa/1-samuel-25-28/finding-04-artwork-plan-1-samuel-25-28.json.diff",
+        "retained_sha256": "521542cec33267b8e00bf81f2ae7fc509ed6d9724bdd7f8daba193a78f9d275d",
+        "candidate_sha256": "521542cec33267b8e00bf81f2ae7fc509ed6d9724bdd7f8daba193a78f9d275d",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "docs/qa/1-samuel-25-28/finding-04.json",
+        "retained_sha256": "f89a7f064df47211a1436763208cf4aa186425293f3c8205a2197496e5a39c3f",
+        "candidate_sha256": "f89a7f064df47211a1436763208cf4aa186425293f3c8205a2197496e5a39c3f",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "docs/qa/1-samuel-25-28/first-read/09-1-samuel.md",
+        "retained_sha256": "cb26dc67ff1c46d44b1f7a4049dfb8a18361b678afde56794b80f50f848276d3",
+        "candidate_sha256": "cb26dc67ff1c46d44b1f7a4049dfb8a18361b678afde56794b80f50f848276d3",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "docs/qa/1-samuel-25-28/first-read/1-samuel-audit-25-28.json",
+        "retained_sha256": "c1f89145e3c91548196f0b7da732555f3e89b7113eb0040785e72babdf179e43",
+        "candidate_sha256": "c1f89145e3c91548196f0b7da732555f3e89b7113eb0040785e72babdf179e43",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "docs/qa/1-samuel-25-28/first-read/25.md",
+        "retained_sha256": "4e0a39b0ef93c0437aa01848467ed5ec4a8682b00a6979a03f60136fba031088",
+        "candidate_sha256": "4e0a39b0ef93c0437aa01848467ed5ec4a8682b00a6979a03f60136fba031088",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "docs/qa/1-samuel-25-28/first-read/26.md",
+        "retained_sha256": "609298c9e1815912ccfcea5b0153c5597a2ebc94a23df3d0c0f19990ce299681",
+        "candidate_sha256": "609298c9e1815912ccfcea5b0153c5597a2ebc94a23df3d0c0f19990ce299681",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "docs/qa/1-samuel-25-28/first-read/27.md",
+        "retained_sha256": "42a9d69a38bf19b889b1264a0aae73687dc4e9aa1b58f3394d46aae6d18a54ff",
+        "candidate_sha256": "42a9d69a38bf19b889b1264a0aae73687dc4e9aa1b58f3394d46aae6d18a54ff",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "docs/qa/1-samuel-25-28/first-read/28.md",
+        "retained_sha256": "f70bb2b74bba9b4b81a3a73c263569470c2aa31a1f3a9e3c54ea9095eec3ef3e",
+        "candidate_sha256": "f70bb2b74bba9b4b81a3a73c263569470c2aa31a1f3a9e3c54ea9095eec3ef3e",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "docs/qa/1-samuel-25-28/first-read/artwork-plan-1-samuel-25-28.json",
+        "retained_sha256": "92e79c89c4f9870bb0c20f8577ca6274cf1fb30787979618a8dcceafdf2747a0",
+        "candidate_sha256": "92e79c89c4f9870bb0c20f8577ca6274cf1fb30787979618a8dcceafdf2747a0",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "docs/qa/1-samuel-25-28/first-read/prophecy-1-samuel-25-28.json",
+        "retained_sha256": "860d252341fdb9b0f7c8505efead64a5535902c034eab59e281648f8e907839a",
+        "candidate_sha256": "860d252341fdb9b0f7c8505efead64a5535902c034eab59e281648f8e907839a",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "docs/qa/1-samuel-25-28/first-read/research-1-samuel-25-28.json",
+        "retained_sha256": "490c5d7414f277b9b21e69ab9d62792a399a6489f897ae4d188f8c3217405be9",
+        "candidate_sha256": "490c5d7414f277b9b21e69ab9d62792a399a6489f897ae4d188f8c3217405be9",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "docs/qa/1-samuel-25-28/first-read/visuals-1-samuel-25-28.json",
+        "retained_sha256": "8ffa3e8008eae654aa22ac83147548fd24743c4235a63617dd8decbb59870f5a",
+        "candidate_sha256": "8ffa3e8008eae654aa22ac83147548fd24743c4235a63617dd8decbb59870f5a",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "docs/qa/1-samuel-25-28/fragment-review-notes.json",
+        "retained_sha256": "b6db6e5718b1555bf84776c1835295cd2cd6adab4ce7ecdc290c95d5bded2242",
+        "candidate_sha256": "b6db6e5718b1555bf84776c1835295cd2cd6adab4ce7ecdc290c95d5bded2242",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "docs/qa/1-samuel-25-28/handoff-prefix-first-read.md",
+        "retained_sha256": "15af9e3ca05d39c84853775bbb8ae65f8e713e94d87b57a3b630ce443ccf5edc",
+        "candidate_sha256": "15af9e3ca05d39c84853775bbb8ae65f8e713e94d87b57a3b630ce443ccf5edc",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "docs/qa/1-samuel-25-28/handoff-review.json",
+        "retained_sha256": "e60e6baf5058391f59abf2aeaa7c2909a302ccf7856754f9853b9dbbdc62db8d",
+        "candidate_sha256": "e60e6baf5058391f59abf2aeaa7c2909a302ccf7856754f9853b9dbbdc62db8d",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "docs/qa/1-samuel-25-28/html-review-tests.json",
+        "retained_sha256": "496964916b1faf3b03dc4931b9859c43f07ce0a0cd5b8947599ad081b47159e3",
+        "candidate_sha256": "496964916b1faf3b03dc4931b9859c43f07ce0a0cd5b8947599ad081b47159e3",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "docs/qa/1-samuel-25-28/independent-review.json",
+        "retained_sha256": "8501d25375ee91f381be6fc61a7af471704a740ff7372d24e9c485befc967a6e",
+        "candidate_sha256": "8501d25375ee91f381be6fc61a7af471704a740ff7372d24e9c485befc967a6e",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "docs/qa/1-samuel-25-28/initial-inspection.json",
+        "retained_sha256": "3b5e34475a5ea539771d7d59be1a8d87530bd30380a146240d7b115585f40589",
+        "candidate_sha256": "3b5e34475a5ea539771d7d59be1a8d87530bd30380a146240d7b115585f40589",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "docs/qa/1-samuel-25-28/initial-release-validation.json",
+        "retained_sha256": "3df009f19ab6b94f9a31c2b725c0dafbbf85f5c8c3e00fb815fa754e666113d0",
+        "candidate_sha256": "3df009f19ab6b94f9a31c2b725c0dafbbf85f5c8c3e00fb815fa754e666113d0",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "docs/qa/1-samuel-25-28/initial-release-validator-output.json",
+        "retained_sha256": "af16722d0eb43d646794b8ddd5c89e12aef45331a3184a767efa6bcf2a8a0e5b",
+        "candidate_sha256": "af16722d0eb43d646794b8ddd5c89e12aef45331a3184a767efa6bcf2a8a0e5b",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "docs/qa/1-samuel-25-28/initial-tree-readback.json",
+        "retained_sha256": "e47725a5cae759efc1fa1f3e8b247f7f24f61e85de21e737d3e4ba0359aee440",
+        "candidate_sha256": "e47725a5cae759efc1fa1f3e8b247f7f24f61e85de21e737d3e4ba0359aee440",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "docs/qa/1-samuel-25-28/live-audit-summary.json",
+        "retained_sha256": "6b3dcce97b8667ab0ee84f9764a4e1f7249777e7e24d04c30c65a35bfb53e100",
+        "candidate_sha256": "6b3dcce97b8667ab0ee84f9764a4e1f7249777e7e24d04c30c65a35bfb53e100",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "docs/qa/1-samuel-25-28/live-samuel-branches.json",
+        "retained_sha256": "9fe1e590328c7458ac1f1b4f319584d347fe9e9bca452f2dba08e90621410fb8",
+        "candidate_sha256": "9fe1e590328c7458ac1f1b4f319584d347fe9e9bca452f2dba08e90621410fb8",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "docs/qa/1-samuel-25-28/local-worktrees-initial.json",
+        "retained_sha256": "cf89eb0be8b0bbe1a2601a6615f3bb5fdca7475630db66739adb52cf4ff27552",
+        "candidate_sha256": "cf89eb0be8b0bbe1a2601a6615f3bb5fdca7475630db66739adb52cf4ff27552",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "docs/qa/1-samuel-25-28/macos-browser-script-changes.diff",
+        "retained_sha256": "e31c7276715acac06cbb3dbd166e0c564d60bbb06b451d28cb595f1a97cd894f",
+        "candidate_sha256": "e31c7276715acac06cbb3dbd166e0c564d60bbb06b451d28cb595f1a97cd894f",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "docs/qa/1-samuel-25-28/macos-operator-provenance-correction.diff",
+        "retained_sha256": "371f4d57fef6a4296a7e021d30a18bb1c2026f8bd5b61b4e3ab3bc092dab18e7",
+        "candidate_sha256": "371f4d57fef6a4296a7e021d30a18bb1c2026f8bd5b61b4e3ab3bc092dab18e7",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "docs/qa/1-samuel-25-28/macos-portability-changes.json",
+        "retained_sha256": "f95c86524063eab53638a881a9bfc47715b1f2b930741e3cd774108ee5cfc342",
+        "candidate_sha256": "f95c86524063eab53638a881a9bfc47715b1f2b930741e3cd774108ee5cfc342",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "docs/qa/1-samuel-25-28/macos-runner-code-review.json",
+        "retained_sha256": "5143a63b8ca11da874803cac90f527a4337fb6fa00fd9fa3eb0b2208d97be959",
+        "candidate_sha256": "5143a63b8ca11da874803cac90f527a4337fb6fa00fd9fa3eb0b2208d97be959",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "docs/qa/1-samuel-25-28/macos-runner-final-review-request.json",
+        "retained_sha256": "2bd728d7ad2c4fa1f56519daf840bad950484728543b2fc9e6adee6fc71995ad",
+        "candidate_sha256": "2bd728d7ad2c4fa1f56519daf840bad950484728543b2fc9e6adee6fc71995ad",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "docs/qa/1-samuel-25-28/macos-runner-review-request.json",
+        "retained_sha256": "7eaa6145a1360defb5b43eca667499d414e9ea3315610f2dbee32dc74e807aed",
+        "candidate_sha256": "7eaa6145a1360defb5b43eca667499d414e9ea3315610f2dbee32dc74e807aed",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "docs/qa/1-samuel-25-28/manual-reference-classification.json",
+        "retained_sha256": "5daca8c1324da009d51ec4a0d7f7faedc5c37f13e1d2ed5b38597447ebb033b3",
+        "candidate_sha256": "5daca8c1324da009d51ec4a0d7f7faedc5c37f13e1d2ed5b38597447ebb033b3",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "docs/qa/1-samuel-25-28/ownership-before-editing.json",
+        "retained_sha256": "8524f73d3fb78483637c7d8585364d14cf846e2e629307869c56ecf5728acefc",
+        "candidate_sha256": "8524f73d3fb78483637c7d8585364d14cf846e2e629307869c56ecf5728acefc",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "docs/qa/1-samuel-25-28/passages-1c2afbbf7754.json",
+        "retained_sha256": "7933427fbcc4dacc4876f58cc2bde9f509d92d3573588776f38cf500d78b6031",
+        "candidate_sha256": "7933427fbcc4dacc4876f58cc2bde9f509d92d3573588776f38cf500d78b6031",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "docs/qa/1-samuel-25-28/passages-5c7d96e77806.json",
+        "retained_sha256": "0e81c27588166ad6a37351c1bf57bd056557cc4ef38ce46c7ad2a3429fd5e51d",
+        "candidate_sha256": "0e81c27588166ad6a37351c1bf57bd056557cc4ef38ce46c7ad2a3429fd5e51d",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "docs/qa/1-samuel-25-28/passages-5e3b989c6f11.json",
+        "retained_sha256": "8ca78c642245cdc66d585f3259a8fa2dc8e6d74f22aadf809e852dfb10af78c6",
+        "candidate_sha256": "8ca78c642245cdc66d585f3259a8fa2dc8e6d74f22aadf809e852dfb10af78c6",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "docs/qa/1-samuel-25-28/passages-5e9bf39658bf.json",
+        "retained_sha256": "bf0b4c8d351d800bf11c19cd12a7b225a2666839cbcfd604e4bfce59eed5cda5",
+        "candidate_sha256": "bf0b4c8d351d800bf11c19cd12a7b225a2666839cbcfd604e4bfce59eed5cda5",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "docs/qa/1-samuel-25-28/passages-c88fabc096c7.json",
+        "retained_sha256": "072cb9264ba55fe6faf52c10e902a2ba8c1605eecce18c3153e3d8824c6b2297",
+        "candidate_sha256": "072cb9264ba55fe6faf52c10e902a2ba8c1605eecce18c3153e3d8824c6b2297",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "docs/qa/1-samuel-25-28/passages-cbb5ab15452f.json",
+        "retained_sha256": "4d85cba67dd7efec97214ae34b7c1ec7c17a2ea9fddf4094b929b8e44c1f356b",
+        "candidate_sha256": "4d85cba67dd7efec97214ae34b7c1ec7c17a2ea9fddf4094b929b8e44c1f356b",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "docs/qa/1-samuel-25-28/passages-d6e03a13b7f7.json",
+        "retained_sha256": "e5bda3cf5f87c93fee060733aa2216d12ae0cd3a39aec357003e5b15c48bfb80",
+        "candidate_sha256": "e5bda3cf5f87c93fee060733aa2216d12ae0cd3a39aec357003e5b15c48bfb80",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "docs/qa/1-samuel-25-28/passages-dde8ce4f82b3.json",
+        "retained_sha256": "ed502687cd5cc36b8cda2482d1712458e82c9aa149b96dbe291867cd8a823871",
+        "candidate_sha256": "ed502687cd5cc36b8cda2482d1712458e82c9aa149b96dbe291867cd8a823871",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "docs/qa/1-samuel-25-28/pr12-actual-acceptance.json",
+        "retained_sha256": "9bcfc33129ff140dcea7291b44260df05875287082efb7152c62930442c2cf84",
+        "candidate_sha256": "9bcfc33129ff140dcea7291b44260df05875287082efb7152c62930442c2cf84",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "docs/qa/1-samuel-25-28/pr12-actual-comments.json",
+        "retained_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "candidate_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "docs/qa/1-samuel-25-28/preceding-acceptance-read.json",
+        "retained_sha256": "d4935cc21c0c6c7913844f9ddf43b76c873b2760669243e491d16b69df3e8f5a",
+        "candidate_sha256": "d4935cc21c0c6c7913844f9ddf43b76c873b2760669243e491d16b69df3e8f5a",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "docs/qa/1-samuel-25-28/prepared-qa-scripts.json",
+        "retained_sha256": "7d1f46064d4feef4530a4339ff41eddae1c5e4db0ad075bc97cf4178cfb053fa",
+        "candidate_sha256": "7d1f46064d4feef4530a4339ff41eddae1c5e4db0ad075bc97cf4178cfb053fa",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "docs/qa/1-samuel-25-28/previous-pr12-body.md",
+        "retained_sha256": "a2a71da7eecec96d22ece7680ed8cbda27ddd4fe58ff3894f82a71dbb4a26adc",
+        "candidate_sha256": "a2a71da7eecec96d22ece7680ed8cbda27ddd4fe58ff3894f82a71dbb4a26adc",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "docs/qa/1-samuel-25-28/published-source-identity-review.json",
+        "retained_sha256": "ac08a3a846dfa67256f46f2ead45825add930086afa144746773c0c936077145",
+        "candidate_sha256": "ac08a3a846dfa67256f46f2ead45825add930086afa144746773c0c936077145",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "docs/qa/1-samuel-25-28/qa-script-label-correction.json",
+        "retained_sha256": "a00465006d4975b0ef67f10c001637267447501029b07ecbe6f4da8001a9e0bf",
+        "candidate_sha256": "a00465006d4975b0ef67f10c001637267447501029b07ecbe6f4da8001a9e0bf",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "docs/qa/1-samuel-25-28/qa-script-review-request.json",
+        "retained_sha256": "b227eba2c4e3be83dbe10ea8ffee42449cbb22f5e72b6a1a5c429047ab28f064",
+        "candidate_sha256": "b227eba2c4e3be83dbe10ea8ffee42449cbb22f5e72b6a1a5c429047ab28f064",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "docs/qa/1-samuel-25-28/qa-script-review.json",
+        "retained_sha256": "72aa8b7d6bc89c1cafe85ccdaed3ff8758380708bb86429db3699b8501dd7f42",
+        "candidate_sha256": "72aa8b7d6bc89c1cafe85ccdaed3ff8758380708bb86429db3699b8501dd7f42",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "docs/qa/1-samuel-25-28/read-passages.mjs",
+        "retained_sha256": "b2c71cec6e041d35e4636cd44b162caa3aa3332a24319f78bd906389bfd81ef3",
+        "candidate_sha256": "b2c71cec6e041d35e4636cd44b162caa3aa3332a24319f78bd906389bfd81ef3",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "docs/qa/1-samuel-25-28/reader.json",
+        "retained_sha256": "87e33e415a01c70b4a1a8457acbb953797d28f5bc7f259b5bb597893bfafaca9",
+        "candidate_sha256": "87e33e415a01c70b4a1a8457acbb953797d28f5bc7f259b5bb597893bfafaca9",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "docs/qa/1-samuel-25-28/reconcile-readings.mjs",
+        "retained_sha256": "6ebfaefa2af3b26a5f85242808de7dd541a78b0635afb2154c9ee2d57e1586b6",
+        "candidate_sha256": "6ebfaefa2af3b26a5f85242808de7dd541a78b0635afb2154c9ee2d57e1586b6",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "docs/qa/1-samuel-25-28/reference-scan.json",
+        "retained_sha256": "12251cd6ab5f0b854718bbadb4f8f34465760eeaca215786047f0895e345e3db",
+        "candidate_sha256": "12251cd6ab5f0b854718bbadb4f8f34465760eeaca215786047f0895e345e3db",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "docs/qa/1-samuel-25-28/retained-files-before.json",
+        "retained_sha256": "d71660158160a9b267ab1a34177a5faacd69b6deb4292e1ac817b650b205ce98",
+        "candidate_sha256": "d71660158160a9b267ab1a34177a5faacd69b6deb4292e1ac817b650b205ce98",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "docs/qa/1-samuel-25-28/review-bound-files-before-publication.json",
+        "retained_sha256": "eb48a295ace460bceea5261a6aa2359a8df926ec14d6a48bf944198e2e4c4850",
+        "candidate_sha256": "eb48a295ace460bceea5261a6aa2359a8df926ec14d6a48bf944198e2e4c4850",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "docs/qa/1-samuel-25-28/root-continuity-reading.json",
+        "retained_sha256": "9239c5d3fd5f9d9c26d6d1352b60efd8369d2cb6f12b6e45fb0c1009d76cd20b",
+        "candidate_sha256": "9239c5d3fd5f9d9c26d6d1352b60efd8369d2cb6f12b6e45fb0c1009d76cd20b",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "docs/qa/1-samuel-25-28/run-macos-offline.mjs",
+        "retained_sha256": "bfde4822ace6a41f76fffac34991eec3ec6cad4f8f675ae401106b40449c6ce3",
+        "candidate_sha256": "bfde4822ace6a41f76fffac34991eec3ec6cad4f8f675ae401106b40449c6ce3",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "docs/qa/1-samuel-25-28/runtime-preflight.json",
+        "retained_sha256": "5ac42fea64f28fad66b8294513cafbbb779e8cf2c0547fdeef9a30b316b56523",
+        "candidate_sha256": "5ac42fea64f28fad66b8294513cafbbb779e8cf2c0547fdeef9a30b316b56523",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "docs/qa/1-samuel-25-28/scan-editorial.mjs",
+        "retained_sha256": "98dcdcb4cead074080f72a49280e627e88f6059c4b4d42ea84d4f7fcb86232fd",
+        "candidate_sha256": "98dcdcb4cead074080f72a49280e627e88f6059c4b4d42ea84d4f7fcb86232fd",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "docs/qa/1-samuel-25-28/script-review-before-macos/capture-samuel-chart.mjs",
+        "retained_sha256": "1e133e6dc16a213c273030a9c577b95c999a2592aa54e4f9c4537602de07719f",
+        "candidate_sha256": "1e133e6dc16a213c273030a9c577b95c999a2592aa54e4f9c4537602de07719f",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "docs/qa/1-samuel-25-28/script-review-before-macos/check-offline.mjs",
+        "retained_sha256": "b098f18d677d890481563670b737bcd75398d9a10e467ad8745b62f05a15ed65",
+        "candidate_sha256": "b098f18d677d890481563670b737bcd75398d9a10e467ad8745b62f05a15ed65",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "docs/qa/1-samuel-25-28/script-review-before-macos/check-source-to-html.mjs",
+        "retained_sha256": "c0b396282030cccc06a4a26e209b7c94f5554e2313b96bd54bdec2e807fa2334",
+        "candidate_sha256": "c0b396282030cccc06a4a26e209b7c94f5554e2313b96bd54bdec2e807fa2334",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "docs/qa/1-samuel-25-28/script-review-before-macos/verify-samuel-reader.mjs",
+        "retained_sha256": "bc95e2fc5aa2917f3b3fd41372ecbaa0ce426317e0c26161ae114bf1f3515c22",
+        "candidate_sha256": "bc95e2fc5aa2917f3b3fd41372ecbaa0ce426317e0c26161ae114bf1f3515c22",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "docs/qa/1-samuel-25-28/script-review-before-operator/MACOS-OFFLINE-VERIFICATION.md",
+        "retained_sha256": "a49a9a147fbc98885ade4cde366595a5ef786e86b1e63efeb19715937f501a87",
+        "candidate_sha256": "a49a9a147fbc98885ade4cde366595a5ef786e86b1e63efeb19715937f501a87",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "docs/qa/1-samuel-25-28/script-review-before-operator/capture-samuel-chart.mjs",
+        "retained_sha256": "c0b2e9b6d5b28f67491c3dbd6851a38eab9e49966f184aeb2d62a2b8e970c50c",
+        "candidate_sha256": "c0b2e9b6d5b28f67491c3dbd6851a38eab9e49966f184aeb2d62a2b8e970c50c",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "docs/qa/1-samuel-25-28/script-review-before-operator/check-offline.mjs",
+        "retained_sha256": "4f33226cb4cf412759877592246517c2dc6504f5dc5e077189b9794ba2bdacf8",
+        "candidate_sha256": "4f33226cb4cf412759877592246517c2dc6504f5dc5e077189b9794ba2bdacf8",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "docs/qa/1-samuel-25-28/script-review-before-operator/check-source-to-html.mjs",
+        "retained_sha256": "d174b7016d5a3bcdb980e82f26124aadfe8a7996cee3e67d81481e029992f927",
+        "candidate_sha256": "d174b7016d5a3bcdb980e82f26124aadfe8a7996cee3e67d81481e029992f927",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "docs/qa/1-samuel-25-28/script-review-before-operator/run-macos-offline.mjs",
+        "retained_sha256": "305ea3faf6046731ac7adce2c4e7b5dc2c70633b9d899506e5eba55d78c9845d",
+        "candidate_sha256": "305ea3faf6046731ac7adce2c4e7b5dc2c70633b9d899506e5eba55d78c9845d",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "docs/qa/1-samuel-25-28/script-review-before-operator/verify-samuel-reader.mjs",
+        "retained_sha256": "9ffec1efe190a912fa939cde127059a6842bf20cee0726a078c2ddea5b94b2ba",
+        "candidate_sha256": "9ffec1efe190a912fa939cde127059a6842bf20cee0726a078c2ddea5b94b2ba",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "docs/qa/1-samuel-25-28/script-review-original/check-static-reader.mjs",
+        "retained_sha256": "bc88b2797e5bcd4e2990748b17a69eca074e7c925b68a68d2215b9a206b07001",
+        "candidate_sha256": "bc88b2797e5bcd4e2990748b17a69eca074e7c925b68a68d2215b9a206b07001",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "docs/qa/1-samuel-25-28/scripture-reading-index.json",
+        "retained_sha256": "da76e4a2852649e3b36a5ba7b875f98de932709084b20c5a463be8d203535649",
+        "candidate_sha256": "da76e4a2852649e3b36a5ba7b875f98de932709084b20c5a463be8d203535649",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "docs/qa/1-samuel-25-28/source-publication.json",
+        "retained_sha256": "36b8b6962b097a85d0a32f09cceb1c94646c726217be6ffd18d9f377cf4042ef",
+        "candidate_sha256": "36b8b6962b097a85d0a32f09cceb1c94646c726217be6ffd18d9f377cf4042ef",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "docs/qa/1-samuel-25-28/source-published-full-tree-readback.json",
+        "retained_sha256": "7584b2a53d2458cc5481768dcd2f81a7b7ed81947e4facbcd4653324e0f70bd7",
+        "candidate_sha256": "7584b2a53d2458cc5481768dcd2f81a7b7ed81947e4facbcd4653324e0f70bd7",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "docs/qa/1-samuel-25-28/source-validation-execution.json",
+        "retained_sha256": "083ac3aac4c9a0ae2bea976a3b946f1b5b6aab73f234abbc92da8af8b3400271",
+        "candidate_sha256": "083ac3aac4c9a0ae2bea976a3b946f1b5b6aab73f234abbc92da8af8b3400271",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "docs/qa/1-samuel-25-28/source-validation.json",
+        "retained_sha256": "08ff753ddd58923d485ed23e18ea01da950c665960d08ff3b8c217396e0381f2",
+        "candidate_sha256": "08ff753ddd58923d485ed23e18ea01da950c665960d08ff3b8c217396e0381f2",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "docs/qa/1-samuel-25-28/static-reader-parser.py",
+        "retained_sha256": "9311cb2276ab1cda66dcd598f0da39b90361311b357604fa18a54a5aa185ca1e",
+        "candidate_sha256": "9311cb2276ab1cda66dcd598f0da39b90361311b357604fa18a54a5aa185ca1e",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "docs/qa/1-samuel-25-28/validation.json",
+        "retained_sha256": "55818c484d08739d96a30179fbb037b70b028ccf2abc7a9725253d2c50ab83c3",
+        "candidate_sha256": "55818c484d08739d96a30179fbb037b70b028ccf2abc7a9725253d2c50ab83c3",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "docs/qa/1-samuel-25-28/validator-provenance.json",
+        "retained_sha256": "0add6cf478bb67c4749ccc8ba61cf54819fbaccb211e0ccb41edb52dbac65035",
+        "candidate_sha256": "0add6cf478bb67c4749ccc8ba61cf54819fbaccb211e0ccb41edb52dbac65035",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "docs/qa/1-samuel-25-28/verified-revisions/1-samuel-audit-25-28.json",
+        "retained_sha256": "e721d82594cf6fa202075f901239f980699a4202dd0467f3999f22299ceae16e",
+        "candidate_sha256": "e721d82594cf6fa202075f901239f980699a4202dd0467f3999f22299ceae16e",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "docs/qa/1-samuel-25-28/verified-revisions/25.md",
+        "retained_sha256": "445dfce0018a8bc5264d7a3514f1b193757b784316cae683d896960b3d8c71c6",
+        "candidate_sha256": "445dfce0018a8bc5264d7a3514f1b193757b784316cae683d896960b3d8c71c6",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "docs/qa/1-samuel-25-28/verified-revisions/26.md",
+        "retained_sha256": "a9fc6f5a5cc6f415852755991807fb33c31bea2150087ef0c748d09537546ac7",
+        "candidate_sha256": "a9fc6f5a5cc6f415852755991807fb33c31bea2150087ef0c748d09537546ac7",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "docs/qa/1-samuel-25-28/verified-revisions/27.md",
+        "retained_sha256": "96e15ca6c362b49c2ae26811a3546aeb84e8d8b3eff66ff22724195c40b745a6",
+        "candidate_sha256": "96e15ca6c362b49c2ae26811a3546aeb84e8d8b3eff66ff22724195c40b745a6",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "docs/qa/1-samuel-25-28/verified-revisions/artwork-plan-1-samuel-25-28.json",
+        "retained_sha256": "19813e545b71954e24a942b44397dca63ddd39eb893207df2b79e840518d3e20",
+        "candidate_sha256": "19813e545b71954e24a942b44397dca63ddd39eb893207df2b79e840518d3e20",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "docs/qa/1-samuel-25-28/verified-revisions/prophecy-1-samuel-25-28.json",
+        "retained_sha256": "e7329a4cf474586eca3a88464830846f1659fd98ec72603e0489768c902f777d",
+        "candidate_sha256": "e7329a4cf474586eca3a88464830846f1659fd98ec72603e0489768c902f777d",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "docs/qa/1-samuel-25-28/verify-samuel-reader.mjs",
+        "retained_sha256": "f5c2faaee1e1a01130ac22d820fe2f7ca642013b5fffa679b021f157dad2048b",
+        "candidate_sha256": "f5c2faaee1e1a01130ac22d820fe2f7ca642013b5fffa679b021f157dad2048b",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "index.html",
+        "retained_sha256": "f7ee2cbb32c08fb4cefb6da0f16b1e1fec001b964f29fe6ac7ae637927001468",
+        "candidate_sha256": "f7ee2cbb32c08fb4cefb6da0f16b1e1fec001b964f29fe6ac7ae637927001468",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "manifest.json",
+        "retained_sha256": "eef1304041d445808e7b8d510b2983380e88f26f87c442bcd80910009a516670",
+        "candidate_sha256": "eef1304041d445808e7b8d510b2983380e88f26f87c442bcd80910009a516670",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "source/PROJECT-PLAN.md",
+        "retained_sha256": "6da76531b31e45188abc6b47060a34bc527b1de68f8c14188a6fcdf127af5909",
+        "candidate_sha256": "4558e851ca52936d4f6ecfc43e7ef4a33b7589f0c471ab741e980f5a3e5b8ee7",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": false,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "source/data/books.json",
+        "retained_sha256": "0edb410af10695b8d971415fd9e29c9bb65198dac90e79208758c1e2196e006f",
+        "candidate_sha256": "0edb410af10695b8d971415fd9e29c9bb65198dac90e79208758c1e2196e006f",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "source/data/edition-config.json",
+        "retained_sha256": "ea2c37da91d4de4c85de7ba4789946d644fc063daeab005a36d99ae333ed5f06",
+        "candidate_sha256": "ea2c37da91d4de4c85de7ba4789946d644fc063daeab005a36d99ae333ed5f06",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "source/data/reading-plan.json",
+        "retained_sha256": "0047e5c12282a9a65417397d4794ff38fd5c32f3963ad4f2a23be39161ec7bfe",
+        "candidate_sha256": "0047e5c12282a9a65417397d4794ff38fd5c32f3963ad4f2a23be39161ec7bfe",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      },
+      {
+        "path": "source/scripts/tests/html-review.test.mjs",
+        "retained_sha256": "fa5b0fff134acafa064680946721ab4dea29ab6a2bec93bf5cd1f9f51ba8acb6",
+        "candidate_sha256": "fa5b0fff134acafa064680946721ab4dea29ab6a2bec93bf5cd1f9f51ba8acb6",
+        "recorded_retained_hash_matches": true,
+        "byte_equal": true,
+        "exact_retained_suffix": true
+      }
+    ]
+  },
+  "gate_findings": {
+    "milestone_complete": false,
+    "reader_runtime_accepted": false,
+    "fresh_runtime_blocked": true,
+    "actual_tested_browser": null,
+    "actual_tested_viewports": [],
+    "fresh_screenshots": 0,
+    "source_acceptance_distinct_from_structural_and_runtime_acceptance": true,
+    "illustrated_registration_117_preserved": true,
+    "planned_art_and_proposed_register_not_accepted": true,
+    "historical_navigation_visual_bible_not_accepted": true,
+    "teacher_pdf_release_maps_source_findings_private_archive_gates_retained": true,
+    "pr11_discrepancy_supplement_and_pr12_mobile_correction_retained": true,
+    "pause_before29": true
+  },
+  "limits": "This binds the current six prefix files, summary and source snapshots. Final integration commit, actual published parents/tree/files, fresh published static checks and final queue require subsequent readback. Fresh browser acceptance and screenshot inspection remain unmet."
+}

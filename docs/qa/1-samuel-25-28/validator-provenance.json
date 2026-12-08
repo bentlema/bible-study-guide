@@ -1,0 +1,28 @@
+{
+  "trusted_main": "130cefd6037169a55eb02e8e9c9fa96e87862172",
+  "command_template": "node /workspace/scratch/784ed9ac58d5/baseline/source/scripts/validate-pilot.mjs --root /workspace/scratch/784ed9ac58d5/author --book \"1 Samuel\" --chapters 25-28 --report-dir /workspace/scratch/784ed9ac58d5/evidence/validation-final",
+  "execution": "Pending final independent source review; this receipt establishes unchanged trusted implementation only.",
+  "files": [
+    {
+      "path": "source/scripts/validate-pilot.mjs",
+      "git_blob": "875d460d2803f919effd137461c8fbdabeea4268",
+      "sha256": "7570968a9635ed95c0386bcca1116672a3a670a9329fc4019c3267b072928c62",
+      "bytes": 35160,
+      "baseline_matches_main": true
+    },
+    {
+      "path": "source/scripts/scripture.mjs",
+      "git_blob": "3b4d40cb71f3a3a05ebf796de0b67da5c027a8c8",
+      "sha256": "d090114eecbec53138aaa3924ea74702c20856df59f349ff10689c2d0e6cf6b9",
+      "bytes": 1112,
+      "baseline_matches_main": true
+    },
+    {
+      "path": "assets/app.js",
+      "git_blob": "adbae2eb7d8abdfea4e4ebff378ba5e64a3ed3cb",
+      "sha256": "d1272a6f1bf2013af78d3c5514268b4c5cac4285f84e3f878beb4ae9e731068c",
+      "bytes": 7180,
+      "baseline_matches_main": true
+    }
+  ]
+}

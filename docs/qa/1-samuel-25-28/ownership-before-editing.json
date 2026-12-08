@@ -1,0 +1,53 @@
+{
+  "milestone": "1 Samuel 25–28",
+  "recorded_before_editorial_edits": true,
+  "starting_main": "130cefd6037169a55eb02e8e9c9fa96e87862172",
+  "source_author": {
+    "agent": "/root/author",
+    "branch": "book/1-samuel-25-28",
+    "worktree": "/workspace/scratch/784ed9ac58d5/author",
+    "starting_head": "130cefd6037169a55eb02e8e9c9fa96e87862172",
+    "owned_paths": [
+      "source/1-samuel-chapters/25.md",
+      "source/1-samuel-chapters/26.md",
+      "source/1-samuel-chapters/27.md",
+      "source/1-samuel-chapters/28.md",
+      "source/data/1-samuel-audit-25-28.json",
+      "source/data/research-1-samuel-25-28.json",
+      "source/data/prophecy-1-samuel-25-28.json",
+      "source/data/artwork-plan-1-samuel-25-28.json",
+      "source/data/visuals-1-samuel-25-28.json",
+      "docs/handoffs/09-1-samuel.md"
+    ]
+  },
+  "separate_content_reviewer": {
+    "agent": "/root/content_review",
+    "worktree": "/workspace/scratch/784ed9ac58d5/review",
+    "starting_head": "130cefd6037169a55eb02e8e9c9fa96e87862172",
+    "owned_paths": [],
+    "evidence_directory": "/workspace/scratch/784ed9ac58d5/evidence/review",
+    "scope": "Actual reading and independent review of every complete editorial file against all assigned and supporting KJV passages; final exact-byte identity and correction verification; direct candidate and published screenshot inspection when requested."
+  },
+  "reader_auditor": {
+    "agent": "/root/reader_auditor",
+    "worktree": "/workspace/scratch/784ed9ac58d5/audit",
+    "starting_head": "130cefd6037169a55eb02e8e9c9fa96e87862172",
+    "owned_paths": [],
+    "evidence_directory": "/workspace/scratch/784ed9ac58d5/evidence/audit",
+    "scope": "Live branch/worktree/preservation audit and independent actual local-file offline browser verification; no source edits."
+  },
+  "coordinator": {
+    "agent": "/root",
+    "branch": "integration/1-samuel-25-28",
+    "worktree": "/workspace/scratch/784ed9ac58d5/repository",
+    "starting_head": "130cefd6037169a55eb02e8e9c9fa96e87862172",
+    "scope": "Shared config/index/reader generation; QA records; shared continuity records and next assignment; Git publication and acceptance. Exact shared output paths will be recorded before editing those paths."
+  },
+  "restrictions": [
+    "All earlier editorial, Scripture, artwork, SVG, fonts, review and evidence records preserved.",
+    "Handoff earlier content remains exact byte suffix.",
+    "No drafting chapter 29.",
+    "Reports external to all checkouts.",
+    "No force updates, worktree repair/prune or browser-download rerouting."
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "reviewer": "/root/runtime_and_reader_audit",
+  "scope": "Independent read-only audit of retained reader implementation and static binding; current runtime discovery separate",
+  "status": "PASS_FOR_SOURCE_AND_STATIC_SCOPE_RUNTIME_BLOCKED",
+  "starting_published_main": "130cefd6037169a55eb02e8e9c9fa96e87862172",
+  "retained_reader_head": "b044285e20128078cec464c0c709fb8f83063571",
+  "retained_reader_tree": "02c03d6725f337bae65c18e33fd6957b89f28f5d",
+  "shared_implementation": [
+    {
+      "path": "source/scripts/build.mjs",
+      "sha256": "9cb2a07116ff8fe581aa040376be8f04d1cdb7745692bdc593b438a2fde2a89b",
+      "bytes": 35900,
+      "matches_retained_baseline": true
+    },
+    {
+      "path": "source/scripts/chart-figure.mjs",
+      "sha256": "bc291a9f1ee57602bac1e712e481aa8dbead42e5db332236e125397898b539b4",
+      "bytes": 464,
+      "matches_retained_baseline": true
+    },
+    {
+      "path": "source/scripts/edition-config.mjs",
+      "sha256": "6059d9ac45053305c751356bcba3740ad0d9df662c5458ad9cb847ccd5c28774",
+      "bytes": 7585,
+      "matches_retained_baseline": true
+    },
+    {
+      "path": "source/scripts/html-review.mjs",
+      "sha256": "cf1a0ea0b5ff33ba54060ce9306bdb14746862d61ba69c0ec51e63c7df531cde",
+      "bytes": 2342,
+      "matches_retained_baseline": true
+    },
+    {
+      "path": "source/scripts/expansion.mjs",
+      "sha256": "143f0ce5e5c72fff43a709aadc4d4dd702df62d34c5a89d8f37788678aa34684",
+      "bytes": 10744,
+      "matches_retained_baseline": true
+    },
+    {
+      "path": "assets/style.css",
+      "sha256": "990ded62b274ed9bf78801abd2380a0e16e95c2857981c1a1f957e07a61523fe",
+      "bytes": 15394,
+      "matches_retained_baseline": true
+    },
+    {
+      "path": "assets/app.js",
+      "sha256": "d1272a6f1bf2013af78d3c5514268b4c5cac4285f84e3f878beb4ae9e731068c",
+      "bytes": 7180,
+      "matches_retained_baseline": true
+    }
+  ],
+  "config_change": "Only explicit html_review_chapters for 1 Samuel expands 1\u201324 to 1\u201328; illustrated registration unchanged",
+  "script_review": [
+    "Complete read of check-static-reader.mjs",
+    "Complete read of static-reader-parser.py",
+    "Complete read of check-preservation.py"
+  ],
+  "retained_static_binding": {
+    "inputs": 627,
+    "reports": 3,
+    "scripts": 9,
+    "all_current_bytes_match": true,
+    "evidence": "retained-static-binding-readback.json"
+  },
+  "current_runtime": "BLOCKED_NOT_EXECUTED; no actual executable found; no launch/download/install/network or alternate-surface action",
+  "current_observed_reader_claims": {
+    "milestone_complete": false,
+    "source_phase_complete": true,
+    "reader_runtime_accepted": false,
+    "expected_studies": 264,
+    "samuel_studies": 28,
+    "samuel_canonical_chapters": 31,
+    "samuel_canonical_verses": 810,
+    "illustrated_release_studies": 117
+  },
+  "remaining_steps": [
+    "Publish preserved integration through expected-head PR workflow if coordinator review passes",
+    "Read back actual published commit parents, full tree and final files",
+    "Run fresh static and preservation checks from clean published checkout without rebuilding",
+    "Obtain actual local-file browser offline desktop/mobile evidence and independent screenshot inspection when a permitted runtime exists",
+    "Keep acceptance pending and stop before chapter 29 until that final gate passes"
+  ],
+  "findings": [],
+  "limitations": [
+    "Retained historical static PASS is not fresh published verification",
+    "No runtime UI click, rendering, image decode, font readiness, geometry, panning, print dimensions or screenshot claim",
+    "No physical-device, Safari or PDF testing",
+    "No absent worktree metadata repaired, pruned or recovered",
+    "Current audit reads relevant latest coordination prefixes and complete focused validation contract; it does not represent a new complete historical theological review"
+  ]
+}

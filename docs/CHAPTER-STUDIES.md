@@ -1,4 +1,4 @@
-# Chapter studies · through 1 Samuel 24
+# Chapter studies · through 1 Samuel 28
 
 For offline reading, open [the HTML guide](../index.html), choose a book in Contents, then use the chapter-index link beneath the book title.
 
@@ -8,8 +8,8 @@ To read the Markdown sources here, choose a book, then select a chapter to open 
 
 | Review milestone | Coverage |
 |---|---|
-| Chapters collected on main | 260 studies across nine books |
-| Added in this milestone | 1 Samuel 21–24, all 89 verses |
+| Chapters collected on main | 264 studies across nine books |
+| Added in this milestone | 1 Samuel 25–28, all 106 verses |
 | Existing expanded offline edition | Genesis, Exodus and Leviticus, 117 studies |
 | Approved map reference | [Exodus map](../source/maps/painted-atlas-v1/output/exodus-map-sample.png) · [Painted Atlas style and sources](maps/STYLE-GUIDE.md) |
 
@@ -291,7 +291,7 @@ To read the Markdown sources here, choose a book, then select a chapter to open 
 
 ## 1 Samuel
 
-Twenty-four of the book’s 31 chapter studies are available. All 31 KJV chapters remain readable offline.
+Twenty-eight of the book’s 31 chapter studies are available. All 31 KJV chapters remain readable offline.
 
 | Chapter | Study |
 |---|---|
@@ -319,3 +319,7 @@ Twenty-four of the book’s 31 chapter studies are available. All 31 KJV chapter
 | 22 | [Refuge at Adullam, Bloodshed at Nob](../source/1-samuel-chapters/22.md) |
 | 23 | [Guidance at Keilah, Preservation in the Wilderness](../source/1-samuel-chapters/23.md) |
 | 24 | [The King Spared, the Cause Entrusted to God](../source/1-samuel-chapters/24.md) |
+| 25 | [Abigail's Counsel and the Bloodshed David Must Refuse](../source/1-samuel-chapters/25.md) |
+| 26 | [The Spear Taken and the King's Life Spared](../source/1-samuel-chapters/26.md) |
+| 27 | [Refuge at Ziklag and the Cost of Concealment](../source/1-samuel-chapters/27.md) |
+| 28 | [Saul at Endor and the Word He Cannot Escape](../source/1-samuel-chapters/28.md) |

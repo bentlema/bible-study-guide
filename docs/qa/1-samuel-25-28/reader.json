@@ -1,0 +1,242 @@
+{
+  "status": "SOURCE_AND_STATIC_READER_VERIFIED_RUNTIME_BLOCKED",
+  "scope": "Independent ten-file editorial acceptance and exact published-source verification complete. Candidate static checks and later actual-published readback are recorded separately; fresh browser acceptance remains blocked.",
+  "repository": "https://github.com/bentlema/bible-study-guide",
+  "assignment": "1 Samuel 25–28 only; pause before chapter29",
+  "starting_main": "130cefd6037169a55eb02e8e9c9fa96e87862172",
+  "starting_main_tree": "2a7f5506510a25ff6de549be541dd146ef903dfc",
+  "published_source": "bddee02daca6aff4f8674cc79e7601e107588e7c",
+  "source_tree": "bedb93924c54b969d4d06c71845aa95836f7d726",
+  "roles": {
+    "author": "/root/author",
+    "independent_content_reviewer": "/root/content_review",
+    "reader_auditor": "/root/reader_auditor",
+    "coordinator": "/root"
+  },
+  "content": {
+    "assigned_verses": 106,
+    "words_whitespace_delimited": 13389,
+    "questions": 32,
+    "questions_per_chapter": 8,
+    "independently_reviewed_editorial_files": 10,
+    "supporting_ranges": 68,
+    "distinct_supporting_verses": 350,
+    "required_unique_verses": 456,
+    "reviewer_unique_verses_including_context": 457,
+    "content_findings_corrected_and_independently_verified": 4,
+    "unresolved_content_findings": 0,
+    "audit_records": 30,
+    "proposed_register_records": 9
+  },
+  "focused_validation": {
+    "status": "PASS",
+    "expected_verses": 106,
+    "mapped_verses": 106,
+    "audited_verses": 106,
+    "references_checked": 503,
+    "issues": 0,
+    "inputs_independently_bound": 20,
+    "trusted_starting_main_validator_unchanged": true,
+    "nine_structural_editorial_inputs_plus_separately_reviewed_handoff": true,
+    "report_sha256": "55818c484d08739d96a30179fbb037b70b028ccf2abc7a9725253d2c50ab83c3"
+  },
+  "reader_expected_counts": {
+    "working_studies": 264,
+    "samuel_studies": 28,
+    "samuel_canonical_chapters": 31,
+    "samuel_study_verses": 755,
+    "samuel_canonical_verses": 810,
+    "remaining_canonical_verses": 55,
+    "illustrated_release_studies": 117
+  },
+  "candidate_static_checks": {
+    "status": "PASS_STATIC_ONLY_RUNTIME_BLOCKED",
+    "source_articles_expected": 264,
+    "source_articles_matched": 264,
+    "both_indexes": "1–28, titles and targets checked statically",
+    "navigation": "Static link targets checked for all28 routes;24/25 both directions;study navigation stops28;no study29",
+    "complete_kjv_chapters": 31,
+    "complete_kjv_verses": 810,
+    "html_documents": 7,
+    "image_placements_with_existing_files": 540,
+    "svg_placements_static_markup": 220,
+    "unique_local_resources_with_existing_files": 308,
+    "static_inputs_bound_to_candidate_git_blobs_and_sha256": 627,
+    "protected_starting_files": 1541,
+    "complete_historical_suffixes": 7,
+    "retained_files_full_rescan": "Reserved for actual published phase",
+    "charts": "CSS/helper/SVG bytes unchanged and 130cqw/focusable viewport markup verified; actual geometry/panning/print dimensions remain untested",
+    "errors": 0,
+    "actual_browser_sessions": 0,
+    "screenshots": 0,
+    "independent_screenshot_acceptance": "UNMET"
+  },
+  "fresh_browser": {
+    "status": "BLOCKED",
+    "tested_browser": null,
+    "actual_tested_viewports": [],
+    "fresh_sessions": 0,
+    "fresh_screenshots": 0,
+    "independent_fresh_screenshot_inspections": 0,
+    "reason": "No usable current browser executable or archive. Historical retained binary is absent; available system launcher targets a missing binary. Read-only discovery and preflight recorded; no download or denied action retried.",
+    "required_future_viewports": [
+      {
+        "width": 1440,
+        "height": 1000
+      },
+      {
+        "width": 390,
+        "height": 844
+      }
+    ],
+    "actual_runtime_required": "Fresh exact-published checkout, no rebuild, local files and network-disabled browser contexts. All study/KJV/index routes, 24/25 boundary, stop28, all31 KJV chapters, text/counts/resources/errors/layout/chart sizing/panning/print and independently inspected actual screenshots."
+  },
+  "optional_macos_runner": {
+    "status": "PREPARED_SEPARATELY_CODE_REVIEWED_NOT_EXECUTED",
+    "runtime": "Existing Google Chrome application, actual product/version recorded on execution",
+    "script": "run-macos-offline.mjs",
+    "instructions": "MACOS-OFFLINE-VERIFICATION.md",
+    "code_review": "macos-runner-code-review.json",
+    "acceptance_requires_separate_actual_evidence_and_screenshot_review": true
+  },
+  "separate_gates": {
+    "planned_paintings": 4,
+    "planned_charts": 4,
+    "proposed_register_records": 9,
+    "accepted_new_production_assets": 0,
+    "new_canonical_register_records": 0,
+    "new_teacher_material_reviewed": 0,
+    "teacher_series": "Pending separately",
+    "pdf_and_release": "Pending separately; no new release/PDF acceptance",
+    "deferred_navigation_maps_visual_bible": "Preserved separate gates; six historical nonancestor tips unaccepted",
+    "historical_deferred_source_findings": 10,
+    "private_second_copy_gaps": 6
+  },
+  "historical_capture_preservation": {
+    "PR11": "Original discrepancy and independently reviewed stable supplement unchanged",
+    "PR12": "Explicit correction preserved: original candidate mobile cover shows navigation, heading and subtitle; artwork below viewport. Original report/captures unchanged."
+  },
+  "next_assignment": "docs/handoffs/Bible-Study-Guide-After-1-Samuel-25-28-Review.txt",
+  "stop": "Complete current actual-published reader acceptance before any drafting of29; then automatically supply next29–31 prompt and pause.",
+  "limits": [
+    "Structural validation does not substitute for actual content review.",
+    "Static/preservation checks cannot replace actual browser testing or direct screenshot inspection.",
+    "No physical-device, Safari, Firefox or PDF verification is claimed.",
+    "No absent worktree recovery, private archive copy or historical branch acceptance is claimed."
+  ],
+  "milestone_complete": false,
+  "source_phase_complete": true,
+  "reader_runtime_accepted": false,
+  "candidate_head": "b044285e20128078cec464c0c709fb8f83063571",
+  "candidate_tree": "02c03d6725f337bae65c18e33fd6957b89f28f5d",
+  "reader_verified_static_counts": {
+    "html_studies": 264,
+    "samuel_studies": 28,
+    "samuel_canonical_chapters": 31,
+    "illustrated_release_studies": 117,
+    "samuel_canonical_verses": 810,
+    "studied_verses_1_through_28": 755,
+    "undrafted_verses_29_through_31": 55
+  },
+  "existing_tests": {
+    "html_selection_tests": 9,
+    "result": "PASS",
+    "new_tests_added": false
+  },
+  "source_validation": {
+    "status": "PASS",
+    "command_mode": "--source with external --report-dir",
+    "release_ready": false,
+    "original_release_mode_failure_preserved": true,
+    "release_pdfs_separately_omitted": 6,
+    "errors": 0
+  },
+  "post_merge_phase": "Actual published parents/full tree/final files and fresh-checkout static/preservation checks must be read back after merge, without rebuilding. Record final main and results in the integration PR. Fresh browser acceptance remains blocked until actual current evidence is independently reviewed.",
+  "reports": [
+    {
+      "path": "independent-review.json",
+      "sha256": "8501d25375ee91f381be6fc61a7af471704a740ff7372d24e9c485befc967a6e",
+      "bytes": 42393
+    },
+    {
+      "path": "final-file-freeze.json",
+      "sha256": "cbbe32147bf1ffcdc57ddbc1ab38d37c372811b2ec04f579361226ef04b9540a",
+      "bytes": 3859
+    },
+    {
+      "path": "coordinator-validation-binding.json",
+      "sha256": "ac5886a7b4d641cc7ac8490983e495b1e53c6e36cfb71c8e0d1e98364f70d464",
+      "bytes": 10212
+    },
+    {
+      "path": "bound-files.json",
+      "sha256": "7f70c6298815e65217e28ace2e8ad41155370ec84a85fd4f0547446d8c4df718",
+      "bytes": 4317
+    },
+    {
+      "path": "validation.json",
+      "sha256": "55818c484d08739d96a30179fbb037b70b028ccf2abc7a9725253d2c50ab83c3",
+      "bytes": 5269
+    },
+    {
+      "path": "source-publication.json",
+      "sha256": "36b8b6962b097a85d0a32f09cceb1c94646c726217be6ffd18d9f377cf4042ef",
+      "bytes": 3300
+    },
+    {
+      "path": "published-source-identity-review.json",
+      "sha256": "ac08a3a846dfa67256f46f2ead45825add930086afa144746773c0c936077145",
+      "bytes": 9626
+    },
+    {
+      "path": "source-validation.json",
+      "sha256": "08ff753ddd58923d485ed23e18ea01da950c665960d08ff3b8c217396e0381f2",
+      "bytes": 4928
+    },
+    {
+      "path": "html-review-tests.json",
+      "sha256": "496964916b1faf3b03dc4931b9859c43f07ce0a0cd5b8947599ad081b47159e3",
+      "bytes": 1161
+    },
+    {
+      "path": "candidate-static-reader.json",
+      "sha256": "4a47d9167b3bc0fec57c22b97867744d2cc19eb1e278d6beee8b8173e0176a99",
+      "bytes": 256791
+    },
+    {
+      "path": "candidate-preservation.json",
+      "sha256": "09166f8af11b1543a313f52a3e22893038bbbbe108f8d34262859b21054b54b6",
+      "bytes": 427223
+    },
+    {
+      "path": "candidate-count-reconciliation.json",
+      "sha256": "8403c2fbbd2cc1b27f823124bed5ec2a4d837900dc43aff3ed521aa87d1ad9ee",
+      "bytes": 1989
+    },
+    {
+      "path": "candidate-static-input-identities.json",
+      "sha256": "cc9feaca058d192c69d17076d9e7602abcbdf75550048131767a5df713842924",
+      "bytes": 229696
+    },
+    {
+      "path": "candidate-static-verification-summary.json",
+      "sha256": "c8e67e9c39c90ca27c42b4a1cc4dda31e09995b95fd03a9c716bbddc0319acf6",
+      "bytes": 4359
+    },
+    {
+      "path": "runtime-preflight.json",
+      "sha256": "5ac42fea64f28fad66b8294513cafbbb779e8cf2c0547fdeef9a30b316b56523",
+      "bytes": 1112
+    },
+    {
+      "path": "browser-discovery.json",
+      "sha256": "1fdbfc456e90bf334fa5a3e7373646e31075d47667cb83ff77613c26b9c44955",
+      "bytes": 1718
+    },
+    {
+      "path": "macos-runner-code-review.json",
+      "sha256": "5143a63b8ca11da874803cac90f527a4337fb6fa00fd9fa3eb0b2208d97be959",
+      "bytes": 2834
+    }
+  ]
+}

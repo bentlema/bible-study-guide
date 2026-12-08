@@ -1,0 +1,12 @@
+{
+  "status": "CORRECTED",
+  "finding": "Two stale descriptive labels in static checker: comment incorrectly named Chromium native parser, usage omitted baseline and named old script. No behavior changed.",
+  "reviewer": "/root",
+  "corrected_by": "/root/reader_auditor",
+  "preserved_original": "/workspace/scratch/784ed9ac58d5/evidence/audit/script-review-original/check-static-reader.mjs",
+  "original_sha256": "bc88b2797e5bcd4e2990748b17a69eca074e7c925b68a68d2215b9a206b07001",
+  "corrected_path": "/workspace/scratch/784ed9ac58d5/evidence/audit/check-static-reader.mjs",
+  "corrected_sha256": "38491987e168a91f8eb519857c2d9f986b6759421c825664c92151406870eb89",
+  "corrected_bytes": 8552,
+  "parser_sha256": "9311cb2276ab1cda66dcd598f0da39b90361311b357604fa18a54a5aa185ca1e"
+}

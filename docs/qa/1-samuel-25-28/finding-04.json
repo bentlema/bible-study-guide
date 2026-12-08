@@ -1,0 +1,23 @@
+{
+  "id": "1SA-25-28-REVIEW-04",
+  "severity": "minor",
+  "status": "corrected by author and independently verified",
+  "reviewer": "/root/content_review",
+  "path": "source/data/artwork-plan-1-samuel-25-28.json",
+  "first_read_sha256": "92e79c89c4f9870bb0c20f8577ca6274cf1fb30787979618a8dcceafdf2747a0",
+  "section": "Chapter 26 painting prompt and duplicated limits string",
+  "excerpt": "Abner’s accusation and Saul’s response occur through speech; no divine execution order is depicted.",
+  "finding": "The challenge/accusation is David’s speech to Abner in 26:14–16, not an accusation spoken by Abner. The same incorrect possessive appears in the prompt and limits.",
+  "requested_change": "Use David’s challenge to Abner and Saul’s response in both occurrences.",
+  "scripture_actually_read": [
+    "1 Samuel 26:13-25"
+  ],
+  "independent_verification": {
+    "reviewer": "/root/content_review",
+    "date": "2026-12-08",
+    "method": "Compared entire final diff to first-read snapshot and actually read all changed passages and full affected final records against the previously read supplied KJV verses. No additional changes in these files.",
+    "final_sha256": {
+      "source/data/artwork-plan-1-samuel-25-28.json": "19813e545b71954e24a942b44397dca63ddd39eb893207df2b79e840518d3e20"
+    }
+  }
+}

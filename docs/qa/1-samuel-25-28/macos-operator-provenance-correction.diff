@@ -1,0 +1,83 @@
+--- before/verify-samuel-reader.mjs
++++ after/verify-samuel-reader.mjs
+@@ -20,9 +20,9 @@
+ const canonical = Array.from({length:31}, (_,index) => index+1);
+ await fs.mkdir(output,{recursive:true});
+ const report = {
+-  status:'RUNNING', reviewer:'/root/reader_auditor',
++  status:'RUNNING', script_author: '/root/reader_auditor', execution_operator: process.env.QA_EXECUTION_OPERATOR || '/root/reader_auditor', independent_review_status: 'PENDING_SEPARATE_EVIDENCE_AND_SCREENSHOT_REVIEW',
+   scope:'1 Samuel 1–28 access through both indexes, complete KJV chapters, 24/25 boundary, stop at 28, all 31 canonical chapters, exact study-count metadata, keyboard chart panning and unchanged print sizes.',
+-  method:'Actual local file with offline Chromium contexts at desktop 1440×1000 and mobile 390×844; UI clicks and exact rendered verse text comparison.',
++  method:`Actual local file with offline ${process.env.QA_BROWSER_PRODUCT || 'Chromium'} contexts at desktop 1440×1000 and mobile 390×844; UI clicks and exact rendered verse text comparison.`,
+   qa_script_sha256:hash(await fs.readFile(fileURLToPath(import.meta.url))),
+   playwright_version:require('playwright/package.json').version,
+   tested_head:execFileSync('git',['rev-parse','HEAD'],{cwd:root,encoding:'utf8'}).trim(), tested_tree:execFileSync('git',['rev-parse','HEAD^{tree}'],{cwd:root,encoding:'utf8'}).trim(), worktree_status:execFileSync('git',['status','--porcelain=v1'],{cwd:root,encoding:'utf8'}).trim(), input_sha256:{}, preserved_files:[], screenshots:[], viewports:[], print_comparisons:[],
+--- before/check-source-to-html.mjs
++++ after/check-source-to-html.mjs
+@@ -43,7 +43,7 @@
+   for(const record of material.records.values())if(!inputHashes[record.href])read(record.href);
+   add(book,slug,'source/'+slug+'-chapters',chapters,Math.max(2,String(count).length),material.records);
+ }
+-const report={status:'FAIL',reviewer:'/root/reader_auditor',tested_head:execFileSync('git',['rev-parse','HEAD'],{cwd:root,encoding:'utf8'}).trim(),tested_tree:execFileSync('git',['rev-parse','HEAD^{tree}'],{cwd:root,encoding:'utf8'}).trim(),qa_script_sha256:sha(fs.readFileSync(fileURLToPath(import.meta.url))),method:'Marked source rendering and native Chromium DOM text comparison; JavaScript disabled and networking offline.',
++const report={status:'FAIL',script_author: '/root/reader_auditor', execution_operator: process.env.QA_EXECUTION_OPERATOR || '/root/reader_auditor', independent_review_status: 'PENDING_SEPARATE_EVIDENCE_AND_SCREENSHOT_REVIEW',tested_head:execFileSync('git',['rev-parse','HEAD'],{cwd:root,encoding:'utf8'}).trim(),tested_tree:execFileSync('git',['rev-parse','HEAD^{tree}'],{cwd:root,encoding:'utf8'}).trim(),qa_script_sha256:sha(fs.readFileSync(fileURLToPath(import.meta.url))),method:`Marked source rendering and native ${process.env.QA_BROWSER_PRODUCT || 'Chromium'} DOM text comparison (Chromium engine); JavaScript disabled and networking offline.`,
+   scope:'All chapter studies registered for the root working HTML reader.',expected_chapter_studies:expected.length,required_chapter_studies:264,
+   input_sha256:inputHashes,parser_versions:{marked:JSON.parse(fs.readFileSync(path.join(path.dirname(require.resolve('marked')),'../package.json'))).version,playwright:require('playwright/package.json').version},
+   limitations:['Whitespace and heading levels are normalized. Known generated chapter kicker, reading links, figure captions, related-reading blocks and navigation are excluded.',
+--- before/check-offline.mjs
++++ after/check-offline.mjs
+@@ -30,7 +30,7 @@
+ await fs.mkdir(options.reportDir, {recursive: true});
+ 
+ const report = {
+-  reviewer:'/root/reader_auditor',
++  script_author: '/root/reader_auditor', execution_operator: process.env.QA_EXECUTION_OPERATOR || '/root/reader_auditor', independent_review_status: 'PENDING_SEPARATE_EVIDENCE_AND_SCREENSHOT_REVIEW',
+   tested_head:execFileSync('git',['rev-parse','HEAD'],{cwd:options.root,encoding:'utf8'}).trim(),
+   tested_tree:execFileSync('git',['rev-parse','HEAD^{tree}'],{cwd:options.root,encoding:'utf8'}).trim(),
+   edition: EDITION,
+--- before/capture-samuel-chart.mjs
++++ after/capture-samuel-chart.mjs
+@@ -18,9 +18,9 @@
+ assert.equal(git('status', '--porcelain=v1'), '', 'Test an unchanged committed checkout');
+ await fs.mkdir(output, { recursive: true });
+ const report = {
+-  reviewer: '/root/reader_auditor', status: 'RUNNING', tested_head: git('rev-parse', 'HEAD'),
++  script_author: '/root/reader_auditor', execution_operator: process.env.QA_EXECUTION_OPERATOR || '/root/reader_auditor', independent_review_status: 'PENDING_SEPARATE_EVIDENCE_AND_SCREENSHOT_REVIEW', status: 'RUNNING', tested_head: git('rev-parse', 'HEAD'),
+   tested_tree: git('rev-parse', 'HEAD^{tree}'), qa_script_sha256: await sha(fileURLToPath(import.meta.url)),
+-  method: 'Actual local file in offline Chromium; initial and right-edge positions of the unchanged 1 Samuel outline. Right-edge scrolling is set programmatically for reproducible visual capture. Separate reader acceptance exercises actual keyboard panning.',
++  method: `Actual local file in offline ${process.env.QA_BROWSER_PRODUCT || 'Chromium'}; initial and right-edge positions of the unchanged 1 Samuel outline. Right-edge scrolling is set programmatically for reproducible visual capture. Separate reader acceptance exercises actual keyboard panning.`,
+   input_sha256: {}, screenshots: [], geometry: [], network_attempts: [], failed_requests: [], script_errors: [], console_errors: [],
+   limitations: ['Viewport screenshots only; no physical device, Safari, PDF, new artwork or deferred Visual Bible acceptance.']
+ };
+--- before/run-macos-offline.mjs
++++ after/run-macos-offline.mjs
+@@ -27,8 +27,8 @@
+ const hash=b=>createHash('sha256').update(b).digest('hex');
+ const fileIdentity=p=>{const b=fs.readFileSync(p);return {sha256:hash(b),bytes:b.length};};
+ const write=(name,data)=>fs.writeFileSync(path.join(evidence,name),JSON.stringify(data,null,2)+'\n');
+-const env={...process.env,PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD:'1',QA_RUNTIME_ROOT:runtime,CHROMIUM_PATH:chrome,QA_BROWSER_PRODUCT:'Google Chrome',GIT_OPTIONAL_LOCKS:'0'};
+-const report={schema:1,status:'RUNNING',acceptance_status:'PENDING_INDEPENDENT_REVIEW',scope:'Owner-run exact-published reader checks. Machine results require separate examination of reports and actual screenshots before acceptance.',repository:'https://github.com/bentlema/bible-study-guide',requested_published_commit:published,starting_main:base,os:{platform:process.platform,release:os.release(),architecture:os.arch()},node:process.version,browser:{product:'Google Chrome',selected_executable_basename:path.basename(chrome),...fileIdentity(chrome),downloaded:false,sandbox_enabled_on_macos:true},viewports:[{width:1440,height:1000},{width:390,height:844}],fresh_checkouts:true,rebuilt:false,browser_network_offline:true,commands:[],limits:['Preparation uses the network for Git and locked npm packages; actual browser contexts use file:// URLs with networking disabled.','A machine PASS does not replace independent direct inspection of every actual PNG and review of the exact evidence.','No physical-device, Safari, Firefox or PDF verification. Print checks cover browser print-media dimensions.','Fresh-checkout preservation covers published Git files and the seven historical suffixes, not inaccessible hosted prior worktrees, private archives or independent backups.','Original capture discrepancies must remain; any supplemental capture belongs in a separate file and review.']};
++const env={...process.env,PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD:'1',QA_RUNTIME_ROOT:runtime,CHROMIUM_PATH:chrome,QA_BROWSER_PRODUCT:'Google Chrome',QA_EXECUTION_OPERATOR:'owner-run macOS verification',GIT_OPTIONAL_LOCKS:'0'};
++const report={schema:1,script_author:'/root/reader_auditor',execution_operator:'owner-run macOS verification',status:'RUNNING',acceptance_status:'PENDING_INDEPENDENT_REVIEW',scope:'Owner-run exact-published reader checks. Machine results require separate examination of reports and actual screenshots before acceptance.',repository:'https://github.com/bentlema/bible-study-guide',requested_published_commit:published,starting_main:base,os:{platform:process.platform,release:os.release(),architecture:os.arch()},node:process.version,browser:{product:'Google Chrome',selected_executable_basename:path.basename(chrome),...fileIdentity(chrome),downloaded:false,sandbox_enabled_on_macos:true},viewports:[{width:1440,height:1000},{width:390,height:844}],fresh_checkouts:true,rebuilt:false,browser_network_offline:true,commands:[],limits:['Preparation uses the network for Git and locked npm packages; actual browser contexts use file:// URLs with networking disabled.','A machine PASS does not replace independent direct inspection of every actual PNG and review of the exact evidence.','No physical-device, Safari, Firefox or PDF verification. Print checks cover browser print-media dimensions.','Fresh-checkout preservation covers published Git files and the seven historical suffixes, not inaccessible hosted prior worktrees, private archives or independent backups.','Original capture discrepancies must remain; any supplemental capture belongs in a separate file and review.']};
+ function run(program,args,label,cwd=runDir){
+  console.log(label);
+  try{
+@@ -75,7 +75,7 @@
+  const versions=new Set(),inputs=new Map();
+  function bind(rel,digest,from){const old=inputs.get(rel);assert(!old||old.sha256===digest,'Conflicting runtime identity: '+rel);inputs.set(rel,{sha256:digest,evidence:[...(old?.evidence||[]),from]});}
+  for(const {name,data} of reports){
+-  assert.equal(data.status,'PASS',name);assert.equal(data.browser_product,'Google Chrome');assert(data.browser_runtime?.product,'Missing actual browser protocol identity');assert.equal(data.platform,'darwin');assert.equal(data.tested_head,published);assert.equal(data.tested_tree,report.tested_tree);versions.add(data.browser_version);
++  assert.equal(data.status,'PASS',name);assert.equal(data.browser_product,'Google Chrome');assert.equal(data.execution_operator,'owner-run macOS verification');assert.equal(data.independent_review_status,'PENDING_SEPARATE_EVIDENCE_AND_SCREENSHOT_REVIEW');assert(data.browser_runtime?.product,'Missing actual browser protocol identity');assert.equal(data.platform,'darwin');assert.equal(data.tested_head,published);assert.equal(data.tested_tree,report.tested_tree);versions.add(data.browser_version);
+   for(const key of ['input_sha256','reading_asset_sha256'])for(const [rel,digest] of Object.entries(data[key]||{}))bind(rel,digest,name);
+   for(const row of data.documents||[])bind(row.file,row.sha256,name);
+   for(const row of data.preserved_files||[])bind(row.file,row.sha256,name);
+--- before/MACOS-OFFLINE-VERIFICATION.md
++++ after/MACOS-OFFLINE-VERIFICATION.md
+@@ -44,7 +44,7 @@
+ - Shared 130% SVG sizing, keyboard panning, right-edge captures and print-media dimensions compared with the clean preceding main checkout.
+ - Exact Git blobs and SHA-256 digests for runtime inputs and every final file; protected starting files, seven complete historical suffixes and unchanged Scripture bytes.
+ 
+-The runner records the actual **Google Chrome** application identity, fresh browser protocol product/version, operating system, viewports, commit/tree, script hashes, input hashes and screenshots. It does not reuse the preceding milestone’s Chromium version or runtime result.
++Reports distinguish the script author from the **owner-run macOS verification** operator, and keep independent evidence/screenshot review pending. The runner records the actual **Google Chrome** application identity, fresh browser protocol product/version, operating system, viewports, commit/tree, script hashes, input hashes and screenshots. It does not reuse the preceding milestone’s Chromium version or runtime result.
+ 
+ ## Return the evidence for independent review
+ 

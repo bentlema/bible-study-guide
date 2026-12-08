@@ -1,0 +1,967 @@
+{
+  "source": "/workspace/scratch/784ed9ac58d5/repository",
+  "target": "/workspace/scratch/5d982377613b/repository",
+  "base_source": "bddee02daca6aff4f8674cc79e7601e107588e7c",
+  "files": [
+    {
+      "path": "Exodus-Study.html",
+      "action": "replace",
+      "bytes": 744466,
+      "sha256": "a521e28647329df89949c4d40124373cbb2fc26c7d3a4f80b1964bb6b6993518"
+    },
+    {
+      "path": "Genesis-Study.html",
+      "action": "replace",
+      "bytes": 933995,
+      "sha256": "9b32e90a01599f13e1f77a79a33151824ceab7840b6d09c408291bb616773951"
+    },
+    {
+      "path": "Leviticus-Study.html",
+      "action": "replace",
+      "bytes": 669795,
+      "sha256": "645eb1f69041cdd31b6a2064e72a9b48e5e25815c540fb212e0c7c9add460113"
+    },
+    {
+      "path": "README.html",
+      "action": "replace",
+      "bytes": 12885,
+      "sha256": "095b5d1712b6cc14afd877f5385c23752ae0ceef988feddb187f856c5d8158fe"
+    },
+    {
+      "path": "README.md",
+      "action": "replace",
+      "bytes": 11342,
+      "sha256": "15991fb70af0093dd84ca28b5843b1a110c4e32de41ba88b4eff3c58caca9033"
+    },
+    {
+      "path": "assets/guide-data.js",
+      "action": "replace",
+      "bytes": 665261,
+      "sha256": "8846386546dc411518823881f14648ebee00ad834cf207c7c1f866d2b460ecb9"
+    },
+    {
+      "path": "docs/CHAPTER-EXPANSION-PRIORITY.md",
+      "action": "replace",
+      "bytes": 25826,
+      "sha256": "6a8b5beda90ac9622bb73d6a74dc93dcac2f6198156f2ce9624eb8285b1c7350"
+    },
+    {
+      "path": "docs/CHAPTER-STUDIES.md",
+      "action": "replace",
+      "bytes": 25744,
+      "sha256": "75ea2ed82118d4a62c4d89a67f8d6e3157394f47be0e3e47552caea70651a71e"
+    },
+    {
+      "path": "docs/PROJECT-CONTEXT.md",
+      "action": "replace",
+      "bytes": 90046,
+      "sha256": "09cad629bec54241fa6bec328f455f10b364963a523ac50805af1a2f75df5b65"
+    },
+    {
+      "path": "docs/STATUS.md",
+      "action": "replace",
+      "bytes": 92306,
+      "sha256": "60779e8dfebc21552a5ef18faaf94c007909056fa18d39ff47b52243fcc05585"
+    },
+    {
+      "path": "docs/WORKFLOW.md",
+      "action": "replace",
+      "bytes": 58409,
+      "sha256": "226f77995a47c56894d95a563e6914b110510c372b3723215d096bc4a22d755f"
+    },
+    {
+      "path": "docs/handoffs/00-coordination.md",
+      "action": "replace",
+      "bytes": 232871,
+      "sha256": "fbd782460712bab6b202586036eda37111e26f2634f45b60784baa8f9d2e34f4"
+    },
+    {
+      "path": "docs/handoffs/Bible-Study-Guide-After-1-Samuel-25-28-Review.txt",
+      "action": "add",
+      "bytes": 5782,
+      "sha256": "01dd58134a3fff0f6b80ca43a3b1eabd1fc97ff507fbb2da9e3196f89a036762"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/MACOS-OFFLINE-VERIFICATION.md",
+      "action": "add",
+      "bytes": 5820,
+      "sha256": "6fe64a0ce89456c67c52a5ab7641fbfdfea43d5dff3eebc866d9b2d2ab1d498d"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/advertised-refs-initial.json",
+      "action": "add",
+      "bytes": 8605,
+      "sha256": "b63e42e6b96717b87d5664b1ab124e2cba8eccf81256d040e83b8dcc6fa402a4"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/author-validation-binding.json",
+      "action": "add",
+      "bytes": 959,
+      "sha256": "3381f1e9e7c869b973a3f924c39c258a321946d5d210d33ca9a1d430520c6076"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/author/assigned-25-28.json",
+      "action": "add",
+      "bytes": 30419,
+      "sha256": "62add43d9440ae70571e48c73f7cacb56b50180a189328ade8647a0c1d453578"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/author/committed-source-readback.json",
+      "action": "add",
+      "bytes": 2755,
+      "sha256": "e542b6e4b8d48e20b12fc6c907a2595bc6740af06afe1af2d20f80259a4faecd"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/author/continuity-read-scope.json",
+      "action": "add",
+      "bytes": 12577,
+      "sha256": "950e3a8c02be25d2f0aa59f6a9fdc0f6ec9007c1012528f0e5a1816698f992ac"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/author/final-source-readback-before-review.json",
+      "action": "add",
+      "bytes": 2841,
+      "sha256": "1e791fe75185c2c2807ecba0085909041c76e04bb4642779a939d8540b1c050d"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/author/read-passages.mjs",
+      "action": "add",
+      "bytes": 1273,
+      "sha256": "50ae5abef83dbd2ff660e23e0dc6b306a2ef6ae1f5dfcc3af1784c32f8fabc93"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/author/reading-manifest.json",
+      "action": "add",
+      "bytes": 1142,
+      "sha256": "d4ab80978fd155aa57c304a63149b08bb705cfc915887f3390e6cce575ee055f"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/author/supporting-25.json",
+      "action": "add",
+      "bytes": 29318,
+      "sha256": "fe389bea7a2bc584eee3e25084a1d6b3d3179bf40b9a9aefc61f8c1d1ffa6ed1"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/author/supporting-26.json",
+      "action": "add",
+      "bytes": 20124,
+      "sha256": "6241b4925663e86237c4a8035282d9e4a40ebb4b0b1b6024a063ec8a78a85b66"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/author/supporting-27.json",
+      "action": "add",
+      "bytes": 20952,
+      "sha256": "73f76906f0e83830a967d8b0829dce75cd90f60f13095aae21281d7eaf30554a"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/author/supporting-28-prophet.json",
+      "action": "add",
+      "bytes": 2197,
+      "sha256": "ff8388ddc5d4b0184794f32295d48de4b918bbd8bb7bc88f5213e6521c02b0d3"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/author/supporting-28.json",
+      "action": "add",
+      "bytes": 21089,
+      "sha256": "9a20fe59587b7b011d96b9dd7dafcdaa06810f6fc8fdb72636e31aaa9f8426ac"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/author/validation-corrected-console.json",
+      "action": "add",
+      "bytes": 5269,
+      "sha256": "2a9abb2570a7f8c3d7afd0734505607fc678a38c8ec2007ff3c21a5ae1476a6b"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/author/validation-corrected/pilot-1-samuel-25-28.json",
+      "action": "add",
+      "bytes": 5269,
+      "sha256": "2a9abb2570a7f8c3d7afd0734505607fc678a38c8ec2007ff3c21a5ae1476a6b"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/author/validation-final-source/pilot-1-samuel-25-28.json",
+      "action": "add",
+      "bytes": 5269,
+      "sha256": "55818c484d08739d96a30179fbb037b70b028ccf2abc7a9725253d2c50ab83c3"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/author/validation-initial/pilot-1-samuel-25-28.json",
+      "action": "add",
+      "bytes": 5633,
+      "sha256": "96ebee8231abb38f5f6640bca7b7e3b96cb309e5bc2f6509f21e8980768be516"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/bind-runtime-inputs.py",
+      "action": "add",
+      "bytes": 3713,
+      "sha256": "5df52fcd2330e476553c284191a5c65ec3c052153b7e5c070f6f5c4ce7b67e78"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/bound-files.json",
+      "action": "add",
+      "bytes": 4317,
+      "sha256": "7f70c6298815e65217e28ace2e8ad41155370ec84a85fd4f0547446d8c4df718"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/browser-discovery.json",
+      "action": "add",
+      "bytes": 1718,
+      "sha256": "1fdbfc456e90bf334fa5a3e7373646e31075d47667cb83ff77613c26b9c44955"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/candidate-count-reconciliation.json",
+      "action": "add",
+      "bytes": 1989,
+      "sha256": "8403c2fbbd2cc1b27f823124bed5ec2a4d837900dc43aff3ed521aa87d1ad9ee"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/candidate-preservation.json",
+      "action": "add",
+      "bytes": 427223,
+      "sha256": "09166f8af11b1543a313f52a3e22893038bbbbe108f8d34262859b21054b54b6"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/candidate-reader-status-before-static.json",
+      "action": "add",
+      "bytes": 4965,
+      "sha256": "b693a9b0cab58189ae59bc866e475d6a907d956fcbda9cce4e316dc4e57af36d"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/candidate-static-input-identities.json",
+      "action": "add",
+      "bytes": 229696,
+      "sha256": "cc9feaca058d192c69d17076d9e7602abcbdf75550048131767a5df713842924"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/candidate-static-reader.json",
+      "action": "add",
+      "bytes": 256791,
+      "sha256": "4a47d9167b3bc0fec57c22b97867744d2cc19eb1e278d6beee8b8173e0176a99"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/candidate-static-verification-summary.json",
+      "action": "add",
+      "bytes": 4359,
+      "sha256": "c8e67e9c39c90ca27c42b4a1cc4dda31e09995b95fd03a9c716bbddc0319acf6"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/candidate-whitespace-review.json",
+      "action": "add",
+      "bytes": 3544,
+      "sha256": "2b6d48cea7de816250ff0595bc00d5a43f10bd473af78879a71ffc8fbc15e54c"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/capture-samuel-chart.mjs",
+      "action": "add",
+      "bytes": 7590,
+      "sha256": "6c6809ad3f43d20b1541c96835468219299d471bce180078abaff86cfa9eb0f5"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/chapter-25-first-review.json",
+      "action": "add",
+      "bytes": 1587,
+      "sha256": "36c36e4500e3e6632c9d83df7a5bd15f079751545b2dab3ce2e701853732e982"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/chapter-25-verified-revision.diff",
+      "action": "add",
+      "bytes": 1510,
+      "sha256": "3259aa1611299b217a82f937c35f8b5fd85f48f6cc3cd5f1df34cc7e1664e43d"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/chapter-26-citation-correction.diff",
+      "action": "add",
+      "bytes": 1238,
+      "sha256": "7d7a42c4603d385dd3ad899b65d11d3914a9763bd871326b23c0287bbd4e8253"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/chapter-26-first-review.json",
+      "action": "add",
+      "bytes": 1520,
+      "sha256": "6401b46923bda312aa4e6fed8fabd490fa1bc8d90da0afb8dd8fa8c9be792c30"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/chapter-27-first-review.json",
+      "action": "add",
+      "bytes": 1862,
+      "sha256": "2bf93148cfc092e2678ee354f1e0dd38c8f9146050c40b8197e602cea0084c47"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/chapter-27-verified-revision.diff",
+      "action": "add",
+      "bytes": 2982,
+      "sha256": "2a4b71807a207db9967d0cf8a40e5da59e2152ddc97ad8c7e57b33b7c390a3a6"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/chapter-28-first-review.json",
+      "action": "add",
+      "bytes": 1794,
+      "sha256": "85b3fc076d6c513ed5e1a47639f4c515ea315f406572c0b7aec90ecc86412107"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/check-offline.mjs",
+      "action": "add",
+      "bytes": 24190,
+      "sha256": "eff3a6f1b98c362e076ee33e0cc9160946aed7c41948155d964c1c2908d0b17d"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/check-preservation.py",
+      "action": "add",
+      "bytes": 6838,
+      "sha256": "ab893c435555da7dc22c49d1c1add7158527cdc9a66eb151dd7ad3ff7a83bfcc"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/check-source-to-html.mjs",
+      "action": "add",
+      "bytes": 8395,
+      "sha256": "d68398a8b40d22910797f98894c1c42aca5da14e702b51e37fd29d1c88def3e9"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/check-static-reader.mjs",
+      "action": "add",
+      "bytes": 8552,
+      "sha256": "38491987e168a91f8eb519857c2d9f986b6759421c825664c92151406870eb89"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/citation-correction-verification.json",
+      "action": "add",
+      "bytes": 839,
+      "sha256": "f2536a8bb7587fc4d1ffb0125946b6b39b6db59d2fd6712e91059fbf2bf76e68"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/committed-source-readback.json",
+      "action": "add",
+      "bytes": 262807,
+      "sha256": "df9d04726dc35b3d7feff33358482a09e4a7c618d4b91789c1faa1e8586a7a13"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/continuity-reading-identities.json",
+      "action": "add",
+      "bytes": 3865,
+      "sha256": "2f44034a8bf5234c7b0ddb0d8c4235d1d69f8bd9675543a87d65bce34b7e5e68"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/coordination-complete-reading.json",
+      "action": "add",
+      "bytes": 1110,
+      "sha256": "22b28ac743fd32028fb7f85058780344f772639a46e61d5c13e890c1b18d455e"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/coordinator-continuity-prefix-identities.json",
+      "action": "add",
+      "bytes": 1666,
+      "sha256": "918b2f0d0c8d2f6c01baa88ac0dbe91bd9bb0ae6415a5aad7794ee3a6511c295"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/coordinator-ownership-before-editing.json",
+      "action": "add",
+      "bytes": 1295,
+      "sha256": "68eea28b9fc89096dbe116783cecb4c1cdc7576ffa2f8803dc61d6c3324fed38"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/coordinator-validation-binding.json",
+      "action": "add",
+      "bytes": 10212,
+      "sha256": "ac5886a7b4d641cc7ac8490983e495b1e53c6e36cfb71c8e0d1e98364f70d464"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/declared-reading-reconciliation.json",
+      "action": "add",
+      "bytes": 17390,
+      "sha256": "bb8131892218b97e8f0e65c0066a590ebd2d2631d6074fa488aa15a016373dac"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/evidence-copy-identities.json",
+      "action": "add",
+      "bytes": 31236,
+      "sha256": "1f9ea20eddf8be581c57b8c8e8fd2e2a8ae8fa23e5bfc4be1eb5644f45f77f94"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/final-file-freeze.json",
+      "action": "add",
+      "bytes": 3859,
+      "sha256": "cbbe32147bf1ffcdc57ddbc1ab38d37c372811b2ec04f579361226ef04b9540a"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/finding-01.json",
+      "action": "add",
+      "bytes": 1531,
+      "sha256": "ea7757a0713e9eb86283a5927b83ad8094cd1863692ad9ccd6bc6e03bea6dd4c"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/finding-02.json",
+      "action": "add",
+      "bytes": 1793,
+      "sha256": "bb35414d6721a9954980cb0148a06d77aaeba8d0e730eccb470fbe16d31cfdab"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/finding-03-1-samuel-audit-25-28.json.diff",
+      "action": "add",
+      "bytes": 812,
+      "sha256": "cc21eac23d7978e338d779d569cad656aee98a26426e370cc90683beb0f85be1"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/finding-03-prophecy-1-samuel-25-28.json.diff",
+      "action": "add",
+      "bytes": 784,
+      "sha256": "b5e9ffb21a67cbf7662d52f14a94abeee5d88bb88872e76b961d76a537bf3398"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/finding-03.json",
+      "action": "add",
+      "bytes": 1861,
+      "sha256": "5ec2923eeefec4e25f8a68b356a8abee313fa4cb12017619d3b5cdb03d34025d"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/finding-04-artwork-plan-1-samuel-25-28.json.diff",
+      "action": "add",
+      "bytes": 3124,
+      "sha256": "521542cec33267b8e00bf81f2ae7fc509ed6d9724bdd7f8daba193a78f9d275d"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/finding-04.json",
+      "action": "add",
+      "bytes": 1320,
+      "sha256": "f89a7f064df47211a1436763208cf4aa186425293f3c8205a2197496e5a39c3f"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/first-read/09-1-samuel.md",
+      "action": "add",
+      "bytes": 74912,
+      "sha256": "cb26dc67ff1c46d44b1f7a4049dfb8a18361b678afde56794b80f50f848276d3"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/first-read/1-samuel-audit-25-28.json",
+      "action": "add",
+      "bytes": 31994,
+      "sha256": "c1f89145e3c91548196f0b7da732555f3e89b7113eb0040785e72babdf179e43"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/first-read/25.md",
+      "action": "add",
+      "bytes": 21461,
+      "sha256": "4e0a39b0ef93c0437aa01848467ed5ec4a8682b00a6979a03f60136fba031088"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/first-read/26.md",
+      "action": "add",
+      "bytes": 20231,
+      "sha256": "609298c9e1815912ccfcea5b0153c5597a2ebc94a23df3d0c0f19990ce299681"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/first-read/27.md",
+      "action": "add",
+      "bytes": 20628,
+      "sha256": "42a9d69a38bf19b889b1264a0aae73687dc4e9aa1b58f3394d46aae6d18a54ff"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/first-read/28.md",
+      "action": "add",
+      "bytes": 21823,
+      "sha256": "f70bb2b74bba9b4b81a3a73c263569470c2aa31a1f3a9e3c54ea9095eec3ef3e"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/first-read/artwork-plan-1-samuel-25-28.json",
+      "action": "add",
+      "bytes": 8559,
+      "sha256": "92e79c89c4f9870bb0c20f8577ca6274cf1fb30787979618a8dcceafdf2747a0"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/first-read/prophecy-1-samuel-25-28.json",
+      "action": "add",
+      "bytes": 11714,
+      "sha256": "860d252341fdb9b0f7c8505efead64a5535902c034eab59e281648f8e907839a"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/first-read/research-1-samuel-25-28.json",
+      "action": "add",
+      "bytes": 5878,
+      "sha256": "490c5d7414f277b9b21e69ab9d62792a399a6489f897ae4d188f8c3217405be9"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/first-read/visuals-1-samuel-25-28.json",
+      "action": "add",
+      "bytes": 6308,
+      "sha256": "8ffa3e8008eae654aa22ac83147548fd24743c4235a63617dd8decbb59870f5a"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/fragment-review-notes.json",
+      "action": "add",
+      "bytes": 5776,
+      "sha256": "b6db6e5718b1555bf84776c1835295cd2cd6adab4ce7ecdc290c95d5bded2242"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/handoff-prefix-first-read.md",
+      "action": "add",
+      "bytes": 17904,
+      "sha256": "15af9e3ca05d39c84853775bbb8ae65f8e713e94d87b57a3b630ce443ccf5edc"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/handoff-review.json",
+      "action": "add",
+      "bytes": 1218,
+      "sha256": "e60e6baf5058391f59abf2aeaa7c2909a302ccf7856754f9853b9dbbdc62db8d"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/html-review-tests.json",
+      "action": "add",
+      "bytes": 1161,
+      "sha256": "496964916b1faf3b03dc4931b9859c43f07ce0a0cd5b8947599ad081b47159e3"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/independent-review.json",
+      "action": "add",
+      "bytes": 42393,
+      "sha256": "8501d25375ee91f381be6fc61a7af471704a740ff7372d24e9c485befc967a6e"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/initial-inspection.json",
+      "action": "add",
+      "bytes": 7246,
+      "sha256": "3b5e34475a5ea539771d7d59be1a8d87530bd30380a146240d7b115585f40589"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/initial-release-validation.json",
+      "action": "add",
+      "bytes": 6838,
+      "sha256": "3df009f19ab6b94f9a31c2b725c0dafbbf85f5c8c3e00fb815fa754e666113d0"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/initial-release-validator-output.json",
+      "action": "add",
+      "bytes": 5486,
+      "sha256": "af16722d0eb43d646794b8ddd5c89e12aef45331a3184a767efa6bcf2a8a0e5b"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/initial-tree-readback.json",
+      "action": "add",
+      "bytes": 445503,
+      "sha256": "e47725a5cae759efc1fa1f3e8b247f7f24f61e85de21e737d3e4ba0359aee440"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/live-audit-summary.json",
+      "action": "add",
+      "bytes": 2151,
+      "sha256": "6b3dcce97b8667ab0ee84f9764a4e1f7249777e7e24d04c30c65a35bfb53e100"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/live-samuel-branches.json",
+      "action": "add",
+      "bytes": 708330,
+      "sha256": "9fe1e590328c7458ac1f1b4f319584d347fe9e9bca452f2dba08e90621410fb8"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/local-worktrees-initial.json",
+      "action": "add",
+      "bytes": 10989,
+      "sha256": "cf89eb0be8b0bbe1a2601a6615f3bb5fdca7475630db66739adb52cf4ff27552"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/macos-browser-script-changes.diff",
+      "action": "add",
+      "bytes": 6659,
+      "sha256": "e31c7276715acac06cbb3dbd166e0c564d60bbb06b451d28cb595f1a97cd894f"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/macos-operator-provenance-correction.diff",
+      "action": "add",
+      "bytes": 11918,
+      "sha256": "371f4d57fef6a4296a7e021d30a18bb1c2026f8bd5b61b4e3ab3bc092dab18e7"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/macos-portability-changes.json",
+      "action": "add",
+      "bytes": 1290,
+      "sha256": "f95c86524063eab53638a881a9bfc47715b1f2b930741e3cd774108ee5cfc342"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/macos-runner-code-review.json",
+      "action": "add",
+      "bytes": 2834,
+      "sha256": "5143a63b8ca11da874803cac90f527a4337fb6fa00fd9fa3eb0b2208d97be959"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/macos-runner-final-review-request.json",
+      "action": "add",
+      "bytes": 2141,
+      "sha256": "2bd728d7ad2c4fa1f56519daf840bad950484728543b2fc9e6adee6fc71995ad"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/macos-runner-review-request.json",
+      "action": "add",
+      "bytes": 1924,
+      "sha256": "7eaa6145a1360defb5b43eca667499d414e9ea3315610f2dbee32dc74e807aed"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/manual-reference-classification.json",
+      "action": "add",
+      "bytes": 1164,
+      "sha256": "5daca8c1324da009d51ec4a0d7f7faedc5c37f13e1d2ed5b38597447ebb033b3"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/ownership-before-editing.json",
+      "action": "add",
+      "bytes": 2579,
+      "sha256": "8524f73d3fb78483637c7d8585364d14cf846e2e629307869c56ecf5728acefc"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/passages-1c2afbbf7754.json",
+      "action": "add",
+      "bytes": 20424,
+      "sha256": "7933427fbcc4dacc4876f58cc2bde9f509d92d3573588776f38cf500d78b6031"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/passages-5c7d96e77806.json",
+      "action": "add",
+      "bytes": 20047,
+      "sha256": "0e81c27588166ad6a37351c1bf57bd056557cc4ef38ce46c7ad2a3429fd5e51d"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/passages-5e3b989c6f11.json",
+      "action": "add",
+      "bytes": 2120,
+      "sha256": "8ca78c642245cdc66d585f3259a8fa2dc8e6d74f22aadf809e852dfb10af78c6"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/passages-5e9bf39658bf.json",
+      "action": "add",
+      "bytes": 6676,
+      "sha256": "bf0b4c8d351d800bf11c19cd12a7b225a2666839cbcfd604e4bfce59eed5cda5"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/passages-c88fabc096c7.json",
+      "action": "add",
+      "bytes": 20875,
+      "sha256": "072cb9264ba55fe6faf52c10e902a2ba8c1605eecce18c3153e3d8824c6b2297"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/passages-cbb5ab15452f.json",
+      "action": "add",
+      "bytes": 23373,
+      "sha256": "4d85cba67dd7efec97214ae34b7c1ec7c17a2ea9fddf4094b929b8e44c1f356b"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/passages-d6e03a13b7f7.json",
+      "action": "add",
+      "bytes": 19991,
+      "sha256": "e5bda3cf5f87c93fee060733aa2216d12ae0cd3a39aec357003e5b15c48bfb80"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/passages-dde8ce4f82b3.json",
+      "action": "add",
+      "bytes": 11299,
+      "sha256": "ed502687cd5cc36b8cda2482d1712458e82c9aa149b96dbe291867cd8a823871"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/pr12-actual-acceptance.json",
+      "action": "add",
+      "bytes": 30774,
+      "sha256": "9bcfc33129ff140dcea7291b44260df05875287082efb7152c62930442c2cf84"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/pr12-actual-comments.json",
+      "action": "add",
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/preceding-acceptance-read.json",
+      "action": "add",
+      "bytes": 1143,
+      "sha256": "d4935cc21c0c6c7913844f9ddf43b76c873b2760669243e491d16b69df3e8f5a"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/prepared-qa-scripts.json",
+      "action": "add",
+      "bytes": 1028,
+      "sha256": "7d1f46064d4feef4530a4339ff41eddae1c5e4db0ad075bc97cf4178cfb053fa"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/previous-pr12-body.md",
+      "action": "add",
+      "bytes": 29468,
+      "sha256": "a2a71da7eecec96d22ece7680ed8cbda27ddd4fe58ff3894f82a71dbb4a26adc"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/published-source-identity-review.json",
+      "action": "add",
+      "bytes": 9626,
+      "sha256": "ac08a3a846dfa67256f46f2ead45825add930086afa144746773c0c936077145"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/qa-script-label-correction.json",
+      "action": "add",
+      "bytes": 781,
+      "sha256": "a00465006d4975b0ef67f10c001637267447501029b07ecbe6f4da8001a9e0bf"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/qa-script-review-request.json",
+      "action": "add",
+      "bytes": 1806,
+      "sha256": "b227eba2c4e3be83dbe10ea8ffee42449cbb22f5e72b6a1a5c429047ab28f064"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/qa-script-review.json",
+      "action": "add",
+      "bytes": 2197,
+      "sha256": "72aa8b7d6bc89c1cafe85ccdaed3ff8758380708bb86429db3699b8501dd7f42"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/read-passages.mjs",
+      "action": "add",
+      "bytes": 1438,
+      "sha256": "b2c71cec6e041d35e4636cd44b162caa3aa3332a24319f78bd906389bfd81ef3"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/reader.json",
+      "action": "add",
+      "bytes": 9974,
+      "sha256": "87e33e415a01c70b4a1a8457acbb953797d28f5bc7f259b5bb597893bfafaca9"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/reconcile-readings.mjs",
+      "action": "add",
+      "bytes": 4661,
+      "sha256": "6ebfaefa2af3b26a5f85242808de7dd541a78b0635afb2154c9ee2d57e1586b6"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/reference-scan.json",
+      "action": "add",
+      "bytes": 121214,
+      "sha256": "12251cd6ab5f0b854718bbadb4f8f34465760eeaca215786047f0895e345e3db"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/retained-files-before.json",
+      "action": "add",
+      "bytes": 2222389,
+      "sha256": "d71660158160a9b267ab1a34177a5faacd69b6deb4292e1ac817b650b205ce98"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/review-bound-files-before-publication.json",
+      "action": "add",
+      "bytes": 3936,
+      "sha256": "eb48a295ace460bceea5261a6aa2359a8df926ec14d6a48bf944198e2e4c4850"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/root-continuity-reading.json",
+      "action": "add",
+      "bytes": 2240,
+      "sha256": "9239c5d3fd5f9d9c26d6d1352b60efd8369d2cb6f12b6e45fb0c1009d76cd20b"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/run-macos-offline.mjs",
+      "action": "add",
+      "bytes": 14062,
+      "sha256": "bfde4822ace6a41f76fffac34991eec3ec6cad4f8f675ae401106b40449c6ce3"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/runtime-preflight.json",
+      "action": "add",
+      "bytes": 1112,
+      "sha256": "5ac42fea64f28fad66b8294513cafbbb779e8cf2c0547fdeef9a30b316b56523"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/scan-editorial.mjs",
+      "action": "add",
+      "bytes": 3606,
+      "sha256": "98dcdcb4cead074080f72a49280e627e88f6059c4b4d42ea84d4f7fcb86232fd"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/script-review-before-macos/capture-samuel-chart.mjs",
+      "action": "add",
+      "bytes": 6986,
+      "sha256": "1e133e6dc16a213c273030a9c577b95c999a2592aa54e4f9c4537602de07719f"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/script-review-before-macos/check-offline.mjs",
+      "action": "add",
+      "bytes": 23600,
+      "sha256": "b098f18d677d890481563670b737bcd75398d9a10e467ad8745b62f05a15ed65"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/script-review-before-macos/check-source-to-html.mjs",
+      "action": "add",
+      "bytes": 7782,
+      "sha256": "c0b396282030cccc06a4a26e209b7c94f5554e2313b96bd54bdec2e807fa2334"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/script-review-before-macos/verify-samuel-reader.mjs",
+      "action": "add",
+      "bytes": 18443,
+      "sha256": "bc95e2fc5aa2917f3b3fd41372ecbaa0ce426317e0c26161ae114bf1f3515c22"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/script-review-before-operator/MACOS-OFFLINE-VERIFICATION.md",
+      "action": "add",
+      "bytes": 5673,
+      "sha256": "a49a9a147fbc98885ade4cde366595a5ef786e86b1e63efeb19715937f501a87"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/script-review-before-operator/capture-samuel-chart.mjs",
+      "action": "add",
+      "bytes": 7387,
+      "sha256": "c0b2e9b6d5b28f67491c3dbd6851a38eab9e49966f184aeb2d62a2b8e970c50c"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/script-review-before-operator/check-offline.mjs",
+      "action": "add",
+      "bytes": 24025,
+      "sha256": "4f33226cb4cf412759877592246517c2dc6504f5dc5e077189b9794ba2bdacf8"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/script-review-before-operator/check-source-to-html.mjs",
+      "action": "add",
+      "bytes": 8173,
+      "sha256": "d174b7016d5a3bcdb980e82f26124aadfe8a7996cee3e67d81481e029992f927"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/script-review-before-operator/run-macos-offline.mjs",
+      "action": "add",
+      "bytes": 13758,
+      "sha256": "305ea3faf6046731ac7adce2c4e7b5dc2c70633b9d899506e5eba55d78c9845d"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/script-review-before-operator/verify-samuel-reader.mjs",
+      "action": "add",
+      "bytes": 18858,
+      "sha256": "9ffec1efe190a912fa939cde127059a6842bf20cee0726a078c2ddea5b94b2ba"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/script-review-original/check-static-reader.mjs",
+      "action": "add",
+      "bytes": 8534,
+      "sha256": "bc88b2797e5bcd4e2990748b17a69eca074e7c925b68a68d2215b9a206b07001"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/scripture-reading-index.json",
+      "action": "add",
+      "bytes": 4299,
+      "sha256": "da76e4a2852649e3b36a5ba7b875f98de932709084b20c5a463be8d203535649"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/source-publication.json",
+      "action": "add",
+      "bytes": 3300,
+      "sha256": "36b8b6962b097a85d0a32f09cceb1c94646c726217be6ffd18d9f377cf4042ef"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/source-published-full-tree-readback.json",
+      "action": "add",
+      "bytes": 413500,
+      "sha256": "7584b2a53d2458cc5481768dcd2f81a7b7ed81947e4facbcd4653324e0f70bd7"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/source-validation-execution.json",
+      "action": "add",
+      "bytes": 483,
+      "sha256": "083ac3aac4c9a0ae2bea976a3b946f1b5b6aab73f234abbc92da8af8b3400271"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/source-validation.json",
+      "action": "add",
+      "bytes": 4928,
+      "sha256": "08ff753ddd58923d485ed23e18ea01da950c665960d08ff3b8c217396e0381f2"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/static-reader-parser.py",
+      "action": "add",
+      "bytes": 6634,
+      "sha256": "9311cb2276ab1cda66dcd598f0da39b90361311b357604fa18a54a5aa185ca1e"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/validation.json",
+      "action": "add",
+      "bytes": 5269,
+      "sha256": "55818c484d08739d96a30179fbb037b70b028ccf2abc7a9725253d2c50ab83c3"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/validator-provenance.json",
+      "action": "add",
+      "bytes": 1241,
+      "sha256": "0add6cf478bb67c4749ccc8ba61cf54819fbaccb211e0ccb41edb52dbac65035"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/verified-revisions/1-samuel-audit-25-28.json",
+      "action": "add",
+      "bytes": 32030,
+      "sha256": "e721d82594cf6fa202075f901239f980699a4202dd0467f3999f22299ceae16e"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/verified-revisions/25.md",
+      "action": "add",
+      "bytes": 21444,
+      "sha256": "445dfce0018a8bc5264d7a3514f1b193757b784316cae683d896960b3d8c71c6"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/verified-revisions/26.md",
+      "action": "add",
+      "bytes": 20260,
+      "sha256": "a9fc6f5a5cc6f415852755991807fb33c31bea2150087ef0c748d09537546ac7"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/verified-revisions/27.md",
+      "action": "add",
+      "bytes": 20622,
+      "sha256": "96e15ca6c362b49c2ae26811a3546aeb84e8d8b3eff66ff22724195c40b745a6"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/verified-revisions/artwork-plan-1-samuel-25-28.json",
+      "action": "add",
+      "bytes": 8575,
+      "sha256": "19813e545b71954e24a942b44397dca63ddd39eb893207df2b79e840518d3e20"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/verified-revisions/prophecy-1-samuel-25-28.json",
+      "action": "add",
+      "bytes": 11750,
+      "sha256": "e7329a4cf474586eca3a88464830846f1659fd98ec72603e0489768c902f777d"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/verify-samuel-reader.mjs",
+      "action": "add",
+      "bytes": 19062,
+      "sha256": "f5c2faaee1e1a01130ac22d820fe2f7ca642013b5fffa679b021f157dad2048b"
+    },
+    {
+      "path": "index.html",
+      "action": "replace",
+      "bytes": 5986287,
+      "sha256": "f7ee2cbb32c08fb4cefb6da0f16b1e1fec001b964f29fe6ac7ae637927001468"
+    },
+    {
+      "path": "manifest.json",
+      "action": "replace",
+      "bytes": 1167,
+      "sha256": "eef1304041d445808e7b8d510b2983380e88f26f87c442bcd80910009a516670"
+    },
+    {
+      "path": "source/PROJECT-PLAN.md",
+      "action": "replace",
+      "bytes": 42357,
+      "sha256": "6da76531b31e45188abc6b47060a34bc527b1de68f8c14188a6fcdf127af5909"
+    },
+    {
+      "path": "source/data/books.json",
+      "action": "replace",
+      "bytes": 18348,
+      "sha256": "0edb410af10695b8d971415fd9e29c9bb65198dac90e79208758c1e2196e006f"
+    },
+    {
+      "path": "source/data/edition-config.json",
+      "action": "replace",
+      "bytes": 5165,
+      "sha256": "ea2c37da91d4de4c85de7ba4789946d644fc063daeab005a36d99ae333ed5f06"
+    },
+    {
+      "path": "source/data/reading-plan.json",
+      "action": "replace",
+      "bytes": 31878,
+      "sha256": "0047e5c12282a9a65417397d4794ff38fd5c32f3963ad4f2a23be39161ec7bfe"
+    },
+    {
+      "path": "source/scripts/tests/html-review.test.mjs",
+      "action": "replace",
+      "bytes": 5185,
+      "sha256": "fa5b0fff134acafa064680946721ab4dea29ab6a2bec93bf5cd1f9f51ba8acb6"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "status": "REVIEW_REQUESTED",
+  "scripts": [
+    {
+      "path": "/workspace/scratch/784ed9ac58d5/evidence/audit/check-static-reader.mjs",
+      "sha256": "bc88b2797e5bcd4e2990748b17a69eca074e7c925b68a68d2215b9a206b07001",
+      "bytes": 8534
+    },
+    {
+      "path": "/workspace/scratch/784ed9ac58d5/evidence/audit/static-reader-parser.py",
+      "sha256": "9311cb2276ab1cda66dcd598f0da39b90361311b357604fa18a54a5aa185ca1e",
+      "bytes": 6634
+    },
+    {
+      "path": "/workspace/scratch/784ed9ac58d5/evidence/audit/verify-samuel-reader.mjs",
+      "sha256": "bc95e2fc5aa2917f3b3fd41372ecbaa0ce426317e0c26161ae114bf1f3515c22",
+      "bytes": 18443
+    },
+    {
+      "path": "/workspace/scratch/784ed9ac58d5/evidence/audit/check-source-to-html.mjs",
+      "sha256": "c0b396282030cccc06a4a26e209b7c94f5554e2313b96bd54bdec2e807fa2334",
+      "bytes": 7782
+    },
+    {
+      "path": "/workspace/scratch/784ed9ac58d5/evidence/audit/check-offline.mjs",
+      "sha256": "b098f18d677d890481563670b737bcd75398d9a10e467ad8745b62f05a15ed65",
+      "bytes": 23600
+    },
+    {
+      "path": "/workspace/scratch/784ed9ac58d5/evidence/audit/capture-samuel-chart.mjs",
+      "sha256": "1e133e6dc16a213c273030a9c577b95c999a2592aa54e4f9c4537602de07719f",
+      "bytes": 6986
+    },
+    {
+      "path": "/workspace/scratch/784ed9ac58d5/evidence/audit/check-preservation.py",
+      "sha256": "ab893c435555da7dc22c49d1c1add7158527cdc9a66eb151dd7ad3ff7a83bfcc",
+      "bytes": 6838
+    },
+    {
+      "path": "/workspace/scratch/784ed9ac58d5/evidence/audit/bind-runtime-inputs.py",
+      "sha256": "5df52fcd2330e476553c284191a5c65ec3c052153b7e5c070f6f5c4ce7b67e78",
+      "bytes": 3713
+    }
+  ],
+  "runtime_status": "BLOCKED: no executable found; do not treat static checks as fresh offline reader acceptance."
+}

@@ -1,0 +1,53 @@
+{
+  "reviewer": "/root/reader_auditor",
+  "status": "PASS_STATIC_ONLY",
+  "tested_head": "b044285e20128078cec464c0c709fb8f83063571",
+  "tested_tree": "02c03d6725f337bae65c18e33fd6957b89f28f5d",
+  "method": "Direct counts from exact published-candidate KJV JSON, actual new manuscript bytes and independently checked static HTML/metadata. No runtime inference.",
+  "html_studies": 264,
+  "samuel_studies": 28,
+  "samuel_canonical_chapters": 31,
+  "illustrated_release_studies": 117,
+  "samuel_canonical_verses": 810,
+  "studied_verses_1_through_28": 755,
+  "undrafted_verses_29_through_31": 55,
+  "new_assigned_verses": 106,
+  "new_words_whitespace_delimited": 13389,
+  "new_questions": 32,
+  "new_chapters": [
+    {
+      "chapter": 25,
+      "assigned_verses": 44,
+      "words_whitespace_delimited": 3421,
+      "questions": 8,
+      "source": "source/1-samuel-chapters/25.md",
+      "sha256": "445dfce0018a8bc5264d7a3514f1b193757b784316cae683d896960b3d8c71c6"
+    },
+    {
+      "chapter": 26,
+      "assigned_verses": 25,
+      "words_whitespace_delimited": 3225,
+      "questions": 8,
+      "source": "source/1-samuel-chapters/26.md",
+      "sha256": "a9fc6f5a5cc6f415852755991807fb33c31bea2150087ef0c748d09537546ac7"
+    },
+    {
+      "chapter": 27,
+      "assigned_verses": 12,
+      "words_whitespace_delimited": 3255,
+      "questions": 8,
+      "source": "source/1-samuel-chapters/27.md",
+      "sha256": "96e15ca6c362b49c2ae26811a3546aeb84e8d8b3eff66ff22724195c40b745a6"
+    },
+    {
+      "chapter": 28,
+      "assigned_verses": 25,
+      "words_whitespace_delimited": 3488,
+      "questions": 8,
+      "source": "source/1-samuel-chapters/28.md",
+      "sha256": "f70bb2b74bba9b4b81a3a73c263569470c2aa31a1f3a9e3c54ea9095eec3ef3e"
+    }
+  ],
+  "no_later_study_source_files": true,
+  "limitations": "No browser launch, viewport measurement, UI interaction, image/font load, print rendering, screenshot or published-runtime acceptance follows from this static reconciliation."
+}

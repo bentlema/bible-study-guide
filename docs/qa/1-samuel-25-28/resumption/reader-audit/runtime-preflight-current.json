@@ -1,0 +1,98 @@
+{
+  "reviewer": "/root/runtime_and_reader_audit",
+  "status": "BLOCKED_NOT_EXECUTED",
+  "observed_at_utc": "2026-12-08T16:56:39.977011+00:00",
+  "scope": "One read-only current runtime availability check; no browser launch, download, installation, network request or alternate-surface action",
+  "observations": [
+    {
+      "path": "/usr/bin/chromium",
+      "exists": true,
+      "is_file": true,
+      "is_symlink": false,
+      "resolved": "/usr/bin/chromium",
+      "bytes": 5064,
+      "sha256": "2c8d32d29dc6781c35ae196ea83299d507ac88fc339301abe74672feda299779"
+    },
+    {
+      "path": "/usr/lib/chromium",
+      "exists": false,
+      "is_file": false,
+      "is_symlink": true,
+      "resolved": "/opt/codex/browsers/chromium"
+    },
+    {
+      "path": "/opt/codex/browsers/chromium/chromium",
+      "exists": false,
+      "is_file": false,
+      "is_symlink": false,
+      "resolved": "/opt/codex/browsers/chromium/chromium"
+    },
+    {
+      "path": "/opt/google/chrome/chrome",
+      "exists": false,
+      "is_file": false,
+      "is_symlink": false,
+      "resolved": "/opt/google/chrome/chrome"
+    },
+    {
+      "path": "/usr/bin/google-chrome",
+      "exists": false,
+      "is_file": false,
+      "is_symlink": false,
+      "resolved": "/usr/bin/google-chrome"
+    },
+    {
+      "path": "/usr/bin/firefox",
+      "exists": false,
+      "is_file": false,
+      "is_symlink": false,
+      "resolved": "/usr/bin/firefox"
+    },
+    {
+      "path": "/workspace/scratch/808507d69bc9/evidence/audit/browser-local/chromium",
+      "exists": false,
+      "is_file": false,
+      "is_symlink": false,
+      "resolved": "/workspace/scratch/808507d69bc9/evidence/audit/browser-local/chromium"
+    }
+  ],
+  "known_runtime_directories": [
+    {
+      "path": "/opt/codex/browsers",
+      "exists": true,
+      "entries": []
+    },
+    {
+      "path": "/home/agent/.cache/ms-playwright",
+      "exists": false,
+      "entries": null
+    },
+    {
+      "path": "/root/.cache/ms-playwright",
+      "exists": false,
+      "entries": null
+    },
+    {
+      "path": "/tmp/playwright",
+      "exists": false,
+      "entries": null
+    }
+  ],
+  "playwright_package": "1.62.1",
+  "usable_browser_found": false,
+  "fresh_browser_sessions": 0,
+  "fresh_screenshots": 0,
+  "actual_tested_browser": null,
+  "actual_tested_viewports": [],
+  "required_viewports": [
+    {
+      "width": 1440,
+      "height": 1000
+    },
+    {
+      "width": 390,
+      "height": 844
+    }
+  ],
+  "limit": "A launcher and Playwright client do not provide the missing browser executable. No actual reader runtime acceptance is established."
+}

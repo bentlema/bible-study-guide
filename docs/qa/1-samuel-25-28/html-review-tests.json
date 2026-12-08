@@ -1,0 +1,32 @@
+{
+  "status": "PASS",
+  "scope": "Existing HTML selection regression suite, only current range assertion updated to1\u201328. No new test added.",
+  "command": "node --test source/scripts/tests/html-review.test.mjs",
+  "tests": 9,
+  "passed": 9,
+  "failed": 0,
+  "node": "v24.22.3",
+  "marked": "17.0.5",
+  "inputs": [
+    {
+      "path": "source/scripts/tests/html-review.test.mjs",
+      "sha256": "fa5b0fff134acafa064680946721ab4dea29ab6a2bec93bf5cd1f9f51ba8acb6",
+      "git_blob": "20fc543c7a417ef42cec3f8aa64b673acdb8190d"
+    },
+    {
+      "path": "source/scripts/edition-config.mjs",
+      "sha256": "6059d9ac45053305c751356bcba3740ad0d9df662c5458ad9cb847ccd5c28774",
+      "git_blob": "a128e37bcabbe8ea13be457d5a32388adf3373de"
+    },
+    {
+      "path": "source/data/edition-config.json",
+      "sha256": "ea2c37da91d4de4c85de7ba4789946d644fc063daeab005a36d99ae333ed5f06",
+      "git_blob": "ba826a2a258e79b90d30f062da43acca377f78a3"
+    },
+    {
+      "path": "source/scripts/expansion.mjs",
+      "sha256": "143f0ce5e5c72fff43a709aadc4d4dd702df62d34c5a89d8f37788678aa34684",
+      "git_blob": "52dd94f5f4ac1ae5d417b469888cafa02c37e651"
+    }
+  ]
+}

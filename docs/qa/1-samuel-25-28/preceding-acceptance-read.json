@@ -1,0 +1,21 @@
+{
+  "reviewer": "/root/reader_auditor",
+  "scope": "Full actual PR #12 body including completed postmerge acceptance and embedded fresh-runtime summary read; historical candidate mobile-cover screenshot directly reinspected solely to confirm the preserved wording correction. This is no new reader runtime or new-range visual acceptance.",
+  "pr12_body": {
+    "sha256": "a2a71da7eecec96d22ece7680ed8cbda27ddd4fe58ff3894f82a71dbb4a26adc",
+    "bytes": 29468,
+    "lines": 439,
+    "complete_read": true
+  },
+  "historical_capture": {
+    "path": "docs/qa/1-samuel-21-24/candidate-offline/index-mobile.png",
+    "sha256": "ff6473be0f7ec0679163f3b9e64462fb0f1d76b819c9ffa4cc7f29a18a5b667f",
+    "bytes": 37337,
+    "directly_viewed": true,
+    "actual_visible_scope": "Navigation, cover heading and subtitle. Artwork is below the captured viewport. Original screenshot/report unchanged."
+  },
+  "preserved_gates": [
+    "PR #11 original capture discrepancy and independently reviewed stable supplemental view remain untouched.",
+    "PR #12 prior successful runtime is historical evidence; no fresh 25\u201328 browser acceptance follows."
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "report_path": "../author/validation-final-source/pilot-1-samuel-25-28.json",
+  "report_sha256": "55818c484d08739d96a30179fbb037b70b028ccf2abc7a9725253d2c50ab83c3",
+  "report_inputs": 20,
+  "all_reported_inputs_match_actual_files": true,
+  "nine_structural_editorial_files_match_reviewed_freeze": true,
+  "tenth_handoff_separately_reviewed_and_bound": true,
+  "validator": {
+    "git_blob": "875d460d2803f919effd137461c8fbdabeea4268",
+    "sha256": "7570968a9635ed95c0386bcca1116672a3a670a9329fc4019c3267b072928c62",
+    "bytes": 35160
+  },
+  "validator_unchanged_from_starting_main": true,
+  "expected_verses": 106,
+  "reading_map_verses": 106,
+  "audited_verses": 106,
+  "reference_strings_checked": 503,
+  "issues": [],
+  "limitations": "This records the independently read author rerun only. Coordinator trusted-baseline rerun and publication binding remain separate; structural validation is not content or runtime acceptance."
+}

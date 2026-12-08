@@ -1,0 +1,692 @@
+{
+  "status": "PASS",
+  "review_type": "Separate actual ten-file content review with independent final revision and committed-file verification",
+  "book": "1 Samuel",
+  "chapters": {
+    "start": 25,
+    "end": 28
+  },
+  "review_date": "2026-12-08",
+  "date_timezone": "America/Boise",
+  "author": "/root/author",
+  "reviewer": "/root/content_review",
+  "editorial_authorship_by_reviewer": false,
+  "starting_main": "130cefd6037169a55eb02e8e9c9fa96e87862172",
+  "starting_main_tree": "2a7f5506510a25ff6de549be541dd146ef903dfc",
+  "reviewed_local_source_commit": "ccfccb02d44cdc62ac763169ce9b06471964c999",
+  "reviewed_source_tree": "bedb93924c54b969d4d06c71845aa95836f7d726",
+  "reviewed_source_parents": [
+    "130cefd6037169a55eb02e8e9c9fa96e87862172"
+  ],
+  "reviewed_source_state": "Accepted final author files independently read back from the actual clean local source commit. All ten Git blobs, SHA-256 digests and byte counts match complete actual content reading snapshots or independently verified revisions. Publication remains separately recorded.",
+  "worktrees": {
+    "author": {
+      "path": "/workspace/scratch/784ed9ac58d5/author",
+      "branch": "book/1-samuel-25-28",
+      "starting_head": "130cefd6037169a55eb02e8e9c9fa96e87862172"
+    },
+    "reviewer": {
+      "path": "/workspace/scratch/784ed9ac58d5/review",
+      "state": "clean detached read-only starting-main baseline",
+      "starting_head": "130cefd6037169a55eb02e8e9c9fa96e87862172"
+    },
+    "coordinator": {
+      "path": "/workspace/scratch/784ed9ac58d5/repository",
+      "branch": "integration/1-samuel-25-28",
+      "starting_head": "130cefd6037169a55eb02e8e9c9fa96e87862172"
+    },
+    "reader_auditor": {
+      "path": "/workspace/scratch/784ed9ac58d5/audit",
+      "starting_head": "130cefd6037169a55eb02e8e9c9fa96e87862172"
+    },
+    "evidence": "/workspace/scratch/784ed9ac58d5/evidence/review"
+  },
+  "ownership_preflight": {
+    "path": "../ownership-before-editing.json",
+    "sha256": "8524f73d3fb78483637c7d8585364d14cf846e2e629307869c56ecf5728acefc",
+    "recorded_before_editorial_edits": true,
+    "reviewer_owned_paths": "External review evidence only; no manuscript, fragment or handoff authorship.",
+    "exact_author_owned_paths": [
+      "source/1-samuel-chapters/25.md",
+      "source/1-samuel-chapters/26.md",
+      "source/1-samuel-chapters/27.md",
+      "source/1-samuel-chapters/28.md",
+      "source/data/1-samuel-audit-25-28.json",
+      "source/data/research-1-samuel-25-28.json",
+      "source/data/prophecy-1-samuel-25-28.json",
+      "source/data/artwork-plan-1-samuel-25-28.json",
+      "source/data/visuals-1-samuel-25-28.json",
+      "docs/handoffs/09-1-samuel.md"
+    ]
+  },
+  "decision": "Accept all ten exact editorial files for integration. Four minor content findings were corrected by the author and independently verified. The separate chapter-26 citation-scanner compatibility correction was independently verified without semantic change. No unresolved content finding remains. This source acceptance does not assert publication, browser execution, screenshot acceptance, production artwork, canonical-register approval, teacher-series completion, private backups or release readiness.",
+  "actual_review_method": [
+    "Read each of the four complete original manuscripts: all reading maps, every exposition paragraph, difficult-passage discussion, classification, cross-reference, question and source note. Read every complete fragment, all proposed entries, painting prompts/captions/alt text, chart anchors and limits. Read the entire new six-field handoff prefix; the whole previous handoff was already read and is preserved byte-for-byte as an exact suffix.",
+    "Independently invoked the unchanged supplied KJV createResolver against the immutable corpus and checked offline bundle. Actually read every returned assigned and supporting verse, including Psalm 56 with its supplied heading. Eight separate captures retain these complete resolver outputs. Mechanical scans and count reconciliations supplement that actual reading.",
+    "Distinguished narrator declarations, reported character speech, actual commands, moral applications, human expectations, direct near predictions, later canonical interpretation, covenant connections and limited Christological analogy. Checked difficult chronology, ethical responsibility, named sons and surviving descendants, the narrator identification of Samuel, unknown appearance mechanism and inquiry context.",
+    "Read all nine complete local register proposals and the eleven actual Samuel canonical context entries P0713 through P0723, with special attention to P0721–P0723. Local proposals remain distinct from accepted canonical IDs. All four paintings and four charts remain plans; their Scripture anchors and limitations were evaluated without claiming generated-image acceptance.",
+    "Reported findings without editing editorial source. Independently read every author correction in its full diff and final object/paragraph context against the actually read passages. Confirmed that only requested wording changed in the affected final snapshots. Independently verified the separate chapter-26 scanner-compatible sentence keeps the same three passages and interpretation.",
+    "Reconciled every final assigned/supporting locator to actual author and reviewer resolver captures, including exact verse text. All 106 assigned and 350 distinct supporting verses are covered. The reviewer also read 2 Samuel 2:11 as additional immediate context. Future range labels in the handoff are explicitly undrafted scope metadata rather than supporting-citation claims.",
+    "Read back every final committed file from Git and compared complete bytes with the author checkout, actual first-read or corrected snapshots, and final freeze. Verified the exact parent and complete source tree, exactly ten owned changed paths, and all other 1,560 baseline tracked files preserved. Independently bound all twenty reported trusted-validator inputs, with nine editorial files structurally checked and the complete tenth handoff separately accepted."
+  ],
+  "continuity_inspection": {
+    "actual_read_files_and_hashes_record": {
+      "path": "continuity-reading-identities.json",
+      "sha256": "2f44034a8bf5234c7b0ddb0d8c4235d1d69f8bd9675543a87d65bce34b7e5e68",
+      "bytes": 3865
+    },
+    "complete_own_reading": "AGENTS.md, current After-1-Samuel-21-24 assignment, PILOT-VALIDATION, PILOT-TEACHER-COMPARISON, actual Samuel overview, entire previous Samuel handoff, complete chapter24 study, preceding independent-review/bound-files/validation/reader/coordinator-validation-binding records, and actual complete PR12 body including post-merge acceptance and embedded fresh runtime summary.",
+    "canonical_register_scope": "Read all eleven complete canonical 1 Samuel entries P0713–P0723; no claim to have read the entire global canonical register.",
+    "joint_continuity_boundary": "Remaining required shared project records and full earlier-24-study/outline/painting/source inspection were divided among coordinator, author and auditor with recorded actual scopes. Coordinator owns live main, refs, branches, PRs, preserved local work and publication inspection. This reviewer does not relabel delegated work as independently repeated reading.",
+    "historical_evidence_preserved": "PR11 original capture discrepancy and independently reviewed stable supplemental view remain historical. PR12 explicit mobile-cover correction is retained: visible navigation, heading and subtitle, artwork below viewport. Original report and captures remain unchanged. Historical successful runtime evidence does not establish current runtime availability or current screenshots."
+  },
+  "scripture_reading": {
+    "resolver_path": "source/scripts/scripture.mjs",
+    "source_corpus": "source/data/TEXT-PCE.txt",
+    "source_corpus_sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5",
+    "source_bundle_sha256": "bb35796b232a41e23c8e323092873a45889063383ce5d44ebc70a34d4b20e26d",
+    "resolver_sha256": "d090114eecbec53138aaa3924ea74702c20856df59f349ff10689c2d0e6cf6b9",
+    "assigned_verses": 106,
+    "assigned_counts": {
+      "25": 44,
+      "26": 25,
+      "27": 12,
+      "28": 25
+    },
+    "declared_supporting_ranges": 68,
+    "declared_supporting_unique_verses": 350,
+    "assigned_plus_declared_supporting_unique_verses": 456,
+    "independently_read_unique_verses": 457,
+    "additional_context_unique_verses": 1,
+    "additional_context": [
+      "2 Samuel 2:11"
+    ],
+    "verse_instances_read_including_overlap": 459,
+    "range_calls": 72,
+    "capture_count": 8,
+    "missing_declared_verses": [],
+    "all_assigned_and_supporting_passages_actually_read": true,
+    "reading_index": {
+      "path": "scripture-reading-index.json",
+      "sha256": "da76e4a2852649e3b36a5ba7b875f98de932709084b20c5a463be8d203535649",
+      "bytes": 4299
+    },
+    "declared_reconciliation": {
+      "path": "declared-reading-reconciliation.json",
+      "sha256": "bb8131892218b97e8f0e65c0066a590ebd2d2631d6074fa488aa15a016373dac",
+      "bytes": 17390
+    },
+    "reading_capture_files": [
+      {
+        "path": "passages-1c2afbbf7754.json",
+        "sha256": "7933427fbcc4dacc4876f58cc2bde9f509d92d3573588776f38cf500d78b6031",
+        "bytes": 20424,
+        "references": [
+          "1 Samuel 27",
+          "1 Samuel 28",
+          "1 Samuel 24",
+          "1 Chronicles 10:1-14"
+        ],
+        "verse_instances": 73
+      },
+      {
+        "path": "passages-5c7d96e77806.json",
+        "sha256": "0e81c27588166ad6a37351c1bf57bd056557cc4ef38ce46c7ad2a3429fd5e51d",
+        "bytes": 20047,
+        "references": [
+          "1 Samuel 23:19-29",
+          "1 Samuel 10:1",
+          "1 Samuel 18:10-11",
+          "1 Samuel 19:4-10",
+          "1 Samuel 20:30-33",
+          "1 Samuel 31:1-6",
+          "Deuteronomy 12:5-14",
+          "Psalm 139:7-12",
+          "Exodus 20:13",
+          "Romans 13:1-7",
+          "Acts 5:27-32",
+          "1 Timothy 5:19-21",
+          "Matthew 5:43-48",
+          "1 Peter 2:21-25"
+        ],
+        "verse_instances": 75
+      },
+      {
+        "path": "passages-5e3b989c6f11.json",
+        "sha256": "8ca78c642245cdc66d585f3259a8fa2dc8e6d74f22aadf809e852dfb10af78c6",
+        "bytes": 2120,
+        "references": [
+          "Acts 3:18-24"
+        ],
+        "verse_instances": 7
+      },
+      {
+        "path": "passages-5e9bf39658bf.json",
+        "sha256": "bf0b4c8d351d800bf11c19cd12a7b225a2666839cbcfd604e4bfce59eed5cda5",
+        "bytes": 6676,
+        "references": [
+          "Deuteronomy 18:9-22",
+          "Leviticus 19:31",
+          "Leviticus 20:6",
+          "Leviticus 20:27",
+          "Isaiah 8:19-20",
+          "2 Samuel 2:8-11"
+        ],
+        "verse_instances": 23
+      },
+      {
+        "path": "passages-c88fabc096c7.json",
+        "sha256": "072cb9264ba55fe6faf52c10e902a2ba8c1605eecce18c3153e3d8824c6b2297",
+        "bytes": 20875,
+        "references": [
+          "1 Samuel 21:10-15",
+          "1 Samuel 22:3-5",
+          "1 Samuel 23:1-5",
+          "1 Samuel 15:1-3",
+          "1 Samuel 15:7-9",
+          "1 Samuel 15:17-23",
+          "Deuteronomy 25:17-19",
+          "Joshua 15:20-32",
+          "Joshua 19:1-9",
+          "1 Samuel 30:1-8",
+          "Proverbs 3:5-7",
+          "Proverbs 12:22",
+          "Ephesians 4:25",
+          "Romans 3:5-8",
+          "Psalm 56:1-13",
+          "Hebrews 4:14-16"
+        ],
+        "verse_instances": 85
+      },
+      {
+        "path": "passages-cbb5ab15452f.json",
+        "sha256": "4d85cba67dd7efec97214ae34b7c1ec7c17a2ea9fddf4094b929b8e44c1f356b",
+        "bytes": 23373,
+        "references": [
+          "1 Samuel 3:19-21",
+          "1 Samuel 15:34-35",
+          "1 Samuel 16:1-13",
+          "1 Samuel 23:13-18",
+          "1 Samuel 18:27-30",
+          "Deuteronomy 17:14-20",
+          "Deuteronomy 24:16",
+          "Proverbs 15:1-4",
+          "Proverbs 19:11",
+          "Proverbs 25:21-22",
+          "Romans 12:17-21",
+          "James 1:19-20",
+          "2 Samuel 5:1-5",
+          "2 Samuel 7:8-16",
+          "Luke 1:30-33",
+          "1 Timothy 2:5-6",
+          "Hebrews 7:24-27",
+          "Genesis 2:21-24",
+          "Matthew 19:4-6",
+          "2 Samuel 3:13-16",
+          "1 Chronicles 29:29-30"
+        ],
+        "verse_instances": 87
+      },
+      {
+        "path": "passages-d6e03a13b7f7.json",
+        "sha256": "e5bda3cf5f87c93fee060733aa2216d12ae0cd3a39aec357003e5b15c48bfb80",
+        "bytes": 19991,
+        "references": [
+          "1 Samuel 25",
+          "1 Samuel 26"
+        ],
+        "verse_instances": 69
+      },
+      {
+        "path": "passages-dde8ce4f82b3.json",
+        "sha256": "ed502687cd5cc36b8cda2482d1712458e82c9aa149b96dbe291867cd8a823871",
+        "bytes": 11299,
+        "references": [
+          "1 Samuel 15:22-29",
+          "1 Samuel 22:16-23",
+          "1 Samuel 23:6-12",
+          "Exodus 28:29-30",
+          "Numbers 27:18-23",
+          "1 Samuel 14:36-37",
+          "Hebrews 1:1-4",
+          "John 11:25-27"
+        ],
+        "verse_instances": 40
+      }
+    ],
+    "psalm_heading_scope": "The complete Psalm56:1–13 was actually read including its supplied heading, without asserting a date of composition during this particular sixteen-month interval."
+  },
+  "chapter_metrics": {
+    "25": {
+      "words": 3421,
+      "questions": 8,
+      "map_references": [
+        "1 Samuel 25:1",
+        "1 Samuel 25:2-8",
+        "1 Samuel 25:9-13",
+        "1 Samuel 25:14-17",
+        "1 Samuel 25:18-22",
+        "1 Samuel 25:23-31",
+        "1 Samuel 25:32-35",
+        "1 Samuel 25:36-38",
+        "1 Samuel 25:39-44"
+      ],
+      "map_exact_order": true,
+      "expected_verses": 44
+    },
+    "26": {
+      "words": 3225,
+      "questions": 8,
+      "map_references": [
+        "1 Samuel 26:1-5",
+        "1 Samuel 26:6-8",
+        "1 Samuel 26:9-12",
+        "1 Samuel 26:13-16",
+        "1 Samuel 26:17-20",
+        "1 Samuel 26:21-22",
+        "1 Samuel 26:23-25"
+      ],
+      "map_exact_order": true,
+      "expected_verses": 25
+    },
+    "27": {
+      "words": 3255,
+      "questions": 8,
+      "map_references": [
+        "1 Samuel 27:1",
+        "1 Samuel 27:2-4",
+        "1 Samuel 27:5-6",
+        "1 Samuel 27:7",
+        "1 Samuel 27:8-9",
+        "1 Samuel 27:10-11",
+        "1 Samuel 27:12"
+      ],
+      "map_exact_order": true,
+      "expected_verses": 12
+    },
+    "28": {
+      "words": 3488,
+      "questions": 8,
+      "map_references": [
+        "1 Samuel 28:1-2",
+        "1 Samuel 28:3-6",
+        "1 Samuel 28:7-10",
+        "1 Samuel 28:11-14",
+        "1 Samuel 28:15-18",
+        "1 Samuel 28:19",
+        "1 Samuel 28:20-25"
+      ],
+      "map_exact_order": true,
+      "expected_verses": 25
+    }
+  },
+  "total_manuscript_words": 13389,
+  "total_questions": 32,
+  "total_assigned_verses": 106,
+  "chapter_content_review": {
+    "25": {
+      "complete_manuscript_actually_read": true,
+      "notes": "Read every exposition paragraph, difficult-passage caution, classification, cross-reference, question and source note against all assigned/supporting KJV. Complete contiguous 1–44 map. Samuel death/burial and authorship limits are intact. David request lacks invented wage contract; Nabal wealth, character, insult and servant corroboration distinguished. About 400 advancing plus 200 with supplies preserved. Rash oath threatens household males, not a divine mandate; Abigail burden of intercession does not make her culpable for Nabal insult. Food quantities, encounter, attributed protective bundle/sling imagery and future speech retained without numerology or formal unrecorded oracle. David restraint and Nabal initial collapse/later death distinguished without diagnosis. Post-death marriage, Ahinoam and Michal history preserve narrative rather than endorsing polygamy. Christ mediation/atonement differs from analogy; Nathan covenant supplies later explicit connection. Original KJV synthesis with no false teacher claim. Minor narrator-versus-David voice issue reported separately.",
+      "final_decision": "PASS; applicable findings and final revision checks are resolved and bound below.",
+      "final_identity": {
+        "git_blob": "eaac4800fbf85badd9d20e0802e647e836c09d4e",
+        "sha256": "445dfce0018a8bc5264d7a3514f1b193757b784316cae683d896960b3d8c71c6",
+        "bytes": 21444
+      }
+    },
+    "26": {
+      "complete_manuscript_actually_read": true,
+      "notes": "Complete manuscript with all 25 assigned verses and every named supporting range actually read. Contiguous 1–25 map. Ziphite return / 3,000 retained; scene distinguishes cave from sleeping camp, Ahimelech the Hittite from earlier priest, and Abishai proposal from LORD-given opportunity. David alternatives not retroactively a detailed oracle; Nabal comparison explicitly literary inference. Narrator attributes sleep; David takes spear/cruse and offers only spear return, without inventing cruse fate or exact spear identity. Abner death-worthy charge stays David assessment, not divine execution command. Conditional offering, exile complaint, Psalm 139 presence and Deuteronomy 12 worship context distinguished without ritual prescription or territorial deity. Confession, invitation, distant exchange and actual separation preserve practical caution. Later explicit law/NT texts support restraint and accountability with Christ sinlessness/atonement beyond moral analogy. No invented teacher attribution, diagnostic claim, geographical certainty or art acceptance.",
+      "final_decision": "PASS; applicable findings and final revision checks are resolved and bound below.",
+      "final_identity": {
+        "git_blob": "b23fd89bd3ce8b1aa3caa3e5d084bb1a5221c6ce",
+        "sha256": "a9fc6f5a5cc6f415852755991807fb33c31bea2150087ef0c748d09537546ac7",
+        "bytes": 20260
+      }
+    },
+    "27": {
+      "complete_manuscript_actually_read": true,
+      "notes": "Complete 1–12 reading map, every manuscript paragraph, classification, cross-reference, question and source note actually read against all assigned and supporting ranges. David inward forecast is not divine prediction; cessation of Saul pursuit confirms tactical effect only. Six hundred men distinguished from households; Abigail relation to deceased Nabal and changed Gath circumstances not conflated. Ziklag Judah/Simeon allotment checked without invented transfer history; full year/four months not replaced by absolute dates. Absent recorded inquiry distinguished from claim of no private prayer; Gad earlier direction not made permanent unquoted ban. Narrated deaths of men/women, retained spoil and deliberate prevention of reports remain explicit, not a fresh divine commission or global extinction. No invented child-victim census. Deception judged by stated motives and broader Scripture, not an unquoted narrator verdict; warfare-ethics limits preserved. Achish mistaken permanent-service expectation distinct from Davidic future; subsequent war pressure grounded in 28:1–2, Ziklag crisis not claimed as explicitly identified punishment. Psalm 56 full heading read and not assigned exact composition occasion. Christ sinlessness contrasts with David conduct rather than baptizing it. Two small relative-source locators require explicit naming, recorded in finding 02.",
+      "final_decision": "PASS; applicable findings and final revision checks are resolved and bound below.",
+      "final_identity": {
+        "git_blob": "41e5c5e287fcde997fe2960df6aca4d7cb853f3c",
+        "sha256": "96e15ca6c362b49c2ae26811a3546aeb84e8d8b3eff66ff22724195c40b745a6",
+        "bytes": 20622
+      }
+    },
+    "28": {
+      "complete_manuscript_actually_read": true,
+      "notes": "Read every manuscript paragraph, table, cross-reference, question and source note against all 25 assigned verses and all declared supporting passages, including added Acts 3:18–24. Contiguous 1–25 map. Achish expectation and ambiguous David response preserve unreported intention. Samuel death, policy, fear, dreams/Urim/prophets silence and contradictory oath retain actual narration without reconstructed equipment or technique. Narrator identification of Samuel accepted while unknown appearance mechanism and sensory details remain unasserted; no unreviewed teacher attribution. Earlier torn-kingdom/Amalek verdict now explicitly names David, distinct from completed public accession. Verse 19 retains near, direct prediction and actual named battlefield deaths; Ishbosheth survival checked in 2 Samuel 2; with-me wording does not settle eternal destiny. First Chronicles 10 moral inquiry summary read alongside explicit attempted inquiry in 28:6, with interpretation identified contextually rather than deleting either report. Collapse fear/fasting and meal hospitality are both retained; no diagnosis, Passover, sacrifice or atonement invented. Deuteronomy 18 / Acts 3, Hebrews 1 and John 11 provide explicit Christological grounds distinct from Endor speculation. All eight questions supported and all source/production gates honest.",
+      "final_decision": "PASS; applicable findings and final revision checks are resolved and bound below.",
+      "final_identity": {
+        "git_blob": "861af0cec6b1c12872ecdc52ac44139b62cdc985",
+        "sha256": "f70bb2b74bba9b4b81a3a73c263569470c2aa31a1f3a9e3c54ea9095eec3ef3e",
+        "bytes": 21823
+      }
+    }
+  },
+  "fragment_content_review": {
+    "reviewer": "/root/content_review",
+    "files": {
+      "source/data/1-samuel-audit-25-28.json": {
+        "complete_file_actually_read": true,
+        "first_read_sha256": "c1f89145e3c91548196f0b7da732555f3e89b7113eb0040785e72babdf179e43",
+        "bytes": 31994,
+        "notes": "Read the complete four chapter records, all 106 explicit verse entries and all 30 classifications, including every kind, focus, explanation, cross-reference, status, confidence and source field. Proper distinctions preserve human speech, divine action, prediction and later interpretation. Revised chapter 25 speaker attribution appears correctly. The Nabal earlier-drunkenness phrase needs the narrowly specified correction in finding 03; otherwise no content finding.",
+        "final_decision": "PASS: complete actual content reading and applicable author corrections independently verified; exact final identity is bound in final-file-freeze.json.",
+        "final_sha256": "e721d82594cf6fa202075f901239f980699a4202dd0467f3999f22299ceae16e"
+      },
+      "source/data/research-1-samuel-25-28.json": {
+        "complete_file_actually_read": true,
+        "first_read_sha256": "490c5d7414f277b9b21e69ab9d62792a399a6489f897ae4d188f8c3217405be9",
+        "bytes": 5878,
+        "notes": "Read complete source record, both 68-range support lists, primary locator, all counts and limitations. All 106 assigned and 350 distinct supporting verses have actually been read by this reviewer through the supplied resolver; the full Psalm 56 heading was included. Corpus path, encoding and SHA-256 agree. No false teacher, vidIQ, private archive, original-language, occult mechanism, exact chronology, diagnosis or eternal-destiny claim. Mechanical reconciliation to actual author/reviewer captures will separately bind these reading claims.",
+        "final_decision": "PASS: complete actual content reading and applicable author corrections independently verified; exact final identity is bound in final-file-freeze.json.",
+        "final_sha256": "490c5d7414f277b9b21e69ab9d62792a399a6489f897ae4d188f8c3217405be9"
+      },
+      "source/data/prophecy-1-samuel-25-28.json": {
+        "complete_file_actually_read": true,
+        "first_read_sha256": "860d252341fdb9b0f7c8505efead64a5535902c034eab59e281648f8e907839a",
+        "bytes": 11714,
+        "notes": "Read all nine complete local proposals, primary/supporting references, statuses, source IDs, existing canonical context links and integration cautions. P0721, P0722 and P0723 were actually read from the canonical register. Abigail royal expectation, particular judgment, restraint, prayer, David fear, mistaken Achish expectation and Samuel identification are not relabeled as unqualified new divine prediction. The final chapter 28 judgment and near prediction are retained as actual predictive text. All entries remain proposals; no canonical IDs assigned. Finding 03 also applies to the copied Nabal phrase in PROP-02.",
+        "final_decision": "PASS: complete actual content reading and applicable author corrections independently verified; exact final identity is bound in final-file-freeze.json.",
+        "final_sha256": "e7329a4cf474586eca3a88464830846f1659fd98ec72603e0489768c902f777d"
+      },
+      "source/data/artwork-plan-1-samuel-25-28.json": {
+        "complete_file_actually_read": true,
+        "first_read_sha256": "92e79c89c4f9870bb0c20f8577ca6274cf1fb30787979618a8dcceafdf2747a0",
+        "bytes": 8559,
+        "notes": "Read exact style and all four full painting objects, prompts, Scripture anchors, scenes, filenames, captions, alt text, limits and statuses. Abigail appeal is not merged with marriage or massacre. Distant spear display keeps parties separate. Ziklag households avoid a total census and do not glorify later killings. Endor meal keeps disguise, two companions, event sequence and kindness without inventing occult apparatus or theological approval. Finding 04 corrects the speaker of the chapter 26 challenge in duplicated prompt/limit wording. No image produced or accepted.",
+        "final_decision": "PASS: complete actual content reading and applicable author corrections independently verified; exact final identity is bound in final-file-freeze.json.",
+        "final_sha256": "19813e545b71954e24a942b44397dca63ddd39eb893207df2b79e840518d3e20"
+      },
+      "source/data/visuals-1-samuel-25-28.json": {
+        "complete_file_actually_read": true,
+        "first_read_sha256": "8ffa3e8008eae654aa22ac83147548fd24743c4235a63617dd8decbb59870f5a",
+        "bytes": 6308,
+        "notes": "Read all four complete chart plans, every Scripture anchor, caption, placement, type, limit and status. Sequence and speaker labels keep threatened/actual events distinct. Cave/camp comparison retains distinct objects, sleep and divine/human speech. Parallel actions/reports/expectation chart preserves the stated killing to conceal. Prior judgment/repeated sentence/near prediction/fulfillment sequence keeps named battlefield sons, Ishbosheth, unknown mechanism and inquiry context. Every plan explicitly retains shared chartFigure, 130% screen default, horizontal panning and ordinary print dimensions, and remains ungenerated/unaccepted. No content finding.",
+        "final_decision": "PASS: complete actual content reading and applicable author corrections independently verified; exact final identity is bound in final-file-freeze.json.",
+        "final_sha256": "8ffa3e8008eae654aa22ac83147548fd24743c4235a63617dd8decbb59870f5a"
+      }
+    },
+    "artwork_style_exact_global_match": true,
+    "all_planned_artwork_and_chart_statuses": "planned",
+    "no_assets_generated_or_accepted": true,
+    "new_proposals": 9,
+    "canonical_register_links_actually_read": [
+      "P0721",
+      "P0722",
+      "P0723"
+    ],
+    "findings": [
+      "1SA-25-28-REVIEW-03",
+      "1SA-25-28-REVIEW-04"
+    ]
+  },
+  "complete_handoff_review": {
+    "status": "PASS",
+    "reviewer": "/root/content_review",
+    "complete_new_six_field_prefix_actually_read": true,
+    "complete_prior_handoff_actually_read": true,
+    "new_prefix_bytes": 17904,
+    "new_prefix_sha256": "15af9e3ca05d39c84853775bbb8ae65f8e713e94d87b57a3b630ce443ccf5edc",
+    "prior_exact_byte_suffix": true,
+    "prior_suffix_bytes": 57008,
+    "prior_suffix_sha256": "e72e05617231f54b8d4401e970918ff9f2a9e2a98d2d1f062775b7bf0acb31a6",
+    "final_handoff": {
+      "git_blob": "f82676919c387ae9acceba05748c3ab28d85cd44",
+      "sha256": "cb26dc67ff1c46d44b1f7a4049dfb8a18361b678afde56794b80f50f848276d3",
+      "bytes": 74912
+    },
+    "findings": [],
+    "notes": "Six sections accurately distinguish ownership, final source, outstanding integration/runtime work, editorial decisions, actual source review and next action. Counts and correction history agree with source review; aggregate reader integration counts remain independently checked by coordinator/auditor. No final source commit or fresh reader acceptance is invented. Earlier complete continuity is retained, including PR11 discrepancy, PR12 mobile-caption correction, independent gates, and prohibition on drafting chapter29 before next bounded assignment."
+  },
+  "content_findings": [
+    {
+      "id": "1SA-25-28-REVIEW-01",
+      "severity": "minor",
+      "status": "corrected and independently verified",
+      "reviewer": "/root/content_review",
+      "path": "source/1-samuel-chapters/25.md",
+      "first_read_sha256": "4e0a39b0ef93c0437aa01848467ed5ec4a8682b00a6979a03f60136fba031088",
+      "section": "The servant who speaks and the woman who acts",
+      "excerpt": "The narrator will give the credit for this successful intervention to the LORD, through her timely counsel.",
+      "finding": "The credit for sending Abigail and restraining David in 25:32–34 is expressed in David’s reported speech, whereas 25:38 separately attributes Nabal’s death to the LORD in the narrator’s voice. This one sentence should preserve the distinction.",
+      "requested_change": "Identify David as the person crediting the LORD for sending Abigail and restraining him through her counsel.",
+      "scripture_actually_read": [
+        "1 Samuel 25:23-39"
+      ],
+      "scope": "Complete first manuscript and every declared supporting range actually read; not a structural-only finding.",
+      "final_verified_sha256": "445dfce0018a8bc5264d7a3514f1b193757b784316cae683d896960b3d8c71c6",
+      "verification": "Independently read the complete one-sentence diff and its full paragraph against the already-read 1 Samuel 25:23–39. Only the final sentence changes, now naming David as the speaker who credits the LORD for sending Abigail and restraining him. The adjacent narrative, successful intervention, LORD-attributed death and remaining manuscript bytes are preserved."
+    },
+    {
+      "id": "1SA-25-28-REVIEW-02",
+      "severity": "minor",
+      "status": "corrected and independently verified",
+      "reviewer": "/root/content_review",
+      "path": "source/1-samuel-chapters/27.md",
+      "first_read_sha256": "42a9d69a38bf19b889b1264a0aae73687dc4e9aa1b58f3394d46aae6d18a54ff",
+      "section": [
+        "The households travel with the armed company",
+        "Raids whose severity must be faced"
+      ],
+      "excerpts": [
+        "The preceding chapter has already narrated Nabal's death and her subsequent departure with David's messengers.",
+        "The distinction is especially necessary because the next verse explains the prevention of testimony."
+      ],
+      "finding": "The first relative locator points literally to chapter 26, but Nabal’s death and Abigail’s marriage are in 25:36–42. The second relative locator is ambiguous after discussion of the raids in 27:8–9, whereas the stated prevention of reports occurs specifically in 27:11.",
+      "requested_change": "Name chapter 25 / 1 Samuel 25:36–42 for the first event and verse 11 for the prevention of reports.",
+      "scripture_actually_read": [
+        "1 Samuel 25:36-42",
+        "1 Samuel 26:1-25",
+        "1 Samuel 27:8-12"
+      ],
+      "scope": "Two small relative-locator corrections within one fully reviewed manuscript; exposition itself preserves the correct events and moral distinctions.",
+      "final_verified_sha256": "96e15ca6c362b49c2ae26811a3546aeb84e8d8b3eff66ff22724195c40b745a6",
+      "verification": "Independently read both complete diff contexts against the already-read 1 Samuel 25:36–42 and 27:8–12. The former relative chapter reference now names First Samuel 25:36–42, and the report-suppression locator now names verse 11. Only these two locator phrases change; narrative interpretation and all other manuscript bytes remain intact."
+    },
+    {
+      "id": "1SA-25-28-REVIEW-03",
+      "severity": "minor",
+      "status": "corrected by author and independently verified",
+      "reviewer": "/root/content_review",
+      "paths": [
+        "source/data/1-samuel-audit-25-28.json",
+        "source/data/prophecy-1-samuel-25-28.json"
+      ],
+      "first_read_sha256": {
+        "source/data/1-samuel-audit-25-28.json": "c1f89145e3c91548196f0b7da732555f3e89b7113eb0040785e72babdf179e43",
+        "source/data/prophecy-1-samuel-25-28.json": "860d252341fdb9b0f7c8505efead64a5535902c034eab59e281648f8e907839a"
+      },
+      "section": "Chapter 25 audit passage 25:36–38 and copied local proposal 1SA-25-28-PROP-02",
+      "excerpt": "No clinical diagnosis, proof of earlier drunkenness or universal ten-day judgment rule is supplied.",
+      "finding": "Earlier drunkenness is ambiguous in this stand-alone fragment: verse 36 explicitly records Nabal very drunken before the morning collapse. The intended limitation concerns drunkenness at the first messengers’ arrival, which the manuscript correctly distinguishes.",
+      "requested_change": "Specify that no proof is supplied that Nabal was drunk when David’s first messengers arrived; retain the actual feast drunkenness in verse 36.",
+      "scripture_actually_read": [
+        "1 Samuel 25:5-11",
+        "1 Samuel 25:36-38"
+      ],
+      "independent_verification": {
+        "reviewer": "/root/content_review",
+        "date": "2026-12-08",
+        "method": "Compared entire final diff to first-read snapshot and actually read all changed passages and full affected final records against the previously read supplied KJV verses. No additional changes in these files.",
+        "final_sha256": {
+          "source/data/1-samuel-audit-25-28.json": "e721d82594cf6fa202075f901239f980699a4202dd0467f3999f22299ceae16e",
+          "source/data/prophecy-1-samuel-25-28.json": "e7329a4cf474586eca3a88464830846f1659fd98ec72603e0489768c902f777d"
+        }
+      }
+    },
+    {
+      "id": "1SA-25-28-REVIEW-04",
+      "severity": "minor",
+      "status": "corrected by author and independently verified",
+      "reviewer": "/root/content_review",
+      "path": "source/data/artwork-plan-1-samuel-25-28.json",
+      "first_read_sha256": "92e79c89c4f9870bb0c20f8577ca6274cf1fb30787979618a8dcceafdf2747a0",
+      "section": "Chapter 26 painting prompt and duplicated limits string",
+      "excerpt": "Abner’s accusation and Saul’s response occur through speech; no divine execution order is depicted.",
+      "finding": "The challenge/accusation is David’s speech to Abner in 26:14–16, not an accusation spoken by Abner. The same incorrect possessive appears in the prompt and limits.",
+      "requested_change": "Use David’s challenge to Abner and Saul’s response in both occurrences.",
+      "scripture_actually_read": [
+        "1 Samuel 26:13-25"
+      ],
+      "independent_verification": {
+        "reviewer": "/root/content_review",
+        "date": "2026-12-08",
+        "method": "Compared entire final diff to first-read snapshot and actually read all changed passages and full affected final records against the previously read supplied KJV verses. No additional changes in these files.",
+        "final_sha256": {
+          "source/data/artwork-plan-1-samuel-25-28.json": "19813e545b71954e24a942b44397dca63ddd39eb893207df2b79e840518d3e20"
+        }
+      }
+    }
+  ],
+  "minor_content_findings": 4,
+  "unresolved_content_findings": [],
+  "separate_validator_scanner_correction": {
+    "reviewer": "/root/content_review",
+    "kind": "Citation scanner compatibility correction, independently verified",
+    "path": "source/1-samuel-chapters/26.md",
+    "initial_sha256": "609298c9e1815912ccfcea5b0153c5597a2ebc94a23df3d0c0f19990ce299681",
+    "final_verified_sha256": "a9fc6f5a5cc6f415852755991807fb33c31bea2150087ef0c748d09537546ac7",
+    "actual_diff_read": true,
+    "changed_contexts": 1,
+    "interpretation_or_reference_scope_changed": false,
+    "verification": "Read the complete initial and revised caution paragraph. The same Exodus 20:13, Romans 12:17–21 and Romans 13:1–7 ranges remain; connective phrasing separates the named-book references for the unchanged scanner. The account of restraint, public responsibility, truthful testimony and protection is unchanged. Original structural FAIL remains separate history."
+  },
+  "supplemental_reference_scan": {
+    "record": {
+      "path": "reference-scan.json",
+      "sha256": "12251cd6ab5f0b854718bbadb4f8f34465760eeaca215786047f0895e345e3db",
+      "bytes": 121214
+    },
+    "reference_occurrences": 620,
+    "resolver_errors": [],
+    "substantive_unread_citations": [],
+    "manual_scope_classification": {
+      "path": "manual-reference-classification.json",
+      "sha256": "5daca8c1324da009d51ec4a0d7f7faedc5c37f13e1d2ed5b38597447ebb033b3",
+      "bytes": 1164
+    },
+    "scope": "Supplemental mechanical citation check only; actual full content and verse reading remain separately documented."
+  },
+  "validation": {
+    "result": "PASS",
+    "expected_verses": 106,
+    "reading_map_verses": 106,
+    "audited_verses": 106,
+    "reference_strings_checked": 503,
+    "issues": [],
+    "input_count": 20,
+    "unchanged_starting_main_validator": {
+      "path": "source/scripts/validate-pilot.mjs",
+      "git_blob": "875d460d2803f919effd137461c8fbdabeea4268",
+      "sha256": "7570968a9635ed95c0386bcca1116672a3a670a9329fc4019c3267b072928c62",
+      "bytes": 35160,
+      "exact_starting_main_bytes": true
+    },
+    "command": "node /workspace/scratch/784ed9ac58d5/baseline/source/scripts/validate-pilot.mjs --root /workspace/scratch/784ed9ac58d5/author --book \"1 Samuel\" --chapters 25-28 --report-dir /workspace/scratch/784ed9ac58d5/evidence/validation-final",
+    "report_sha256": "55818c484d08739d96a30179fbb037b70b028ccf2abc7a9725253d2c50ab83c3",
+    "binding_record": {
+      "path": "coordinator-validation-binding.json",
+      "sha256": "ac5886a7b4d641cc7ac8490983e495b1e53c6e36cfb71c8e0d1e98364f70d464",
+      "bytes": 10212
+    },
+    "original_fail_preserved": [
+      {
+        "path": "author/validation-initial/pilot-1-samuel-25-28.json",
+        "sha256": "96ebee8231abb38f5f6640bca7b7e3b96cb309e5bc2f6509f21e8980768be516"
+      }
+    ],
+    "structural_pass_not_content_review": true
+  },
+  "final_editorial_files": {
+    "source/1-samuel-chapters/25.md": {
+      "git_blob": "eaac4800fbf85badd9d20e0802e647e836c09d4e",
+      "sha256": "445dfce0018a8bc5264d7a3514f1b193757b784316cae683d896960b3d8c71c6",
+      "bytes": 21444
+    },
+    "source/1-samuel-chapters/26.md": {
+      "git_blob": "b23fd89bd3ce8b1aa3caa3e5d084bb1a5221c6ce",
+      "sha256": "a9fc6f5a5cc6f415852755991807fb33c31bea2150087ef0c748d09537546ac7",
+      "bytes": 20260
+    },
+    "source/1-samuel-chapters/27.md": {
+      "git_blob": "41e5c5e287fcde997fe2960df6aca4d7cb853f3c",
+      "sha256": "96e15ca6c362b49c2ae26811a3546aeb84e8d8b3eff66ff22724195c40b745a6",
+      "bytes": 20622
+    },
+    "source/1-samuel-chapters/28.md": {
+      "git_blob": "861af0cec6b1c12872ecdc52ac44139b62cdc985",
+      "sha256": "f70bb2b74bba9b4b81a3a73c263569470c2aa31a1f3a9e3c54ea9095eec3ef3e",
+      "bytes": 21823
+    },
+    "source/data/1-samuel-audit-25-28.json": {
+      "git_blob": "2511ba51ed66f2977757e5032b875488b6457926",
+      "sha256": "e721d82594cf6fa202075f901239f980699a4202dd0467f3999f22299ceae16e",
+      "bytes": 32030
+    },
+    "source/data/research-1-samuel-25-28.json": {
+      "git_blob": "f6fbcfce200a1afcc5bbe7a9ea6cbe3ed7b98a8e",
+      "sha256": "490c5d7414f277b9b21e69ab9d62792a399a6489f897ae4d188f8c3217405be9",
+      "bytes": 5878
+    },
+    "source/data/prophecy-1-samuel-25-28.json": {
+      "git_blob": "deeb6996830e80d47b44b8af6d6a61a7385f6e93",
+      "sha256": "e7329a4cf474586eca3a88464830846f1659fd98ec72603e0489768c902f777d",
+      "bytes": 11750
+    },
+    "source/data/artwork-plan-1-samuel-25-28.json": {
+      "git_blob": "5cd34d81912d6c453473faa499fb4fedddba0845",
+      "sha256": "19813e545b71954e24a942b44397dca63ddd39eb893207df2b79e840518d3e20",
+      "bytes": 8575
+    },
+    "source/data/visuals-1-samuel-25-28.json": {
+      "git_blob": "bdddb280b3e8c2b34b155a19f66a7168e9356fbb",
+      "sha256": "8ffa3e8008eae654aa22ac83147548fd24743c4235a63617dd8decbb59870f5a",
+      "bytes": 6308
+    },
+    "docs/handoffs/09-1-samuel.md": {
+      "git_blob": "f82676919c387ae9acceba05748c3ab28d85cd44",
+      "sha256": "cb26dc67ff1c46d44b1f7a4049dfb8a18361b678afde56794b80f50f848276d3",
+      "bytes": 74912
+    }
+  },
+  "final_file_freeze": {
+    "path": "final-file-freeze.json",
+    "sha256": "cbbe32147bf1ffcdc57ddbc1ab38d37c372811b2ec04f579361226ef04b9540a",
+    "bytes": 3859
+  },
+  "committed_source_readback": {
+    "path": "committed-source-readback.json",
+    "sha256": "df9d04726dc35b3d7feff33358482a09e4a7c618d4b91789c1faa1e8586a7a13",
+    "bytes": 262807
+  },
+  "preservation": {
+    "unchanged_prior_tracked_paths": 1560,
+    "complete_source_tree_entries": 1570,
+    "only_owned_ten_paths_changed": true,
+    "earlier_handoff_exact_suffix_bytes": 57008,
+    "earlier_handoff_sha256": "e72e05617231f54b8d4401e970918ff9f2a9e2a98d2d1f062775b7bf0acb31a6",
+    "new_six_field_prefix_bytes": 17904,
+    "chapter29_not_drafted": true,
+    "earlier_chapters_and_evidence_unchanged": true,
+    "canonical_register_and_source_text_unchanged": true
+  },
+  "runtime_and_release_scope": {
+    "current_fresh_runtime_status": "BLOCKED",
+    "fresh_candidate_browser_execution_claimed": false,
+    "fresh_published_browser_execution_claimed": false,
+    "fresh_screenshot_inspection_claimed": false,
+    "scope": "Current runtime discovery and exact browser blocker are recorded by coordinator/auditor. No historical screenshot is relabeled as current. No physical device, Safari or PDF verification is implied. Browser availability and actual fresh published tests remain separate outstanding gates.",
+    "other_separate_gates": [
+      "production artwork",
+      "teacher-series comparison",
+      "PDF/release",
+      "deferred navigation",
+      "map/Visual Bible",
+      "historical deferred source",
+      "private archive and restoration"
+    ]
+  }
+}

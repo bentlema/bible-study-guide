@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "command": "node source/scripts/validate.mjs --source --report-dir /workspace/scratch/784ed9ac58d5/evidence/source-validation",
+  "exit_code": 0,
+  "report_sha256": "08ff753ddd58923d485ed23e18ea01da950c665960d08ff3b8c217396e0381f2",
+  "release_ready": false,
+  "original_release_mode_failure": "initial-release-validation.json",
+  "scope": "Existing source-mode validation after generated reader and QA-link target were present; no PDF/release acceptance."
+}
