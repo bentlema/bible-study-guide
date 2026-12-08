@@ -1,3 +1,60 @@
+# 1 Samuel 13–16 · book source handoff
+
+## 1. Starting version and ownership
+
+Author `/root/samuel_author` owns this bounded continuation on `book/1-samuel-13-16` in isolated `author`, starting from inspected live main `ce746680d44159957f7e84dd792287caaaccb053`. Separate content reviewer `/root/samuel_review` uses isolated `review` from that same starting main. The coordinator `/root` owns shared integration and publication in isolated `integration`; `/root/reader_audit` owns independent preservation and reader evidence in isolated `audit`. Author, reviewer, starting heads, actual isolated worktrees and exact ownership were recorded externally and in an initial six-field additive handoff before manuscript edits.
+
+The coordinator inspected 25 live branch heads, all advertised refs, recent commits and the PR queue; PRs 1–9 were merged and no PR was open. All six live 1 Samuel book/integration heads were inspected for their actual chapter contents. Retained previous workspace files remain preserved; their dangling Git links are distinguished from the fresh live worktrees, without repeating an old worktree count as a current observation.
+
+The ten owned paths are `source/1-samuel-chapters/13.md` through `16.md`, `source/data/1-samuel-audit-13-16.json`, `source/data/research-1-samuel-13-16.json`, `source/data/prophecy-1-samuel-13-16.json`, `source/data/artwork-plan-1-samuel-13-16.json`, `source/data/visuals-1-samuel-13-16.json` and this handoff. Chapters 1–12 and their evidence, the canonical register, overview, outline, painting, shared scripts and output paths remain outside author ownership. The complete 21,526-byte earlier handoff is preserved as an exact suffix below; its older scope statements remain historical.
+
+## 2. Completed source
+
+| Chapter | Verses | Study |
+|---|---:|---|
+| [1 Samuel 13](../../source/1-samuel-chapters/13.md) | 23 | The kingdom tested by the word it must obey |
+| [1 Samuel 14](../../source/1-samuel-chapters/14.md) | 52 | The LORD saves, and a rash oath endangers the deliverer |
+| [1 Samuel 15](../../source/1-samuel-chapters/15.md) | 35 | To obey is better than sacrifice |
+| [1 Samuel 16](../../source/1-samuel-chapters/16.md) | 23 | The LORD sees the heart and provides his king |
+
+The four substantial manuscripts contain **14,662 whitespace-delimited words** and **32 study questions**, with complete contiguous maps covering all **133 assigned verses**. The author read all assigned Scripture and **257 distinct supporting verses across 55 declared contextual ranges**, **390 unique verses** in total, through the supplied repository resolver. The five matching fragments contain 34 initial passage classifications, actual reading provenance, seven register proposals, four opening-painting plans and three explanatory-chart plans.
+
+The separate reviewer has actually read all four manuscripts and their questions against Scripture. One minor initial citation-form finding, involving two spelled-out numbered-book names in chapter 15, was corrected and independently read back. The final ten-file review additionally covers all fragments and this complete additive handoff. Its outcome, any further corrections, unchanged focused validation and exact final-file identities are established by the coordinator’s [range QA](../qa/1-samuel-13-16/) and [coordinator handoff](00-coordination.md). This author reading record does not substitute for the independent acceptance evidence or claim a containing commit’s own hash.
+
+## 3. Outstanding work
+
+Chapters 17–31 have not been drafted by this assignment. Limited passages from chapter 17 and later history were read only as supporting context. The four new paintings and three charts remain plans, and the seven register entries remain book-local proposals. No full teacher-series comparison, complete illustrated 1 Samuel volume, new PDF, release ZIP or private research bundle is claimed. Preserve the accepted earlier pilot, the separate deferred and unaccepted navigation candidate, map/Visual Bible ownership, historical source findings and all six private second-copy gaps.
+
+The coordinator makes all sixteen completed studies available through both chapter indexes and root offline HTML, extending only the explicit review selection while retaining all 31 canonical KJV chapters and the existing illustrated-release registration. The actual working-guide study count is 252 after integration, distinct from 1 Samuel’s sixteen available studies and 31 canonical chapters. Reader acceptance must exercise each new study, complete KJV chapter and chapter-index return, the 12/13 boundary and the stop at study 16 at desktop and mobile sizes.
+
+The planned SVGs are `assets/1-samuel-13-15-command-response-verdict.svg`, `assets/1-samuel-14-deliverance-oath-rescue.svg` and `assets/1-samuel-16-selection-spirit-service.svg`. These are reserved future paths, not generated assets. They use the shared `chartFigure` helper, 130% screen default and horizontal panning, with ordinary print sizing preserved. No existing chart, painting, font or Scripture asset is altered.
+
+## 4. Editorial decisions
+
+Chapter 13 retains the opening reign notices and thirty thousand chariots without an invented age, numerical correction or exact accession calendar. Saul’s seven-day wait stands beside the command to await Samuel’s arrival and instruction; the rebuke is not based on a fabricated hourly schedule or an unreported ritual procedure. The announced loss concerns royal continuance, without immediate abdication, a complete alternative dynasty history or a claim that David will never sin.
+
+Chapter 14 distinguishes Jonathan’s qualified confidence and proposed sign from a newly quoted oracle. The KJV ark wording and the actual Ahiah/Ahitub family syntax remain intact. The blood-eating is a real transgression, Jonathan’s ignorance of the oath is explicit, and the divine silence, Saul’s diagnosis, the lot’s result and his execution demand remain distinct. No direct divine order to kill Jonathan, ransom payment or substitute victim is invented. Family names, including Ishui, and the broad campaign summary remain as supplied.
+
+Chapter 15 retains the severe Amalek command and its stated history without inventing personal crimes of infants or an afterlife census. This specific divine commission is distinguished from ordinary courts and any modern private or ecclesial campaign. Saul and the people share responsibility for the spared spoil. Obedience’s priority does not abolish commanded sacrifice; the comparison with witchcraft does not report an occult ritual in this campaign. Divine repentance language remains beside the firmness of the royal verdict, and Samuel’s later presence at Naioth limits an overbroad claim that he and Saul could never meet again.
+
+Chapter 16 retains the actual sacrificial purpose, seven brothers before David’s arrival, the distinct Chronicles family notice, and the LORD’s knowledge of the heart. No exact age, missing-brother story, infallible human reading of motives or instant enthronement is invented. The narrator’s troubling-spirit attribution stands beside divine goodness and sovereignty, without a modern diagnosis or a complete judgment of Saul’s eternal state. Court service, the servant’s military description and the later parentage inquiry remain intact without a forced timetable. Later explicit Davidic and New Testament passages ground the Messianic connections.
+
+Canonical P0720, P0721 and P0722 remain unchanged. The guide’s theological framework is retained without attaching an unsupported end-time timetable or unreviewed teacher opinion to these chapters.
+
+## 5. Source records
+
+The primary source is `source/data/TEXT-PCE.txt`, Windows-1252, SHA-256 `ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5`, read through the repository’s supplied resolver and checked bundle. The [research fragment](../../source/data/research-1-samuel-13-16.json) records the author, date, medium, every assigned/supporting locator, actual reading counts and limitations. The author inspected the actual earlier study structures and source notes, the full chapter-12 study, the book overview, outline, opening painting, canonical register and general narrative research inventory as project context.
+
+No new Breaker, Missler, Morris or CMI article, transcript, captions, audio or video was acquired or compared. No vidIQ usage is claimed. Existing general teacher records do not establish a newly reviewed Samuel-specific interpretation. These four chapters are original biblical synthesis. No ancient-version collation, measured military route, metallurgical study, complete genealogical harmonization, exact court chronology, modern clinical diagnosis, private source copy or image master was produced. Independent review remains attributed to its actual separate reviewer, and public source publication does not close any private preservation gap.
+
+## 6. Next action
+
+Complete final ten-file content acceptance, exact-file binding, unchanged focused validation and publication. Then verify the actual published reader from local files with networking disabled at desktop and mobile sizes, retaining the sixteen-study boundary, all 31 KJV chapters and all chart/resource/text checks. Report the actual browser and viewports without implying physical-device, Safari or PDF verification. Pause before drafting chapter 17.
+
+The next bounded source range is **1 Samuel 17–20**, recorded only and not begun. It requires a fresh live-state inspection, exact ownership, complete assigned/supporting reading and separate actual content review. The coordinator automatically supplies the actual published checkpoint, last inspected task branch/PR, verification results and next ready-to-paste prompt at completion. Historical hashes are references, never reset targets; preserve newer work and every earlier evidence record.
+
+---
+
 # 1 Samuel 9–12 · book source handoff
 
 ## 1. Starting version and ownership
