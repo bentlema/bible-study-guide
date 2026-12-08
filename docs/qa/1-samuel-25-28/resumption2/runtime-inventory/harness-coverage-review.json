@@ -1,0 +1,88 @@
+{
+  "reviewer": "/root/runtime_inventory",
+  "scope": "Read-only current browser inventory and actual prepared harness source review. No reader/browser execution.",
+  "status": "BLOCKED_RUNTIME_ABSENT_HARNESS_PREPARED",
+  "observed_utc": "2026-12-08T19:59:25.434691+00:00",
+  "retained_task_head": "dc2252222a41d54d319f8d04763bf2c2e7a1ac4f",
+  "runtime": {
+    "installed_client": "Playwright 1.62.1",
+    "installed_client_path": "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright",
+    "system_launcher": "/usr/bin/chromium",
+    "missing_executable": "/opt/codex/browsers/chromium/chromium",
+    "usable_binary_or_archive_found": false,
+    "fresh_sessions": 0,
+    "fresh_screenshots": 0,
+    "tested_browser": null,
+    "tested_viewports": [],
+    "network_requests": 0,
+    "download_attempts": 0,
+    "browser_launches": 0
+  },
+  "required_viewports": [
+    {
+      "width": 1440,
+      "height": 1000
+    },
+    {
+      "width": 390,
+      "height": 844
+    }
+  ],
+  "prepared_harness_review": {
+    "status": "COVERAGE_PREPARED_EXECUTION_UNMET",
+    "source_to_html": "264 rendered chapter studies compared to exact registered source text; native browser parser; JS disabled and browser network offline.",
+    "routes": "Contents to 1 Samuel index to all 28 studies to complete KJV chapter to index at both viewports; 24/25 links exercised in both directions; no chapter 29 study/link; all 31 canonical chapters compared for complete text.",
+    "counts": "Manifest, books, reading plan, GUIDE_DATA, visible root scope and both chapter indexes distinguish 264 working studies, 117 illustrated-release studies, 28 1 Samuel studies and 31 canonical chapters.",
+    "preservation": "Immutable corpus digest, previous 24 chapter files, KJV JS, chart helper and CSS compared against preceding baseline; optional runner binds full tree, every disk file and seven exact historical suffixes.",
+    "resources": "Seven required HTML files from edition config, loaded local images and five font faces, HTTP attempts, failed requests, console errors, script errors and overflow geometry.",
+    "charts": "130% screen width/height against actual 100% baseline, focusability, keyboard panning, right-edge captures, five-document SVG print-media size comparison against baseline.",
+    "capture": "Visible image decode, document.fonts.ready and two animation frames precede capture; actual browser protocol product/version recorded; captures retain hashes and require separate inspection.",
+    "macos_runner": "Uses existing Google Chrome, pinned external npm packages with lifecycle scripts/browser download disabled; fresh exact published-main ancestor checkout and prior baseline; no rebuilding; exact runner/script identity; separates execution operator from author; independent evidence review pending."
+  },
+  "findings": [],
+  "needed_for_acceptance": [
+    "An actually available, permitted browser executable.",
+    "Fresh checkout of actual published main commit, with no rebuild and clean worktree.",
+    "Execute recorded suites in offline contexts from local files.",
+    "Independently inspect every actual published screenshot and retain discrepancy/supplement separately."
+  ],
+  "required_harness_edits_found": false,
+  "files_reviewed": [
+    {
+      "path": "docs/qa/1-samuel-25-28/verify-samuel-reader.mjs",
+      "bytes": 19062,
+      "sha256": "f5c2faaee1e1a01130ac22d820fe2f7ca642013b5fffa679b021f157dad2048b"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/check-source-to-html.mjs",
+      "bytes": 8395,
+      "sha256": "d68398a8b40d22910797f98894c1c42aca5da14e702b51e37fd29d1c88def3e9"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/check-offline.mjs",
+      "bytes": 24190,
+      "sha256": "eff3a6f1b98c362e076ee33e0cc9160946aed7c41948155d964c1c2908d0b17d"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/capture-samuel-chart.mjs",
+      "bytes": 7590,
+      "sha256": "6c6809ad3f43d20b1541c96835468219299d471bce180078abaff86cfa9eb0f5"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/run-macos-offline.mjs",
+      "bytes": 14062,
+      "sha256": "bfde4822ace6a41f76fffac34991eec3ec6cad4f8f675ae401106b40449c6ce3"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/MACOS-OFFLINE-VERIFICATION.md",
+      "bytes": 5820,
+      "sha256": "6fe64a0ce89456c67c52a5ab7641fbfdfea43d5dff3eebc866d9b2d2ab1d498d"
+    }
+  ],
+  "limits": [
+    "Prepared-code review is not browser acceptance.",
+    "No physical-device, Safari, Firefox or PDF verification.",
+    "No CUA or owner-browser connection used or probed.",
+    "No denied download/action retried or rerouted."
+  ]
+}

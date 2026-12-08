@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-08",
+  "timezone": "America/Boise",
+  "task": "Second retry: finish publication of reviewed 1 Samuel 25–28; fresh runtime gate remains distinct",
+  "instruction": "Commit coherent milestones frequently; preserve newer work and stop before chapter 29.",
+  "starting_main": "130cefd6037169a55eb02e8e9c9fa96e87862172",
+  "starting_main_tree": "2a7f5506510a25ff6de549be541dd146ef903dfc",
+  "starting_remote_task": "be61f2545ffcf7230ebc5500d8863388c7a5c906",
+  "starting_remote_task_tree": "d9ca04768f21d7e164d829bb0c84039d596c1264",
+  "retained_local_head": "dc2252222a41d54d319f8d04763bf2c2e7a1ac4f",
+  "retained_local_tree_matches_remote": true,
+  "original_author": "/root/author",
+  "original_separate_actual_reviewer": "/root/content_review",
+  "previous_supplemental_actual_reviewer": "/root/retained_content_review",
+  "current_coordinator": "/root",
+  "current_independent_content_identity_auditor": "/root/content_continuity",
+  "current_independent_integration_auditor": "/root/integration_audit",
+  "current_independent_static_runtime_auditor": "/root/runtime_inventory",
+  "worktrees": {
+    "retained": "/workspace/scratch/5d982377613b/repository",
+    "baseline": "/workspace/scratch/5d982377613b/baseline",
+    "integration": "/workspace/scratch/a0675fa3d716/integration"
+  },
+  "current_local_branch": "integration/1-samuel-25-28-resume2",
+  "publication_branch": "integration/1-samuel-25-28",
+  "editorial_scope": "No new editorial authoring or revision: all ten accepted files remain frozen; existing actual reviews retained, not relabeled as newly repeated by identity auditors.",
+  "owned_paths": [
+    "docs/qa/1-samuel-25-28/resumption2/",
+    "docs/handoffs/00-coordination.md (additive prefix only)",
+    "docs/PROJECT-CONTEXT.md (additive prefix only)",
+    "docs/STATUS.md (additive prefix only)"
+  ],
+  "protected": "All other existing files, including complete book handoff, earlier QA and manuscripts, frozen source, shared code/assets/registry, future-scope boundaries, and all retained worktrees.",
+  "reports_directory": "/workspace/scratch/a0675fa3d716/evidence",
+  "runtime": "Read-only discovery found no usable executable. No download, denied action, alternate surface or browser installation attempted. Fresh browser acceptance remains unmet.",
+  "recorded_before_tracked_edits": true
+}

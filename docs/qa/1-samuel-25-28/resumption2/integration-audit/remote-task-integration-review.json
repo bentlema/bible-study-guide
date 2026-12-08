@@ -1,0 +1,244 @@
+{
+  "reviewer": "/root/integration_audit",
+  "reviewed_at_utc": "2026-12-08T20:00:27.435473+00:00",
+  "status": "PASS_PUBLICATION_REVIEW_RUNTIME_ACCEPTANCE_UNMET",
+  "main": "130cefd6037169a55eb02e8e9c9fa96e87862172",
+  "remote_task_head": "be61f2545ffcf7230ebc5500d8863388c7a5c906",
+  "retained_local_head": "dc2252222a41d54d319f8d04763bf2c2e7a1ac4f",
+  "source_head": "bddee02daca6aff4f8674cc79e7601e107588e7c",
+  "remote_task_tree": "d9ca04768f21d7e164d829bb0c84039d596c1264",
+  "retained_local_tree": "d9ca04768f21d7e164d829bb0c84039d596c1264",
+  "remote_and_retained_tree_equal": true,
+  "remote_parents": [
+    "d5b2f116c3f0d933ce5a378a73ac68d721a83737"
+  ],
+  "local_parents": [
+    "8cf6e6b02d60e7e2af6fed0994897912afcf12a3"
+  ],
+  "preceding_remote_tree": "06dae2bc46bc9b5c6a0289857a0d58819791894f",
+  "preceding_local_tree": "06dae2bc46bc9b5c6a0289857a0d58819791894f",
+  "full_tree_and_all_blobs_read": true,
+  "candidate_files": 1749,
+  "candidate_bytes": 267895175,
+  "base_files": 1561,
+  "base_unchanged": 1541,
+  "base_changed_paths": [
+    "Exodus-Study.html",
+    "Genesis-Study.html",
+    "Leviticus-Study.html",
+    "README.html",
+    "README.md",
+    "assets/guide-data.js",
+    "docs/CHAPTER-EXPANSION-PRIORITY.md",
+    "docs/CHAPTER-STUDIES.md",
+    "docs/PROJECT-CONTEXT.md",
+    "docs/STATUS.md",
+    "docs/WORKFLOW.md",
+    "docs/handoffs/00-coordination.md",
+    "docs/handoffs/09-1-samuel.md",
+    "index.html",
+    "manifest.json",
+    "source/PROJECT-PLAN.md",
+    "source/data/books.json",
+    "source/data/edition-config.json",
+    "source/data/reading-plan.json",
+    "source/scripts/tests/html-review.test.mjs"
+  ],
+  "base_missing": [],
+  "editorial_binding": [
+    {
+      "path": "source/1-samuel-chapters/25.md",
+      "matches_final_editorial_binding_and_source": true,
+      "mode": "100644",
+      "type": "blob",
+      "git_blob": "eaac4800fbf85badd9d20e0802e647e836c09d4e",
+      "bytes": 21444,
+      "sha256": "445dfce0018a8bc5264d7a3514f1b193757b784316cae683d896960b3d8c71c6"
+    },
+    {
+      "path": "source/1-samuel-chapters/26.md",
+      "matches_final_editorial_binding_and_source": true,
+      "mode": "100644",
+      "type": "blob",
+      "git_blob": "b23fd89bd3ce8b1aa3caa3e5d084bb1a5221c6ce",
+      "bytes": 20260,
+      "sha256": "a9fc6f5a5cc6f415852755991807fb33c31bea2150087ef0c748d09537546ac7"
+    },
+    {
+      "path": "source/1-samuel-chapters/27.md",
+      "matches_final_editorial_binding_and_source": true,
+      "mode": "100644",
+      "type": "blob",
+      "git_blob": "41e5c5e287fcde997fe2960df6aca4d7cb853f3c",
+      "bytes": 20622,
+      "sha256": "96e15ca6c362b49c2ae26811a3546aeb84e8d8b3eff66ff22724195c40b745a6"
+    },
+    {
+      "path": "source/1-samuel-chapters/28.md",
+      "matches_final_editorial_binding_and_source": true,
+      "mode": "100644",
+      "type": "blob",
+      "git_blob": "861af0cec6b1c12872ecdc52ac44139b62cdc985",
+      "bytes": 21823,
+      "sha256": "f70bb2b74bba9b4b81a3a73c263569470c2aa31a1f3a9e3c54ea9095eec3ef3e"
+    },
+    {
+      "path": "source/data/1-samuel-audit-25-28.json",
+      "matches_final_editorial_binding_and_source": true,
+      "mode": "100644",
+      "type": "blob",
+      "git_blob": "2511ba51ed66f2977757e5032b875488b6457926",
+      "bytes": 32030,
+      "sha256": "e721d82594cf6fa202075f901239f980699a4202dd0467f3999f22299ceae16e"
+    },
+    {
+      "path": "source/data/research-1-samuel-25-28.json",
+      "matches_final_editorial_binding_and_source": true,
+      "mode": "100644",
+      "type": "blob",
+      "git_blob": "f6fbcfce200a1afcc5bbe7a9ea6cbe3ed7b98a8e",
+      "bytes": 5878,
+      "sha256": "490c5d7414f277b9b21e69ab9d62792a399a6489f897ae4d188f8c3217405be9"
+    },
+    {
+      "path": "source/data/prophecy-1-samuel-25-28.json",
+      "matches_final_editorial_binding_and_source": true,
+      "mode": "100644",
+      "type": "blob",
+      "git_blob": "deeb6996830e80d47b44b8af6d6a61a7385f6e93",
+      "bytes": 11750,
+      "sha256": "e7329a4cf474586eca3a88464830846f1659fd98ec72603e0489768c902f777d"
+    },
+    {
+      "path": "source/data/artwork-plan-1-samuel-25-28.json",
+      "matches_final_editorial_binding_and_source": true,
+      "mode": "100644",
+      "type": "blob",
+      "git_blob": "5cd34d81912d6c453473faa499fb4fedddba0845",
+      "bytes": 8575,
+      "sha256": "19813e545b71954e24a942b44397dca63ddd39eb893207df2b79e840518d3e20"
+    },
+    {
+      "path": "source/data/visuals-1-samuel-25-28.json",
+      "matches_final_editorial_binding_and_source": true,
+      "mode": "100644",
+      "type": "blob",
+      "git_blob": "bdddb280b3e8c2b34b155a19f66a7168e9356fbb",
+      "bytes": 6308,
+      "sha256": "8ffa3e8008eae654aa22ac83147548fd24743c4235a63617dd8decbb59870f5a"
+    },
+    {
+      "path": "docs/handoffs/09-1-samuel.md",
+      "matches_final_editorial_binding_and_source": true,
+      "mode": "100644",
+      "type": "blob",
+      "git_blob": "f82676919c387ae9acceba05748c3ab28d85cd44",
+      "bytes": 74912,
+      "sha256": "cb26dc67ff1c46d44b1f7a4049dfb8a18361b678afde56794b80f50f848276d3"
+    }
+  ],
+  "static_binding_files": 627,
+  "static_binding_matches": 627,
+  "main_suffixes": [
+    {
+      "path": "docs/PROJECT-CONTEXT.md",
+      "main_bytes": 85636,
+      "main_sha256": "8e85c64c44bbfc972737d2a3539ecd436b9f6e352633a2b25e1dc9e92dd0b5a6",
+      "exact_main_suffix": true,
+      "added_prefix_bytes": 6960
+    },
+    {
+      "path": "docs/STATUS.md",
+      "main_bytes": 87896,
+      "main_sha256": "fb96bf59e111d127f338b1ad1171b7b3d58513dec007b03b2c42ab39f8f86644",
+      "exact_main_suffix": true,
+      "added_prefix_bytes": 6960
+    },
+    {
+      "path": "docs/WORKFLOW.md",
+      "main_bytes": 53999,
+      "main_sha256": "5178c929875ce2bbd1c8bbb22f6a3c365e16060cc0167706df0fa99d8a0bdb0f",
+      "exact_main_suffix": true,
+      "added_prefix_bytes": 6960
+    },
+    {
+      "path": "docs/CHAPTER-EXPANSION-PRIORITY.md",
+      "main_bytes": 21416,
+      "main_sha256": "085e8381b956f8f2958315d4ea7ead81372a10d61e18112fdaa85d0a1fe2adf9",
+      "exact_main_suffix": true,
+      "added_prefix_bytes": 6960
+    },
+    {
+      "path": "source/PROJECT-PLAN.md",
+      "main_bytes": 37891,
+      "main_sha256": "36f26e60285e5ba90868cabb4b33aae72eca3f22cf82e80c3f23d470ba2213a4",
+      "exact_main_suffix": true,
+      "added_prefix_bytes": 7024
+    },
+    {
+      "path": "docs/handoffs/00-coordination.md",
+      "main_bytes": 221530,
+      "main_sha256": "8bda5e0cea193a96d0d85ab755b3c69dfbf7d24f7ccac02066ca45770179e758",
+      "exact_main_suffix": true,
+      "added_prefix_bytes": 13894
+    },
+    {
+      "path": "docs/handoffs/09-1-samuel.md",
+      "main_bytes": 57008,
+      "main_sha256": "e72e05617231f54b8d4401e970918ff9f2a9e2a98d2d1f062775b7bf0acb31a6",
+      "exact_main_suffix": true,
+      "added_prefix_bytes": 17904
+    }
+  ],
+  "protected_inputs": [
+    {
+      "path": "assets/style.css",
+      "same_blob_and_mode": true,
+      "sha256": "990ded62b274ed9bf78801abd2380a0e16e95c2857981c1a1f957e07a61523fe"
+    },
+    {
+      "path": "assets/app.js",
+      "same_blob_and_mode": true,
+      "sha256": "d1272a6f1bf2013af78d3c5514268b4c5cac4285f84e3f878beb4ae9e731068c"
+    },
+    {
+      "path": "source/scripts/chart-figure.mjs",
+      "same_blob_and_mode": true,
+      "sha256": "bc291a9f1ee57602bac1e712e481aa8dbead42e5db332236e125397898b539b4"
+    },
+    {
+      "path": "source/data/TEXT-PCE.txt",
+      "same_blob_and_mode": true,
+      "sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5"
+    },
+    {
+      "path": "source/data/prophecy-register.json",
+      "same_blob_and_mode": true,
+      "sha256": "8957f1ad1c238a739ace157d789e3fb7c3d1f96beb53439584f3f0b8c80695c6"
+    },
+    {
+      "path": "source/data/sources.json",
+      "same_blob_and_mode": true,
+      "sha256": "0e8cbcae673502252831a59063238189da7cbbf8a3a5eead719d9e9cf0d300a0"
+    },
+    {
+      "path": "source/scripts/validate-pilot.mjs",
+      "same_blob_and_mode": true,
+      "sha256": "7570968a9635ed95c0386bcca1116672a3a670a9329fc4019c3267b072928c62"
+    }
+  ],
+  "earlier_24_manuscripts_unchanged": true,
+  "chapters29_31_absent": true,
+  "milestone_complete": false,
+  "reader_runtime_accepted": false,
+  "actual_tested_browser": null,
+  "actual_tested_viewports": [],
+  "errors": [],
+  "limitations": [
+    "No source/manuscript edits, PR actions or branch mutations by this reviewer.",
+    "This independent review verifies preserved editorial and static-input identities, not a new theological reread or runtime rendering.",
+    "Active main instruction scopes and inherited historical gate evidence were inspected; this continuation does not claim another complete rereading of all historical appended prose.",
+    "Publication authorized by current user instruction is distinct from still-unmet fresh published offline browser acceptance. Pause before drafting chapter29.",
+    "Actual published merge parents/full tree/final files and fresh checkout static/preservation checks remain to be performed by coordinator after merge."
+  ]
+}
