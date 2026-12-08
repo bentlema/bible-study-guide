@@ -1,3 +1,46 @@
+# 1 Samuel 9–12 · reviewed offline reading checkpoint
+
+## 1. Starting version and ownership
+
+Live main started at `efac74eeb6afca7f8519bb3d637674679003356f`, with PR #8 merged and no open PRs. All 23 live branch heads, 33 advertised refs, recent commits and 45 preexisting clean local worktrees were inspected. The author `/root/samuel_author`, separate content reviewer `/root/samuel_review`, reader auditor `/root/reader_audit` and coordinator `/root` used four isolated worktrees based on that verified main. Exact ownership preceded edits. [Initial inspection](../qa/1-samuel-09-12/initial-inspection.json) · [Independent live audit](../qa/1-samuel-09-12/live-audit-initial.json).
+
+## 2. Completed work
+
+The four substantial studies contain 12,931 whitespace-delimited manuscript words and 32 questions, with contiguous reading maps for all 94 verses. Reviewed source is published at [`8e52d7279fcd0462fb685025b72d53b39a3d46e3`](https://github.com/bentlema/bible-study-guide/commit/8e52d7279fcd0462fb685025b72d53b39a3d46e3).
+
+| Chapter | Study |
+|---|---|
+| [9](../../source/1-samuel-chapters/09.md) | The lost asses and the appointed meeting |
+| [10](../../source/1-samuel-chapters/10.md) | Anointed, confirmed and presented before the LORD |
+| [11](../../source/1-samuel-chapters/11.md) | Deliverance at Jabesh and mercy after victory |
+| [12](../../source/1-samuel-chapters/12.md) | The king and the people under the LORD’s word |
+
+The root offline HTML contains 248 studies. Both the [Markdown index](../CHAPTER-STUDIES.md#1-samuel) and Contents → 1 Samuel → Browse 12 chapter studies expose 1–12. All 31 KJV chapters remain available, and metadata distinguishes the actual study count from the canonical chapter count. Chapters 1–8 and their evidence retain their exact bytes.
+
+## 3. Outstanding scope
+
+Pause before chapter 13. Four new opening paintings and 3 charts remain plans; 6 register entries remain proposals. Full teacher-series comparison, complete illustrated 1 Samuel, a new PDF/release ZIP, the deferred Numbers navigation candidate, map and Visual Bible work, ten historical deferred source findings and six private second-copy gaps remain separate. The six unmerged historical navigation/Visual Bible heads retain their ownership; an empty PR queue does not establish their acceptance.
+
+## 4. Editorial decisions
+
+Saul’s introduction is read with the LORD’s compassion and the earlier diagnosis of Israel’s demand. The Philistine deliverance purpose is distinguished from the Ammonite victory. Confirming signs and spiritual empowerment do not settle Saul’s final spiritual condition. Private anointing, public selection and renewal of the kingdom retain their separate settings. Samuel’s testimony, the harvest thunder and rain, the command to fear the LORD and the assurance of his name’s faithfulness are read together. Bedan is not given an unsupported certain identity. Christian and Messianic connections are classified by their actual biblical evidence; no unreviewed teacher attribution is claimed.
+
+HTML study navigation joins chapters 8 and 9 and stops at 12. The full KJV book remains 31 chapters. Shared build/parser/chart code, stylesheet, SVG sources, 130% sizing, horizontal panning and print dimensions remain preserved.
+
+## 5. Review, validation and publication evidence
+
+The independent reviewer read every new manuscript, question, range fragment and the complete additive book handoff against the assigned and supporting passages through the supplied KJV resolver. One minor citation finding was corrected and independently verified; no new source finding remains unresolved. The unchanged focused validator passed. [Actual content review](../qa/1-samuel-09-12/independent-review.json) · [Exact source binding](../qa/1-samuel-09-12/bound-files.json) · [Focused validation](../qa/1-samuel-09-12/validation.json).
+
+All 248 manuscripts match their rendered articles. Local-file Chromium checks with networking disabled use desktop 1440 × 1000 and mobile 390 × 844 viewports. They check all twelve studies and full KJV chapter returns, all 31 KJV chapters, the 8/9 boundary and stop at 12, metadata, resource/error/page-width behavior and shared chart presentation. Print-media measurements preserve the starting dimensions for 220 chart placements. Separate screenshot inspection covers the new studies, index and chapter-12 stop. These are Chromium viewport and print-media checks; no physical-device or PDF acceptance is claimed. [Reader verification](../qa/1-samuel-09-12/reader.json).
+
+Final integration uses a reviewed PR and the expected head with force disabled. Published parents, full trees and final files are read back and the actual published reader is checked again. The final merged main SHA, PR outcome and actual final verification are reported in the completion response and next-chat prompt, avoiding a self-referential containing-commit hash.
+
+## 6. Next assignment
+
+Use [the 1 Samuel 13–16 continuation](Bible-Study-Guide-After-1-Samuel-09-12-Review.txt) after Mark resumes. Inspect live state and preserve newer work and the reviewed 1–12 evidence. Complete and independently review 13–16, extend both indexes and working HTML, integrate all open project PR work, verify the published reader offline at both sizes, then stop before chapter 17. Always provide the next ready-to-paste prompt automatically at a completed milestone.
+
+---
+
 # 1 Samuel 5–8 · reviewed offline reading checkpoint
 
 ## 1. Starting version and ownership

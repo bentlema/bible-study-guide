@@ -1,0 +1,372 @@
+{
+  "status": "PASS",
+  "reviewer": "/root/reader_audit",
+  "scope": "Actual generated continuity-prefix and complete next-assignment readback, assembled QA/source binding, exact thirteen reader deltas, local link targets and independent preservation. No source edits.",
+  "baseline_main": "efac74eeb6afca7f8519bb3d637674679003356f",
+  "candidate_head": "9409580518f46c0019297f3ac8bb8fb7a34a49f4",
+  "candidate_tree": "6c87a2e2968b2ef10adefb3bd79ffa15929e8896",
+  "working_document_state": "Six continuity prefixes and the next assignment/evidence are not yet committed; their exact final bytes are bound below. Reader bytes remain identical to the already tested candidate.",
+  "published_source": "8e52d7279fcd0462fb685025b72d53b39a3d46e3",
+  "published_source_tree": "7dc5e9691a95e00773b2ccbe05abcf66014623a7",
+  "source_binding": {
+    "files": 10,
+    "validation_inputs": 9,
+    "independent_review_pass": true,
+    "findings_corrected": 1,
+    "unresolved": 0,
+    "review_validation_published_blobs_and_sha256_match": true,
+    "unchanged_validator": true,
+    "source_tree_blobs": 1123
+  },
+  "checked_facts": {
+    "manuscript_words_whitespace": 12931,
+    "new_verses": 94,
+    "new_questions": 32,
+    "completed_studies": 248,
+    "samuel_studies": 12,
+    "canonical_samuel_chapters": 31,
+    "twelve_study_verses": 273,
+    "planned_paintings": 4,
+    "planned_charts": 3,
+    "register_proposals": 6,
+    "illustrated_release_studies": 117
+  },
+  "preservation": {
+    "status": "PASS",
+    "protected_existing_files": 1094,
+    "historical_suffixes": 7,
+    "record_sha256": "0e6b1898918f2b97cf91546e82c4ad8df8d9f70b629f56fe5ec6aa049bfe3d7a"
+  },
+  "reader_delta_review": {
+    "changed_paths": 13,
+    "all_source_html_and_runtime_digests_rechecked": true,
+    "standalone_html_only_coverage_status_changed": true,
+    "guide_data_only_four_samuel_metadata_fields_changed": true,
+    "core_javascript_parser_chart_helper_css_unchanged": true
+  },
+  "local_links_checked": 29,
+  "local_links": [
+    {
+      "file": "docs/PROJECT-CONTEXT.md",
+      "target": "CHAPTER-STUDIES.md#1-samuel",
+      "result": "PASS"
+    },
+    {
+      "file": "docs/PROJECT-CONTEXT.md",
+      "target": "qa/1-samuel-09-12/reader.json",
+      "result": "PASS"
+    },
+    {
+      "file": "docs/PROJECT-CONTEXT.md",
+      "target": "handoffs/09-1-samuel.md",
+      "result": "PASS"
+    },
+    {
+      "file": "docs/PROJECT-CONTEXT.md",
+      "target": "handoffs/Bible-Study-Guide-After-1-Samuel-09-12-Review.txt",
+      "result": "PASS"
+    },
+    {
+      "file": "docs/STATUS.md",
+      "target": "CHAPTER-STUDIES.md#1-samuel",
+      "result": "PASS"
+    },
+    {
+      "file": "docs/STATUS.md",
+      "target": "qa/1-samuel-09-12/reader.json",
+      "result": "PASS"
+    },
+    {
+      "file": "docs/STATUS.md",
+      "target": "handoffs/09-1-samuel.md",
+      "result": "PASS"
+    },
+    {
+      "file": "docs/STATUS.md",
+      "target": "handoffs/Bible-Study-Guide-After-1-Samuel-09-12-Review.txt",
+      "result": "PASS"
+    },
+    {
+      "file": "docs/WORKFLOW.md",
+      "target": "qa/1-samuel-09-12/initial-inspection.json",
+      "result": "PASS"
+    },
+    {
+      "file": "docs/WORKFLOW.md",
+      "target": "qa/1-samuel-09-12/live-audit-initial.json",
+      "result": "PASS"
+    },
+    {
+      "file": "docs/WORKFLOW.md",
+      "target": "qa/1-samuel-09-12/bound-files.json",
+      "result": "PASS"
+    },
+    {
+      "file": "docs/WORKFLOW.md",
+      "target": "qa/1-samuel-09-12/reader.json",
+      "result": "PASS"
+    },
+    {
+      "file": "docs/CHAPTER-EXPANSION-PRIORITY.md",
+      "target": "handoffs/00-coordination.md",
+      "result": "PASS"
+    },
+    {
+      "file": "docs/CHAPTER-EXPANSION-PRIORITY.md",
+      "target": "qa/1-samuel-09-12/reader.json",
+      "result": "PASS"
+    },
+    {
+      "file": "source/PROJECT-PLAN.md",
+      "target": "../docs/handoffs/00-coordination.md",
+      "result": "PASS"
+    },
+    {
+      "file": "source/PROJECT-PLAN.md",
+      "target": "../docs/CHAPTER-STUDIES.md#1-samuel",
+      "result": "PASS"
+    },
+    {
+      "file": "source/PROJECT-PLAN.md",
+      "target": "../docs/qa/1-samuel-09-12/reader.json",
+      "result": "PASS"
+    },
+    {
+      "file": "docs/handoffs/00-coordination.md",
+      "target": "../qa/1-samuel-09-12/initial-inspection.json",
+      "result": "PASS"
+    },
+    {
+      "file": "docs/handoffs/00-coordination.md",
+      "target": "../qa/1-samuel-09-12/live-audit-initial.json",
+      "result": "PASS"
+    },
+    {
+      "file": "docs/handoffs/00-coordination.md",
+      "target": "../../source/1-samuel-chapters/09.md",
+      "result": "PASS"
+    },
+    {
+      "file": "docs/handoffs/00-coordination.md",
+      "target": "../../source/1-samuel-chapters/10.md",
+      "result": "PASS"
+    },
+    {
+      "file": "docs/handoffs/00-coordination.md",
+      "target": "../../source/1-samuel-chapters/11.md",
+      "result": "PASS"
+    },
+    {
+      "file": "docs/handoffs/00-coordination.md",
+      "target": "../../source/1-samuel-chapters/12.md",
+      "result": "PASS"
+    },
+    {
+      "file": "docs/handoffs/00-coordination.md",
+      "target": "../CHAPTER-STUDIES.md#1-samuel",
+      "result": "PASS"
+    },
+    {
+      "file": "docs/handoffs/00-coordination.md",
+      "target": "../qa/1-samuel-09-12/independent-review.json",
+      "result": "PASS"
+    },
+    {
+      "file": "docs/handoffs/00-coordination.md",
+      "target": "../qa/1-samuel-09-12/bound-files.json",
+      "result": "PASS"
+    },
+    {
+      "file": "docs/handoffs/00-coordination.md",
+      "target": "../qa/1-samuel-09-12/validation.json",
+      "result": "PASS"
+    },
+    {
+      "file": "docs/handoffs/00-coordination.md",
+      "target": "../qa/1-samuel-09-12/reader.json",
+      "result": "PASS"
+    },
+    {
+      "file": "docs/handoffs/00-coordination.md",
+      "target": "Bible-Study-Guide-After-1-Samuel-09-12-Review.txt",
+      "result": "PASS"
+    }
+  ],
+  "preserved_gates": [
+    "Artwork and chart production/acceptance",
+    "Teacher-series acquisition/comparison",
+    "PDF and release packaging",
+    "Deferred Numbers navigation candidate",
+    "Maps and Visual Bible historical heads",
+    "Ten deferred historical source findings",
+    "Six private archive second-copy gaps"
+  ],
+  "publication_distinction": "Source branch publication is complete and identity-bound. The reader runtime evidence is explicitly candidate evidence. Final expected-head PR integration, full published-tree/readback and offline rerun remain required and must supply the actual final main SHA and inspected branch/PR in the completion prompt.",
+  "next_assignment": "1 Samuel13\u201316 only after Mark resumes; stop before17, preserve reviewed1\u201312 and automatically supply next prompt.",
+  "findings": [],
+  "file_identities": {
+    "Exodus-Study.html": {
+      "git_blob": "53188bdd8eb77b643021dc3f65b56165ff478a3a",
+      "sha256": "f400cdee8ceb6ac69f2e0d87e51646decd13dcda7bf50e7d6f85a297334724b3",
+      "bytes": 744466
+    },
+    "Genesis-Study.html": {
+      "git_blob": "e65a4bfad46d3fc9eb9ce4cd70cbda950f11cc4a",
+      "sha256": "b97cbc406b8d2272bb2af1eda1a0a04f3dbd62d49e95e33d2585ad0fed817f94",
+      "bytes": 933995
+    },
+    "Leviticus-Study.html": {
+      "git_blob": "2930f57e0d99f87f0701427537751d323e0452c7",
+      "sha256": "0931b336d3891d5f3135eb996868ab3d87b640fd6447c8c25af6e94f28e1835f",
+      "bytes": 669795
+    },
+    "README.html": {
+      "git_blob": "9dcafb79fcafbfdc188a540234b580a6dfb227da",
+      "sha256": "8a0ede4965897e5b9230522c26d13c9f45d042fd575c60b9b6ed61694328cd5b",
+      "bytes": 12634
+    },
+    "README.md": {
+      "git_blob": "24f7a20f76ec116ffa2337d1c29f3af977fb250e",
+      "sha256": "1626974ff622b9a6d616d05ba073e62cf7a4fc4e0b1ddbe18be910f4e8e27b49",
+      "bytes": 11108
+    },
+    "assets/guide-data.js": {
+      "git_blob": "2299c36bf6c08192b32edea6f63bf0d1772a24fa",
+      "sha256": "3093f1de673914b0ab4cedfd1ab32beed9a71f8908f2400691bf7f7c0240884a",
+      "bytes": 665261
+    },
+    "docs/CHAPTER-EXPANSION-PRIORITY.md": {
+      "git_blob": "43817d042d92d3491563eaea7f946deb5d15354f",
+      "sha256": "ce32c7beb3adcee8129a4b9da5cdd8bf7b3895cba39960200dd02c6bb1446e54",
+      "bytes": 17510
+    },
+    "docs/CHAPTER-STUDIES.md": {
+      "git_blob": "b84358deb93afdbd03440b83f07ed8f0c491833e",
+      "sha256": "24cb0eabaebfcc34faecf92f33ea7680439ef153b22f4fcf393758a8eb32306f",
+      "bytes": 24300
+    },
+    "docs/PROJECT-CONTEXT.md": {
+      "git_blob": "74e633f0d938d4557eb351cf6b54b4ee82f57cb9",
+      "sha256": "de916d1f5770fce0f11564bae151edee3f3b04e7f808068428e6a9ec65f58f1e",
+      "bytes": 77932
+    },
+    "docs/STATUS.md": {
+      "git_blob": "24b6e36d6bcd180a2971bb19d2502f1605b4a3cf",
+      "sha256": "592b54ecda79213291cfb46b763ccd8b9be683854a3f3e551cda1e6d93b61896",
+      "bytes": 80210
+    },
+    "docs/WORKFLOW.md": {
+      "git_blob": "1f99070e9de1da4543150e9e823d1fd9b4371cac",
+      "sha256": "b8b511db3379186305cd8341521f56d870ae71e24addbd65bcfa673f97fa2464",
+      "bytes": 43402
+    },
+    "docs/handoffs/00-coordination.md": {
+      "git_blob": "2299c84cd89b8f21a8c6159e191ebe29a96ce780",
+      "sha256": "df7bb845f4b3e5ea0e8c711c206eadd151d032f3755e9b2de962ceba32ced4a5",
+      "bytes": 199341
+    },
+    "docs/handoffs/09-1-samuel.md": {
+      "git_blob": "3429c66d82662376a46a2be30b3d808247e81f0d",
+      "sha256": "6ff0683b865d5ee5aa6af3eadf3922ca8a33c6eec79d9a37f5c4751e7fde882e",
+      "bytes": 21526
+    },
+    "docs/handoffs/Bible-Study-Guide-After-1-Samuel-09-12-Review.txt": {
+      "git_blob": "1bb0d7d5aeb9dee1f6b707edd0020a739aefc3b3",
+      "sha256": "8565dfc37c0e14ad97561dae4859112cede6b757c39b13843a4b330720d79399",
+      "bytes": 3952
+    },
+    "docs/qa/1-samuel-09-12/bound-files.json": {
+      "git_blob": "71c31897f2e63791ced0d26bc81341bd7a7998d2",
+      "sha256": "b58fd69b503fe1358e076274b891f9c51097cb31567332e2a028aa2099e623c9",
+      "bytes": 4115
+    },
+    "docs/qa/1-samuel-09-12/candidate-review.json": {
+      "git_blob": "f4daddfc8327ae8e325f4ba1f879dc7985bf29ea",
+      "sha256": "023be2ec3497ea5364b1b8c3ccecda653f20847d6f2b7c74d35c3c37e29b9536",
+      "bytes": 2733
+    },
+    "docs/qa/1-samuel-09-12/candidate-visual-review.json": {
+      "git_blob": "d8c4af59cdc0c0f48047368c708915fb30955a37",
+      "sha256": "c99ff859d3547bff2833d62c1fd0876c71c6da5599d289bf987133d733120467",
+      "bytes": 5992
+    },
+    "docs/qa/1-samuel-09-12/independent-review.json": {
+      "git_blob": "d7729ce5d10c3ee39e509693dbabb72e9feb4ac7",
+      "sha256": "eeeddfdf069eb2d2209b3d3d0bba4b51de734ade267e624d11ef6cfa7dd9963c",
+      "bytes": 19281
+    },
+    "docs/qa/1-samuel-09-12/preservation.json": {
+      "git_blob": "191b26f9a3e66ce7abc267f05d2dc05f95669b01",
+      "sha256": "74cc96398a13315e6a5c9d78328084b775648d18917039d83c70fda6a4f6f9b9",
+      "bytes": 6468
+    },
+    "docs/qa/1-samuel-09-12/reader.json": {
+      "git_blob": "77c030e909446bfeb6294564ef7a2155e4e577cc",
+      "sha256": "304922097f6bf687b36ef372aaa2f691acb2c1f711ac7a21f0b5261806570b20",
+      "bytes": 5149
+    },
+    "docs/qa/1-samuel-09-12/review-final-readback.json": {
+      "git_blob": "d370457d0be9ae0ead03d6dd2420bf2ba55e3ffc",
+      "sha256": "20bc0851b79c98b0121c64f88c8591aed5f70a3121dff87a6223b89a4bd409c4",
+      "bytes": 14475
+    },
+    "docs/qa/1-samuel-09-12/source-publication.json": {
+      "git_blob": "0a46803ecb5022040812c71db4a312144fc060bf",
+      "sha256": "b84b5ed2267174d4570ea0be101c64b84562552a3572b6b91d87972b72cdbddf",
+      "bytes": 574
+    },
+    "docs/qa/1-samuel-09-12/source-validation.json": {
+      "git_blob": "b9d0937a96a5d5103df800d11eec61df2c9bbe24",
+      "sha256": "ef4b5fb18d4b031660c904b54a7c9080a4aec390ddc5e8e289e1f793c287204c",
+      "bytes": 4928
+    },
+    "docs/qa/1-samuel-09-12/validation.json": {
+      "git_blob": "eb8ad352a242efaf9ea7f7a92d7a63cf53404922",
+      "sha256": "e85e57f02eeb4bd4d50ab9f796012e954bd4c6ee088aecb7b7d6d82901d9bde9",
+      "bytes": 4569
+    },
+    "index.html": {
+      "git_blob": "ca197782dd4e62ef4e3b969a18bd45abbcb95325",
+      "sha256": "da5d35df647a11f149b63673b83a75dc886411654f457ac5274533411690f27e",
+      "bytes": 5601285
+    },
+    "manifest.json": {
+      "git_blob": "36a3ef0b5c1cc625c6ab4b8b8c05dd44e35741f2",
+      "sha256": "786c893067046580d7223cb9047a0f32dc09b72c27899ef12ddd0c6cd1d6f764",
+      "bytes": 1167
+    },
+    "source/PROJECT-PLAN.md": {
+      "git_blob": "76fbbfbf46cb012a3371531ec4df3c4cfae6b8e6",
+      "sha256": "f48be68ef4db5d866115860146c951be3090aa68b72227f071729edb09b0f620",
+      "bytes": 32509
+    },
+    "source/data/books.json": {
+      "git_blob": "026bf20c4519b55b28cc7139cd3179fb2e7d6a1c",
+      "sha256": "3e5db108ec2a44891358bb84439bcb6f050ccaabc15cdee3336758779b84066d",
+      "bytes": 18348
+    },
+    "source/data/edition-config.json": {
+      "git_blob": "c76c890d15c7e652b63c3d3404680534fa99643b",
+      "sha256": "7c00683292be2584540502815b3336611dfcee927d13fe525ad0d26d26961aeb",
+      "bytes": 5101
+    },
+    "source/data/reading-plan.json": {
+      "git_blob": "59604307ab3ca7f7823a2eb883bdcede5bf6f0d9",
+      "sha256": "bb12a7af21defb17042597eaac2f55d07fc9417a7c5eab29f3954be46c133c3f",
+      "bytes": 31878
+    },
+    "source/scripts/tests/html-review.test.mjs": {
+      "git_blob": "163b228b44b64f458c5e746960764eac22d4d60b",
+      "sha256": "1f660d5924e778d973326defd0ed6e5dbb4daa4779c999e18624de91f31fdb6b",
+      "bytes": 5131
+    }
+  },
+  "new_prefix_sha256": {
+    "docs/PROJECT-CONTEXT.md": "41dac88cc44d44da21890776967279b5c4da4af2975c945aa40b264957664124",
+    "docs/STATUS.md": "dd6e32f7e08fcdd8dad9d1e7b086427b3666d2c74b60c29635906effc66aea2b",
+    "docs/WORKFLOW.md": "0dad9e2eeee69653b0c7183110d269cef42cb597acb4d7fdbfa058d7eda2de4e",
+    "docs/CHAPTER-EXPANSION-PRIORITY.md": "79fc473f2463ab417655a7b87fe60b06a9c0cc9207820a4bd6822ce4634dbca5",
+    "source/PROJECT-PLAN.md": "17e2d27d9245174c0a84354ffbd75c2ae981b6b18333d733b0273c20a3eec0d2",
+    "docs/handoffs/00-coordination.md": "4a561df416d3e4696f7977d245f363b150c9f93b72ae09a4d953fca99ecdbce9"
+  }
+}

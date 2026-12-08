@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-07",
+  "timezone": "America/Boise",
+  "tested_commit": "9409580518f46c0019297f3ac8bb8fb7a34a49f4",
+  "command": "node --test --test-reporter=tap source/scripts/tests/html-review.test.mjs",
+  "tests": 9,
+  "pass": 9,
+  "fail": 0,
+  "status": "PASS",
+  "node_version": "v24.22.3",
+  "input_files": {
+    "source/scripts/tests/html-review.test.mjs": {
+      "git_blob": "163b228b44b64f458c5e746960764eac22d4d60b",
+      "sha256": "1f660d5924e778d973326defd0ed6e5dbb4daa4779c999e18624de91f31fdb6b"
+    },
+    "source/data/edition-config.json": {
+      "git_blob": "c76c890d15c7e652b63c3d3404680534fa99643b",
+      "sha256": "7c00683292be2584540502815b3336611dfcee927d13fe525ad0d26d26961aeb"
+    },
+    "source/scripts/edition-config.mjs": {
+      "git_blob": "a128e37bcabbe8ea13be457d5a32388adf3373de",
+      "sha256": "6059d9ac45053305c751356bcba3740ad0d9df662c5458ad9cb847ccd5c28774"
+    },
+    "source/scripts/expansion.mjs": {
+      "git_blob": "52dd94f5f4ac1ae5d417b469888cafa02c37e651",
+      "sha256": "143f0ce5e5c72fff43a709aadc4d4dd702df62d34c5a89d8f37788678aa34684"
+    }
+  },
+  "tap_sha256": "2ff4fce37147aabeb74f82f3047f94aed26e5caf5fe4627bc2f9ea48c8d97d12"
+}

@@ -1,3 +1,58 @@
+# 1 Samuel 9–12 · book source handoff
+
+## 1. Starting version and ownership
+
+Author `/root/samuel_author` owns this bounded continuation on `book/1-samuel-09-12` in isolated `author`, starting from inspected live main `efac74eeb6afca7f8519bb3d637674679003356f`. Separate content reviewer `/root/samuel_review` uses isolated `review` from that same starting main. The coordinator inspected all 23 live branches, recent commits, the empty PR queue and 45 clean preexisting worktrees before assignment; PR #8 was merged. Author, reviewer, starting heads, worktrees and exact ownership were recorded externally and in the initial additive handoff before manuscript edits.
+
+The ten owned paths are `source/1-samuel-chapters/09.md` through `12.md`, `source/data/1-samuel-audit-09-12.json`, `source/data/research-1-samuel-09-12.json`, `source/data/prophecy-1-samuel-09-12.json`, `source/data/artwork-plan-1-samuel-09-12.json`, `source/data/visuals-1-samuel-09-12.json` and this handoff. Chapters 1–8 and their evidence, the canonical register, overview, outline, painting and shared source/output paths remain outside author ownership. The complete earlier handoff is preserved as an unchanged suffix below. Root owns working-reader integration, shared records, exact-file binding and publication; `/root/reader_audit` owns separate live-state and reader evidence.
+
+## 2. Completed source
+
+| Chapter | Verses | Study |
+|---|---:|---|
+| [1 Samuel 9](../../source/1-samuel-chapters/09.md) | 27 | The lost asses and the appointed meeting |
+| [1 Samuel 10](../../source/1-samuel-chapters/10.md) | 27 | Anointed, confirmed and presented before the LORD |
+| [1 Samuel 11](../../source/1-samuel-chapters/11.md) | 15 | Deliverance at Jabesh and mercy after victory |
+| [1 Samuel 12](../../source/1-samuel-chapters/12.md) | 25 | The king and the people under the LORD’s word |
+
+The four manuscripts contain **12,931 whitespace-delimited words** and **32 study questions**, with complete contiguous maps for all **94 assigned verses**. The author read every assigned verse and **236 distinct supporting verses across 38 declared contextual ranges**, **330 unique verses** in total, through the supplied resolver. The five matching fragments contain 29 initial passage classifications, actual reading provenance, six register proposals, four opening-painting plans and three chart plans.
+
+The separate content reviewer reads all ten complete editorial files against assigned and supporting Scripture. The unchanged current-main focused validator checks the nine manuscript and fragment inputs with explicit root, book and chapters 9–12; the full handoff is separately bound as the tenth reviewed file. Final review, correction verification, validation and publication acceptance are established by the coordinator’s [range QA](../qa/1-samuel-09-12/) and [coordinator handoff](00-coordination.md), identifying the same final Git blobs and SHA-256 digests. This author reading and audit do not substitute for those independent checks or claim a containing commit’s own hash.
+
+## 3. Outstanding work
+
+Chapters 13–31 are not drafted by this assignment. The four new opening paintings and three explanatory charts remain plans; the six register entries remain book-local proposals. No new complete teacher-series comparison, illustrated 1 Samuel volume, PDF, release ZIP or private research bundle is claimed. The separate deferred navigation candidate, accepted earlier pilot, Visual Bible/map work and six historical private second-copy gaps retain their recorded scopes.
+
+After separate acceptance, the coordinator extends both chapter indexes and root working HTML to studies 1–12 while retaining all 31 canonical KJV chapters and leaving illustrated-release registration unchanged. Required reader checks cover each new study, its complete KJV chapter, return to the chapter index, the 8/9 boundary and the stop at study 12 at desktop and mobile sizes. Actual available studies remain distinct from the canonical book count.
+
+Future planned SVG paths are `assets/1-samuel-09-10-word-signs-selection.svg`, `assets/1-samuel-11-rescue-restraint-renewal.svg` and `assets/1-samuel-12-word-sign-mercy-warning.svg`. These paths are reserved plans, not created or accepted assets. All future charts use the shared `chartFigure` helper, 130% screen default and horizontal panning with ordinary print sizing preserved.
+
+## 4. Editorial decisions
+
+The chapter-9 meeting rests on a prior divine revelation, without making every ordinary inconvenience an independently decoded sign. Samuel’s statement about Israel’s desire anticipates royal expectation without asserting an already completed national election of Saul. Kish’s stated standing and Saul’s expressed lowliness remain together. The Philistine commission in 9:16 is distinct from the Ammonite rescue in chapter 11.
+
+Private anointing, same-day confirming signs, public selection and later renewal remain distinct. The seven-day Gilgal command is not completed within the same-day sign summary and is not merged with Jabesh’s seven-day respite. Saul’s changed heart and Spirit-enabled prophecy are real narrator-attributed events; these alone do not settle his final spiritual state or remove continuing obedience. Rachel’s burial notices and the stated route names are retained without an unsupported geographic solution.
+
+Chapter 11 retains the two troop totals, the three companies, the morning watch and scattered survivors. The next-day assurance remains attributed to its human speakers rather than an invented quoted oracle. The earlier Jabesh-Benjamin history does not establish Saul’s maternal ancestry. His day-specific refusal of reprisal is not made a repeal of all future public justice.
+
+Samuel’s public conduct test neither acquits his sons nor claims his universal sinlessness. Saul is the immediate anointed witness. The compressed historical summary does not put Moses and Aaron personally across Jordan; the actual death and crossing passages are checked. Bedan remains the supplied name without an invented identification. The storm’s stated purpose, fear/not-fear distinction, the LORD’s name-promise, continued prayer and teaching, and the final conditional warning retain their separate force. Later Messianic and Christian connections rest on explicitly identified supporting passages.
+
+Canonical P0717, P0718 and P0719 remain unchanged; local proposals identify overlaps for later evaluation. Existing source, Scripture, artwork, chart helpers and earlier review evidence retain their exact inherited bytes.
+
+## 5. Source records
+
+The primary source is `source/data/TEXT-PCE.txt`, Windows-1252, SHA-256 `ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5`. The [research fragment](../../source/data/research-1-samuel-09-12.json) identifies every actual assigned and supporting locator, reader, date, medium and limitation. The author inspected all eight earlier manuscripts and their source schemas, the existing book overview, outline, opening painting, canonical register and general narrative research inventory as project context.
+
+No new Breaker, Missler, Morris or CMI article, transcript, captions, audio or video was acquired or compared. Existing source records do not prove a new Samuel-specific teacher interpretation. These four studies are original biblical synthesis. No independent military reconstruction, meteorological study, original-language collation, geographical survey or new private source copy was made. Independent review remains attributed to its actual separate reviewer; existing archive gaps are not closed by these public source files.
+
+## 6. Next action
+
+Complete exact-file review, validation and publication, then verify the actual published working reader at desktop and mobile sizes. Make all twelve studies available through the two chapter indexes, retain all 31 KJV chapters, check the 8/9 boundary and stop study navigation at 12. Pause before drafting chapter 13.
+
+The next bounded source range is **1 Samuel 13–16**, recorded only and not begun. It requires a new live-state inspection, ownership record, complete primary/supporting reading and separate content review. Root supplies the final published checkpoint, actual PR outcome, verification results and next ready-to-paste prompt automatically at completion. Historical SHAs are references, never reset targets.
+
+---
+
 # 1 Samuel 5–8 · book source handoff
 
 ## 1. Starting version and ownership

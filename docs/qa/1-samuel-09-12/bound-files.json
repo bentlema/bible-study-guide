@@ -1,0 +1,73 @@
+{
+  "assignment": "1 Samuel 9\u201312",
+  "base": "efac74eeb6afca7f8519bb3d637674679003356f",
+  "owner": "/root/samuel_author",
+  "reviewer": "/root/samuel_review",
+  "local_reviewed_source_commit": "a45ae79d6141483746f37686ea9bdbce02981f63",
+  "local_reviewed_source_tree": "7dc5e9691a95e00773b2ccbe05abcf66014623a7",
+  "validator_file": "source/scripts/validate-pilot.mjs",
+  "validator_git_blob": "875d460d2803f919effd137461c8fbdabeea4268",
+  "validator_sha256": "7570968a9635ed95c0386bcca1116672a3a670a9329fc4019c3267b072928c62",
+  "validator_command": "node <verified-starting-main>/source/scripts/validate-pilot.mjs --root <isolated-author-worktree> --book \"1 Samuel\" --chapters 9-12 --report-dir <outside-checkouts>",
+  "validator_result": "PASS",
+  "validator_report_sha256": "e85e57f02eeb4bd4d50ab9f796012e954bd4c6ee088aecb7b7d6d82901d9bde9",
+  "review_evidence_sha256": "eeeddfdf069eb2d2209b3d3d0bba4b51de734ade267e624d11ef6cfa7dd9963c",
+  "validation_binding": "All ten final Git blobs, byte lengths and SHA-256 digests match the independent actual-content review. The nine manuscript/fragment inputs also match the unchanged current-main focused validator. The complete additive handoff is the separately bound tenth editorial file. Generic validator pending-stage labels remain unchanged.",
+  "final_files": {
+    "source/1-samuel-chapters/09.md": {
+      "git_blob": "6397c030810ebc176ac5f235245adf6fb676a902",
+      "sha256": "4f67f1575ccabe5215fe873263f662925e7218a32d23c181f5da8391b65b9207",
+      "bytes": 19504
+    },
+    "source/1-samuel-chapters/10.md": {
+      "git_blob": "41ad58534a4044ca7c1999500156dca981c5edad",
+      "sha256": "1686e7bfa28053c47c87db3c9f86df3b2c4f81aea5e1eff5016f6537b2845c9a",
+      "bytes": 19819
+    },
+    "source/1-samuel-chapters/11.md": {
+      "git_blob": "2fe8795c9e7bf2b58278fb6d88a8e01e1f8efed3",
+      "sha256": "2b6aae112695cd4beb854b3315430fbfa1a92a24c9ec07cf641300c5482b96b2",
+      "bytes": 18907
+    },
+    "source/1-samuel-chapters/12.md": {
+      "git_blob": "5f971a7f7bb3fd4856c2218a4f8ed0102ff7e323",
+      "sha256": "12dbcadb9611e41d951875f70b23a7f1a84029e266cdafcb602454ac5881bdb6",
+      "bytes": 23161
+    },
+    "source/data/1-samuel-audit-09-12.json": {
+      "git_blob": "073bb683f7f1544ec40de305afc1667751c6c977",
+      "sha256": "975e150239dea4b6bb3ed011daf752751a87b297fec6e836d59bb93cf33afa2a",
+      "bytes": 27572
+    },
+    "source/data/research-1-samuel-09-12.json": {
+      "git_blob": "05ef0cc0ba63d004d751bfdb1eccfc2ba085e5b3",
+      "sha256": "0b76ed23c157891ae05e89c9622554f088690039389a3b125acccae355ee5c12",
+      "bytes": 3928
+    },
+    "source/data/prophecy-1-samuel-09-12.json": {
+      "git_blob": "2d345b85ae180bda51e6c2a6c41ebb14ec96668e",
+      "sha256": "2ce700ecba186a7822ce4540c0e9aed0fd167edaa68cb90209d25a8ba8ed7886",
+      "bytes": 6216
+    },
+    "source/data/artwork-plan-1-samuel-09-12.json": {
+      "git_blob": "97ba9a8e1df4a937d3ea1cee379f2af1ff320e5e",
+      "sha256": "fdedd6b2d04779d7541fb59c6e9b01e29a3c4aeff40cd84f0dd62bc471edc122",
+      "bytes": 9033
+    },
+    "source/data/visuals-1-samuel-09-12.json": {
+      "git_blob": "1bec36b60bdd3e8d061ff14a8db3dd0e19898273",
+      "sha256": "484c2ed389ad7dfdcfa9b5377e82c47b8cfd15640bf8391ea4d54363dd005510",
+      "bytes": 4200
+    },
+    "docs/handoffs/09-1-samuel.md": {
+      "git_blob": "3429c66d82662376a46a2be30b3d808247e81f0d",
+      "sha256": "6ff0683b865d5ee5aa6af3eadf3922ca8a33c6eec79d9a37f5c4751e7fde882e",
+      "bytes": 21526
+    }
+  },
+  "published_source_commit": "8e52d7279fcd0462fb685025b72d53b39a3d46e3",
+  "published_source_parent": "efac74eeb6afca7f8519bb3d637674679003356f",
+  "published_source_tree": "7dc5e9691a95e00773b2ccbe05abcf66014623a7",
+  "published_source_branch": "book/1-samuel-09-12",
+  "publication_binding": "Connected GitHub blobs and complete tree match the separately reviewed local tree. The branch advanced from verified starting main using expected_sha and force false. API parent/full-tree readback and a Git fetch match; all ten final published source files retain the reviewed blobs and SHA-256 digests."
+}

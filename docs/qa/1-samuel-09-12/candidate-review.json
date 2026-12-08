@@ -1,0 +1,71 @@
+{
+  "status": "CANDIDATE_READER_PASS",
+  "reviewer": "/root/reader_audit",
+  "tested_root": "/workspace/scratch/bb80d9a24259/integration",
+  "tested_head": "9409580518f46c0019297f3ac8bb8fb7a34a49f4",
+  "tested_tree": "6c87a2e2968b2ef10adefb3bd79ffa15929e8896",
+  "worktree_status_at_start": "",
+  "worktree_status_at_end": "?? docs/qa/1-samuel-09-12/",
+  "tracked_changes_at_end": [],
+  "worktree_note": "Coordinator added untracked QA evidence while checks ran; no tracked file changed, and all tested reader-input digests were independently rechecked at completion.",
+  "tested_index_sha256": "da5d35df647a11f149b63673b83a75dc886411654f457ac5274533411690f27e",
+  "tests": {
+    "source_articles_expected": 248,
+    "source_articles_matched": 248,
+    "html_documents_offline": 7,
+    "viewports": [
+      {
+        "width": 1440,
+        "height": 1000
+      },
+      {
+        "width": 390,
+        "height": 844
+      }
+    ],
+    "studies_exercised_per_viewport": 12,
+    "canonical_chapters_per_viewport": 31,
+    "canonical_verses_per_viewport": 810,
+    "new_studies_questions_each": 8,
+    "study_boundary_8_9": "PASS",
+    "no_study_13_link_or_article": "PASS",
+    "chapter12_index_return": "PASS",
+    "svg_default_130_percent": "PASS",
+    "horizontal_keyboard_panning": "PASS",
+    "preserved_print_chart_placements": 220,
+    "visually_inspected_screenshots": 18,
+    "network_attempts": 0,
+    "script_or_console_errors": 0,
+    "missing_images": 0
+  },
+  "evidence": [
+    {
+      "path": "candidate-source-to-html.json",
+      "sha256": "4f6275e1e481923319f2b83f3ac311f3a56c09be8aeaf8428c532c8f52c8e4dd"
+    },
+    {
+      "path": "candidate-samuel/samuel-reader.json",
+      "sha256": "057e3fd35d419ec90556886aad365895f4507df9dc9eee13f4d9d2223230f4aa"
+    },
+    {
+      "path": "candidate-offline/offline-report.json",
+      "sha256": "907e645ab111608fca6a7dac9a772bd6e5775804fa1cf249fff0af5243b65bc0"
+    },
+    {
+      "path": "candidate-visual-review.json",
+      "sha256": "c99ff859d3547bff2833d62c1fd0876c71c6da5599d289bf987133d733120467"
+    },
+    {
+      "path": "candidate-samuel/verify-samuel-reader.executed.mjs",
+      "sha256": "9e2d0aeca41070b4f282e2d9048113e3c4909136d7e9c13add0ccaccdd062ad5"
+    }
+  ],
+  "findings": [],
+  "publication_status": "Candidate only. Actual published full-tree/file readback and final offline rerun remain required.",
+  "limitations": [
+    "Chromium viewports only; no physical-device, Safari or Firefox claim.",
+    "Print-media dimensions only; no new PDF produced.",
+    "Direct image inspection by the named assistant reviewer is recorded separately.",
+    "This scope does not accept the deferred Numbers navigation candidate or review theological claims."
+  ]
+}
