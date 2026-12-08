@@ -1,0 +1,82 @@
+{
+  "status": "PASS",
+  "reviewer": "/root/content_review",
+  "author": "/root/author",
+  "review_date": "2026-12-08",
+  "local_source_commit": "b09054ce7c91715318d5fd1e68c7f18c7da3f78b",
+  "actual_parent": "4e47b5cf59063f9971ca3494cfb58317b10c1f8a",
+  "actual_tree": "d8a5f5dd399d4434ff44284d49c148267d3c6371",
+  "worktree": "/workspace/scratch/808507d69bc9/author",
+  "worktree_clean": true,
+  "actual_changed_paths": [
+    "docs/handoffs/09-1-samuel.md",
+    "source/1-samuel-chapters/17.md",
+    "source/1-samuel-chapters/18.md",
+    "source/1-samuel-chapters/19.md",
+    "source/1-samuel-chapters/20.md",
+    "source/data/1-samuel-audit-17-20.json",
+    "source/data/artwork-plan-1-samuel-17-20.json",
+    "source/data/prophecy-1-samuel-17-20.json",
+    "source/data/research-1-samuel-17-20.json",
+    "source/data/visuals-1-samuel-17-20.json"
+  ],
+  "exactly_ten_owned_editorial_paths": true,
+  "final_files": {
+    "source/1-samuel-chapters/17.md": {
+      "git_blob": "fa774041d40c534965eaf3705b022689b1d28678",
+      "sha256": "84c29ae0de072006b1466440ba2f0c9edbe529ce7996be80783c062604afc274",
+      "bytes": 21744
+    },
+    "source/1-samuel-chapters/18.md": {
+      "git_blob": "b1061675a4c13b9fe22da4ce2b0f4c31d7b00172",
+      "sha256": "08960f1988dcc73d3a1d0dbf128ba995c7953487f68d3e80144d60ca0905e4f6",
+      "bytes": 21774
+    },
+    "source/1-samuel-chapters/19.md": {
+      "git_blob": "12b9dd6a6bac205dc9c48f9b4a0dd760d23f52fe",
+      "sha256": "d5f473c80e2638f15303c56956eaec25663e812f15cb43e682a0aec52fce2df5",
+      "bytes": 21431
+    },
+    "source/1-samuel-chapters/20.md": {
+      "git_blob": "257cd33eff05688d123beeababf69f900eaa37b4",
+      "sha256": "363852a612e377c713097a6af9a7d581bba4a4d2db8e3a2c211eeb3b55aa576f",
+      "bytes": 22698
+    },
+    "source/data/1-samuel-audit-17-20.json": {
+      "git_blob": "5a63c31757f0a37546bc54dfa8f7b5182f7fc214",
+      "sha256": "97abe89e57de6a68cf32eccfd73f88b6663d9af690b52b06b038dd6f9d5ba969",
+      "bytes": 33728
+    },
+    "source/data/research-1-samuel-17-20.json": {
+      "git_blob": "6943c317fa69242c4941386ff639d274270b266e",
+      "sha256": "95e25eb442d25c3b8de2d74a136c5bae6574d20c089a29a78142a688fbd1c9aa",
+      "bytes": 4528
+    },
+    "source/data/prophecy-1-samuel-17-20.json": {
+      "git_blob": "5e2884e2aa8333bb634712efdc50daf7407fe7e2",
+      "sha256": "88ac38cd64544fe213988fc631538096d36e448f76b74a4b4f86c8284658b412",
+      "bytes": 8396
+    },
+    "source/data/artwork-plan-1-samuel-17-20.json": {
+      "git_blob": "1f7ca6bd4e80577d68b4c97f3ab1aeb6a65336ad",
+      "sha256": "32a6c2c3fb2e8e6ef17ad42a762f03edf78f25b15b4ad5f68b872b8a08915e42",
+      "bytes": 8412
+    },
+    "source/data/visuals-1-samuel-17-20.json": {
+      "git_blob": "a4442d054052f18547bd42db3c35c006b4128f97",
+      "sha256": "50810c9250869bb33869df262d9834fa0f7d10693fac742e8d9af309a10c6167",
+      "bytes": 4800
+    },
+    "docs/handoffs/09-1-samuel.md": {
+      "git_blob": "1588d2d65e23c412790c3a478d19521d132163e4",
+      "sha256": "b6dadc815cbbeaab9a4fcc249ca98d7f8daeefe722cabdcb0376ca81212cd48d",
+      "bytes": 42557
+    }
+  },
+  "all_committed_git_blobs_sha256_bytes_equal_content_review": true,
+  "all_working_tree_bytes_equal_committed_and_reviewed_files": true,
+  "prior_handoff_exact_byte_suffix": true,
+  "prior_handoff_suffix_bytes": 31463,
+  "prior_handoff_sha256": "ac361065ff34c0910129a62c652da48fada63cfaf7a6eb126f4dba8dcb31b80c",
+  "scope": "Independent local committed-source readback after actual content acceptance. Remote commits may have different metadata; coordinator must read back actual published blobs and final files against these exact identities. No publication or browser acceptance is asserted."
+}

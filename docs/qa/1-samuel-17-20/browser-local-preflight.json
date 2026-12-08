@@ -1,0 +1,30 @@
+{
+  "reviewer": "/root/reader_audit",
+  "scope": "Existing local cached browser extraction and launch only; no new-range acceptance",
+  "result": "PASS",
+  "package_version": "158.0.0",
+  "package_root": "/workspace/scratch/292f2b8eb515/integration/source/browser-fallback/node_modules/@sparticuz/chromium",
+  "input_sha256": {
+    "package.json": "ed5362d2fb528d1549ef7c29f28e4d287c8cb34bc504ddf0722d3b9f4c2c71d5",
+    "bin/chromium.br": "7ca026c2e353df050639dfd0c2e6cb35586e5e2580230259287ad1749f5ac397",
+    "bin/fonts.tar.br": "0560182cbf5181e63d85efb99467ff786d7074b2b016af6b943f9dac222e0b22",
+    "bin/swiftshader.tar.br": "d040a7027cdf36a1b7ea31026d77e72d075d7fdccdbcd3155c412e5362d0ed6e",
+    "bin/al2023.tar.br": "69f73b64e012b2c0ab49bc5e8c93cb748938f122adc39c4f66831cab030cfa91"
+  },
+  "executable": "/workspace/scratch/808507d69bc9/evidence/audit/browser-local/chromium",
+  "executable_sha256": "1f698044a68e18c1ce0cce74be25413f176806f19f15a44de5bb02cd578996af",
+  "browser": "Chromium",
+  "version": "158.0.8127.0",
+  "playwright": "1.62.1",
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "page_title": "Bible Study Guide",
+  "offline": true,
+  "api_initialized": true,
+  "network_attempts": [],
+  "page_errors": [],
+  "network_installation_succeeded": false,
+  "denied_download_retried_by_alternative_route": false
+}

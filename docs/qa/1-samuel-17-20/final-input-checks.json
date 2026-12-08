@@ -1,0 +1,360 @@
+{
+  "root": "/workspace/scratch/808507d69bc9/author",
+  "base": "4e47b5cf59063f9971ca3494cfb58317b10c1f8a",
+  "final_files": {
+    "source/1-samuel-chapters/17.md": {
+      "git_blob": "fa774041d40c534965eaf3705b022689b1d28678",
+      "sha256": "84c29ae0de072006b1466440ba2f0c9edbe529ce7996be80783c062604afc274",
+      "bytes": 21744
+    },
+    "source/1-samuel-chapters/18.md": {
+      "git_blob": "b1061675a4c13b9fe22da4ce2b0f4c31d7b00172",
+      "sha256": "08960f1988dcc73d3a1d0dbf128ba995c7953487f68d3e80144d60ca0905e4f6",
+      "bytes": 21774
+    },
+    "source/1-samuel-chapters/19.md": {
+      "git_blob": "12b9dd6a6bac205dc9c48f9b4a0dd760d23f52fe",
+      "sha256": "d5f473c80e2638f15303c56956eaec25663e812f15cb43e682a0aec52fce2df5",
+      "bytes": 21431
+    },
+    "source/1-samuel-chapters/20.md": {
+      "git_blob": "257cd33eff05688d123beeababf69f900eaa37b4",
+      "sha256": "363852a612e377c713097a6af9a7d581bba4a4d2db8e3a2c211eeb3b55aa576f",
+      "bytes": 22698
+    },
+    "source/data/1-samuel-audit-17-20.json": {
+      "git_blob": "5a63c31757f0a37546bc54dfa8f7b5182f7fc214",
+      "sha256": "97abe89e57de6a68cf32eccfd73f88b6663d9af690b52b06b038dd6f9d5ba969",
+      "bytes": 33728
+    },
+    "source/data/research-1-samuel-17-20.json": {
+      "git_blob": "6943c317fa69242c4941386ff639d274270b266e",
+      "sha256": "95e25eb442d25c3b8de2d74a136c5bae6574d20c089a29a78142a688fbd1c9aa",
+      "bytes": 4528
+    },
+    "source/data/prophecy-1-samuel-17-20.json": {
+      "git_blob": "5e2884e2aa8333bb634712efdc50daf7407fe7e2",
+      "sha256": "88ac38cd64544fe213988fc631538096d36e448f76b74a4b4f86c8284658b412",
+      "bytes": 8396
+    },
+    "source/data/artwork-plan-1-samuel-17-20.json": {
+      "git_blob": "1f7ca6bd4e80577d68b4c97f3ab1aeb6a65336ad",
+      "sha256": "32a6c2c3fb2e8e6ef17ad42a762f03edf78f25b15b4ad5f68b872b8a08915e42",
+      "bytes": 8412
+    },
+    "source/data/visuals-1-samuel-17-20.json": {
+      "git_blob": "a4442d054052f18547bd42db3c35c006b4128f97",
+      "sha256": "50810c9250869bb33869df262d9834fa0f7d10693fac742e8d9af309a10c6167",
+      "bytes": 4800
+    },
+    "docs/handoffs/09-1-samuel.md": {
+      "git_blob": "1588d2d65e23c412790c3a478d19521d132163e4",
+      "sha256": "b6dadc815cbbeaab9a4fcc249ca98d7f8daeefe722cabdcb0376ca81212cd48d",
+      "bytes": 42557
+    }
+  },
+  "prior_handoff_exact_suffix": true,
+  "prior_handoff_suffix_bytes": 31463,
+  "prior_handoff_sha256": "ac361065ff34c0910129a62c652da48fada63cfaf7a6eb126f4dba8dcb31b80c",
+  "chapter_metrics": {
+    "17": {
+      "words": 3417,
+      "questions": 8,
+      "reading_map_refs": [
+        "1 Samuel 17:1-11",
+        "1 Samuel 17:12-19",
+        "1 Samuel 17:20-27",
+        "1 Samuel 17:28-31",
+        "1 Samuel 17:32-37",
+        "1 Samuel 17:38-40",
+        "1 Samuel 17:41-47",
+        "1 Samuel 17:48-51",
+        "1 Samuel 17:52-54",
+        "1 Samuel 17:55-58"
+      ],
+      "expected_verses": 58,
+      "map_count": 58,
+      "map_unique": 58,
+      "map_missing": [],
+      "map_extra": [],
+      "map_exact_order": true
+    },
+    "18": {
+      "words": 3382,
+      "questions": 8,
+      "reading_map_refs": [
+        "1 Samuel 18:1-4",
+        "1 Samuel 18:5-9",
+        "1 Samuel 18:10-11",
+        "1 Samuel 18:12-16",
+        "1 Samuel 18:17-19",
+        "1 Samuel 18:20-24",
+        "1 Samuel 18:25-27",
+        "1 Samuel 18:28-30"
+      ],
+      "expected_verses": 30,
+      "map_count": 30,
+      "map_unique": 30,
+      "map_missing": [],
+      "map_extra": [],
+      "map_exact_order": true
+    },
+    "19": {
+      "words": 3432,
+      "questions": 8,
+      "reading_map_refs": [
+        "1 Samuel 19:1-3",
+        "1 Samuel 19:4-7",
+        "1 Samuel 19:8-10",
+        "1 Samuel 19:11-12",
+        "1 Samuel 19:13-17",
+        "1 Samuel 19:18-19",
+        "1 Samuel 19:20-21",
+        "1 Samuel 19:22-24"
+      ],
+      "expected_verses": 24,
+      "map_count": 24,
+      "map_unique": 24,
+      "map_missing": [],
+      "map_extra": [],
+      "map_exact_order": true
+    },
+    "20": {
+      "words": 3624,
+      "questions": 8,
+      "reading_map_refs": [
+        "1 Samuel 20:1-4",
+        "1 Samuel 20:5-11",
+        "1 Samuel 20:12-17",
+        "1 Samuel 20:18-23",
+        "1 Samuel 20:24-29",
+        "1 Samuel 20:30-34",
+        "1 Samuel 20:35-40",
+        "1 Samuel 20:41-42"
+      ],
+      "expected_verses": 42,
+      "map_count": 42,
+      "map_unique": 42,
+      "map_missing": [],
+      "map_extra": [],
+      "map_exact_order": true
+    }
+  },
+  "assigned_verses": 154,
+  "declared_reading_ranges": [
+    "1 Samuel 17:1-20:42",
+    "1 Samuel 16:6-7",
+    "1 Samuel 8:19-22",
+    "1 Samuel 16:11-23",
+    "1 Samuel 14:6",
+    "Deuteronomy 20:1-4",
+    "Psalm 33:16-22",
+    "2 Samuel 5:6-9",
+    "2 Samuel 7:8-16",
+    "Luke 1:30-33",
+    "Hebrews 2:14-15",
+    "Colossians 2:13-15",
+    "Romans 5:12-19",
+    "1 Corinthians 15:20-26",
+    "Hebrews 11:32-34",
+    "1 Samuel 8:11-18",
+    "1 Samuel 15:28-29",
+    "1 Samuel 23:16-18",
+    "2 Samuel 1:25-27",
+    "James 3:13-18",
+    "Proverbs 14:30",
+    "Proverbs 27:4",
+    "1 Corinthians 13:4-7",
+    "John 15:18-25",
+    "Mark 15:9-15",
+    "Romans 12:17-21",
+    "Deuteronomy 17:14-20",
+    "1 Samuel 10:5-13",
+    "1 Samuel 15:35",
+    "Psalm 59:1-17",
+    "Acts 5:27-32",
+    "Proverbs 24:11-12",
+    "Exodus 20:13-16",
+    "James 1:13-17",
+    "1 Kings 22:19-23",
+    "1 Peter 2:21-23",
+    "Luke 4:28-30",
+    "John 7:30",
+    "Numbers 10:10",
+    "Numbers 28:11-15",
+    "Leviticus 7:19-21",
+    "2 Samuel 9:1-13",
+    "2 Samuel 21:7",
+    "Proverbs 17:17",
+    "Psalm 15:1-5",
+    "John 15:12-15",
+    "Jeremiah 31:31-34",
+    "Hebrews 8:6-13"
+  ],
+  "supporting_unique_verses": 227,
+  "declared_unique_verses": 381,
+  "independently_captured_unique_verses": 434,
+  "verse_instances_read": 520,
+  "missing_declared_reading": [],
+  "capture_files": [
+    {
+      "path": "passages-36c42973461d.json",
+      "sha256": "ad151dfd7bb7f21725e9ced8047cbbc08a798b922bfd81fa2619c78a9590aca7",
+      "bytes": 13755,
+      "reference_ranges": [
+        "1 Samuel 10:5-13",
+        "1 Samuel 15:35",
+        "Psalm 59:1-17",
+        "Acts 5:27-32",
+        "Proverbs 24:11-12",
+        "Exodus 20:13-16",
+        "James 1:13-17",
+        "1 Kings 22:19-23",
+        "1 Peter 2:21-23",
+        "Luke 4:28-30",
+        "John 7:30"
+      ],
+      "verse_instances": 56
+    },
+    {
+      "path": "passages-4136e5035110.json",
+      "sha256": "6b81a0d47071f2bfcac03ff491a1b110d204834dcc32289a1db1767e9072f6c3",
+      "bytes": 13165,
+      "reference_ranges": [
+        "Numbers 10:10",
+        "Numbers 28:11-15",
+        "Leviticus 7:19-21",
+        "2 Samuel 9:1-13",
+        "2 Samuel 21:7",
+        "Proverbs 17:17",
+        "Psalm 15:1-5",
+        "John 15:12-15",
+        "Jeremiah 31:31-34",
+        "Hebrews 8:6-13"
+      ],
+      "verse_instances": 45
+    },
+    {
+      "path": "passages-78466797fa19.json",
+      "sha256": "62588a6175f9fb54fa95b3a121cef6de06680d542a52a8e87ad969f02b25438b",
+      "bytes": 13807,
+      "reference_ranges": [
+        "1 Samuel 8:11-18",
+        "1 Samuel 15:28-29",
+        "1 Samuel 23:16-18",
+        "2 Samuel 1:25-27",
+        "James 3:13-18",
+        "Proverbs 14:30",
+        "Proverbs 27:4",
+        "1 Corinthians 13:4-7",
+        "John 15:18-25",
+        "Mark 15:9-15",
+        "Romans 12:17-21",
+        "Deuteronomy 17:14-20"
+      ],
+      "verse_instances": 55
+    },
+    {
+      "path": "passages-845779b90501.json",
+      "sha256": "06cb047100843390ba8bb543385a1206e7d994faede8f39ae5d49437057d0449",
+      "bytes": 17208,
+      "reference_ranges": [
+        "1 Samuel 16:11-23",
+        "1 Samuel 14:6",
+        "Deuteronomy 20:1-4",
+        "Psalm 33:16-22",
+        "2 Samuel 5:6-9",
+        "2 Samuel 7:8-16",
+        "Luke 1:30-33",
+        "Hebrews 2:14-15",
+        "Colossians 2:13-15",
+        "Romans 5:12-19",
+        "1 Corinthians 15:20-26",
+        "Hebrews 11:32-34"
+      ],
+      "verse_instances": 65
+    },
+    {
+      "path": "passages-9618fb56c27c.json",
+      "sha256": "6aa6d81e8c7d1292157b31bb139cdb9dd3e0263a644975f380bd8ee48508ba77",
+      "bytes": 1277,
+      "reference_ranges": [
+        "1 Samuel 8:19-22"
+      ],
+      "verse_instances": 4
+    },
+    {
+      "path": "passages-a2053bc59f56.json",
+      "sha256": "3c2d91eef647202def4f789f0c84159bca8d9d2392f6b02ae9aae2591d587654",
+      "bytes": 23426,
+      "reference_ranges": [
+        "1 Samuel 17:1-58",
+        "1 Samuel 18:1-30"
+      ],
+      "verse_instances": 88
+    },
+    {
+      "path": "passages-b0d941572561.json",
+      "sha256": "cc487d530f40661891e8f31d9cda6d89ead344396d175c65de6c5421178ce257",
+      "bytes": 15942,
+      "reference_ranges": [
+        "1 Samuel 16:1-23",
+        "2 Samuel 5:1-10",
+        "2 Samuel 7:8-16",
+        "2 Samuel 9:1-13",
+        "1 Samuel 23:16-18"
+      ],
+      "verse_instances": 58
+    },
+    {
+      "path": "passages-c19904bcea73.json",
+      "sha256": "ee2b4ee25f73cfafbfb9bc042b0d0ef0d1f60f07fcaf5e61a5a321abe352ed39",
+      "bytes": 17972,
+      "reference_ranges": [
+        "1 Samuel 19:1-24",
+        "1 Samuel 20:1-42"
+      ],
+      "verse_instances": 66
+    },
+    {
+      "path": "passages-ec4b44db3b5c.json",
+      "sha256": "ddd6c634ef6d398165897d27ec5b2fa60d4ec1334c954ba6851dd1c641c548d2",
+      "bytes": 13659,
+      "reference_ranges": [
+        "1 Samuel 10:6-13",
+        "1 Samuel 14:6-15",
+        "1 Samuel 15:28-29",
+        "Deuteronomy 17:14-20",
+        "Matthew 1:1",
+        "Luke 1:30-33",
+        "John 15:12-17",
+        "Hebrews 2:14-18",
+        "Colossians 2:13-15",
+        "1 Corinthians 15:54-57"
+      ],
+      "verse_instances": 50
+    },
+    {
+      "path": "passages-fff465d87750.json",
+      "sha256": "e21e75864be91b15c8f530f3250b29e0dd4ad039851b498af0e42c92eb2d07c4",
+      "bytes": 7841,
+      "reference_ranges": [
+        "Hebrews 11:35-40",
+        "James 1:13-17",
+        "Proverbs 14:30",
+        "Proverbs 27:4",
+        "James 3:13-18",
+        "Philippians 2:3-11",
+        "John 3:26-30"
+      ],
+      "verse_instances": 33
+    }
+  ],
+  "baseline_tracked_files_compared": 1264,
+  "baseline_tracked_paths_changed": [
+    "docs/handoffs/09-1-samuel.md"
+  ],
+  "only_handoff_changed": true,
+  "global_artwork_style_exact_match": true,
+  "chapter_21_manuscript_absent": true
+}

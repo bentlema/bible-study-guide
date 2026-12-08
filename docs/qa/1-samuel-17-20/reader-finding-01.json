@@ -1,0 +1,34 @@
+{
+  "reviewer": "/root/reader_audit",
+  "finding_id": "reader-01",
+  "severity": "minor",
+  "status": "corrected and independently verified",
+  "type": "Reader metadata only; separate from the three content-review findings",
+  "found_in_candidate": "860af54b8e24cd7ca84df22ca5a333241b3aba2f",
+  "finding": "README\u2019s prominent chapter-index label still stopped at 1 Samuel 16 while the body correctly described 20 completed studies.",
+  "correction_commit": "63c351ff42bdd05fb16854f290d94b9a26ea9e50",
+  "changed_files_only": [
+    "README.md",
+    "README.html"
+  ],
+  "verification": [
+    "Exact text readback confirms the prominent link now says 1 Samuel 20 in Markdown and HTML.",
+    "The unchanged builder regenerated README.html; no other candidate file changed in this corrective commit.",
+    "All three original browser acceptance scripts reran successfully on the corrected commit.",
+    "Reader auditor directly inspected corrected README desktop and mobile screenshots."
+  ],
+  "final_files": [
+    {
+      "path": "README.md",
+      "bytes": 11108,
+      "sha256": "972549af5a6559fe243bae44006ff6c0fd920cc6c0ad942224e28a400f1a3b1c",
+      "git_blob": "c4de17d643e93c06dfb1cd1131318fd749d76500"
+    },
+    {
+      "path": "README.html",
+      "bytes": 12634,
+      "sha256": "40aaad00b31cd8e02e36f0f5bb3f481e4bae086545fca78acdf2728faed42ddd",
+      "git_blob": "5e3910d58e0715677d3c7673695204f401186d6a"
+    }
+  ]
+}

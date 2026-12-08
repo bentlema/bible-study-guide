@@ -1,4 +1,4 @@
-# Chapter studies · through 1 Samuel 16
+# Chapter studies · through 1 Samuel 20
 
 For offline reading, open [the HTML guide](../index.html), choose a book in Contents, then use the chapter-index link beneath the book title.
 
@@ -8,8 +8,8 @@ To read the Markdown sources here, choose a book, then select a chapter to open 
 
 | Review milestone | Coverage |
 |---|---|
-| Chapters collected on main | 252 studies across nine books |
-| Added in this milestone | 1 Samuel 13–16, all 133 verses |
+| Chapters collected on main | 256 studies across nine books |
+| Added in this milestone | 1 Samuel 17–20, all 154 verses |
 | Existing expanded offline edition | Genesis, Exodus and Leviticus, 117 studies |
 | Approved map reference | [Exodus map](../source/maps/painted-atlas-v1/output/exodus-map-sample.png) · [Painted Atlas style and sources](maps/STYLE-GUIDE.md) |
 
@@ -291,7 +291,7 @@ To read the Markdown sources here, choose a book, then select a chapter to open 
 
 ## 1 Samuel
 
-Sixteen of the book’s 31 chapter studies are available. All 31 KJV chapters remain readable offline.
+Twenty of the book’s 31 chapter studies are available. All 31 KJV chapters remain readable offline.
 
 | Chapter | Study |
 |---|---|
@@ -311,3 +311,7 @@ Sixteen of the book’s 31 chapter studies are available. All 31 KJV chapters re
 | 14 | [The LORD saves, and a rash oath endangers the deliverer](../source/1-samuel-chapters/14.md) |
 | 15 | [To obey is better than sacrifice](../source/1-samuel-chapters/15.md) |
 | 16 | [The LORD sees the heart and provides his king](../source/1-samuel-chapters/16.md) |
+| 17 | [The battle is the LORD’s](../source/1-samuel-chapters/17.md) |
+| 18 | [Love, envy and the king’s concealed snare](../source/1-samuel-chapters/18.md) |
+| 19 | [The hunted servant and the LORD’s restraint](../source/1-samuel-chapters/19.md) |
+| 20 | [Covenant kindness when the king’s table becomes dangerous](../source/1-samuel-chapters/20.md) |

@@ -1,0 +1,101 @@
+{
+  "milestone": "1 Samuel 17–20 only",
+  "recorded_before_editorial_edits": true,
+  "date": "2026-12-08",
+  "starting_live_main": "4e47b5cf59063f9971ca3494cfb58317b10c1f8a",
+  "prior_task_branch": "integration/1-samuel-13-16",
+  "prior_task_head": "2703ed040746afa0c29560fe75c3f587c54464de",
+  "prior_source_head": "3f6cbc0295db0646d60b7b0bba47c2adf6eb9b9f",
+  "prior_pr": 10,
+  "coordinator": {
+    "agent": "/root",
+    "worktree": "/workspace/scratch/808507d69bc9/repository",
+    "branch": "integration/1-samuel-17-20",
+    "owns": [
+      "shared HTML selection/build outputs and actual-count metadata",
+      "chapter indexes",
+      "project/coordinator continuity records",
+      "docs/qa/1-samuel-17-20 integration of independently authored evidence",
+      "next assignment",
+      "publication and PR integration"
+    ],
+    "exact_owned_existing_paths": [
+      "source/data/edition-config.json",
+      "source/scripts/tests/html-review.test.mjs",
+      "docs/CHAPTER-STUDIES.md",
+      "README.md",
+      "README.html",
+      "index.html",
+      "manifest.json",
+      "assets/guide-data.js",
+      "source/data/books.json",
+      "source/data/reading-plan.json",
+      "docs/PROJECT-CONTEXT.md",
+      "docs/STATUS.md",
+      "source/PROJECT-PLAN.md",
+      "docs/handoffs/00-coordination.md",
+      "Genesis-Study.html",
+      "Exodus-Study.html",
+      "Leviticus-Study.html",
+      "Leviticus-Visual-Atlas.html",
+      "KJV-Prophecy-Passages.html",
+      "source/data/bible-metadata.json",
+      "docs/WORKFLOW.md",
+      "docs/CHAPTER-EXPANSION-PRIORITY.md"
+    ],
+    "exact_owned_new_paths": [
+      "docs/qa/1-samuel-17-20/",
+      "docs/handoffs/Bible-Study-Guide-After-1-Samuel-17-20-Review.txt"
+    ],
+    "constraint": "Only necessary generated working-reader outputs may change; existing illustrated outputs and registration, sources/registers, chart/script/style bytes and prior QA must remain exact. Any test change only selects the explicitly authorized 20-study fixture; no focused validator changes.",
+    "generated_write_targets_required_identical": [
+      "assets/kjv-data.js",
+      "source/data/prophecy-register.json",
+      "source/data/prophecy-register.csv",
+      "source/data/sources.json",
+      "source/data/genesis-chapters.json",
+      "source/data/exodus-chapters.json",
+      "source/data/leviticus-chapters.json",
+      "source/data/registered-verse-keys.json"
+    ]
+  },
+  "author": {
+    "agent": "/root/author",
+    "worktree": "/workspace/scratch/808507d69bc9/author",
+    "branch": "book/1-samuel-17-20",
+    "owns": [
+      "source/1-samuel-chapters/17.md",
+      "source/1-samuel-chapters/18.md",
+      "source/1-samuel-chapters/19.md",
+      "source/1-samuel-chapters/20.md",
+      "source/data/1-samuel-audit-17-20.json",
+      "source/data/research-1-samuel-17-20.json",
+      "source/data/prophecy-1-samuel-17-20.json",
+      "source/data/artwork-plan-1-samuel-17-20.json",
+      "source/data/visuals-1-samuel-17-20.json",
+      "docs/handoffs/09-1-samuel.md additive prefix only"
+    ]
+  },
+  "content_reviewer": {
+    "agent": "/root/content_review",
+    "worktree": "/workspace/scratch/808507d69bc9/review",
+    "head": "4e47b5cf59063f9971ca3494cfb58317b10c1f8a",
+    "owns": [
+      "external evidence/review only; no editorial authorship"
+    ]
+  },
+  "reader_auditor": {
+    "agent": "/root/reader_audit",
+    "worktree": "/workspace/scratch/808507d69bc9/audit",
+    "head": "4e47b5cf59063f9971ca3494cfb58317b10c1f8a",
+    "owns": [
+      "external evidence/audit only, including independent published-reader reports and screenshot review"
+    ]
+  },
+  "preservation": "Earlier worktrees, files and metadata remain untouched. Fetch affected only new-clone tracking refs; no remote force action. Earlier incomplete navigation and Visual Bible branches retain their own gates. All 1 Samuel 1–16 manuscripts/evidence preserved; complete old book handoff must remain exact byte suffix. No chapter21 drafting.",
+  "trusted_baseline": {
+    "worktree": "/workspace/scratch/808507d69bc9/baseline",
+    "head": "4e47b5cf59063f9971ca3494cfb58317b10c1f8a",
+    "purpose": "Read-only current-main focused validator and source/print baseline"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "1SA-17-20-REVIEW-03",
+  "severity": "minor",
+  "status": "corrected and independently verified",
+  "reviewer": "/root/content_review",
+  "path": "source/data/1-samuel-audit-17-20.json",
+  "first_read_sha256": "198199673022593bf68b91c7b69fdb9e1b521ac58824f924e96ef1f11196bf93",
+  "finding": "The focus label for 1 Samuel 20:24–29 says Two empty places at the meal. The passage describes David’s one place empty on two successive days, not two places at one meal.",
+  "requested_change": "Make the label explicitly refer to David’s empty place on two days. The explanatory paragraph and manuscript already preserve the correct sequence.",
+  "supporting_readback": "Independent actual reading of 1 Samuel 20:24–29 within the full assigned chapter.",
+  "final_verified_sha256": "97abe89e57de6a68cf32eccfd73f88b6663d9af690b52b06b038dd6f9d5ba969",
+  "final_handoff_sha256": "b6dadc815cbbeaab9a4fcc249ca98d7f8daeefe722cabdcb0376ca81212cd48d",
+  "verification": "Read the exact final audit diff: David’s empty place on two days. This accurately identifies one place empty at two successive meals in 1 Samuel 20:24–29. Read the handoff’s matching update from two to three corrected findings; all other final bytes remain unchanged except those two approved edits."
+}

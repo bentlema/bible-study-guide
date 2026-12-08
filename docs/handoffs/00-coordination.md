@@ -1,3 +1,50 @@
+# 1 Samuel 17–20 · reviewed offline reading checkpoint
+
+## 1. Starting version and ownership
+
+Live main started at `4e47b5cf59063f9971ca3494cfb58317b10c1f8a`, with PR #10 merged and no open PR. Inspection covered 27 branches, 40 advertised refs, all PRs, recent commits, local worktrees and retained files. All eight live Samuel tips were already main ancestors; their actual content inventories were inspected. Author `/root/author`, separate content reviewer `/root/content_review`, reader/preservation auditor `/root/reader_audit` and coordinator `/root` used isolated `author`, `review`, `audit` and `repository` worktrees. Exact starting heads and path ownership preceded edits. A clean read-only `baseline` preserves the starting validator and print reference. [Initial inspection](../qa/1-samuel-17-20/initial-inspection.json) · [Ownership](../qa/1-samuel-17-20/ownership-before-editing.json).
+
+Six retained preceding-task worktrees had working metadata. The retained review-copy changes and untracked files remain intact. Preservation inventories distinguish 7,511 prior files/pointers/symlinks, 25 ignored browser-cache files and 68 metadata entries: 7,604 checked items. Older missing locations remain unavailable. No worktree repair, pruning, reset, recovery claim or new private backup occurred.
+
+## 2. Completed work
+
+Four substantial studies contain **13,855 whitespace-delimited manuscript words and 32 questions**, with complete contiguous coverage of all **154 assigned verses**. Reviewed source is published at [`250f55314b2ba8156e9bded8075086c15f24164d`](https://github.com/bentlema/bible-study-guide/commit/250f55314b2ba8156e9bded8075086c15f24164d).
+
+| Chapter | Study | Verses |
+|---|---|---:|
+| [17](../../source/1-samuel-chapters/17.md) | The battle is the LORD’s | 58 |
+| [18](../../source/1-samuel-chapters/18.md) | Love, envy and the king’s concealed snare | 30 |
+| [19](../../source/1-samuel-chapters/19.md) | The hunted servant and the LORD’s restraint | 24 |
+| [20](../../source/1-samuel-chapters/20.md) | Covenant kindness when the king’s table becomes dangerous | 42 |
+
+Both the [Markdown chapter index](../CHAPTER-STUDIES.md#1-samuel) and Contents → 1 Samuel → Browse 20 chapter studies expose 1–20. The root HTML contains **256 studies**. All 31 complete KJV chapters remain available; manifest, book, reading-plan, runtime and visible metadata distinguish actual studies from canonical chapters. The twenty Samuel studies cover 560 verses. Earlier source/evidence, the immutable corpus and complete historical handoff suffixes remain preserved.
+
+## 3. Outstanding scope
+
+Pause before chapter 21. Four new paintings and three charts remain plans; eight register entries remain proposals. Full teacher-series comparison, complete illustrated 1 Samuel, new PDF/release work, historical deferred navigation, maps/Visual Bible, ten deferred source findings and six private second-copy gaps retain their separate requirements. The same six historical navigation/Visual Bible branches remain outside main, with their own ownership and gates; an empty PR queue is not their acceptance.
+
+## 4. Editorial decisions
+
+David’s victory preserves the supplied height, equipment and narrative details without an invented age, stone numerology, medical explanation or forced court/Jerusalem chronology. Its representative-deliverer comparison remains distinct from explicit New Testament redemption teaching. Jonathan’s gifts and love are not turned into an unreported formal abdication. Saul’s concealed intentions, the women’s praise, his servants’ reports and the daughters’ stated motives keep their separate evidential force.
+
+Michal’s rescue, illness report and claimed threat are distinguished; the Spirit’s restraint at Naioth does not supply an unreported prophecy transcript or final spiritual diagnosis. Chapter 20 preserves actual field hiding versus the Bethlehem cover report, Saul’s unconfirmed uncleanness assumption, one empty seat on two days, the arrows and the covenant farewell. Future human expectation remains distinct from a newly quoted divine oracle. The Davidic and New Covenants are grounded in their explicit passages. No unreviewed teacher interpretation is attributed.
+
+Study navigation joins 16 and 17 and stops at 20; the KJV book remains whole. Shared build/parser/chart implementations, stylesheet, SVG sources, 130% default, panning and print sizing remain unchanged. Illustrated registration stays at 117 studies.
+
+## 5. Review, validation and publication evidence
+
+The separate reviewer actually read all ten complete editorial files, all 154 assigned verses and every declared supporting passage through the supplied resolver: 47 supporting ranges with 227 distinct supporting verses, giving 381 assigned and declared supporting verses, plus 53 additional context verses for 434 distinct verses in total. Three minor findings were corrected and independently verified; none remains unresolved. The unchanged focused validator passed with 154 expected/mapped/audited verses, 459 reference strings and zero issues. All ten final Git blobs, SHA-256 digests and byte lengths match separate review and published source; the nine structural editorial inputs match focused validation. [Actual review](../qa/1-samuel-17-20/independent-review.json) · [Exact binding](../qa/1-samuel-17-20/bound-files.json) · [Validation](../qa/1-samuel-17-20/validation.json) · [Published source readback](../qa/1-samuel-17-20/source-publication.json).
+
+The candidate reader passed independent local-file offline Chromium 158.0.8127.0 / Playwright 1.62.1 checks at 1440 × 1000 and 390 × 844. All 256 source articles match, all twenty Samuel study/KJV/index routes work, 16/17 joins in both directions, study navigation stops at 20, and all 31 KJV chapters retain their full text. The exact reports cover count metadata, seven HTML documents, resources/fonts/errors/layout, all 220 SVG placements, panning, print comparison and separately inspected screenshots. [Reader evidence](../qa/1-samuel-17-20/reader.json). No physical-device, Safari or PDF verification is inferred.
+
+Final integration uses a reviewed PR and verified expected head with force disabled. Actual published parents, full trees and final files are read back. Then a fresh actual merged-main checkout receives the offline suite and independent screenshot review again, without rebuilding. The containing main SHA, last inspected task branch/head, PR outcome and completed post-merge acceptance are recorded in the PR and completion prompt. Candidate evidence does not stand in for that later acceptance.
+
+## 6. Next assignment
+
+Use [the 1 Samuel 21–24 continuation](Bible-Study-Guide-After-1-Samuel-17-20-Review.txt) after Mark resumes. Inspect live main, all branches/refs/PRs, recent commits, local changes and required continuity records; preserve newer work, every reviewed 1–20 file and its evidence, and retained files with unavailable earlier metadata. Complete and independently review 21–24 only, extend both indexes and working HTML while retaining all 31 KJV chapters, integrate reviewed open PR work, test the actual published reader at both sizes, and stop before chapter 25. Automatically give the next ready-to-paste prompt at every completed milestone.
+
+---
+
 # 1 Samuel 13–16 · reviewed offline reading checkpoint
 
 ## 1. Starting version and ownership

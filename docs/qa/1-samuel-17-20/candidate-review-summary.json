@@ -1,0 +1,259 @@
+{
+  "status": "PASS",
+  "phase": "corrected-candidate",
+  "reviewer": "/root/reader_audit",
+  "tested_head": "63c351ff42bdd05fb16854f290d94b9a26ea9e50",
+  "tested_tree": "92b41d6ad59cffc9c83d7b993f0327f7f16a5803",
+  "parents": [
+    "860af54b8e24cd7ca84df22ca5a333241b3aba2f"
+  ],
+  "checkout": "/workspace/scratch/808507d69bc9/audit",
+  "checkout_rebuilt": false,
+  "worktree_status_after_tests": "",
+  "starting_main": "4e47b5cf59063f9971ca3494cfb58317b10c1f8a",
+  "baseline_checkout": "/workspace/scratch/808507d69bc9/baseline",
+  "actual_browser": "Chromium 158.0.8127.0",
+  "playwright_version": "1.62.1",
+  "viewports": [
+    {
+      "width": 1440,
+      "height": 1000
+    },
+    {
+      "width": 390,
+      "height": 844
+    }
+  ],
+  "networking": "Disabled in fresh browser contexts; all documents loaded with file:// URLs.",
+  "source_render_preservation": {
+    "expected": 256,
+    "actual": 256,
+    "matched": 256,
+    "method": "Marked source rendering and native Chromium DOM text comparison; JavaScript disabled and networking offline.",
+    "limits": [
+      "Whitespace and heading levels are normalized. Known generated chapter kicker, reading links, figure captions, related-reading blocks and navigation are excluded.",
+      "Source-note identifiers use the existing reader transform. This check does not validate Scripture interpretation, source attribution, link destinations, visual layout or running page interactions."
+    ]
+  },
+  "samuel": {
+    "reviewed_studies": 20,
+    "complete_study_verses": 560,
+    "new_studies": [
+      17,
+      18,
+      19,
+      20
+    ],
+    "new_assigned_verses": 154,
+    "questions_per_study": 8,
+    "canonical_chapters_available": 31,
+    "canonical_verses_exactly_checked_per_viewport": 810,
+    "all_twenty_study_to_complete_KJV_to_index_routes_checked_at_both_viewports": true,
+    "both_chapter_indexes_exactly_select_1_through_20": true,
+    "boundary_16_to_17_and_17_to_16_clicked": true,
+    "study_navigation_stops_at_20": true,
+    "no_chapter_21_study_or_link": true,
+    "study_count_metadata": {
+      "html_chapter_studies": 256,
+      "expanded_chapter_studies": 117,
+      "samuel_reading_plan": {
+        "number": 9,
+        "book": "1 Samuel",
+        "chapters": 31,
+        "overview_complete": true,
+        "expanded_commentary": "20 of 31 reviewed chapter studies available in HTML",
+        "html_chapter_studies": 20,
+        "all_chapters_audited": false,
+        "teacher_passage_review": "See each source record for reviewed teaching; full teacher-series comparison pending",
+        "exhaustive_prophecy_inventory": false,
+        "next_action": "Continue the remaining chapter studies after owner review; illustrated-edition work remains separate."
+      },
+      "result": "PASS"
+    },
+    "book_metadata": {
+      "canonical_chapters": 31,
+      "reviewed_studies": 20,
+      "status": "Overview and 20 of 31 reviewed chapter studies available in HTML",
+      "other_book_statuses_unchanged": 65,
+      "result": "PASS"
+    }
+  },
+  "resources": {
+    "documents": 7,
+    "html_files": [
+      "index.html",
+      "Genesis-Study.html",
+      "Exodus-Study.html",
+      "Leviticus-Study.html",
+      "Leviticus-Visual-Atlas.html",
+      "KJV-Prophecy-Passages.html",
+      "README.html"
+    ],
+    "image_placements_loaded": 540,
+    "missing_images": 0,
+    "bundled_font_faces_per_document": 5,
+    "successful_font_load_observations": 35,
+    "external_network_attempts": 0,
+    "failed_requests": 0,
+    "script_errors": 0,
+    "console_errors": 0
+  },
+  "charts": {
+    "shared_default": "130%",
+    "unchanged_CSS_and_shared_chart_helper": true,
+    "SVG_placements_measured_per_viewport": 220,
+    "horizontal_panning": "All 220 placements permit required horizontal reachability at both viewports; Samuel keyboard panning separately exercised.",
+    "Samuel_actual_keyboard_pan": [
+      {
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        },
+        "keyboard_pan": {
+          "left": 24,
+          "frame": 1146,
+          "chart": 1360
+        }
+      },
+      {
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "keyboard_pan": {
+          "left": 9,
+          "frame": 366,
+          "chart": 455
+        }
+      }
+    ],
+    "print_chart_dimensions_compared_to_starting_main": 220,
+    "print_result": "PASS; corresponding dimensions differ by less than 0.1 CSS px. Print-media sizing only; no PDF rendered.",
+    "actual_outline_captures_directly_reviewed": 4
+  },
+  "layout": {
+    "all_seven_documents_passed_desktop_and_mobile_geometry": true,
+    "mobile_root_document_width": 391,
+    "mobile_viewport_width": 390,
+    "tolerance_css_px": 2,
+    "observation": "The root has one CSS pixel of reported scroll-width rounding on mobile, within the checked tolerance. No overflowing element or visible layout collision was reported."
+  },
+  "visual_review": {
+    "captured": 57,
+    "directly_inspected_unique": 57,
+    "reviewer_counts": {
+      "/root/reader_audit": 35,
+      "/root/content_review": 22
+    },
+    "unresolved_findings": 0
+  },
+  "identity_and_preservation": {
+    "runtime_inputs_bound_by_Git_blob_and_SHA256": 313,
+    "editorial_files_match_separate_review_validation_and_candidate": 10,
+    "focused_validation_inputs_match": 18,
+    "protected_baseline_paths_unchanged": 1241,
+    "earlier_complete_handoff_and_six_continuity_records_remain_exact_byte_suffixes": true,
+    "retained_prior_files_or_metadata_checked": 7604,
+    "retained_mismatches": 0,
+    "no_absent_worktree_or_metadata_recovery_claim": true
+  },
+  "reader_findings": {
+    "minor": 1,
+    "corrected_and_independently_verified": 1,
+    "unresolved": 0,
+    "finding": "reader-01; prominent README link now says 1 Samuel 20. Source-content review’s three corrections are recorded separately."
+  },
+  "report_bindings": [
+    {
+      "path": "candidate-final-source-to-html.json",
+      "sha256": "a80c5a920356b2db8851ac6fef88372d8598781d1541b1ff4ee09bd3db5d873a",
+      "bytes": 149204
+    },
+    {
+      "path": "candidate-final-samuel/samuel-reader.json",
+      "sha256": "5f78dd9f5ca73220243c8facd4a2d3602353544bbe2aa050892e600b64f866cb",
+      "bytes": 37489
+    },
+    {
+      "path": "candidate-final-offline/offline-report.json",
+      "sha256": "0b3f134d27af8ff39484841a0bcebe35e42c04072bdcea9a1f25d5041836fb27",
+      "bytes": 24793
+    },
+    {
+      "path": "candidate-final-charts/samuel-chart-captures.json",
+      "sha256": "a5c9bca2f446d97823defde3fd8fc7d04d02b691a25d93bf1ad8ab1b9d6a9ce9",
+      "bytes": 3835
+    },
+    {
+      "path": "candidate-final-preservation.json",
+      "sha256": "c22b30a09298fc078d2a6835ebcbc3517b2c84625a8cfa2d0d26576dfd3ad18d",
+      "bytes": 63526
+    },
+    {
+      "path": "candidate-runtime-input-identities.json",
+      "sha256": "0a86c2db2438ea471e8fad537d25f54421c06620a00662997e051d521911ce8e",
+      "bytes": 71925
+    },
+    {
+      "path": "candidate-editorial-identity-audit.json",
+      "sha256": "af5a7c16533a52d61558a5533dd44a6a8f5763021571da11e267f888fbc6d250",
+      "bytes": 3260
+    },
+    {
+      "path": "candidate-visual-review.json",
+      "sha256": "acd18cc1d7b97d229a925f67f796e2472b63633b6be8627710083959dd1409a8",
+      "bytes": 36412
+    },
+    {
+      "path": "candidate-other-documents-visual-review.json",
+      "sha256": "148dd4bb2a5f4fa29d321154a0422893eaad81e0ad163898d7f04b9b767fe6be",
+      "bytes": 17107
+    },
+    {
+      "path": "candidate-chart-visual-review.json",
+      "sha256": "78f47afa65ba7cd389e8733a6e1c8a2b31a48605c2dd44de2fae946b19a8f4a9",
+      "bytes": 2891
+    },
+    {
+      "path": "reader-finding-01.json",
+      "sha256": "402659fdc2df69936fdcc9c3b5b9b18597f18809d4979569912c8e9e0f71cafe",
+      "bytes": 1434
+    }
+  ],
+  "qa_scripts": [
+    {
+      "path": "qa-scripts/capture-samuel-chart.mjs",
+      "sha256": "ce6a3ff5ffce8934c77304a2d261575df406b3831009f7662a091420dabc26b6",
+      "bytes": 5668
+    },
+    {
+      "path": "qa-scripts/check-offline.mjs",
+      "sha256": "822d5aebfae998f0d3ade1bd792c4f199a04f90587712eee2259caff6af28799",
+      "bytes": 22428
+    },
+    {
+      "path": "qa-scripts/check-preservation.py",
+      "sha256": "845ddd7650605948aab594fa0dd392c9a40a3d82be2c49290cb20fcb1f3da26c",
+      "bytes": 6142
+    },
+    {
+      "path": "qa-scripts/check-source-to-html.mjs",
+      "sha256": "b40775e4267a77c83c606c217f822c357aa5b8b691091b254c18fa8171295bbe",
+      "bytes": 7780
+    },
+    {
+      "path": "qa-scripts/verify-samuel-reader.mjs",
+      "sha256": "d52453b1aacf941b7e97300852c54db7a1bf611b1bb125164c0c65132185a972",
+      "bytes": 16892
+    }
+  ],
+  "acceptance_scope": "Candidate ready for integration review. This report does not assert actual-published-main acceptance; the same tests and direct screenshot review must run afresh on a clean actual-published checkout without rebuilding it.",
+  "remaining_separate_gates": [
+    "Artwork and chart production for planned fragments",
+    "Teacher-series comparison and historical deferred-source issues",
+    "PDF/release work",
+    "Deferred Numbers navigation branch",
+    "Map/Visual Bible branches",
+    "Second durable private-archive copies; no new backup or recovery claimed"
+  ]
+}

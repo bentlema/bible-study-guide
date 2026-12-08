@@ -1,0 +1,151 @@
+{
+  "scope": "Read-only local inventory after denied standard download; no other download or browser surface",
+  "roots": [
+    "/opt",
+    "/usr",
+    "/bin",
+    "/sbin",
+    "/home",
+    "/root",
+    "/workspace",
+    "/tmp",
+    "/var/cache",
+    "/var/tmp",
+    "/app",
+    "/ms-playwright",
+    "/snap"
+  ],
+  "candidates": [
+    {
+      "path": "/opt/codex/browser-runtime/managed-chrome-policy.json",
+      "symlink": "/var/lib/cloud-agent-browser/managed-chrome-policy.json",
+      "exists": false
+    },
+    {
+      "path": "/opt/codex/cua_node/lib/node_modules/playwright-core/bin/reinstall_chrome_beta_linux.sh",
+      "bytes": 1214,
+      "executable": true,
+      "elf": false
+    },
+    {
+      "path": "/opt/codex/cua_node/lib/node_modules/playwright-core/bin/reinstall_chrome_beta_mac.sh",
+      "bytes": 560,
+      "executable": true,
+      "elf": false
+    },
+    {
+      "path": "/opt/codex/cua_node/lib/node_modules/playwright-core/bin/reinstall_chrome_stable_linux.sh",
+      "bytes": 1209,
+      "executable": true,
+      "elf": false
+    },
+    {
+      "path": "/opt/codex/cua_node/lib/node_modules/playwright-core/bin/reinstall_chrome_stable_mac.sh",
+      "bytes": 516,
+      "executable": true,
+      "elf": false
+    },
+    {
+      "path": "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright-core/bin/reinstall_chrome_beta_linux.sh",
+      "bytes": 1217,
+      "executable": true,
+      "elf": false
+    },
+    {
+      "path": "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright-core/bin/reinstall_chrome_beta_mac.sh",
+      "bytes": 563,
+      "executable": true,
+      "elf": false
+    },
+    {
+      "path": "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright-core/bin/reinstall_chrome_stable_linux.sh",
+      "bytes": 1212,
+      "executable": true,
+      "elf": false
+    },
+    {
+      "path": "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright-core/bin/reinstall_chrome_stable_mac.sh",
+      "bytes": 519,
+      "executable": true,
+      "elf": false
+    },
+    {
+      "path": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/playwright/driver/package/bin/reinstall_chrome_beta_linux.sh",
+      "bytes": 1217,
+      "executable": true,
+      "elf": false
+    },
+    {
+      "path": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/playwright/driver/package/bin/reinstall_chrome_beta_mac.sh",
+      "bytes": 563,
+      "executable": true,
+      "elf": false
+    },
+    {
+      "path": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/playwright/driver/package/bin/reinstall_chrome_stable_linux.sh",
+      "bytes": 1212,
+      "executable": true,
+      "elf": false
+    },
+    {
+      "path": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/playwright/driver/package/bin/reinstall_chrome_stable_mac.sh",
+      "bytes": 519,
+      "executable": true,
+      "elf": false
+    },
+    {
+      "path": "/usr/bin/chromium",
+      "bytes": 5064,
+      "executable": true,
+      "elf": false
+    },
+    {
+      "path": "/usr/bin/orbit-chromium-theme",
+      "bytes": 872456,
+      "executable": true,
+      "elf": true
+    },
+    {
+      "path": "/usr/lib/chromium",
+      "symlink": "/opt/codex/browsers/chromium",
+      "exists": false
+    },
+    {
+      "path": "/usr/share/pixmaps/chromium.png",
+      "symlink": "../icons/hicolor/48x48/apps/chromium.png",
+      "exists": true
+    },
+    {
+      "path": "/bin/chromium",
+      "bytes": 5064,
+      "executable": true,
+      "elf": false
+    },
+    {
+      "path": "/bin/orbit-chromium-theme",
+      "bytes": 872456,
+      "executable": true,
+      "elf": true
+    },
+    {
+      "path": "/workspace/scratch/292f2b8eb515/integration/source/browser-fallback/node_modules/@sparticuz/chromium/bin/chromium.br",
+      "bytes": 74892054,
+      "executable": false,
+      "elf": false
+    }
+  ],
+  "actual_browser_binary_candidates": [
+    {
+      "path": "/usr/bin/orbit-chromium-theme",
+      "bytes": 872456,
+      "executable": true,
+      "elf": true
+    },
+    {
+      "path": "/bin/orbit-chromium-theme",
+      "bytes": 872456,
+      "executable": true,
+      "elf": true
+    }
+  ]
+}

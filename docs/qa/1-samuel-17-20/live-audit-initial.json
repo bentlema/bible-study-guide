@@ -1,0 +1,436 @@
+{
+  "reviewer": "/root/reader_audit",
+  "starting_main": "4e47b5cf59063f9971ca3494cfb58317b10c1f8a",
+  "audit_head": "4e47b5cf59063f9971ca3494cfb58317b10c1f8a",
+  "audit_status": "",
+  "advertised_ref_count": 40,
+  "branches": [
+    {
+      "branch": "book/04-numbers",
+      "sha": "f0adceed3592ce7bbf604e798c92a7acdfc50b95",
+      "main_only_commits": 69,
+      "branch_only_commits": 0,
+      "tip_is_main_ancestor": true,
+      "recent_commits": [
+        "f0adceed3592ce7bbf604e798c92a7acdfc50b95 Publish reviewed Numbers 33\u201336 chapter studies",
+        "5115cb1bcac866f3822c3890220bc47dd0efee70 Publish reviewed Numbers 29\u201332 chapter studies",
+        "e42d11b7aa81e66a5342fe15873f6a475870fadc Publish reviewed Numbers 25\u201328 chapter studies"
+      ]
+    },
+    {
+      "branch": "book/05-deuteronomy",
+      "sha": "872ece9d612addceff31261c4e722915518db824",
+      "main_only_commits": 69,
+      "branch_only_commits": 0,
+      "tip_is_main_ancestor": true,
+      "recent_commits": [
+        "872ece9d612addceff31261c4e722915518db824 Publish reviewed Deuteronomy 33\u201334 chapter studies",
+        "3ef6390e023c70dc50ae67fc18b76659e7638267 Publish reviewed Deuteronomy 29\u201332 chapter studies",
+        "fe9279d21658ad633bbca0633dc1f0442c783a50 Publish reviewed Deuteronomy 25\u201328 chapter studies"
+      ]
+    },
+    {
+      "branch": "book/06-joshua",
+      "sha": "a187dee10c2ce01bf6b44bade97e4bec50ccd8e8",
+      "main_only_commits": 72,
+      "branch_only_commits": 0,
+      "tip_is_main_ancestor": true,
+      "recent_commits": [
+        "a187dee10c2ce01bf6b44bade97e4bec50ccd8e8 Expand Joshua 21\u201324 with reviewed chapter studies",
+        "85b130da50b5ed03e7e9d1972bea59af6c5a749c Expand Joshua 17\u201320 with reviewed chapter studies",
+        "cf92f93a4631b8b72989c48db44e81d38cea74a2 Expand Joshua 13\u201316 with reviewed source studies"
+      ]
+    },
+    {
+      "branch": "book/07-judges",
+      "sha": "8e727aafd5b540a5d4505eb22ad1fb823f172515",
+      "main_only_commits": 56,
+      "branch_only_commits": 0,
+      "tip_is_main_ancestor": true,
+      "recent_commits": [
+        "8e727aafd5b540a5d4505eb22ad1fb823f172515 Collect the five reviewed Judges source ranges",
+        "25592ef39311ca1717426d9cdf13a69eaae47cee Publish reviewed Judges 17\u201321 chapter studies",
+        "4f4f6433278e34ef8c1a70f2ca546a8f89adc301 Publish reviewed Judges 13\u201316 chapter studies"
+      ]
+    },
+    {
+      "branch": "book/08-ruth",
+      "sha": "c0589303b20886b4f4c254c56c6a470e270be1a6",
+      "main_only_commits": 14,
+      "branch_only_commits": 0,
+      "tip_is_main_ancestor": true,
+      "recent_commits": [
+        "c0589303b20886b4f4c254c56c6a470e270be1a6 Add the four reviewed Ruth chapter studies and book records",
+        "7e77aeea8b794440155fd67cbdf4843edf5e19eb Merge pull request #5 from bentlema/reader/through-judges",
+        "cf743a9aaf255922180472240d25d71dcfed70a4 Expose all reviewed chapter studies through Judges in the offline HTML guide"
+      ]
+    },
+    {
+      "branch": "book/09-1-samuel",
+      "sha": "82fd4a45fa6d66ad7323b6fbf870a0f879249619",
+      "main_only_commits": 11,
+      "branch_only_commits": 0,
+      "tip_is_main_ancestor": true,
+      "recent_commits": [
+        "82fd4a45fa6d66ad7323b6fbf870a0f879249619 Add the four independently reviewed 1 Samuel chapter studies and book records",
+        "13a9636d9db255402c3c6729d8a9c9a6681bea14 Merge pull request #6 from bentlema/integration/ruth-reader",
+        "7c194905e92c1c0fb4e895348d6768eb96f463b6 Publish the Ruth studies in the offline guide and enlarge SVG charts by 30 percent"
+      ]
+    },
+    {
+      "branch": "book/1-samuel-05-08",
+      "sha": "5bc1054c2de1c4265acd2ca5324942a28084fb1a",
+      "main_only_commits": 8,
+      "branch_only_commits": 0,
+      "tip_is_main_ancestor": true,
+      "recent_commits": [
+        "5bc1054c2de1c4265acd2ca5324942a28084fb1a Add independently reviewed 1 Samuel 5\u20138 studies and source records",
+        "394a352093d525b9b129cdfc1e8ba74f4a4f1bbe Merge pull request #7: reviewed 1 Samuel 1\u20134 offline studies",
+        "473c82bbf37a3d0d5670ea4eca6a51418a0dc345 Publish reviewed 1 Samuel 1\u20134 in the offline guide"
+      ]
+    },
+    {
+      "branch": "book/1-samuel-09-12",
+      "sha": "8e52d7279fcd0462fb685025b72d53b39a3d46e3",
+      "main_only_commits": 5,
+      "branch_only_commits": 0,
+      "tip_is_main_ancestor": true,
+      "recent_commits": [
+        "8e52d7279fcd0462fb685025b72d53b39a3d46e3 Add independently reviewed 1 Samuel 9\u201312 studies and source records",
+        "efac74eeb6afca7f8519bb3d637674679003356f Merge pull request #8: reviewed 1 Samuel 5\u20138 offline studies",
+        "0bb22f3fb3f418775dd25667a6da92e4214a0011 Publish reviewed 1 Samuel 5\u20138 in the offline guide"
+      ]
+    },
+    {
+      "branch": "book/1-samuel-13-16",
+      "sha": "3f6cbc0295db0646d60b7b0bba47c2adf6eb9b9f",
+      "main_only_commits": 2,
+      "branch_only_commits": 0,
+      "tip_is_main_ancestor": true,
+      "recent_commits": [
+        "3f6cbc0295db0646d60b7b0bba47c2adf6eb9b9f Add independently reviewed 1 Samuel 13\u201316 studies and source records",
+        "ce746680d44159957f7e84dd792287caaaccb053 Merge reviewed 1 Samuel 9\u201312 and offline reader (#9)",
+        "46b4121c78bd6b2988507c751a4e8a67ba3ae865 Publish reviewed 1 Samuel 9\u201312 in the offline guide"
+      ]
+    },
+    {
+      "branch": "coordinator/pilot-readiness",
+      "sha": "2234e00ec48c9dd77e051ad3bc826fce22748272",
+      "main_only_commits": 83,
+      "branch_only_commits": 0,
+      "tip_is_main_ancestor": true,
+      "recent_commits": [
+        "2234e00ec48c9dd77e051ad3bc826fce22748272 Validate assigned chapter pilots and isolate unfinished edition fragments",
+        "b4778c0d1ba9b0c906697cc5321ade9ace6b03b9 Record migration integration, baseline provenance and bounded pilot handoffs",
+        "2d580dc1f0c2f819d7e196d1d40e283d6363155e Merge verified Bible Study Guide v1.3.0 migration (#1)"
+      ]
+    },
+    {
+      "branch": "docs/painted-atlas-v1",
+      "sha": "d91fe0713c557c0465b465bddb785ab78c256c59",
+      "main_only_commits": 60,
+      "branch_only_commits": 0,
+      "tip_is_main_ancestor": true,
+      "recent_commits": [
+        "d91fe0713c557c0465b465bddb785ab78c256c59 Resolve Painted Atlas PR against current chapter-study checkpoints",
+        "939416a6136bac92840e316a81ddcf6c2f218fe5 Record reviewed publication of the chapter 21\u201324 studies",
+        "83c1a175cdcb13d01125eba6d1d1a7320b07bd8d Record reviewed and published chapter 17\u201320 source studies"
+      ]
+    },
+    {
+      "branch": "integration/1-samuel-05-08",
+      "sha": "0bb22f3fb3f418775dd25667a6da92e4214a0011",
+      "main_only_commits": 7,
+      "branch_only_commits": 0,
+      "tip_is_main_ancestor": true,
+      "recent_commits": [
+        "0bb22f3fb3f418775dd25667a6da92e4214a0011 Publish reviewed 1 Samuel 5\u20138 in the offline guide",
+        "5bc1054c2de1c4265acd2ca5324942a28084fb1a Add independently reviewed 1 Samuel 5\u20138 studies and source records",
+        "394a352093d525b9b129cdfc1e8ba74f4a4f1bbe Merge pull request #7: reviewed 1 Samuel 1\u20134 offline studies"
+      ]
+    },
+    {
+      "branch": "integration/1-samuel-09-12",
+      "sha": "46b4121c78bd6b2988507c751a4e8a67ba3ae865",
+      "main_only_commits": 4,
+      "branch_only_commits": 0,
+      "tip_is_main_ancestor": true,
+      "recent_commits": [
+        "46b4121c78bd6b2988507c751a4e8a67ba3ae865 Publish reviewed 1 Samuel 9\u201312 in the offline guide",
+        "8e52d7279fcd0462fb685025b72d53b39a3d46e3 Add independently reviewed 1 Samuel 9\u201312 studies and source records",
+        "efac74eeb6afca7f8519bb3d637674679003356f Merge pull request #8: reviewed 1 Samuel 5\u20138 offline studies"
+      ]
+    },
+    {
+      "branch": "integration/1-samuel-13-16",
+      "sha": "2703ed040746afa0c29560fe75c3f587c54464de",
+      "main_only_commits": 1,
+      "branch_only_commits": 0,
+      "tip_is_main_ancestor": true,
+      "recent_commits": [
+        "2703ed040746afa0c29560fe75c3f587c54464de Integrate independently reviewed 1 Samuel 13\u201316 studies and offline reader",
+        "3f6cbc0295db0646d60b7b0bba47c2adf6eb9b9f Add independently reviewed 1 Samuel 13\u201316 studies and source records",
+        "ce746680d44159957f7e84dd792287caaaccb053 Merge reviewed 1 Samuel 9\u201312 and offline reader (#9)"
+      ]
+    },
+    {
+      "branch": "integration/1-samuel-reader",
+      "sha": "473c82bbf37a3d0d5670ea4eca6a51418a0dc345",
+      "main_only_commits": 10,
+      "branch_only_commits": 0,
+      "tip_is_main_ancestor": true,
+      "recent_commits": [
+        "473c82bbf37a3d0d5670ea4eca6a51418a0dc345 Publish reviewed 1 Samuel 1\u20134 in the offline guide",
+        "82fd4a45fa6d66ad7323b6fbf870a0f879249619 Add the four independently reviewed 1 Samuel chapter studies and book records",
+        "13a9636d9db255402c3c6729d8a9c9a6681bea14 Merge pull request #6 from bentlema/integration/ruth-reader"
+      ]
+    },
+    {
+      "branch": "integration/review-through-judges",
+      "sha": "23898990e1b4afa6c13a8c9d35b6adfae86b0df4",
+      "main_only_commits": 19,
+      "branch_only_commits": 0,
+      "tip_is_main_ancestor": true,
+      "recent_commits": [
+        "23898990e1b4afa6c13a8c9d35b6adfae86b0df4 Collect every reviewed chapter through Judges for owner review",
+        "00591f920c70f1fe9a116a9337f6fd79a685de47 Merge approved Painted Atlas map reference and style (#3)",
+        "d91fe0713c557c0465b465bddb785ab78c256c59 Resolve Painted Atlas PR against current chapter-study checkpoints"
+      ]
+    },
+    {
+      "branch": "integration/ruth-reader",
+      "sha": "7c194905e92c1c0fb4e895348d6768eb96f463b6",
+      "main_only_commits": 13,
+      "branch_only_commits": 0,
+      "tip_is_main_ancestor": true,
+      "recent_commits": [
+        "7c194905e92c1c0fb4e895348d6768eb96f463b6 Publish the Ruth studies in the offline guide and enlarge SVG charts by 30 percent",
+        "c0589303b20886b4f4c254c56c6a470e270be1a6 Add the four reviewed Ruth chapter studies and book records",
+        "7e77aeea8b794440155fd67cbdf4843edf5e19eb Merge pull request #5 from bentlema/reader/through-judges"
+      ]
+    },
+    {
+      "branch": "main",
+      "sha": "4e47b5cf59063f9971ca3494cfb58317b10c1f8a",
+      "main_only_commits": 0,
+      "branch_only_commits": 0,
+      "tip_is_main_ancestor": true,
+      "recent_commits": [
+        "4e47b5cf59063f9971ca3494cfb58317b10c1f8a Merge pull request #10: reviewed 1 Samuel 13\u201316 and offline reader",
+        "2703ed040746afa0c29560fe75c3f587c54464de Integrate independently reviewed 1 Samuel 13\u201316 studies and offline reader",
+        "3f6cbc0295db0646d60b7b0bba47c2adf6eb9b9f Add independently reviewed 1 Samuel 13\u201316 studies and source records"
+      ]
+    },
+    {
+      "branch": "migration/v1.3.0",
+      "sha": "fc485cb97771868731d108150aee085178c0468a",
+      "main_only_commits": 86,
+      "branch_only_commits": 0,
+      "tip_is_main_ancestor": true,
+      "recent_commits": [
+        "fc485cb97771868731d108150aee085178c0468a Require a next-chat continuation prompt at milestone handoffs",
+        "01e3671130e6a9319c84a03f9908fa929aef12a5 Record verified reproducible archive and completed rebuild delivery",
+        "9de1d979154857b741279bcd55511ee9fa8fd272 Render and verify all six PDFs; harden release packaging"
+      ]
+    },
+    {
+      "branch": "reader/through-judges",
+      "sha": "cf743a9aaf255922180472240d25d71dcfed70a4",
+      "main_only_commits": 16,
+      "branch_only_commits": 0,
+      "tip_is_main_ancestor": true,
+      "recent_commits": [
+        "cf743a9aaf255922180472240d25d71dcfed70a4 Expose all reviewed chapter studies through Judges in the offline HTML guide",
+        "73758d8c532d3d24ed51872046227c2404cedb4e Track the Ruth continuation prompt and main review checkpoint",
+        "cb48b0ed376b6fe8698743b101c816b92897124d Merge reviewed chapter studies through Judges (#4)"
+      ]
+    },
+    {
+      "branch": "tooling/numbers-html-pilot-01-04",
+      "sha": "d38cb1cd5a2a70f4a9089702cfab9b67cdf1c30c",
+      "main_only_commits": 71,
+      "branch_only_commits": 0,
+      "tip_is_main_ancestor": true,
+      "recent_commits": [
+        "d38cb1cd5a2a70f4a9089702cfab9b67cdf1c30c Implement reviewed isolated Numbers 1-4 offline HTML pilot tooling",
+        "c840acc3ffc82875e8981fc4401b95998cd29e31 Assess pilot readiness and contract isolated Numbers 1-4 HTML review pilot",
+        "23982e4bc230ff6d4012480b74a80610a121f6d7 Record accepted Joshua 1\u20134 visuals and next bounded coordinator review"
+      ]
+    },
+    {
+      "branch": "tooling/numbers-pilot-scripture-navigation-01-04",
+      "sha": "65dd1aba10f92d595a2d646888fa03f2b0986c16",
+      "main_only_commits": 69,
+      "branch_only_commits": 1,
+      "tip_is_main_ancestor": false,
+      "recent_commits": [
+        "65dd1aba10f92d595a2d646888fa03f2b0986c16 Refine Numbers pilot Scripture navigation as an incomplete candidate",
+        "245a0244fffffa51588e99605d53156429cf9b88 Evaluate delivered Numbers 1-4 pilot and contract Scripture navigation refinement",
+        "dbddd5bb0b167fa50e8fc1b56f80dc3b8c18dcc1 Accept and deliver the Numbers 1-4 offline HTML review pilot"
+      ]
+    },
+    {
+      "branch": "visual-bible/01-genesis",
+      "sha": "fe4e410b89faf5182616017880c99a3a4f230ba0",
+      "main_only_commits": 66,
+      "branch_only_commits": 2,
+      "tip_is_main_ancestor": false,
+      "recent_commits": [
+        "fe4e410b89faf5182616017880c99a3a4f230ba0 Preserve Genesis 5:6\u201317 viewing candidate and recovery evidence",
+        "4ebc535492569c82c07ab244790f2a98513c2086 Record Genesis Visual Bible recovery and artwork checkpoint",
+        "d2ef71571dc5bf07f939b77b6b4346dbd3c9dcc1 Prioritize chapter expansion and record reviewed chapters 5\u20138"
+      ]
+    },
+    {
+      "branch": "visual-bible/02-exodus",
+      "sha": "6a33da2585bac5bcfc4f312f2af7f71bfa387742",
+      "main_only_commits": 67,
+      "branch_only_commits": 2,
+      "tip_is_main_ancestor": false,
+      "recent_commits": [
+        "6a33da2585bac5bcfc4f312f2af7f71bfa387742 Record Exodus visual checkpoint and exact recovery gap",
+        "5986e68c7fc9f049da8cfcb77c6686b7ee63c7b9 Record Exodus opening-art subsection reuse review",
+        "58611adb554a9f019bb5d9939a6bee2d27821c75 Record fresh Numbers navigation runtime preflight and remaining coverage"
+      ]
+    },
+    {
+      "branch": "visual-bible/03-leviticus",
+      "sha": "f030af18721321b6ae28bea66e6760925206d0ff",
+      "main_only_commits": 67,
+      "branch_only_commits": 1,
+      "tip_is_main_ancestor": false,
+      "recent_commits": [
+        "f030af18721321b6ae28bea66e6760925206d0ff Record Leviticus Visual Bible recovery and verified reading-map inventory",
+        "58611adb554a9f019bb5d9939a6bee2d27821c75 Record fresh Numbers navigation runtime preflight and remaining coverage",
+        "c7bbe082d6a5b64a0456775e34dcc87c22f45b88 Record incomplete Numbers navigation checkpoint and remaining acceptance gates"
+      ]
+    },
+    {
+      "branch": "visual-bible/04-numbers",
+      "sha": "d52dff8d2b8946dbfdb7183ae04335e6bdf7907d",
+      "main_only_commits": 66,
+      "branch_only_commits": 2,
+      "tip_is_main_ancestor": false,
+      "recent_commits": [
+        "d52dff8d2b8946dbfdb7183ae04335e6bdf7907d Record Numbers Visual Bible partial artwork handoff and recovery limits",
+        "72db802cf46f1e38dc8274b3ea344e171fd36044 Record verified Numbers visual scene inventory and preserved first candidate",
+        "d2ef71571dc5bf07f939b77b6b4346dbd3c9dcc1 Prioritize chapter expansion and record reviewed chapters 5\u20138"
+      ]
+    },
+    {
+      "branch": "visual-bible/05-deuteronomy",
+      "sha": "3e08cd942177269bb2c4f1927bed7f5117b96166",
+      "main_only_commits": 66,
+      "branch_only_commits": 2,
+      "tip_is_main_ancestor": false,
+      "recent_commits": [
+        "3e08cd942177269bb2c4f1927bed7f5117b96166 Record verified Deuteronomy batch 01 publication and private archive restore",
+        "698a16c14489cbf70b9434430130417a0280f476 Deuteronomy Visual Bible: preserve first subsection painting and recovered reading maps",
+        "d2ef71571dc5bf07f939b77b6b4346dbd3c9dcc1 Prioritize chapter expansion and record reviewed chapters 5\u20138"
+      ]
+    }
+  ],
+  "retained_worktrees": [
+    {
+      "path": "/workspace/scratch/292f2b8eb515/bible-study-guide",
+      "exists": true,
+      "head": {
+        "returncode": 0,
+        "stdout": "ce746680d44159957f7e84dd792287caaaccb053\n",
+        "stderr": ""
+      },
+      "status": {
+        "returncode": 0,
+        "stdout": "",
+        "stderr": ""
+      },
+      "pointer": "Git metadata directory present"
+    },
+    {
+      "path": "/workspace/scratch/292f2b8eb515/author",
+      "exists": true,
+      "head": {
+        "returncode": 0,
+        "stdout": "eac9bfade87b61a9137be7526e3cb1cb545b6cc2\n",
+        "stderr": ""
+      },
+      "status": {
+        "returncode": 0,
+        "stdout": "",
+        "stderr": ""
+      },
+      "pointer": "gitdir: /workspace/scratch/292f2b8eb515/bible-study-guide/.git/worktrees/author\n"
+    },
+    {
+      "path": "/workspace/scratch/292f2b8eb515/review",
+      "exists": true,
+      "head": {
+        "returncode": 0,
+        "stdout": "ce746680d44159957f7e84dd792287caaaccb053\n",
+        "stderr": ""
+      },
+      "status": {
+        "returncode": 0,
+        "stdout": " M docs/handoffs/09-1-samuel.md\n?? source/1-samuel-chapters/13.md\n?? source/1-samuel-chapters/14.md\n?? source/1-samuel-chapters/15.md\n?? source/1-samuel-chapters/16.md\n?? source/data/1-samuel-audit-13-16.json\n?? source/data/artwork-plan-1-samuel-13-16.json\n?? source/data/prophecy-1-samuel-13-16.json\n?? source/data/research-1-samuel-13-16.json\n?? source/data/visuals-1-samuel-13-16.json\n",
+        "stderr": ""
+      },
+      "pointer": "gitdir: /workspace/scratch/292f2b8eb515/bible-study-guide/.git/worktrees/review\n"
+    },
+    {
+      "path": "/workspace/scratch/292f2b8eb515/integration",
+      "exists": true,
+      "head": {
+        "returncode": 0,
+        "stdout": "6c162df5413a16a7c3f2e12ec3be8491ad1bbfd3\n",
+        "stderr": ""
+      },
+      "status": {
+        "returncode": 0,
+        "stdout": "",
+        "stderr": ""
+      },
+      "pointer": "gitdir: /workspace/scratch/292f2b8eb515/bible-study-guide/.git/worktrees/integration\n"
+    },
+    {
+      "path": "/workspace/scratch/292f2b8eb515/audit",
+      "exists": true,
+      "head": {
+        "returncode": 0,
+        "stdout": "6c162df5413a16a7c3f2e12ec3be8491ad1bbfd3\n",
+        "stderr": ""
+      },
+      "status": {
+        "returncode": 0,
+        "stdout": "",
+        "stderr": ""
+      },
+      "pointer": "gitdir: /workspace/scratch/292f2b8eb515/bible-study-guide/.git/worktrees/audit\n"
+    },
+    {
+      "path": "/workspace/scratch/292f2b8eb515/published",
+      "exists": true,
+      "head": {
+        "returncode": 0,
+        "stdout": "4e47b5cf59063f9971ca3494cfb58317b10c1f8a\n",
+        "stderr": ""
+      },
+      "status": {
+        "returncode": 0,
+        "stdout": "",
+        "stderr": ""
+      },
+      "pointer": "gitdir: /workspace/scratch/292f2b8eb515/bible-study-guide/.git/worktrees/published\n"
+    }
+  ],
+  "retained_file_count": 7511,
+  "prior_metadata_location_from_previous_session_exists": false,
+  "prior_retained_location_from_previous_session_exists": false,
+  "new_worktrees": "worktree /workspace/scratch/808507d69bc9/repository\nHEAD 4e47b5cf59063f9971ca3494cfb58317b10c1f8a\nbranch refs/heads/integration/1-samuel-17-20\n\nworktree /workspace/scratch/808507d69bc9/audit\nHEAD 4e47b5cf59063f9971ca3494cfb58317b10c1f8a\ndetached\n\nworktree /workspace/scratch/808507d69bc9/author\nHEAD 4e47b5cf59063f9971ca3494cfb58317b10c1f8a\nbranch refs/heads/book/1-samuel-17-20\n\nworktree /workspace/scratch/808507d69bc9/review\nHEAD 4e47b5cf59063f9971ca3494cfb58317b10c1f8a\ndetached\n\n",
+  "no_repair_prune_reset_or_old_file_changes": true,
+  "limits": [
+    "Current retained 13\u201316 worktrees are inspected at their actual local heads; local heads differ from published API-created commits.",
+    "Prior 9\u201312 retained directories and original Git metadata are not available and are not recovered.",
+    "No prior count of 45 worktrees is reasserted.",
+    "No private backup or theological acceptance is inferred."
+  ]
+}

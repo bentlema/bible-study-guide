@@ -1,3 +1,13 @@
+# Current bounded range · 1 Samuel 17–20
+
+The four substantial studies are independently source-reviewed and published at `250f55314b2ba8156e9bded8075086c15f24164d`: **154 assigned verses, 13,855 manuscript words and 32 questions**. All ten final editorial files are bound to the unchanged focused validation and publication after three minor corrections. Earlier 1–16 studies and their evidence retain their exact bytes.
+
+Mark’s current instruction includes working offline HTML access as well as manuscript production. Both indexes and root HTML expose twenty Samuel studies, bringing the guide to **256 studies**; all 31 complete KJV chapters and the 117-study illustrated registration remain separate. Candidate offline testing is independently recorded, and actual merged-main acceptance follows from a fresh published checkout without rebuilding. [Range evidence](qa/1-samuel-17-20/reader.json).
+
+Pause before drafting 1 Samuel 21. The next source range is **1 Samuel 21–24**, recorded only for a later user resumption. Four paintings and three charts remain plans; eight register entries remain proposals. Preserve all historical teacher/source, deferred navigation, map/Visual Bible, PDF/release and six private-copy gates. An empty PR queue does not accept the six historical navigation/Visual Bible heads. Always inspect live state and preserve newer work; recorded SHAs are references, never reset targets. Earlier scheduling statements below retain their original historical scopes.
+
+---
+
 # Review point · 1 Samuel 16
 
 All **252 completed chapter studies through 1 Samuel 16** are available in the working offline HTML. This assignment ends here. Pause before drafting chapter 17. The next bounded range is **1 Samuel 17–20**, recorded only and not begun.

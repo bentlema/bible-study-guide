@@ -1,0 +1,32 @@
+{
+  "reviewer": "/root/content_review",
+  "author": "/root/author",
+  "starting_main": "4e47b5cf59063f9971ca3494cfb58317b10c1f8a",
+  "reviewer_worktree": "/workspace/scratch/808507d69bc9/review",
+  "reviewer_evidence_directory": "/workspace/scratch/808507d69bc9/evidence/review",
+  "reviewer_edits_editorial_source": false,
+  "status": "Preflight only; no current-range editorial acceptance yet",
+  "scope": "1 Samuel 17–20 only; ten editorial files including complete additive book handoff",
+  "assigned_reading": {
+    "method": "Invoked supplied createResolver against preserved local KJV_DATA; read every returned verse, captured the actual returned text externally.",
+    "chapter_verse_counts": {"17": 58, "18": 30, "19": 24, "20": 42},
+    "total_assigned_verses": 154,
+    "complete": true
+  },
+  "required_final_checks": [
+    "Actual complete reading of all four substantive studies, all five fragments and complete additive handoff.",
+    "Actual resolver reading of every declared and cited supporting passage, including reference scope and implied textual claims.",
+    "Contiguous, unique coverage of all 154 assigned verses and eight questions per chapter.",
+    "Narrator, reported speakers, divine speech, direct prediction, covenant assurance, typological comparison and further inference distinguished.",
+    "No invented authorial motives, ancient measurements, chronology, lexical research or teacher-specific claims.",
+    "Prior handoff preserved as exact byte suffix and prior chapters/evidence unchanged.",
+    "Independent reinspection of corrections followed by binding all ten final files by Git blob, SHA-256 and byte count."
+  ],
+  "chapter_specific_review_expectations": {
+    "17": "Preserve KJV six cubits and a span and other supplied details without unreviewed exact conversions; forty days and five stones are not automatic numerological codes; Goliath's proposed bargain remains reported enemy speech; account for sheep keeper/provisions, Eliab accusation versus narration, sword/slingshot sequence, Jerusalem destination, David's return to shepherding and parentage inquiry without invented chronology or amnesia; Messianic comparison is grounded in later explicit Davidic/NT passages and classified as comparison where appropriate.",
+    "18": "Jonathan's love, covenant and gift are narrated without an unstated legal abdication; song is reported praise, not a certified casualty census; preserve prophesied/evil-spirit wording without diagnosis, exoneration or settled regeneration verdict; distinguish public battle language from Saul's covert murder intent, Merab's different marriage, Michal's actual affection, hundred requested versus two hundred supplied, and narrator's wisdom/LORD-with-David claims.",
+    "19": "Jonathan's defense addresses actual innocent conduct; Saul's oath is followed by renewed hostility; flight and human assistance remain means of preservation; Michal's image and speech do not prove a full history of household worship or truth of her reported threat; Samuel's presence, three messenger groups, Spirit action, Saul's nakedness and repeated proverb are preserved without medical or theological overclaim.",
+    "20": "Jonathan's initially limited knowledge is distinct from David's direct danger and later confirming javelin; preserve actual field hiding beside the Bethlehem report, covenant obligations to posterity, New Moon sequence, empty seat and Saul's uncleanness assumption, his abusive speech and dynastic motive, arrow signal and boy's ignorance, mutual grief and peace despite danger. Jonathan's covenant is not the later Davidic covenant or a complete future timetable."
+  },
+  "limits": "This record is reviewer readiness and assigned Scripture reading, not source acceptance, structural validation, publication or reader verification."
+}
