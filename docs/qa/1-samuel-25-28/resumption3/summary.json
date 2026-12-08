@@ -1,0 +1,62 @@
+{
+  "recorded_utc": "2026-12-08T20:25:04.985983+00:00",
+  "date_timezone": "America/Boise",
+  "status": "PUBLISHED_SOURCE_INTACT_FRESH_RUNTIME_BLOCKED",
+  "inspected_main": "45c51126c79d83f6e707997f3d847f2eeff32bee",
+  "inspected_tree": "69dac6268854d316a704e8ce662b90f1782a9376",
+  "source_commit": "bddee02daca6aff4f8674cc79e7601e107588e7c",
+  "pr13_merged": true,
+  "historical_task_head": "20391e5993233e21574ff4df4b5cdb078c4f253f",
+  "independent_identity_audit": {
+    "editorial_files": 10,
+    "validator_inputs": 20,
+    "static_reader_inputs": 627,
+    "earlier_manuscripts": 24,
+    "pr11_pr12_evidence_files": 277,
+    "errors": 0,
+    "receipt": "independent-continuity-review.json",
+    "new_actual_content_review": false,
+    "new_validator_or_static_execution": false
+  },
+  "current_publication_readback": {
+    "file_blobs": 1778,
+    "api_tree_entries": 1851,
+    "errors": 0,
+    "rebuilt": false,
+    "receipt": "published-readback.json"
+  },
+  "retained_files": {
+    "previous_manifest_items_checked": 6504,
+    "previous_errors": 0,
+    "current_inventory_items": 10102,
+    "current_scope": "Two actually retained workspace roots; Git administrative metadata, node_modules and Python bytecode excluded. Older unavailable locations not recovered.",
+    "receipt": "retained-preservation.json"
+  },
+  "runtime": {
+    "status": "BLOCKED_NO_USABLE_BROWSER",
+    "fresh_sessions": 0,
+    "fresh_screenshots": 0,
+    "independent_fresh_screenshot_reviews": 0,
+    "browser": null,
+    "viewports": [],
+    "receipt": "runtime-discovery.json"
+  },
+  "reader_runtime_accepted": false,
+  "milestone_complete": false,
+  "chapter_29_started": false,
+  "changes": "New acceptance-attempt evidence plus additive coordinator/context/status prefixes only. The ten accepted editorial files, reader, implementation and every original evidence file are unchanged.",
+  "preserved_gates": [
+    "PR #11 original discrepancy and stable supplement",
+    "PR #12 mobile-cover description correction and original captures",
+    "Four planned paintings and four planned charts",
+    "Nine proposed register entries",
+    "Full teacher-series comparison",
+    "Illustrated/PDF/release production",
+    "Historical deferred navigation",
+    "Maps and Visual Bible",
+    "Ten historical deferred source findings",
+    "Six private independent-copy gaps"
+  ],
+  "next_action": "Obtain fresh actual published local-file offline desktop/mobile execution and independently inspect all reports and screenshots. Use a permitted existing runtime, or the prepared existing-Chrome Mac runner with the final actual published checkpoint. Do not retry a denied action. Keep chapter 29 unstarted. Only after runtime and screenshot acceptance, provide the bounded 29\u201331 prompt and pause before its drafting; that later assignment stops before 2 Samuel 1.",
+  "publication_note": "This checkpoint does not assert its own unknown final commit. Actual final main/task/PR identities, expected-head publication and readback belong in the follow-up PR record and final response."
+}

@@ -1,3 +1,13 @@
+# Current acceptance-only observation · 1 Samuel 25–28 · December 8, 2026
+
+PR #13 is merged at `45c51126c79d83f6e707997f3d847f2eeff32bee` (tree `69dac6268854d316a704e8ce662b90f1782a9376`); its actual post-merge record establishes completed source/integration/static verification. A fresh readback and separate identity audit found the ten accepted editorial files, twenty validator inputs and 627 static-reader inputs unchanged. No studies or reader files were edited or rebuilt.
+
+**Fresh runtime acceptance is still blocked.** The Chromium launcher exists, but its binary is absent; independent read-only discovery found no usable retained browser or archive. This continuation produced zero browser sessions, screenshots or fresh screenshot reviews. No download or denied-action retry/rerouting occurred. Keep acceptance pending and **stop before chapter 29**. The next action remains actual published offline desktop/mobile execution plus independent inspection of all resulting evidence, using an available permitted runtime or the prepared existing-Chrome Mac runner.
+
+See the [current coordinator handoff](handoffs/00-coordination.md) and [resumption3 evidence](qa/1-samuel-25-28/resumption3/summary.json). All preceding records below retain their historical scopes and exact bytes; every separate artwork/register/teacher/PDF/release/navigation/map/Visual Bible/deferred-source/private-archive gate remains unchanged.
+
+---
+
 # Publication checkpoint · 1 Samuel 25–28
 
 [PR #13](https://github.com/bentlema/bible-study-guide/pull/13) carries the independently reviewed 25–28 source and working-reader integration. The completed source contains **106 assigned verses, 13,389 manuscript words and 32 questions**. The working guide exposes **264 studies**, including all **28 Samuel studies**, while retaining all **31 complete KJV chapters / 810 verses** and the separate **117-study illustrated registration**.

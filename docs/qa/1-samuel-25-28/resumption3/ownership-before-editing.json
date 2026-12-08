@@ -1,0 +1,31 @@
+{
+  "recorded_utc": "2026-12-08 20:24:29 UTC",
+  "operator": "/root",
+  "scope": "Acceptance-only continuation for 1 Samuel 25–28; narrow runtime/blocker and continuity documentation",
+  "starting_published_main": "45c51126c79d83f6e707997f3d847f2eeff32bee",
+  "starting_tree": "69dac6268854d316a704e8ce662b90f1782a9376",
+  "historical_integration_branch": "integration/1-samuel-25-28",
+  "historical_integration_head": "20391e5993233e21574ff4df4b5cdb078c4f253f",
+  "branch": "acceptance/1-samuel-25-28",
+  "worktree": "/workspace/scratch/75971bbb8d09/acceptance",
+  "read_only_published_checkout": "/workspace/scratch/75971bbb8d09/bible-study-guide",
+  "owned_paths": [
+    "docs/qa/1-samuel-25-28/resumption3/",
+    "docs/handoffs/00-coordination.md (additive prefix only)",
+    "docs/PROJECT-CONTEXT.md (additive prefix only)",
+    "docs/STATUS.md (additive prefix only)"
+  ],
+  "independent_workers": {
+    "/root/runtime_inventory": "read-only actual runtime discovery and complete coordinator continuity read",
+    "/root/continuity_audit": "read-only source/validation/static identity and continuity audit; external receipt only",
+    "/root/gate_audit": "read-only required continuity and acceptance gate audit"
+  },
+  "restrictions": [
+    "Do not alter the ten accepted editorial files, including the complete book handoff.",
+    "Do not rebuild or modify reader files.",
+    "Do not begin chapter 29.",
+    "No download, denied-action retry, alternate-surface routing, worktree repair, pruning or reset.",
+    "Preserve complete historical suffixes and separate gates.",
+    "Publish with verified expected heads and force disabled."
+  ]
+}

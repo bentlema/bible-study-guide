@@ -1,0 +1,50 @@
+{
+  "scope": "Actually present prior post-merge receipts, re-read by coordinator; all nine digests match the actual PR #13 body. These are prior execution records, not new runtime tests.",
+  "receipts": [
+    {
+      "receipt": "published-api-commit.json",
+      "bytes": 3268,
+      "sha256": "ac725d12a015ccd0c2bd2cd1ff1f9b2ec89faa42894a9f40113a917a4848a0fd"
+    },
+    {
+      "receipt": "published-api-tree.json",
+      "bytes": 590584,
+      "sha256": "b2c999e980a4427e559d62b020e6cc15e634571d9f92180bb276f4a09f030497"
+    },
+    {
+      "receipt": "published-main-readback.json",
+      "bytes": 560357,
+      "sha256": "4b91c97289b8159e32651f89286d94b5a094fd9967493a23410da63c1a33621a"
+    },
+    {
+      "receipt": "content-continuity/published-editorial-identity-review.json",
+      "bytes": 121356,
+      "sha256": "96dbb4cc32c3294602410417b5579bfdfdd7aac7d45d07f73298e928a1306a45"
+    },
+    {
+      "receipt": "integration-audit/published-tree-review.json",
+      "bytes": 5460,
+      "sha256": "cc016015959ad2428c081af48082680dea9216db6aa38117d347f290aa673d2e"
+    },
+    {
+      "receipt": "runtime-inventory/published-static-reader-fresh.json",
+      "bytes": 256791,
+      "sha256": "0dbe9ef16efd30229eea01d82d6e5dc453fc8eda75fd34ab18dcba8c546b5e2d"
+    },
+    {
+      "receipt": "runtime-inventory/published-static-input-binding.json",
+      "bytes": 227298,
+      "sha256": "eecaa2e84b77e434fd1b6c5916f9f5e62d3e66801a13e7f3817bc0d4775b3a74"
+    },
+    {
+      "receipt": "runtime-inventory/published-static-verification-summary.json",
+      "bytes": 3778,
+      "sha256": "276b289989b76e062f0e4cf8ae6db83d20d093059d971a0be78df44027eade78"
+    },
+    {
+      "receipt": "final-remote-inspection.json",
+      "bytes": 8908,
+      "sha256": "10d965acb7a082e4011f063038583bf15c68f7f53b6eb0de741c987ea8e3cb56"
+    }
+  ]
+}

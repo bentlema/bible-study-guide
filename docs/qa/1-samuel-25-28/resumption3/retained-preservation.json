@@ -1,0 +1,20 @@
+{
+  "operator": "/root",
+  "observed_utc": "2026-12-08T20:24:25.488279+00:00",
+  "roots": [
+    "/workspace/scratch/5d982377613b",
+    "/workspace/scratch/a0675fa3d716"
+  ],
+  "exclusions": [
+    "Git administrative metadata and .git pointers",
+    "node_modules",
+    "Python bytecode"
+  ],
+  "previous_manifest": "docs/qa/1-samuel-25-28/resumption2/retained-files-initial.json",
+  "previous_manifest_sha256": "fb80a3e124125f53c97005d3e8ea36181da4bb286e6c14755ec9a22b9ea11946",
+  "previous_items_checked": 6504,
+  "previous_errors": [],
+  "current_observed_files": 10102,
+  "current_manifest_sha256": "1b06789bc665d647c62b558be8c971f9475dbba8fec0d9d47f9df5c78d018d4e",
+  "historical_absent_locations_recovered": false
+}

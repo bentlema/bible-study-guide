@@ -1,0 +1,71 @@
+{
+  "recorded_utc": "2026-12-08T20:25:04.978468+00:00",
+  "coordinator": "/root",
+  "independent_inventory_reviewer": "/root/runtime_inventory",
+  "status": "BLOCKED_NO_USABLE_BROWSER",
+  "launcher": {
+    "path": "/usr/bin/chromium",
+    "bytes": 5064,
+    "sha256": "2c8d32d29dc6781c35ae196ea83299d507ac88fc339301abe74672feda299779",
+    "type": "POSIX shell launcher; not browser binary"
+  },
+  "coordinator_version_probe": {
+    "command": "chromium --version",
+    "exit_code": 127,
+    "stdout": "",
+    "stderr": "/usr/bin/chromium: 9: [: 5225697280: unexpected operator\n/usr/bin/chromium: 153: exec: /usr/lib/chromium/chromium: not found\n",
+    "browser_process_started": false,
+    "note": "One command-resolution/version probe, not a successful browser launch. No repeated or rerouted denied action."
+  },
+  "missing_binary": {
+    "path": "/usr/lib/chromium/chromium",
+    "directory_symlink": "/usr/lib/chromium",
+    "symlink_target": "/opt/codex/browsers/chromium",
+    "resolved_target_exists": false
+  },
+  "independent_inventory": {
+    "method": "Read-only rg --files --hidden --no-ignore, wrapper/symlink inspection and installed Python Playwright executable-path discovery",
+    "search_roots": [
+      "/workspace",
+      "/tmp",
+      "/root/.cache",
+      "/home/agent/.cache",
+      "/opt",
+      "/usr/lib"
+    ],
+    "usable_retained_browser_or_archive_found": false,
+    "expected_playwright_executables": [
+      {
+        "path": "/home/agent/.cache/ms-playwright/chromium-1234/chrome-linux64/chrome",
+        "exists": false
+      },
+      {
+        "path": "/home/agent/.cache/ms-playwright/firefox-1538/firefox/firefox",
+        "exists": false
+      },
+      {
+        "path": "/home/agent/.cache/ms-playwright/webkit-2336/pw_run.sh",
+        "exists": false
+      }
+    ]
+  },
+  "historical_browser_location": {
+    "path": "/workspace/scratch/808507d69bc9/evidence/audit/browser-local/chromium",
+    "exists": false
+  },
+  "fresh_browser_sessions": 0,
+  "fresh_screenshots": 0,
+  "independent_fresh_screenshot_reviews": 0,
+  "actual_tested_browser": null,
+  "actual_tested_viewports": [],
+  "browser_download_or_install_attempts": 0,
+  "denied_action_retried_or_rerouted": false,
+  "owner_browser_connection_probed": false,
+  "reader_runtime_accepted": false,
+  "milestone_complete": false,
+  "limits": [
+    "Earlier successful Chromium tests remain historical evidence only.",
+    "The precise cause and time of the browser binary becoming unavailable are not established.",
+    "No physical-device, Safari, Firefox or PDF verification."
+  ]
+}
