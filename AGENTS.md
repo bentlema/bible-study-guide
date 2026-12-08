@@ -26,6 +26,8 @@ At every completed-milestone handoff, include a ready-to-paste next-chat prompt 
 
 The user is strongly visual. Preserve all existing paintings, fonts, diagrams, source records, and scripts. Every expanded chapter needs a matching opening painting in the established visual style. Generate artistic illustrations with the image tool available in the working environment; use deterministic SVG/plotting/layout tools for precise charts, maps, and diagrams. Include captions, Scripture anchors, provenance, alt text, and explicit uncertainty where warranted.
 
+Render guide SVG charts with the shared `chartFigure` helper in `source/scripts/chart-figure.mjs`. Mark’s screen default is 130% of the previous reading-column size. Keep the chart pannable when space is limited and its caption in the reading column. Preserve the SVG source and print sizing.
+
 Finished reading must work offline. Bundle every required asset with the HTML. Deliver the full PDF, standalone expanded-book PDFs when built, editable source, and a versioned ZIP. Existing artwork is a finished dependency: do not regenerate it merely to rebuild HTML/PDF.
 
 For future Bible maps, use the user-approved **Painted Atlas v1** style in

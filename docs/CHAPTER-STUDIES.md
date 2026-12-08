@@ -1,15 +1,15 @@
-# Chapter studies · Genesis through Judges
+# Chapter studies · Genesis through Ruth
 
 For offline reading, open [the HTML guide](../index.html), choose a book in Contents, then use the chapter-index link beneath the book title.
 
 To read the Markdown sources here, choose a book, then select a chapter to open its complete study. Each study includes a reading map, exposition, Scripture connections and questions.
 
-[Genesis](#genesis) · [Exodus](#exodus) · [Leviticus](#leviticus) · [Numbers](#numbers) · [Deuteronomy](#deuteronomy) · [Joshua](#joshua) · [Judges](#judges)
+[Genesis](#genesis) · [Exodus](#exodus) · [Leviticus](#leviticus) · [Numbers](#numbers) · [Deuteronomy](#deuteronomy) · [Joshua](#joshua) · [Judges](#judges) · [Ruth](#ruth)
 
 | Review milestone | Coverage |
 |---|---|
-| Chapters collected on main | 232 studies across seven books |
-| Added in this milestone | Numbers 25–36, Deuteronomy 25–34 and Judges 1–21 |
+| Chapters collected on main | 236 studies across eight books |
+| Added in this milestone | Ruth 1–4, all 85 verses |
 | Existing expanded offline edition | Genesis, Exodus and Leviticus, 117 studies |
 | Approved map reference | [Exodus map](../source/maps/painted-atlas-v1/output/exodus-map-sample.png) · [Painted Atlas style and sources](maps/STYLE-GUIDE.md) |
 
@@ -279,3 +279,12 @@ To read the Markdown sources here, choose a book, then select a chapter to open 
 | 19 | [A Woman at the Threshold of Gibeah](../source/judges-chapters/19.md) |
 | 20 | [When Israel Asked About Benjamin Its Brother](../source/judges-chapters/20.md) |
 | 21 | [The Price of Preserving a Tribe](../source/judges-chapters/21.md) |
+
+## Ruth
+
+| Chapter | Study |
+|---|---|
+| 1 | [Two widows arrive at barley harvest](../source/ruth-chapters/01.md) |
+| 2 | [A place among the reapers](../source/ruth-chapters/02.md) |
+| 3 | [A question at the threshing floor](../source/ruth-chapters/03.md) |
+| 4 | [Witnesses at the gate and a child in Naomi’s arms](../source/ruth-chapters/04.md) |

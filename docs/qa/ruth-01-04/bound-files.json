@@ -1,0 +1,56 @@
+{
+  "assignment": "Ruth 1–4",
+  "base": "7e77aeea8b794440155fd67cbdf4843edf5e19eb",
+  "owner": "/root/ruth_author",
+  "reviewer": "/root/ruth_review",
+  "validator_file": "source/scripts/validate-pilot.mjs",
+  "validator_git_blob": "875d460d2803f919effd137461c8fbdabeea4268",
+  "validator_sha256": "7570968a9635ed95c0386bcca1116672a3a670a9329fc4019c3267b072928c62",
+  "validator_command": "node <verified-main>/source/scripts/validate-pilot.mjs --root <isolated-ruth-book-worktree> --book Ruth --chapters 1-4 --report-dir <outside-checkouts>",
+  "validator_result": "PASS",
+  "validator_report_sha256": "f4c59b155e90a45fe925e1a312d5497cda22ed53acfeb9bab0693ad4b0fdbdf7",
+  "validation_binding": "SHA-256 and Git blob of every final file rechecked immediately before and after the focused validator. The separate handoff identity is included alongside its nine structural inputs.",
+  "review_evidence_sha256": "18f7c371401587b8a549c3f7ce362b234ac21717d6fcae459888258c7b866ea9",
+  "final_files": {
+    "docs/handoffs/08-ruth.md": {
+      "git_blob": "417734f76cd1f21dabc380b0bf2d05d1d062188a",
+      "sha256": "3a4b9bdaf3c8ddf74a5037e9fec6b74ce920b39b01baf9b78132e0604719072b"
+    },
+    "source/data/artwork-plan-ruth-01-04.json": {
+      "git_blob": "b903813f4a0898cea724168811510b65590d5799",
+      "sha256": "c5d499702e76e592dd9276f8efff21c188e3f9d2bb68957c19ad65b2807538d7"
+    },
+    "source/data/prophecy-ruth-01-04.json": {
+      "git_blob": "d301282b8759dd7f7d47152ae6178913d9305411",
+      "sha256": "0c3b6ddf079a3347430949d48f180de751288a5d34190b4b4d7c4cef087f2c33"
+    },
+    "source/data/research-ruth-01-04.json": {
+      "git_blob": "5e028fe9e4c64aabc2f1f058a23d940310c87b52",
+      "sha256": "2c59b4739c4c79fd5a8ad1618a7b136cdd84a9f524bdd6b04a1be92050ab5b52"
+    },
+    "source/data/ruth-audit-01-04.json": {
+      "git_blob": "bfd2ac2b21224589073a62a651a1abc2350be9f6",
+      "sha256": "b62f90401caa8dc468bcad7b5152f57f4d694b37dca9eaa8748e157190c33aa0"
+    },
+    "source/data/visuals-ruth-01-04.json": {
+      "git_blob": "1b17a5757a8a06af62b52c03e71786041a183031",
+      "sha256": "c8e3af915eef5f47ccfd61c71d87a6ed945210d4be4c9f1ee045623a3cfd71bc"
+    },
+    "source/ruth-chapters/01.md": {
+      "git_blob": "e3825df6a4b1716e21db9aedf33bb6a7124b162b",
+      "sha256": "822c0c523b208c7a1895c692c9a2a110d6732ea9ab816c4ab13204d659427cdf"
+    },
+    "source/ruth-chapters/02.md": {
+      "git_blob": "cb5be4b215f307161509083f1b48edcbef240978",
+      "sha256": "cfdb24c356a3d72b54352a61d04835db5093c27aed8f115c2acb5c18730449ec"
+    },
+    "source/ruth-chapters/03.md": {
+      "git_blob": "ad57823d3386da9ee89a0a840465ffdd3af7ac9a",
+      "sha256": "4e2a048b46a0c9ad00c6235665c7473bc0b021789d3ff4293e817dc32e17063c"
+    },
+    "source/ruth-chapters/04.md": {
+      "git_blob": "0bb87277b3db4463c160b32760cca2ff91bc10e3",
+      "sha256": "90ed65cb42144259ba93152f47138ab66bacb16a30ea0d05222cee35fbb64497"
+    }
+  }
+}

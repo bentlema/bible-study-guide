@@ -1,0 +1,108 @@
+{
+  "starting_main": "7e77aeea8b794440155fd67cbdf4843edf5e19eb",
+  "published_book_commit": "c0589303b20886b4f4c254c56c6a470e270be1a6",
+  "scope": "Offline working HTML, reviewed Ruth source, and guide SVG chart presentation",
+  "source_html_comparison": {
+    "chapters": {
+      "genesis": 50,
+      "exodus": 40,
+      "leviticus": 27,
+      "numbers": 36,
+      "deuteronomy": 34,
+      "joshua": 24,
+      "judges": 21,
+      "ruth": 4
+    },
+    "headings_paragraphs_items_cells_source_text": 16514,
+    "result": "PASS"
+  },
+  "source_validation": "PASS",
+  "source_preservation": "The ten reviewed Ruth files match the book commit in the integrated reader.",
+  "browser": {
+    "engine": "Chromium",
+    "version": "158.0.8127.0",
+    "offline": true,
+    "viewports": [
+      {
+        "width": 1440,
+        "height": 1000
+      },
+      {
+        "width": 390,
+        "height": 844
+      }
+    ],
+    "documents": {
+      "index.html": {
+        "sha256": "b93eed0413ddd7154dc9ca21bcac37b3078ab3c27f2c5bb6713f5d4eeac6114f",
+        "status": "PASS",
+        "chart_placements": 129
+      },
+      "Genesis-Study.html": {
+        "sha256": "1b327a063306f731a8ed91cfd2b245785894182ca4cfc052d8594438c15818d7",
+        "status": "PASS",
+        "chart_placements": 23
+      },
+      "Exodus-Study.html": {
+        "sha256": "612aa440b9a832c4268cee8f6c579c71b3629497c15ed155ae9a5a7f170af81f",
+        "status": "PASS",
+        "chart_placements": 21
+      },
+      "Leviticus-Study.html": {
+        "sha256": "615f397b929fc3adbc6781ae1a7fdb88bd006aa0bf3d0426de0df529e93e19b6",
+        "status": "PASS",
+        "chart_placements": 32
+      },
+      "Leviticus-Visual-Atlas.html": {
+        "sha256": "b93971128c2b0cda8d5e15dd5d82a0bd6589a08755f779752e6a2d71aa756424",
+        "status": "PASS",
+        "chart_placements": 15
+      },
+      "KJV-Prophecy-Passages.html": {
+        "sha256": "0e496cf4cb8033c244cf1c3e32708f7ecbd56003293a85d0e41728b10cf9aefe",
+        "status": "PASS",
+        "chart_placements": 0
+      },
+      "README.html": {
+        "sha256": "4f9d1bf160d6c956f79b3fe17d38322317b6d34784e45c6803bd5bcbe86ab27e",
+        "status": "PASS",
+        "chart_placements": 0
+      }
+    },
+    "ruth_navigation": "Contents → Ruth → chapter index → each of chapters 1, 2, 3 and 4 → its complete local KJV text → chapter index. Verified at both viewport sizes.",
+    "network_requests": 0,
+    "failed_resources": 0,
+    "console_errors": 0
+  },
+  "screen_chart_comparison": {
+    "before": "7e77aeea8b794440155fd67cbdf4843edf5e19eb",
+    "per_document": {
+      "index.html": 129,
+      "Genesis-Study.html": 23,
+      "Exodus-Study.html": 21,
+      "Leviticus-Study.html": 32,
+      "Leviticus-Visual-Atlas.html": 15
+    },
+    "distinct_svg": 103,
+    "widths": [
+      390,
+      1000,
+      1440,
+      1600,
+      1920
+    ],
+    "measurements": 1100,
+    "scale": 1.3,
+    "keyboard_pan": "passed at 390px and 1440px",
+    "result": "PASS"
+  },
+  "print_media": "The 220 chart boxes matched their pre-change print-media dimensions in Chromium. No PDF was produced.",
+  "pilot_styling": "New pilot builds use a 130% chart width and a 1,222px minimum based on the preceding 940px minimum. Measured at 390px and 1440px.",
+  "tests": {
+    "source_and_build_isolation": 20,
+    "focused_validator_regressions": 25,
+    "pilot_builder_regressions": 26
+  },
+  "validation_bound_files": "bound-files.json",
+  "next_range": "1 Samuel 1–4 after owner review; manuscript work paused."
+}

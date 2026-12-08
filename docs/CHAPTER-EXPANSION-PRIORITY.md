@@ -1,3 +1,9 @@
+# Review point · Ruth 4
+
+All 236 chapter studies from Genesis through Ruth are available in the working offline HTML. Pause for Mark’s review. The next manageable source range is 1 Samuel 1–4. [Current coordinator handoff](handoffs/00-coordination.md)
+
+---
+
 # Review point · Judges 21
 
 The 43 new manuscripts cover 1,343 verses and include 344 study questions. All 232 chapter studies from Genesis through Judges are collected on main. Mark’s requested review point is Judges 21. Pause manuscript expansion here for Mark’s review. Ruth 1–4 is the next available range when Mark resumes. The 117-chapter offline edition retains its existing release scope.

@@ -93,19 +93,56 @@ async function checkReviewChapters(page, row) {
       return [study?.dataset.studyBook, Number(study?.dataset.chapter), Boolean(study?.querySelector('table')), Boolean(study?.querySelector('ol'))];
     }));
     assert.deepEqual(targets, Array.from({length:count}, (_, index) => [book, index+1, true, true]));
-    await choices.last().click();
-    const study = page.locator(await choices.last().getAttribute('href'));
-    assert.equal(await study.locator('h2').first().innerText(), (await choices.last().innerText()).replace(/^\d+\s*/,book+' '+count+': '));
-    assert.ok(await study.getByRole('heading', {name:'Study questions', exact:true}).count());
-    await study.locator('.chapter-read-link a').click();
-    assert.equal(await page.locator('#verse-dialog-title').innerText(), book+' '+count);
-    const verses = await page.evaluate(({book,count}) => Object.keys(window.KJV_DATA.verses[book][count]).length,{book,count});
-    assert.equal(await page.locator('#verse-dialog-body .reference-line').count(),verses);
-    await page.locator('.dialog-close').click();
-    await study.getByRole('link',{name:'Chapter index',exact:true}).click();
-    assert.equal(new URL(page.url()).hash, await jump.getAttribute('href'));
+    // Exercise each study in a short book and the final one in each longer book.
+    const chapters = count <= 4 ? Array.from({length:count}, (_, i) => i + 1) : [count];
+    for (const chapter of chapters) {
+      const choice = choices.nth(chapter - 1);
+      await choice.click();
+      const study = page.locator(await choice.getAttribute('href'));
+      assert.equal(await study.locator('h2').first().innerText(), (await choice.innerText()).replace(/^\d+\s*/,book+' '+chapter+': '));
+      assert.ok(await study.getByRole('heading', {name:'Study questions', exact:true}).count());
+      await study.locator('.chapter-read-link a').click();
+      assert.equal(await page.locator('#verse-dialog-title').innerText(), book+' '+chapter);
+      const verses = await page.evaluate(({book,chapter}) => Object.keys(window.KJV_DATA.verses[book][chapter]).length,{book,chapter});
+      assert.equal(await page.locator('#verse-dialog-body .reference-line').count(),verses);
+      await page.locator('.dialog-close').click();
+      await study.getByRole('link',{name:'Chapter index',exact:true}).click();
+      assert.equal(new URL(page.url()).hash, await jump.getAttribute('href'));
+    }
   }
-  row.checks.push('Contents → book → every reviewed chapter target; last chapter, questions, KJV text and return at '+page.viewportSize().width+'px');
+  row.checks.push('Contents → book → every reviewed chapter target; full short books and final chapter of larger books, questions, KJV text and return at '+page.viewportSize().width+'px');
+}
+
+async function checkChartScale(page) {
+  const images = page.locator('img[src$=".svg"]');
+  // Measure SVGs at the original size using their real viewBoxes. naturalWidth
+  // and naturalHeight are integer fallback dimensions for viewBox-only images.
+  const referenceStyle = await page.addStyleTag({content:
+    '.diagram .chart-viewport img{width:100cqw!important;max-height:900px!important}' +
+    '.atlas-sheet .chart-viewport img{max-height:none!important}'});
+  const original = await images.evaluateAll(nodes => nodes.map(image => {
+    const {width,height} = image.getBoundingClientRect();
+    return {width,height};
+  }));
+  await referenceStyle.evaluate(style => style.remove());
+  const charts = await images.evaluateAll((nodes, baseline) => nodes.map((image,index) => {
+    const figure = image.closest('figure.diagram');
+    const frame = image.closest('.chart-viewport');
+    if (!frame || !figure) return {src:image.src, missingFrame:true};
+    const rect = frame.getBoundingClientRect();
+    const rendered = image.getBoundingClientRect();
+    frame.scrollLeft = frame.scrollWidth;
+    const canReachEnd = Math.abs(frame.scrollLeft + frame.clientWidth - frame.scrollWidth) <= 1;
+    frame.scrollLeft = 0;
+    return {src:image.getAttribute('src'), widthError:Math.abs(rendered.width - 1.3 * baseline[index].width),
+      heightError:Math.abs(rendered.height - 1.3 * baseline[index].height), canReachEnd, focusable:frame.tabIndex === 0,
+      withinPage:rect.left >= 0 && rect.right <= innerWidth + 1};
+  }), original);
+  for (const chart of charts) {
+    assert.ok(!chart.missingFrame && chart.widthError < 1 && chart.heightError < 1 &&
+      chart.canReachEnd && chart.focusable && chart.withinPage, 'chart scale or panning: '+JSON.stringify(chart));
+  }
+  return charts.length;
 }
 
 async function interactions(page, row) {
@@ -221,6 +258,7 @@ try {
       // Motion does not affect layout; disabling smooth scrolling makes captures stable.
       await page.addStyleTag({content: 'html{scroll-behavior:auto!important}'});
       if (file === 'index.html') await checkReviewChapters(page, row);
+      row.desktop_chart_count = await checkChartScale(page);
       row.desktop = await geometry(page);
       await page.screenshot({path: path.join(options.reportDir, row.stem + '-desktop.png')});
       if (await page.locator('#reference-form').count()) await interactions(page, row);
@@ -231,6 +269,7 @@ try {
         await page.screenshot({path: path.join(options.reportDir, row.stem + '-commands-mobile.png')});
       }
       await page.evaluate(() => scrollTo(0, 0));
+      row.mobile_chart_count = await checkChartScale(page);
       row.mobile = await geometry(page);
       await page.screenshot({path: path.join(options.reportDir, row.stem + '-mobile.png')});
       assert.equal(row.desktop.horizontal_overflow, false, 'desktop document fits viewport');

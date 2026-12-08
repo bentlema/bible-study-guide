@@ -7,6 +7,7 @@ import {fileURLToPath} from 'node:url';
 import {marked} from 'marked';
 import {loadArtwork,artFigure,loadBookAudit,loadBookChapters,buildBookVolume} from './expansion.mjs';
 import {EDITION,EDITION_DATE,KJV_SHA256,EXPANDED_BOOKS,HTML_REVIEW_BOOKS,EDITORIAL_NOTES,SUPPLEMENTAL_VOLUMES} from './edition-config.mjs';
+import {chartFigure} from './chart-figure.mjs';
 import {loadReviewMaterial} from './html-review.mjs';
 import {selectEditionFragments} from './edition-fragments.mjs';
 const ROOT=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'../..');
@@ -71,7 +72,10 @@ const figCaptions={
  'prophetic-sequence.svg':'The preferred pretribulational and premillennial sequence. Placement of some events is interpretive.',
  'revelation-pattern.svg':'A guide to Revelation’s literary movement; some visions revisit events from another perspective.',
  'genesis-revelation.svg':'The beginning and completion of the Bible’s major themes, with explicit textual anchors.'};
-function figure(f,caption){return `<figure class="diagram"><img src="assets/${esc(f)}" alt="${esc(caption||figCaptions[f]||f)}" loading="lazy"><figcaption>${esc(caption||figCaptions[f]||f)}</figcaption></figure>`;}
+function figure(filename,caption) {
+ const description=caption||figCaptions[filename]||filename;
+ return chartFigure(filename,description,esc(description),esc);
+}
 function headings(html,prefix){let n=0;return html.replace(/<h([1-6])>([\s\S]*?)<\/h\1>/g,(m,l,t)=>`<h${l} id="${prefix}-${++n}">${t}</h${l}>`);}
 function verseHTML(ref){const [book,spec]=ref;const m=spec.match(/^(\d+):(\d+)(?:-(\d+))?$/);if(!m)return'';let a=[];for(let v=+m[2];v<=+(m[3]||m[2]);v++){const t=BIBLE[book]?.[m[1]]?.[v];if(t)a.push(`<span class="verse-no">${v}</span> ${esc(t).replace(/\[([^\]]+)\]/g,'<em>$1</em>')}`);}return `<blockquote class="key-verse"><p>${a.join(' ')}</p><cite>${esc(book+' '+spec)} · KJV</cite></blockquote>`;}
 const artwork=loadArtwork(ROOT);

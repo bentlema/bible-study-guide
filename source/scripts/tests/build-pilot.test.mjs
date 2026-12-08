@@ -43,9 +43,12 @@ async function fixture(t) {
     await fs.copyFile(path.join(root, relative), path.join(target, relative));
   }
   for (const [group, entries] of Object.entries(readiness.implementation_contract.inputs)) {
-    const source = group === 'numbers' ? NUMBERS : IMPLEMENTATION;
     const target = group === 'numbers' ? bookRoot : sharedRoot;
-    for (const entry of entries) await copy(source, target, entry.path);
+    for (const entry of entries) {
+      // The historical pilot needs its pinned stylesheet even as the guide evolves.
+      const source = group === 'numbers' || entry.identical_on_numbers_branch ? NUMBERS : IMPLEMENTATION;
+      await copy(source, target, entry.path);
+    }
   }
   await copy(IMPLEMENTATION, sharedRoot, readinessPath);
   // The independent historical contract is needed if the builder compares pins to it.

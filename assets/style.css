@@ -17,3 +17,24 @@
 
 /* Preserve whole words in printed tables and reserve room for status labels. */
 @media print{th,td{overflow-wrap:normal}td a{overflow-wrap:anywhere}.plan-table th:nth-child(1){width:22%}.plan-table th:nth-child(2){width:15%}.plan-table th:nth-child(3){width:63%}}
+
+/* Enlarge the SVG itself. Only the frame pans when the reading area is narrower. */
+@media screen {
+  .diagram {
+    container-type: inline-size;
+    --chart-space: min(1236px, calc(100vw - var(--nav) - 24px));
+  }
+  .chart-viewport {
+    --frame-width: min(130cqw, var(--chart-space));
+    width: var(--frame-width);
+    margin-inline: calc((100cqw - var(--frame-width)) / 2);
+    overflow-x: auto;
+  }
+  .chart-viewport:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; }
+  .diagram .chart-viewport img { width: 130cqw; max-height: 1170px; }
+  .atlas-sheet .diagram { --chart-space: calc(100vw - 24px); }
+  .atlas-sheet .chart-viewport img { max-height: none; }
+}
+@media screen and (min-width: 1650px) {
+  .diagram { --chart-space: calc(100vw - var(--nav) - 24px); }
+}
