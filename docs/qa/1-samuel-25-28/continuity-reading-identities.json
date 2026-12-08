@@ -1,0 +1,91 @@
+{
+  "reviewer": "/root/content_review",
+  "starting_head": "130cefd6037169a55eb02e8e9c9fa96e87862172",
+  "date": "2026-12-08",
+  "timezone": "America/Boise",
+  "files": [
+    {
+      "path": "AGENTS.md",
+      "bytes": 8063,
+      "sha256": "ee23eab818a843ad971268c6dbcd88a5c9ce0a1556df9ca7d494021a7affff8c",
+      "scope": "Complete actual reading"
+    },
+    {
+      "path": "docs/PILOT-VALIDATION.md",
+      "bytes": 11160,
+      "sha256": "336834259a2bf3d81e888c4ea792c717d470ce5fea9fd4491adc254b1ea5cf40",
+      "scope": "Complete actual reading"
+    },
+    {
+      "path": "docs/PILOT-TEACHER-COMPARISON.md",
+      "bytes": 82933,
+      "sha256": "6852363ff2a7162ad4beae6ac45ec0c325832019aeec2cfd66cfb192d5d9a1be",
+      "scope": "Complete actual reading"
+    },
+    {
+      "path": "docs/handoffs/09-1-samuel.md",
+      "bytes": 57008,
+      "sha256": "e72e05617231f54b8d4401e970918ff9f2a9e2a98d2d1f062775b7bf0acb31a6",
+      "scope": "Complete actual reading"
+    },
+    {
+      "path": "docs/handoffs/Bible-Study-Guide-After-1-Samuel-21-24-Review.txt",
+      "bytes": 5583,
+      "sha256": "119e9964baf53569a8651f5e3471ef1d01968a501ac57b8c1f76e08034f5f421",
+      "scope": "Complete actual reading"
+    },
+    {
+      "path": "source/books/09-1-samuel.md",
+      "bytes": 6751,
+      "sha256": "68d98a27e28e6f5521df94c82f21aa29da467b108d33efa23b601f63f9ca2881",
+      "scope": "Complete actual reading"
+    },
+    {
+      "path": "source/1-samuel-chapters/24.md",
+      "bytes": 20891,
+      "sha256": "d76e1609a6c22fdbffef6f77577f174e60974f8ecf64f5c5347cf22d523f3c6f",
+      "scope": "Complete actual reading"
+    },
+    {
+      "path": "docs/qa/1-samuel-21-24/independent-review.json",
+      "bytes": 37334,
+      "sha256": "613e167bb6b52f1aee3f9037001799bb383e525d6563330286defb5e89dd95d9",
+      "scope": "Complete actual reading"
+    },
+    {
+      "path": "docs/qa/1-samuel-21-24/bound-files.json",
+      "bytes": 4040,
+      "sha256": "b7a6fceacecefed8cb05845e041ef0ddc0d813dc3b448a07a669c268be4cb546",
+      "scope": "Complete actual reading"
+    },
+    {
+      "path": "docs/qa/1-samuel-21-24/validation.json",
+      "bytes": 5093,
+      "sha256": "ba23922bd2982479e82cd25b594aed219a3a7cba14c7391c7a42177a566a9849",
+      "scope": "Complete actual reading"
+    },
+    {
+      "path": "docs/qa/1-samuel-21-24/reader.json",
+      "bytes": 10689,
+      "sha256": "d78d099b606ba06bbd203ef15f0deddd98ad232d98ecf7043d9237d5ad243b03",
+      "scope": "Complete actual reading"
+    },
+    {
+      "path": "docs/qa/1-samuel-21-24/coordinator-validation-binding.json",
+      "bytes": 2138,
+      "sha256": "aef1f1a04a66091bc7122d0275ae1ace343f0054295ca5e76489d451a74cbf26",
+      "scope": "Complete actual reading"
+    }
+  ],
+  "partial_reads": [
+    {
+      "path": "source/data/prophecy-register.json",
+      "scope": "All eleven complete 1 Samuel records P0713–P0723 actually read; no fresh review of all other books claimed"
+    }
+  ],
+  "actual_PR12_acceptance": "pr12-actual-acceptance.json",
+  "actual_PR12_scope": "Entire fetched PR body, including completed actual post-merge acceptance and full embedded runtime summary, actually read. Comments collection empty.",
+  "delegation": "Root/coordinator and author/auditor read other shared continuity, all 24 preceding studies, outline/painting/source records and live branches. This reviewer does not claim independently repeating those delegated tasks.",
+  "historical_preservation": "PR11 original discrepancy and supplemental stable capture retain original scope; PR12 original index-mobile wording is explicitly corrected in post-merge record, with original reports/images unchanged.",
+  "initial_preparation_inventory": "continuity-reading-identities.json was initially prepared with all requested hashes but was not a reading claim; replaced now by this exact actual reviewer-scope record."
+}

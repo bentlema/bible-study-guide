@@ -1,0 +1,30 @@
+{
+  "status": "PREPARED_NOT_EXECUTED",
+  "scope": "Darwin launches use existing installed Chrome with sandbox enabled; the previous Linux container launch flags are confined to Linux. No tests, counts, scripts or acceptance assertions are weakened.",
+  "records": [
+    {
+      "path": "verify-samuel-reader.mjs",
+      "before_sha256": "bc95e2fc5aa2917f3b3fd41372ecbaa0ce426317e0c26161ae114bf1f3515c22",
+      "after_sha256": "1bd07d336dd273a671279b933d8f613ccb7109ac8d0111dd429a27335477c75f",
+      "bytes": 18517
+    },
+    {
+      "path": "check-source-to-html.mjs",
+      "before_sha256": "c0b396282030cccc06a4a26e209b7c94f5554e2313b96bd54bdec2e807fa2334",
+      "after_sha256": "eab239a36c9181e4038a07e1b291032f79ab82c7fbfbe74d93618c69eaf90b73",
+      "bytes": 7856
+    },
+    {
+      "path": "check-offline.mjs",
+      "before_sha256": "b098f18d677d890481563670b737bcd75398d9a10e467ad8745b62f05a15ed65",
+      "after_sha256": "8d5d70a5ebf5b4604440bca57fb71abc0a39d46da7f5ee25c42425aac2fef51e",
+      "bytes": 23684
+    },
+    {
+      "path": "capture-samuel-chart.mjs",
+      "before_sha256": "1e133e6dc16a213c273030a9c577b95c999a2592aa54e4f9c4537602de07719f",
+      "after_sha256": "da31b2e8c00da139e3826b1be5e8b983295d77ea3c520e6f80fc6ab05e974d69",
+      "bytes": 7070
+    }
+  ]
+}

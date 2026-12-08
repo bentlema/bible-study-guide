@@ -1,0 +1,106 @@
+{
+  "status": "SOURCE_ACCEPTED_RUNTIME_BLOCKED",
+  "scope": "Independent ten-file editorial acceptance and exact published-source verification complete. Candidate static checks and later actual-published readback are recorded separately; fresh browser acceptance remains blocked.",
+  "repository": "https://github.com/bentlema/bible-study-guide",
+  "assignment": "1 Samuel 25–28 only; pause before chapter29",
+  "starting_main": "130cefd6037169a55eb02e8e9c9fa96e87862172",
+  "starting_main_tree": "2a7f5506510a25ff6de549be541dd146ef903dfc",
+  "published_source": "bddee02daca6aff4f8674cc79e7601e107588e7c",
+  "source_tree": "bedb93924c54b969d4d06c71845aa95836f7d726",
+  "roles": {
+    "author": "/root/author",
+    "independent_content_reviewer": "/root/content_review",
+    "reader_auditor": "/root/reader_auditor",
+    "coordinator": "/root"
+  },
+  "content": {
+    "assigned_verses": 106,
+    "words_whitespace_delimited": 13389,
+    "questions": 32,
+    "questions_per_chapter": 8,
+    "independently_reviewed_editorial_files": 10,
+    "supporting_ranges": 68,
+    "distinct_supporting_verses": 350,
+    "required_unique_verses": 456,
+    "reviewer_unique_verses_including_context": 457,
+    "content_findings_corrected_and_independently_verified": 4,
+    "unresolved_content_findings": 0,
+    "audit_records": 30,
+    "proposed_register_records": 9
+  },
+  "focused_validation": {
+    "status": "PASS",
+    "expected_verses": 106,
+    "mapped_verses": 106,
+    "audited_verses": 106,
+    "references_checked": 503,
+    "issues": 0,
+    "inputs_independently_bound": 20,
+    "trusted_starting_main_validator_unchanged": true,
+    "nine_structural_editorial_inputs_plus_separately_reviewed_handoff": true,
+    "report_sha256": "55818c484d08739d96a30179fbb037b70b028ccf2abc7a9725253d2c50ab83c3"
+  },
+  "reader_expected_counts": {
+    "working_studies": 264,
+    "samuel_studies": 28,
+    "samuel_canonical_chapters": 31,
+    "samuel_study_verses": 755,
+    "samuel_canonical_verses": 810,
+    "remaining_canonical_verses": 55,
+    "illustrated_release_studies": 117
+  },
+  "candidate_static_checks": "PENDING_COMMITTED_CANDIDATE",
+  "fresh_browser": {
+    "status": "BLOCKED",
+    "tested_browser": null,
+    "actual_tested_viewports": [],
+    "fresh_sessions": 0,
+    "fresh_screenshots": 0,
+    "independent_fresh_screenshot_inspections": 0,
+    "reason": "No usable current browser executable or archive. Historical retained binary is absent; available system launcher targets a missing binary. Read-only discovery and preflight recorded; no download or denied action retried.",
+    "required_future_viewports": [
+      {
+        "width": 1440,
+        "height": 1000
+      },
+      {
+        "width": 390,
+        "height": 844
+      }
+    ],
+    "actual_runtime_required": "Fresh exact-published checkout, no rebuild, local files and network-disabled browser contexts. All study/KJV/index routes, 24/25 boundary, stop28, all31 KJV chapters, text/counts/resources/errors/layout/chart sizing/panning/print and independently inspected actual screenshots."
+  },
+  "optional_macos_runner": {
+    "status": "PREPARED_SEPARATELY_CODE_REVIEWED_NOT_EXECUTED",
+    "runtime": "Existing Google Chrome application, actual product/version recorded on execution",
+    "script": "run-macos-offline.mjs",
+    "instructions": "MACOS-OFFLINE-VERIFICATION.md",
+    "code_review": "macos-runner-code-review.json",
+    "acceptance_requires_separate_actual_evidence_and_screenshot_review": true
+  },
+  "separate_gates": {
+    "planned_paintings": 4,
+    "planned_charts": 4,
+    "proposed_register_records": 9,
+    "accepted_new_production_assets": 0,
+    "new_canonical_register_records": 0,
+    "new_teacher_material_reviewed": 0,
+    "teacher_series": "Pending separately",
+    "pdf_and_release": "Pending separately; no new release/PDF acceptance",
+    "deferred_navigation_maps_visual_bible": "Preserved separate gates; six historical nonancestor tips unaccepted",
+    "historical_deferred_source_findings": 10,
+    "private_second_copy_gaps": 6
+  },
+  "historical_capture_preservation": {
+    "PR11": "Original discrepancy and independently reviewed stable supplement unchanged",
+    "PR12": "Explicit correction preserved: original candidate mobile cover shows navigation, heading and subtitle; artwork below viewport. Original report/captures unchanged."
+  },
+  "next_assignment": "docs/handoffs/Bible-Study-Guide-After-1-Samuel-25-28-Review.txt",
+  "stop": "Complete current actual-published reader acceptance before any drafting of29; then automatically supply next29–31 prompt and pause.",
+  "limits": [
+    "Structural validation does not substitute for actual content review.",
+    "Static/preservation checks cannot replace actual browser testing or direct screenshot inspection.",
+    "No physical-device, Safari, Firefox or PDF verification is claimed.",
+    "No absent worktree recovery, private archive copy or historical branch acceptance is claimed."
+  ]
+}

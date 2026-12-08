@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "reviewer": "/root/content_review",
+  "scan_sha256": "12251cd6ab5f0b854718bbadb4f8f34465760eeaca215786047f0895e345e3db",
+  "scanned_occurrences": 620,
+  "resolver_errors": [],
+  "substantive_citation_reading_gaps": [],
+  "metadata_label_exclusions": [
+    {
+      "path": "docs/handoffs/09-1-samuel.md",
+      "reference": "1 Samuel 29",
+      "reason": "The complete handoff prefix explicitly calls this the future undrafted range and instructs pausing before it. This is a scope label, not a supporting passage or a claim to have read/written that range."
+    },
+    {
+      "path": "docs/handoffs/09-1-samuel.md",
+      "reference": "1 Samuel 29–31",
+      "reason": "The complete handoff prefix explicitly calls this the future undrafted range and instructs pausing before it. This is a scope label, not a supporting passage or a claim to have read/written that range."
+    }
+  ],
+  "human_review_scope": "Every full manuscript, classification, question, source note and all five fragment contents were actually read, including spelled-out book names and relative references that a fully-named citation scanner does not establish."
+}

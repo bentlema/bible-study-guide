@@ -1,0 +1,230 @@
+{
+  "starting_main": "130cefd6037169a55eb02e8e9c9fa96e87862172",
+  "starting_tree": "2a7f5506510a25ff6de549be541dd146ef903dfc",
+  "branches": [
+    {
+      "name": "book/1-samuel-05-08",
+      "head": "5bc1054c2de1c4265acd2ca5324942a28084fb1a"
+    },
+    {
+      "name": "book/1-samuel-09-12",
+      "head": "8e52d7279fcd0462fb685025b72d53b39a3d46e3"
+    },
+    {
+      "name": "book/1-samuel-13-16",
+      "head": "3f6cbc0295db0646d60b7b0bba47c2adf6eb9b9f"
+    },
+    {
+      "name": "book/1-samuel-17-20",
+      "head": "250f55314b2ba8156e9bded8075086c15f24164d"
+    },
+    {
+      "name": "book/1-samuel-21-24",
+      "head": "6925d32ea280b3225ae3509df4de735b3b261d99"
+    },
+    {
+      "name": "book/04-numbers",
+      "head": "f0adceed3592ce7bbf604e798c92a7acdfc50b95"
+    },
+    {
+      "name": "book/05-deuteronomy",
+      "head": "872ece9d612addceff31261c4e722915518db824"
+    },
+    {
+      "name": "book/06-joshua",
+      "head": "a187dee10c2ce01bf6b44bade97e4bec50ccd8e8"
+    },
+    {
+      "name": "book/07-judges",
+      "head": "8e727aafd5b540a5d4505eb22ad1fb823f172515"
+    },
+    {
+      "name": "book/08-ruth",
+      "head": "c0589303b20886b4f4c254c56c6a470e270be1a6"
+    },
+    {
+      "name": "book/09-1-samuel",
+      "head": "82fd4a45fa6d66ad7323b6fbf870a0f879249619"
+    },
+    {
+      "name": "coordinator/pilot-readiness",
+      "head": "2234e00ec48c9dd77e051ad3bc826fce22748272"
+    },
+    {
+      "name": "docs/painted-atlas-v1",
+      "head": "d91fe0713c557c0465b465bddb785ab78c256c59"
+    },
+    {
+      "name": "integration/review-through-judges",
+      "head": "23898990e1b4afa6c13a8c9d35b6adfae86b0df4"
+    },
+    {
+      "name": "integration/ruth-reader",
+      "head": "7c194905e92c1c0fb4e895348d6768eb96f463b6"
+    },
+    {
+      "name": "integration/1-samuel-05-08",
+      "head": "0bb22f3fb3f418775dd25667a6da92e4214a0011"
+    },
+    {
+      "name": "integration/1-samuel-09-12",
+      "head": "46b4121c78bd6b2988507c751a4e8a67ba3ae865"
+    },
+    {
+      "name": "integration/1-samuel-13-16",
+      "head": "2703ed040746afa0c29560fe75c3f587c54464de"
+    },
+    {
+      "name": "integration/1-samuel-17-20",
+      "head": "9e0a92781eea42c096f28b22fdda57e7dfc31816"
+    },
+    {
+      "name": "integration/1-samuel-21-24",
+      "head": "7c681bd089d3efa014f059b570e2c629f8cfa1cf"
+    },
+    {
+      "name": "integration/1-samuel-reader",
+      "head": "473c82bbf37a3d0d5670ea4eca6a51418a0dc345"
+    },
+    {
+      "name": "main",
+      "head": "130cefd6037169a55eb02e8e9c9fa96e87862172"
+    },
+    {
+      "name": "migration/v1.3.0",
+      "head": "fc485cb97771868731d108150aee085178c0468a"
+    },
+    {
+      "name": "reader/through-judges",
+      "head": "cf743a9aaf255922180472240d25d71dcfed70a4"
+    },
+    {
+      "name": "tooling/numbers-html-pilot-01-04",
+      "head": "d38cb1cd5a2a70f4a9089702cfab9b67cdf1c30c"
+    },
+    {
+      "name": "tooling/numbers-pilot-scripture-navigation-01-04",
+      "head": "65dd1aba10f92d595a2d646888fa03f2b0986c16"
+    },
+    {
+      "name": "visual-bible/01-genesis",
+      "head": "fe4e410b89faf5182616017880c99a3a4f230ba0"
+    },
+    {
+      "name": "visual-bible/02-exodus",
+      "head": "6a33da2585bac5bcfc4f312f2af7f71bfa387742"
+    },
+    {
+      "name": "visual-bible/03-leviticus",
+      "head": "f030af18721321b6ae28bea66e6760925206d0ff"
+    },
+    {
+      "name": "visual-bible/04-numbers",
+      "head": "d52dff8d2b8946dbfdb7183ae04335e6bdf7907d"
+    },
+    {
+      "name": "visual-bible/05-deuteronomy",
+      "head": "3e08cd942177269bb2c4f1927bed7f5117b96166"
+    }
+  ],
+  "prs": [
+    {
+      "number": 12,
+      "title": "Complete 1 Samuel 21\u201324 and publish the reviewed offline reader",
+      "state": "closed",
+      "head": "7c681bd089d3efa014f059b570e2c629f8cfa1cf",
+      "branch": "integration/1-samuel-21-24",
+      "merged_at": "2026-12-08T14:17:58Z"
+    },
+    {
+      "number": 11,
+      "title": "Complete 1 Samuel 17\u201320 and publish the reviewed offline reader",
+      "state": "closed",
+      "head": "9e0a92781eea42c096f28b22fdda57e7dfc31816",
+      "branch": "integration/1-samuel-17-20",
+      "merged_at": "2026-12-08T13:10:54Z"
+    },
+    {
+      "number": 10,
+      "title": "Complete reviewed 1 Samuel 13\u201316 studies and offline reader",
+      "state": "closed",
+      "head": "2703ed040746afa0c29560fe75c3f587c54464de",
+      "branch": "integration/1-samuel-13-16",
+      "merged_at": "2026-12-08T04:47:51Z"
+    },
+    {
+      "number": 9,
+      "title": "Publish reviewed 1 Samuel 9\u201312 in the offline guide",
+      "state": "closed",
+      "head": "46b4121c78bd6b2988507c751a4e8a67ba3ae865",
+      "branch": "integration/1-samuel-09-12",
+      "merged_at": "2026-12-08T03:28:59Z"
+    },
+    {
+      "number": 8,
+      "title": "Publish reviewed 1 Samuel 5\u20138 in the offline guide",
+      "state": "closed",
+      "head": "0bb22f3fb3f418775dd25667a6da92e4214a0011",
+      "branch": "integration/1-samuel-05-08",
+      "merged_at": "2026-12-08T02:20:03Z"
+    },
+    {
+      "number": 7,
+      "title": "Publish reviewed 1 Samuel 1\u20134 in the offline guide",
+      "state": "closed",
+      "head": "473c82bbf37a3d0d5670ea4eca6a51418a0dc345",
+      "branch": "integration/1-samuel-reader",
+      "merged_at": "2026-12-08T01:48:23Z"
+    },
+    {
+      "number": 6,
+      "title": "Publish Ruth 1\u20134 and enlarge SVG charts in the offline guide",
+      "state": "closed",
+      "head": "7c194905e92c1c0fb4e895348d6768eb96f463b6",
+      "branch": "integration/ruth-reader",
+      "merged_at": "2026-12-08T01:20:13Z"
+    },
+    {
+      "number": 5,
+      "title": "Make all 232 chapter studies through Judges readable in the offline guide",
+      "state": "closed",
+      "head": "cf743a9aaf255922180472240d25d71dcfed70a4",
+      "branch": "reader/through-judges",
+      "merged_at": "2026-12-08T00:44:04Z"
+    },
+    {
+      "number": 4,
+      "title": "Collect the reviewed Genesis\u2013Judges chapter studies on main",
+      "state": "closed",
+      "head": "23898990e1b4afa6c13a8c9d35b6adfae86b0df4",
+      "branch": "integration/review-through-judges",
+      "merged_at": "2026-12-07T23:19:13Z"
+    },
+    {
+      "number": 3,
+      "title": "Preserve approved Painted Atlas v1 map style and reference",
+      "state": "closed",
+      "head": "d91fe0713c557c0465b465bddb785ab78c256c59",
+      "branch": "docs/painted-atlas-v1",
+      "merged_at": "2026-12-07T23:14:22Z"
+    },
+    {
+      "number": 2,
+      "title": "Validate assigned chapter pilots and preserve edition boundaries",
+      "state": "closed",
+      "head": "2234e00ec48c9dd77e051ad3bc826fce22748272",
+      "branch": "coordinator/pilot-readiness",
+      "merged_at": "2026-12-05T03:10:52Z"
+    },
+    {
+      "number": 1,
+      "title": "Migrate verified Bible Study Guide v1.3.0 source and durable project context",
+      "state": "closed",
+      "head": "fc485cb97771868731d108150aee085178c0468a",
+      "branch": "migration/v1.3.0",
+      "merged_at": "2026-12-05T02:30:16Z"
+    }
+  ],
+  "open_pr_count": 0,
+  "scope": "Live GitHub API branch/main/all-PR inspection plus independent advertised-ref/worktree/full-tree audit; prior acceptance is in PR12 body and separately preserved. Checkpoints are references, never reset targets."
+}

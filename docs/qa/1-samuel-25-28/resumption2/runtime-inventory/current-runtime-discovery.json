@@ -1,0 +1,96 @@
+{
+  "reviewer": "/root/runtime_inventory",
+  "time": "2026-12-08T19:58:39.576902+00:00",
+  "observations": [
+    {
+      "path": "/usr/bin/chromium",
+      "exists": true,
+      "symlink": false,
+      "resolved": "/usr/bin/chromium",
+      "is_file": true,
+      "bytes": 5064,
+      "sha256": "2c8d32d29dc6781c35ae196ea83299d507ac88fc339301abe74672feda299779",
+      "executable": true
+    },
+    {
+      "path": "/usr/lib/chromium",
+      "exists": false,
+      "symlink": true,
+      "resolved": "/opt/codex/browsers/chromium",
+      "is_file": false
+    },
+    {
+      "path": "/opt/codex/browsers/chromium/chromium",
+      "exists": false,
+      "symlink": false,
+      "resolved": "/opt/codex/browsers/chromium/chromium",
+      "is_file": false
+    },
+    {
+      "path": "/opt/google/chrome/chrome",
+      "exists": false,
+      "symlink": false,
+      "resolved": "/opt/google/chrome/chrome",
+      "is_file": false
+    },
+    {
+      "path": "/usr/bin/google-chrome",
+      "exists": false,
+      "symlink": false,
+      "resolved": "/usr/bin/google-chrome",
+      "is_file": false
+    },
+    {
+      "path": "/usr/bin/chromium-browser",
+      "exists": false,
+      "symlink": false,
+      "resolved": "/usr/bin/chromium-browser",
+      "is_file": false
+    },
+    {
+      "path": "/usr/bin/firefox",
+      "exists": false,
+      "symlink": false,
+      "resolved": "/usr/bin/firefox",
+      "is_file": false
+    },
+    {
+      "path": "/workspace/scratch/808507d69bc9/evidence/audit/browser-local/chromium",
+      "exists": false,
+      "symlink": false,
+      "resolved": "/workspace/scratch/808507d69bc9/evidence/audit/browser-local/chromium",
+      "is_file": false
+    }
+  ],
+  "search_roots": [
+    "/opt/codex/browsers",
+    "/home/agent/.cache/ms-playwright",
+    "/root/.cache/ms-playwright",
+    "/tmp/playwright",
+    "/tmp",
+    "/usr/local/bin",
+    "/workspace/scratch/47cf475cece1",
+    "/workspace/scratch/5d982377613b"
+  ],
+  "matches": [],
+  "errors": [],
+  "which": {
+    "chromium": "/usr/bin/chromium",
+    "chromium-browser": null,
+    "google-chrome": null,
+    "chrome": null,
+    "firefox": null,
+    "node": "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+    "npm": "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/npm"
+  },
+  "runtime_environment": {
+    "CODEX_PRIMARY_RUNTIME_ROOT": "/opt/codex/runtimes/codex-primary-runtime",
+    "CODEX_PRIMARY_RUNTIME_NODE": "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+    "CODEX_PRIMARY_RUNTIME_NODE_MODULES": "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/node_modules",
+    "PLAYWRIGHT_BROWSERS_PATH": null,
+    "CHROMIUM_PATH": null
+  },
+  "network_requests": 0,
+  "download_attempts": 0,
+  "browser_launches": 0
+}

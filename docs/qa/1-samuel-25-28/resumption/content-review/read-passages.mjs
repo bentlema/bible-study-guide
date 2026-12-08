@@ -1,0 +1,20 @@
+import fs from 'node:fs';
+import vm from 'node:vm';
+import crypto from 'node:crypto';
+import {pathToFileURL} from 'node:url';
+const root=process.argv[2];
+const start=Number(process.argv[3]),end=Number(process.argv[4]);
+const evidence='/workspace/scratch/5d982377613b/evidence/content-review';
+const hash=b=>crypto.createHash('sha256').update(b).digest('hex');
+const corpus=fs.readFileSync(root+'/source/data/TEXT-PCE.txt');
+if(hash(corpus)!=='ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5')throw Error('Corpus mismatch');
+const bundle=fs.readFileSync(root+'/assets/kjv-data.js');
+const context={window:{}};vm.createContext(context);vm.runInContext(bundle.toString(),context);
+const {createResolver}=await import(pathToFileURL(root+'/source/scripts/scripture.mjs').href);
+const resolve=createResolver(context.window.KJV_DATA);
+const refs=JSON.parse(fs.readFileSync(root+'/source/data/research-1-samuel-25-28.json'))[0].source_metadata.locators.slice(start,end);
+const results=refs.map(reference=>({reference,verses:resolve(reference)}));
+const record={reader:'/root/retained_content_review',date:'2026-12-08',timezone:'America/Boise',root,source_sha256:hash(corpus),bundle_sha256:hash(bundle),resolver_sha256:hash(fs.readFileSync(root+'/source/scripts/scripture.mjs')),references:results};
+const dest=evidence+`/passages-${start}-${end}.json`;fs.writeFileSync(dest,JSON.stringify(record,null,2)+'\n');
+console.log('CAPTURE '+dest);
+for(const r of results){console.log('\n'+r.reference+' ('+r.verses.length+' verses)');for(const v of r.verses)console.log(v.book+' '+v.c+':'+v.v+' '+v.text);}

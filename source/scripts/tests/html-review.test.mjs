@@ -23,8 +23,8 @@ function fixture(t,book='1 Samuel',count=31,chapters=[1,2,3,4]){
   return {root,config,render:()=>loadBookChapters(root,book,marked,escape,[],true,{config,records:new Map(),diagrams:[]})};
 }
 
-test('the current partial review registers twenty-four studies while keeping the canonical and edition counts',()=>{
-  assert.deepEqual(getHTMLReviewChapters('1 Samuel',31),[1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24]);
+test('the current partial review registers twenty-eight studies while keeping the canonical and edition counts',()=>{
+  assert.deepEqual(getHTMLReviewChapters('1 Samuel',31),[1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28]);
   assert.deepEqual(getHTMLReviewChapters('Ruth',4),[1,2,3,4]);
   assert.equal(getHTMLReviewChapters('Numbers',36).length,36);
   assert.deepEqual(EXPANDED_BOOKS.map(({book,count})=>[book,count]),[['Genesis',50],['Exodus',40],['Leviticus',27]]);

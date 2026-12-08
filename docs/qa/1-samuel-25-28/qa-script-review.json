@@ -1,0 +1,56 @@
+{
+  "reviewer": "/root",
+  "result": "PASS_FOR_RECORDED_STATIC_AND_PREPARED_RUNTIME_SCOPE",
+  "review_scope": "Actual diff review against committed21\u201324 QA; complete new lxml static parser and JS checker reading; offline settings, capture settlement, route boundaries, canonical chapters, count metadata, preservation and exact runtime input binding inspected. No execution acceptance.",
+  "findings": [
+    {
+      "severity": "minor",
+      "issue": "Copied static checker heading and usage named native Chromium source checker.",
+      "resolution": "Changed heading to lxml/static-only and usage to check-static-reader.mjs --root --baseline --report. Original script/request retained separately.",
+      "independently_verified": true
+    }
+  ],
+  "scripts": [
+    {
+      "path": "check-static-reader.mjs",
+      "sha256": "38491987e168a91f8eb519857c2d9f986b6759421c825664c92151406870eb89",
+      "bytes": 8552
+    },
+    {
+      "path": "static-reader-parser.py",
+      "sha256": "9311cb2276ab1cda66dcd598f0da39b90361311b357604fa18a54a5aa185ca1e",
+      "bytes": 6634
+    },
+    {
+      "path": "check-offline.mjs",
+      "sha256": "b098f18d677d890481563670b737bcd75398d9a10e467ad8745b62f05a15ed65",
+      "bytes": 23600
+    },
+    {
+      "path": "check-source-to-html.mjs",
+      "sha256": "c0b396282030cccc06a4a26e209b7c94f5554e2313b96bd54bdec2e807fa2334",
+      "bytes": 7782
+    },
+    {
+      "path": "verify-samuel-reader.mjs",
+      "sha256": "bc95e2fc5aa2917f3b3fd41372ecbaa0ce426317e0c26161ae114bf1f3515c22",
+      "bytes": 18443
+    },
+    {
+      "path": "check-preservation.py",
+      "sha256": "ab893c435555da7dc22c49d1c1add7158527cdc9a66eb151dd7ad3ff7a83bfcc",
+      "bytes": 6838
+    },
+    {
+      "path": "bind-runtime-inputs.py",
+      "sha256": "5df52fcd2330e476553c284191a5c65ec3c052153b7e5c070f6f5c4ce7b67e78",
+      "bytes": 3713
+    },
+    {
+      "path": "capture-samuel-chart.mjs",
+      "sha256": "1e133e6dc16a213c273030a9c577b95c999a2592aa54e4f9c4537602de07719f",
+      "bytes": 6986
+    }
+  ],
+  "limits": "Runtime scripts remain unexecuted because no permitted local browser executable is available. Static PASS cannot replace fresh runtime acceptance."
+}

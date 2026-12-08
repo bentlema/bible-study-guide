@@ -1,0 +1,57 @@
+{
+  "reviewer": "/root",
+  "script_author": "/root/reader_auditor",
+  "status": "PASS_FOR_PREPARATION_ONLY",
+  "scope": "Complete runner and instructions actually read; original portability diff and final operator-provenance correction actually inspected. This is code review, not execution acceptance.",
+  "reviewed_behavior": [
+    "Existing Google Chrome executable; no browser installation or macOS security changes",
+    "Exact published-main ancestor SHA, clean fresh checkouts and baseline, committed runner identity",
+    "Pinned lockfile dependency installation outside both checkouts with lifecycle scripts and browser downloads disabled",
+    "All browser contexts offline with local-file pages; ordinary image decode, font readiness and layout settlement before captures",
+    "Actual platform, application/product/protocol/version and viewports; source author, execution operator and pending independent reviewer remain distinct",
+    "No reader rebuild; full file/Git identities, seven historical suffixes, explicit ownership and immutable corpus checked",
+    "Four suites, reports and original screenshots retained in evidence archive; separate review required before acceptance",
+    "Clean stop on missing prerequisites or failed actions, no automatic retry or alternate browser"
+  ],
+  "findings": [
+    {
+      "severity": "minor",
+      "issue": "Prepared component reports conflated script author with future Mac execution operator.",
+      "resolution": "Reports now distinguish script_author and execution_operator and preserve PENDING_SEPARATE_EVIDENCE_AND_SCREENSHOT_REVIEW; the runner sets and verifies owner-run macOS verification.",
+      "independently_verified": true
+    }
+  ],
+  "final_files": [
+    {
+      "path": "verify-samuel-reader.mjs",
+      "sha256": "f5c2faaee1e1a01130ac22d820fe2f7ca642013b5fffa679b021f157dad2048b",
+      "bytes": 19062
+    },
+    {
+      "path": "check-source-to-html.mjs",
+      "sha256": "d68398a8b40d22910797f98894c1c42aca5da14e702b51e37fd29d1c88def3e9",
+      "bytes": 8395
+    },
+    {
+      "path": "check-offline.mjs",
+      "sha256": "eff3a6f1b98c362e076ee33e0cc9160946aed7c41948155d964c1c2908d0b17d",
+      "bytes": 24190
+    },
+    {
+      "path": "capture-samuel-chart.mjs",
+      "sha256": "6c6809ad3f43d20b1541c96835468219299d471bce180078abaff86cfa9eb0f5",
+      "bytes": 7590
+    },
+    {
+      "path": "run-macos-offline.mjs",
+      "sha256": "bfde4822ace6a41f76fffac34991eec3ec6cad4f8f675ae401106b40449c6ce3",
+      "bytes": 14062
+    },
+    {
+      "path": "MACOS-OFFLINE-VERIFICATION.md",
+      "sha256": "6fe64a0ce89456c67c52a5ab7641fbfdfea43d5dff3eebc866d9b2d2ab1d498d",
+      "bytes": 5820
+    }
+  ],
+  "runtime": "Not executed on macOS or in the hosted environment. Hosted browser remains BLOCKED; no browser or screenshot acceptance is claimed."
+}

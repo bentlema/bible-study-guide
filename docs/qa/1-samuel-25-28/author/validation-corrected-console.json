@@ -1,0 +1,160 @@
+{
+  "validation_mode": "pilot-draft",
+  "status": "PASS",
+  "book": "1 Samuel",
+  "input_root": "/workspace/scratch/784ed9ac58d5/author",
+  "chapters": {
+    "start": 25,
+    "end": 28
+  },
+  "expected_verses": 106,
+  "reading_map_verses": 106,
+  "reviewed_verses": 106,
+  "complete_book": false,
+  "release_ready": false,
+  "reference_strings_checked": 503,
+  "kjv_sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5",
+  "files_checked": [
+    {
+      "path": "assets/kjv-data.js",
+      "bytes": 4409101,
+      "sha256": "bb35796b232a41e23c8e323092873a45889063383ce5d44ebc70a34d4b20e26d"
+    },
+    {
+      "path": "source/1-samuel-chapters/25.md",
+      "bytes": 21444,
+      "sha256": "445dfce0018a8bc5264d7a3514f1b193757b784316cae683d896960b3d8c71c6"
+    },
+    {
+      "path": "source/1-samuel-chapters/26.md",
+      "bytes": 20260,
+      "sha256": "a9fc6f5a5cc6f415852755991807fb33c31bea2150087ef0c748d09537546ac7"
+    },
+    {
+      "path": "source/1-samuel-chapters/27.md",
+      "bytes": 20622,
+      "sha256": "96e15ca6c362b49c2ae26811a3546aeb84e8d8b3eff66ff22724195c40b745a6"
+    },
+    {
+      "path": "source/1-samuel-chapters/28.md",
+      "bytes": 21823,
+      "sha256": "f70bb2b74bba9b4b81a3a73c263569470c2aa31a1f3a9e3c54ea9095eec3ef3e"
+    },
+    {
+      "path": "source/data/1-samuel-audit-01-04.json",
+      "bytes": 23520,
+      "sha256": "18ba637792315edf0e5dee4b7755d35184241ec44f577932d6091ebebb06fa1d"
+    },
+    {
+      "path": "source/data/1-samuel-audit-05-08.json",
+      "bytes": 23063,
+      "sha256": "60e7c2a8f6c428fd363523f4287c4e74e6b16c3dc7e98b7bca8fe4dc744d203d"
+    },
+    {
+      "path": "source/data/1-samuel-audit-09-12.json",
+      "bytes": 27572,
+      "sha256": "975e150239dea4b6bb3ed011daf752751a87b297fec6e836d59bb93cf33afa2a"
+    },
+    {
+      "path": "source/data/1-samuel-audit-13-16.json",
+      "bytes": 32716,
+      "sha256": "79833eacc3ee5ff8b3a25fc9ffc46298db6f9f2e9c01bed7fb18ed376e7791fd"
+    },
+    {
+      "path": "source/data/1-samuel-audit-17-20.json",
+      "bytes": 33728,
+      "sha256": "97abe89e57de6a68cf32eccfd73f88b6663d9af690b52b06b038dd6f9d5ba969"
+    },
+    {
+      "path": "source/data/1-samuel-audit-21-24.json",
+      "bytes": 31983,
+      "sha256": "f13addc9bdf6570e03a18e1244bc35025ffe58bb50764224451bbfbe0ac847a1"
+    },
+    {
+      "path": "source/data/1-samuel-audit-25-28.json",
+      "bytes": 31994,
+      "sha256": "c1f89145e3c91548196f0b7da732555f3e89b7113eb0040785e72babdf179e43"
+    },
+    {
+      "path": "source/data/artwork-plan-1-samuel-25-28.json",
+      "bytes": 8559,
+      "sha256": "92e79c89c4f9870bb0c20f8577ca6274cf1fb30787979618a8dcceafdf2747a0"
+    },
+    {
+      "path": "source/data/artwork-plan.json",
+      "bytes": 239558,
+      "sha256": "8687f3670baa028c4d5020f2a1ba8153bd6ec785e0e05000d0d58a344f850267"
+    },
+    {
+      "path": "source/data/prophecy-1-samuel-25-28.json",
+      "bytes": 11714,
+      "sha256": "860d252341fdb9b0f7c8505efead64a5535902c034eab59e281648f8e907839a"
+    },
+    {
+      "path": "source/data/prophecy-register.json",
+      "bytes": 723860,
+      "sha256": "8957f1ad1c238a739ace157d789e3fb7c3d1f96beb53439584f3f0b8c80695c6"
+    },
+    {
+      "path": "source/data/research-1-samuel-25-28.json",
+      "bytes": 5878,
+      "sha256": "490c5d7414f277b9b21e69ab9d62792a399a6489f897ae4d188f8c3217405be9"
+    },
+    {
+      "path": "source/data/TEXT-PCE.txt",
+      "bytes": 4492936,
+      "sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5"
+    },
+    {
+      "path": "source/data/visuals-1-samuel-25-28.json",
+      "bytes": 6308,
+      "sha256": "8ffa3e8008eae654aa22ac83147548fd24743c4235a63617dd8decbb59870f5a"
+    },
+    {
+      "path": "validator:assets/app.js",
+      "bytes": 7180,
+      "sha256": "d1272a6f1bf2013af78d3c5514268b4c5cac4285f84e3f878beb4ae9e731068c"
+    }
+  ],
+  "pending": [
+    "teacher_comparison",
+    "independent_editorial_review",
+    "chapter_edition_rendering",
+    "private_asset_backup_restore",
+    "artwork_generation_review"
+  ],
+  "scope": "Structural validation of only the selected manuscript, initial audit, source records, register proposals and visual plans. An initial author audit is not independent editorial review. Source metadata cannot prove a source was read or that an attribution is accurate. Reference scanning covers fully named citations and their numeric continuations; ambiguous shorthand still needs human review. Asset metadata does not certify visual accuracy, backup copies or restoration. No edition, release or completed book is asserted.",
+  "issues": [],
+  "errors": [],
+  "assigned_chapters": [
+    25,
+    26,
+    27,
+    28
+  ],
+  "valid_reading_maps": [
+    25,
+    26,
+    27,
+    28
+  ],
+  "valid_audits": [
+    25,
+    26,
+    27,
+    28
+  ],
+  "draft_fragments": {
+    "audit": "source/data/1-samuel-audit-25-28.json",
+    "research": "source/data/research-1-samuel-25-28.json",
+    "prophecy": "source/data/prophecy-1-samuel-25-28.json",
+    "art": "source/data/artwork-plan-1-samuel-25-28.json",
+    "visuals": "source/data/visuals-1-samuel-25-28.json",
+    "review": "source/data/artwork-validation-1-samuel-25-28.json"
+  },
+  "artwork_status_counts": {
+    "planned": 4,
+    "generated": 0,
+    "reviewed": 0
+  }
+}

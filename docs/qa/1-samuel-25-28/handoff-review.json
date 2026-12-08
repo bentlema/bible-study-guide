@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "reviewer": "/root/content_review",
+  "complete_new_six_field_prefix_actually_read": true,
+  "complete_prior_handoff_actually_read": true,
+  "new_prefix_bytes": 17904,
+  "new_prefix_sha256": "15af9e3ca05d39c84853775bbb8ae65f8e713e94d87b57a3b630ce443ccf5edc",
+  "prior_exact_byte_suffix": true,
+  "prior_suffix_bytes": 57008,
+  "prior_suffix_sha256": "e72e05617231f54b8d4401e970918ff9f2a9e2a98d2d1f062775b7bf0acb31a6",
+  "final_handoff": {
+    "git_blob": "f82676919c387ae9acceba05748c3ab28d85cd44",
+    "sha256": "cb26dc67ff1c46d44b1f7a4049dfb8a18361b678afde56794b80f50f848276d3",
+    "bytes": 74912
+  },
+  "findings": [],
+  "notes": "Six sections accurately distinguish ownership, final source, outstanding integration/runtime work, editorial decisions, actual source review and next action. Counts and correction history agree with source review; aggregate reader integration counts remain independently checked by coordinator/auditor. No final source commit or fresh reader acceptance is invented. Earlier complete continuity is retained, including PR11 discrepancy, PR12 mobile-caption correction, independent gates, and prohibition on drafting chapter29 before next bounded assignment."
+}

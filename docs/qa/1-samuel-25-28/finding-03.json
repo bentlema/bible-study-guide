@@ -1,0 +1,31 @@
+{
+  "id": "1SA-25-28-REVIEW-03",
+  "severity": "minor",
+  "status": "corrected by author and independently verified",
+  "reviewer": "/root/content_review",
+  "paths": [
+    "source/data/1-samuel-audit-25-28.json",
+    "source/data/prophecy-1-samuel-25-28.json"
+  ],
+  "first_read_sha256": {
+    "source/data/1-samuel-audit-25-28.json": "c1f89145e3c91548196f0b7da732555f3e89b7113eb0040785e72babdf179e43",
+    "source/data/prophecy-1-samuel-25-28.json": "860d252341fdb9b0f7c8505efead64a5535902c034eab59e281648f8e907839a"
+  },
+  "section": "Chapter 25 audit passage 25:36–38 and copied local proposal 1SA-25-28-PROP-02",
+  "excerpt": "No clinical diagnosis, proof of earlier drunkenness or universal ten-day judgment rule is supplied.",
+  "finding": "Earlier drunkenness is ambiguous in this stand-alone fragment: verse 36 explicitly records Nabal very drunken before the morning collapse. The intended limitation concerns drunkenness at the first messengers’ arrival, which the manuscript correctly distinguishes.",
+  "requested_change": "Specify that no proof is supplied that Nabal was drunk when David’s first messengers arrived; retain the actual feast drunkenness in verse 36.",
+  "scripture_actually_read": [
+    "1 Samuel 25:5-11",
+    "1 Samuel 25:36-38"
+  ],
+  "independent_verification": {
+    "reviewer": "/root/content_review",
+    "date": "2026-12-08",
+    "method": "Compared entire final diff to first-read snapshot and actually read all changed passages and full affected final records against the previously read supplied KJV verses. No additional changes in these files.",
+    "final_sha256": {
+      "source/data/1-samuel-audit-25-28.json": "e721d82594cf6fa202075f901239f980699a4202dd0467f3999f22299ceae16e",
+      "source/data/prophecy-1-samuel-25-28.json": "e7329a4cf474586eca3a88464830846f1659fd98ec72603e0489768c902f777d"
+    }
+  }
+}

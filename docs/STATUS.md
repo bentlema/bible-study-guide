@@ -1,3 +1,47 @@
+# Publication checkpoint · 1 Samuel 25–28
+
+[PR #13](https://github.com/bentlema/bible-study-guide/pull/13) carries the independently reviewed 25–28 source and working-reader integration. The completed source contains **106 assigned verses, 13,389 manuscript words and 32 questions**. The working guide exposes **264 studies**, including all **28 Samuel studies**, while retaining all **31 complete KJV chapters / 810 verses** and the separate **117-study illustrated registration**.
+
+The second retry verified the same ten accepted editorial files, reran the unchanged focused validator with zero issues, and freshly checked all 264 rendered source texts and 627 static input identities. Chapters 1–24, their evidence and the complete historical handoff suffix remain unchanged. [Current evidence](qa/1-samuel-25-28/resumption2/summary.json).
+
+**Fresh browser acceptance remains blocked; the full 25–28 milestone is incomplete.** No usable current browser binary was found, and no download or denied action was retried. Current tested browser/viewports and screenshots remain none. The PR will record the actual published checkpoint and fresh-checkout readback separately after merge. Static success does not establish runtime clicks, decoding, layout, chart panning or print geometry.
+
+**Pause before chapter 29.** The next continuation finishes only actual published offline desktop/mobile acceptance and independent screenshot inspection. After that acceptance, automatically give Mark the 29–31 prompt and pause. Planned artwork/register proposals and all historical teacher, PDF/release, navigation, map/Visual Bible and private-archive gates remain separate. PR #11's discrepancy/supplement and PR #12's mobile-cover wording correction remain preserved.
+
+---
+
+# Resumption checkpoint · 1 Samuel 25–28
+
+The interrupted work has been carried into a fresh independent integration checkout from the actual published source `bddee02daca6aff4f8674cc79e7601e107588e7c`, based on inspected main `130cefd6037169a55eb02e8e9c9fa96e87862172`. The complete retained reader, QA and uncommitted coordinator changes were copied by exact file identity. Retained directories were left untouched; missing earlier Git objects/worktree locations were neither repaired nor claimed recovered.
+
+The separate continuation reviewer reread all four final studies and five fragments, the complete new book-handoff prefix and all 106 assigned plus 350 distinct supporting KJV verses. All ten editorial files match the original accepted Git blobs and SHA-256 digests; no new content finding remains. Fresh unchanged-main focused validation passed with 106 expected/mapped/audited verses, 503 reference strings and zero issues. Original authorship, review and correction evidence retain their own identities.
+
+The reader contains **264 working studies**, including **28 Samuel studies**, and all **31 complete Samuel KJV chapters**; the illustrated release remains 117 studies. Existing candidate static evidence is reusable only because its 627 bound input files are identical. Actual published-tree/file readback and a fresh-checkout static check are separately required after merge, without rebuilding; their final commit and PR results belong in the integration PR.
+
+**The 25–28 milestone is not fully accepted: fresh browser testing remains BLOCKED.** Current read-only preflight again found no usable browser executable. No download, installation, denied-action retry, alternate-browser rerouting or new screenshot occurred. Static verification does not establish browser clicks, image/font decoding, layout, chart dimensions, panning or print geometry. Keep the 130% implementation and every historical source/artwork/teacher/PDF/release/navigation/map/Visual Bible/private-archive gate unchanged. Preserve PR #11's discrepancy/supplement and PR #12's mobile-cover wording correction.
+
+**Pause before chapter 29.** Finish only the outstanding actual published offline desktop/mobile acceptance and independent screenshot inspection when a permitted runtime is available. The next drafting range remains 29–31, recorded only for a later Mark-authorized resumption. [Current continuation evidence](qa/1-samuel-25-28/resumption/summary.json) distinguishes this observation from the complete earlier records preserved below.
+
+---
+
+# Current source and reader checkpoint · 1 Samuel 28
+
+The working guide contains **264 chapter studies through 1 Samuel 28**. The four new studies cover all **106 assigned verses**, with **13,389 whitespace-delimited manuscript words and 32 study questions**. The twenty-eight completed 1 Samuel studies cover **755 of 810 verses**. All **31 complete KJV chapters** remain available, including the 55 verses in chapters 29–31. Chapters 1–24 and their source/review evidence retain their exact bytes.
+
+Open `index.html` and follow **Contents → 1 Samuel → Browse 28 chapter studies**. The [Markdown chapter index](CHAPTER-STUDIES.md#1-samuel) links the same twenty-eight studies. Manifest, book, reading-plan, runtime data and visible reader metadata distinguish 264 working studies, 28 Samuel studies, 31 canonical Samuel chapters and the existing **117-study illustrated release**. The shared chart helper, stylesheet and SVG sources retain the 130% screen default, horizontal panning and ordinary print rules.
+
+A separate actual content review accepted all ten final editorial files after four minor precision corrections. The separate citation-format correction in chapter 26 retained the same passages and meaning; its original structural FAIL remains recorded. The unchanged starting-main focused validator passed with **106 expected, mapped and audited verses, 503 reference strings and zero issues**. All 20 validator inputs and the final ten-file review are bound to exact Git blobs and SHA-256 digests. Reviewed source is published at [`bddee02daca6aff4f8674cc79e7601e107588e7c`](https://github.com/bentlema/bible-study-guide/commit/bddee02daca6aff4f8674cc79e7601e107588e7c). [Actual review](qa/1-samuel-25-28/independent-review.json) · [Exact binding](qa/1-samuel-25-28/bound-files.json) · [Book handoff](handoffs/09-1-samuel.md).
+
+**Fresh browser acceptance remains blocked.** The current environment has no usable browser executable; the retained historical runtime is absent and the available launcher targets a missing binary. No browser download or denied action was retried. Static checks of the committed reader cover all 264 source/rendered study texts, both indexes, link targets, chapter boundaries, complete KJV data, count metadata and bundled-resource paths. Preservation checks verify protected files and complete historical suffixes. These checks do not establish actual browser clicks, image/font decoding, layout, chart geometry, panning, print dimensions or fresh screenshots. [Current verification status](qa/1-samuel-25-28/reader.json).
+
+An [optional Mac runner](qa/1-samuel-25-28/MACOS-OFFLINE-VERIFICATION.md) has been separately code-reviewed for use with an existing Google Chrome application. It requires the exact actual published checkpoint, creates clean checkouts, uses local files with browser networking disabled, does not rebuild them, and keeps reports/screenshots for independent review. It has not been executed here. Installing Playwright CLI/MCP on another computer does not itself connect that computer to this environment. Historical Chromium results do not replace current tests; no physical-device, Safari or PDF verification is claimed.
+
+**Pause before drafting 1 Samuel 29.** Finish actual published desktop/mobile acceptance and separate screenshot inspection first. The [continuation assignment](handoffs/Bible-Study-Guide-After-1-Samuel-25-28-Review.txt) enforces that gate before any later 29–31 manuscript work. The actual final main SHA, task head/PR, published-file readback and any later runtime acceptance belong in the integration PR and completion response; this pre-merge record does not claim its own containing commit's hash.
+
+Four paintings and four charts remain plans; nine register records remain proposals. Full teacher-series comparison, illustrated/PDF/release work, deferred navigation, maps/Visual Bible, ten historical deferred source findings and six private second-copy gaps retain separate gates. The six historical navigation/Visual Bible branches remain unaccepted. Preserve PR #11's original capture discrepancy and stable supplemental view. Preserve PR #12's correction that its candidate mobile-cover capture shows navigation, heading and subtitle, with artwork below the viewport; its original report and captures remain unchanged. Earlier checkpoints below retain their historical scopes and exact bytes.
+
+---
+
 # Chapter-study status · 1 Samuel 24
 
 The working offline guide contains **260 chapter studies through 1 Samuel 24**. The four new studies cover all **89 assigned verses**, with **13,511 whitespace-delimited manuscript words and 32 study questions**. The twenty-four completed 1 Samuel studies cover 649 verses. Chapters 1–20 and their source/review evidence retain their exact bytes.

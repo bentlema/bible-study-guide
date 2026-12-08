@@ -1,0 +1,26 @@
+{
+  "id": "1SA-25-28-REVIEW-02",
+  "severity": "minor",
+  "status": "corrected and independently verified",
+  "reviewer": "/root/content_review",
+  "path": "source/1-samuel-chapters/27.md",
+  "first_read_sha256": "42a9d69a38bf19b889b1264a0aae73687dc4e9aa1b58f3394d46aae6d18a54ff",
+  "section": [
+    "The households travel with the armed company",
+    "Raids whose severity must be faced"
+  ],
+  "excerpts": [
+    "The preceding chapter has already narrated Nabal's death and her subsequent departure with David's messengers.",
+    "The distinction is especially necessary because the next verse explains the prevention of testimony."
+  ],
+  "finding": "The first relative locator points literally to chapter 26, but Nabal’s death and Abigail’s marriage are in 25:36–42. The second relative locator is ambiguous after discussion of the raids in 27:8–9, whereas the stated prevention of reports occurs specifically in 27:11.",
+  "requested_change": "Name chapter 25 / 1 Samuel 25:36–42 for the first event and verse 11 for the prevention of reports.",
+  "scripture_actually_read": [
+    "1 Samuel 25:36-42",
+    "1 Samuel 26:1-25",
+    "1 Samuel 27:8-12"
+  ],
+  "scope": "Two small relative-locator corrections within one fully reviewed manuscript; exposition itself preserves the correct events and moral distinctions.",
+  "final_verified_sha256": "96e15ca6c362b49c2ae26811a3546aeb84e8d8b3eff66ff22724195c40b745a6",
+  "verification": "Independently read both complete diff contexts against the already-read 1 Samuel 25:36–42 and 27:8–12. The former relative chapter reference now names First Samuel 25:36–42, and the report-suppression locator now names verse 11. Only these two locator phrases change; narrative interpretation and all other manuscript bytes remain intact."
+}

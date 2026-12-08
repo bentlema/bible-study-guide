@@ -1,0 +1,97 @@
+{
+  "reviewer": "/root/live_pr_audit",
+  "scope": "Read-only GitHub API live PR/branch/ref/source-commit and historical acceptance audit; no content acceptance and no runtime execution claimed.",
+  "observed_main": "130cefd6037169a55eb02e8e9c9fa96e87862172",
+  "branch_count": 32,
+  "api_ref_count": 46,
+  "open_prs": [],
+  "merged_prs": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "source_branch": "book/1-samuel-25-28",
+  "source_head": "bddee02daca6aff4f8674cc79e7601e107588e7c",
+  "source_tree": "bedb93924c54b969d4d06c71845aa95836f7d726",
+  "source_parent": "130cefd6037169a55eb02e8e9c9fa96e87862172",
+  "source_changed_paths": [
+    {
+      "path": "docs/handoffs/09-1-samuel.md",
+      "blob": "f82676919c387ae9acceba05748c3ab28d85cd44",
+      "status": "modified"
+    },
+    {
+      "path": "source/1-samuel-chapters/25.md",
+      "blob": "eaac4800fbf85badd9d20e0802e647e836c09d4e",
+      "status": "added"
+    },
+    {
+      "path": "source/1-samuel-chapters/26.md",
+      "blob": "b23fd89bd3ce8b1aa3caa3e5d084bb1a5221c6ce",
+      "status": "added"
+    },
+    {
+      "path": "source/1-samuel-chapters/27.md",
+      "blob": "41e5c5e287fcde997fe2960df6aca4d7cb853f3c",
+      "status": "added"
+    },
+    {
+      "path": "source/1-samuel-chapters/28.md",
+      "blob": "861af0cec6b1c12872ecdc52ac44139b62cdc985",
+      "status": "added"
+    },
+    {
+      "path": "source/data/1-samuel-audit-25-28.json",
+      "blob": "2511ba51ed66f2977757e5032b875488b6457926",
+      "status": "added"
+    },
+    {
+      "path": "source/data/artwork-plan-1-samuel-25-28.json",
+      "blob": "5cd34d81912d6c453473faa499fb4fedddba0845",
+      "status": "added"
+    },
+    {
+      "path": "source/data/prophecy-1-samuel-25-28.json",
+      "blob": "deeb6996830e80d47b44b8af6d6a61a7385f6e93",
+      "status": "added"
+    },
+    {
+      "path": "source/data/research-1-samuel-25-28.json",
+      "blob": "f6fbcfce200a1afcc5bbe7a9ea6cbe3ed7b98a8e",
+      "status": "added"
+    },
+    {
+      "path": "source/data/visuals-1-samuel-25-28.json",
+      "blob": "bdddb280b3e8c2b34b155a19f66a7168e9356fbb",
+      "status": "added"
+    }
+  ],
+  "current_integration_branch_present": false,
+  "no_pr_13_or_later": true,
+  "last_previous_integration": {
+    "branch": "integration/1-samuel-21-24",
+    "head": "7c681bd089d3efa014f059b570e2c629f8cfa1cf",
+    "pr": 12
+  },
+  "historical_acceptance": {
+    "pr12": "Completed actual post-merge acceptance embedded in PR body. No separate comments returned. All 57 directly inspected fresh captures, Chromium 158.0.8127.0 / Playwright 1.62.1, 1440×1000 and 390×844; actual 130cefd tree unchanged. Historical evidence only.",
+    "pr11": "Preserve original desktop chapter-20 ending capture omitting adjacent painting (sha256 c459a3e48d230d16dc5a515998913e254d4099e4a70269264d72451f56e24759) and separate stable supplement (sha256 3ecafb3cae7375049fe345d287899650975f4454401b6a0d61d1a8314f3e6e4c).",
+    "pr12_correction": "Candidate index-mobile.png visibly contains navigation, heading and subtitle; painting is below viewport. Original report/captures preserved unchanged."
+  },
+  "remaining_current_milestone": [
+    "Reconcile retained actual author/reviewer/validation evidence against the published ten source blobs and digests.",
+    "Integrate reader/index/metadata selection for 1–28 and preserve original evidence.",
+    "Obtain required candidate and fresh actual published reader acceptance with available permitted runtime; source handoff explicitly reports runtime unavailable.",
+    "Publish/integrate with expected heads and no force, read back trees/files, recheck PR queue."
+  ],
+  "mutations": "None to repository, branches, PRs, comments or browser settings. Only scratch audit evidence written."
+}

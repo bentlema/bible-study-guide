@@ -1,0 +1,25 @@
+{
+  "reviewer": "/root/reader_auditor",
+  "scope": "Fresh current runtime discovery; no launch or new-range acceptance",
+  "status": "BLOCKED",
+  "historical_executable": "/workspace/scratch/808507d69bc9/evidence/audit/browser-local/chromium",
+  "historical_executable_available": false,
+  "system_launcher": "/usr/bin/chromium",
+  "launcher_sha256": "2c8d32d29dc6781c35ae196ea83299d507ac88fc339301abe74672feda299779",
+  "launcher_available": true,
+  "binary_target": "/opt/codex/browsers/chromium/chromium",
+  "binary_available": false,
+  "playwright": "1.62.1",
+  "network_installation_attempted": false,
+  "network_attempts": [],
+  "browser_action_attempted": false,
+  "errors": [
+    "Historical retained browser workspace absent.",
+    "System Chromium launcher points through /usr/lib/chromium to absent /opt/codex/browsers/chromium.",
+    "The preflight failed at binary identity read before launching a browser."
+  ],
+  "limits": [
+    "No fresh browser testing, screenshots or runtime acceptance has occurred.",
+    "No download, denied-action retry or alternate-surface rerouting was attempted."
+  ]
+}

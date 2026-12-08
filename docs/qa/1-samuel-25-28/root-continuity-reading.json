@@ -1,0 +1,45 @@
+{
+  "reader": "/root",
+  "starting_main": "130cefd6037169a55eb02e8e9c9fa96e87862172",
+  "scope": "Actual complete root reading of AGENTS, current assignment, PROJECT-CONTEXT, STATUS, WORKFLOW and handoff template. Exact repeated paragraphs in STATUS/WORKFLOW were matched to already read PROJECT-CONTEXT; all additional unique paragraphs read in four external chunks. Complete other required documents delegated to named author/reviewer/auditor and their separate read receipts.",
+  "files": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "ee23eab818a843ad971268c6dbcd88a5c9ce0a1556df9ca7d494021a7affff8c",
+      "bytes": 8063,
+      "git_blob": "9d2f0ce1ca11a6ac463791d07d56f46b9d229bda"
+    },
+    {
+      "path": "docs/PROJECT-CONTEXT.md",
+      "sha256": "8e85c64c44bbfc972737d2a3539ecd436b9f6e352633a2b25e1dc9e92dd0b5a6",
+      "bytes": 85636,
+      "git_blob": "ffadcdd7c1de7b1b316663251df49638d22855c2"
+    },
+    {
+      "path": "docs/STATUS.md",
+      "sha256": "fb96bf59e111d127f338b1ad1171b7b3d58513dec007b03b2c42ab39f8f86644",
+      "bytes": 87896,
+      "git_blob": "388a88ab5b9d59056b8731dc113c85f7303deb1c"
+    },
+    {
+      "path": "docs/WORKFLOW.md",
+      "sha256": "5178c929875ce2bbd1c8bbb22f6a3c365e16060cc0167706df0fa99d8a0bdb0f",
+      "bytes": 53999,
+      "git_blob": "212640729e0695c019e49c4b6b7475acb871a767"
+    },
+    {
+      "path": "docs/handoffs/Bible-Study-Guide-After-1-Samuel-21-24-Review.txt",
+      "sha256": "119e9964baf53569a8651f5e3471ef1d01968a501ac57b8c1f76e08034f5f421",
+      "bytes": 5583,
+      "git_blob": "5b57d6bafba2e00a3b2ed1d0eb45dd7cf4fcda0e"
+    },
+    {
+      "path": "docs/handoffs/TEMPLATE.md",
+      "sha256": "a80d8b03348db339e9c55758d9419c879322bf19ac54b30f1dbca705f7967255",
+      "bytes": 3925,
+      "git_blob": "7115ec39a352b6cff129efaf9f5709159b861817"
+    }
+  ],
+  "prior_pr12_acceptance": "Actual full PR body read, including actual postmerge acceptance; embedded runtime data inspected separately by content reviewer; original body snapshot preserved.",
+  "coordinator_scripture_reading": "Through supplied immutable resolver: complete1Samuel25\u201328 and1Chronicles10:13\u201314; authorship and separate actual review have their own complete supporting readings."
+}

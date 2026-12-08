@@ -1,0 +1,80 @@
+--- before/verify-samuel-reader.mjs
++++ after/verify-samuel-reader.mjs
+@@ -27,10 +27,15 @@
+   playwright_version:require('playwright/package.json').version,
+   tested_head:execFileSync('git',['rev-parse','HEAD'],{cwd:root,encoding:'utf8'}).trim(), tested_tree:execFileSync('git',['rev-parse','HEAD^{tree}'],{cwd:root,encoding:'utf8'}).trim(), worktree_status:execFileSync('git',['status','--porcelain=v1'],{cwd:root,encoding:'utf8'}).trim(), input_sha256:{}, preserved_files:[], screenshots:[], viewports:[], print_comparisons:[],
+   network_attempts:[], failed_requests:[], script_errors:[], console_errors:[],
+-  limitations:['Chromium viewports only; no physical-device, Safari or Firefox claim.','Print-media dimensions only; no new PDF produced.','Direct image inspection by the named assistant reviewer is recorded separately.','This scope does not accept the deferred Numbers navigation candidate or review theological claims.']
++  limitations:['Recorded Chromium-engine browser viewports only; no physical-device, Safari or Firefox claim.','Print-media dimensions only; no new PDF produced.','Direct image inspection by the named assistant reviewer is recorded separately.','This scope does not accept the deferred Numbers navigation candidate or review theological claims.']
+ };
+-const browser=await chromium.launch({headless:true,executablePath:process.env.CHROMIUM_PATH || undefined,args:['--no-sandbox','--disable-dev-shm-usage']});
++const browser=await chromium.launch({headless:true,executablePath:process.env.CHROMIUM_PATH || undefined,chromiumSandbox:process.platform==='darwin',args:process.platform==='linux'?['--no-sandbox','--disable-dev-shm-usage']:[]});
+ report.browser_version=browser.version();
++const browserIdentitySession = await browser.newBrowserCDPSession();
++report.browser_runtime = await browserIdentitySession.send('Browser.getVersion');
++await browserIdentitySession.detach();
++report.browser_product = process.env.QA_BROWSER_PRODUCT || report.browser_runtime.product;
++report.platform = process.platform;
+ 
+ function watch(page){
+   page.on('request',request=>{if(/^https?:/.test(request.url()))report.network_attempts.push(request.url());});
+--- before/check-source-to-html.mjs
++++ after/check-source-to-html.mjs
+@@ -48,9 +48,14 @@
+   input_sha256:inputHashes,parser_versions:{marked:JSON.parse(fs.readFileSync(path.join(path.dirname(require.resolve('marked')),'../package.json'))).version,playwright:require('playwright/package.json').version},
+   limitations:['Whitespace and heading levels are normalized. Known generated chapter kicker, reading links, figure captions, related-reading blocks and navigation are excluded.',
+     'Source-note identifiers use the existing reader transform. This check does not validate Scripture interpretation, source attribution, link destinations, visual layout or running page interactions.'],chapters:[]};
+-const browser=await chromium.launch({headless:true,executablePath:process.env.CHROMIUM_PATH||undefined,args:['--no-sandbox','--disable-dev-shm-usage']});
++const browser=await chromium.launch({headless:true,executablePath:process.env.CHROMIUM_PATH||undefined,chromiumSandbox:process.platform==='darwin',args:process.platform==='linux'?['--no-sandbox','--disable-dev-shm-usage']:[]});
+ try{
+   report.browser_version=browser.version();
++const browserIdentitySession = await browser.newBrowserCDPSession();
++report.browser_runtime = await browserIdentitySession.send('Browser.getVersion');
++await browserIdentitySession.detach();
++report.browser_product = process.env.QA_BROWSER_PRODUCT || report.browser_runtime.product;
++report.platform = process.platform;
+   const context=await browser.newContext({offline:true,javaScriptEnabled:false});
+   const page=await context.newPage();
+   await page.goto(pathToFileURL(path.join(root,'index.html')).href,{waitUntil:'domcontentloaded',timeout:60000});
+--- before/check-offline.mjs
++++ after/check-offline.mjs
+@@ -41,15 +41,20 @@
+   html_inventory: REQUIRED_HTML,
+   viewports: [{width: 1440, height: 1000}, {width: 390, height: 844}],
+   documents: [],
+-  limitations: ['Chromium only; no claim of Safari or Firefox verification.', 'Geometry and loaded-resource checks do not replace visual review of screenshots or PDFs.'],
++  limitations: ['Recorded Chromium-engine browser only; no claim of Safari or Firefox verification.', 'Geometry and loaded-resource checks do not replace visual review of screenshots or PDFs.'],
+ };
+ report.reading_asset_sha256 = Object.fromEntries(await Promise.all(['assets/app.js', 'assets/style.css', 'assets/guide-data.js', 'assets/kjv-data.js'].map(async file => [file, createHash('sha256').update(await fs.readFile(path.join(options.root, file))).digest('hex')])));
+ const browser = await chromium.launch({
+   headless: true,
+   executablePath: process.env.CHROMIUM_PATH || undefined,
+-  args: ['--no-sandbox', '--disable-dev-shm-usage'],
++  chromiumSandbox: process.platform === 'darwin', args: process.platform === 'linux' ? ['--no-sandbox', '--disable-dev-shm-usage'] : [],
+ });
+ report.browser_version = browser.version();
++const browserIdentitySession = await browser.newBrowserCDPSession();
++report.browser_runtime = await browserIdentitySession.send('Browser.getVersion');
++await browserIdentitySession.detach();
++report.browser_product = process.env.QA_BROWSER_PRODUCT || report.browser_runtime.product;
++report.platform = process.platform;
+ 
+ async function settledScreenshot(page, options) {
+   const settlement = await page.evaluate(async () => {
+--- before/capture-samuel-chart.mjs
++++ after/capture-samuel-chart.mjs
+@@ -42,8 +42,13 @@
+   report.capture_settlements.push({filename:path.basename(options.path),...settlement});
+ }
+ 
+-const browser = await chromium.launch({ headless: true, executablePath: process.env.CHROMIUM_PATH || undefined, args: ['--no-sandbox', '--disable-dev-shm-usage'] });
++const browser = await chromium.launch({ headless: true, executablePath: process.env.CHROMIUM_PATH || undefined, chromiumSandbox: process.platform === 'darwin', args: process.platform === 'linux' ? ['--no-sandbox', '--disable-dev-shm-usage'] : [] });
+ report.browser_version = browser.version();
++const browserIdentitySession = await browser.newBrowserCDPSession();
++report.browser_runtime = await browserIdentitySession.send('Browser.getVersion');
++await browserIdentitySession.detach();
++report.browser_product = process.env.QA_BROWSER_PRODUCT || report.browser_runtime.product;
++report.platform = process.platform;
+ try {
+   for (const viewport of [{ width: 1440, height: 1000 }, { width: 390, height: 844 }]) {
+     const context = await browser.newContext({ viewport, offline: true });

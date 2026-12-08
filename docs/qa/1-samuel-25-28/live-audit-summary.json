@@ -1,0 +1,53 @@
+{
+  "reviewer": "/root/reader_auditor",
+  "starting_main": "130cefd6037169a55eb02e8e9c9fa96e87862172",
+  "advertised_ref_count_including_HEAD": 46,
+  "live_branches": 31,
+  "live_samuel_branches": 12,
+  "all_samuel_heads_main_ancestors": true,
+  "current_accessible_worktree_count": 11,
+  "preceding_accessible_worktree_count": 6,
+  "preceding_worktrees_currently_clean": true,
+  "retained_items_currently_inventoried": 9306,
+  "retained_scope": "Every extant regular file, Git metadata/pointer and symlink in the retained preceding workspace; node_modules excluded, symlinks not followed. Older absent workspace metadata remains unavailable; no repair, prune or recovery claim.",
+  "older_historical_workspace": "/workspace/scratch/808507d69bc9 absent; no repair/prune/recovery claim",
+  "nonancestor_historical_branches": [
+    {
+      "sha": "65dd1aba10f92d595a2d646888fa03f2b0986c16",
+      "ref": "refs/heads/tooling/numbers-pilot-scripture-navigation-01-04"
+    },
+    {
+      "sha": "fe4e410b89faf5182616017880c99a3a4f230ba0",
+      "ref": "refs/heads/visual-bible/01-genesis"
+    },
+    {
+      "sha": "6a33da2585bac5bcfc4f312f2af7f71bfa387742",
+      "ref": "refs/heads/visual-bible/02-exodus"
+    },
+    {
+      "sha": "f030af18721321b6ae28bea66e6760925206d0ff",
+      "ref": "refs/heads/visual-bible/03-leviticus"
+    },
+    {
+      "sha": "d52dff8d2b8946dbfdb7183ae04335e6bdf7907d",
+      "ref": "refs/heads/visual-bible/04-numbers"
+    },
+    {
+      "sha": "3e08cd942177269bb2c4f1927bed7f5117b96166",
+      "ref": "refs/heads/visual-bible/05-deuteronomy"
+    }
+  ],
+  "nonancestor_status": "Separate ownership and unaccepted gates preserved; no inference from empty PR queue.",
+  "runtime": "BLOCKED: no available executable/archive found in fresh discovery; no download or browser action occurred",
+  "base_tree_file_readback_count": 1561,
+  "evidence": [
+    "advertised-refs-initial.json",
+    "live-samuel-branches.json",
+    "local-worktrees-initial.json",
+    "retained-files-before.json",
+    "initial-tree-readback.json",
+    "runtime-preflight.json",
+    "browser-discovery.json",
+    "coordination-complete-reading.json"
+  ]
+}
