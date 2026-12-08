@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "reviewer": "/root/runtime_inventory",
+  "review_type": "Independent retrospective owner-run provenance, report, script-semantics and file-identity inspection",
+  "execution_operator": "owner-run macOS verification",
+  "script_author": "/root/reader_auditor",
+  "reviewer_executed_uploaded_code": false,
+  "reviewer_launched_browser": false,
+  "reviewer_downloaded_or_installed_browser": false,
+  "tested_commit": "ec7c08355ece901a23327d09c8dcba411e83a8ea",
+  "tested_tree": "7461c22bfe5584722844805b60f3eeda7d9cb5fe",
+  "starting_main": "130cefd6037169a55eb02e8e9c9fa96e87862172",
+  "status": "FAIL",
+  "checks": [
+    {
+      "check": "Published checkout exact commit/tree and clean state",
+      "status": "PASS"
+    },
+    {
+      "check": "Owner summary targets exact actual published commit/tree",
+      "status": "PASS"
+    },
+    {
+      "check": "Owner summary parents match published Git commit",
+      "status": "PASS"
+    },
+    {
+      "check": "Owner run remains explicitly pending independent acceptance",
+      "status": "PASS"
+    },
+    {
+      "check": "Original evidence archive and sidecar match supplied identity",
+      "status": "PASS"
+    }
+  ],
+  "screenshot_pixel_review": "Delegated separately; this report verifies every original PNG identity and dimensions, not visual acceptance.",
+  "limitations": [
+    "Owner browser executable was not supplied; its executable digest is recorded by the owner-run script and cannot be independently recomputed here. Actual browser protocol identity is consistent across four component reports.",
+    "This is owner-run headless Google Chrome viewport evidence. No physical-device, Safari, Firefox, PDF-rendering or accessibility-conformance certification.",
+    "The 328 direct runtime bindings and 627 broader static bindings are overlapping scopes, not alternative total asset inventories or additive test counts.",
+    "The script checks print dimensions against baseline with less than 0.1 CSS-pixel tolerance; reports retain per-document counts and input hashes rather than every raw print bounding box.",
+    "Private owner filesystem paths in original logs/reports remain in the preserved upload and are not copied into this public-safe review."
+  ],
+  "preservation_gates_unchanged": [
+    "original PR #11 discrepancy and stable supplemental capture",
+    "original PR #12 mobile-cover wording correction",
+    "accepted Numbers pilot versus deferred navigation candidate",
+    "Visual Bible and Painted Atlas ownership/gates",
+    "planned paintings/charts and proposed register records",
+    "full teacher-series comparison",
+    "illustrated/PDF/release production",
+    "ten historical deferred-source findings",
+    "six independent private-copy gaps"
+  ],
+  "error": "Unsafe archive member",
+  "finished_utc": "2026-12-08T23:13:25.217774+00:00"
+}

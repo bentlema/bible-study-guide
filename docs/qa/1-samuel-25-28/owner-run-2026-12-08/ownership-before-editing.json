@@ -1,0 +1,80 @@
+{
+  "recorded_before_editing": true,
+  "recorded_utc": "2026-12-08T23:18:30.937994+00:00",
+  "owner": "/root",
+  "branch": "acceptance/1-samuel-25-28-owner-run",
+  "starting_main": "ec7c08355ece901a23327d09c8dcba411e83a8ea",
+  "starting_tree": "7461c22bfe5584722844805b60f3eeda7d9cb5fe",
+  "owned_paths": [
+    "docs/qa/1-samuel-25-28/owner-run-2026-12-08/**",
+    "docs/handoffs/00-coordination.md",
+    "docs/handoffs/09-1-samuel.md",
+    "docs/PROJECT-CONTEXT.md",
+    "docs/STATUS.md"
+  ],
+  "document_change_rule": "Only additive acceptance metadata; complete tested documents remain exact byte suffixes.",
+  "source_rule": "No manuscript, fragment, reader, asset, configuration, QA harness or earlier evidence changes; no chapter 29 work.",
+  "reviewers": [
+    "/root/runtime_inventory",
+    "/root/gate_audit",
+    "/root/continuity_audit"
+  ],
+  "existing_worktrees": [
+    {
+      "label": "current-clone",
+      "available": true,
+      "head": "45c51126c79d83f6e707997f3d847f2eeff32bee",
+      "tree": "69dac6268854d316a704e8ce662b90f1782a9376",
+      "clean": true,
+      "action": "read-only inspection; retained"
+    },
+    {
+      "label": "prior-acceptance",
+      "available": true,
+      "head": "41381173b4365734cfb795104de0cdbe9157a5db",
+      "tree": "7461c22bfe5584722844805b60f3eeda7d9cb5fe",
+      "clean": true,
+      "action": "read-only inspection; retained"
+    },
+    {
+      "label": "fixed-publication",
+      "available": true,
+      "head": "ec7c08355ece901a23327d09c8dcba411e83a8ea",
+      "tree": "7461c22bfe5584722844805b60f3eeda7d9cb5fe",
+      "clean": true,
+      "action": "read-only inspection; retained"
+    },
+    {
+      "label": "retained-repository",
+      "available": false,
+      "action": "Record current absence; do not repair, prune, recover or claim current retained-file verification."
+    },
+    {
+      "label": "retained-baseline",
+      "available": false,
+      "action": "Record current absence; do not repair, prune, recover or claim current retained-file verification."
+    },
+    {
+      "label": "retained-content-review",
+      "available": false,
+      "action": "Record current absence; do not repair, prune, recover or claim current retained-file verification."
+    },
+    {
+      "label": "retained-reader-audit",
+      "available": false,
+      "action": "Record current absence; do not repair, prune, recover or claim current retained-file verification."
+    },
+    {
+      "label": "retained-integration",
+      "available": false,
+      "action": "Record current absence; do not repair, prune, recover or claim current retained-file verification."
+    },
+    {
+      "label": "retained-publication",
+      "available": false,
+      "action": "Record current absence; do not repair, prune, recover or claim current retained-file verification."
+    }
+  ],
+  "no_absent_worktree_repair_prune_or_recovery_claim": true,
+  "no_browser_download_or_launch_here": true
+}

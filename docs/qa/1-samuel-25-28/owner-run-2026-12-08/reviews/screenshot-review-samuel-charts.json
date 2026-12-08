@@ -1,0 +1,1084 @@
+{
+  "schema_version": 1,
+  "review_date": "2026-12-08",
+  "reviewer": "/root/gate_audit",
+  "review_type": "Independent direct screenshot inspection, separate from owner browser execution",
+  "status": "PASS_VISUAL_SUBSET_WITH_NONBLOCKING_SIZE_OBSERVATION",
+  "acceptance_boundary": "Accepts the visible rendering of these 26 exact Samuel and chart captures. Overall 1 Samuel 25–28 runtime acceptance still requires the coordinator's separate provenance, complete reports, input identity, remaining screenshot and publication review.",
+  "tested_published_head": "ec7c08355ece901a23327d09c8dcba411e83a8ea",
+  "tested_published_tree": "7461c22bfe5584722844805b60f3eeda7d9cb5fe",
+  "owner_run_runtime": {
+    "browser_product": "Google Chrome",
+    "browser_version": "158.0.8127.108",
+    "platform": "darwin",
+    "browser_runtime": {
+      "protocolVersion": "1.3",
+      "product": "Chrome/158.0.8127.108",
+      "revision": "@5ff9b21a37fbc784561076fb23670ae4694bb605",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+      "jsVersion": "15.8.62.84"
+    },
+    "viewports": [
+      {
+        "width": 1440,
+        "height": 1000
+      },
+      {
+        "width": 390,
+        "height": 844
+      }
+    ],
+    "provenance": "Runtime identity taken from supplied owner reports; this reviewer did not launch a browser."
+  },
+  "evidence_root": "/workspace/scratch/75971bbb8d09/owner-run-20261208/evidence",
+  "counts": {
+    "directly_inspected_pngs": 26,
+    "samuel": 22,
+    "charts": 4,
+    "desktop": 13,
+    "mobile": 13,
+    "blocking_visual_findings": 0,
+    "supplemental_captures_requested": 0,
+    "reviewer_browser_sessions": 0
+  },
+  "method": [
+    "Opened every listed original PNG with tools.view_image and emitted the actual image to visual context. Inspected each original image individually; no OCR/contact sheet/metadata-only substitute.",
+    "An initial four-image batch returned truncated output; those images were not treated as inspected until individually reopened. All 26 originals were subsequently displayed individually.",
+    "Calculated each original PNG SHA-256 and byte count; read its PNG dimensions. Compared every hash and viewport to its supplied report record; chart file sizes also match report byte counts.",
+    "Read both corresponding reports for viewport, settlement, scroll position, dialog/navigation context and chart geometry. Kept report assertions distinct from what a still image actually displays.",
+    "Did not modify owner uploads, create supplemental images, rebuild/edit the reader, rerun a browser, redraft studies, or begin chapter 29."
+  ],
+  "report_identities": [
+    {
+      "path": "published-samuel/samuel-reader.json",
+      "sha256": "6053c196ef61ec9e956812f52dab5588b541a1562e63ced95ecc07075eed07df",
+      "bytes": 50885,
+      "status_as_supplied": "PASS",
+      "independent_review_status_as_supplied": "PENDING_SEPARATE_EVIDENCE_AND_SCREENSHOT_REVIEW"
+    },
+    {
+      "path": "published-charts/samuel-chart-captures.json",
+      "sha256": "4a4be0046b5975d545a803097364f2c5a92c581c0bb39dfb60a72e532dfab697",
+      "bytes": 6041,
+      "status_as_supplied": "PASS",
+      "independent_review_status_as_supplied": "PENDING_SEPARATE_EVIDENCE_AND_SCREENSHOT_REVIEW"
+    }
+  ],
+  "findings": [
+    {
+      "severity": "none",
+      "scope": "Study and KJV captures",
+      "statement": "Visible chapter headings, complete-KJV links, reading maps, dialog headings/close controls and visible verse excerpts are readable at both recorded viewports. Long content continues below page/dialog viewport boundaries without visible horizontal overflow or text collision."
+    },
+    {
+      "severity": "none",
+      "scope": "Visible index and stop controls",
+      "statement": "Desktop index visibly lists all 28 studies. Mobile index shows only its opening portion. Both stop-at-28 captures visibly show previous chapter 27 and Chapter index with no chapter 29 forward-study link. Click outcomes and canonical completeness are separate report assertions."
+    },
+    {
+      "severity": "informational",
+      "scope": "Mobile shared outline size",
+      "statement": "The existing outline labels are substantially smaller than surrounding body text at 390 px. They render without collisions and may require zoom for comfortable reading. This is a preserved existing compact presentation, not a large-print accessibility claim or a requested redesign.",
+      "files": [
+        "published-charts/1-samuel-chart-initial-390.png",
+        "published-charts/1-samuel-chart-right-390.png"
+      ],
+      "blocking": false
+    },
+    {
+      "severity": "none",
+      "scope": "Horizontal chart clipping and panning",
+      "statement": "Initial/right capture pairs visibly show the same outline at different horizontal positions while surrounding page content remains stationary. Right-position clipping of title beginnings and range badges is intentional within the frame. Recorded desktop range is 0–214 px and mobile range is 0–89 px. Position-setting for these captures was programmatic; keyboard panning is separately reported."
+    },
+    {
+      "severity": "informational",
+      "scope": "Chapter 28 modal background scroll",
+      "statement": "Both chapter 28 KJV captures have a different background scroll position from their chapter-opening image. Modal content correctly identifies chapter 28; the difference matches distinct recorded capture scroll positions. Original images are retained unchanged.",
+      "blocking": false
+    }
+  ],
+  "settlement_assessment": {
+    "source": "Owner capture_settlements and direct image observation",
+    "all_26_font_status_loaded": true,
+    "all_26_page_scroll_x_zero": true,
+    "visible_stop_images": "Both stop captures list decoded existing book-10-2-samuel.jpg with natural size 1672 × 941; the visible image portions are rendered.",
+    "visible_chart_images": "All four chart captures list decoded outline-09-1-samuel.svg with natural size 248 × 150; each actual SVG rendering is visible.",
+    "limit": "Loaded-font/decode metadata and stable-looking screenshots support the capture state; timing of the capture helper remains part of separate runner/provenance review."
+  },
+  "report_context_distinguished_from_visual_findings": {
+    "reports_assert": "Local-file offline Chrome execution; source/rendered chapter checks, return navigation, 24→25 and 25→24, no chapter 29 study, all 31 KJV chapters, study counts, keyboard panning, no browser/network errors and unchanged print-media dimensions.",
+    "visual_review_does_not_independently_prove": "Complete below-viewport chapter text, all 31 canonical chapters, every click outcome, source identity, network isolation, browser error absence, CSS percentage calculation or print-media dimensions.",
+    "exact_chart_geometry_source": "published-charts/samuel-chart-captures.json",
+    "measured_geometry": [
+      {
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        },
+        "positions": [
+          {
+            "position": "initial",
+            "scroll_left": 0,
+            "client_width": 1146,
+            "scroll_width": 1360,
+            "frame_left": 282,
+            "frame_right": 1428,
+            "image_width": 1359.796875,
+            "image_height": 822.953125,
+            "viewport_width": 1440
+          },
+          {
+            "position": "right",
+            "scroll_left": 214,
+            "client_width": 1146,
+            "scroll_width": 1360,
+            "frame_left": 282,
+            "frame_right": 1428,
+            "image_width": 1359.796875,
+            "image_height": 822.953125,
+            "viewport_width": 1440
+          }
+        ]
+      },
+      {
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "positions": [
+          {
+            "position": "initial",
+            "scroll_left": 0,
+            "client_width": 366,
+            "scroll_width": 455,
+            "frame_left": 12,
+            "frame_right": 378,
+            "image_width": 455,
+            "image_height": 275.359375,
+            "viewport_width": 390
+          },
+          {
+            "position": "right",
+            "scroll_left": 89,
+            "client_width": 366,
+            "scroll_width": 455,
+            "frame_left": 12,
+            "frame_right": 378,
+            "image_width": 455,
+            "image_height": 275.359375,
+            "viewport_width": 390
+          }
+        ]
+      }
+    ],
+    "keyboard_pan_as_reported": [
+      {
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        },
+        "keyboard_pan": {
+          "left": 10,
+          "frame": 1146,
+          "chart": 1360
+        },
+        "document_geometry": {
+          "viewport_width": 1440,
+          "document_width": 1440
+        }
+      },
+      {
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "keyboard_pan": {
+          "left": 6,
+          "frame": 366,
+          "chart": 455
+        },
+        "document_geometry": {
+          "viewport_width": 390,
+          "document_width": 390
+        }
+      }
+    ]
+  },
+  "preservation_and_limits": [
+    "All owner screenshots/reports are retained unmodified; this review is additive evidence.",
+    "Preserves PR #11 original discrepancy and stable supplement, and PR #12 corrected mobile-cover wording; this review does not reinterpret or replace those historical records.",
+    "No physical-device, touch-device, Safari, Firefox, PDF output or printed-page verification is claimed.",
+    "No new source/content acceptance is performed here. Previously accepted study content and existing reader bytes are not edited.",
+    "No acceptance of new artwork, proposed register entries, teacher series, PDF/release work, navigation work, maps/Visual Bible, historical deferred sources or private archives is implied.",
+    "Existing 2 Samuel book heading/art visible below the study boundary is not a new 2 Samuel 1 manuscript study. No chapter 29 work was performed.",
+    "Review is limited to the 26 listed original screenshots; remaining owner evidence is reviewed separately by the coordinator/other reviewers."
+  ],
+  "screenshots": [
+    {
+      "inspection_order": 1,
+      "filename": "published-samuel/1-samuel-chapter-index-1440.png",
+      "sha256": "b357a39def8ed6370e9a292be0e93c3e3eb668288f391bf4ebaf3334ecfdff93",
+      "bytes": 196171,
+      "width_px": 1440,
+      "height_px": 1000,
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "owner_report": "published-samuel/samuel-reader.json",
+      "report_identity_match": true,
+      "directly_inspected_original_png": true,
+      "inspection_method": "tools.view_image original absolute path, actual PNG emitted individually into reviewer visual context.",
+      "observation": "Directly viewed original PNG. Desktop sidebar, edition label, search and global/book navigation are readable. Main heading '1 Samuel, chapter by chapter' and availability text '28 of 31 chapter studies' are visible. All 28 chapter links appear in two columns, including chapters 24–28; no study links 29–31 are visible. Chapter 1 heading begins below the index. No overlapping or clipped index text.",
+      "finding": "PASS",
+      "limits": "The text links to all 31 KJV chapters; this screenshot alone does not establish their contents or click outcomes.",
+      "recorded_capture_settlement": {
+        "filename": "1-samuel-chapter-index-1440.png",
+        "scroll_x": 0,
+        "scroll_y": 1214986,
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        },
+        "images": [],
+        "font_status": "loaded"
+      }
+    },
+    {
+      "inspection_order": 2,
+      "filename": "published-samuel/1-samuel-chapter-24-1440.png",
+      "sha256": "79cd949b86f5af0ec0b796e0e835ed238cd320468d06335f4be6da267432759b",
+      "bytes": 208800,
+      "width_px": 1440,
+      "height_px": 1000,
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "owner_report": "published-samuel/samuel-reader.json",
+      "report_identity_match": true,
+      "directly_inspected_original_png": true,
+      "inspection_method": "tools.view_image original absolute path, actual PNG emitted individually into reviewer visual context.",
+      "observation": "Directly viewed original PNG. Chapter 24 title, complete-KJV link, six-row Reading map covering 24:1–22 and beginning of Exposition are readable in main column; fixed sidebar remains readable. Verse-range links wrap within their cells without overlap. The lower exposition continues beyond the viewport.",
+      "finding": "PASS",
+      "limits": "This chapter-opening capture identifies the chapter 24 side of the boundary; it does not visibly show the previous/next study controls or their click behavior.",
+      "recorded_capture_settlement": {
+        "filename": "1-samuel-chapter-24-1440.png",
+        "scroll_x": 0,
+        "scroll_y": 1399649,
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        },
+        "images": [],
+        "font_status": "loaded"
+      }
+    },
+    {
+      "inspection_order": 3,
+      "filename": "published-samuel/1-samuel-chapter-25-1440.png",
+      "sha256": "c513a8dcae2b7b6ec916641954e5ac8d77bf64e3a0845a0453ac9494766e3784",
+      "bytes": 173001,
+      "width_px": 1440,
+      "height_px": 1000,
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "owner_report": "published-samuel/samuel-reader.json",
+      "report_identity_match": true,
+      "directly_inspected_original_png": true,
+      "inspection_method": "tools.view_image original absolute path, actual PNG emitted individually into reviewer visual context.",
+      "observation": "Directly viewed original PNG. Chapter 25 heading wraps cleanly onto two lines. Complete-KJV link and all nine Reading-map rows spanning 25:1–44 are visible; Exposition heading begins at bottom. Table labels and wrapped verse links stay in their cells, with no overlap or horizontal page overflow.",
+      "finding": "PASS",
+      "limits": "This is the study opening; remaining exposition, questions and bottom study navigation lie below the viewport.",
+      "recorded_capture_settlement": {
+        "filename": "1-samuel-chapter-25-1440.png",
+        "scroll_x": 0,
+        "scroll_y": 1407887,
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        },
+        "images": [],
+        "font_status": "loaded"
+      }
+    },
+    {
+      "inspection_order": 4,
+      "filename": "published-samuel/1-samuel-25-kjv-1440.png",
+      "sha256": "eafe35516c54b125995579c49607f33d086987189ed47e4655bd1c31cc2c1085",
+      "bytes": 229464,
+      "width_px": 1440,
+      "height_px": 1000,
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "owner_report": "published-samuel/samuel-reader.json",
+      "report_identity_match": true,
+      "directly_inspected_original_png": true,
+      "inspection_method": "tools.view_image original absolute path, actual PNG emitted individually into reviewer visual context.",
+      "observation": "Directly viewed original PNG. Centered KJV dialog has readable '1 Samuel 25' title and chapter heading, unobstructed close control, dimmed study background and legible verse numbers/text. Verses 1–8 are visible and the next verse begins at the dialog's lower clipping boundary. Text wraps inside the dialog.",
+      "finding": "PASS",
+      "limits": "The dialog is vertically scrollable; this single image does not display all 44 verses or prove dismissal/scroll behavior.",
+      "recorded_capture_settlement": {
+        "filename": "1-samuel-25-kjv-1440.png",
+        "scroll_x": 0,
+        "scroll_y": 1407887,
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        },
+        "images": [],
+        "font_status": "loaded"
+      }
+    },
+    {
+      "inspection_order": 5,
+      "filename": "published-samuel/1-samuel-chapter-26-1440.png",
+      "sha256": "65b0126e5ff64271f3e4597ffaf37c4329bfd8fe85a20c9e375f105a8a8c29c0",
+      "bytes": 190776,
+      "width_px": 1440,
+      "height_px": 1000,
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "owner_report": "published-samuel/samuel-reader.json",
+      "report_identity_match": true,
+      "directly_inspected_original_png": true,
+      "inspection_method": "tools.view_image original absolute path, actual PNG emitted individually into reviewer visual context.",
+      "observation": "Directly viewed original PNG. Full chapter 26 title fits one line; complete-KJV link and seven Reading-map rows cover 26:1–25. Exposition and 'The pursuit begins again' subheading plus beginning paragraph appear below. Wrapped verse-range cells and main prose remain readable, with no collisions.",
+      "finding": "PASS",
+      "limits": "Long study continues below viewport; screenshot does not independently show all questions or bottom navigation.",
+      "recorded_capture_settlement": {
+        "filename": "1-samuel-chapter-26-1440.png",
+        "scroll_x": 0,
+        "scroll_y": 1416426,
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        },
+        "images": [],
+        "font_status": "loaded"
+      }
+    },
+    {
+      "inspection_order": 6,
+      "filename": "published-samuel/1-samuel-26-kjv-1440.png",
+      "sha256": "5e9adee2b515ca3e02dc98dd82282641b56f5f4f55d21864cde3ef855e9fef7f",
+      "bytes": 246129,
+      "width_px": 1440,
+      "height_px": 1000,
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "owner_report": "published-samuel/samuel-reader.json",
+      "report_identity_match": true,
+      "directly_inspected_original_png": true,
+      "inspection_method": "tools.view_image original absolute path, actual PNG emitted individually into reviewer visual context.",
+      "observation": "Directly viewed original PNG. Chapter 26 KJV dialog is centered, close control is clear and text wraps legibly. Verses 1–7 and start of verse 8 appear, with content clipped only at the dialog's lower scrolling boundary. Study and sidebar are visibly dimmed behind it.",
+      "finding": "PASS",
+      "limits": "Screenshot displays the opening part of the scrollable chapter, not all 25 verses or the tested dismissal/return sequence.",
+      "recorded_capture_settlement": {
+        "filename": "1-samuel-26-kjv-1440.png",
+        "scroll_x": 0,
+        "scroll_y": 1416426,
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        },
+        "images": [],
+        "font_status": "loaded"
+      }
+    },
+    {
+      "inspection_order": 7,
+      "filename": "published-samuel/1-samuel-chapter-27-1440.png",
+      "sha256": "01b4fa4c6952771c79b611baa82ee2be2d1a16e789e9634efc3e5f9e6948b2aa",
+      "bytes": 216628,
+      "width_px": 1440,
+      "height_px": 1000,
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "owner_report": "published-samuel/samuel-reader.json",
+      "report_identity_match": true,
+      "directly_inspected_original_png": true,
+      "inspection_method": "tools.view_image original absolute path, actual PNG emitted individually into reviewer visual context.",
+      "observation": "Directly viewed original PNG. Chapter 27 heading, complete-KJV link, all seven Reading-map rows spanning 27:1–12, Exposition heading and first exposition paragraph are readable. One-line title remains inside the main content edge; table and prose have clear spacing. Further prose continues at lower viewport edge.",
+      "finding": "PASS",
+      "limits": "Only the visible study opening is visually assessed; full study/questions and dynamic navigation require separate report evidence.",
+      "recorded_capture_settlement": {
+        "filename": "1-samuel-chapter-27-1440.png",
+        "scroll_x": 0,
+        "scroll_y": 1424663,
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        },
+        "images": [],
+        "font_status": "loaded"
+      }
+    },
+    {
+      "inspection_order": 8,
+      "filename": "published-samuel/1-samuel-27-kjv-1440.png",
+      "sha256": "3702bb77eead7fb9cf39ae5f8fc2ccc646e51a43696333e5c91e533b150ed136",
+      "bytes": 253334,
+      "width_px": 1440,
+      "height_px": 1000,
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "owner_report": "published-samuel/samuel-reader.json",
+      "report_identity_match": true,
+      "directly_inspected_original_png": true,
+      "inspection_method": "tools.view_image original absolute path, actual PNG emitted individually into reviewer visual context.",
+      "observation": "Directly viewed original PNG. Chapter 27 KJV dialog title, inner chapter heading, close control and verses 1–7 plus part of verse 8 are readable. The modal contains wrapped prose and dimmed background consistently with preceding chapters; lower continuation is clipped at the scrolling viewport.",
+      "finding": "PASS",
+      "limits": "Not all 12 verses appear in this single capture; full chapter text and dialog interactions are separately reported.",
+      "recorded_capture_settlement": {
+        "filename": "1-samuel-27-kjv-1440.png",
+        "scroll_x": 0,
+        "scroll_y": 1424663,
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        },
+        "images": [],
+        "font_status": "loaded"
+      }
+    },
+    {
+      "inspection_order": 9,
+      "filename": "published-samuel/1-samuel-chapter-28-1440.png",
+      "sha256": "400ec8ab009e97b43013e1decb919d685bac5340a32fac173f474847e42f90c5",
+      "bytes": 217834,
+      "width_px": 1440,
+      "height_px": 1000,
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "owner_report": "published-samuel/samuel-reader.json",
+      "report_identity_match": true,
+      "directly_inspected_original_png": true,
+      "inspection_method": "tools.view_image original absolute path, actual PNG emitted individually into reviewer visual context.",
+      "observation": "Directly viewed original PNG. Chapter 28 title, complete-KJV link, seven Reading-map rows spanning 28:1–25 and beginning Exposition are visible. Title fits within main area; table and introductory text are readable without overlap. Chapter 27:12 cross-reference is visible in prose.",
+      "finding": "PASS",
+      "limits": "Opening capture does not itself show stop-at 28 controls; those have a separate screenshot.",
+      "recorded_capture_settlement": {
+        "filename": "1-samuel-chapter-28-1440.png",
+        "scroll_x": 0,
+        "scroll_y": 1432811,
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        },
+        "images": [],
+        "font_status": "loaded"
+      }
+    },
+    {
+      "inspection_order": 10,
+      "filename": "published-samuel/1-samuel-study-stop-28-1440.png",
+      "sha256": "1166b9d0eafb42589869299b75f1224bd013358857fe907d650e764bd891dd57",
+      "bytes": 598876,
+      "width_px": 1440,
+      "height_px": 1000,
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "owner_report": "published-samuel/samuel-reader.json",
+      "report_identity_match": true,
+      "directly_inspected_original_png": true,
+      "inspection_method": "tools.view_image original absolute path, actual PNG emitted individually into reviewer visual context.",
+      "observation": "Directly viewed original PNG. Tail of questions 7–8, chapter 28 Source notes and bottom navigation are readable. Navigation shows only '← Chapter 27' at left and 'Chapter index' at right, with no next-chapter 29 study link. Source notes explicitly state this batch stops at 28. Existing '2 Samuel' book heading and upper portion of its book painting follow the divider below, visibly decoded.",
+      "finding": "PASS",
+      "limits": "The existing next-book heading/artwork is not a new 2 Samuel 1 study and is not accepted as new art by this review. Screenshot confirms visible stop controls, not their click behavior.",
+      "recorded_capture_settlement": {
+        "filename": "1-samuel-study-stop-28-1440.png",
+        "scroll_x": 0,
+        "scroll_y": 1440851,
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        },
+        "images": [
+          {
+            "src": "assets/paintings/book-10-2-samuel.jpg",
+            "complete": true,
+            "natural_width": 1672,
+            "natural_height": 941
+          }
+        ],
+        "font_status": "loaded"
+      }
+    },
+    {
+      "inspection_order": 11,
+      "filename": "published-samuel/1-samuel-28-kjv-1440.png",
+      "sha256": "607c27b0928f83360535bf434359ab54bb9adba133769c1c980724e69f6d1f24",
+      "bytes": 279497,
+      "width_px": 1440,
+      "height_px": 1000,
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "owner_report": "published-samuel/samuel-reader.json",
+      "report_identity_match": true,
+      "directly_inspected_original_png": true,
+      "inspection_method": "tools.view_image original absolute path, actual PNG emitted individually into reviewer visual context.",
+      "observation": "Directly viewed original PNG. Dialog correctly identifies 1 Samuel 28 and shows readable verses 1–7 plus the opening of verse 8. Close button is fully visible. Background is dimmed and positioned across the end of chapter 27/start of 28, while the modal's content remains chapter 28; this agrees with its separate capture scroll position.",
+      "finding": "PASS",
+      "limits": "The modal viewport shows only part of the 25-verse chapter. Background scroll position differs from the chapter 28-opening image and is recorded, not silently normalized.",
+      "recorded_capture_settlement": {
+        "filename": "1-samuel-28-kjv-1440.png",
+        "scroll_x": 0,
+        "scroll_y": 1432477,
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        },
+        "images": [],
+        "font_status": "loaded"
+      }
+    },
+    {
+      "inspection_order": 12,
+      "filename": "published-samuel/1-samuel-chapter-index-390.png",
+      "sha256": "cdba0f7f51cccd8987d15d98a108792a202ce65f40276687ba46c916a942a21b",
+      "bytes": 70500,
+      "width_px": 390,
+      "height_px": 844,
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "owner_report": "published-samuel/samuel-reader.json",
+      "report_identity_match": true,
+      "directly_inspected_original_png": true,
+      "inspection_method": "tools.view_image original absolute path, actual PNG emitted individually into reviewer visual context.",
+      "observation": "Directly viewed original PNG. Mobile chapter-index heading wraps over two lines; introductory text and '28 of 31 chapter studies' with Scripture-reader link are readable. A single-column list shows chapters 1–9 and most of chapter 10 at the bottom. Long titles wrap within 350 px content area without horizontal overflow.",
+      "finding": "PASS",
+      "limits": "The lower chapter links including 24–28 are below this viewport; their existence is not established from this screenshot alone. Sidebar/mobile header is outside this scrolled capture.",
+      "recorded_capture_settlement": {
+        "filename": "1-samuel-chapter-index-390.png",
+        "scroll_x": 0,
+        "scroll_y": 2417249,
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "images": [],
+        "font_status": "loaded"
+      }
+    },
+    {
+      "inspection_order": 13,
+      "filename": "published-samuel/1-samuel-chapter-24-390.png",
+      "sha256": "406a442bbaa6e0c13729080d143f55908a62c12b802f77b33fba2ec4a8ae1563",
+      "bytes": 77676,
+      "width_px": 390,
+      "height_px": 844,
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "owner_report": "published-samuel/samuel-reader.json",
+      "report_identity_match": true,
+      "directly_inspected_original_png": true,
+      "inspection_method": "tools.view_image original absolute path, actual PNG emitted individually into reviewer visual context.",
+      "observation": "Directly viewed original PNG. Chapter 24 label and three-line title are fully readable; complete-KJV link fits on one line. Reading map uses two columns with wrapped references and descriptions. Rows through 24:16–19 are fully visible; final 24:20–22 row continues at bottom. No text collision or horizontal page clipping.",
+      "finding": "PASS",
+      "limits": "Final table row continues beyond viewport. Chapter-opening capture does not show boundary navigation controls.",
+      "recorded_capture_settlement": {
+        "filename": "1-samuel-chapter-24-390.png",
+        "scroll_x": 0,
+        "scroll_y": 2810868,
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "images": [],
+        "font_status": "loaded"
+      }
+    },
+    {
+      "inspection_order": 14,
+      "filename": "published-samuel/1-samuel-chapter-25-390.png",
+      "sha256": "dbc02d593801d6cd81dc15e550d9c672c89749ba4bb0411f27869e580cb2fa9d",
+      "bytes": 76781,
+      "width_px": 390,
+      "height_px": 844,
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "owner_report": "published-samuel/samuel-reader.json",
+      "report_identity_match": true,
+      "directly_inspected_original_png": true,
+      "inspection_method": "tools.view_image original absolute path, actual PNG emitted individually into reviewer visual context.",
+      "observation": "Directly viewed original PNG. Chapter 25 label and four-line title fit the mobile column, followed by readable complete-KJV link and Reading-map heading. Rows 25:1 through 25:18–22 are fully readable;25:23–31 begins at bottom. Both table columns wrap naturally without overlap or horizontal overflow.",
+      "finding": "PASS",
+      "limits": "Remaining reading-map rows and study sections are below viewport; this capture does not visually establish full study length or bottom controls.",
+      "recorded_capture_settlement": {
+        "filename": "1-samuel-chapter-25-390.png",
+        "scroll_x": 0,
+        "scroll_y": 2828102,
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "images": [],
+        "font_status": "loaded"
+      }
+    },
+    {
+      "inspection_order": 15,
+      "filename": "published-samuel/1-samuel-25-kjv-390.png",
+      "sha256": "e5fb567b3455d21c2faf2ae0b3cdb752b2628a14e6d54ff3b8232f759466c9c2",
+      "bytes": 81603,
+      "width_px": 390,
+      "height_px": 844,
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "owner_report": "published-samuel/samuel-reader.json",
+      "report_identity_match": true,
+      "directly_inspected_original_png": true,
+      "inspection_method": "tools.view_image original absolute path, actual PNG emitted individually into reviewer visual context.",
+      "observation": "Directly viewed original PNG. Narrow KJV dialog fits within mobile viewport with side margins. Chapter 25 title and large close control are separated and readable. Verses 1–2 and part of 3 wrap legibly inside the dialog; background reading-map text is dimmed. Only the lower scroll boundary clips continuation.",
+      "finding": "PASS",
+      "limits": "The viewport shows an opening excerpt, not all 44 verses. Touch/physical-device behavior and dialog scrolling cannot be established from this still image.",
+      "recorded_capture_settlement": {
+        "filename": "1-samuel-25-kjv-390.png",
+        "scroll_x": 0,
+        "scroll_y": 2828102,
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "images": [],
+        "font_status": "loaded"
+      }
+    },
+    {
+      "inspection_order": 16,
+      "filename": "published-samuel/1-samuel-chapter-26-390.png",
+      "sha256": "307b523e812780240b78f70eb8e4ba7e9d06e6ccbc2a05abf0b4b967a90339d8",
+      "bytes": 79716,
+      "width_px": 390,
+      "height_px": 844,
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "owner_report": "published-samuel/samuel-reader.json",
+      "report_identity_match": true,
+      "directly_inspected_original_png": true,
+      "inspection_method": "tools.view_image original absolute path, actual PNG emitted individually into reviewer visual context.",
+      "observation": "Directly viewed original PNG. Chapter 26 title spans three clean lines. Complete-KJV link, Reading-map heading and table entries from 26:1–5 through 26:21–22 are readable, with the last visible row reaching the bottom edge. Reference and description columns stay distinct and fit the viewport.",
+      "finding": "PASS",
+      "limits": "Final 26:23–25 row and remaining study are below viewport; no claim that this opening image displays all study content.",
+      "recorded_capture_settlement": {
+        "filename": "1-samuel-chapter-26-390.png",
+        "scroll_x": 0,
+        "scroll_y": 2845867,
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "images": [],
+        "font_status": "loaded"
+      }
+    },
+    {
+      "inspection_order": 17,
+      "filename": "published-samuel/1-samuel-26-kjv-390.png",
+      "sha256": "c47c3515ff6e636b8e64d7c93d85ab1de54526f38cd579798298e796134c6e81",
+      "bytes": 83210,
+      "width_px": 390,
+      "height_px": 844,
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "owner_report": "published-samuel/samuel-reader.json",
+      "report_identity_match": true,
+      "directly_inspected_original_png": true,
+      "inspection_method": "tools.view_image original absolute path, actual PNG emitted individually into reviewer visual context.",
+      "observation": "Directly viewed original PNG. Chapter 26 modal and close button fit mobile viewport. Verses 1–3 are clearly visible; verse 4 extends to the bottom scrolling boundary, with its last line visible close to that edge. All lines wrap within the modal without overlap; background is dimmed.",
+      "finding": "PASS",
+      "limits": "Only the opening verses are visible; full 25-verse availability and scroll interaction are separate machine/report evidence.",
+      "recorded_capture_settlement": {
+        "filename": "1-samuel-26-kjv-390.png",
+        "scroll_x": 0,
+        "scroll_y": 2845867,
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "images": [],
+        "font_status": "loaded"
+      }
+    },
+    {
+      "inspection_order": 18,
+      "filename": "published-samuel/1-samuel-chapter-27-390.png",
+      "sha256": "06006694dff7ca03d4a6c32bfb7fad68316b589083a088fb1e25b5c732422bdc",
+      "bytes": 76125,
+      "width_px": 390,
+      "height_px": 844,
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "owner_report": "published-samuel/samuel-reader.json",
+      "report_identity_match": true,
+      "directly_inspected_original_png": true,
+      "inspection_method": "tools.view_image original absolute path, actual PNG emitted individually into reviewer visual context.",
+      "observation": "Directly viewed original PNG. Chapter 27 heading wraps into three readable lines. Complete-KJV link and Reading-map table fit the narrow content column. Rows through 27:10–11 are fully visible, with 27:12 starting at bottom; wrapped references and descriptions remain separated and legible.",
+      "finding": "PASS",
+      "limits": "Final row and subsequent study sections continue below viewport. This is a layout assessment of the visible opening, not full content or interaction acceptance.",
+      "recorded_capture_settlement": {
+        "filename": "1-samuel-chapter-27-390.png",
+        "scroll_x": 0,
+        "scroll_y": 2862768,
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "images": [],
+        "font_status": "loaded"
+      }
+    },
+    {
+      "inspection_order": 19,
+      "filename": "published-samuel/1-samuel-27-kjv-390.png",
+      "sha256": "cc28bcb44a6b56276f9dfdb652c84cee3f1beec04117b930e8945294a9e5c682",
+      "bytes": 81436,
+      "width_px": 390,
+      "height_px": 844,
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "owner_report": "published-samuel/samuel-reader.json",
+      "report_identity_match": true,
+      "directly_inspected_original_png": true,
+      "inspection_method": "tools.view_image original absolute path, actual PNG emitted individually into reviewer visual context.",
+      "observation": "Directly viewed original PNG. Chapter 27 dialog has clear title, inner chapter heading and unobstructed close button. Verses 1–2 and part of 3 are visible, with serif text and italicized supplied words legible. Modal fits its side margins; continuation clips at the bottom scrolling edge.",
+      "finding": "PASS",
+      "limits": "Does not show all 12 verses or prove physical-device behavior; full chapter and dialog navigation are separate from still-image review.",
+      "recorded_capture_settlement": {
+        "filename": "1-samuel-27-kjv-390.png",
+        "scroll_x": 0,
+        "scroll_y": 2862768,
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "images": [],
+        "font_status": "loaded"
+      }
+    },
+    {
+      "inspection_order": 20,
+      "filename": "published-samuel/1-samuel-chapter-28-390.png",
+      "sha256": "3fee26ddeb94063df529bc1566425306ff06529110bfb1ee240f47c6532d5e0d",
+      "bytes": 78150,
+      "width_px": 390,
+      "height_px": 844,
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "owner_report": "published-samuel/samuel-reader.json",
+      "report_identity_match": true,
+      "directly_inspected_original_png": true,
+      "inspection_method": "tools.view_image original absolute path, actual PNG emitted individually into reviewer visual context.",
+      "observation": "Directly viewed original PNG. Chapter 28 label and three-line title fit the mobile width. Complete-KJV link, Reading-map header and six rows through 28:19 are readable. References wrap within their column; descriptions have adequate separation and no horizontal overflow.",
+      "finding": "PASS",
+      "limits": "Final 28:20–25 table row and the rest of the study lie below the viewport; stop navigation has its own separate capture.",
+      "recorded_capture_settlement": {
+        "filename": "1-samuel-chapter-28-390.png",
+        "scroll_x": 0,
+        "scroll_y": 2880007,
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "images": [],
+        "font_status": "loaded"
+      }
+    },
+    {
+      "inspection_order": 21,
+      "filename": "published-samuel/1-samuel-study-stop-28-390.png",
+      "sha256": "8bfdf1ed7b61f2617703b5ac572d892755112f35d8a74175869e610897ffa1bd",
+      "bytes": 170395,
+      "width_px": 390,
+      "height_px": 844,
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "owner_report": "published-samuel/samuel-reader.json",
+      "report_identity_match": true,
+      "directly_inspected_original_png": true,
+      "inspection_method": "tools.view_image original absolute path, actual PNG emitted individually into reviewer visual context.",
+      "observation": "Directly viewed original PNG. End of chapter 28 Source notes is readable and explicitly states the batch stops at 28 and chapter 29 has not been drafted. The navigation row fits mobile width with only '← Chapter 27' and 'Chapter index'; no next 29 link appears. Existing 2 Samuel book heading and upper painting portion are visible after the divider, without blank/unloaded artwork.",
+      "finding": "PASS",
+      "limits": "Image shows the stop control row but not navigation click outcomes. Existing 2 Samuel book material is outside new-study scope; no new 2 Samuel 1 or artwork acceptance is implied.",
+      "recorded_capture_settlement": {
+        "filename": "1-samuel-study-stop-28-390.png",
+        "scroll_x": 0,
+        "scroll_y": 2897545,
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "images": [
+          {
+            "src": "assets/paintings/book-10-2-samuel.jpg",
+            "complete": true,
+            "natural_width": 1672,
+            "natural_height": 941
+          }
+        ],
+        "font_status": "loaded"
+      }
+    },
+    {
+      "inspection_order": 22,
+      "filename": "published-samuel/1-samuel-28-kjv-390.png",
+      "sha256": "c9592359e99a20af8de887ddd678feb622eae13c4ba8b2bef16279b23c7f4e07",
+      "bytes": 92179,
+      "width_px": 390,
+      "height_px": 844,
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "owner_report": "published-samuel/samuel-reader.json",
+      "report_identity_match": true,
+      "directly_inspected_original_png": true,
+      "inspection_method": "tools.view_image original absolute path, actual PNG emitted individually into reviewer visual context.",
+      "observation": "Directly viewed original PNG. Chapter 28 KJV modal title/heading and close control are readable and correctly positioned. Verses 1–2 and part of 3 fit the narrow text column with natural wrapping; lower text continues at the scrolling boundary. Background is dimmed and scrolled differently from chapter 28 opening, as also recorded in settlement data.",
+      "finding": "PASS",
+      "limits": "The image shows only an opening excerpt of 25 verses. Background scroll difference is retained as captured; no still-image claim of full text, scrolling, dismissal or physical-device verification.",
+      "recorded_capture_settlement": {
+        "filename": "1-samuel-28-kjv-390.png",
+        "scroll_x": 0,
+        "scroll_y": 2879813,
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "images": [],
+        "font_status": "loaded"
+      }
+    },
+    {
+      "inspection_order": 23,
+      "filename": "published-charts/1-samuel-chart-initial-1440.png",
+      "sha256": "7f5045fee86457b1a6017f7025498f4c9b5c3bb33d09d1e7913ea84be161a9cd",
+      "bytes": 133033,
+      "width_px": 1440,
+      "height_px": 1000,
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "owner_report": "published-charts/samuel-chart-captures.json",
+      "report_identity_match": true,
+      "directly_inspected_original_png": true,
+      "inspection_method": "tools.view_image original absolute path, actual PNG emitted individually into reviewer visual context.",
+      "observation": "Directly viewed original PNG. Desktop Structure section shows the existing '1 Samuel at a glance' outline with all six range badges 1–7,8–12,13–15,16–20,21–26,27–31 and their readable descriptions. Initial left position displays the left edge; enlarged chart extends beyond the horizontal frame's right edge while the page/sidebar remain aligned. Caption is visible below.",
+      "finding": "PASS",
+      "limits": "This is the existing whole-book outline, not newly accepted chapter artwork or studies 29–31. Exact 130% sizing and scroll range are measurements from separate runtime report; still image shows the enlarged, framed presentation.",
+      "recorded_capture_settlement": {
+        "filename": "1-samuel-chart-initial-1440.png",
+        "scroll_x": 0,
+        "scroll_y": 1212096,
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        },
+        "images": [
+          {
+            "src": "assets/outline-09-1-samuel.svg",
+            "complete": true,
+            "natural_width": 248,
+            "natural_height": 150
+          }
+        ],
+        "font_status": "loaded"
+      },
+      "recorded_chart_geometry": {
+        "position": "initial",
+        "scroll_left": 0,
+        "client_width": 1146,
+        "scroll_width": 1360,
+        "frame_left": 282,
+        "frame_right": 1428,
+        "image_width": 1359.796875,
+        "image_height": 822.953125,
+        "viewport_width": 1440
+      }
+    },
+    {
+      "inspection_order": 24,
+      "filename": "published-charts/1-samuel-chart-right-1440.png",
+      "sha256": "dc26dff4cfad3400bff8c4e874e5c698984355a3a0f857d46c67305756155a72",
+      "bytes": 122572,
+      "width_px": 1440,
+      "height_px": 1000,
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "owner_report": "published-charts/samuel-chart-captures.json",
+      "report_identity_match": true,
+      "directly_inspected_original_png": true,
+      "inspection_method": "tools.view_image original absolute path, actual PNG emitted individually into reviewer visual context.",
+      "observation": "Directly viewed original PNG. Same desktop outline is shifted to its right edge: rounded right ends and all six descriptions are visible, while the title beginning and range badges are clipped at the left frame edge. Sidebar, Structure heading and caption stay in place. The pair visibly demonstrates different horizontal chart positions with the containing page stationary.",
+      "finding": "PASS",
+      "limits": "Left-edge clipping is expected at the recorded right-panned position, not missing source content. This capture position was set programmatically; keyboard-panning execution is separately reported.",
+      "recorded_capture_settlement": {
+        "filename": "1-samuel-chart-right-1440.png",
+        "scroll_x": 0,
+        "scroll_y": 1212096,
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        },
+        "images": [
+          {
+            "src": "assets/outline-09-1-samuel.svg",
+            "complete": true,
+            "natural_width": 248,
+            "natural_height": 150
+          }
+        ],
+        "font_status": "loaded"
+      },
+      "recorded_chart_geometry": {
+        "position": "right",
+        "scroll_left": 214,
+        "client_width": 1146,
+        "scroll_width": 1360,
+        "frame_left": 282,
+        "frame_right": 1428,
+        "image_width": 1359.796875,
+        "image_height": 822.953125,
+        "viewport_width": 1440
+      }
+    },
+    {
+      "inspection_order": 25,
+      "filename": "published-charts/1-samuel-chart-initial-390.png",
+      "sha256": "56807e8f4b8266b51a6de025ad400a2d4d897b99f3756d2bd2cf62135ea887f8",
+      "bytes": 78301,
+      "width_px": 390,
+      "height_px": 844,
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "owner_report": "published-charts/samuel-chart-captures.json",
+      "report_identity_match": true,
+      "directly_inspected_original_png": true,
+      "inspection_method": "tools.view_image original absolute path, actual PNG emitted individually into reviewer visual context.",
+      "observation": "Directly viewed original PNG. Mobile Structure section shows the existing outline at its initial left position, including title, all six range badges and the descriptions visible in the framed crop; caption and following Prophecy-and-Messianic-passages heading/table begin below. Chart remains inside its horizontal frame and does not force page overflow. The outline's text is substantially smaller than surrounding body text but no label collisions, blank image or broken rendering are visible.",
+      "finding": "PASS_WITH_SIZE_OBSERVATION",
+      "limits": "Compact chart labels are small at 390 px and may require zoom for comfortable reading. This records the existing shared sizing presentation, not a claim of large-print accessibility. The enlarged chart's right portion is outside the initial frame; exact 455 px width and 130% sizing come from runtime measurements.",
+      "recorded_capture_settlement": {
+        "filename": "1-samuel-chart-initial-390.png",
+        "scroll_x": 0,
+        "scroll_y": 2412871,
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "images": [
+          {
+            "src": "assets/outline-09-1-samuel.svg",
+            "complete": true,
+            "natural_width": 248,
+            "natural_height": 150
+          }
+        ],
+        "font_status": "loaded"
+      },
+      "recorded_chart_geometry": {
+        "position": "initial",
+        "scroll_left": 0,
+        "client_width": 366,
+        "scroll_width": 455,
+        "frame_left": 12,
+        "frame_right": 378,
+        "image_width": 455,
+        "image_height": 275.359375,
+        "viewport_width": 390
+      }
+    },
+    {
+      "inspection_order": 26,
+      "filename": "published-charts/1-samuel-chart-right-390.png",
+      "sha256": "c86c406299050f47cb9e4c2d68de834435174b0c17961511ae76c93fe278afd7",
+      "bytes": 74552,
+      "width_px": 390,
+      "height_px": 844,
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "owner_report": "published-charts/samuel-chart-captures.json",
+      "report_identity_match": true,
+      "directly_inspected_original_png": true,
+      "inspection_method": "tools.view_image original absolute path, actual PNG emitted individually into reviewer visual context.",
+      "observation": "Directly viewed original PNG. Mobile outline is shifted to the right edge; complete right ends and all six descriptions are visible while range badges/title beginning are outside the left frame edge. Surrounding paragraphs, Structure heading, caption and following section remain in the same page position. Small chart lettering is consistent with the initial mobile capture and remains free of overlap.",
+      "finding": "PASS_WITH_SIZE_OBSERVATION",
+      "limits": "Expected horizontal clipping at a recorded right-panned position. Compact labels may require zoom for comfort; no claim of physical-device gestures or large-print accessibility. Screenshot pairing demonstrates differing positions, while keyboard pan execution is separate report evidence.",
+      "recorded_capture_settlement": {
+        "filename": "1-samuel-chart-right-390.png",
+        "scroll_x": 0,
+        "scroll_y": 2412871,
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "images": [
+          {
+            "src": "assets/outline-09-1-samuel.svg",
+            "complete": true,
+            "natural_width": 248,
+            "natural_height": 150
+          }
+        ],
+        "font_status": "loaded"
+      },
+      "recorded_chart_geometry": {
+        "position": "right",
+        "scroll_left": 89,
+        "client_width": 366,
+        "scroll_width": 455,
+        "frame_left": 12,
+        "frame_right": 378,
+        "image_width": 455,
+        "image_height": 275.359375,
+        "viewport_width": 390
+      }
+    }
+  ]
+}

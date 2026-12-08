@@ -1,0 +1,1845 @@
+{
+  "status": "PASS",
+  "script_author": "/root/reader_auditor",
+  "execution_operator": "owner-run macOS verification",
+  "independent_review_status": "PENDING_SEPARATE_EVIDENCE_AND_SCREENSHOT_REVIEW",
+  "scope": "1 Samuel 1–28 access through both indexes, complete KJV chapters, 24/25 boundary, stop at 28, all 31 canonical chapters, exact study-count metadata, keyboard chart panning and unchanged print sizes.",
+  "method": "Actual local file with offline Google Chrome contexts at desktop 1440×1000 and mobile 390×844; UI clicks and exact rendered verse text comparison.",
+  "qa_script_sha256": "f5c2faaee1e1a01130ac22d820fe2f7ca642013b5fffa679b021f157dad2048b",
+  "playwright_version": "1.62.1",
+  "tested_head": "ec7c08355ece901a23327d09c8dcba411e83a8ea",
+  "tested_tree": "7461c22bfe5584722844805b60f3eeda7d9cb5fe",
+  "worktree_status": "",
+  "input_sha256": {
+    "index.html": "f7ee2cbb32c08fb4cefb6da0f16b1e1fec001b964f29fe6ac7ae637927001468",
+    "manifest.json": "eef1304041d445808e7b8d510b2983380e88f26f87c442bcd80910009a516670",
+    "docs/CHAPTER-STUDIES.md": "75ea2ed82118d4a62c4d89a67f8d6e3157394f47be0e3e47552caea70651a71e",
+    "source/data/edition-config.json": "ea2c37da91d4de4c85de7ba4789946d644fc063daeab005a36d99ae333ed5f06",
+    "source/data/books.json": "0edb410af10695b8d971415fd9e29c9bb65198dac90e79208758c1e2196e006f",
+    "source/data/reading-plan.json": "0047e5c12282a9a65417397d4794ff38fd5c32f3963ad4f2a23be39161ec7bfe",
+    "assets/guide-data.js": "8846386546dc411518823881f14648ebee00ad834cf207c7c1f866d2b460ecb9",
+    "assets/app.js": "d1272a6f1bf2013af78d3c5514268b4c5cac4285f84e3f878beb4ae9e731068c",
+    "assets/style.css": "990ded62b274ed9bf78801abd2380a0e16e95c2857981c1a1f957e07a61523fe",
+    "assets/kjv-data.js": "bb35796b232a41e23c8e323092873a45889063383ce5d44ebc70a34d4b20e26d",
+    "source/scripts/chart-figure.mjs": "bc291a9f1ee57602bac1e712e481aa8dbead42e5db332236e125397898b539b4",
+    "source/1-samuel-chapters/01.md": "216d0f0242ea254066a60256887a08d02be77d6607477acad7fa36368e982935",
+    "source/1-samuel-chapters/02.md": "e35ad3cca571c75be63e233dd804444f2e89f35f8d2c4a918e52de5964da760e",
+    "source/1-samuel-chapters/03.md": "8a4cdada218eb1be54a7b34ce1caad4703451eb233a6e91ac7054ae178a00f16",
+    "source/1-samuel-chapters/04.md": "178672996a49250f632491b2aaba32c359287c81497f018c0d8bc3401e6bd8a6",
+    "source/1-samuel-chapters/05.md": "680a5be7de4ce62bc72ed4b120517073d6cad7f294233c0c8946ff78ea71f96d",
+    "source/1-samuel-chapters/06.md": "3dd2a26dd24d60b519983b657d6b976cbf9fba6d4dd7b5dc4b7e09f5b1680f5c",
+    "source/1-samuel-chapters/07.md": "dea559c5bbd85c197b1ae962d5ffacf8cbd648fb070d9dc4b6d94443d566c281",
+    "source/1-samuel-chapters/08.md": "b7d5f805a30b5dff7173ef1a959845350e2d69f6e6877ad1ac88cab5f745e48a",
+    "source/1-samuel-chapters/09.md": "4f67f1575ccabe5215fe873263f662925e7218a32d23c181f5da8391b65b9207",
+    "source/1-samuel-chapters/10.md": "1686e7bfa28053c47c87db3c9f86df3b2c4f81aea5e1eff5016f6537b2845c9a",
+    "source/1-samuel-chapters/11.md": "2b6aae112695cd4beb854b3315430fbfa1a92a24c9ec07cf641300c5482b96b2",
+    "source/1-samuel-chapters/12.md": "12dbcadb9611e41d951875f70b23a7f1a84029e266cdafcb602454ac5881bdb6",
+    "source/1-samuel-chapters/13.md": "73a9e1a243d4d00de451f338986da3ca3974564ac24ac4c723db5e49ea9bdb9b",
+    "source/1-samuel-chapters/14.md": "79139902c64742351da02019ac47c32cc38bbe5c09f05e5d410b264c430995ad",
+    "source/1-samuel-chapters/15.md": "c28f72d07f6abe4acf66064dcf37d82eccc57c29b46d3a743e992bc37b4ac85f",
+    "source/1-samuel-chapters/16.md": "9d9b081ab44e8e8cc35c2bad4aff70669be1f4c31640b381bd95c650bbe3f9cc",
+    "source/1-samuel-chapters/17.md": "84c29ae0de072006b1466440ba2f0c9edbe529ce7996be80783c062604afc274",
+    "source/1-samuel-chapters/18.md": "08960f1988dcc73d3a1d0dbf128ba995c7953487f68d3e80144d60ca0905e4f6",
+    "source/1-samuel-chapters/19.md": "d5f473c80e2638f15303c56956eaec25663e812f15cb43e682a0aec52fce2df5",
+    "source/1-samuel-chapters/20.md": "363852a612e377c713097a6af9a7d581bba4a4d2db8e3a2c211eeb3b55aa576f",
+    "source/1-samuel-chapters/21.md": "e81eb608810c224aeb479a014bfe091b5f44f4155cee6a1868ee9ea85a38af44",
+    "source/1-samuel-chapters/22.md": "3b0a3f581b5e6ad918d8074a89041077cf7ebe40cf230205d2516891bff84b02",
+    "source/1-samuel-chapters/23.md": "9486e6bfb4531263dccb3917ff7e3ee9af8f650a3bb1d06ba94725b8469837b7",
+    "source/1-samuel-chapters/24.md": "d76e1609a6c22fdbffef6f77577f174e60974f8ecf64f5c5347cf22d523f3c6f",
+    "source/1-samuel-chapters/25.md": "445dfce0018a8bc5264d7a3514f1b193757b784316cae683d896960b3d8c71c6",
+    "source/1-samuel-chapters/26.md": "a9fc6f5a5cc6f415852755991807fb33c31bea2150087ef0c748d09537546ac7",
+    "source/1-samuel-chapters/27.md": "96e15ca6c362b49c2ae26811a3546aeb84e8d8b3eff66ff22724195c40b745a6",
+    "source/1-samuel-chapters/28.md": "f70bb2b74bba9b4b81a3a73c263569470c2aa31a1f3a9e3c54ea9095eec3ef3e"
+  },
+  "preserved_files": [
+    {
+      "file": "source/data/TEXT-PCE.txt",
+      "sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5",
+      "result": "PASS"
+    },
+    {
+      "file": "assets/kjv-data.js",
+      "sha256": "bb35796b232a41e23c8e323092873a45889063383ce5d44ebc70a34d4b20e26d",
+      "result": "PASS"
+    },
+    {
+      "file": "source/scripts/chart-figure.mjs",
+      "sha256": "bc291a9f1ee57602bac1e712e481aa8dbead42e5db332236e125397898b539b4",
+      "result": "PASS"
+    },
+    {
+      "file": "assets/style.css",
+      "sha256": "990ded62b274ed9bf78801abd2380a0e16e95c2857981c1a1f957e07a61523fe",
+      "result": "PASS"
+    },
+    {
+      "file": "source/1-samuel-chapters/01.md",
+      "sha256": "216d0f0242ea254066a60256887a08d02be77d6607477acad7fa36368e982935",
+      "result": "PASS"
+    },
+    {
+      "file": "source/1-samuel-chapters/02.md",
+      "sha256": "e35ad3cca571c75be63e233dd804444f2e89f35f8d2c4a918e52de5964da760e",
+      "result": "PASS"
+    },
+    {
+      "file": "source/1-samuel-chapters/03.md",
+      "sha256": "8a4cdada218eb1be54a7b34ce1caad4703451eb233a6e91ac7054ae178a00f16",
+      "result": "PASS"
+    },
+    {
+      "file": "source/1-samuel-chapters/04.md",
+      "sha256": "178672996a49250f632491b2aaba32c359287c81497f018c0d8bc3401e6bd8a6",
+      "result": "PASS"
+    },
+    {
+      "file": "source/1-samuel-chapters/05.md",
+      "sha256": "680a5be7de4ce62bc72ed4b120517073d6cad7f294233c0c8946ff78ea71f96d",
+      "result": "PASS"
+    },
+    {
+      "file": "source/1-samuel-chapters/06.md",
+      "sha256": "3dd2a26dd24d60b519983b657d6b976cbf9fba6d4dd7b5dc4b7e09f5b1680f5c",
+      "result": "PASS"
+    },
+    {
+      "file": "source/1-samuel-chapters/07.md",
+      "sha256": "dea559c5bbd85c197b1ae962d5ffacf8cbd648fb070d9dc4b6d94443d566c281",
+      "result": "PASS"
+    },
+    {
+      "file": "source/1-samuel-chapters/08.md",
+      "sha256": "b7d5f805a30b5dff7173ef1a959845350e2d69f6e6877ad1ac88cab5f745e48a",
+      "result": "PASS"
+    },
+    {
+      "file": "source/1-samuel-chapters/09.md",
+      "sha256": "4f67f1575ccabe5215fe873263f662925e7218a32d23c181f5da8391b65b9207",
+      "result": "PASS"
+    },
+    {
+      "file": "source/1-samuel-chapters/10.md",
+      "sha256": "1686e7bfa28053c47c87db3c9f86df3b2c4f81aea5e1eff5016f6537b2845c9a",
+      "result": "PASS"
+    },
+    {
+      "file": "source/1-samuel-chapters/11.md",
+      "sha256": "2b6aae112695cd4beb854b3315430fbfa1a92a24c9ec07cf641300c5482b96b2",
+      "result": "PASS"
+    },
+    {
+      "file": "source/1-samuel-chapters/12.md",
+      "sha256": "12dbcadb9611e41d951875f70b23a7f1a84029e266cdafcb602454ac5881bdb6",
+      "result": "PASS"
+    },
+    {
+      "file": "source/1-samuel-chapters/13.md",
+      "sha256": "73a9e1a243d4d00de451f338986da3ca3974564ac24ac4c723db5e49ea9bdb9b",
+      "result": "PASS"
+    },
+    {
+      "file": "source/1-samuel-chapters/14.md",
+      "sha256": "79139902c64742351da02019ac47c32cc38bbe5c09f05e5d410b264c430995ad",
+      "result": "PASS"
+    },
+    {
+      "file": "source/1-samuel-chapters/15.md",
+      "sha256": "c28f72d07f6abe4acf66064dcf37d82eccc57c29b46d3a743e992bc37b4ac85f",
+      "result": "PASS"
+    },
+    {
+      "file": "source/1-samuel-chapters/16.md",
+      "sha256": "9d9b081ab44e8e8cc35c2bad4aff70669be1f4c31640b381bd95c650bbe3f9cc",
+      "result": "PASS"
+    },
+    {
+      "file": "source/1-samuel-chapters/17.md",
+      "sha256": "84c29ae0de072006b1466440ba2f0c9edbe529ce7996be80783c062604afc274",
+      "result": "PASS"
+    },
+    {
+      "file": "source/1-samuel-chapters/18.md",
+      "sha256": "08960f1988dcc73d3a1d0dbf128ba995c7953487f68d3e80144d60ca0905e4f6",
+      "result": "PASS"
+    },
+    {
+      "file": "source/1-samuel-chapters/19.md",
+      "sha256": "d5f473c80e2638f15303c56956eaec25663e812f15cb43e682a0aec52fce2df5",
+      "result": "PASS"
+    },
+    {
+      "file": "source/1-samuel-chapters/20.md",
+      "sha256": "363852a612e377c713097a6af9a7d581bba4a4d2db8e3a2c211eeb3b55aa576f",
+      "result": "PASS"
+    },
+    {
+      "file": "source/1-samuel-chapters/21.md",
+      "sha256": "e81eb608810c224aeb479a014bfe091b5f44f4155cee6a1868ee9ea85a38af44",
+      "result": "PASS"
+    },
+    {
+      "file": "source/1-samuel-chapters/22.md",
+      "sha256": "3b0a3f581b5e6ad918d8074a89041077cf7ebe40cf230205d2516891bff84b02",
+      "result": "PASS"
+    },
+    {
+      "file": "source/1-samuel-chapters/23.md",
+      "sha256": "9486e6bfb4531263dccb3917ff7e3ee9af8f650a3bb1d06ba94725b8469837b7",
+      "result": "PASS"
+    },
+    {
+      "file": "source/1-samuel-chapters/24.md",
+      "sha256": "d76e1609a6c22fdbffef6f77577f174e60974f8ecf64f5c5347cf22d523f3c6f",
+      "result": "PASS"
+    }
+  ],
+  "screenshots": [
+    {
+      "filename": "1-samuel-chapter-index-1440.png",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "sha256": "b357a39def8ed6370e9a292be0e93c3e3eb668288f391bf4ebaf3334ecfdff93"
+    },
+    {
+      "filename": "1-samuel-chapter-24-1440.png",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "sha256": "79cd949b86f5af0ec0b796e0e835ed238cd320468d06335f4be6da267432759b"
+    },
+    {
+      "filename": "1-samuel-chapter-25-1440.png",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "sha256": "c513a8dcae2b7b6ec916641954e5ac8d77bf64e3a0845a0453ac9494766e3784"
+    },
+    {
+      "filename": "1-samuel-25-kjv-1440.png",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "sha256": "eafe35516c54b125995579c49607f33d086987189ed47e4655bd1c31cc2c1085"
+    },
+    {
+      "filename": "1-samuel-chapter-26-1440.png",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "sha256": "65b0126e5ff64271f3e4597ffaf37c4329bfd8fe85a20c9e375f105a8a8c29c0"
+    },
+    {
+      "filename": "1-samuel-26-kjv-1440.png",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "sha256": "5e9adee2b515ca3e02dc98dd82282641b56f5f4f55d21864cde3ef855e9fef7f"
+    },
+    {
+      "filename": "1-samuel-chapter-27-1440.png",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "sha256": "01b4fa4c6952771c79b611baa82ee2be2d1a16e789e9634efc3e5f9e6948b2aa"
+    },
+    {
+      "filename": "1-samuel-27-kjv-1440.png",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "sha256": "3702bb77eead7fb9cf39ae5f8fc2ccc646e51a43696333e5c91e533b150ed136"
+    },
+    {
+      "filename": "1-samuel-chapter-28-1440.png",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "sha256": "400ec8ab009e97b43013e1decb919d685bac5340a32fac173f474847e42f90c5"
+    },
+    {
+      "filename": "1-samuel-study-stop-28-1440.png",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "sha256": "1166b9d0eafb42589869299b75f1224bd013358857fe907d650e764bd891dd57"
+    },
+    {
+      "filename": "1-samuel-28-kjv-1440.png",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "sha256": "607c27b0928f83360535bf434359ab54bb9adba133769c1c980724e69f6d1f24"
+    },
+    {
+      "filename": "1-samuel-chapter-index-390.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "sha256": "cdba0f7f51cccd8987d15d98a108792a202ce65f40276687ba46c916a942a21b"
+    },
+    {
+      "filename": "1-samuel-chapter-24-390.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "sha256": "406a442bbaa6e0c13729080d143f55908a62c12b802f77b33fba2ec4a8ae1563"
+    },
+    {
+      "filename": "1-samuel-chapter-25-390.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "sha256": "dbc02d593801d6cd81dc15e550d9c672c89749ba4bb0411f27869e580cb2fa9d"
+    },
+    {
+      "filename": "1-samuel-25-kjv-390.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "sha256": "e5fb567b3455d21c2faf2ae0b3cdb752b2628a14e6d54ff3b8232f759466c9c2"
+    },
+    {
+      "filename": "1-samuel-chapter-26-390.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "sha256": "307b523e812780240b78f70eb8e4ba7e9d06e6ccbc2a05abf0b4b967a90339d8"
+    },
+    {
+      "filename": "1-samuel-26-kjv-390.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "sha256": "c47c3515ff6e636b8e64d7c93d85ab1de54526f38cd579798298e796134c6e81"
+    },
+    {
+      "filename": "1-samuel-chapter-27-390.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "sha256": "06006694dff7ca03d4a6c32bfb7fad68316b589083a088fb1e25b5c732422bdc"
+    },
+    {
+      "filename": "1-samuel-27-kjv-390.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "sha256": "cc28bcb44a6b56276f9dfdb652c84cee3f1beec04117b930e8945294a9e5c682"
+    },
+    {
+      "filename": "1-samuel-chapter-28-390.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "sha256": "3fee26ddeb94063df529bc1566425306ff06529110bfb1ee240f47c6532d5e0d"
+    },
+    {
+      "filename": "1-samuel-study-stop-28-390.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "sha256": "8bfdf1ed7b61f2617703b5ac572d892755112f35d8a74175869e610897ffa1bd"
+    },
+    {
+      "filename": "1-samuel-28-kjv-390.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "sha256": "c9592359e99a20af8de887ddd678feb622eae13c4ba8b2bef16279b23c7f4e07"
+    }
+  ],
+  "viewports": [
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "studies": [
+        {
+          "chapter": 1,
+          "verses": 28,
+          "questions": 8,
+          "complete_text_match": true,
+          "navigation": [
+            "#1-samuel-chapter-index",
+            "#1-samuel-chapter-2"
+          ],
+          "result": "PASS"
+        },
+        {
+          "chapter": 2,
+          "verses": 36,
+          "questions": 8,
+          "complete_text_match": true,
+          "navigation": [
+            "#1-samuel-chapter-1",
+            "#1-samuel-chapter-index",
+            "#1-samuel-chapter-3"
+          ],
+          "result": "PASS"
+        },
+        {
+          "chapter": 3,
+          "verses": 21,
+          "questions": 8,
+          "complete_text_match": true,
+          "navigation": [
+            "#1-samuel-chapter-2",
+            "#1-samuel-chapter-index",
+            "#1-samuel-chapter-4"
+          ],
+          "result": "PASS"
+        },
+        {
+          "chapter": 4,
+          "verses": 22,
+          "questions": 8,
+          "complete_text_match": true,
+          "navigation": [
+            "#1-samuel-chapter-3",
+            "#1-samuel-chapter-index",
+            "#1-samuel-chapter-5"
+          ],
+          "result": "PASS"
+        },
+        {
+          "chapter": 5,
+          "verses": 12,
+          "questions": 8,
+          "complete_text_match": true,
+          "navigation": [
+            "#1-samuel-chapter-4",
+            "#1-samuel-chapter-index",
+            "#1-samuel-chapter-6"
+          ],
+          "result": "PASS"
+        },
+        {
+          "chapter": 6,
+          "verses": 21,
+          "questions": 8,
+          "complete_text_match": true,
+          "navigation": [
+            "#1-samuel-chapter-5",
+            "#1-samuel-chapter-index",
+            "#1-samuel-chapter-7"
+          ],
+          "result": "PASS"
+        },
+        {
+          "chapter": 7,
+          "verses": 17,
+          "questions": 8,
+          "complete_text_match": true,
+          "navigation": [
+            "#1-samuel-chapter-6",
+            "#1-samuel-chapter-index",
+            "#1-samuel-chapter-8"
+          ],
+          "result": "PASS"
+        },
+        {
+          "chapter": 8,
+          "verses": 22,
+          "questions": 8,
+          "complete_text_match": true,
+          "navigation": [
+            "#1-samuel-chapter-7",
+            "#1-samuel-chapter-index",
+            "#1-samuel-chapter-9"
+          ],
+          "result": "PASS"
+        },
+        {
+          "chapter": 9,
+          "verses": 27,
+          "questions": 8,
+          "complete_text_match": true,
+          "navigation": [
+            "#1-samuel-chapter-8",
+            "#1-samuel-chapter-index",
+            "#1-samuel-chapter-10"
+          ],
+          "result": "PASS"
+        },
+        {
+          "chapter": 10,
+          "verses": 27,
+          "questions": 8,
+          "complete_text_match": true,
+          "navigation": [
+            "#1-samuel-chapter-9",
+            "#1-samuel-chapter-index",
+            "#1-samuel-chapter-11"
+          ],
+          "result": "PASS"
+        },
+        {
+          "chapter": 11,
+          "verses": 15,
+          "questions": 8,
+          "complete_text_match": true,
+          "navigation": [
+            "#1-samuel-chapter-10",
+            "#1-samuel-chapter-index",
+            "#1-samuel-chapter-12"
+          ],
+          "result": "PASS"
+        },
+        {
+          "chapter": 12,
+          "verses": 25,
+          "questions": 8,
+          "complete_text_match": true,
+          "navigation": [
+            "#1-samuel-chapter-11",
+            "#1-samuel-chapter-index",
+            "#1-samuel-chapter-13"
+          ],
+          "result": "PASS"
+        },
+        {
+          "chapter": 13,
+          "verses": 23,
+          "questions": 8,
+          "complete_text_match": true,
+          "navigation": [
+            "#1-samuel-chapter-12",
+            "#1-samuel-chapter-index",
+            "#1-samuel-chapter-14"
+          ],
+          "result": "PASS"
+        },
+        {
+          "chapter": 14,
+          "verses": 52,
+          "questions": 8,
+          "complete_text_match": true,
+          "navigation": [
+            "#1-samuel-chapter-13",
+            "#1-samuel-chapter-index",
+            "#1-samuel-chapter-15"
+          ],
+          "result": "PASS"
+        },
+        {
+          "chapter": 15,
+          "verses": 35,
+          "questions": 8,
+          "complete_text_match": true,
+          "navigation": [
+            "#1-samuel-chapter-14",
+            "#1-samuel-chapter-index",
+            "#1-samuel-chapter-16"
+          ],
+          "result": "PASS"
+        },
+        {
+          "chapter": 16,
+          "verses": 23,
+          "questions": 8,
+          "complete_text_match": true,
+          "navigation": [
+            "#1-samuel-chapter-15",
+            "#1-samuel-chapter-index",
+            "#1-samuel-chapter-17"
+          ],
+          "result": "PASS"
+        },
+        {
+          "chapter": 17,
+          "verses": 58,
+          "questions": 8,
+          "complete_text_match": true,
+          "navigation": [
+            "#1-samuel-chapter-16",
+            "#1-samuel-chapter-index",
+            "#1-samuel-chapter-18"
+          ],
+          "result": "PASS"
+        },
+        {
+          "chapter": 18,
+          "verses": 30,
+          "questions": 8,
+          "complete_text_match": true,
+          "navigation": [
+            "#1-samuel-chapter-17",
+            "#1-samuel-chapter-index",
+            "#1-samuel-chapter-19"
+          ],
+          "result": "PASS"
+        },
+        {
+          "chapter": 19,
+          "verses": 24,
+          "questions": 8,
+          "complete_text_match": true,
+          "navigation": [
+            "#1-samuel-chapter-18",
+            "#1-samuel-chapter-index",
+            "#1-samuel-chapter-20"
+          ],
+          "result": "PASS"
+        },
+        {
+          "chapter": 20,
+          "verses": 42,
+          "questions": 8,
+          "complete_text_match": true,
+          "navigation": [
+            "#1-samuel-chapter-19",
+            "#1-samuel-chapter-index",
+            "#1-samuel-chapter-21"
+          ],
+          "result": "PASS"
+        },
+        {
+          "chapter": 21,
+          "verses": 15,
+          "questions": 8,
+          "complete_text_match": true,
+          "navigation": [
+            "#1-samuel-chapter-20",
+            "#1-samuel-chapter-index",
+            "#1-samuel-chapter-22"
+          ],
+          "result": "PASS"
+        },
+        {
+          "chapter": 22,
+          "verses": 23,
+          "questions": 8,
+          "complete_text_match": true,
+          "navigation": [
+            "#1-samuel-chapter-21",
+            "#1-samuel-chapter-index",
+            "#1-samuel-chapter-23"
+          ],
+          "result": "PASS"
+        },
+        {
+          "chapter": 23,
+          "verses": 29,
+          "questions": 8,
+          "complete_text_match": true,
+          "navigation": [
+            "#1-samuel-chapter-22",
+            "#1-samuel-chapter-index",
+            "#1-samuel-chapter-24"
+          ],
+          "result": "PASS"
+        },
+        {
+          "chapter": 24,
+          "verses": 22,
+          "questions": 8,
+          "complete_text_match": true,
+          "navigation": [
+            "#1-samuel-chapter-23",
+            "#1-samuel-chapter-index",
+            "#1-samuel-chapter-25"
+          ],
+          "result": "PASS"
+        },
+        {
+          "chapter": 25,
+          "verses": 44,
+          "questions": 8,
+          "complete_text_match": true,
+          "navigation": [
+            "#1-samuel-chapter-24",
+            "#1-samuel-chapter-index",
+            "#1-samuel-chapter-26"
+          ],
+          "result": "PASS"
+        },
+        {
+          "chapter": 26,
+          "verses": 25,
+          "questions": 8,
+          "complete_text_match": true,
+          "navigation": [
+            "#1-samuel-chapter-25",
+            "#1-samuel-chapter-index",
+            "#1-samuel-chapter-27"
+          ],
+          "result": "PASS"
+        },
+        {
+          "chapter": 27,
+          "verses": 12,
+          "questions": 8,
+          "complete_text_match": true,
+          "navigation": [
+            "#1-samuel-chapter-26",
+            "#1-samuel-chapter-index",
+            "#1-samuel-chapter-28"
+          ],
+          "result": "PASS"
+        },
+        {
+          "chapter": 28,
+          "verses": 25,
+          "questions": 8,
+          "complete_text_match": true,
+          "navigation": [
+            "#1-samuel-chapter-27",
+            "#1-samuel-chapter-index"
+          ],
+          "result": "PASS"
+        }
+      ],
+      "canonical_chapters": [
+        {
+          "chapter": 1,
+          "verses": 28,
+          "complete_text_match": true,
+          "result": "PASS"
+        },
+        {
+          "chapter": 2,
+          "verses": 36,
+          "complete_text_match": true,
+          "result": "PASS"
+        },
+        {
+          "chapter": 3,
+          "verses": 21,
+          "complete_text_match": true,
+          "result": "PASS"
+        },
+        {
+          "chapter": 4,
+          "verses": 22,
+          "complete_text_match": true,
+          "result": "PASS"
+        },
+        {
+          "chapter": 5,
+          "verses": 12,
+          "complete_text_match": true,
+          "result": "PASS"
+        },
+        {
+          "chapter": 6,
+          "verses": 21,
+          "complete_text_match": true,
+          "result": "PASS"
+        },
+        {
+          "chapter": 7,
+          "verses": 17,
+          "complete_text_match": true,
+          "result": "PASS"
+        },
+        {
+          "chapter": 8,
+          "verses": 22,
+          "complete_text_match": true,
+          "result": "PASS"
+        },
+        {
+          "chapter": 9,
+          "verses": 27,
+          "complete_text_match": true,
+          "result": "PASS"
+        },
+        {
+          "chapter": 10,
+          "verses": 27,
+          "complete_text_match": true,
+          "result": "PASS"
+        },
+        {
+          "chapter": 11,
+          "verses": 15,
+          "complete_text_match": true,
+          "result": "PASS"
+        },
+        {
+          "chapter": 12,
+          "verses": 25,
+          "complete_text_match": true,
+          "result": "PASS"
+        },
+        {
+          "chapter": 13,
+          "verses": 23,
+          "complete_text_match": true,
+          "result": "PASS"
+        },
+        {
+          "chapter": 14,
+          "verses": 52,
+          "complete_text_match": true,
+          "result": "PASS"
+        },
+        {
+          "chapter": 15,
+          "verses": 35,
+          "complete_text_match": true,
+          "result": "PASS"
+        },
+        {
+          "chapter": 16,
+          "verses": 23,
+          "complete_text_match": true,
+          "result": "PASS"
+        },
+        {
+          "chapter": 17,
+          "verses": 58,
+          "complete_text_match": true,
+          "result": "PASS"
+        },
+        {
+          "chapter": 18,
+          "verses": 30,
+          "complete_text_match": true,
+          "result": "PASS"
+        },
+        {
+          "chapter": 19,
+          "verses": 24,
+          "complete_text_match": true,
+          "result": "PASS"
+        },
+        {
+          "chapter": 20,
+          "verses": 42,
+          "complete_text_match": true,
+          "result": "PASS"
+        },
+        {
+          "chapter": 21,
+          "verses": 15,
+          "complete_text_match": true,
+          "result": "PASS"
+        },
+        {
+          "chapter": 22,
+          "verses": 23,
+          "complete_text_match": true,
+          "result": "PASS"
+        },
+        {
+          "chapter": 23,
+          "verses": 29,
+          "complete_text_match": true,
+          "result": "PASS"
+        },
+        {
+          "chapter": 24,
+          "verses": 22,
+          "complete_text_match": true,
+          "result": "PASS"
+        },
+        {
+          "chapter": 25,
+          "verses": 44,
+          "complete_text_match": true,
+          "result": "PASS"
+        },
+        {
+          "chapter": 26,
+          "verses": 25,
+          "complete_text_match": true,
+          "result": "PASS"
+        },
+        {
+          "chapter": 27,
+          "verses": 12,
+          "complete_text_match": true,
+          "result": "PASS"
+        },
+        {
+          "chapter": 28,
+          "verses": 25,
+          "complete_text_match": true,
+          "result": "PASS"
+        },
+        {
+          "chapter": 29,
+          "verses": 11,
+          "complete_text_match": true,
+          "result": "PASS"
+        },
+        {
+          "chapter": 30,
+          "verses": 31,
+          "complete_text_match": true,
+          "result": "PASS"
+        },
+        {
+          "chapter": 31,
+          "verses": 13,
+          "complete_text_match": true,
+          "result": "PASS"
+        }
+      ],
+      "checks": [
+        "Contents route, all twenty-eight study/index return routes, 24→25 and 25→24 clicked, no chapter 29 study/link"
+      ],
+      "study_count_metadata": {
+        "guide_data_plan_matches": true,
+        "scope_note": "Read 264 chapter studies across 9 books in this HTML guide. The illustrated PDF edition includes the 50 Genesis, 40 Exodus, and 27 Leviticus chapter studies.",
+        "result": "PASS"
+      },
+      "keyboard_pan": {
+        "left": 10,
+        "frame": 1146,
+        "chart": 1360
+      },
+      "document_geometry": {
+        "viewport_width": 1440,
+        "document_width": 1440
+      },
+      "status": "PASS"
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "studies": [
+        {
+          "chapter": 1,
+          "verses": 28,
+          "questions": 8,
+          "complete_text_match": true,
+          "navigation": [
+            "#1-samuel-chapter-index",
+            "#1-samuel-chapter-2"
+          ],
+          "result": "PASS"
+        },
+        {
+          "chapter": 2,
+          "verses": 36,
+          "questions": 8,
+          "complete_text_match": true,
+          "navigation": [
+            "#1-samuel-chapter-1",
+            "#1-samuel-chapter-index",
+            "#1-samuel-chapter-3"
+          ],
+          "result": "PASS"
+        },
+        {
+          "chapter": 3,
+          "verses": 21,
+          "questions": 8,
+          "complete_text_match": true,
+          "navigation": [
+            "#1-samuel-chapter-2",
+            "#1-samuel-chapter-index",
+            "#1-samuel-chapter-4"
+          ],
+          "result": "PASS"
+        },
+        {
+          "chapter": 4,
+          "verses": 22,
+          "questions": 8,
+          "complete_text_match": true,
+          "navigation": [
+            "#1-samuel-chapter-3",
+            "#1-samuel-chapter-index",
+            "#1-samuel-chapter-5"
+          ],
+          "result": "PASS"
+        },
+        {
+          "chapter": 5,
+          "verses": 12,
+          "questions": 8,
+          "complete_text_match": true,
+          "navigation": [
+            "#1-samuel-chapter-4",
+            "#1-samuel-chapter-index",
+            "#1-samuel-chapter-6"
+          ],
+          "result": "PASS"
+        },
+        {
+          "chapter": 6,
+          "verses": 21,
+          "questions": 8,
+          "complete_text_match": true,
+          "navigation": [
+            "#1-samuel-chapter-5",
+            "#1-samuel-chapter-index",
+            "#1-samuel-chapter-7"
+          ],
+          "result": "PASS"
+        },
+        {
+          "chapter": 7,
+          "verses": 17,
+          "questions": 8,
+          "complete_text_match": true,
+          "navigation": [
+            "#1-samuel-chapter-6",
+            "#1-samuel-chapter-index",
+            "#1-samuel-chapter-8"
+          ],
+          "result": "PASS"
+        },
+        {
+          "chapter": 8,
+          "verses": 22,
+          "questions": 8,
+          "complete_text_match": true,
+          "navigation": [
+            "#1-samuel-chapter-7",
+            "#1-samuel-chapter-index",
+            "#1-samuel-chapter-9"
+          ],
+          "result": "PASS"
+        },
+        {
+          "chapter": 9,
+          "verses": 27,
+          "questions": 8,
+          "complete_text_match": true,
+          "navigation": [
+            "#1-samuel-chapter-8",
+            "#1-samuel-chapter-index",
+            "#1-samuel-chapter-10"
+          ],
+          "result": "PASS"
+        },
+        {
+          "chapter": 10,
+          "verses": 27,
+          "questions": 8,
+          "complete_text_match": true,
+          "navigation": [
+            "#1-samuel-chapter-9",
+            "#1-samuel-chapter-index",
+            "#1-samuel-chapter-11"
+          ],
+          "result": "PASS"
+        },
+        {
+          "chapter": 11,
+          "verses": 15,
+          "questions": 8,
+          "complete_text_match": true,
+          "navigation": [
+            "#1-samuel-chapter-10",
+            "#1-samuel-chapter-index",
+            "#1-samuel-chapter-12"
+          ],
+          "result": "PASS"
+        },
+        {
+          "chapter": 12,
+          "verses": 25,
+          "questions": 8,
+          "complete_text_match": true,
+          "navigation": [
+            "#1-samuel-chapter-11",
+            "#1-samuel-chapter-index",
+            "#1-samuel-chapter-13"
+          ],
+          "result": "PASS"
+        },
+        {
+          "chapter": 13,
+          "verses": 23,
+          "questions": 8,
+          "complete_text_match": true,
+          "navigation": [
+            "#1-samuel-chapter-12",
+            "#1-samuel-chapter-index",
+            "#1-samuel-chapter-14"
+          ],
+          "result": "PASS"
+        },
+        {
+          "chapter": 14,
+          "verses": 52,
+          "questions": 8,
+          "complete_text_match": true,
+          "navigation": [
+            "#1-samuel-chapter-13",
+            "#1-samuel-chapter-index",
+            "#1-samuel-chapter-15"
+          ],
+          "result": "PASS"
+        },
+        {
+          "chapter": 15,
+          "verses": 35,
+          "questions": 8,
+          "complete_text_match": true,
+          "navigation": [
+            "#1-samuel-chapter-14",
+            "#1-samuel-chapter-index",
+            "#1-samuel-chapter-16"
+          ],
+          "result": "PASS"
+        },
+        {
+          "chapter": 16,
+          "verses": 23,
+          "questions": 8,
+          "complete_text_match": true,
+          "navigation": [
+            "#1-samuel-chapter-15",
+            "#1-samuel-chapter-index",
+            "#1-samuel-chapter-17"
+          ],
+          "result": "PASS"
+        },
+        {
+          "chapter": 17,
+          "verses": 58,
+          "questions": 8,
+          "complete_text_match": true,
+          "navigation": [
+            "#1-samuel-chapter-16",
+            "#1-samuel-chapter-index",
+            "#1-samuel-chapter-18"
+          ],
+          "result": "PASS"
+        },
+        {
+          "chapter": 18,
+          "verses": 30,
+          "questions": 8,
+          "complete_text_match": true,
+          "navigation": [
+            "#1-samuel-chapter-17",
+            "#1-samuel-chapter-index",
+            "#1-samuel-chapter-19"
+          ],
+          "result": "PASS"
+        },
+        {
+          "chapter": 19,
+          "verses": 24,
+          "questions": 8,
+          "complete_text_match": true,
+          "navigation": [
+            "#1-samuel-chapter-18",
+            "#1-samuel-chapter-index",
+            "#1-samuel-chapter-20"
+          ],
+          "result": "PASS"
+        },
+        {
+          "chapter": 20,
+          "verses": 42,
+          "questions": 8,
+          "complete_text_match": true,
+          "navigation": [
+            "#1-samuel-chapter-19",
+            "#1-samuel-chapter-index",
+            "#1-samuel-chapter-21"
+          ],
+          "result": "PASS"
+        },
+        {
+          "chapter": 21,
+          "verses": 15,
+          "questions": 8,
+          "complete_text_match": true,
+          "navigation": [
+            "#1-samuel-chapter-20",
+            "#1-samuel-chapter-index",
+            "#1-samuel-chapter-22"
+          ],
+          "result": "PASS"
+        },
+        {
+          "chapter": 22,
+          "verses": 23,
+          "questions": 8,
+          "complete_text_match": true,
+          "navigation": [
+            "#1-samuel-chapter-21",
+            "#1-samuel-chapter-index",
+            "#1-samuel-chapter-23"
+          ],
+          "result": "PASS"
+        },
+        {
+          "chapter": 23,
+          "verses": 29,
+          "questions": 8,
+          "complete_text_match": true,
+          "navigation": [
+            "#1-samuel-chapter-22",
+            "#1-samuel-chapter-index",
+            "#1-samuel-chapter-24"
+          ],
+          "result": "PASS"
+        },
+        {
+          "chapter": 24,
+          "verses": 22,
+          "questions": 8,
+          "complete_text_match": true,
+          "navigation": [
+            "#1-samuel-chapter-23",
+            "#1-samuel-chapter-index",
+            "#1-samuel-chapter-25"
+          ],
+          "result": "PASS"
+        },
+        {
+          "chapter": 25,
+          "verses": 44,
+          "questions": 8,
+          "complete_text_match": true,
+          "navigation": [
+            "#1-samuel-chapter-24",
+            "#1-samuel-chapter-index",
+            "#1-samuel-chapter-26"
+          ],
+          "result": "PASS"
+        },
+        {
+          "chapter": 26,
+          "verses": 25,
+          "questions": 8,
+          "complete_text_match": true,
+          "navigation": [
+            "#1-samuel-chapter-25",
+            "#1-samuel-chapter-index",
+            "#1-samuel-chapter-27"
+          ],
+          "result": "PASS"
+        },
+        {
+          "chapter": 27,
+          "verses": 12,
+          "questions": 8,
+          "complete_text_match": true,
+          "navigation": [
+            "#1-samuel-chapter-26",
+            "#1-samuel-chapter-index",
+            "#1-samuel-chapter-28"
+          ],
+          "result": "PASS"
+        },
+        {
+          "chapter": 28,
+          "verses": 25,
+          "questions": 8,
+          "complete_text_match": true,
+          "navigation": [
+            "#1-samuel-chapter-27",
+            "#1-samuel-chapter-index"
+          ],
+          "result": "PASS"
+        }
+      ],
+      "canonical_chapters": [
+        {
+          "chapter": 1,
+          "verses": 28,
+          "complete_text_match": true,
+          "result": "PASS"
+        },
+        {
+          "chapter": 2,
+          "verses": 36,
+          "complete_text_match": true,
+          "result": "PASS"
+        },
+        {
+          "chapter": 3,
+          "verses": 21,
+          "complete_text_match": true,
+          "result": "PASS"
+        },
+        {
+          "chapter": 4,
+          "verses": 22,
+          "complete_text_match": true,
+          "result": "PASS"
+        },
+        {
+          "chapter": 5,
+          "verses": 12,
+          "complete_text_match": true,
+          "result": "PASS"
+        },
+        {
+          "chapter": 6,
+          "verses": 21,
+          "complete_text_match": true,
+          "result": "PASS"
+        },
+        {
+          "chapter": 7,
+          "verses": 17,
+          "complete_text_match": true,
+          "result": "PASS"
+        },
+        {
+          "chapter": 8,
+          "verses": 22,
+          "complete_text_match": true,
+          "result": "PASS"
+        },
+        {
+          "chapter": 9,
+          "verses": 27,
+          "complete_text_match": true,
+          "result": "PASS"
+        },
+        {
+          "chapter": 10,
+          "verses": 27,
+          "complete_text_match": true,
+          "result": "PASS"
+        },
+        {
+          "chapter": 11,
+          "verses": 15,
+          "complete_text_match": true,
+          "result": "PASS"
+        },
+        {
+          "chapter": 12,
+          "verses": 25,
+          "complete_text_match": true,
+          "result": "PASS"
+        },
+        {
+          "chapter": 13,
+          "verses": 23,
+          "complete_text_match": true,
+          "result": "PASS"
+        },
+        {
+          "chapter": 14,
+          "verses": 52,
+          "complete_text_match": true,
+          "result": "PASS"
+        },
+        {
+          "chapter": 15,
+          "verses": 35,
+          "complete_text_match": true,
+          "result": "PASS"
+        },
+        {
+          "chapter": 16,
+          "verses": 23,
+          "complete_text_match": true,
+          "result": "PASS"
+        },
+        {
+          "chapter": 17,
+          "verses": 58,
+          "complete_text_match": true,
+          "result": "PASS"
+        },
+        {
+          "chapter": 18,
+          "verses": 30,
+          "complete_text_match": true,
+          "result": "PASS"
+        },
+        {
+          "chapter": 19,
+          "verses": 24,
+          "complete_text_match": true,
+          "result": "PASS"
+        },
+        {
+          "chapter": 20,
+          "verses": 42,
+          "complete_text_match": true,
+          "result": "PASS"
+        },
+        {
+          "chapter": 21,
+          "verses": 15,
+          "complete_text_match": true,
+          "result": "PASS"
+        },
+        {
+          "chapter": 22,
+          "verses": 23,
+          "complete_text_match": true,
+          "result": "PASS"
+        },
+        {
+          "chapter": 23,
+          "verses": 29,
+          "complete_text_match": true,
+          "result": "PASS"
+        },
+        {
+          "chapter": 24,
+          "verses": 22,
+          "complete_text_match": true,
+          "result": "PASS"
+        },
+        {
+          "chapter": 25,
+          "verses": 44,
+          "complete_text_match": true,
+          "result": "PASS"
+        },
+        {
+          "chapter": 26,
+          "verses": 25,
+          "complete_text_match": true,
+          "result": "PASS"
+        },
+        {
+          "chapter": 27,
+          "verses": 12,
+          "complete_text_match": true,
+          "result": "PASS"
+        },
+        {
+          "chapter": 28,
+          "verses": 25,
+          "complete_text_match": true,
+          "result": "PASS"
+        },
+        {
+          "chapter": 29,
+          "verses": 11,
+          "complete_text_match": true,
+          "result": "PASS"
+        },
+        {
+          "chapter": 30,
+          "verses": 31,
+          "complete_text_match": true,
+          "result": "PASS"
+        },
+        {
+          "chapter": 31,
+          "verses": 13,
+          "complete_text_match": true,
+          "result": "PASS"
+        }
+      ],
+      "checks": [
+        "Contents route, all twenty-eight study/index return routes, 24→25 and 25→24 clicked, no chapter 29 study/link"
+      ],
+      "study_count_metadata": {
+        "guide_data_plan_matches": true,
+        "scope_note": "Read 264 chapter studies across 9 books in this HTML guide. The illustrated PDF edition includes the 50 Genesis, 40 Exodus, and 27 Leviticus chapter studies.",
+        "result": "PASS"
+      },
+      "keyboard_pan": {
+        "left": 6,
+        "frame": 366,
+        "chart": 455
+      },
+      "document_geometry": {
+        "viewport_width": 390,
+        "document_width": 390
+      },
+      "status": "PASS"
+    }
+  ],
+  "print_comparisons": [
+    {
+      "file": "index.html",
+      "charts": 129,
+      "baseline_sha256": "4aad6da7c75dd049a935d905d4ce2a5b4675eb6b1298ace9db1acc634e5e1686",
+      "current_sha256": "f7ee2cbb32c08fb4cefb6da0f16b1e1fec001b964f29fe6ac7ae637927001468",
+      "result": "PASS"
+    },
+    {
+      "file": "Genesis-Study.html",
+      "charts": 23,
+      "baseline_sha256": "705113fa88c109afd86a8aa0029d5cbfd76c7343cebfffd81b4fbfe2b00ea088",
+      "current_sha256": "9b32e90a01599f13e1f77a79a33151824ceab7840b6d09c408291bb616773951",
+      "result": "PASS"
+    },
+    {
+      "file": "Exodus-Study.html",
+      "charts": 21,
+      "baseline_sha256": "b36642dfa1fb6331d9dffacf9812bd368202c378c95aec4632c17469c51ff7af",
+      "current_sha256": "a521e28647329df89949c4d40124373cbb2fc26c7d3a4f80b1964bb6b6993518",
+      "result": "PASS"
+    },
+    {
+      "file": "Leviticus-Study.html",
+      "charts": 32,
+      "baseline_sha256": "5cede559bbb92548832e71a7d0097aa2320470eac97e0adc55467e1c8df7c108",
+      "current_sha256": "645eb1f69041cdd31b6a2064e72a9b48e5e25815c540fb212e0c7c9add460113",
+      "result": "PASS"
+    },
+    {
+      "file": "Leviticus-Visual-Atlas.html",
+      "charts": 15,
+      "baseline_sha256": "b93971128c2b0cda8d5e15dd5d82a0bd6589a08755f779752e6a2d71aa756424",
+      "current_sha256": "b93971128c2b0cda8d5e15dd5d82a0bd6589a08755f779752e6a2d71aa756424",
+      "result": "PASS"
+    }
+  ],
+  "network_attempts": [],
+  "failed_requests": [],
+  "script_errors": [],
+  "console_errors": [],
+  "limitations": [
+    "Recorded Chromium-engine browser viewports only; no physical-device, Safari or Firefox claim.",
+    "Print-media dimensions only; no new PDF produced.",
+    "Direct image inspection by the named assistant reviewer is recorded separately.",
+    "This scope does not accept the deferred Numbers navigation candidate or review theological claims."
+  ],
+  "browser_version": "158.0.8127.108",
+  "browser_runtime": {
+    "protocolVersion": "1.3",
+    "product": "Chrome/158.0.8127.108",
+    "revision": "@5ff9b21a37fbc784561076fb23670ae4694bb605",
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+    "jsVersion": "15.8.62.84"
+  },
+  "browser_product": "Google Chrome",
+  "platform": "darwin",
+  "book_metadata": {
+    "canonical_chapters": 31,
+    "reviewed_studies": 28,
+    "status": "Overview and 28 of 31 reviewed chapter studies available in HTML",
+    "other_book_statuses_unchanged": 65,
+    "result": "PASS"
+  },
+  "study_count_metadata": {
+    "html_chapter_studies": 264,
+    "expanded_chapter_studies": 117,
+    "samuel_reading_plan": {
+      "number": 9,
+      "book": "1 Samuel",
+      "chapters": 31,
+      "overview_complete": true,
+      "expanded_commentary": "28 of 31 reviewed chapter studies available in HTML",
+      "html_chapter_studies": 28,
+      "all_chapters_audited": false,
+      "teacher_passage_review": "See each source record for reviewed teaching; full teacher-series comparison pending",
+      "exhaustive_prophecy_inventory": false,
+      "next_action": "Continue the remaining chapter studies after owner review; illustrated-edition work remains separate."
+    },
+    "result": "PASS"
+  },
+  "markdown_index": {
+    "chapters": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28
+    ],
+    "result": "PASS"
+  },
+  "capture_settlements": [
+    {
+      "filename": "1-samuel-chapter-index-1440.png",
+      "scroll_x": 0,
+      "scroll_y": 1214986,
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "images": [],
+      "font_status": "loaded"
+    },
+    {
+      "filename": "1-samuel-chapter-24-1440.png",
+      "scroll_x": 0,
+      "scroll_y": 1399649,
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "images": [],
+      "font_status": "loaded"
+    },
+    {
+      "filename": "1-samuel-chapter-25-1440.png",
+      "scroll_x": 0,
+      "scroll_y": 1407887,
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "images": [],
+      "font_status": "loaded"
+    },
+    {
+      "filename": "1-samuel-25-kjv-1440.png",
+      "scroll_x": 0,
+      "scroll_y": 1407887,
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "images": [],
+      "font_status": "loaded"
+    },
+    {
+      "filename": "1-samuel-chapter-26-1440.png",
+      "scroll_x": 0,
+      "scroll_y": 1416426,
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "images": [],
+      "font_status": "loaded"
+    },
+    {
+      "filename": "1-samuel-26-kjv-1440.png",
+      "scroll_x": 0,
+      "scroll_y": 1416426,
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "images": [],
+      "font_status": "loaded"
+    },
+    {
+      "filename": "1-samuel-chapter-27-1440.png",
+      "scroll_x": 0,
+      "scroll_y": 1424663,
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "images": [],
+      "font_status": "loaded"
+    },
+    {
+      "filename": "1-samuel-27-kjv-1440.png",
+      "scroll_x": 0,
+      "scroll_y": 1424663,
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "images": [],
+      "font_status": "loaded"
+    },
+    {
+      "filename": "1-samuel-chapter-28-1440.png",
+      "scroll_x": 0,
+      "scroll_y": 1432811,
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "images": [],
+      "font_status": "loaded"
+    },
+    {
+      "filename": "1-samuel-study-stop-28-1440.png",
+      "scroll_x": 0,
+      "scroll_y": 1440851,
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "images": [
+        {
+          "src": "assets/paintings/book-10-2-samuel.jpg",
+          "complete": true,
+          "natural_width": 1672,
+          "natural_height": 941
+        }
+      ],
+      "font_status": "loaded"
+    },
+    {
+      "filename": "1-samuel-28-kjv-1440.png",
+      "scroll_x": 0,
+      "scroll_y": 1432477,
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "images": [],
+      "font_status": "loaded"
+    },
+    {
+      "filename": "1-samuel-chapter-index-390.png",
+      "scroll_x": 0,
+      "scroll_y": 2417249,
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "images": [],
+      "font_status": "loaded"
+    },
+    {
+      "filename": "1-samuel-chapter-24-390.png",
+      "scroll_x": 0,
+      "scroll_y": 2810868,
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "images": [],
+      "font_status": "loaded"
+    },
+    {
+      "filename": "1-samuel-chapter-25-390.png",
+      "scroll_x": 0,
+      "scroll_y": 2828102,
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "images": [],
+      "font_status": "loaded"
+    },
+    {
+      "filename": "1-samuel-25-kjv-390.png",
+      "scroll_x": 0,
+      "scroll_y": 2828102,
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "images": [],
+      "font_status": "loaded"
+    },
+    {
+      "filename": "1-samuel-chapter-26-390.png",
+      "scroll_x": 0,
+      "scroll_y": 2845867,
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "images": [],
+      "font_status": "loaded"
+    },
+    {
+      "filename": "1-samuel-26-kjv-390.png",
+      "scroll_x": 0,
+      "scroll_y": 2845867,
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "images": [],
+      "font_status": "loaded"
+    },
+    {
+      "filename": "1-samuel-chapter-27-390.png",
+      "scroll_x": 0,
+      "scroll_y": 2862768,
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "images": [],
+      "font_status": "loaded"
+    },
+    {
+      "filename": "1-samuel-27-kjv-390.png",
+      "scroll_x": 0,
+      "scroll_y": 2862768,
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "images": [],
+      "font_status": "loaded"
+    },
+    {
+      "filename": "1-samuel-chapter-28-390.png",
+      "scroll_x": 0,
+      "scroll_y": 2880007,
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "images": [],
+      "font_status": "loaded"
+    },
+    {
+      "filename": "1-samuel-study-stop-28-390.png",
+      "scroll_x": 0,
+      "scroll_y": 2897545,
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "images": [
+        {
+          "src": "assets/paintings/book-10-2-samuel.jpg",
+          "complete": true,
+          "natural_width": 1672,
+          "natural_height": 941
+        }
+      ],
+      "font_status": "loaded"
+    },
+    {
+      "filename": "1-samuel-28-kjv-390.png",
+      "scroll_x": 0,
+      "scroll_y": 2879813,
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "images": [],
+      "font_status": "loaded"
+    }
+  ],
+  "worktree_status_after_tests": ""
+}

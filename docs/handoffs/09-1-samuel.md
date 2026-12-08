@@ -1,3 +1,43 @@
+# 1 Samuel 25–28 · book acceptance addendum · December 8, 2026
+
+## 1. Starting version and ownership
+
+This addendum records completion of the missing fresh published runtime and independent screenshot gates for **1 Samuel 25–28 only**. The owner tested published commit `ec7c08355ece901a23327d09c8dcba411e83a8ea`, tree `7461c22bfe5584722844805b60f3eeda7d9cb5fe`, in a fresh checkout without rebuilding. Coordinator `/root` owns this acceptance metadata and publication on `acceptance/1-samuel-25-28-owner-run`; the original author/content-review ownership and actual review records below remain unchanged.
+
+The complete prior **74,912-byte book handoff** is preserved as an exact suffix below, SHA-256 `cb26dc67ff1c46d44b1f7a4049dfb8a18361b678afde56794b80f50f848276d3`. Nine accepted manuscript/fragment files remain whole-file identical. This new prefix changes the book handoff's whole-file identity while preserving the original ten-file accepted payload. It is acceptance metadata, not a redraft or a new substantive content review.
+
+## 2. Completed source and acceptance
+
+The accepted four studies remain **106 verses, 13,389 words and 32 questions**. Their separate actual content review, final corrections and unchanged focused validation of **106 verses / 503 reference strings / zero issues** remain bound to the accepted payload. Earlier studies, fragments and original review evidence are preserved.
+
+**Fresh published offline runtime evidence and all 57 original screenshots are independently accepted with no blocking discrepancy.** The owner executed headless Google Chrome **158.0.8127.108** on **Darwin 25.6.0 arm64**, at **1440 × 1000** and **390 × 844**, using `file://` with networking disabled. The checkout was not rebuilt. Separate reviewers inspected provenance/reports and every original screenshot after ordinary image decode, font loading and layout settlement; they did not claim execution of the owner run.
+
+The 26-check provenance/runtime review verifies **264 source/rendered texts**, all **28 Samuel study/KJV/index routes** at both sizes, **31 complete KJV chapters / 810 verses**, both directions across **24/25**, and the study stop at **28**. It covers **540 image placements**, **five font faces**, errors/resources/layout, **220 chart placements** at **130%**, panning and unchanged print-media dimensions. Its **328 direct runtime inputs** are a defined subset of the **627 static-reader inputs**; the full tested **1,791-file** checkout also matches published identities. The reader still contains 28 Samuel studies covering 755 verses; the remaining 55 canonical verses remain available in KJV chapters 29–31.
+
+## 3. Outstanding work
+
+Acceptance evidence has passed; final publication/readback and actual final main/task/tree/PR identities are recorded separately after publication. No runtime rerun against this documentation-only addendum is claimed. The reader-input identity check must continue to preserve all 627 inputs exactly.
+
+Chapters **29–31 remain undrafted by this continuation**. Four paintings and four charts remain plans; nine register entries remain proposals. Teacher-series comparison, illustrated/PDF/release work, deferred navigation, maps/Visual Bible, ten historical deferred-source findings and six private-archive second-copy/restoration gaps retain their own gates. The illustrated release remains 117 Genesis–Leviticus studies.
+
+## 4. Decisions and preservation
+
+No accepted exposition, source classification, Scripture, shared reader behavior or artwork was revised. Preserve all editorial distinctions and limitations in the original handoff below. Preserve PR #11's original discrepancy and stable supplement and PR #12's mobile-cover wording correction. The existing mobile outline labels remain small, collision-free and potentially dependent on zoom for comfortable reading; this is a retained nonblocking observation, not a large-print claim.
+
+The new capture descriptions remain precise: root desktop is the KJV 1 Samuel 31 reader; root mobile contains navigation/title with no artwork visible; standalone mobile top captures contain only a thin upper artwork strip. These are viewport limits, not absent content or new chapter studies. No physical-device, Safari, Firefox, PDF or printed-page verification is implied. No browser-download retry, denied-action rerouting or policy change is claimed. Absent historical worktrees remain absent; older retained-file counts are not reasserted as current verification.
+
+## 5. Source and acceptance records
+
+The [owner-run evidence](../qa/1-samuel-25-28/owner-run-2026-12-08/) contains the independent [runtime/provenance review](../qa/1-samuel-25-28/owner-run-2026-12-08/reviews/provenance-and-runtime-review.json), [31-image general review](../qa/1-samuel-25-28/owner-run-2026-12-08/reviews/screenshot-review-general.json) and [26-image Samuel/chart review](../qa/1-samuel-25-28/owner-run-2026-12-08/reviews/screenshot-review-samuel-charts.json). The original summary remains review-pending as historical input; the separate acceptance record resolves that status without rewriting it.
+
+The evidence checkpoint is published at `8c68a94445076ea45fad95c63023bd7dc15cd690`, tree `3ba0f182743eb52f6105b78219f92bbc6c712546`, with parent `ec7c08355ece901a23327d09c8dcba411e83a8ea`; local checkpoint `6ada38c8979f0eeda7a9c506af050ff114ded575` has the identical tree. Its [complete publication readback](../qa/1-samuel-25-28/owner-run-2026-12-08/checkpoint-1-publication.json) verified all 1,875 files. [PR #15](https://github.com/bentlema/bible-study-guide/pull/15) carries this acceptance publication and records actual final main/task/tree identities and final published-file readback after merge. This prefix does not claim its own containing commit. Use verified expected heads with force disabled and preserve the complete preceding text below as an exact suffix.
+
+## 6. Next action
+
+Complete publication/readback using verified expected heads without force, verify unchanged reader inputs, and recheck live refs and the PR queue. Then automatically supply the next ready-to-paste prompt for **1 Samuel 29–31 only** and pause. That later bounded assignment covers **55 verses**, **24 questions** and **nine editorial files**, with fresh live-state/continuity inspection, assigned and supporting Scripture reading, separate actual content review and preservation of newer work. Do not begin that manuscript work during this acceptance continuation, and stop the next assignment before **2 Samuel 1**.
+
+---
+
 # 1 Samuel 25–28 · book source handoff
 
 ## 1. Starting version and ownership

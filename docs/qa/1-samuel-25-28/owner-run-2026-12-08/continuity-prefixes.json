@@ -1,0 +1,90 @@
+{
+  "status": "PASS",
+  "rule": "Each complete tested document is an exact byte suffix. The book prefix changes whole-file identity but preserves the original accepted tenth-file payload.",
+  "files": [
+    {
+      "path": "docs/handoffs/00-coordination.md",
+      "prior_published_commit": "ec7c08355ece901a23327d09c8dcba411e83a8ea",
+      "prior": {
+        "bytes": 245434,
+        "sha256": "fd68661db1ef49ea94096d01982ef792173086dfbdc1fc426bb820fe3cdaeda2",
+        "git_blob": "6a76d7172bf51e02e742bb09861fcfb05b1b852f"
+      },
+      "prefix": {
+        "bytes": 7237,
+        "sha256": "05ab8c61d0e75c3caedecd60957846d818ef70effd06d6eafa624b143cd71947",
+        "git_blob": "d853a1c9241694049e10d758fbef09a604e0aa79"
+      },
+      "current": {
+        "bytes": 252671,
+        "sha256": "38742fbd4e39507e1a7799dd55d8c22021f7ea9311fe65811782dcb07d30e3d9",
+        "git_blob": "5c710a43fb2dd6fb8121e5bbfbd45f046270ba26"
+      },
+      "complete_prior_bytes_preserved_as_suffix": true,
+      "prefix_role": "Acceptance metadata only; no editorial source redraft."
+    },
+    {
+      "path": "docs/handoffs/09-1-samuel.md",
+      "prior_published_commit": "ec7c08355ece901a23327d09c8dcba411e83a8ea",
+      "prior": {
+        "bytes": 74912,
+        "sha256": "cb26dc67ff1c46d44b1f7a4049dfb8a18361b678afde56794b80f50f848276d3",
+        "git_blob": "f82676919c387ae9acceba05748c3ab28d85cd44"
+      },
+      "prefix": {
+        "bytes": 6541,
+        "sha256": "b599ec8aeb6afc6c3e7d9889aa7afb81cb77866ad8fdf4e22488e379e93177fb",
+        "git_blob": "8ec1bcd0b845afaf151ff7daff107069267e7693"
+      },
+      "current": {
+        "bytes": 81453,
+        "sha256": "8daa5099a7661ceca4f02e4dcfc6e68dc11efdc7a2e3116938359b266866530e",
+        "git_blob": "bab15c5eb465a7e232b83a8c81092448c349b9dd"
+      },
+      "complete_prior_bytes_preserved_as_suffix": true,
+      "prefix_role": "Acceptance metadata only; no editorial source redraft."
+    },
+    {
+      "path": "docs/PROJECT-CONTEXT.md",
+      "prior_published_commit": "ec7c08355ece901a23327d09c8dcba411e83a8ea",
+      "prior": {
+        "bytes": 95808,
+        "sha256": "df887eab8b80df8acab38c31e86f0c994c38b01e296af0e84b0fff5f9ee57d11",
+        "git_blob": "06ac2517a1877dc6b6eee47f3fcbc3e48062147b"
+      },
+      "prefix": {
+        "bytes": 4473,
+        "sha256": "069192403c5783b08d5dd10414250dd34881bbda077a106296536b5415ae60e4",
+        "git_blob": "36c4856d2389a76c199c2f137615f230f8d640a0"
+      },
+      "current": {
+        "bytes": 100281,
+        "sha256": "4e29e727aa621e1a17d9d906eaa4bb8073756c9eec406fbd71cc832fd7edcda3",
+        "git_blob": "11ce2f6cf68c80f75a0fa7fe13235ac812a0fb6d"
+      },
+      "complete_prior_bytes_preserved_as_suffix": true,
+      "prefix_role": "Acceptance metadata only; no editorial source redraft."
+    },
+    {
+      "path": "docs/STATUS.md",
+      "prior_published_commit": "ec7c08355ece901a23327d09c8dcba411e83a8ea",
+      "prior": {
+        "bytes": 98068,
+        "sha256": "98951b14a012c39f750abe3080b1f76025dcda1610d254a8b6935b7989a2ce00",
+        "git_blob": "e582858954434f2d071ab82dd8196fb1438ed987"
+      },
+      "prefix": {
+        "bytes": 4538,
+        "sha256": "7ea616684f9c81b9a350b29aecbf5e8316006381273b2b1a381f41aa6b735bc9",
+        "git_blob": "870ee93fd9b1598df24ccffbb4ceb380e31ac702"
+      },
+      "current": {
+        "bytes": 102606,
+        "sha256": "15b8fba928d30062123f6b2d981df0b88dbe43f0bb6ca929a7a743a94d325c15",
+        "git_blob": "759947359a5bbac1c8fd380ef1706543cad8b721"
+      },
+      "complete_prior_bytes_preserved_as_suffix": true,
+      "prefix_role": "Acceptance metadata only; no editorial source redraft."
+    }
+  ]
+}

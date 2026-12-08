@@ -1,0 +1,533 @@
+{
+  "schema": 1,
+  "reviewer": "/root/runtime_inventory",
+  "review_type": "Independent retrospective owner-run provenance, report, script-semantics and file-identity inspection",
+  "execution_operator": "owner-run macOS verification",
+  "script_author": "/root/reader_auditor",
+  "reviewer_executed_uploaded_code": false,
+  "reviewer_launched_browser": false,
+  "reviewer_downloaded_or_installed_browser": false,
+  "tested_commit": "ec7c08355ece901a23327d09c8dcba411e83a8ea",
+  "tested_tree": "7461c22bfe5584722844805b60f3eeda7d9cb5fe",
+  "starting_main": "130cefd6037169a55eb02e8e9c9fa96e87862172",
+  "status": "PASS_PROVENANCE_AND_RUNTIME_EVIDENCE",
+  "checks": [
+    {
+      "check": "Published checkout exact commit/tree and clean state",
+      "status": "PASS"
+    },
+    {
+      "check": "Owner summary targets exact actual published commit/tree",
+      "status": "PASS"
+    },
+    {
+      "check": "Owner summary parents match published Git commit",
+      "status": "PASS"
+    },
+    {
+      "check": "Owner run remains explicitly pending independent acceptance",
+      "status": "PASS"
+    },
+    {
+      "check": "Original evidence archive and sidecar match supplied identity",
+      "status": "PASS"
+    },
+    {
+      "check": "Every archive regular member matches unchanged extraction",
+      "status": "PASS"
+    },
+    {
+      "check": "All five runner/test scripts and both package files match fixed published bytes",
+      "status": "PASS"
+    },
+    {
+      "check": "Nine preparation/check command receipts exit zero",
+      "status": "PASS"
+    },
+    {
+      "check": "Fresh non-rebuilt checkout and browser offline claims are consistent",
+      "status": "PASS"
+    },
+    {
+      "check": "All nine original stdout logs present and read; no failure stderr log",
+      "status": "PASS"
+    },
+    {
+      "check": "All four complete component reports match summary hashes, source scripts, published input and actual browser protocol identity",
+      "status": "PASS"
+    },
+    {
+      "check": "All 1,791 full-manifest paths/modes/Git blobs/SHA-256/byte lengths match exact published Git tree and local bytes",
+      "status": "PASS"
+    },
+    {
+      "check": "All 1,561 starting-main paths retained; all 1,541 protected files unchanged; additions stay within recorded ownership",
+      "status": "PASS"
+    },
+    {
+      "check": "All seven complete historical suffixes independently verified",
+      "status": "PASS"
+    },
+    {
+      "check": "No chapter 29–31 study manuscript created",
+      "status": "PASS"
+    },
+    {
+      "check": "Immutable KJV exact bytes",
+      "status": "PASS"
+    },
+    {
+      "check": "All ten accepted editorial files remain byte-identical to exact reviewed publication and binding",
+      "status": "PASS"
+    },
+    {
+      "check": "Exact 328-input runtime union independently reconstructed, with all origin links and published identities",
+      "status": "PASS"
+    },
+    {
+      "check": "All 627 earlier broad static input identities still match tested publication; 328 is a strict subset",
+      "status": "PASS"
+    },
+    {
+      "check": "264/264 source-to-rendered study records agree, including exactly 28 Samuel studies",
+      "status": "PASS",
+      "details": {
+        "Genesis": 50,
+        "Exodus": 40,
+        "Leviticus": 27,
+        "Numbers": 36,
+        "Deuteronomy": 34,
+        "Joshua": 24,
+        "Judges": 21,
+        "Ruth": 4,
+        "1 Samuel": 28
+      }
+    },
+    {
+      "check": "Both viewports cover all 28 study→full KJV→index routes, 24/25 both directions, stop 28, all 31 canonical chapters / 810 verses and exact metadata",
+      "status": "PASS"
+    },
+    {
+      "check": "Seven documents load all 540 image placements and five font faces each, with zero network/resource/script/console errors and no recorded overflow",
+      "status": "PASS"
+    },
+    {
+      "check": "130% chart scale and pannability checks passed for 220 placements at both viewport sizes",
+      "status": "PASS"
+    },
+    {
+      "check": "All 220 print-media chart placements compare with correct baseline/current document hashes",
+      "status": "PASS"
+    },
+    {
+      "check": "Four chart captures record initial and reachable right-edge positions at both sizes",
+      "status": "PASS"
+    },
+    {
+      "check": "All 57 actual screenshot identities and PNG dimensions match unique settled capture records",
+      "status": "PASS",
+      "details": {
+        "1440x1000": 28,
+        "390x844": 29
+      }
+    }
+  ],
+  "screenshot_pixel_review": "Delegated separately; this report verifies every original PNG identity and dimensions, not visual acceptance.",
+  "limitations": [
+    "Owner browser executable was not supplied; its executable digest is recorded by the owner-run script and cannot be independently recomputed here. Actual browser protocol identity is consistent across four component reports.",
+    "This is owner-run headless Google Chrome viewport evidence. No physical-device, Safari, Firefox, PDF-rendering or accessibility-conformance certification.",
+    "The 328 direct runtime bindings and 627 broader static bindings are overlapping scopes, not alternative total asset inventories or additive test counts.",
+    "The script checks print dimensions against baseline with less than 0.1 CSS-pixel tolerance; reports retain per-document counts and input hashes rather than every raw print bounding box.",
+    "Private owner filesystem paths in original logs/reports remain in the preserved upload and are not copied into this public-safe review."
+  ],
+  "preservation_gates_unchanged": [
+    "original PR #11 discrepancy and stable supplemental capture",
+    "original PR #12 mobile-cover wording correction",
+    "accepted Numbers pilot versus deferred navigation candidate",
+    "Visual Bible and Painted Atlas ownership/gates",
+    "planned paintings/charts and proposed register records",
+    "full teacher-series comparison",
+    "illustrated/PDF/release production",
+    "ten historical deferred-source findings",
+    "six independent private-copy gaps"
+  ],
+  "archive": {
+    "sha256": "6b0d047d101b1fdc5bab10fe695edde10b153c316bd09dc6bdd845cb894e88fc",
+    "bytes": 16945920,
+    "regular_members": 150,
+    "original_payload_files": 73,
+    "mac_metadata_files": 77
+  },
+  "scripts": {
+    "run-macos-offline.mjs": {
+      "sha256": "bfde4822ace6a41f76fffac34991eec3ec6cad4f8f675ae401106b40449c6ce3",
+      "bytes": 14062
+    },
+    "verify-samuel-reader.mjs": {
+      "sha256": "f5c2faaee1e1a01130ac22d820fe2f7ca642013b5fffa679b021f157dad2048b",
+      "bytes": 19062
+    },
+    "check-source-to-html.mjs": {
+      "sha256": "d68398a8b40d22910797f98894c1c42aca5da14e702b51e37fd29d1c88def3e9",
+      "bytes": 8395
+    },
+    "check-offline.mjs": {
+      "sha256": "eff3a6f1b98c362e076ee33e0cc9160946aed7c41948155d964c1c2908d0b17d",
+      "bytes": 24190
+    },
+    "capture-samuel-chart.mjs": {
+      "sha256": "6c6809ad3f43d20b1541c96835468219299d471bce180078abaff86cfa9eb0f5",
+      "bytes": 7590
+    }
+  },
+  "locked_dependencies": {
+    "package": {
+      "sha256": "b9defe1ee5c67aeca2ad88b497af0fe4b8eaf6df8662774225eabdde90a8dbb2",
+      "bytes": 958
+    },
+    "lock": {
+      "sha256": "258eb16f60ed6343a6ff61dbb13d15228d48550136e5d0680c3721316779dccf",
+      "bytes": 22038
+    },
+    "installation_outside_checkouts": true,
+    "playwright_skip_browser_download": true,
+    "lifecycle_scripts_disabled": true
+  },
+  "logs": [
+    {
+      "name": "chart-captures.stdout.txt",
+      "sha256": "4093864b2bae9a341de6e2cde533effebd062a6e492fa7bb5f1d2765bb11c4f4",
+      "bytes": 84
+    },
+    {
+      "name": "checkout-baseline.stdout.txt",
+      "sha256": "47be3944d215a721abdc566e2b4d4a2463e8a871eb4ded931b43169716c15d81",
+      "bytes": 87
+    },
+    {
+      "name": "checkout-published.stdout.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "name": "clone.stdout.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "name": "install-locked-packages.stdout.txt",
+      "sha256": "8df8a3123356c918df4da2000cbc3ad27b32c6afa874c3c23ce8e35b682e91dd",
+      "bytes": 25
+    },
+    {
+      "name": "npm-version.stdout.txt",
+      "sha256": "3dbc807e13de125e909bea5877613d5d67989a43fb8e982fd79ba0efa46ac952",
+      "bytes": 8
+    },
+    {
+      "name": "samuel-routes.stdout.txt",
+      "sha256": "a1224c8231d656fa79e57b3d641a2f4f7837c83aa63ba1e911f9b09ac82c2236",
+      "bytes": 54
+    },
+    {
+      "name": "seven-documents.stdout.txt",
+      "sha256": "4e57ddd432a36a6059c6302b02aa8415cc892bda73b5a1be7cb138c121d1bb65",
+      "bytes": 374
+    },
+    {
+      "name": "source-to-html.stdout.txt",
+      "sha256": "46c7163d33880ff176e47d72f390d3598457f24ce747d1620a43e8e7dd0aac8d",
+      "bytes": 175
+    }
+  ],
+  "component_reports": [
+    {
+      "name": "published-source-to-html.json",
+      "sha256": "9f8d79516d7e38f05db663b7a0425e57a39da23b5a472ae45908b410a84b0228",
+      "bytes": 154499
+    },
+    {
+      "name": "published-samuel/samuel-reader.json",
+      "sha256": "6053c196ef61ec9e956812f52dab5588b541a1562e63ced95ecc07075eed07df",
+      "bytes": 50885
+    },
+    {
+      "name": "published-offline/offline-report.json",
+      "sha256": "13295a2f63a29afe642f97dcfeecd5dcb7efe8f101ec5157ccfef3e2332e12b9",
+      "bytes": 36178
+    },
+    {
+      "name": "published-charts/samuel-chart-captures.json",
+      "sha256": "4a4be0046b5975d545a803097364f2c5a92c581c0bb39dfb60a72e532dfab697",
+      "bytes": 6041
+    }
+  ],
+  "browser": {
+    "product": "Google Chrome",
+    "version": "158.0.8127.108",
+    "protocol": {
+      "protocolVersion": "1.3",
+      "product": "Chrome/158.0.8127.108",
+      "revision": "@5ff9b21a37fbc784561076fb23670ae4694bb605",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+      "jsVersion": "15.8.62.84"
+    },
+    "os": {
+      "platform": "darwin",
+      "release": "25.6.0",
+      "architecture": "arm64"
+    },
+    "node": "v24.17.0",
+    "npm": "11.13.0",
+    "playwright": "1.62.1",
+    "viewports": [
+      {
+        "width": 1440,
+        "height": 1000
+      },
+      {
+        "width": 390,
+        "height": 844
+      }
+    ],
+    "owner_recorded_executable_sha256": "ba5c0957218608175ae9a97f6641b9ba6228cda4c32145e79b07a4a511ba3065",
+    "owner_recorded_executable_bytes": 349152,
+    "headless": true
+  },
+  "preservation": {
+    "final_files": 1791,
+    "starting_files": 1561,
+    "protected_files": 1541,
+    "historical_suffixes": [
+      {
+        "path": "docs/handoffs/09-1-samuel.md",
+        "prior_bytes": 57008,
+        "prior_sha256": "e72e05617231f54b8d4401e970918ff9f2a9e2a98d2d1f062775b7bf0acb31a6",
+        "exact_suffix": true
+      },
+      {
+        "path": "docs/PROJECT-CONTEXT.md",
+        "prior_bytes": 85636,
+        "prior_sha256": "8e85c64c44bbfc972737d2a3539ecd436b9f6e352633a2b25e1dc9e92dd0b5a6",
+        "exact_suffix": true
+      },
+      {
+        "path": "docs/STATUS.md",
+        "prior_bytes": 87896,
+        "prior_sha256": "fb96bf59e111d127f338b1ad1171b7b3d58513dec007b03b2c42ab39f8f86644",
+        "exact_suffix": true
+      },
+      {
+        "path": "docs/WORKFLOW.md",
+        "prior_bytes": 53999,
+        "prior_sha256": "5178c929875ce2bbd1c8bbb22f6a3c365e16060cc0167706df0fa99d8a0bdb0f",
+        "exact_suffix": true
+      },
+      {
+        "path": "docs/CHAPTER-EXPANSION-PRIORITY.md",
+        "prior_bytes": 21416,
+        "prior_sha256": "085e8381b956f8f2958315d4ea7ead81372a10d61e18112fdaa85d0a1fe2adf9",
+        "exact_suffix": true
+      },
+      {
+        "path": "source/PROJECT-PLAN.md",
+        "prior_bytes": 37891,
+        "prior_sha256": "36f26e60285e5ba90868cabb4b33aae72eca3f22cf82e80c3f23d470ba2213a4",
+        "exact_suffix": true
+      },
+      {
+        "path": "docs/handoffs/00-coordination.md",
+        "prior_bytes": 221530,
+        "prior_sha256": "8bda5e0cea193a96d0d85ab755b3c69dfbf7d24f7ccac02066ca45770179e758",
+        "exact_suffix": true
+      }
+    ],
+    "later_study_manuscripts_absent": [
+      29,
+      30,
+      31
+    ],
+    "reviewed_source_commit": "bddee02daca6aff4f8674cc79e7601e107588e7c",
+    "accepted_editorial_files_exact": 10
+  },
+  "input_scope_reconciliation": {
+    "direct_runtime_inputs": 328,
+    "broad_static_inputs": 627,
+    "overlap": 328,
+    "runtime_only": 0,
+    "static_only": 299,
+    "static_only_asset_extensions": {
+      ".svg": 102,
+      ".jpg": 191,
+      ".ttf": 5,
+      ".png": 1
+    },
+    "explanation": "Direct runtime manifest binds source/render/route/document/chart inputs plus images visible during captures. The broader static manifest additionally binds 299 local assets: 191 JPEG, 102 SVG, 5 fonts and 1 PNG. Their bytes independently match the full 1,791-file published manifest; actual loading is covered separately by the seven-document runtime resource checks. These are overlapping inventories, not 955 tests."
+  },
+  "screenshots": {
+    "count": 57,
+    "dimensions": {
+      "1440x1000": 28,
+      "390x844": 29
+    },
+    "all_original_hashes_verified": true,
+    "all_capture_settlements_verified": true,
+    "pixel_review": "SEPARATE_REVIEW_REQUIRED"
+  },
+  "runtime_coverage": {
+    "source_studies": 264,
+    "samuel_studies": 28,
+    "assigned_new_chapter_verses": 106,
+    "canonical_chapters": 31,
+    "canonical_verses": 810,
+    "questions_per_study": 8,
+    "index_and_return_routes_each_viewport": 28,
+    "boundary_clicks": "24→25 and 25→24",
+    "study_stop": 28,
+    "html_documents": 7,
+    "loaded_image_placements": 540,
+    "font_faces_per_document": 5,
+    "screen_chart_placements_each_viewport": 220,
+    "print_chart_placements": 220,
+    "print_tolerance_css_pixels": 0.1,
+    "network_resource_script_console_errors": 0,
+    "keyboard_pan": [
+      {
+        "width": 1440,
+        "height": 1000,
+        "left": 10,
+        "frame": 1146,
+        "chart": 1360
+      },
+      {
+        "width": 390,
+        "height": 844,
+        "left": 6,
+        "frame": 366,
+        "chart": 455
+      }
+    ],
+    "chart_geometry": [
+      {
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        },
+        "positions": [
+          {
+            "position": "initial",
+            "scroll_left": 0,
+            "client_width": 1146,
+            "scroll_width": 1360,
+            "frame_left": 282,
+            "frame_right": 1428,
+            "image_width": 1359.796875,
+            "image_height": 822.953125,
+            "viewport_width": 1440
+          },
+          {
+            "position": "right",
+            "scroll_left": 214,
+            "client_width": 1146,
+            "scroll_width": 1360,
+            "frame_left": 282,
+            "frame_right": 1428,
+            "image_width": 1359.796875,
+            "image_height": 822.953125,
+            "viewport_width": 1440
+          }
+        ]
+      },
+      {
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "positions": [
+          {
+            "position": "initial",
+            "scroll_left": 0,
+            "client_width": 366,
+            "scroll_width": 455,
+            "frame_left": 12,
+            "frame_right": 378,
+            "image_width": 455,
+            "image_height": 275.359375,
+            "viewport_width": 390
+          },
+          {
+            "position": "right",
+            "scroll_left": 89,
+            "client_width": 366,
+            "scroll_width": 455,
+            "frame_left": 12,
+            "frame_right": 378,
+            "image_width": 455,
+            "image_height": 275.359375,
+            "viewport_width": 390
+          }
+        ]
+      }
+    ],
+    "print_comparisons": [
+      {
+        "file": "index.html",
+        "charts": 129,
+        "baseline_sha256": "4aad6da7c75dd049a935d905d4ce2a5b4675eb6b1298ace9db1acc634e5e1686",
+        "current_sha256": "f7ee2cbb32c08fb4cefb6da0f16b1e1fec001b964f29fe6ac7ae637927001468",
+        "result": "PASS"
+      },
+      {
+        "file": "Genesis-Study.html",
+        "charts": 23,
+        "baseline_sha256": "705113fa88c109afd86a8aa0029d5cbfd76c7343cebfffd81b4fbfe2b00ea088",
+        "current_sha256": "9b32e90a01599f13e1f77a79a33151824ceab7840b6d09c408291bb616773951",
+        "result": "PASS"
+      },
+      {
+        "file": "Exodus-Study.html",
+        "charts": 21,
+        "baseline_sha256": "b36642dfa1fb6331d9dffacf9812bd368202c378c95aec4632c17469c51ff7af",
+        "current_sha256": "a521e28647329df89949c4d40124373cbb2fc26c7d3a4f80b1964bb6b6993518",
+        "result": "PASS"
+      },
+      {
+        "file": "Leviticus-Study.html",
+        "charts": 32,
+        "baseline_sha256": "5cede559bbb92548832e71a7d0097aa2320470eac97e0adc55467e1c8df7c108",
+        "current_sha256": "645eb1f69041cdd31b6a2064e72a9b48e5e25815c540fb212e0c7c9add460113",
+        "result": "PASS"
+      },
+      {
+        "file": "Leviticus-Visual-Atlas.html",
+        "charts": 15,
+        "baseline_sha256": "b93971128c2b0cda8d5e15dd5d82a0bd6589a08755f779752e6a2d71aa756424",
+        "current_sha256": "b93971128c2b0cda8d5e15dd5d82a0bd6589a08755f779752e6a2d71aa756424",
+        "result": "PASS"
+      }
+    ]
+  },
+  "script_semantics_review": {
+    "all_five_scripts_read_in_full": true,
+    "fresh_clone": "Runner requires nonexistent output, clones --no-checkout, selects exact published SHA, creates read-only baseline checkout and requires clean status before/after.",
+    "no_rebuild": "Runner copies only package/lock to separate runtime directory and invokes four QA scripts; no build command. Full final tree hashes match published Git.",
+    "offline": "All browser contexts set offline:true and load pathToFileURL file URLs. Interactive suites assert navigator.onLine false and zero http(s) attempts, failures and browser exceptions.",
+    "content": "Marked/native browser DOM comparison reads 264 source manuscripts, strips only generated wrappers and normalizes whitespace; exact rendered text digest equality is reported for each.",
+    "routes": "Actual clicks perform Contents/book/index/all study/full KJV/modal close/index loops at both sizes; canonical KJV renders every chapter independently. Rendered verse text compared against immutable-identity-bound KJV data.",
+    "charts": "Shared-screen helper frames required, every SVG measured against injected old-size reference then 1.3 ratio asserted with <1px rounding tolerance; focusability, frame fit and end reachability asserted; separate Samuel keyboard events produce positive scroll.",
+    "print": "Print media emulated; all SVG dimensions compared with starting main for five documents, exact source ordering and <0.1px width/height difference asserted.",
+    "settlement": "All captures await document.fonts.ready, decode visible images and two requestAnimationFrame turns; seven-document suite also eagerly loads all images and all five declared bundled faces.",
+    "unclaimed": "No physical touch-device, Safari, Firefox, PDF, human theological or unrelated branch acceptance."
+  },
+  "discrepancies": [],
+  "nonblocking_observations": [
+    "AppleDouble metadata members are preserved but are not reports or screenshots; substantive JSON inventory excludes those binary metadata files. The retrospective reviewer initially rejected the root ._evidence metadata member through an over-strict prefix check; its original harness report is retained separately. Inspection confirmed a regular 163-byte AppleDouble metadata file, and the corrected check verified its bytes without changing the archive or extracted evidence.",
+    "Source-to-HTML comparison uses its own offline JS-disabled browser context without the two layout viewports; required desktop/mobile UI and layout gates are exercised by the other suites.",
+    "The uploaded owner reports remain unchanged and pending independent review; this separate report supplies the retrospective provenance/runtime review only."
+  ],
+  "remaining_acceptance_gates": [
+    "Separate direct inspection and acceptance of all 57 original screenshot pixels, with any discrepancy retained and any supplement separate.",
+    "Coordinator consolidation/publication/readback and final live ref/PR check; preserve runtime-bound reading inputs unchanged or rerun affected runtime scope if they change."
+  ],
+  "finished_utc": "2026-12-08T23:13:59.373638+00:00"
+}

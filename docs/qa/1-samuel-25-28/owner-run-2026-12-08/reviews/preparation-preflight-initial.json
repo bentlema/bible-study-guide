@@ -1,0 +1,9 @@
+{
+  "status": "STOPPED_BEFORE_REPOSITORY_EDITS",
+  "finding": "The initial preparation guard assumed all six historically inspected worktrees remained present. It stopped at the first absent retained-repository directory.",
+  "current_observation": "Only the current scratch root is available. Three current project worktrees are present and clean; six older worktree paths are absent.",
+  "resolution": "Record actual absence rather than assume historic presence. Earlier retained-file inventory checks retain their historical scope. No absent worktree was repaired, pruned or claimed recovered.",
+  "original_uploads_changed": false,
+  "repository_files_changed_before_stop": false,
+  "worktree_created_before_stop": false
+}
