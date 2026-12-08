@@ -12,10 +12,10 @@
   "coordinator_version_probe": {
     "command": "chromium --version",
     "exit_code": 127,
-    "stdout": "",
-    "stderr": "/usr/bin/chromium: 9: [: 5225697280: unexpected operator\n/usr/bin/chromium: 153: exec: /usr/lib/chromium/chromium: not found\n",
     "browser_process_started": false,
-    "note": "One command-resolution/version probe, not a successful browser launch. No repeated or rerouted denied action."
+    "note": "One command-resolution/version probe, not a successful browser launch. No repeated or rerouted denied action.",
+    "combined_output": "/usr/bin/chromium: 9: [: 5225697280: unexpected operator\n/usr/bin/chromium: 153: exec: /usr/lib/chromium/chromium: not found\n",
+    "capture_note": "The command tool returned a combined output stream; no separate stdout/stderr capture was retained."
   },
   "missing_binary": {
     "path": "/usr/lib/chromium/chromium",

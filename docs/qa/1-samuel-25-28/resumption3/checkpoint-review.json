@@ -1,0 +1,263 @@
+{
+  "reviewer": "/root/gate_audit",
+  "status": "PASS_NEW_DOCUMENTATION_ONLY_RUNTIME_PENDING",
+  "reviewed_at_utc": "2026-12-08T20:29:02.742636+00:00",
+  "fixed_base": "45c51126c79d83f6e707997f3d847f2eeff32bee",
+  "fixed_base_tree": "69dac6268854d316a704e8ce662b90f1782a9376",
+  "reviewed_worktree": "/workspace/scratch/75971bbb8d09/acceptance",
+  "scope": "Independent actual reading of three additive prefixes and all eleven new resumption3 files, including the copied PR13 body and first publication receipt; full diff, exact preservation and receipt consistency review. No new substantive content review, product test, runtime execution, screenshot inspection or publication by this reviewer.",
+  "reviewed_files": [
+    {
+      "path": "docs/handoffs/00-coordination.md",
+      "bytes": 245434,
+      "sha256": "fd68661db1ef49ea94096d01982ef792173086dfbdc1fc426bb820fe3cdaeda2",
+      "git_blob": "6a76d7172bf51e02e742bb09861fcfb05b1b852f"
+    },
+    {
+      "path": "docs/PROJECT-CONTEXT.md",
+      "bytes": 95808,
+      "sha256": "df887eab8b80df8acab38c31e86f0c994c38b01e296af0e84b0fff5f9ee57d11",
+      "git_blob": "06ac2517a1877dc6b6eee47f3fcbc3e48062147b"
+    },
+    {
+      "path": "docs/STATUS.md",
+      "bytes": 98068,
+      "sha256": "98951b14a012c39f750abe3080b1f76025dcda1610d254a8b6935b7989a2ce00",
+      "git_blob": "e582858954434f2d071ab82dd8196fb1438ed987"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/resumption3/continuity-prefixes.json",
+      "bytes": 688,
+      "sha256": "4ac89e76fdd62d8e8f7b17048f0ef9ba7f137f0e1f61097171a560aeb89c904b",
+      "git_blob": "f26748e433ee28581bddd571adb598e291a48877"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/resumption3/independent-continuity-review.json",
+      "bytes": 6729,
+      "sha256": "92d61b96f2e34c8c4ae05fa4d4f72d6103597619e01a1786de077ce21b0f36e6",
+      "git_blob": "56cc964acea11152c1b23fd95ba9063de96e1608"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/resumption3/live-state.json",
+      "bytes": 28082,
+      "sha256": "402cf9cfe72bf19c9ed147967880c62f7be03e5caf571b7023b0a6811e706035",
+      "git_blob": "5a97a6ebf3d423e6f88d3d10d478717388b30911"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/resumption3/ownership-before-editing.json",
+      "bytes": 1652,
+      "sha256": "c3999b5d5b06c35efba4cc49bf8f06afc1dc2d977faa428a074621023e335d46",
+      "git_blob": "b6738dbbb503c65c5036f332ac9465e0f6b985eb"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/resumption3/pr13-postmerge-record.md",
+      "bytes": 19365,
+      "sha256": "cbbe24cc1677930b45a1fc423be8fa1d5544a85d31c035c0116609a014309648",
+      "git_blob": "74ef3e7eeb39865e64cef05e9bac4b2641bcd306"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/resumption3/published-readback.json",
+      "bytes": 756,
+      "sha256": "80e898024100c046d1ba1a47dfdf7410cfc3bc1429dc363dc20d7e4f284bb73b",
+      "git_blob": "49a690411653642896e1aaca7961d4af4be49e58"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/resumption3/retained-postmerge-receipts.json",
+      "bytes": 1834,
+      "sha256": "12d69fa14565bbcb750a4bc2cf9c7e430f07cbc933f9481bf038734e40f47f80",
+      "git_blob": "4bc10de013b9e38fb17352e7cd4dc407bbed0281"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/resumption3/retained-preservation.json",
+      "bytes": 721,
+      "sha256": "9760f07f88d9db084de8ac2c6b8764f0564a5e0b170596ad3f7e046164d4f551",
+      "git_blob": "27cdfd8adee2848d232152804910ed81f5a3257f"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/resumption3/runtime-discovery.json",
+      "bytes": 2697,
+      "sha256": "299fabf2b775d895b257eb3c197bf99537e32b8aef7ea06aff9affca70dbbff2",
+      "git_blob": "6c91e191fc567336c134a10ba2faf0c928f9830c"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/resumption3/summary.json",
+      "bytes": 3065,
+      "sha256": "6341dfc76779b6037ad653495922ba7ed54c724e9f6bc56dbc43e4211d0a7a5b",
+      "git_blob": "3d6eec3818fb64a51c0a60f88f2ca088ecafcb56"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/resumption3/checkpoint-1-publication.json",
+      "bytes": 4300,
+      "sha256": "61ffbe2df1147373d3d014fefe876ba5ea5f5067a79a9cd2c5c08fc7ff200a94",
+      "git_blob": "9472582df78d490aaafec0a4623c9d4021126af5"
+    }
+  ],
+  "checks": {
+    "original_file_blobs": 1778,
+    "original_total_bytes": 272335556,
+    "original_files_changed": [
+      "docs/PROJECT-CONTEXT.md",
+      "docs/STATUS.md",
+      "docs/handoffs/00-coordination.md"
+    ],
+    "full_original_suffixes": [
+      {
+        "path": "docs/PROJECT-CONTEXT.md",
+        "old_bytes": 94373,
+        "old_sha256": "eae50c9a393a7d6cc8a194f9469eb4773a7f36169b5f88940951d5c9a365d055",
+        "prefix_bytes": 1435,
+        "exact_suffix": true
+      },
+      {
+        "path": "docs/STATUS.md",
+        "old_bytes": 96633,
+        "old_sha256": "50ab9093abd5b6e5cbffb9ce9115d2bdb52882abe97f849ad54077d1eec11305",
+        "prefix_bytes": 1435,
+        "exact_suffix": true
+      },
+      {
+        "path": "docs/handoffs/00-coordination.md",
+        "old_bytes": 241026,
+        "old_sha256": "c7d87981002f6f9518b228ecfccb231ae8dca19863c1aa0da790e32efbf717b8",
+        "prefix_bytes": 4408,
+        "exact_suffix": true
+      }
+    ],
+    "all_other_original_files_and_modes_unchanged": 1775,
+    "new_checkpoint_files": 11,
+    "complete_api_tree_entries": 1851,
+    "complete_api_tree_matches_git": true,
+    "fresh_published_file_identities_verified": 1778,
+    "retained_postmerge_receipts": [
+      {
+        "receipt": "published-api-commit.json",
+        "bytes": 3268,
+        "sha256": "ac725d12a015ccd0c2bd2cd1ff1f9b2ec89faa42894a9f40113a917a4848a0fd",
+        "matches_record_and_pr_body": true
+      },
+      {
+        "receipt": "published-api-tree.json",
+        "bytes": 590584,
+        "sha256": "b2c999e980a4427e559d62b020e6cc15e634571d9f92180bb276f4a09f030497",
+        "matches_record_and_pr_body": true
+      },
+      {
+        "receipt": "published-main-readback.json",
+        "bytes": 560357,
+        "sha256": "4b91c97289b8159e32651f89286d94b5a094fd9967493a23410da63c1a33621a",
+        "matches_record_and_pr_body": true
+      },
+      {
+        "receipt": "content-continuity/published-editorial-identity-review.json",
+        "bytes": 121356,
+        "sha256": "96dbb4cc32c3294602410417b5579bfdfdd7aac7d45d07f73298e928a1306a45",
+        "matches_record_and_pr_body": true
+      },
+      {
+        "receipt": "integration-audit/published-tree-review.json",
+        "bytes": 5460,
+        "sha256": "cc016015959ad2428c081af48082680dea9216db6aa38117d347f290aa673d2e",
+        "matches_record_and_pr_body": true
+      },
+      {
+        "receipt": "runtime-inventory/published-static-reader-fresh.json",
+        "bytes": 256791,
+        "sha256": "0dbe9ef16efd30229eea01d82d6e5dc453fc8eda75fd34ab18dcba8c546b5e2d",
+        "matches_record_and_pr_body": true
+      },
+      {
+        "receipt": "runtime-inventory/published-static-input-binding.json",
+        "bytes": 227298,
+        "sha256": "eecaa2e84b77e434fd1b6c5916f9f5e62d3e66801a13e7f3817bc0d4775b3a74",
+        "matches_record_and_pr_body": true
+      },
+      {
+        "receipt": "runtime-inventory/published-static-verification-summary.json",
+        "bytes": 3778,
+        "sha256": "276b289989b76e062f0e4cf8ae6db83d20d093059d971a0be78df44027eade78",
+        "matches_record_and_pr_body": true
+      },
+      {
+        "receipt": "final-remote-inspection.json",
+        "bytes": 8908,
+        "sha256": "10d965acb7a082e4011f063038583bf15c68f7f53b6eb0de741c987ea8e3cb56",
+        "matches_record_and_pr_body": true
+      }
+    ],
+    "retained_manifest_digests_and_counts_match": true,
+    "retained_individual_file_inventory_execution_scope": "Coordinator performed original/current preservation inventory; this review verified manifest hashes/counts, not another full rescan of every retained inventory entry.",
+    "initial_branches": 33,
+    "initial_advertised_refs": 49,
+    "initial_merged_prs": 13,
+    "historical_nonancestor_branches": 6,
+    "initial_worktrees_recorded": 8,
+    "new_relative_prefix_links_resolve": true,
+    "chapter_29_30_31_manuscripts_absent": true,
+    "runtime_launcher_identity_and_missing_targets_match": true,
+    "first_checkpoint_all_13_files_match_initial_review": true,
+    "publication_receipt_readback_entries_verified": 13,
+    "first_checkpoint_pr13_body_matches_both_earlier_saved_copies": true,
+    "current_pr13_body_matches_independently_fetched_api_body": true,
+    "current_pr13_api_body_bytes": 19365,
+    "current_pr13_api_body_sha256": "cbbe24cc1677930b45a1fc423be8fa1d5544a85d31c035c0116609a014309648",
+    "final_diff_check_exit": 0
+  },
+  "findings": [],
+  "runtime": {
+    "fresh_browser_sessions": 0,
+    "fresh_screenshots": 0,
+    "independent_fresh_screenshot_inspections": 0,
+    "reader_runtime_accepted": false,
+    "milestone_complete": false
+  },
+  "decision": "The exact fourteen listed current documentation paths are independently accepted for publication. No unresolved finding. Keep runtime acceptance pending and chapter29 unstarted. Final actual remote/main/task/PR identities and queue still require publication readback.",
+  "limitations": [
+    "Review applies only to exact listed path identities; recheck if changed.",
+    "Final remote commit, main/task/PR identities and queue must be established after publication.",
+    "Actual browser/source/validator/static execution was not performed by this reviewer.",
+    "Earlier successful captures and static PASS remain historical evidence; no physical-device, Safari, Firefox or PDF acceptance."
+  ],
+  "observed_local_head": "063d79835c27cfcc367d9b517e7f433fe6833185",
+  "first_published_checkpoint": "d0818fdeddc0d3042951d94c7c951e1f6c0853f8",
+  "first_published_tree": "74aa3a7b170bef207211916ac5e2382afba934cc",
+  "review_checkpoint_transition": {
+    "initial_receipt": "/workspace/scratch/75971bbb8d09/evidence/checkpoint-review-initial.json",
+    "initial_sha256": "80b5e69ae2ddf8337e91a47f705260b8069f1eebda66d908c20e57a726681cf5",
+    "initial_flag": "HEAD differs from fixed base",
+    "resolution": "Root committed and published the checkpoint while review was running. Both the local and published commits have the exact reviewed tree and the fixed base as sole parent. Reconciled explicitly; this is not a source/reader defect.",
+    "independently_verified": true
+  },
+  "initial_serialization_observation": {
+    "git_diff_check_exit": 2,
+    "output": "docs/qa/1-samuel-25-28/resumption3/pr13-postmerge-record.md:241: new blank line at EOF.\n",
+    "disposition": "Initial copied body matched both earlier saved copies, but exact API comparison established one serialization-added final newline. The following checkpoint removes only that byte from the NEW copied record; original checkpoint and actual PR13 remain unchanged. Historical initial review/observation preserved externally."
+  },
+  "pr13_independent_live_read": {
+    "url": "https://api.github.com/repos/bentlema/bible-study-guide/pulls/13",
+    "state": "closed",
+    "merged": true,
+    "head": "20391e5993233e21574ff4df4b5cdb078c4f253f",
+    "merge_commit": "45c51126c79d83f6e707997f3d847f2eeff32bee",
+    "updated_at": "2026-12-08T20:13:27Z",
+    "method": "Independently fetched PR through connected GitHub API; compared exact returned body string with actual cat output of the current copied file. Exact equality; separately verified UTF-8 bytes and SHA-256.",
+    "body_exact_match": true
+  },
+  "resolved_precision_findings": [
+    {
+      "severity": "minor",
+      "issue": "The initial runtime-discovery record assigned combined command output to stdout/stderr fields without separate stream capture.",
+      "correction": "Use combined_output and explicit capture_note, preserving the exact observed output.",
+      "independently_verified": true,
+      "old_checkpoint": "d0818fdeddc0d3042951d94c7c951e1f6c0853f8",
+      "new_runtime_record_sha256": "299fabf2b775d895b257eb3c197bf99537e32b8aef7ea06aff9affca70dbbff2"
+    },
+    {
+      "severity": "minor",
+      "issue": "Earlier saved and first-checkpoint PR13 copies included one final newline beyond the exact fetched API body.",
+      "correction": "Only the added serialization newline was removed from the new record; exact body equality independently confirmed against live GitHub API. Original published checkpoint and PR13 unchanged.",
+      "independently_verified": true,
+      "bytes": 19365,
+      "sha256": "cbbe24cc1677930b45a1fc423be8fa1d5544a85d31c035c0116609a014309648"
+    }
+  ]
+}
