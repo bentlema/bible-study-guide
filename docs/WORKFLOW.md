@@ -1,3 +1,17 @@
+# Reviewed source and offline reading · 1 Samuel 13–16
+
+Starting live main was `ce746680d44159957f7e84dd792287caaaccb053`, with all PRs 1–9 merged and no open PR. Inspection covered 25 live branch heads, 37 advertised refs, recent commits, the fresh clone and four isolated task worktrees. Five retained prior directories have dangling Git metadata pointers; all 5,692 tracked files and five pointer files remain unchanged. Their historical 45-worktree inventory is not represented as presently accessible. No missing metadata was repaired, pruned or claimed recovered.
+
+`/root/samuel_author` owned the exact four manuscripts, five fragments and additive book handoff. `/root/samuel_review` actually reviewed all ten complete files and their assigned/supporting passages. `/root/reader_audit` independently inspected live state, preservation, QA scripts and actual offline reader behavior. `/root` owns configuration, generated reader files, shared continuity, identity binding and publication. These identities and paths preceded edits. [Initial ownership](qa/1-samuel-13-16/initial-inspection.json) · [Live-state audit](qa/1-samuel-13-16/live-audit-initial.json).
+
+The unchanged starting-main validator ran with explicit `--root`, `--book "1 Samuel"`, `--chapters 13-16` and an external report directory after the accepted chart-plan correction. Reviewed source is `3f6cbc0295db0646d60b7b0bba47c2adf6eb9b9f`. All ten review/file identities and nine validator inputs match the published Git blobs and SHA-256 digests. The local and connected-API commits have different metadata identities but exactly the same parent and complete tree. [Final binding](qa/1-samuel-13-16/bound-files.json).
+
+HTML selection is 1–16 while the canonical book remains 31 chapters and illustrated registration remains unchanged. Both indexes expose sixteen studies. Navigation joins 12 and 13 and stops at 16; all 31 KJV chapters remain available. Shared parser, builder, runtime, chart helper, stylesheet and SVGs retain their previous bytes; only the range and its existing regression expectation changed. Reader checks use offline Chromium at 1440 × 1000 and 390 × 844, with separate screenshot inspection and preserved print-media dimensions. [Verification](qa/1-samuel-13-16/reader.json).
+
+Integration uses reviewed PR work, verified expected heads and force disabled, followed by actual published parent/full-tree/final-file readback and offline acceptance from a fresh checkout. Recheck the PR queue before another range. Preserve every unrelated navigation/Visual Bible branch and separate acceptance gate. Automatically supply the next ready-to-paste prompt and stop before drafting chapter 17.
+
+---
+
 # Reviewed source and offline reading · 1 Samuel 9–12
 
 Starting live main was `efac74eeb6afca7f8519bb3d637674679003356f`, with PR #8 merged and no open PRs. Inspection covered all 23 live branch heads, 33 advertised refs, recent commits and 45 preexisting clean worktrees across three repositories. Four isolated worktrees were added. `/root/samuel_author` owned the four manuscripts, five range fragments and additive book handoff. `/root/samuel_review` performed the separate actual ten-file content review. `/root/reader_audit` independently inspected live state, reader implementation and offline behavior. `/root` owned configuration, generated reading outputs, continuity, exact-file binding and publication. [Before-edit ownership and inspection](qa/1-samuel-09-12/initial-inspection.json) · [Independent live audit](qa/1-samuel-09-12/live-audit-initial.json).

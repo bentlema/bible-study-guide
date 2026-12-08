@@ -1,0 +1,67 @@
+{
+  "status": "PASS",
+  "sha": "3f6cbc0295db0646d60b7b0bba47c2adf6eb9b9f",
+  "branch": "book/1-samuel-13-16",
+  "parent": "ce746680d44159957f7e84dd792287caaaccb053",
+  "tree": "ebffee1a12ff086c19c6a10258f118430a4fecc2",
+  "expected_head": "ce746680d44159957f7e84dd792287caaaccb053",
+  "force": false,
+  "method": "Connected GitHub Git Data API, expected-head ref update without force, API parent/full-tree/exact-file comparison, followed by normal Git fetch and committed-object SHA-256 readback.",
+  "full_tree_entries": 1217,
+  "full_tree_blob_count": 1175,
+  "remote_full_tree_matches": true,
+  "ten_exact_final_files_read_back": true,
+  "fetched_source_tree_matches": true,
+  "final_files": {
+    "source/1-samuel-chapters/13.md": {
+      "git_blob": "18ccb5cfaa681905b2e0e11551e16e542941012c",
+      "sha256": "73a9e1a243d4d00de451f338986da3ca3974564ac24ac4c723db5e49ea9bdb9b",
+      "bytes": 20695
+    },
+    "source/1-samuel-chapters/14.md": {
+      "git_blob": "a1e3899fbd7596c11b1d8358ea2a9465b57298cf",
+      "sha256": "79139902c64742351da02019ac47c32cc38bbe5c09f05e5d410b264c430995ad",
+      "bytes": 23748
+    },
+    "source/1-samuel-chapters/15.md": {
+      "git_blob": "c753742227e05b2a4c837bbfc5117681b78cb2c2",
+      "sha256": "c28f72d07f6abe4acf66064dcf37d82eccc57c29b46d3a743e992bc37b4ac85f",
+      "bytes": 24744
+    },
+    "source/1-samuel-chapters/16.md": {
+      "git_blob": "f5609bca8e9faf48f5e37baf3090c837c8345b84",
+      "sha256": "9d9b081ab44e8e8cc35c2bad4aff70669be1f4c31640b381bd95c650bbe3f9cc",
+      "bytes": 24455
+    },
+    "source/data/1-samuel-audit-13-16.json": {
+      "git_blob": "563ddff495a67a9d850db0bad11705db92838002",
+      "sha256": "79833eacc3ee5ff8b3a25fc9ffc46298db6f9f2e9c01bed7fb18ed376e7791fd",
+      "bytes": 32716
+    },
+    "source/data/research-1-samuel-13-16.json": {
+      "git_blob": "6b670a01185699d4c2c9c5af9277fb937ae8ebaf",
+      "sha256": "fe3641b0b0b2998f90477fbf739369df66ed1a6b662f6e440510b03eb53e836e",
+      "bytes": 4925
+    },
+    "source/data/prophecy-1-samuel-13-16.json": {
+      "git_blob": "f598f5da6b368e04f581b0578fc71ad948ea9890",
+      "sha256": "4c082555e5c613ae6e3ba16326ecd796b9c8c3963f3d7440e9359ff602f02ca5",
+      "bytes": 7584
+    },
+    "source/data/artwork-plan-1-samuel-13-16.json": {
+      "git_blob": "12afdde301c14db9c665889bb9127e441882c6ba",
+      "sha256": "28398ecb4184a166314230747ba28a0441c44575c2425f569a714d4092666856",
+      "bytes": 8726
+    },
+    "source/data/visuals-1-samuel-13-16.json": {
+      "git_blob": "a650158dec13adc22487fd7ba90960ebe819ea8f",
+      "sha256": "39f047d22ca7d477a1d89971178996f29a31f720c2d224d69b1ed40f8d9cf9d1",
+      "bytes": 4991
+    },
+    "docs/handoffs/09-1-samuel.md": {
+      "git_blob": "77d07dde68ffcad9e382b9e7d2d40ee0cf4edf06",
+      "sha256": "ac361065ff34c0910129a62c652da48fada63cfaf7a6eb126f4dba8dcb31b80c",
+      "bytes": 31463
+    }
+  }
+}

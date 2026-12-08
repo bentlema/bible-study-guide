@@ -1,0 +1,252 @@
+{
+  "reviewer": "/root/reader_audit",
+  "phase": "candidate",
+  "tested_head": "fd1ca90a0851074aae85e874576283ebb459aae9",
+  "tested_tree": "408529bba13753b868d241e8c5a0b8f75a4d84bf",
+  "browser": "Chromium 158.0.8127.0",
+  "playwright_version": "1.62.1",
+  "viewports": [
+    {
+      "width": 1440,
+      "height": 1000
+    },
+    {
+      "width": 390,
+      "height": 844
+    }
+  ],
+  "method": "Direct inspection using view_image of the actual offline Playwright screenshots identified below.",
+  "result": "PASS",
+  "findings": [],
+  "captured_screenshots": 49,
+  "directly_inspected_screenshots": 37,
+  "screenshots": [
+    {
+      "path": "candidate-samuel/1-samuel-13-kjv-1440.png",
+      "sha256": "9ded8f1c8e90083150ba51685cd00e2ddc111a4f154a3e8a88f908772191771e",
+      "review": "Inspected directly: study/index title and reading-map layout, bounded final navigation, or full-chapter KJV modal; readable within its tested viewport.",
+      "result": "PASS"
+    },
+    {
+      "path": "candidate-samuel/1-samuel-13-kjv-390.png",
+      "sha256": "783a077f7a94aac6e5b53ce8e25e20b5b8d46bd2d03ca49dd2088408a7059124",
+      "review": "Inspected directly: study/index title and reading-map layout, bounded final navigation, or full-chapter KJV modal; readable within its tested viewport.",
+      "result": "PASS"
+    },
+    {
+      "path": "candidate-samuel/1-samuel-16-kjv-1440.png",
+      "sha256": "41e1342782811aa0cfc4b5a3d317bf8e05e69c19e37eed48cbf5c241eda93247",
+      "review": "Inspected directly: study/index title and reading-map layout, bounded final navigation, or full-chapter KJV modal; readable within its tested viewport.",
+      "result": "PASS"
+    },
+    {
+      "path": "candidate-samuel/1-samuel-16-kjv-390.png",
+      "sha256": "2e4661149369bc062f40c331376aaa8c58f2bf538289b087ba515a543d47a461",
+      "review": "Inspected directly: study/index title and reading-map layout, bounded final navigation, or full-chapter KJV modal; readable within its tested viewport.",
+      "result": "PASS"
+    },
+    {
+      "path": "candidate-samuel/1-samuel-chapter-12-1440.png",
+      "sha256": "a35d10ac7a4236d3511602b44787826227cfb7d0eed9c8a10cb0eabb12ce769e",
+      "review": "Inspected directly: study/index title and reading-map layout, bounded final navigation, or full-chapter KJV modal; readable within its tested viewport.",
+      "result": "PASS"
+    },
+    {
+      "path": "candidate-samuel/1-samuel-chapter-12-390.png",
+      "sha256": "31c3995d7afd879ffb8bace7b37afb797b85ec048dce3a10fbe2734887c7870c",
+      "review": "Inspected directly: study/index title and reading-map layout, bounded final navigation, or full-chapter KJV modal; readable within its tested viewport.",
+      "result": "PASS"
+    },
+    {
+      "path": "candidate-samuel/1-samuel-chapter-13-1440.png",
+      "sha256": "610fbca9a4983903bf02017d65925147dbd1e8446c4d0afead490330c2203e09",
+      "review": "Inspected directly: study/index title and reading-map layout, bounded final navigation, or full-chapter KJV modal; readable within its tested viewport.",
+      "result": "PASS"
+    },
+    {
+      "path": "candidate-samuel/1-samuel-chapter-13-390.png",
+      "sha256": "e76f7b3c2cdff76d019c68429c822344b233897f4d219711cd02c7e37756905e",
+      "review": "Inspected directly: study/index title and reading-map layout, bounded final navigation, or full-chapter KJV modal; readable within its tested viewport.",
+      "result": "PASS"
+    },
+    {
+      "path": "candidate-samuel/1-samuel-chapter-14-1440.png",
+      "sha256": "9c9e26cb8a2c92036ba8a5f3fd222f11159d67265b1ac3ab39f2420bb3e16e7d",
+      "review": "Inspected directly: study/index title and reading-map layout, bounded final navigation, or full-chapter KJV modal; readable within its tested viewport.",
+      "result": "PASS"
+    },
+    {
+      "path": "candidate-samuel/1-samuel-chapter-14-390.png",
+      "sha256": "2a2f85a7216985fdb1f2e04983f0a726c15486ea4163a22ce766554322d74636",
+      "review": "Inspected directly: study/index title and reading-map layout, bounded final navigation, or full-chapter KJV modal; readable within its tested viewport.",
+      "result": "PASS"
+    },
+    {
+      "path": "candidate-samuel/1-samuel-chapter-15-1440.png",
+      "sha256": "e48e6bd1b303c98b86db71f1418e5cb232594fe95360d1cdf655c8378d094237",
+      "review": "Inspected directly: study/index title and reading-map layout, bounded final navigation, or full-chapter KJV modal; readable within its tested viewport.",
+      "result": "PASS"
+    },
+    {
+      "path": "candidate-samuel/1-samuel-chapter-15-390.png",
+      "sha256": "1ef299bce9a0961e0a08c5e06416db6d36c6cf4d6eaac6cc87b9c429c46db290",
+      "review": "Inspected directly: study/index title and reading-map layout, bounded final navigation, or full-chapter KJV modal; readable within its tested viewport.",
+      "result": "PASS"
+    },
+    {
+      "path": "candidate-samuel/1-samuel-chapter-16-1440.png",
+      "sha256": "be2f0ce1f07403a3c72fefe5d805c304589ff02c82e73ff3c5aaad4695d1e7fd",
+      "review": "Inspected directly: study/index title and reading-map layout, bounded final navigation, or full-chapter KJV modal; readable within its tested viewport.",
+      "result": "PASS"
+    },
+    {
+      "path": "candidate-samuel/1-samuel-chapter-16-390.png",
+      "sha256": "01d56bd2f069b510eb19d6861c08626418fe73a2234c12935347f26b506a56b1",
+      "review": "Inspected directly: study/index title and reading-map layout, bounded final navigation, or full-chapter KJV modal; readable within its tested viewport.",
+      "result": "PASS"
+    },
+    {
+      "path": "candidate-samuel/1-samuel-chapter-index-1440.png",
+      "sha256": "bf98123a84d50c3df103ae276c6ae247dbbae9ee97e0f8ae559edbe60cf63569",
+      "review": "Inspected directly: study/index title and reading-map layout, bounded final navigation, or full-chapter KJV modal; readable within its tested viewport.",
+      "result": "PASS"
+    },
+    {
+      "path": "candidate-samuel/1-samuel-chapter-index-390.png",
+      "sha256": "86da01891448a820d9a753595a877133950774fec89dafdc74d9f69eaaba081a",
+      "review": "Inspected directly: study/index title and reading-map layout, bounded final navigation, or full-chapter KJV modal; readable within its tested viewport.",
+      "result": "PASS"
+    },
+    {
+      "path": "candidate-samuel/1-samuel-study-stop-16-1440.png",
+      "sha256": "28c47b69e051887368095cccab6d538fa8e6f7b2e0c1be02d4544edb27c3e765",
+      "review": "Inspected directly: study/index title and reading-map layout, bounded final navigation, or full-chapter KJV modal; readable within its tested viewport.",
+      "result": "PASS"
+    },
+    {
+      "path": "candidate-samuel/1-samuel-study-stop-16-390.png",
+      "sha256": "77826f2e46cb08302ab4644bd87c4f2e305dca10f894a37704b8831dc0568252",
+      "review": "Inspected directly: study/index title and reading-map layout, bounded final navigation, or full-chapter KJV modal; readable within its tested viewport.",
+      "result": "PASS"
+    },
+    {
+      "path": "candidate-offline/index-reading-desktop.png",
+      "sha256": "4f1f3c21222231d19cf89aa3bfbbabb7ec3c993c8e0e3b3b480098e33717cd3d",
+      "review": "Inspected directly: legible layout and fitted content, correctly loaded imagery where present, or readable contained Scripture/code panel.",
+      "result": "PASS"
+    },
+    {
+      "path": "candidate-offline/index-reading-mobile.png",
+      "sha256": "bb49222fd248d4479b72002a661f0023c76257d5960532703031b852428a9508",
+      "review": "Inspected directly: legible layout and fitted content, correctly loaded imagery where present, or readable contained Scripture/code panel.",
+      "result": "PASS"
+    },
+    {
+      "path": "candidate-offline/index-scripture-desktop.png",
+      "sha256": "c89ae6067d727f4cafab8a7bc216c784c43d327d2c19e15c3aa4ff5dee0b5019",
+      "review": "Inspected directly: legible layout and fitted content, correctly loaded imagery where present, or readable contained Scripture/code panel.",
+      "result": "PASS"
+    },
+    {
+      "path": "candidate-offline/index-scripture-mobile.png",
+      "sha256": "9890b2999b8440a6fbdfedec3ba188ce0a73a518411755c5e25563b92ad33ae6",
+      "review": "Inspected directly: legible layout and fitted content, correctly loaded imagery where present, or readable contained Scripture/code panel.",
+      "result": "PASS"
+    },
+    {
+      "path": "candidate-offline/README-commands-mobile.png",
+      "sha256": "2308996d6bbde6c53cdb1b178564ca40ade70bb06d684217733b3f39923b34ec",
+      "review": "Inspected directly: legible layout and fitted content, correctly loaded imagery where present, or readable contained Scripture/code panel.",
+      "result": "PASS"
+    },
+    {
+      "path": "candidate-offline/index-desktop.png",
+      "sha256": "46388bff6e8a1ad7e8ee617bd2593a0dae85c5f22c5c6f65ab23a16d3180cf93",
+      "review": "Inspected directly: legible layout and fitted content, correctly loaded imagery where present, or readable contained Scripture/code panel.",
+      "result": "PASS"
+    },
+    {
+      "path": "candidate-offline/index-mobile.png",
+      "sha256": "ff6473be0f7ec0679163f3b9e64462fb0f1d76b819c9ffa4cc7f29a18a5b667f",
+      "review": "Inspected directly: legible layout and fitted content, correctly loaded imagery where present, or readable contained Scripture/code panel.",
+      "result": "PASS"
+    },
+    {
+      "path": "candidate-offline/Genesis-Study-desktop.png",
+      "sha256": "937da937cd6e90d4a7b1566f77788534869057adaf398dd9e6a62a2061197536",
+      "review": "Inspected directly: legible layout and fitted content, correctly loaded imagery where present, or readable contained Scripture/code panel.",
+      "result": "PASS"
+    },
+    {
+      "path": "candidate-offline/Genesis-Study-mobile.png",
+      "sha256": "d097aa84497446b8b737e919e862255c9480a87e31135ef0072aa85b2e7f472f",
+      "review": "Inspected directly: legible layout and fitted content, correctly loaded imagery where present, or readable contained Scripture/code panel.",
+      "result": "PASS"
+    },
+    {
+      "path": "candidate-offline/Exodus-Study-desktop.png",
+      "sha256": "5ad5a6a258741363e41d74c93387e77909edd36a943821076504fbd2f0257708",
+      "review": "Inspected directly: legible layout and fitted content, correctly loaded imagery where present, or readable contained Scripture/code panel.",
+      "result": "PASS"
+    },
+    {
+      "path": "candidate-offline/Exodus-Study-mobile.png",
+      "sha256": "2f7c777dedf2e0e4eff9fd6a380b2c722f5d35f272bfdae86f68a620fd20fa85",
+      "review": "Inspected directly: legible layout and fitted content, correctly loaded imagery where present, or readable contained Scripture/code panel.",
+      "result": "PASS"
+    },
+    {
+      "path": "candidate-offline/Leviticus-Study-desktop.png",
+      "sha256": "d24e7c430f64eccaad5779e4b1e88cbd6b2d5e2b0df301851a547cb011f309f9",
+      "review": "Inspected directly: legible layout and fitted content, correctly loaded imagery where present, or readable contained Scripture/code panel.",
+      "result": "PASS"
+    },
+    {
+      "path": "candidate-offline/Leviticus-Study-mobile.png",
+      "sha256": "79f92809e62b6ea14e30c2b9d6752916c431824592fda6937ad48c657244426a",
+      "review": "Inspected directly: legible layout and fitted content, correctly loaded imagery where present, or readable contained Scripture/code panel.",
+      "result": "PASS"
+    },
+    {
+      "path": "candidate-offline/Leviticus-Visual-Atlas-desktop.png",
+      "sha256": "38ccb8cfb4cf58c9faf9450368ebb84810a7a1ab3f5adf6b9dd09e2a40f1bf96",
+      "review": "Inspected directly: legible layout and fitted content, correctly loaded imagery where present, or readable contained Scripture/code panel.",
+      "result": "PASS"
+    },
+    {
+      "path": "candidate-offline/Leviticus-Visual-Atlas-mobile.png",
+      "sha256": "6c9268c2b772a3286a2b325d2030ae0faa489484f965a75fecfdec388cb6971b",
+      "review": "Inspected directly: legible layout and fitted content, correctly loaded imagery where present, or readable contained Scripture/code panel.",
+      "result": "PASS"
+    },
+    {
+      "path": "candidate-offline/KJV-Prophecy-Passages-desktop.png",
+      "sha256": "c23b314370f7dce0f7be627740d3e21d035b8cabbfa3f5602ff6375985309389",
+      "review": "Inspected directly: legible layout and fitted content, correctly loaded imagery where present, or readable contained Scripture/code panel.",
+      "result": "PASS"
+    },
+    {
+      "path": "candidate-offline/KJV-Prophecy-Passages-mobile.png",
+      "sha256": "236377304009c32b354f626e9ebbf70317e66679f4e3e5402a129e164c76cb89",
+      "review": "Inspected directly: legible layout and fitted content, correctly loaded imagery where present, or readable contained Scripture/code panel.",
+      "result": "PASS"
+    },
+    {
+      "path": "candidate-offline/README-desktop.png",
+      "sha256": "f1c1f274e0e3cf166a0dbad9137f1acbdc9bed3fcfc2f0ba3d872c422bd27d74",
+      "review": "Inspected directly: legible layout and fitted content, correctly loaded imagery where present, or readable contained Scripture/code panel.",
+      "result": "PASS"
+    },
+    {
+      "path": "candidate-offline/README-mobile.png",
+      "sha256": "8b3a7ddc656d72f33063bdf02d9ed94f93089541a036903b22022ca331042261",
+      "review": "Inspected directly: legible layout and fitted content, correctly loaded imagery where present, or readable contained Scripture/code panel.",
+      "result": "PASS"
+    }
+  ],
+  "limits": [
+    "Only the listed37 screenshots received direct visual inspection;12 additional automated screenshots are retained.",
+    "No physical-device, Safari, Firefox or PDF acceptance.",
+    "Automated DOM/text/resource/panning checks complement these viewport screenshots; this is not theological review."
+  ]
+}

@@ -1,3 +1,17 @@
+# Current reading checkpoint · 1 Samuel 16
+
+The working offline guide contains **252 chapter studies through 1 Samuel 16**. The new 1 Samuel 13–16 batch covers all **133 assigned verses**, with **14,662 manuscript words** and **32 study questions**. The sixteen completed 1 Samuel studies cover 406 verses. Chapters 1–12 and their review evidence retain their exact bytes.
+
+Open `index.html` and follow **Contents → 1 Samuel → Browse 16 chapter studies**. The [Markdown chapter index](CHAPTER-STUDIES.md#1-samuel) links to those same sixteen studies. All 31 complete KJV chapters remain available. Manifest, book, reading-plan and runtime metadata distinguish actual available studies from the canonical count. Existing and future SVG charts retain the shared 130% screen default, horizontal panning and ordinary print sizing.
+
+A separate actual content review accepted all ten final editorial files. Two minor findings were corrected and independently verified: resolver-compatible numbered-book citations and a planned chart’s narrative-order/chronology distinction. The unchanged focused validator passed with 133 expected, mapped and audited verses, 506 reference strings and zero issues. Exact Git blobs and SHA-256 digests bind review, validation and published source. [Source and reader evidence](qa/1-samuel-13-16/reader.json) · [Book handoff](handoffs/09-1-samuel.md).
+
+Offline Chromium checks cover all sixteen study/KJV/index routes, the 12/13 boundary, the stop at study 16 and all 31 complete KJV chapters at desktop 1440 × 1000 and mobile 390 × 844 viewports. These are viewport and print-media checks, not physical-device, Safari or PDF verification.
+
+**Pause before drafting 1 Samuel 17.** The next bounded assignment is [1 Samuel 17–20 after Mark resumes](handoffs/Bible-Study-Guide-After-1-Samuel-13-16-Review.txt). Four paintings and three charts remain plans; seven register entries remain proposals. Teacher-series comparison, illustrated/PDF/release work, the deferred navigation candidate, maps/Visual Bible and the six private second-copy gaps remain separate. The illustrated 1.3.0 edition still contains 117 Genesis–Leviticus studies.
+
+---
+
 # Current reading checkpoint · 1 Samuel 12
 
 The working offline guide contains **248 chapter studies through 1 Samuel 12**. The new 1 Samuel 9–12 batch covers all **94 assigned verses**, with **12,931 manuscript words** and **32 study questions**. The twelve completed 1 Samuel studies cover 273 verses. Chapters 1–8 and their review evidence retain their exact bytes.

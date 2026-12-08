@@ -1,0 +1,55 @@
+{
+  "reviewer": "/root/reader_audit",
+  "scope": "Independent pre-execution code inspection of three new-range external QA scripts, shared chart helper/CSS and narrow registration diff, with the explicitly assigned study-count metadata assertions added to the external reader script",
+  "result": "PASS",
+  "findings": [],
+  "inspected_scripts": [
+    {
+      "path": "/workspace/scratch/292f2b8eb515/evidence/qa-scripts/verify-samuel-reader.mjs",
+      "bytes": 16895,
+      "sha256": "d1524ecd6567865ed064604d6ac01a8230cf69b765b0285d9659111e33fa29fd"
+    },
+    {
+      "path": "/workspace/scratch/292f2b8eb515/evidence/qa-scripts/check-source-to-html.mjs",
+      "bytes": 7780,
+      "sha256": "26f86abb578427cc3b5bde9eda16ba851170ea01a389fad804e0342908452095"
+    },
+    {
+      "path": "/workspace/scratch/292f2b8eb515/evidence/qa-scripts/check-offline.mjs",
+      "bytes": 22428,
+      "sha256": "822d5aebfae998f0d3ade1bd792c4f199a04f90587712eee2259caff6af28799"
+    }
+  ],
+  "checks": [
+    "Explicit 16-study and 252-root-study assertions cannot pass with old 12-study output.",
+    "Markdown index rows and titles bind to exact selected manuscripts.",
+    "Runtime GUIDE_DATA status/count and source books.json agree while canonical chapter count stays31 and illustrated registration excludes Samuel.",
+    "Manifest explicitly requires html_chapter_studies=252 and expanded_chapter_studies=117; both manifest.json and reading-plan.json are bound by exact input SHA-256.",
+    "The 1 Samuel reading-plan record explicitly requires chapters=31, html_chapter_studies=16 and expanded_commentary=\"16 of 31 reviewed chapter studies available in HTML\".",
+    "At both offline viewports GUIDE_DATA.plan must equal the complete source 1 Samuel reading-plan record, and the displayed root scope note must report Read 252 chapter studies.",
+    "All16 study routes and questions, complete KJV modal text, chapter index returns, bidirectional12/13 boundary and absence of17 study/links are asserted.",
+    "All31 full KJV chapters are read and their plain text compared to preserved local corpus-derived bundle.",
+    "Network-offline contexts, network-attempt/resource/error tracking, dialog and page widths are checked.",
+    "Every SVG screen placement has real bounding-box130% comparison against100% reference; frames are focusable and can pan to end; separate Samuel outline ArrowRight interaction is exercised at both viewports.",
+    "Print-media sizes compare unchanged baseline to current for all chart-bearing HTML documents.",
+    "Every one of252 rendered study articles is compared to parsed source text with generated-only decoration removed.",
+    "Seven HTML entry documents have local images, five bundled font faces, page geometry and reader interactions checked.",
+    "Separate actual screenshot inspection remains required; automated checks make no physical-device/Safari/PDF/theological acceptance claim.",
+    "Tracked source diff only extends html_review_chapters to1\u201316 and updates the existing expectation; shared runtime/parser/chart implementations remain unchanged."
+  ],
+  "limits": [
+    "Source-to-HTML uses the existing source-note transform on both sides; it is a preservation/assembly check, not independent validation of the unchanged transform.",
+    "KJV modal comparison normalizes supplied-word brackets to rendered text; immutable corpus and bundle hashes remain separate preservation checks.",
+    "This report is code inspection, not proof that candidate or published reader checks have run."
+  ],
+  "metadata_assertion_revision": {
+    "owner": "/root/reader_audit",
+    "authorization": "Parent explicitly extended ownership to this external QA script for the user-requested study-count metadata checks.",
+    "path": "/workspace/scratch/292f2b8eb515/evidence/qa-scripts/verify-samuel-reader.mjs",
+    "previous_sha256": "d905fda3b65732b10838562f48b877832aceb68876506bf8201a58714ba63970",
+    "sha256": "d1524ecd6567865ed064604d6ac01a8230cf69b765b0285d9659111e33fa29fd",
+    "purpose": "Prevent count drift between the generated manifest, source reading-plan metadata, runtime GUIDE_DATA.plan and displayed reader scope while preserving the independent 117-study illustrated-release registration.",
+    "verification": "node --check succeeded; actual candidate/published browser execution remains pending source freeze.",
+    "tracked_source_or_historical_qa_changed": false
+  }
+}

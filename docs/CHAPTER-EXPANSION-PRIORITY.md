@@ -1,3 +1,13 @@
+# Review point · 1 Samuel 16
+
+All **252 completed chapter studies through 1 Samuel 16** are available in the working offline HTML. This assignment ends here. Pause before drafting chapter 17. The next bounded range is **1 Samuel 17–20**, recorded only and not begun.
+
+The four new studies cover 133 assigned verses, contain 14,662 manuscript words and provide 32 questions. The separate actual ten-file content review resolved two minor findings with zero unresolved new findings. The unchanged focused validator and publication identify those same final files. Preserve chapters 1–12 and their evidence, all 31 complete KJV chapters, the actual-study versus canonical-count distinction and the shared 130% SVG default. Artwork, teacher-series, PDF/release, deferred navigation, maps/Visual Bible and private-archive gates remain distinct.
+
+[Coordinator handoff](handoffs/00-coordination.md) · [Verification](qa/1-samuel-13-16/reader.json).
+
+---
+
 # Review point · 1 Samuel 12
 
 All 248 completed chapter studies through 1 Samuel 12 are available in the working offline HTML. This assignment ends here. Pause before drafting chapter 13. The next bounded range is 1 Samuel 13–16, recorded but not begun.

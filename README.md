@@ -1,9 +1,9 @@
 # Bible Study Guide
 
 
-**[Read the chapter studies through 1 Samuel 12](docs/CHAPTER-STUDIES.md)**
+**[Read the chapter studies through 1 Samuel 16](docs/CHAPTER-STUDIES.md)**
 
-Open **index.html** from the current repository to read all 248 chapter studies through 1 Samuel 12 offline. Choose a book in Contents, then the chapter-study link under its title. The 1 Samuel index lists the twelve reviewed studies; all 31 chapters remain available in the KJV reader. The numbered chapter index opens the full study and its KJV passages. Charts display at 130% of their previous size. On narrower screens, swipe across a chart or focus it and use the arrow keys. The published 1.3.0 PDF and earlier downloads cover 117 chapter studies across Genesis, Exodus and Leviticus.
+Open **index.html** from the current repository to read all 252 chapter studies through 1 Samuel 16 offline. Choose a book in Contents, then the chapter-study link under its title. The 1 Samuel index lists the sixteen reviewed studies; all 31 chapters remain available in the KJV reader. The numbered chapter index opens the full study and its KJV passages. Charts display at 130% of their previous size. On narrower screens, swipe across a chart or focus it and use the arrow keys. The published 1.3.0 PDF and earlier downloads cover 117 chapter studies across Genesis, Exodus and Leviticus.
 
 An illustrated KJV survey of all sixty-six biblical books, with fifty detailed Genesis, forty detailed Exodus, and twenty-seven detailed Leviticus chapter studies, a prophecy and Messianic passage register, and a young-earth creationist, pretribulational, premillennial, dispensational framework. **Edition 1.3.0.**
 

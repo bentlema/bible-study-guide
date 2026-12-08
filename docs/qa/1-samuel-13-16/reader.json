@@ -1,0 +1,474 @@
+{
+  "milestone": "1 Samuel 13–16",
+  "record_date": "2026-12-07",
+  "result": "PASS — independently tested candidate reader",
+  "acceptance_scope": "Actual local-file, networking-disabled Chromium execution of the committed candidate. The merged main must receive fresh published-tree and offline acceptance after merging; this record does not claim that later acceptance.",
+  "candidate": {
+    "head": "fd1ca90a0851074aae85e874576283ebb459aae9",
+    "tree": "408529bba13753b868d241e8c5a0b8f75a4d84bf",
+    "baseline_head": "ce746680d44159957f7e84dd792287caaaccb053",
+    "reviewer": "/root/reader_audit",
+    "clean_worktree": true
+  },
+  "source_review": {
+    "author": "/root/samuel_author",
+    "separate_reviewer": "/root/samuel_review",
+    "actual_content_review": "PASS",
+    "editorial_files": 10,
+    "new_studies": 4,
+    "new_verses": 133,
+    "manuscript_whitespace_words": 14662,
+    "questions": 32,
+    "questions_per_chapter": 8,
+    "distinct_verses_read_by_reviewer": 542,
+    "corrected_minor_findings": 2,
+    "unresolved_findings": 0,
+    "findings_corrected": [
+      "Normalized two spelled-out 1 Samuel cross-references to syntax supported by the unchanged resolver.",
+      "Clarified that the chapter-14 proposed chart follows narrative reading order and identifies 14:24 as retrospective to the earlier oath."
+    ],
+    "published_source_commit": "3f6cbc0295db0646d60b7b0bba47c2adf6eb9b9f",
+    "published_source_tree": "ebffee1a12ff086c19c6a10258f118430a4fecc2",
+    "exact_file_binding": "bound-files.json"
+  },
+  "validation": {
+    "unchanged_starting_main_focused_validator": true,
+    "result": "PASS",
+    "expected_mapped_audited_verses": 133,
+    "reference_strings": 506,
+    "issues": 0,
+    "report": "validation.json",
+    "explicit_root_book_range_and_external_report_directory": "See bound-files.json for exact invocation.",
+    "source_validation_errors": 0,
+    "existing_html_review_tests_passed": 9
+  },
+  "actual_reader_acceptance": {
+    "reviewer": "/root/reader_audit",
+    "phase": "candidate",
+    "result": "PASS",
+    "tested_head": "fd1ca90a0851074aae85e874576283ebb459aae9",
+    "tested_tree": "408529bba13753b868d241e8c5a0b8f75a4d84bf",
+    "worktree_status": "",
+    "baseline_head": "ce746680d44159957f7e84dd792287caaaccb053",
+    "browser": "Chromium 158.0.8127.0",
+    "playwright_version": "1.62.1",
+    "viewports": [
+      {
+        "width": 1440,
+        "height": 1000
+      },
+      {
+        "width": 390,
+        "height": 844
+      }
+    ],
+    "local_file_network_offline": true,
+    "source_text": {
+      "expected": 252,
+      "rendered": 252,
+      "matched": 252,
+      "bound_runtime_input_files": 307
+    },
+    "samuel": {
+      "reviewed_studies": 16,
+      "canonical_kjv_chapters": 31,
+      "full_kjv_verses_per_viewport": 810,
+      "study_kjv_verses_per_viewport": 406,
+      "new_study_verses": 133,
+      "questions_per_study": 8,
+      "all16_routes_and_index_returns": true,
+      "bidirectional_12_13": true,
+      "stop_at_16": true,
+      "no_17_study_or_link": true
+    },
+    "metadata": {
+      "html_chapter_studies": 252,
+      "expanded_chapter_studies": 117,
+      "samuel_reading_plan": {
+        "number": 9,
+        "book": "1 Samuel",
+        "chapters": 31,
+        "overview_complete": true,
+        "expanded_commentary": "16 of 31 reviewed chapter studies available in HTML",
+        "html_chapter_studies": 16,
+        "all_chapters_audited": false,
+        "teacher_passage_review": "See each source record for reviewed teaching; full teacher-series comparison pending",
+        "exhaustive_prophecy_inventory": false,
+        "next_action": "Continue the remaining chapter studies after owner review; illustrated-edition work remains separate."
+      },
+      "result": "PASS"
+    },
+    "documents": [
+      {
+        "file": "index.html",
+        "images_loaded": 325,
+        "svg_charts_each_viewport": 129,
+        "desktop": {
+          "viewport_width": 1440,
+          "document_width": 1440,
+          "horizontal_overflow": false,
+          "overflowing_elements": []
+        },
+        "mobile": {
+          "viewport_width": 390,
+          "document_width": 391,
+          "horizontal_overflow": false,
+          "overflowing_elements": []
+        },
+        "result": "PASS"
+      },
+      {
+        "file": "Genesis-Study.html",
+        "images_loaded": 75,
+        "svg_charts_each_viewport": 23,
+        "desktop": {
+          "viewport_width": 1440,
+          "document_width": 1440,
+          "horizontal_overflow": false,
+          "overflowing_elements": []
+        },
+        "mobile": {
+          "viewport_width": 390,
+          "document_width": 390,
+          "horizontal_overflow": false,
+          "overflowing_elements": []
+        },
+        "result": "PASS"
+      },
+      {
+        "file": "Exodus-Study.html",
+        "images_loaded": 63,
+        "svg_charts_each_viewport": 21,
+        "desktop": {
+          "viewport_width": 1440,
+          "document_width": 1440,
+          "horizontal_overflow": false,
+          "overflowing_elements": []
+        },
+        "mobile": {
+          "viewport_width": 390,
+          "document_width": 390,
+          "horizontal_overflow": false,
+          "overflowing_elements": []
+        },
+        "result": "PASS"
+      },
+      {
+        "file": "Leviticus-Study.html",
+        "images_loaded": 61,
+        "svg_charts_each_viewport": 32,
+        "desktop": {
+          "viewport_width": 1440,
+          "document_width": 1440,
+          "horizontal_overflow": false,
+          "overflowing_elements": []
+        },
+        "mobile": {
+          "viewport_width": 390,
+          "document_width": 390,
+          "horizontal_overflow": false,
+          "overflowing_elements": []
+        },
+        "result": "PASS"
+      },
+      {
+        "file": "Leviticus-Visual-Atlas.html",
+        "images_loaded": 16,
+        "svg_charts_each_viewport": 15,
+        "desktop": {
+          "viewport_width": 1440,
+          "document_width": 1440,
+          "horizontal_overflow": false,
+          "overflowing_elements": []
+        },
+        "mobile": {
+          "viewport_width": 390,
+          "document_width": 390,
+          "horizontal_overflow": false,
+          "overflowing_elements": []
+        },
+        "result": "PASS"
+      },
+      {
+        "file": "KJV-Prophecy-Passages.html",
+        "images_loaded": 0,
+        "svg_charts_each_viewport": 0,
+        "desktop": {
+          "viewport_width": 1440,
+          "document_width": 1440,
+          "horizontal_overflow": false,
+          "overflowing_elements": []
+        },
+        "mobile": {
+          "viewport_width": 390,
+          "document_width": 390,
+          "horizontal_overflow": false,
+          "overflowing_elements": []
+        },
+        "result": "PASS"
+      },
+      {
+        "file": "README.html",
+        "images_loaded": 0,
+        "svg_charts_each_viewport": 0,
+        "desktop": {
+          "viewport_width": 1440,
+          "document_width": 1440,
+          "horizontal_overflow": false,
+          "overflowing_elements": []
+        },
+        "mobile": {
+          "viewport_width": 390,
+          "document_width": 390,
+          "horizontal_overflow": false,
+          "overflowing_elements": []
+        },
+        "result": "PASS"
+      }
+    ],
+    "resources": {
+      "document_count": 7,
+      "image_placements_loaded": 540,
+      "bundled_font_faces_per_document": 5,
+      "missing_images": 0,
+      "network_attempts": 0,
+      "failed_requests": 0,
+      "console_errors": 0,
+      "script_errors": 0
+    },
+    "charts": {
+      "screen_percent": 130,
+      "placements_each_viewport": 220,
+      "focusable_panning_and_scroll_to_end_checked": true,
+      "samuel_keyboard_pan": [
+        {
+          "viewport": {
+            "width": 1440,
+            "height": 1000
+          },
+          "left": 7,
+          "frame": 1146,
+          "chart": 1360
+        },
+        {
+          "viewport": {
+            "width": 390,
+            "height": 844
+          },
+          "left": 8,
+          "frame": 366,
+          "chart": 455
+        }
+      ],
+      "print_placements": 220,
+      "print_dimensions_tolerance_px": 0.1,
+      "print_dimensions_unchanged": true,
+      "print_comparisons": [
+        {
+          "file": "index.html",
+          "charts": 129,
+          "baseline_sha256": "da5d35df647a11f149b63673b83a75dc886411654f457ac5274533411690f27e",
+          "current_sha256": "1e247fe98ea5439129980ef65ecd74082a7f2fa880a77c73ad989410f2f9ca83",
+          "result": "PASS"
+        },
+        {
+          "file": "Genesis-Study.html",
+          "charts": 23,
+          "baseline_sha256": "b97cbc406b8d2272bb2af1eda1a0a04f3dbd62d49e95e33d2585ad0fed817f94",
+          "current_sha256": "6d10d84f65eaf408a35228d6734779552e3a8a38ce6bd8d0c259647fe463ecde",
+          "result": "PASS"
+        },
+        {
+          "file": "Exodus-Study.html",
+          "charts": 21,
+          "baseline_sha256": "f400cdee8ceb6ac69f2e0d87e51646decd13dcda7bf50e7d6f85a297334724b3",
+          "current_sha256": "9efb014087b1004b0a38c05f00c49aad10ee4e2866ebf3af8ec09f918b433103",
+          "result": "PASS"
+        },
+        {
+          "file": "Leviticus-Study.html",
+          "charts": 32,
+          "baseline_sha256": "0931b336d3891d5f3135eb996868ab3d87b640fd6447c8c25af6e94f28e1835f",
+          "current_sha256": "d122b129db2857e505e13cddbb56e67412a9a24d1ea2d202973cd93a0dc4a493",
+          "result": "PASS"
+        },
+        {
+          "file": "Leviticus-Visual-Atlas.html",
+          "charts": 15,
+          "baseline_sha256": "b93971128c2b0cda8d5e15dd5d82a0bd6589a08755f779752e6a2d71aa756424",
+          "current_sha256": "b93971128c2b0cda8d5e15dd5d82a0bd6589a08755f779752e6a2d71aa756424",
+          "result": "PASS"
+        }
+      ]
+    },
+    "visual_review": {
+      "captured": 49,
+      "directly_inspected": 37,
+      "result": "PASS",
+      "findings": []
+    },
+    "preservation": {
+      "protected_paths_unchanged": 1145,
+      "retained_prior_files_checked": 5697,
+      "historical_suffixes_intact": true,
+      "ownership_deviations": 0
+    },
+    "evidence": [
+      {
+        "path": "candidate-source-to-html.json",
+        "sha256": "aa970f05a28353bc90282768f18cf3bb6e01b05a8891e7b39d84288968742fc4"
+      },
+      {
+        "path": "candidate-samuel/samuel-reader.json",
+        "sha256": "628f6dc9c989c8702aaf5adcd16e8a6f7622984dcd3526ecc1e837073f839b97"
+      },
+      {
+        "path": "candidate-offline/offline-report.json",
+        "sha256": "9c2f5f69e727cbab7049660d774a9fddf52057b2b3528aac16d3e983664817f6"
+      },
+      {
+        "path": "candidate-preservation.json",
+        "sha256": "be5d3a2237ebc24b95f95900a09f0f9b99715f9ee04c173931a0efe5b0cd16f6"
+      },
+      {
+        "path": "candidate-runtime-input-identities.json",
+        "sha256": "3583a558d5ebcc0d686ac465a9fc1bf135a260cd34294beabf8e8c20c95971f2"
+      },
+      {
+        "path": "candidate-visual-review.json",
+        "sha256": "3e4f1d0bf610b3e2a03f25c34435dc5f5e3eab14aca905c8169b95220c9798f5"
+      }
+    ],
+    "limits": [
+      "Candidate acceptance only. Actual published merge must be read back and tested separately.",
+      "Chromium viewport emulation, not physical-device or Safari verification.",
+      "Print-media dimensions, not a new PDF verification.",
+      "Root mobile scrollWidth is391px at390px viewport, within the unchanged2px geometry tolerance; inspected screens showed no visible clipping.",
+      "Content/Scripture interpretation acceptance belongs to the separate content reviewer."
+    ]
+  },
+  "screenshots": {
+    "captured": 49,
+    "directly_inspected": 37,
+    "all_captured_pngs_included": true,
+    "directories": [
+      "candidate-samuel",
+      "candidate-offline"
+    ],
+    "visual_review_record": "candidate-visual-review.json",
+    "result": "PASS",
+    "findings": []
+  },
+  "continuity": {
+    "all_ten_editorial_files_unchanged_since_final_review": true,
+    "six_additive_shared_prefixes_reviewed": "continuity-prefix-review.json",
+    "prior_book_handoff_exact_suffix_bytes": 21526,
+    "prior_book_handoff_exact_suffix_sha256": "6ff0683b865d5ee5aa6af3eadf3922ca8a33c6eec79d9a37f5c4751e7fde882e",
+    "next_assignment": "../../handoffs/Bible-Study-Guide-After-1-Samuel-13-16-Review.txt",
+    "next_bounded_range": "1 Samuel 17–20 only, after user resumption; pause before 21",
+    "no_chapter_17_drafted": true
+  },
+  "separate_open_gates": [
+    "Chapter artwork and planned chapter charts remain separate work.",
+    "Full teacher-series comparison remains pending; no unsupported teacher attribution is introduced.",
+    "PDF and release approval remain separate; illustrated registration stays at 117 studies.",
+    "Historical deferred navigation branches are not accepted by this milestone.",
+    "Maps and Visual Bible work retain their separate review gates.",
+    "The complete private archive copy still requires owner-side transfer and verification."
+  ],
+  "published_acceptance_required": [
+    "Verify the expected task head and current main immediately before merging, without force.",
+    "Read back actual published parents, the full recursive tree and all final files against exact Git blob and SHA-256 identities.",
+    "Use a fresh checkout of actual merged main without rebuilding it; repeat the three offline QA scripts and visual inspection at the stated viewports.",
+    "Recheck all project PRs and advertise the actual final main SHA and task branch/PR in the completion response."
+  ],
+  "evidence_sha256": {
+    "assigned-reading.json": "291dc8cdbfcd920670d16e24d711ff350dad92f35e1b39a1b52f5d107a8405bf",
+    "author-assigned-reading.json": "9727adda36d4337663281d424039e07eae31e9382ded5e7db51cc4ff776ee93f",
+    "author-freeze.json": "0689537992834d8ffe33719ad3792b8befd6f090a1be740105321f57c44119a7",
+    "author-supporting-reading.json": "d661c92f3abffc3b52d7f127d4c9d2523602eded969894193865b3e1f77d79cf",
+    "bound-files.json": "40b878eae7fc6f1e1e01ab384b5a3d19ef224328b0624a48caee01c4ce0b49c7",
+    "browser-preflight.json": "eaae02295e7bcbba44bfd0c860b644f64375887904262f2bf94ac97d9f6224ef",
+    "candidate-offline/Exodus-Study-desktop.png": "5ad5a6a258741363e41d74c93387e77909edd36a943821076504fbd2f0257708",
+    "candidate-offline/Exodus-Study-mobile.png": "2f7c777dedf2e0e4eff9fd6a380b2c722f5d35f272bfdae86f68a620fd20fa85",
+    "candidate-offline/Exodus-Study-reading-desktop.png": "a22a54ba2288a7e787652abe41b93876ba28254e3bce31c52da5b9c45488abd2",
+    "candidate-offline/Exodus-Study-reading-mobile.png": "c4bd4d2c5aa513c84b4f7252fe70cadb6c8380c73bc1f5bac77bb83f4de1f352",
+    "candidate-offline/Exodus-Study-scripture-desktop.png": "255af46d3fcafd74379bf36fa060894150c096d740113f8a1eafe8b8a9a87fbc",
+    "candidate-offline/Exodus-Study-scripture-mobile.png": "6a258ceeb58347688cc8d57b74679af4813244d7a0cf3faee58298753b8a85f2",
+    "candidate-offline/Genesis-Study-desktop.png": "937da937cd6e90d4a7b1566f77788534869057adaf398dd9e6a62a2061197536",
+    "candidate-offline/Genesis-Study-mobile.png": "d097aa84497446b8b737e919e862255c9480a87e31135ef0072aa85b2e7f472f",
+    "candidate-offline/Genesis-Study-reading-desktop.png": "fa9997a60d104803ee2bba5ae013bd257723e5d60e1d94ebeabc3b31776c07d9",
+    "candidate-offline/Genesis-Study-reading-mobile.png": "e43d40827d5331378336cde6e2b1c3e1d5da506edd6aba306e3dec4096924098",
+    "candidate-offline/Genesis-Study-scripture-desktop.png": "3ea176c2706a21286cbcf24f337a59876097aed0b353dd08b8a381d6d823f72e",
+    "candidate-offline/Genesis-Study-scripture-mobile.png": "2ea5f05ea2ea1cf229bf2c1b83facf94f357c8880e723b3a7568412b6d29219b",
+    "candidate-offline/KJV-Prophecy-Passages-desktop.png": "c23b314370f7dce0f7be627740d3e21d035b8cabbfa3f5602ff6375985309389",
+    "candidate-offline/KJV-Prophecy-Passages-mobile.png": "236377304009c32b354f626e9ebbf70317e66679f4e3e5402a129e164c76cb89",
+    "candidate-offline/Leviticus-Study-desktop.png": "d24e7c430f64eccaad5779e4b1e88cbd6b2d5e2b0df301851a547cb011f309f9",
+    "candidate-offline/Leviticus-Study-mobile.png": "79f92809e62b6ea14e30c2b9d6752916c431824592fda6937ad48c657244426a",
+    "candidate-offline/Leviticus-Study-reading-desktop.png": "f451cf8002c20e598b481c958bfb6c420f99164d9549333c5f81a9f49b237e10",
+    "candidate-offline/Leviticus-Study-reading-mobile.png": "4eed924aabddb0928686f5ca1dd47c0919664cd2e1a2207319b984f8e6c3b976",
+    "candidate-offline/Leviticus-Study-scripture-desktop.png": "8fc888fb3c5922e7980815e091eb98b73fb795da27b2c795b989e0ed43af47ae",
+    "candidate-offline/Leviticus-Study-scripture-mobile.png": "6a258ceeb58347688cc8d57b74679af4813244d7a0cf3faee58298753b8a85f2",
+    "candidate-offline/Leviticus-Visual-Atlas-desktop.png": "38ccb8cfb4cf58c9faf9450368ebb84810a7a1ab3f5adf6b9dd09e2a40f1bf96",
+    "candidate-offline/Leviticus-Visual-Atlas-mobile.png": "6c9268c2b772a3286a2b325d2030ae0faa489484f965a75fecfdec388cb6971b",
+    "candidate-offline/README-commands-mobile.png": "2308996d6bbde6c53cdb1b178564ca40ade70bb06d684217733b3f39923b34ec",
+    "candidate-offline/README-desktop.png": "f1c1f274e0e3cf166a0dbad9137f1acbdc9bed3fcfc2f0ba3d872c422bd27d74",
+    "candidate-offline/README-mobile.png": "8b3a7ddc656d72f33063bdf02d9ed94f93089541a036903b22022ca331042261",
+    "candidate-offline/index-desktop.png": "46388bff6e8a1ad7e8ee617bd2593a0dae85c5f22c5c6f65ab23a16d3180cf93",
+    "candidate-offline/index-mobile.png": "ff6473be0f7ec0679163f3b9e64462fb0f1d76b819c9ffa4cc7f29a18a5b667f",
+    "candidate-offline/index-reading-desktop.png": "4f1f3c21222231d19cf89aa3bfbbabb7ec3c993c8e0e3b3b480098e33717cd3d",
+    "candidate-offline/index-reading-mobile.png": "bb49222fd248d4479b72002a661f0023c76257d5960532703031b852428a9508",
+    "candidate-offline/index-scripture-desktop.png": "c89ae6067d727f4cafab8a7bc216c784c43d327d2c19e15c3aa4ff5dee0b5019",
+    "candidate-offline/index-scripture-mobile.png": "9890b2999b8440a6fbdfedec3ba188ce0a73a518411755c5e25563b92ad33ae6",
+    "candidate-offline/offline-report.json": "9c2f5f69e727cbab7049660d774a9fddf52057b2b3528aac16d3e983664817f6",
+    "candidate-preservation.json": "be5d3a2237ebc24b95f95900a09f0f9b99715f9ee04c173931a0efe5b0cd16f6",
+    "candidate-review-summary.json": "848aefec0520605b0690b47d668b1c4ca26759f604d62d07a7d4c86a639ad7c4",
+    "candidate-runtime-input-identities.json": "3583a558d5ebcc0d686ac465a9fc1bf135a260cd34294beabf8e8c20c95971f2",
+    "candidate-samuel/1-samuel-13-kjv-1440.png": "9ded8f1c8e90083150ba51685cd00e2ddc111a4f154a3e8a88f908772191771e",
+    "candidate-samuel/1-samuel-13-kjv-390.png": "783a077f7a94aac6e5b53ce8e25e20b5b8d46bd2d03ca49dd2088408a7059124",
+    "candidate-samuel/1-samuel-16-kjv-1440.png": "41e1342782811aa0cfc4b5a3d317bf8e05e69c19e37eed48cbf5c241eda93247",
+    "candidate-samuel/1-samuel-16-kjv-390.png": "2e4661149369bc062f40c331376aaa8c58f2bf538289b087ba515a543d47a461",
+    "candidate-samuel/1-samuel-chapter-12-1440.png": "a35d10ac7a4236d3511602b44787826227cfb7d0eed9c8a10cb0eabb12ce769e",
+    "candidate-samuel/1-samuel-chapter-12-390.png": "31c3995d7afd879ffb8bace7b37afb797b85ec048dce3a10fbe2734887c7870c",
+    "candidate-samuel/1-samuel-chapter-13-1440.png": "610fbca9a4983903bf02017d65925147dbd1e8446c4d0afead490330c2203e09",
+    "candidate-samuel/1-samuel-chapter-13-390.png": "e76f7b3c2cdff76d019c68429c822344b233897f4d219711cd02c7e37756905e",
+    "candidate-samuel/1-samuel-chapter-14-1440.png": "9c9e26cb8a2c92036ba8a5f3fd222f11159d67265b1ac3ab39f2420bb3e16e7d",
+    "candidate-samuel/1-samuel-chapter-14-390.png": "2a2f85a7216985fdb1f2e04983f0a726c15486ea4163a22ce766554322d74636",
+    "candidate-samuel/1-samuel-chapter-15-1440.png": "e48e6bd1b303c98b86db71f1418e5cb232594fe95360d1cdf655c8378d094237",
+    "candidate-samuel/1-samuel-chapter-15-390.png": "1ef299bce9a0961e0a08c5e06416db6d36c6cf4d6eaac6cc87b9c429c46db290",
+    "candidate-samuel/1-samuel-chapter-16-1440.png": "be2f0ce1f07403a3c72fefe5d805c304589ff02c82e73ff3c5aaad4695d1e7fd",
+    "candidate-samuel/1-samuel-chapter-16-390.png": "01d56bd2f069b510eb19d6861c08626418fe73a2234c12935347f26b506a56b1",
+    "candidate-samuel/1-samuel-chapter-index-1440.png": "bf98123a84d50c3df103ae276c6ae247dbbae9ee97e0f8ae559edbe60cf63569",
+    "candidate-samuel/1-samuel-chapter-index-390.png": "86da01891448a820d9a753595a877133950774fec89dafdc74d9f69eaaba081a",
+    "candidate-samuel/1-samuel-study-stop-16-1440.png": "28c47b69e051887368095cccab6d538fa8e6f7b2e0c1be02d4544edb27c3e765",
+    "candidate-samuel/1-samuel-study-stop-16-390.png": "77826f2e46cb08302ab4644bd87c4f2e305dca10f894a37704b8831dc0568252",
+    "candidate-samuel/samuel-reader.json": "628f6dc9c989c8702aaf5adcd16e8a6f7622984dcd3526ecc1e837073f839b97",
+    "candidate-source-to-html.json": "aa970f05a28353bc90282768f18cf3bb6e01b05a8891e7b39d84288968742fc4",
+    "candidate-visual-review.json": "3e4f1d0bf610b3e2a03f25c34435dc5f5e3eab14aca905c8169b95220c9798f5",
+    "check-offline.mjs": "822d5aebfae998f0d3ade1bd792c4f199a04f90587712eee2259caff6af28799",
+    "check-preservation.py": "32e028062ecfc30b5ff36ccfae21cd8cc3e326d458edafbd81e0181cb3564f45",
+    "check-source-to-html.mjs": "26f86abb578427cc3b5bde9eda16ba851170ea01a389fad804e0342908452095",
+    "continuity-constraints.md": "d159477655407e268ceacc28da16f168cbd93913fcef31e965d3ddd122ea2cc3",
+    "continuity-prefix-review.json": "fd1bed829c2a0e947b995ca08ff1174c716bcb3cf68977dbe19e6eba062698eb",
+    "continuity-read-identities.json": "b440b08efcc701cedf366d2cb22c1ac01e61790e3dd753e698400cc35e421816",
+    "final-mechanical-readback.json": "32ba77192ec4ab54eb42e68ca9f2beb3956c343af01d4c6b6757fcd05742d67f",
+    "html-review-tests.json": "d4a5664b2f796a6fb7e867660015fbe882f6e27a10fd909f0256e2b79ba2abb4",
+    "independent-review.json": "da98720c9eab10c48d3f9ce75317d089aa14061324856ac3d23caf95fd059b56",
+    "initial-inspection.json": "102ded5691d26ba9b6afac9c19b985da8a6bcf8c383d7f424f8a307d20425799",
+    "initial-prs.json": "d468072b2ff86e44983b5dca81c1054aa38af73e7e3778a24734d19a4e6e6439",
+    "initial-tree-readback.json": "612a7a84279b3f33280bf62ecfacecf9b7b30fe5bbd514fcfc4aed98bd85c1d2",
+    "live-audit-initial.json": "7f100c548e6d3a3ad4be70b9b97c60e2fc537499606e9ccd506cc888108c7bad",
+    "passages-185b6c9a35a4.json": "4ce34c9f1990909d0bc638eebc1b63d7e3ae1368e278cb4ef290c3f9b5769d11",
+    "passages-23a4c769fc18.json": "6e42e3d2228adca569013d4c39ce4a610610c3b9b272418fc10388a922128589",
+    "passages-2e5a612c8d67.json": "2cef42e6032b551015f8a7183839e7a97abee43f8cd63d00300b28cfe39f3baf",
+    "passages-3834f2c84a2c.json": "4984a8ef598f0949cc830206d3655cdffaaa99194b09007e2e0dd3eaca3848de",
+    "passages-588d241d8d51.json": "2cfd220db9478e2249d1bb5c706d1b5d8fd38f386e36e1bb3a8cc36c958654f6",
+    "passages-fb59583da40b.json": "7423549964412c062831e6fcfa9a07adcbe7510249a62baafc13aeaca5e5885f",
+    "qa-script-review.json": "c5cfcdd9e54250ed6e5ec09519b75cb6e19cae529895660179f5c7e351a21334",
+    "review-final-readback.json": "27b0dae58c9b7949be5fb825ed5f372161c09734d867377d13a791df0ab0964a",
+    "source-publication.json": "c972fb60304efcf49a7f51078578801bb5d460ce1e9460a9e0efa77826e34c2f",
+    "source-validation.json": "25e13694bb253eb124cebb6e11fe9560f3abfe99a182c9e98752cc2e18ae4154",
+    "validation.json": "e1f7fcbd0cef9e2e581d1ab8e0ca2efa8eb27b8057e70584d6a25941d38c6265",
+    "verify-samuel-reader.mjs": "d1524ecd6567865ed064604d6ac01a8230cf69b765b0285d9659111e33fa29fd"
+  }
+}
