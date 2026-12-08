@@ -22,7 +22,7 @@ for (let i = 2; i < process.argv.length; i++) {
   }
   options[key] = path.resolve(process.argv[++i]);
 }
-const {REQUIRED_HTML, EDITION} = await import(pathToFileURL(path.join(options.root, 'source/scripts/edition-config.mjs')).href);
+const {REQUIRED_HTML, EDITION, HTML_REVIEW_BOOKS} = await import(pathToFileURL(path.join(options.root, 'source/scripts/edition-config.mjs')).href);
 const require = createRequire(path.join(options.root, 'source/package.json'));
 const {chromium} = require('playwright');
 const playwrightVersion = require('playwright/package.json').version;
@@ -75,6 +75,37 @@ async function geometry(page) {
       left: Math.round(element.getBoundingClientRect().left), right: Math.round(element.getBoundingClientRect().right),
     })).filter(box => box.left < -2 || box.right > innerWidth + 2).slice(0, 30),
   }));
+}
+
+async function checkReviewChapters(page, row) {
+  for (const book of HTML_REVIEW_BOOKS) {
+    const bookLink = page.locator('#contents .toc-grid a').filter({has:page.getByText(book, {exact:true})});
+    await bookLink.click();
+    const overview = page.locator(await bookLink.getAttribute('href'));
+    const jump = overview.getByRole('link', {name:/^Browse all \d+ chapter studies$/});
+    await jump.click();
+    const chapterIndex = page.locator(await jump.getAttribute('href'));
+    const choices = chapterIndex.locator('.chapter-toc a');
+    const count = await page.evaluate(book => window.KJV_DATA.chapters[window.KJV_DATA.books.indexOf(book)], book);
+    assert.equal(await choices.count(), count);
+    const targets = await choices.evaluateAll(links => links.map(link => {
+      const study = document.querySelector(link.hash);
+      return [study?.dataset.studyBook, Number(study?.dataset.chapter), Boolean(study?.querySelector('table')), Boolean(study?.querySelector('ol'))];
+    }));
+    assert.deepEqual(targets, Array.from({length:count}, (_, index) => [book, index+1, true, true]));
+    await choices.last().click();
+    const study = page.locator(await choices.last().getAttribute('href'));
+    assert.equal(await study.locator('h2').first().innerText(), (await choices.last().innerText()).replace(/^\d+\s*/,book+' '+count+': '));
+    assert.ok(await study.getByRole('heading', {name:'Study questions', exact:true}).count());
+    await study.locator('.chapter-read-link a').click();
+    assert.equal(await page.locator('#verse-dialog-title').innerText(), book+' '+count);
+    const verses = await page.evaluate(({book,count}) => Object.keys(window.KJV_DATA.verses[book][count]).length,{book,count});
+    assert.equal(await page.locator('#verse-dialog-body .reference-line').count(),verses);
+    await page.locator('.dialog-close').click();
+    await study.getByRole('link',{name:'Chapter index',exact:true}).click();
+    assert.equal(new URL(page.url()).hash, await jump.getAttribute('href'));
+  }
+  row.checks.push('Contents → book → every reviewed chapter target; last chapter, questions, KJV text and return at '+page.viewportSize().width+'px');
 }
 
 async function interactions(page, row) {
@@ -189,10 +220,12 @@ try {
       row.checks.push('file:// loading with network offline, all local images and five bundled fonts');
       // Motion does not affect layout; disabling smooth scrolling makes captures stable.
       await page.addStyleTag({content: 'html{scroll-behavior:auto!important}'});
+      if (file === 'index.html') await checkReviewChapters(page, row);
       row.desktop = await geometry(page);
       await page.screenshot({path: path.join(options.reportDir, row.stem + '-desktop.png')});
       if (await page.locator('#reference-form').count()) await interactions(page, row);
       await page.setViewportSize(report.viewports[1]);
+      if (file === 'index.html') await checkReviewChapters(page, row);
       if (await page.locator('pre').count()) {
         await page.locator('pre').first().scrollIntoViewIfNeeded();
         await page.screenshot({path: path.join(options.reportDir, row.stem + '-commands-mobile.png')});

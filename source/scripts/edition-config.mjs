@@ -48,6 +48,11 @@ export const EXPANDED_BOOKS=data.expanded_books.map(item=>{
 for(const field of ['book','slug','number'])assert(new Set(EXPANDED_BOOKS.map(item=>item[field])).size===EXPANDED_BOOKS.length,'duplicate expanded-book '+field+'.');
 assert(EXPANDED_BOOKS.every((book,index)=>index===0||book.number>EXPANDED_BOOKS[index-1].number),'expanded_books must follow canonical order.');
 
+export const HTML_REVIEW_BOOKS=data.html_review_books;
+assert(Array.isArray(HTML_REVIEW_BOOKS)&&new Set(HTML_REVIEW_BOOKS).size===HTML_REVIEW_BOOKS.length&&
+  HTML_REVIEW_BOOKS.every(book=>nonempty(book)&&!EXPANDED_BOOKS.some(config=>config.book===book)),
+  'html_review_books must list distinct books outside the illustrated edition.');
+
 export const ARTWORK_REVIEWS=data.artwork_reviews.map(review=>{
   assert(localPath(review.file)&&Number.isInteger(review.count)&&review.count>0&&nonempty(review.label),'invalid artwork review.');
   return {...review};

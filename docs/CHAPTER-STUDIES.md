@@ -1,6 +1,8 @@
 # Chapter studies · Genesis through Judges
 
-Choose a book, then select a chapter to open its complete study. Each study includes a reading map, exposition, Scripture connections and questions.
+For offline reading, open [the HTML guide](../index.html), choose a book in Contents, then use the chapter-index link beneath the book title.
+
+To read the Markdown sources here, choose a book, then select a chapter to open its complete study. Each study includes a reading map, exposition, Scripture connections and questions.
 
 [Genesis](#genesis) · [Exodus](#exodus) · [Leviticus](#leviticus) · [Numbers](#numbers) · [Deuteronomy](#deuteronomy) · [Joshua](#joshua) · [Judges](#judges)
 

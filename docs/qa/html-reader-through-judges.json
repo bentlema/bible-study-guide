@@ -1,0 +1,59 @@
+{
+  "scope": "Working repository HTML for Mark’s review through Judges",
+  "base": "73758d8c532d3d24ed51872046227c2404cedb4e",
+  "index_git_blob": "da85deb18fb9502c8eeb02dcb07edf510e846cbc",
+  "index_sha256": "81a96d1ef35a19c6b51b187c9f90b45fe0754ae0c15a521bfa8be4f674c2965b",
+  "chapters": {
+    "Genesis": 50,
+    "Exodus": 40,
+    "Leviticus": 27,
+    "Numbers": 36,
+    "Deuteronomy": 34,
+    "Joshua": 24,
+    "Judges": 21
+  },
+  "source_comparison": "All 232 source manuscripts compared with their own HTML articles. All 16,277 checked heading, paragraph, list-item, table-cell and source-note text segments matched.",
+  "source_validation": "PASS",
+  "browser": {
+    "engine": "Chromium",
+    "version": "158.0.8127.0",
+    "file_scheme": "file",
+    "network": "offline",
+    "viewports": [
+      {
+        "width": 1440,
+        "height": 1000
+      },
+      {
+        "width": 390,
+        "height": 844
+      }
+    ],
+    "documents": {
+      "index.html": "PASS",
+      "Genesis-Study.html": "PASS",
+      "Exodus-Study.html": "PASS",
+      "Leviticus-Study.html": "PASS",
+      "Leviticus-Visual-Atlas.html": "PASS",
+      "KJV-Prophecy-Passages.html": "PASS",
+      "README.html": "PASS"
+    },
+    "index_checks": [
+      "file:// loading with network offline, all local images and five bundled fonts",
+      "Contents → book → every reviewed chapter target; last chapter, questions, KJV text and return at 1440px",
+      "book navigation and search",
+      "offline Scripture ranges, invalid-range message, chapter selector, final canonical chapter",
+      "Scripture modal content and keyboard/button dismissal",
+      "passage-register combined filters, no-result state, clear and count",
+      "local reading-progress persistence and JSON export/import",
+      "mobile Scripture modal fits viewport",
+      "Contents → book → every reviewed chapter target; last chapter, questions, KJV text and return at 390px",
+      "desktop and mobile document widths fit viewport"
+    ],
+    "index_network_requests": [],
+    "index_missing_images": [],
+    "index_console_errors": []
+  },
+  "regression_command": "node --test source/scripts/tests/validate-source.test.mjs source/scripts/tests/build-pilot-isolation.test.mjs",
+  "next_range": "Ruth 1–4, after Mark resumes"
+}

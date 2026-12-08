@@ -1,6 +1,6 @@
 I’m ready to resume after reviewing Genesis through Judges. Continue https://github.com/bentlema/bible-study-guide with detailed KJV studies for Ruth 1–4 only. Finish the four chapters, integrate the reviewed work and all open project pull requests into main, and pause there for my review before starting 1 Samuel.
 
-Completed checkpoint. The 43 most recent chapters covered Numbers 25–36, Deuteronomy 25–34 and Judges 1–21. All 232 chapters from Genesis through Judges are on main. The published expanded HTML/PDF edition contains 117 Genesis–Leviticus chapters.
+Completed checkpoint. The 43 most recent chapters covered Numbers 25–36, Deuteronomy 25–34 and Judges 1–21. All 232 chapters from Genesis through Judges are on main. The working root index.html lets me study every one of those 232 chapters offline. The published 1.3.0 PDF covers the 117 Genesis–Leviticus chapters.
 
 Read the current coordinator handoff and chapter index on live main. These links identify the completed Genesis–Judges review checkpoint.
 https://github.com/bentlema/bible-study-guide/blob/cb48b0ed376b6fe8698743b101c816b92897124d/docs/handoffs/00-coordination.md
@@ -24,7 +24,7 @@ Run the unchanged current-main focused validator with explicit --root, --book Ru
 
 Ruth review checkpoint
 
-1. Once the four Ruth studies have passed both checks, bring their manuscripts, audit, source records, proposals, visual plans and handoff into main. Update docs/CHAPTER-STUDIES.md and docs/handoffs/00-coordination.md so I can open every Ruth chapter from the same index as Genesis through Judges.
+1. Once the four Ruth studies have passed both checks, bring their manuscripts, audit, source records, proposals, visual plans and handoff into main. Update docs/CHAPTER-STUDIES.md and docs/handoffs/00-coordination.md so I can open every Ruth chapter from the same index as Genesis through Judges. Register Ruth in the HTML review books, rebuild the root index.html, and verify that I can use Contents → Ruth → the chapter index to read each of the four studies and open its KJV text offline. Include this HTML check in future batch handoffs.
 2. Inspect all currently open PRs in bentlema/bible-study-guide, including separate project work. Review each actual diff, preserve concurrent changes when resolving conflicts, run the relevant checks, and merge all open PR work into main before another chapter batch begins. If a PR is blocked, identify it and the specific blocker in the handoff and keep the next manuscript batch paused.
 3. Read back the final main commit and merged PRs. Verify that the published Ruth files match the reviewed source and that all four new chapter links resolve. Recheck the open-PR list and give me the chapter index, the final main SHA, the merged PRs and anything outstanding. Distinguish the source collection from the released HTML/PDF edition.
 4. Stop for my review. Record the next manageable range and supply a ready-to-paste continuation that carries this review and integration sequence forward. Wait for me to resume before drafting 1 Samuel.

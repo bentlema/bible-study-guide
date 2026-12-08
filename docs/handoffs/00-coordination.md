@@ -1,3 +1,17 @@
+# Offline HTML reading checkpoint through Judges
+
+**Starting point and ownership.** The coordinator owns the shared HTML builder, chapter renderer, reader configuration, generated reading outputs, related validation and navigation documentation in the isolated `reader/through-judges` worktree. The inspected starting main was `73758d8c532d3d24ed51872046227c2404cedb4e` with no open PRs. Mark reported that the Numbers book link reached only its survey.
+
+**Completed.** The working `index.html` includes all 232 chapters in canonical book order. The four added books use the existing chapter-index, previous/next and local KJV controls. Their reviewed paintings and diagrams use the recorded asset hashes. Each of the seven books has a shortcut under its title. The HTML review list is separate from illustrated-edition registration and uses the original Markdown on rebuild.
+
+**Checks.** All 232 manuscripts matched their rendered articles. Source validation passed. Chromium opened the local guide offline and exercised Contents → book → chapter → KJV → chapter index at 1440 × 1000 and 390 × 844. All seven HTML documents passed their offline checks. [Test results and reader identity](../qa/html-reader-through-judges.json).
+
+**Remaining work and preservation.** The published 1.3.0 PDF still covers the first 117 chapter studies. The earlier pilot navigation, visual, teacher-source and archive gates retain their recorded scopes. The KJV corpus, prior manuscripts, artwork and historical evidence remain available in the integration history.
+
+**Next owner action.** Pause for Mark to read through Judges. On resumption, use the [Ruth 1–4 continuation prompt](Bible-Study-Guide-After-Judges-Review.txt), expose the reviewed Ruth chapters through the same HTML navigation, integrate all open project PRs and pause before 1 Samuel.
+
+---
+
 # Genesis through Judges · coordinator review handoff
 
 ## 1. Starting versions and ownership
