@@ -1,0 +1,12 @@
+{
+  "local_commit": "57d2dd52202e517db2bf61eaae266ba4f0e832fe",
+  "remote_commit": "f4e188644e545cca1bc235b877ce138629acf9f4",
+  "full_tree": "1e9fc47144015ebc944668485947439e94a7474d",
+  "same_full_tree": true,
+  "parent": "be61f2545ffcf7230ebc5500d8863388c7a5c906",
+  "remote_branch": "integration/1-samuel-25-28",
+  "verified_expected_head": "be61f2545ffcf7230ebc5500d8863388c7a5c906",
+  "force": false,
+  "transport": "Authenticated GitHub connector after Git CLI push reported missing credentials. All25 final uploaded blob IDs and complete tree matched local objects before branch update. A truncated initial large-blob read was detected by a returned Git blob mismatch; the exact full content was read in checked chunks and verified before constructing the published tree. No mismatched blob was referenced by the published tree.",
+  "readback": "Normal Git fetch; actual remote parent/tree match; git diff --quiet local versus remote exited0."
+}

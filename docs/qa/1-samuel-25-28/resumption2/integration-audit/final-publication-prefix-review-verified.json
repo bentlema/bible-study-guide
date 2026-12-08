@@ -1,0 +1,234 @@
+{
+  "reviewer": "/root/integration_audit",
+  "reviewed_at_utc": "2026-12-08T20:08:35.541828+00:00",
+  "status": "PASS_FINAL_DOCUMENTATION_RUNTIME_GATE_UNMET",
+  "local_parent": "57d2dd52202e517db2bf61eaae266ba4f0e832fe",
+  "remote_parent": "f4e188644e545cca1bc235b877ce138629acf9f4",
+  "shared_parent_tree": "1e9fc47144015ebc944668485947439e94a7474d",
+  "bound_final_files": [
+    {
+      "path": "docs/PROJECT-CONTEXT.md",
+      "bytes": 94373,
+      "sha256": "eae50c9a393a7d6cc8a194f9469eb4773a7f36169b5f88940951d5c9a365d055",
+      "git_blob": "4b62c1ce02172db0badaeb052d9bacc00e56b76c"
+    },
+    {
+      "path": "docs/STATUS.md",
+      "bytes": 96633,
+      "sha256": "50ab9093abd5b6e5cbffb9ce9115d2bdb52882abe97f849ad54077d1eec11305",
+      "git_blob": "f5c87b3c07dff459f51098539d2ee6c871b03bbf"
+    },
+    {
+      "path": "docs/handoffs/00-coordination.md",
+      "bytes": 241026,
+      "sha256": "c7d87981002f6f9518b228ecfccb231ae8dca19863c1aa0da790e32efbf717b8",
+      "git_blob": "3328d4d2666ca5e9e0350b801273f7c1fe34aaa0"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/resumption2/summary.json",
+      "bytes": 2492,
+      "sha256": "dd6c1d4d9189e9eea19fa36882e101f713e73bef484e5ff7cc6703f8a93ba50f",
+      "git_blob": "eb2685d8f4947377cb1b4c1a388cbdbf12bcb7ed"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/resumption2/checkpoint-1-publication.json",
+      "bytes": 954,
+      "sha256": "88fde9e6a8fb83172ab32f2be4ab7adb155d8f8630a76d102353f47c4949787c",
+      "git_blob": "82c87845496d0237eca8e76db7951997597f2fdd"
+    }
+  ],
+  "complete_parent_suffixes": [
+    {
+      "path": "docs/PROJECT-CONTEXT.md",
+      "complete_parent_suffix": true,
+      "parent_bytes": 92596,
+      "parent_sha256": "1c101b64c47a74582b3bf188ae66f09dcd391d6bb3e3a79ad824d4b81d3c5554",
+      "new_prefix_bytes": 1777
+    },
+    {
+      "path": "docs/STATUS.md",
+      "complete_parent_suffix": true,
+      "parent_bytes": 94856,
+      "parent_sha256": "771e6eb3ed4b1e628539f25692662c9600db681b99c8e30caa16e34077caaffb",
+      "new_prefix_bytes": 1777
+    },
+    {
+      "path": "docs/handoffs/00-coordination.md",
+      "complete_parent_suffix": true,
+      "parent_bytes": 235424,
+      "parent_sha256": "754c4cb1c53a3c1e2cb976b4215fa4ed2ebd65a8fb9961a9779e6d78b3836074",
+      "new_prefix_bytes": 5602
+    }
+  ],
+  "links": [
+    {
+      "from": "docs/PROJECT-CONTEXT.md",
+      "target": "https://github.com/bentlema/bible-study-guide/pull/13",
+      "resolved": true
+    },
+    {
+      "from": "docs/PROJECT-CONTEXT.md",
+      "target": "qa/1-samuel-25-28/resumption2/summary.json",
+      "resolved": true
+    },
+    {
+      "from": "docs/STATUS.md",
+      "target": "https://github.com/bentlema/bible-study-guide/pull/13",
+      "resolved": true
+    },
+    {
+      "from": "docs/STATUS.md",
+      "target": "qa/1-samuel-25-28/resumption2/summary.json",
+      "resolved": true
+    },
+    {
+      "from": "docs/handoffs/00-coordination.md",
+      "target": "../qa/1-samuel-25-28/resumption2/ownership-before-editing.json",
+      "resolved": true
+    },
+    {
+      "from": "docs/handoffs/00-coordination.md",
+      "target": "https://github.com/bentlema/bible-study-guide/pull/13",
+      "resolved": true
+    },
+    {
+      "from": "docs/handoffs/00-coordination.md",
+      "target": "../qa/1-samuel-25-28/resumption2/summary.json",
+      "resolved": true
+    },
+    {
+      "from": "docs/handoffs/00-coordination.md",
+      "target": "Bible-Study-Guide-After-1-Samuel-25-28-Review.txt",
+      "resolved": true
+    }
+  ],
+  "editorial_files": [
+    {
+      "path": "source/1-samuel-chapters/25.md",
+      "bytes": 21444,
+      "sha256": "445dfce0018a8bc5264d7a3514f1b193757b784316cae683d896960b3d8c71c6",
+      "git_blob": "eaac4800fbf85badd9d20e0802e647e836c09d4e",
+      "matches_frozen_source": true
+    },
+    {
+      "path": "source/1-samuel-chapters/26.md",
+      "bytes": 20260,
+      "sha256": "a9fc6f5a5cc6f415852755991807fb33c31bea2150087ef0c748d09537546ac7",
+      "git_blob": "b23fd89bd3ce8b1aa3caa3e5d084bb1a5221c6ce",
+      "matches_frozen_source": true
+    },
+    {
+      "path": "source/1-samuel-chapters/27.md",
+      "bytes": 20622,
+      "sha256": "96e15ca6c362b49c2ae26811a3546aeb84e8d8b3eff66ff22724195c40b745a6",
+      "git_blob": "41e5c5e287fcde997fe2960df6aca4d7cb853f3c",
+      "matches_frozen_source": true
+    },
+    {
+      "path": "source/1-samuel-chapters/28.md",
+      "bytes": 21823,
+      "sha256": "f70bb2b74bba9b4b81a3a73c263569470c2aa31a1f3a9e3c54ea9095eec3ef3e",
+      "git_blob": "861af0cec6b1c12872ecdc52ac44139b62cdc985",
+      "matches_frozen_source": true
+    },
+    {
+      "path": "source/data/1-samuel-audit-25-28.json",
+      "bytes": 32030,
+      "sha256": "e721d82594cf6fa202075f901239f980699a4202dd0467f3999f22299ceae16e",
+      "git_blob": "2511ba51ed66f2977757e5032b875488b6457926",
+      "matches_frozen_source": true
+    },
+    {
+      "path": "source/data/research-1-samuel-25-28.json",
+      "bytes": 5878,
+      "sha256": "490c5d7414f277b9b21e69ab9d62792a399a6489f897ae4d188f8c3217405be9",
+      "git_blob": "f6fbcfce200a1afcc5bbe7a9ea6cbe3ed7b98a8e",
+      "matches_frozen_source": true
+    },
+    {
+      "path": "source/data/prophecy-1-samuel-25-28.json",
+      "bytes": 11750,
+      "sha256": "e7329a4cf474586eca3a88464830846f1659fd98ec72603e0489768c902f777d",
+      "git_blob": "deeb6996830e80d47b44b8af6d6a61a7385f6e93",
+      "matches_frozen_source": true
+    },
+    {
+      "path": "source/data/artwork-plan-1-samuel-25-28.json",
+      "bytes": 8575,
+      "sha256": "19813e545b71954e24a942b44397dca63ddd39eb893207df2b79e840518d3e20",
+      "git_blob": "5cd34d81912d6c453473faa499fb4fedddba0845",
+      "matches_frozen_source": true
+    },
+    {
+      "path": "source/data/visuals-1-samuel-25-28.json",
+      "bytes": 6308,
+      "sha256": "8ffa3e8008eae654aa22ac83147548fd24743c4235a63617dd8decbb59870f5a",
+      "git_blob": "bdddb280b3e8c2b34b155a19f66a7168e9356fbb",
+      "matches_frozen_source": true
+    },
+    {
+      "path": "docs/handoffs/09-1-samuel.md",
+      "bytes": 74912,
+      "sha256": "cb26dc67ff1c46d44b1f7a4049dfb8a18361b678afde56794b80f50f848276d3",
+      "git_blob": "f82676919c387ae9acceba05748c3ab28d85cd44",
+      "matches_frozen_source": true
+    }
+  ],
+  "editorial_match_count": 10,
+  "static_input_manifest_sha256": "7a16e31c54a20afd97490be2839630b3824342f5ffde8957f46b02e9bc9b3b3a",
+  "static_input_match_count": 627,
+  "static_input_count": 627,
+  "claim_checks": {
+    "assigned_verses": true,
+    "validator_reference_strings": true,
+    "validator_no_issues": true,
+    "validator_input_count": true,
+    "static_studies": true,
+    "static_bound_inputs": true,
+    "images": true,
+    "svgs": true,
+    "resources": true,
+    "runtime_explicitly_unmet": true
+  },
+  "factual_review": "Five complete final changed files read. Current/previous checkpoints, author/reviewer distinctions, actual static and focused-validation scopes, source counts, preserved prior-hand-off suffix, runtime blocker, zero browser execution/screenshots, and stop-before-29 direction agree with their supporting evidence. No full-reader/runtime/teacher/artwork/PDF acceptance is claimed.",
+  "wording_advisory": "RESOLVED: future tense independently verified in both prefixes before final binding.",
+  "milestone_complete": false,
+  "reader_runtime_accepted": false,
+  "errors": [],
+  "limits": [
+    "No tracked edits, commit, remote mutation, browser execution or screenshot inspection by this reviewer.",
+    "This incremental review rechecks frozen editorial/static identities without relabeling identity checking as theological rereview or runtime testing.",
+    "Coordinator must still publish with expected head, read back actual merge parents/tree/files, and run fresh-checkout static/preservation checks."
+  ],
+  "wording_correction_verification": [
+    {
+      "path": "docs/PROJECT-CONTEXT.md",
+      "exact_current_wording": "The PR will record the actual published checkpoint and fresh-checkout readback separately after merge.",
+      "independently_verified": true,
+      "digest_unchanged_since_prior_binding": true
+    },
+    {
+      "path": "docs/STATUS.md",
+      "exact_current_wording": "The PR will record the actual published checkpoint and fresh-checkout readback separately after merge.",
+      "independently_verified": true,
+      "digest_unchanged_since_prior_binding": true
+    }
+  ],
+  "preceding_review": {
+    "path": "/workspace/scratch/a0675fa3d716/evidence/integration-audit/final-publication-prefix-review.json",
+    "sha256": "157e5166f7d70fa4c01d6bb1c4cbf6198f3621467a38e40f85b4a8c6ed571a32"
+  },
+  "retained_preservation_receipt": {
+    "path": "/workspace/scratch/a0675fa3d716/evidence/retained-preservation-before-publication.json",
+    "sha256": "98c6fa91ca4eaa964b98ece795184886da46d804e47a05760f7e4557f41a5be0",
+    "bytes": 363,
+    "result": {
+      "status": "PASS",
+      "files": 6504,
+      "inventory_sha256": "fb80a3e124125f53c97005d3e8ea36181da4bb286e6c14755ec9a22b9ea11946",
+      "mismatches": [],
+      "scope": "Current actually present retained files only. Git administrative metadata, node_modules and Python bytecode excluded. No absent location recovered or repaired.",
+      "phase": "before-final-publication"
+    }
+  }
+}

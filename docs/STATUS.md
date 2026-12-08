@@ -1,3 +1,15 @@
+# Publication checkpoint · 1 Samuel 25–28
+
+[PR #13](https://github.com/bentlema/bible-study-guide/pull/13) carries the independently reviewed 25–28 source and working-reader integration. The completed source contains **106 assigned verses, 13,389 manuscript words and 32 questions**. The working guide exposes **264 studies**, including all **28 Samuel studies**, while retaining all **31 complete KJV chapters / 810 verses** and the separate **117-study illustrated registration**.
+
+The second retry verified the same ten accepted editorial files, reran the unchanged focused validator with zero issues, and freshly checked all 264 rendered source texts and 627 static input identities. Chapters 1–24, their evidence and the complete historical handoff suffix remain unchanged. [Current evidence](qa/1-samuel-25-28/resumption2/summary.json).
+
+**Fresh browser acceptance remains blocked; the full 25–28 milestone is incomplete.** No usable current browser binary was found, and no download or denied action was retried. Current tested browser/viewports and screenshots remain none. The PR will record the actual published checkpoint and fresh-checkout readback separately after merge. Static success does not establish runtime clicks, decoding, layout, chart panning or print geometry.
+
+**Pause before chapter 29.** The next continuation finishes only actual published offline desktop/mobile acceptance and independent screenshot inspection. After that acceptance, automatically give Mark the 29–31 prompt and pause. Planned artwork/register proposals and all historical teacher, PDF/release, navigation, map/Visual Bible and private-archive gates remain separate. PR #11's discrepancy/supplement and PR #12's mobile-cover wording correction remain preserved.
+
+---
+
 # Resumption checkpoint · 1 Samuel 25–28
 
 The interrupted work has been carried into a fresh independent integration checkout from the actual published source `bddee02daca6aff4f8674cc79e7601e107588e7c`, based on inspected main `130cefd6037169a55eb02e8e9c9fa96e87862172`. The complete retained reader, QA and uncommitted coordinator changes were copied by exact file identity. Retained directories were left untouched; missing earlier Git objects/worktree locations were neither repaired nor claimed recovered.

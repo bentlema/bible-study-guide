@@ -1,3 +1,43 @@
+# Second-retry publication checkpoint · 1 Samuel 25–28
+
+## 1. Starting version and ownership
+
+The current retry inspected live main `130cefd6037169a55eb02e8e9c9fa96e87862172`, all 33 branches / 48 advertised refs, fourteen Samuel branches, PRs 1–12 and the empty initial PR queue. The newer published integration head `be61f2545ffcf7230ebc5500d8863388c7a5c906` and retained local `dc2252222a41d54d319f8d04763bf2c2e7a1ac4f` share tree `d9ca04768f21d7e164d829bb0c84039d596c1264`; newer files were preserved.
+
+Coordinator `/root` uses isolated local branch `integration/1-samuel-25-28-resume2` at `/workspace/scratch/a0675fa3d716/integration`, based on the published head. The retained previous worktrees are untouched except normal Git fetch/registration metadata. `/root/content_continuity`, `/root/integration_audit` and `/root/runtime_inventory` independently verify editorial identity, integration preservation and static/runtime availability. Original author and actual reviewer identities remain intact. [Recorded ownership](../qa/1-samuel-25-28/resumption2/ownership-before-editing.json).
+
+## 2. Completed work
+
+The four accepted studies and five fragments plus book handoff remain exactly those from published source `bddee02daca6aff4f8674cc79e7601e107588e7c`: 106 verses, 13,389 words and 32 questions. No redrafting was needed. Both indexes and the root reader expose 28 Samuel studies; all 31 complete KJV chapters / 810 verses remain available. Total working studies: 264. Illustrated-release studies: 117. The existing 130% chart implementation, panning and print sizing are preserved.
+
+The first new evidence checkpoint is published at `f4e188644e545cca1bc235b877ce138629acf9f4`, tree `1e9fc47144015ebc944668485947439e94a7474d`, with parent `be61f2545ffcf7230ebc5500d8863388c7a5c906`. It exactly matches local checkpoint `57d2dd52202e517db2bf61eaae266ba4f0e832fe` by full tree. [PR #13](https://github.com/bentlema/bible-study-guide/pull/13) carries the integration; its actual final head, merge parents, full published tree/file readback and fresh-checkout results belong in the PR's post-merge record.
+
+## 3. Outstanding scope
+
+**Fresh actual browser acceptance is still BLOCKED.** Read-only inventory found a shell launcher and a missing required binary. No browser installation, download, denied-action retry, alternative browser surface, browser launch or screenshot occurred. Actual tested browser and viewports are none. Prepared tests and the optional existing-Chrome Mac runner remain unexecuted. The full milestone remains incomplete.
+
+Four paintings and four charts remain plans; nine register entries remain proposals. Full teacher-series work, illustrated/PDF/release production, deferred navigation, map/Visual Bible, ten historical deferred source findings and six private second-copy gaps retain their independent gates.
+
+## 4. Decisions and preservation
+
+Publish the reviewed source and statically checked working reader under Mark's existing integration instruction while keeping runtime acceptance explicitly false. This publication does not waive that requirement or accept the separate historical branches. Preserve all earlier source and review files, the ten frozen editorial blobs, seven complete historical suffixes, PR #11's original capture discrepancy/stable supplement, and PR #12's mobile-cover description correction.
+
+The new 6,504-file retained inventory describes currently present files under explicit exclusions; it does not replace or claim recovery of older missing inventories/worktrees. All branch updates use verified expected heads with force disabled. Frequent local and published checkpoints carry this retry's completed work.
+
+## 5. Verification and evidence
+
+Independent continuity checks confirm all ten files and the complete 57,008-byte prior book-handoff suffix, plus the saved reading of 106 assigned and 350 supporting verses. The original substantive reviews and their final corrections retain their actual scopes; identity checking is not relabeled as a new substantive rereview.
+
+The unchanged live-main validator ran with explicit root/book/25-28 range and external report directory: PASS, 106 expected/mapped/audited verses, 503 reference strings, zero issues; all twenty inputs bound. Fresh candidate static execution without rebuilding matched 264/264 study texts and 627 exact input identities, checked both indexes/counts/static link targets/all 31 KJV chapters, and found seven HTML documents, 540 image placements, 220 SVG placements and 308 local resources. This does not establish actual browser behavior.
+
+Independent full-tree inspection preserved all 1,561 starting-main paths, including 1,541 unchanged files, and all twenty-four earlier Samuel manuscripts. Actual publication and post-merge fresh-checkout verification must be separately recorded in PR #13. [Current summary](../qa/1-samuel-25-28/resumption2/summary.json).
+
+## 6. Next assignment
+
+**Stop before drafting 1 Samuel 29.** Finish the missing actual published local-file offline desktop/mobile tests and separate screenshot inspection when a permitted browser is available. Test the actual published SHA in a fresh checkout without rebuilding, retain original discrepancies and supplement separately, and report the actual browser/version/viewports. No physical-device, Safari or PDF verification is implied. When that acceptance is complete, automatically supply Mark the next ready-to-paste **1 Samuel 29–31** prompt and pause. The existing [conditional next assignment](Bible-Study-Guide-After-1-Samuel-25-28-Review.txt) preserves this gate.
+
+---
+
 # Resumption checkpoint · 1 Samuel 25–28
 
 The interrupted work has been carried into a fresh independent integration checkout from the actual published source `bddee02daca6aff4f8674cc79e7601e107588e7c`, based on inspected main `130cefd6037169a55eb02e8e9c9fa96e87862172`. The complete retained reader, QA and uncommitted coordinator changes were copied by exact file identity. Retained directories were left untouched; missing earlier Git objects/worktree locations were neither repaired nor claimed recovered.
