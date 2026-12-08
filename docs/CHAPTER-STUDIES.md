@@ -1,4 +1,4 @@
-# Chapter studies · through 1 Samuel 4
+# Chapter studies · through 1 Samuel 8
 
 For offline reading, open [the HTML guide](../index.html), choose a book in Contents, then use the chapter-index link beneath the book title.
 
@@ -8,8 +8,8 @@ To read the Markdown sources here, choose a book, then select a chapter to open 
 
 | Review milestone | Coverage |
 |---|---|
-| Chapters collected on main | 240 studies across nine books |
-| Added in this milestone | 1 Samuel 1–4, all 107 verses |
+| Chapters collected on main | 244 studies across nine books |
+| Added in this milestone | 1 Samuel 5–8, all 72 verses |
 | Existing expanded offline edition | Genesis, Exodus and Leviticus, 117 studies |
 | Approved map reference | [Exodus map](../source/maps/painted-atlas-v1/output/exodus-map-sample.png) · [Painted Atlas style and sources](maps/STYLE-GUIDE.md) |
 
@@ -291,7 +291,7 @@ To read the Markdown sources here, choose a book, then select a chapter to open 
 
 ## 1 Samuel
 
-Four of the book’s 31 chapter studies are available. All 31 KJV chapters remain readable offline.
+Eight of the book’s 31 chapter studies are available. All 31 KJV chapters remain readable offline.
 
 | Chapter | Study |
 |---|---|
@@ -299,3 +299,7 @@ Four of the book’s 31 chapter studies are available. All 31 KJV chapters remai
 | 2 | [The LORD weighs the house of the priest](../source/1-samuel-chapters/02.md) |
 | 3 | [The servant hears and must speak](../source/1-samuel-chapters/03.md) |
 | 4 | [The ark is taken and Shiloh hears](../source/1-samuel-chapters/04.md) |
+| 5 | [The captive ark and the undefeated LORD](../source/1-samuel-chapters/05.md) |
+| 6 | [The ark returns before the holy LORD](../source/1-samuel-chapters/06.md) |
+| 7 | [Return to the LORD and remember his help](../source/1-samuel-chapters/07.md) |
+| 8 | [The king they demand and the cost they refuse to hear](../source/1-samuel-chapters/08.md) |

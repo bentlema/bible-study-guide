@@ -1,3 +1,46 @@
+# 1 Samuel 5–8 · reviewed offline reading checkpoint
+
+## 1. Starting version and ownership
+
+Live main started at `394a352093d525b9b129cdfc1e8ba74f4a4f1bbe`, with PR #7 merged and no open PRs. All 21 live branch heads, recent commits and 41 preexisting clean local worktrees were inspected. Author `/root/samuel_author`, independent source reviewer `/root/samuel_review` and coordinator `/root` used separate worktrees based on that verified main. `/root/live_audit` separately inspected live refs and the reader. [Ownership and initial inspection](../qa/1-samuel-05-08/initial-inspection.json) · [Branch audit](../qa/1-samuel-05-08/live-audit-initial.json).
+
+## 2. Completed work
+
+The four new studies contain 11,638 whitespace-delimited manuscript words and 32 questions, with complete contiguous coverage of all 72 verses. The source is published at [`5bc1054c2de1c4265acd2ca5324942a28084fb1a`](https://github.com/bentlema/bible-study-guide/commit/5bc1054c2de1c4265acd2ca5324942a28084fb1a).
+
+| Chapter | Study |
+|---|---|
+| [5](../../source/1-samuel-chapters/05.md) | The captive ark and the undefeated LORD |
+| [6](../../source/1-samuel-chapters/06.md) | The ark returns before the holy LORD |
+| [7](../../source/1-samuel-chapters/07.md) | Return to the LORD and remember his help |
+| [8](../../source/1-samuel-chapters/08.md) | The king they demand and the cost they refuse to hear |
+
+The working root HTML now contains 244 studies. Both the [Markdown index](../CHAPTER-STUDIES.md#1-samuel) and Contents → 1 Samuel → Browse 8 chapter studies expose 1–8. All 31 KJV chapters remain available, and book metadata reports eight studies separately from the canonical count. The four earlier studies and their historical review files retain their exact bytes.
+
+## 3. Outstanding scope
+
+Pause before drafting chapter 9. Four new opening paintings and 3 charts remain plans; 6 register entries remain proposals. Full teacher-series comparison, complete illustrated 1 Samuel, a new PDF or release ZIP, the deferred Numbers navigation candidate and private second-copy gaps remain distinct. Preserve the six historical unmerged navigation/Visual Bible branches; their absence from the PR queue does not make them integrated or accepted.
+
+## 4. Editorial decisions
+
+The ark narratives distinguish the narrator’s account from Philistine advice and fear. The studies preserve the KJV’s difficult number in 6:19, avoid a certain medical diagnosis, and qualify what the twenty years in 7:2 establish. Samuel’s call to exclusive allegiance, prayer and deliverance is developed alongside the earlier defeat. The request for a king is read with the law’s provision for kingship while preserving the LORD’s stated judgment on Israel’s rejection of his rule. Christian connections distinguish explicit New Testament teaching from further inference. No unreviewed teacher attribution is claimed.
+
+The working HTML uses the explicit 1–8 selection, joins chapters 4 and 5, and stops study navigation at 8. It retains the full 31-chapter Scripture book. The shared chart helper, stylesheet, SVG sources, horizontal panning and print dimensions remain preserved.
+
+## 5. Review, validation and publication evidence
+
+The independent reviewer read all four studies, five fragments and the complete additive handoff against assigned and supporting Scripture. One source finding was corrected and independently verified; no new source-content finding remains unresolved. The unchanged focused validator passed for the nine structural inputs; the handoff is separately bound as the tenth reviewed file. [Independent review](../qa/1-samuel-05-08/independent-review.json) · [Exact file binding](../qa/1-samuel-05-08/bound-files.json) · [Focused validation](../qa/1-samuel-05-08/validation.json).
+
+All 244 source studies match their actual rendered articles. Local-file Chromium tests run with networking offline at 1440 × 1000 and 390 × 844. They exercise all eight completed studies and full KJV chapter returns, every one of the 31 KJV chapters, both study boundaries, metadata counts, page/resource/error checks, 130% chart sizing and keyboard panning. Print-media comparison retains the baseline dimensions for 220 chart placements. This is viewport and print-media testing, not physical-device or PDF acceptance. [Reader verification](../qa/1-samuel-05-08/reader.json).
+
+The final integration uses a reviewed PR with the expected head and force disabled. The published parent, full tree and final files are read back. The final merged main SHA, actual PR outcome and final offline verification are reported in the completion response and next-chat prompt, avoiding a self-referential containing-commit hash.
+
+## 6. Next assignment
+
+Use [the 1 Samuel 9–12 continuation](Bible-Study-Guide-After-1-Samuel-05-08-Review.txt) after Mark resumes. Inspect live state, preserve newer work and the reviewed 1–8 sources, complete and independently review 9–12, extend both indexes and working HTML, integrate all open PR work, verify published desktop/mobile offline reading and stop before chapter 13. Always provide the next ready-to-paste prompt automatically at a completed milestone.
+
+---
+
 # 1 Samuel 1–4 · reviewed offline reading checkpoint
 
 ## 1. Starting version and ownership

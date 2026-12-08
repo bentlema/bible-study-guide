@@ -137,7 +137,8 @@ const booksHTML=files.map(f=>{
   h+=expansions.has(b)?study:`<div class="screen-only">${study}</div>`;
  }
  for(const review of sourceReviews.get(b)||[])if(review.markdown)h+='<section id="'+esc(review.id)+'" class="chapter-index">'+headings(marked.parse(review.markdown),review.id)+'</section>';
- bookData.push({number:num,name:b,slug:slug(b),chapters:counts[i],group:group(i),source:'source/books/'+f,words:wc,expanded_words:htmlStudies.get(b)?.words||0,status:expansions.has(b)?`Overview and ${counts[i]} chapter studies complete; initial chapter review complete`:htmlStudies.has(b)?`Overview and ${counts[i]} reviewed chapter studies available in HTML`:'Overview complete; chapter expansion pending'});
+ const availableStudies=htmlStudies.get(b)?.chapters.length||0;
+ bookData.push({number:num,name:b,slug:slug(b),chapters:counts[i],group:group(i),source:'source/books/'+f,words:wc,expanded_words:htmlStudies.get(b)?.words||0,status:expansions.has(b)?`Overview and ${counts[i]} chapter studies complete; initial chapter review complete`:htmlStudies.has(b)?`Overview and ${availableStudies===counts[i]?availableStudies:availableStudies+' of '+counts[i]} reviewed chapter studies available in HTML`:'Overview complete; chapter expansion pending'});
  const section=`<section class="book" id="${slug(b)}" data-book="${esc(b)}"><div class="book-kicker">BOOK ${String(num).padStart(2,'0')} &nbsp; ${esc(group(i))}</div>${h}</section>`;
  renderedBooks.set(b,section);return section;
 }).join('\n');

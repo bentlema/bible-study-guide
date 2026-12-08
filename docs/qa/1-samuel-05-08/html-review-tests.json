@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-07",
+  "timezone": "America/Boise",
+  "command": "node --test source/scripts/tests/html-review.test.mjs",
+  "status": "PASS",
+  "tests": 9,
+  "passed": 9,
+  "failed": 0,
+  "scope": "Existing partial-book selection regression suite, with only the real current selection assertion updated to 1\u20138. Four-chapter isolated fixtures remain unchanged.",
+  "inputs": {
+    "source/scripts/tests/html-review.test.mjs": {
+      "sha256": "23d0a3259cc847cdcb30332711c23e55de43b1561ccf279f7739b325cd5a0f5f",
+      "git_blob": "b20dcc1b29baf31135ddd5343b74bd947940aace"
+    },
+    "source/scripts/edition-config.mjs": {
+      "sha256": "6059d9ac45053305c751356bcba3740ad0d9df662c5458ad9cb847ccd5c28774",
+      "git_blob": "a128e37bcabbe8ea13be457d5a32388adf3373de"
+    },
+    "source/scripts/expansion.mjs": {
+      "sha256": "143f0ce5e5c72fff43a709aadc4d4dd702df62d34c5a89d8f37788678aa34684",
+      "git_blob": "52dd94f5f4ac1ae5d417b469888cafa02c37e651"
+    },
+    "source/data/edition-config.json": {
+      "sha256": "365c383c7d80e6e9e96ce16d9d70d95b18390c2efd66899ac7b56e5418864872",
+      "git_blob": "459005c6bae8e9096da07a3060d49963e525d39b"
+    }
+  }
+}
