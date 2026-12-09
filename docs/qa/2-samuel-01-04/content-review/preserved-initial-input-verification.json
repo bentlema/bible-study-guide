@@ -1,0 +1,26 @@
+{
+  "reviewer": "/root/content_review",
+  "status": "PASS",
+  "checked_utc": "2026-12-09T05:30:42.365660+00:00",
+  "author_initial_report_path": "author-evidence/validation-initial/pilot-2-samuel-1-4.json",
+  "author_initial_report_sha256": "bb3a4abc4d1cb9e54db7b850c55730ec4f893e8cdf55d03fada31a78664f4d71",
+  "all_13_initial_input_snapshots_match_report": true,
+  "initial_input_paths": [
+    "assets/kjv-data.js",
+    "source/2-samuel-chapters/01.md",
+    "source/2-samuel-chapters/02.md",
+    "source/2-samuel-chapters/03.md",
+    "source/2-samuel-chapters/04.md",
+    "source/data/2-samuel-audit-01-04.json",
+    "source/data/artwork-plan-2-samuel-01-04.json",
+    "source/data/artwork-plan.json",
+    "source/data/prophecy-2-samuel-01-04.json",
+    "source/data/research-2-samuel-01-04.json",
+    "source/data/TEXT-PCE.txt",
+    "source/data/visuals-2-samuel-01-04.json",
+    "validator:assets/app.js"
+  ],
+  "all_four_initial_manuscript_snapshots_match_original_recorded_hashes": true,
+  "all_six_initial_fragment_and_handoff_snapshots_match_recorded_hashes": true,
+  "limit": "Initial validator report passed structure while chapter-4 precision findings still required correction. The original report and original inputs remain preserved; final validation binds corrected files separately."
+}

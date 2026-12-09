@@ -1,0 +1,116 @@
+{
+  "reader": "/root/book_author",
+  "read_date": "2026-12-08",
+  "timezone": "America/Boise",
+  "documents": [
+    {
+      "path": "AGENTS.md",
+      "bytes": 8063,
+      "sha256": "ee23eab818a843ad971268c6dbcd88a5c9ce0a1556df9ca7d494021a7affff8c",
+      "actual_scope": "Full text, through displayed overlapping chunks when output was long."
+    },
+    {
+      "path": "source/PROJECT-PLAN.md",
+      "bytes": 50498,
+      "sha256": "35ae69a9bc9b9141d47f8773504e7954bfe02725c45bcd4f029b128f4ecc6a8f",
+      "actual_scope": "Full text, through displayed overlapping chunks when output was long."
+    },
+    {
+      "path": "docs/CHAPTER-EXPANSION-PRIORITY.md",
+      "bytes": 33951,
+      "sha256": "fbe404094eb7682ec27fcb941788c218c27beca266ea755599c52ef5911fe40f",
+      "actual_scope": "Full text, through displayed overlapping chunks when output was long."
+    },
+    {
+      "path": "docs/PILOT-VALIDATION.md",
+      "bytes": 11160,
+      "sha256": "336834259a2bf3d81e888c4ea792c717d470ce5fea9fd4491adc254b1ea5cf40",
+      "actual_scope": "Full text, through displayed overlapping chunks when output was long."
+    },
+    {
+      "path": "docs/handoffs/TEMPLATE.md",
+      "bytes": 3925,
+      "sha256": "a80d8b03348db339e9c55758d9419c879322bf19ac54b30f1dbca705f7967255",
+      "actual_scope": "Full text, through displayed overlapping chunks when output was long."
+    },
+    {
+      "path": "docs/handoffs/Bible-Study-Guide-After-1-Samuel-29-31-Acceptance.txt",
+      "bytes": 6873,
+      "sha256": "fc13f00b7aa0f00e9e9f0de880d81c5471693145cce295b5859efd83a1dda820",
+      "actual_scope": "Full text, through displayed overlapping chunks when output was long."
+    },
+    {
+      "path": "source/books/10-2-samuel.md",
+      "bytes": 6958,
+      "sha256": "80a2edeedaa3d53feb2351500acd58edb5cdcd30c99aeac3bda41e7aa660694a",
+      "actual_scope": "Full text, through displayed overlapping chunks when output was long."
+    },
+    {
+      "path": "source/1-samuel-chapters/29.md",
+      "bytes": 19071,
+      "sha256": "c5215b45a398bb500c54639c11d65dad3929c0214456174e28650f6aeedbb28b",
+      "actual_scope": "Full text, through displayed overlapping chunks when output was long."
+    },
+    {
+      "path": "source/1-samuel-chapters/30.md",
+      "bytes": 23260,
+      "sha256": "66f55ba03161526f42f7d562ba646fe3d416d461c68fc68fe4c4826e49d1e4fb",
+      "actual_scope": "Full text, through displayed overlapping chunks when output was long."
+    },
+    {
+      "path": "source/1-samuel-chapters/31.md",
+      "bytes": 21512,
+      "sha256": "b8bd017c3796f7120170a2f3332439ce4e578c282474d11ed9357c58d2842910",
+      "actual_scope": "Full text, through displayed overlapping chunks when output was long."
+    },
+    {
+      "path": "docs/PROJECT-CONTEXT.md",
+      "bytes": 107864,
+      "sha256": "3bbf1bbf79e595e33b1448c728ed4e25af9bf945f15e3cb8686222eaf0a71a96",
+      "actual_scope": "Current accepted checkpoint and applicable preservation/editorial requirements."
+    },
+    {
+      "path": "docs/STATUS.md",
+      "bytes": 108181,
+      "sha256": "76dc002e06b0e125767ededab88402821cb1e9692baf195885d5e3f40b052078",
+      "actual_scope": "Current accepted checkpoint and separate gate statements."
+    },
+    {
+      "path": "docs/WORKFLOW.md",
+      "bytes": 66534,
+      "sha256": "7911360945e577690baf6988bc37c744c7059a6331ddf36178a67292f6e00ea6",
+      "actual_scope": "Current accepted checkpoint and applicable author/reviewer/coordinator workflow."
+    },
+    {
+      "path": "docs/PILOT-TEACHER-COMPARISON.md",
+      "bytes": 82933,
+      "sha256": "6852363ff2a7162ad4beae6ac45ec0c325832019aeec2cfd66cfb192d5d9a1be",
+      "actual_scope": "Evidence contract, actual-review and attribution/preservation requirements."
+    },
+    {
+      "path": "docs/handoffs/00-coordination.md",
+      "bytes": 273180,
+      "sha256": "e4241258171bbcb2c9d57547d3ba2374392745eaf49e3fe76b00b53f93ad5308",
+      "actual_scope": "Current accepted 29\u201331 six-field handoff and immediate predecessor context."
+    },
+    {
+      "path": "docs/handoffs/09-1-samuel.md",
+      "bytes": 96788,
+      "sha256": "841e947618c5accb09241dd37c7e36e3058a501b1c5215b9ce0cc30687ea0870",
+      "actual_scope": "Current 29\u201331 source prefix, continuity decisions and stated author/reviewer limits."
+    }
+  ],
+  "scripture_reading": {
+    "initial_ranges": 51,
+    "additional_ranges": [
+      "Genesis 9:5-6",
+      "Deuteronomy 21:22-23"
+    ],
+    "final_ranges": 53,
+    "assigned_unique_verses": 110,
+    "supporting_unique_verses": 288,
+    "total_unique_verses": 398,
+    "evidence": "resolved-passages.json and scripture-reading-0.txt through scripture-reading-4.txt"
+  },
+  "limits": "Continuity reading does not repeat source acceptance of 1 Samuel or claim fresh browser/visual/teacher review."
+}

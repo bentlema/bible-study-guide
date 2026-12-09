@@ -1,0 +1,77 @@
+[
+  {
+    "path": "docs/qa/2-samuel-01-04/run-macos-offline.mjs",
+    "command": "node --check",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "path": "docs/qa/2-samuel-01-04/verify-samuel-reader.mjs",
+    "command": "node --check",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "path": "docs/qa/2-samuel-01-04/capture-samuel-chart.mjs",
+    "command": "node --check",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "path": "docs/qa/2-samuel-01-04/check-source-to-html.mjs",
+    "command": "node --check",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "path": "docs/qa/2-samuel-01-04/check-offline.mjs",
+    "command": "node --check",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "path": "docs/qa/2-samuel-01-04/check-static-reader.mjs",
+    "command": "node --check",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "path": "docs/qa/2-samuel-01-04/static-reader-parser.py",
+    "command": "ast.parse (no execution/no pycache)",
+    "status": "PASS"
+  },
+  {
+    "path": "source/scripts/build.mjs",
+    "command": "node --check",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "path": "source/scripts/expansion.mjs",
+    "command": "node --check",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "path": "source/scripts/check_offline.mjs",
+    "command": "node --check",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "path": "source/scripts/tests/html-review.test.mjs",
+    "command": "node --check",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  }
+]

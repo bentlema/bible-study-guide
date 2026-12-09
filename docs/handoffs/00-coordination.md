@@ -1,3 +1,83 @@
+# 2 Samuel 1–4 resumption — publication and owner-run handoff
+
+Last updated: December 9, 2026 (America/Boise). **Stop before 2 Samuel 5.** Source acceptance and the built reader from the interrupted first attempt are preserved. Fresh runtime acceptance remains pending.
+
+## 1. Starting version and ownership
+
+Inspected live main: `f1a723ff4bd0ed6caa1121b223064d4b63d90931`, tree `5af5f3d1157a9feef759e93046a7e6695fb7d48f`. Published integration branch `integration/2-samuel-01-04` starts this resumption at `529c20cd9a70b8197ab674ab292f6092f422086e`. Retained local `ccfa90333c9f12cf179534172b0d21c80f9a5a6e` adds ancestry only; both have tree `36e646f822708757d000e4778f9ec8ee95edfd85`. Initial live inventory records 40 branches, 60 advertised refs and all PRs 1–17 merged, with no open PR.
+
+Coordinator `/root` uses isolated branch `integration/2-samuel-01-04-resume` and owns only new resumption evidence and additive continuity metadata. Original author `/root/book_author` and actual content reviewer `/root/content_review` retain their roles. Continuation reviewers `/root/source_continuity`, `/root/runtime_author` and `/root/publication_review` check source/evidence identity, runtime availability and independent publication/preservation respectively. [Ownership recorded before edits](../qa/2-samuel-01-04/resumption/ownership-before-editing.json). Existing worktrees and deferred branches remain untouched.
+
+## 2. Completed work
+
+Accepted source `d3694baeac505d4757862ff17d8535fa6207f4ee` supplies all four complete studies: **110 verses, 14,503 words and 32 questions**. The original separate reviewer read the manuscripts, five fragments, handoff and all **398 distinct assigned/supporting verses**, resolved three minor findings, and bound ten accepted files. The unchanged final focused validator passed with 110 expected/mapped/audited verses, 481 reference strings and 13 input identities. Original drafts, findings, corrections and initial inputs remain preserved. The continuation verifies applicability of that completed acceptance; it does not reopen accepted content or repeat the validator.
+
+Both indexes and the working reader contain **271 studies**. All 24 complete 2 Samuel KJV chapters / 695 verses remain available, the two Samuel study sequences connect in both directions, and the four new studies stop before study 5. The separate illustrated registration is **117**. The original build and ten regression checks are preserved. Original static execution and its complete 716-input union remain exact. All fifteen files bound by the previous 27-check independent implementation review are unchanged. [Evidence and precise scopes](../qa/2-samuel-01-04/resumption/README.md).
+
+The original candidate's entire 2,399-file tree was independently read and compared to actual Git bytes; 2,206 of 2,228 starting files are wholly unchanged, with 22 authorized reader/build/metadata changes and no deletions. All 267 earlier manuscripts, old QA, artwork/fonts/SVGs, immutable Scripture, chart implementation and the complete 1 Samuel handoff remain exact. Six historical continuity suffixes are preserved. This resumption adds evidence and current prefixes only; the book handoff retains its complete accepted 12,145-byte source version as an exact suffix.
+
+## 3. Outstanding work
+
+Publish the accepted source/reader integration through its authorized PR and record actual final main/tree/task head, ordered parents, full file readback and fresh published static result. A containing document does not invent its own commit hash. The PR's final post-merge record and completion response supply those actual identities.
+
+Fresh owner Chrome execution and independent inspection of every report, exact input and actual screenshot remain required. The current installed Chromium wrapper exits 127 because its binary is absent; no alternate installed engine was found. No browser download, denied-action retry or rerouting occurred. The unchanged independently reviewed runner uses an exact published main, existing Google Chrome, fresh local-file checkouts without rebuilding, disabled browser networking, and 1440×1000 / 390×844 viewports. Until returned evidence passes, `reader_runtime_accepted` and `milestone_complete` remain false.
+
+## 4. Editorial decisions
+
+No new doctrinal or manuscript edit is made. Preserve the KJV, young-earth/no-gap, dispensational, pretribulational and premillennial framework and the original distinctions between narration, human claims, explicit prediction, covenant promise, warning, New Testament interpretation, type and inference. Historical pending labels do not revoke the completed 1 Samuel or 2 Samuel source reviews. Original source acceptance and current handoff-prefix review are separate identities.
+
+## 5. Source and evidence records
+
+Immutable Windows-1252 `source/data/TEXT-PCE.txt` remains SHA-256 `ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5`. [Original range evidence](../qa/2-samuel-01-04/README.md) remains unchanged; [new continuation evidence](../qa/2-samuel-01-04/resumption/README.md) preserves exact first-attempt static receipts and separately identifies current source/runtime/publication audits. No new teacher source, artwork, chart, PDF, private-source copy or independent archive restoration is claimed.
+
+## 6. Next action and stopping point
+
+After final publication/readback, use the exact pinned Mac command in the completion response/PR record and return the evidence archive plus checksum. Independently review actual provenance and every report/input/screenshot; preserve originals and any discrepancies, and use separately named supplemental captures. Complete only **2 Samuel 1–4 acceptance**. Follow the [existing acceptance assignment](Bible-Study-Guide-After-2-Samuel-01-04-Review.txt), preserve all prior accepted evidence and separate production/archive gates, and automatically provide the next prompt with actual checkpoints after the acceptance checkpoint. **Do not begin 2 Samuel 5.**
+
+All preceding coordinator text follows unchanged as an exact byte suffix.
+
+---
+
+# 2 Samuel 1–4 — accepted source and working reader; runtime pending
+
+Last updated: December 8, 2026 (America/Boise). Scope: **2 Samuel 1–4 only; stop before study 5**.
+
+## 1. Starting version and ownership
+
+Starting main was `f1a723ff4bd0ed6caa1121b223064d4b63d90931`, tree `5af5f3d1157a9feef759e93046a7e6695fb7d48f`. The initial inspection covered all 38 branches, 58 advertised refs, all 17 merged PRs with no open PR, recent commits, current worktrees and retained historical directories. No competing 2 Samuel manuscript existed on any initial branch. Three retained directories have missing Git metadata; they were neither repaired nor pruned.
+
+Author `/root/book_author` owns the ten declared editorial files in isolated `author`; independent content reviewer `/root/content_review` owns external review evidence; separate reviewer `/root/runtime_review` reviews implementation, preservation and reader evidence; coordinator `/root` owns shared integration. Starting identities and allowed paths were recorded before edits. Integration branch: `integration/2-samuel-01-04`. [Ownership and actual initial inspection](../qa/2-samuel-01-04/ownership-before-editing.json).
+
+## 2. Completed work
+
+Accepted source `d3694baeac505d4757862ff17d8535fa6207f4ee` contains four complete studies, 14,503 words, all 110 assigned verses and 32 questions. The separate reviewer actually read complete studies, all five fragments, the handoff and cited Scripture; original snapshots and correction findings remain preserved. The unchanged baseline focused validator was run with explicit root, `--book "2 Samuel"`, `--chapters 1-4` and external reports. Actual final review and validation bindings are in [range QA](../qa/2-samuel-01-04/README.md).
+
+Both indexes and the working offline reader include 271 studies, including four new 2 Samuel studies and all 31 prior 1 Samuel studies. All 24 complete 2 Samuel KJV chapters / 695 verses remain available. The two Samuel books are linked in both directions, study navigation proceeds through chapter 4, and no study 5 exists. The separate illustrated registration remains 117. No artwork, font or SVG was regenerated. The 130% chart helper, panning and print styling are unchanged.
+
+Two preparation checkpoints were published before source integration: `2ff0abf945b7c7c080861b3a0e1f3a1e1bc62bdf` and `f6a69b70c0bd3db686cff0fa8a4b32ba3dad2fa9`. The complete preparation API tree and all 2,287 fetched file objects were read back. Book draft histories were published with exact mapped trees and preserved original inputs. Publication uses verified expected heads and no force. The integration PR and final response record the actual later main/tree/task head, ordered parents and complete final file readback; this text does not invent its own containing SHA.
+
+## 3. Outstanding work
+
+Fresh **published** desktop/mobile browser execution and independent review of every returned report/input/screenshot remain required. The current Chromium command exits 127 because its executable is absent. No alternate runtime or archive was found, and no browser download or denied-action retry occurred. The independently reviewed owner runner uses existing Google Chrome, an exact published main SHA, fresh local files, disabled browser networking and no rebuild. Runtime and full-milestone gates remain false until actual evidence passes.
+
+Four painting plans, four chart plans, nine register proposals, full teacher-series comparison, illustrated/PDF/release, deferred navigation, map/Visual Bible, historical-source and private archive/restore gates remain separate. Prior accepted Samuel source/runtime work stays accepted. No physical-device, Safari, Firefox, PDF or private backup/restore verification is claimed.
+
+## 4. Editorial decisions
+
+Preserve the user's KJV, young-earth/no-gap, dispensational, pretribulational and premillennial framework. Distinguish narration from the Amalekite's claim, reported motives from inference, David's historical anointing from later covenant fulfillment, direct commands from inferred motives, lament/curse from guaranteed divine prediction, and limited analogy from explicit New Testament interpretation. Preserve every initial finding and verify corrected final bytes. No teacher attribution is supplied without actually reviewed material.
+
+## 5. Source and evidence records
+
+The primary source remains unchanged Windows-1252 `source/data/TEXT-PCE.txt`, SHA-256 `ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5`. The author and reviewer record their actual assigned/supporting Scripture reading separately. Final source fragments, exact review receipts, current runtime discovery, initial/corrected implementation snapshots, validation, build, static checks and publication readback are preserved under `docs/qa/2-samuel-01-04/`. All original 1 Samuel evidence remains intact, including prior privacy derivatives and original capture descriptions. New source work does not close historical teacher, production or preservation gaps.
+
+## 6. Next action and stop
+
+Use the actual final integration PR record and completion response to run the exact published Mac command. Return its evidence archive and checksum in ordinary chat attachments. Independently inspect provenance, every exact runtime input, every machine report and every actual screenshot; retain original discrepancies and add supplements separately. Then publish the acceptance-only checkpoint and verify actual main/tree/task/parents/files. Automatically supply the next bounded prompt after that acceptance. **Do not draft 2 Samuel 5.**
+
+All previous coordinator text follows unchanged as an exact byte suffix.
+
+---
+
 # 1 Samuel 29–31 — fresh published reader accepted
 
 Last updated: December 8, 2026 (America/Boise). This assignment pauses before 2 Samuel 1.

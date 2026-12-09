@@ -1,0 +1,99 @@
+{
+  "reviewer": "/root/runtime_review",
+  "recorded_utc": "2026-12-09T05:13:29.220008+00:00",
+  "stage": "INITIAL_EXACT_CODE_SNAPSHOT_BEFORE_REVIEW_FINDINGS",
+  "head": "e3c805c7da6efabd8a30524114a7c1cbac5c7de4",
+  "status": " M source/data/edition-config.json\n M source/scripts/build.mjs\n M source/scripts/check_offline.mjs\n M source/scripts/expansion.mjs\n M source/scripts/tests/html-review.test.mjs\n?? docs/qa/2-samuel-01-04/capture-samuel-chart.mjs\n?? docs/qa/2-samuel-01-04/check-offline.mjs\n?? docs/qa/2-samuel-01-04/check-source-to-html.mjs\n?? docs/qa/2-samuel-01-04/check-static-reader.mjs\n?? docs/qa/2-samuel-01-04/dependency-preflight.json\n?? docs/qa/2-samuel-01-04/run-macos-offline.mjs\n?? docs/qa/2-samuel-01-04/static-reader-parser.py\n?? docs/qa/2-samuel-01-04/verify-samuel-reader.mjs\n?? source/node_modules\n",
+  "files": [
+    {
+      "path": "docs/qa/2-samuel-01-04/run-macos-offline.mjs",
+      "bytes": 14005,
+      "sha256": "739817ba0f104f1b2a5fa2b869444fd2c861ec01e03a21c9ab6dac219d1ade54",
+      "git_blob": "6f0d61806de87f5afda2e4fcf719e43792c2f5f8"
+    },
+    {
+      "path": "docs/qa/2-samuel-01-04/verify-samuel-reader.mjs",
+      "bytes": 19873,
+      "sha256": "0a0bb61d695ba01a4843820df8e5f7da6348ea7ea974231fe85e570b063df79e",
+      "git_blob": "8b83bc59328a62656b7765c72260d3d905aad2c0"
+    },
+    {
+      "path": "docs/qa/2-samuel-01-04/capture-samuel-chart.mjs",
+      "bytes": 7641,
+      "sha256": "98b017b393af3ea3c2607ced4a692fc9a946744d059c9f8af9047cc5a1b7e553",
+      "git_blob": "28b56c3367f8ebcc53003bdca47d327ec0bb5613"
+    },
+    {
+      "path": "docs/qa/2-samuel-01-04/check-source-to-html.mjs",
+      "bytes": 9170,
+      "sha256": "a32a3a62d4d7709f9ac2ec8526aa28fcbd3bf7e86aa6f382d66ecdc93d69a92a",
+      "git_blob": "4297da746d8090582bcdb38cd6ed794aff0b6d7a"
+    },
+    {
+      "path": "docs/qa/2-samuel-01-04/check-offline.mjs",
+      "bytes": 24795,
+      "sha256": "5cac72c08c0e00ceac550389ab857b80f66d828e29b513474a753bae98035fa0",
+      "git_blob": "a8487f5435c0d0d36e5a10d0c9136637b04df981"
+    },
+    {
+      "path": "docs/qa/2-samuel-01-04/check-static-reader.mjs",
+      "bytes": 9023,
+      "sha256": "a4ae0aa83499eccac45d422b3987ad99bd0aa781eb150999a63409c9543d8261",
+      "git_blob": "b86c3894fb337c1abfbb2d9029fb0b74dea63c94"
+    },
+    {
+      "path": "docs/qa/2-samuel-01-04/static-reader-parser.py",
+      "bytes": 6943,
+      "sha256": "30a9575d9085691230a186c8c836e2e4f4e5153db89fe5c1aac9a11dd325affd",
+      "git_blob": "1057dd84da405d6ec4a398961de67cf306c3cfed"
+    },
+    {
+      "path": "docs/qa/2-samuel-01-04/ownership-before-editing.json",
+      "bytes": 982,
+      "sha256": "89ad44f816d24b939089e3672c551609c09f49785329ce869af6ba31d26b4c62",
+      "git_blob": "4e15731997c067bc8ff9318113db32244c9cf15c"
+    },
+    {
+      "path": "docs/qa/2-samuel-01-04/coordinator-ownership-before-editing.json",
+      "bytes": 1363,
+      "sha256": "fa15c878f219916e30ac178c84bb00b9036719e69e83bc2c5f959af7b535ed70",
+      "git_blob": "a25e8006dcc368f13b9db93b63f49676f2d1d81d"
+    },
+    {
+      "path": "docs/qa/2-samuel-01-04/dependency-preflight.json",
+      "bytes": 501,
+      "sha256": "2cebb166482d24cca05da389767370d233f97008c0c2993301bce9206b2e3e56",
+      "git_blob": "009b3152a183b8fc74a809edbcc3a2c2e5a8986d"
+    },
+    {
+      "path": "source/scripts/build.mjs",
+      "bytes": 36284,
+      "sha256": "ac505a827e53373a1479bc646383227272e80722d75883ce5adbaa69155a1661",
+      "git_blob": "91d3fb04edf05a5f92d865da417e4336d1ce50f7"
+    },
+    {
+      "path": "source/scripts/expansion.mjs",
+      "bytes": 12111,
+      "sha256": "44e8d1bd4edfd516271f4f4c9c6e021012a739bcc8f03f18cd8fb03e236c64c1",
+      "git_blob": "77ecdbab06ca61b8509ca008c6f331de7b3f4e24"
+    },
+    {
+      "path": "source/scripts/check_offline.mjs",
+      "bytes": 21993,
+      "sha256": "f1de0e90b972144a49304288f818f4eb677b95b0dfa49f36f81ac0093b04b3a4",
+      "git_blob": "9dbf932456d7d5f8b2df5df53d8f29328387e266"
+    },
+    {
+      "path": "source/scripts/tests/html-review.test.mjs",
+      "bytes": 5953,
+      "sha256": "2c991c75f5f0132c90ba315ebddb67f5e2ac68e621787f57864c1fab3db4c711",
+      "git_blob": "2e7c0db428107faa2cb49a8efbd6e117ed507638"
+    },
+    {
+      "path": "source/data/edition-config.json",
+      "bytes": 5215,
+      "sha256": "af7ae5da45b30eda07ddb02c300381223b0865232d41bca9d65b80a004d19569",
+      "git_blob": "afc61471a5f9e929a22362cbc9968bd392282dc1"
+    }
+  ]
+}

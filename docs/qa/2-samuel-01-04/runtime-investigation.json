@@ -1,0 +1,184 @@
+{
+  "schema": 1,
+  "reviewer": "/root/runtime_review",
+  "recorded_utc": "2026-12-09T05:07:54.393514+00:00",
+  "status": "BROWSER_RUNTIME_UNAVAILABLE",
+  "scope": "Read-only current-environment runtime discovery and historical runner adaptation assessment. No new 2 Samuel candidate exists yet; no candidate acceptance is claimed.",
+  "path_discovery": {
+    "chromium": "/usr/bin/chromium",
+    "chromium-browser": null,
+    "google-chrome": null,
+    "google-chrome-stable": null,
+    "chrome": null,
+    "firefox": null,
+    "node": "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+    "npm": "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/npm",
+    "python": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python"
+  },
+  "version_probe": {
+    "command": [
+      "/usr/bin/chromium",
+      "--version"
+    ],
+    "exit_code": 127,
+    "stdout": "",
+    "stderr": "/usr/bin/chromium: 9: [: 5225701376: unexpected operator\n/usr/bin/chromium: 153: exec: /usr/lib/chromium/chromium: not found\n"
+  },
+  "bounded_filesystem_search": {
+    "roots": [
+      "/opt",
+      "/usr/lib/chromium",
+      "/usr/lib/chromium-browser",
+      "/home/agent/.cache/ms-playwright",
+      "/root/.cache/ms-playwright",
+      "/tmp",
+      "/workspace"
+    ],
+    "max_depth": 5,
+    "excluded_directories": [
+      ".git",
+      "node_modules",
+      "proc",
+      "sys"
+    ],
+    "browser_names": [
+      "chrome",
+      "chromium",
+      "headless_shell",
+      "firefox"
+    ],
+    "archive_pattern": "chrom/firefox name and .zip/.tar.gz/.tar.xz/.deb suffix",
+    "hits": [],
+    "scope_limit": "Absent paths skipped; this bounded discovery is not an exhaustive all-filesystem search."
+  },
+  "actions": {
+    "version_probes": 1,
+    "browser_sessions": 0,
+    "screenshots": 0,
+    "downloads": 0,
+    "installs": 0,
+    "denied_action_retries": 0,
+    "alternate_browser_surface_attempts": 0,
+    "historical_worktree_mutations": 0
+  },
+  "read_material": [
+    {
+      "path": "AGENTS.md",
+      "bytes": 8063,
+      "sha256": "ee23eab818a843ad971268c6dbcd88a5c9ce0a1556df9ca7d494021a7affff8c"
+    },
+    {
+      "path": "docs/PILOT-VALIDATION.md",
+      "bytes": 11160,
+      "sha256": "336834259a2bf3d81e888c4ea792c717d470ce5fea9fd4491adc254b1ea5cf40"
+    },
+    {
+      "path": "docs/handoffs/00-coordination.md",
+      "bytes": 273180,
+      "sha256": "e4241258171bbcb2c9d57547d3ba2374392745eaf49e3fe76b00b53f93ad5308"
+    },
+    {
+      "path": "docs/handoffs/Bible-Study-Guide-After-1-Samuel-29-31-Acceptance.txt",
+      "bytes": 6873,
+      "sha256": "fc13f00b7aa0f00e9e9f0de880d81c5471693145cce295b5859efd83a1dda820"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/run-macos-offline.mjs",
+      "bytes": 14050,
+      "sha256": "de54c34ff686172f483af45b5baff3eaf6e4405a94efe053bc09e25b8485add5"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/verify-samuel-reader.mjs",
+      "bytes": 19411,
+      "sha256": "c7810ad2aaf94b4a71c37957da66f3b4ed2d2274187519fa5896df5cb7273378"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/check-source-to-html.mjs",
+      "bytes": 9183,
+      "sha256": "61c5f2f8782d25834e2cf9c65328ba1850e9349d9e940daecb85583dfef27fc2"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/check-offline.mjs",
+      "bytes": 24636,
+      "sha256": "ef27799358e0ac37a2af341e11fd7acaba2b2a5e8e1f3d35ca1d243fbac9a0e7"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/capture-samuel-chart.mjs",
+      "bytes": 7661,
+      "sha256": "9e7513ac04ef7396a8522fc7b7a670f6942e9910bdbfe464c9dc3f4c34fc2185"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/check-static-reader.mjs",
+      "bytes": 9014,
+      "sha256": "22d3202730bc21369328de93df5d2b848a4e0aa9b845061542766e1b4160b320"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/static-reader-parser.py",
+      "bytes": 6843,
+      "sha256": "36ab43ed2b978a240b860fe06ce0ee90d56001d1affff28ae5d367da432e425f"
+    },
+    {
+      "path": "source/scripts/expansion.mjs",
+      "bytes": 10744,
+      "sha256": "143f0ce5e5c72fff43a709aadc4d4dd702df62d34c5a89d8f37788678aa34684"
+    },
+    {
+      "path": "source/scripts/html-review.mjs",
+      "bytes": 2342,
+      "sha256": "cf1a0ea0b5ff33ba54060ce9306bdb14746862d61ba69c0ec51e63c7df531cde"
+    },
+    {
+      "path": "source/package.json",
+      "bytes": 958,
+      "sha256": "b9defe1ee5c67aeca2ad88b497af0fe4b8eaf6df8662774225eabdde90a8dbb2"
+    }
+  ],
+  "source_scope_read": {
+    "instructions": "Complete AGENTS, PILOT-VALIDATION and current assignment; current coordinator acceptance/continuation prefixes (not the complete accumulated historical coordinator file).",
+    "runner": "Complete run-macos-offline, verify-samuel-reader, check-source-to-html, check-offline, capture-samuel-chart, check-static-reader, static-reader-parser, expansion and html-review code.",
+    "prior_evidence": "Historical code reviewed for adaptation, not repeated acceptance of prior 1 Samuel studies."
+  },
+  "new_scope": {
+    "book": "2 Samuel",
+    "assigned_studies": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "chapter_verse_counts": [
+      27,
+      32,
+      39,
+      12
+    ],
+    "assigned_verses": 110,
+    "canonical_chapters": 24,
+    "canonical_verses": 695,
+    "working_studies": 271,
+    "illustrated_release_studies": 117,
+    "starting_main": "f1a723ff4bd0ed6caa1121b223064d4b63d90931"
+  },
+  "required_adaptations": [
+    "Create new docs/qa/2-samuel-01-04 scope rather than change preserved historical runners or evidence.",
+    "Runner baseline must be actual accepted starting main f1a723ff4bd0ed6caa1121b223064d4b63d90931; qaRel, archive name and ownership records must match new scope. CLI requested head must be an actual published main ancestor; run from pinned committed bytes.",
+    "Keep Node24, existing Google Chrome, PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD=1, npm ci --ignore-scripts outside checkouts, exact runner bytes, file URLs, offline contexts, fresh committed checkouts, no rebuild, report/source provenance and no retry semantics.",
+    "Bind every report to exact new published head/tree, runtime input union and all final Git bytes; reviewed input bindings must include loaded range research/artwork-plan/visual fragments. Preserve original reports and all actual PNGs separately from any privacy mapping.",
+    "Replace 267 with271 in source/render checks and metadata, add 2 Samuel HTML registration chapters1\u20134 while preserving1 Samuel1\u201331. Canonical2 Samuel remains24chapters/695verses, four studies110verses. Illustrated registration remains117.",
+    "Dedicated reader harness must click all four new study\u2192complete KJV\u2192index routes at1440x1000 and390x844, traverse1\u21942\u21943\u21944 and stop with no study5, inspect all24canonical KJV chapters, and compare exact texts.",
+    "Boundary1 Samuel31\u21942 Samuel1 needs deliberate actual UI route coverage. Existing expansion nav has only within-book prev/next. If explicit cross-book nav added, update general harness expected navigation and static parser without altering accepted1 Samuel source.",
+    "Check old1 Samuel chapters1\u201331 and all prior assets/evidence exact against starting main. Replace historical absence-of2Samuel1 assertions with presence1\u20134 and absence5.",
+    "Capture2Samuel index, every new study top and KJV dialog, boundary states, study4 stop footer, and unchanged2Samuel outline initial/right positions. Do not claim screenshot contents from filenames; inspect every returned actualPNG.",
+    "Chart capture should use assets/outline-10-2-samuel.svg and[id=\"2-samuel\"], while general seven-document harness retains all chart130% sizing/pan/resource/font/error checks and print-media dimensions against accepted baseline.",
+    "Retain original discrepancies and separate supplemental captures. Prepared code/static checks do not establish browser/runtime acceptance."
+  ],
+  "concrete_blocker": "No usable installed browser engine in hosted environment. Existing Chromium shell launcher points to absent executable. Owner existing-Chrome execution is required unless an independently permitted installed runtime is supplied.",
+  "reader_runtime_accepted": false,
+  "milestone_complete": false,
+  "limits": [
+    "No browser/network action was denied in this investigation; nothing was retried or rerouted.",
+    "No claim of public Git state discovery by this reviewer; coordinator owns publication inventory.",
+    "No new content or source review is claimed.",
+    "Exact readiness of new runner is pending its separate complete code review."
+  ]
+}

@@ -1,0 +1,349 @@
+{
+  "schema": 1,
+  "reviewer": "/root/runtime_review",
+  "script_author": "/root",
+  "recorded_utc": "2026-12-09T05:15:52.782582+00:00",
+  "status": "CODE_REVIEW_ONE_MINOR_METADATA_CORRECTION_PENDING",
+  "scope": "Complete new runner/fourcalledbrowserharnesses/staticchecker/parser and sharedbuild/config/nav/test changes; pre-source-integration and pre-build. Historical implementations/evidence preserved.",
+  "snapshot": "initial/snapshot.json",
+  "snapshot_sha256": "70e13888c55ed18f82d61d368c3d92fb91a808d8a20e77b83c58c4f91f990911",
+  "files": [
+    {
+      "path": "docs/qa/2-samuel-01-04/run-macos-offline.mjs",
+      "bytes": 14005,
+      "sha256": "739817ba0f104f1b2a5fa2b869444fd2c861ec01e03a21c9ab6dac219d1ade54",
+      "git_blob": "6f0d61806de87f5afda2e4fcf719e43792c2f5f8"
+    },
+    {
+      "path": "docs/qa/2-samuel-01-04/verify-samuel-reader.mjs",
+      "bytes": 19873,
+      "sha256": "0a0bb61d695ba01a4843820df8e5f7da6348ea7ea974231fe85e570b063df79e",
+      "git_blob": "8b83bc59328a62656b7765c72260d3d905aad2c0"
+    },
+    {
+      "path": "docs/qa/2-samuel-01-04/capture-samuel-chart.mjs",
+      "bytes": 7641,
+      "sha256": "98b017b393af3ea3c2607ced4a692fc9a946744d059c9f8af9047cc5a1b7e553",
+      "git_blob": "28b56c3367f8ebcc53003bdca47d327ec0bb5613"
+    },
+    {
+      "path": "docs/qa/2-samuel-01-04/check-source-to-html.mjs",
+      "bytes": 9170,
+      "sha256": "a32a3a62d4d7709f9ac2ec8526aa28fcbd3bf7e86aa6f382d66ecdc93d69a92a",
+      "git_blob": "4297da746d8090582bcdb38cd6ed794aff0b6d7a"
+    },
+    {
+      "path": "docs/qa/2-samuel-01-04/check-offline.mjs",
+      "bytes": 24795,
+      "sha256": "5cac72c08c0e00ceac550389ab857b80f66d828e29b513474a753bae98035fa0",
+      "git_blob": "a8487f5435c0d0d36e5a10d0c9136637b04df981"
+    },
+    {
+      "path": "docs/qa/2-samuel-01-04/check-static-reader.mjs",
+      "bytes": 9023,
+      "sha256": "a4ae0aa83499eccac45d422b3987ad99bd0aa781eb150999a63409c9543d8261",
+      "git_blob": "b86c3894fb337c1abfbb2d9029fb0b74dea63c94"
+    },
+    {
+      "path": "docs/qa/2-samuel-01-04/static-reader-parser.py",
+      "bytes": 6943,
+      "sha256": "30a9575d9085691230a186c8c836e2e4f4e5153db89fe5c1aac9a11dd325affd",
+      "git_blob": "1057dd84da405d6ec4a398961de67cf306c3cfed"
+    },
+    {
+      "path": "docs/qa/2-samuel-01-04/ownership-before-editing.json",
+      "bytes": 982,
+      "sha256": "89ad44f816d24b939089e3672c551609c09f49785329ce869af6ba31d26b4c62",
+      "git_blob": "4e15731997c067bc8ff9318113db32244c9cf15c"
+    },
+    {
+      "path": "docs/qa/2-samuel-01-04/coordinator-ownership-before-editing.json",
+      "bytes": 1363,
+      "sha256": "fa15c878f219916e30ac178c84bb00b9036719e69e83bc2c5f959af7b535ed70",
+      "git_blob": "a25e8006dcc368f13b9db93b63f49676f2d1d81d"
+    },
+    {
+      "path": "docs/qa/2-samuel-01-04/dependency-preflight.json",
+      "bytes": 501,
+      "sha256": "2cebb166482d24cca05da389767370d233f97008c0c2993301bce9206b2e3e56",
+      "git_blob": "009b3152a183b8fc74a809edbcc3a2c2e5a8986d"
+    },
+    {
+      "path": "source/scripts/build.mjs",
+      "bytes": 36284,
+      "sha256": "ac505a827e53373a1479bc646383227272e80722d75883ce5adbaa69155a1661",
+      "git_blob": "91d3fb04edf05a5f92d865da417e4336d1ce50f7"
+    },
+    {
+      "path": "source/scripts/expansion.mjs",
+      "bytes": 12111,
+      "sha256": "44e8d1bd4edfd516271f4f4c9c6e021012a739bcc8f03f18cd8fb03e236c64c1",
+      "git_blob": "77ecdbab06ca61b8509ca008c6f331de7b3f4e24"
+    },
+    {
+      "path": "source/scripts/check_offline.mjs",
+      "bytes": 21993,
+      "sha256": "f1de0e90b972144a49304288f818f4eb677b95b0dfa49f36f81ac0093b04b3a4",
+      "git_blob": "9dbf932456d7d5f8b2df5df53d8f29328387e266"
+    },
+    {
+      "path": "source/scripts/tests/html-review.test.mjs",
+      "bytes": 5953,
+      "sha256": "2c991c75f5f0132c90ba315ebddb67f5e2ac68e621787f57864c1fab3db4c711",
+      "git_blob": "2e7c0db428107faa2cb49a8efbd6e117ed507638"
+    },
+    {
+      "path": "source/data/edition-config.json",
+      "bytes": 5215,
+      "sha256": "af7ae5da45b30eda07ddb02c300381223b0865232d41bca9d65b80a004d19569",
+      "git_blob": "afc61471a5f9e929a22362cbc9968bd392282dc1"
+    }
+  ],
+  "checks": [
+    {
+      "id": "ownership",
+      "status": "PASS_CODE_REVIEW",
+      "detail": "Separate root author/reviewer identities; initial15-file exact snapshot saved before review findings. Owned existing/new paths cover intended build/config/QA changes."
+    },
+    {
+      "id": "new_scope",
+      "status": "PASS_CODE_REVIEW",
+      "detail": "HTML review books adds2Samuel with explicit1\u20134 only;1Samuel1\u201331 unchanged; illustrated Genesis/Exodus/Leviticus registration unchanged."
+    },
+    {
+      "id": "canonical_counts",
+      "status": "PASS_CODE_REVIEW",
+      "detail": "Builder canonical2Samuel24chapters and unchanged corpus-derived695verses retained; static harness explicitly asserts24/695 and4studies; aggregate271/117 distinct."
+    },
+    {
+      "id": "boundary_build",
+      "status": "PASS_CODE_REVIEW",
+      "detail": "Builder invokes connectStudyBoundary only at completed1Samuel31/first2Samuel1. Only rendered nav changes; helper does not edit manuscript inputs, selection or styles."
+    },
+    {
+      "id": "boundary_consistency",
+      "status": "PASS_CODE_REVIEW",
+      "detail": "Helper updates both individual chapter.html and collection.html, throws for absent nav/article IDs or mismatched collection, and supplies book-specific link labels."
+    },
+    {
+      "id": "selection_tests",
+      "status": "PASS_CODE_REVIEW",
+      "detail": "Changed regression preserves prior cases, adds meaningful bidirectional boundary/stop5 fixture, extends selection assertion, and moves unknown-book fixture to actually unknown1Kings. Root reports10/10 execution; reviewer did not relabel that as own execution."
+    },
+    {
+      "id": "runner_pin",
+      "status": "PASS_CODE_REVIEW",
+      "detail": "Owner runner requires40hex requested commit, verifies commit type and ancestor-of-cloned origin/main, detaches at exact requestedSHA, records actual head/tree/parents, and requires exact committed runner bytes."
+    },
+    {
+      "id": "baseline",
+      "status": "PASS_CODE_REVIEW",
+      "detail": "Runner baseline is accepted f1a723ff4bd0ed6caa1121b223064d4b63d90931; fresh baseline and tested checkout statuses are empty before and after tests."
+    },
+    {
+      "id": "existing_chrome",
+      "status": "PASS_CODE_REVIEW",
+      "detail": "macOS/Node24 preflight, executable access, existing Google Chrome path default and basename constraint; no browser install/download/reroute logic."
+    },
+    {
+      "id": "dependencies",
+      "status": "PASS_CODE_REVIEW",
+      "detail": "Pinned package/lock files copied outside checkouts; npmci uses ignore-scripts/no-audit/no-fund and PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD1. Preparation networking clearly separate from offlinebrowser activity."
+    },
+    {
+      "id": "offline",
+      "status": "PASS_CODE_REVIEW",
+      "detail": "All called browser contexts use offline:true andfile URLs; runtime routes/general/chart checks assert offline state and inspect network/resource/browser/console failures."
+    },
+    {
+      "id": "no_rebuild",
+      "status": "PASS_CODE_REVIEW",
+      "detail": "Owner runner invokes only source-render/route/general/chart checks after checkout; no builder, asset generator, filesystem source edit or security-setting command."
+    },
+    {
+      "id": "new_routes",
+      "status": "PASS_CODE_REVIEW",
+      "detail": "Dedicated harness clicks all4studies from index, completeKJVmodal and index return at1440x1000and390x844, checks exact question count and expected nav."
+    },
+    {
+      "id": "boundary_runtime",
+      "status": "PASS_CODE_REVIEW",
+      "detail": "Dedicated harness clicks2Samuel1\u21921Samuel31 and31\u21921, captures actual footer/arrival separately, clicks1\u21922\u21923\u21924 and asserts absentstudy5/link and1Samuel32."
+    },
+    {
+      "id": "canonical_runtime",
+      "status": "PASS_CODE_REVIEW",
+      "detail": "Dedicated harness opens every2SamuelKJVchapter1\u201324 and compares exact verse rows against retainedKJVdata. General harness also exercises all31old1Samuelstudy/KJV/indexroutes and expected cross-book nav."
+    },
+    {
+      "id": "metadata",
+      "status": "PASS_CODE_REVIEW",
+      "detail": "Checks Markdown and HTML indexes, runtime GUIDE_DATA, book and reading-plan canonical/study fields, manifest and visible271studycount; other65book status/count fields match baseline."
+    },
+    {
+      "id": "source_render",
+      "status": "PASS_CODE_REVIEW",
+      "detail": "Native browser and separate static harness render every registered chapter from Marked source with the same explicit source-note transform, compare271exact normalized texts, reject missing/duplicate/unexpected articles, and bind research/artwork-plan/visual fragment families."
+    },
+    {
+      "id": "assets_layout",
+      "status": "PASS_CODE_REVIEW",
+      "detail": "General seven-document harness checks all actual localimages, fivebundledfontfaces, console/script/requesterrors, viewport overflow and SVG130percent scale/focusability/rightedge."
+    },
+    {
+      "id": "chart_print",
+      "status": "PASS_CODE_REVIEW",
+      "detail": "Dedicated routes exercise actual keyboardpan on2Samuel outline; chart capture records initial/right edges. Five document printmedia passes compare eachSVGsource and width/height against baseline. NoPDFclaim."
+    },
+    {
+      "id": "screenshots",
+      "status": "PASS_CODE_REVIEW",
+      "detail": "Settled captures awaitfonts and visibleimage decode/twoanimationframes; owner runner finally recursively inventories everyactualPNG with size/SHA256, including failure captures. Component JSONs/logs archived and pending independent acceptance stated."
+    },
+    {
+      "id": "input_binding",
+      "status": "PASS_CODE_REVIEW",
+      "detail": "Runtime union reconciles four report inputs plus document/preserved/print/capturedimage hashes. Each union entry resolves to publishedGitblob; everyfinalfile rehashed against Git tree."
+    },
+    {
+      "id": "preservation",
+      "status": "PASS_CODE_REVIEW",
+      "detail": "Baseline path/mode membership, protectedblob identity, exactownership additions, sixhistoricalsuffixes, immutableKJVhash and absence2Samuel05 asserted; old1Samuel31manuscripts explicitly compared."
+    },
+    {
+      "id": "failure_retention",
+      "status": "PASS_CODE_REVIEW",
+      "detail": "No retry/fallback path. Failed command logs retained, summary statusblocked, actualPNG inventory andarchive attempted infinally. New/nonexistent output directory prevents priorrun replacement."
+    },
+    {
+      "id": "gate_separation",
+      "status": "PASS_CODE_REVIEW",
+      "detail": "All runtime reports retain pendingseparatereview; runner machinePASS saysreviewpending; staticresult labeledSTATICONLY. No new runtime, visual or content acceptance claimed by review."
+    },
+    {
+      "id": "syntax",
+      "status": "PASS_CODE_REVIEW",
+      "detail": "Ten JavaScript syntax checks passed; Python parser AST parse passed without code execution orpycache. JSON snapshots parsed."
+    }
+  ],
+  "findings": [
+    {
+      "id": "2SAM-RUNTIME-001",
+      "severity": "minor",
+      "path": "docs/qa/2-samuel-01-04/capture-samuel-chart.mjs",
+      "status": "OPEN_CORRECTION_REQUESTED",
+      "issue": "report.method incorrectly labels the preserved outline as1Samuel while selected2SamuelID and outline-10-2-samuel.svg are correct.",
+      "required_correction": "Change report.method to2Samuel to avoid inaccurate returned evidence.",
+      "runtime_functionality_affected": false
+    },
+    {
+      "id": "2SAM-RUNTIME-OBS-001",
+      "severity": "observation",
+      "path": "source/node_modules",
+      "status": "CLEAN_CHECKOUT_PRECONDITION",
+      "issue": "Initial gitstatus shows??source/node_modules; the local symlink is not ignored by directory-only .gitignore.",
+      "required_action": "Keep this environment dependency uncommitted and remove it before clean-checkout validation/publication, or arrange external QA_RUNTIME_ROOT. No repository ignore change is required."
+    }
+  ],
+  "functional_blockers": 0,
+  "minor_findings": 1,
+  "observations": 1,
+  "syntax_checks": [
+    {
+      "path": "docs/qa/2-samuel-01-04/run-macos-offline.mjs",
+      "command": "node --check",
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "path": "docs/qa/2-samuel-01-04/verify-samuel-reader.mjs",
+      "command": "node --check",
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "path": "docs/qa/2-samuel-01-04/capture-samuel-chart.mjs",
+      "command": "node --check",
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "path": "docs/qa/2-samuel-01-04/check-source-to-html.mjs",
+      "command": "node --check",
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "path": "docs/qa/2-samuel-01-04/check-offline.mjs",
+      "command": "node --check",
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "path": "docs/qa/2-samuel-01-04/check-static-reader.mjs",
+      "command": "node --check",
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "path": "docs/qa/2-samuel-01-04/static-reader-parser.py",
+      "command": "ast.parse (no execution/no pycache)",
+      "status": "PASS"
+    },
+    {
+      "path": "source/scripts/build.mjs",
+      "command": "node --check",
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "path": "source/scripts/expansion.mjs",
+      "command": "node --check",
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "path": "source/scripts/check_offline.mjs",
+      "command": "node --check",
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "path": "source/scripts/tests/html-review.test.mjs",
+      "command": "node --check",
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ""
+    }
+  ],
+  "execution": {
+    "browser_sessions": 0,
+    "screenshots": 0,
+    "rebuilds": 0,
+    "new_content_reviews": 0,
+    "candidate_static_reader_execution": 0,
+    "published_file_readback": 0
+  },
+  "reader_runtime_accepted": false,
+  "milestone_complete": false,
+  "required_next_steps": [
+    "Coordinator corrects one reportlabel; independently verify exactdelta and bindings.",
+    "Accepted source integration/build then independent actual candidate/static/preservation checks.",
+    "Expectedhead PR publication, complete actualpublished parent/tree/file readback and freshstaticchecks without rebuilding.",
+    "Owner existingChrome execution pinned to actualpublished main; independent everyreport/input/actualPNG review before runtimeacceptance."
+  ],
+  "limits": [
+    "Syntax/code review does not prove runtime behavior or screenshot appearance.",
+    "No new source manuscript was authored or accepted by this reviewer.",
+    "A baseline preservation check during futureowner run covers Gitfiles, not unavailableprivate archives or historicalworktrees."
+  ]
+}

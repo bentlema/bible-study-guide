@@ -1,0 +1,23 @@
+{
+  "starting_main": "f1a723ff4bd0ed6caa1121b223064d4b63d90931",
+  "checkpoints": [
+    {
+      "published": "2ff0abf945b7c7c080861b3a0e1f3a1e1bc62bdf",
+      "tree": "47fe95fdd44bfa547504b5788aae5e775db63388",
+      "parent": "f1a723ff4bd0ed6caa1121b223064d4b63d90931",
+      "scope": "Ownership and inspected baseline"
+    },
+    {
+      "published": "f6a69b70c0bd3db686cff0fa8a4b32ba3dad2fa9",
+      "tree": "0d4bc3b8f6916ec66e6c4d94f778953946853549",
+      "parent": "2ff0abf945b7c7c080861b3a0e1f3a1e1bc62bdf",
+      "scope": "Independent QA code review and preserved initial inputs"
+    }
+  ],
+  "branch": "integration/2-samuel-01-04",
+  "force": false,
+  "verified_expected_head": true,
+  "verification": "GitHub-created complete trees exactly match local committed trees; ordinary Git fetch and same-tree local merges preserve both histories. Complete final publication readback remains required.",
+  "main_changed": false,
+  "runtime_executed": false
+}

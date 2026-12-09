@@ -1,0 +1,80 @@
+{
+  "reviewer": "/root/content_review",
+  "starting_commit": "f1a723ff4bd0ed6caa1121b223064d4b63d90931",
+  "read_utc": "2026-12-09T05:09:30.489594+00:00",
+  "inputs": [
+    {
+      "path": "AGENTS.md",
+      "bytes": 8063,
+      "sha256": "ee23eab818a843ad971268c6dbcd88a5c9ce0a1556df9ca7d494021a7affff8c",
+      "scope_read": "complete file"
+    },
+    {
+      "path": "docs/PILOT-VALIDATION.md",
+      "bytes": 11160,
+      "sha256": "336834259a2bf3d81e888c4ea792c717d470ce5fea9fd4491adc254b1ea5cf40",
+      "scope_read": "complete file"
+    },
+    {
+      "path": "docs/handoffs/TEMPLATE.md",
+      "bytes": 3925,
+      "sha256": "a80d8b03348db339e9c55758d9419c879322bf19ac54b30f1dbca705f7967255",
+      "scope_read": "complete file"
+    },
+    {
+      "path": "docs/handoffs/Bible-Study-Guide-After-1-Samuel-29-31-Acceptance.txt",
+      "bytes": 6873,
+      "sha256": "fc13f00b7aa0f00e9e9f0de880d81c5471693145cce295b5859efd83a1dda820",
+      "scope_read": "complete file"
+    },
+    {
+      "path": "source/books/10-2-samuel.md",
+      "bytes": 6958,
+      "sha256": "80a2edeedaa3d53feb2351500acd58edb5cdcd30c99aeac3bda41e7aa660694a",
+      "scope_read": "complete file"
+    },
+    {
+      "path": "source/1-samuel-chapters/29.md",
+      "bytes": 19071,
+      "sha256": "c5215b45a398bb500c54639c11d65dad3929c0214456174e28650f6aeedbb28b",
+      "scope_read": "complete file"
+    },
+    {
+      "path": "source/1-samuel-chapters/30.md",
+      "bytes": 23260,
+      "sha256": "66f55ba03161526f42f7d562ba646fe3d416d461c68fc68fe4c4826e49d1e4fb",
+      "scope_read": "complete file"
+    },
+    {
+      "path": "source/1-samuel-chapters/31.md",
+      "bytes": 21512,
+      "sha256": "b8bd017c3796f7120170a2f3332439ce4e578c282474d11ed9357c58d2842910",
+      "scope_read": "complete file"
+    },
+    {
+      "path": "docs/PILOT-TEACHER-COMPARISON.md",
+      "bytes": 82933,
+      "sha256": "6852363ff2a7162ad4beae6ac45ec0c325832019aeec2cfd66cfb192d5d9a1be",
+      "scope_read": "complete file"
+    },
+    {
+      "path": "docs/PROJECT-CONTEXT.md",
+      "bytes": 107864,
+      "sha256": "3bbf1bbf79e595e33b1448c728ed4e25af9bf945f15e3cb8686222eaf0a71a96",
+      "scope_read": "complete file"
+    },
+    {
+      "path": "docs/handoffs/09-1-samuel.md",
+      "bytes": 96788,
+      "sha256": "841e947618c5accb09241dd37c7e36e3058a501b1c5215b9ce0cc30687ea0870",
+      "scope_read": "current 29\u201331 source handoff prefix plus preceding 25\u201328 acceptance addendum, lines1\u2013115; complete older history is not claimed"
+    }
+  ],
+  "standing_constraints": [
+    "Current 29\u201331 acceptance supersedes retained historical pending labels.",
+    "All teacher attribution requires actual source content and exact locators/medium; no new teacher claim by inference.",
+    "Independent source content review remains distinct from structural validation and runtime/visual/release gates.",
+    "Earlier ten deferred source findings and six second-copy gaps remain unchanged.",
+    "Manuscripts remain bounded to 2 Samuel1\u20134; supporting readings beyond them do not authorize later studies."
+  ]
+}

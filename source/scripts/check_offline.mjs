@@ -102,8 +102,8 @@ async function checkReviewChapters(page, row) {
     }));
     const slug = book.toLowerCase().replace(/[^a-z0-9]+/g,'-');
     assert.deepEqual(navigation, selected.map((chapter,index) => [
-      ...(index?[`#${slug}-chapter-${selected[index-1]}`]:[]), `#${slug}-chapter-index`,
-      ...(index<selected.length-1?[`#${slug}-chapter-${selected[index+1]}`]:[]),
+      ...(index?[`#${slug}-chapter-${selected[index-1]}`]:(book==='2 Samuel'&&chapter===1?['#1-samuel-chapter-31']:[])), `#${slug}-chapter-index`,
+      ...(index<selected.length-1?[`#${slug}-chapter-${selected[index+1]}`]:(book==='1 Samuel'&&chapter===31&&HTML_REVIEW_BOOKS.includes('2 Samuel')?['#2-samuel-chapter-1']:[])),
     ]));
     // Exercise every study in a short available range and the last of a full book.
     const chapters = selected.length <= 4 ? selected : [selected.at(-1)];

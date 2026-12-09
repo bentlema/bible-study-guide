@@ -1,0 +1,307 @@
+{
+  "schema": 1,
+  "reviewer": "/root/runtime_review",
+  "script_author": "/root",
+  "recorded_utc": "2026-12-09T05:17:24.234723+00:00",
+  "status": "PASS_INDEPENDENT_CODE_REVIEW",
+  "scope": "Complete new 2 Samuel 1–4 Mac runner, four called browser harnesses, static checker and parser, plus shared build/navigation/configuration/test changes. This review precedes accepted-source integration, reader generation and actual published-reader acceptance.",
+  "initial_report": {
+    "path": "initial-review.json",
+    "sha256": "849dd0e08649f08053adff63f4053546feef8878d456c6868f6e7733df892de2",
+    "bytes": 15157
+  },
+  "initial_snapshot": {
+    "path": "initial/snapshot.json",
+    "sha256": "70e13888c55ed18f82d61d368c3d92fb91a808d8a20e77b83c58c4f91f990911"
+  },
+  "earlier_final_receipt_preserved": {
+    "path": "final-code-review.json",
+    "bytes": 14210,
+    "sha256": "be429328c1fc90ad504094b863e0ffb698652e2d26b1cd5a554d78c7f529aa82",
+    "reason_for_supplement": "Readable restatement with normal word spacing. No code, findings or verification result changed."
+  },
+  "files": [
+    {
+      "path": "docs/qa/2-samuel-01-04/run-macos-offline.mjs",
+      "bytes": 14005,
+      "sha256": "739817ba0f104f1b2a5fa2b869444fd2c861ec01e03a21c9ab6dac219d1ade54",
+      "git_blob": "6f0d61806de87f5afda2e4fcf719e43792c2f5f8"
+    },
+    {
+      "path": "docs/qa/2-samuel-01-04/verify-samuel-reader.mjs",
+      "bytes": 19873,
+      "sha256": "0a0bb61d695ba01a4843820df8e5f7da6348ea7ea974231fe85e570b063df79e",
+      "git_blob": "8b83bc59328a62656b7765c72260d3d905aad2c0"
+    },
+    {
+      "path": "docs/qa/2-samuel-01-04/capture-samuel-chart.mjs",
+      "bytes": 7641,
+      "sha256": "ea813191694e5c2afe3cfafeaa06cb752d91ee0fb99791d455327e1e7ec80137",
+      "git_blob": "63b639936e94b66ac506f92da3a89a69cd7efbfc"
+    },
+    {
+      "path": "docs/qa/2-samuel-01-04/check-source-to-html.mjs",
+      "bytes": 9170,
+      "sha256": "a32a3a62d4d7709f9ac2ec8526aa28fcbd3bf7e86aa6f382d66ecdc93d69a92a",
+      "git_blob": "4297da746d8090582bcdb38cd6ed794aff0b6d7a"
+    },
+    {
+      "path": "docs/qa/2-samuel-01-04/check-offline.mjs",
+      "bytes": 24795,
+      "sha256": "5cac72c08c0e00ceac550389ab857b80f66d828e29b513474a753bae98035fa0",
+      "git_blob": "a8487f5435c0d0d36e5a10d0c9136637b04df981"
+    },
+    {
+      "path": "docs/qa/2-samuel-01-04/check-static-reader.mjs",
+      "bytes": 9023,
+      "sha256": "a4ae0aa83499eccac45d422b3987ad99bd0aa781eb150999a63409c9543d8261",
+      "git_blob": "b86c3894fb337c1abfbb2d9029fb0b74dea63c94"
+    },
+    {
+      "path": "docs/qa/2-samuel-01-04/static-reader-parser.py",
+      "bytes": 6943,
+      "sha256": "30a9575d9085691230a186c8c836e2e4f4e5153db89fe5c1aac9a11dd325affd",
+      "git_blob": "1057dd84da405d6ec4a398961de67cf306c3cfed"
+    },
+    {
+      "path": "docs/qa/2-samuel-01-04/ownership-before-editing.json",
+      "bytes": 982,
+      "sha256": "89ad44f816d24b939089e3672c551609c09f49785329ce869af6ba31d26b4c62",
+      "git_blob": "4e15731997c067bc8ff9318113db32244c9cf15c"
+    },
+    {
+      "path": "docs/qa/2-samuel-01-04/coordinator-ownership-before-editing.json",
+      "bytes": 1363,
+      "sha256": "fa15c878f219916e30ac178c84bb00b9036719e69e83bc2c5f959af7b535ed70",
+      "git_blob": "a25e8006dcc368f13b9db93b63f49676f2d1d81d"
+    },
+    {
+      "path": "docs/qa/2-samuel-01-04/dependency-preflight.json",
+      "bytes": 768,
+      "sha256": "c5fb39be4176067e0903cc17e255e8a94f9045faa6c28e30ae7c4ccdaa66cd28",
+      "git_blob": "5545de95aab8f4a913a0ae58921a771d7128c8ea"
+    },
+    {
+      "path": "source/scripts/build.mjs",
+      "bytes": 36284,
+      "sha256": "ac505a827e53373a1479bc646383227272e80722d75883ce5adbaa69155a1661",
+      "git_blob": "91d3fb04edf05a5f92d865da417e4336d1ce50f7"
+    },
+    {
+      "path": "source/scripts/expansion.mjs",
+      "bytes": 12111,
+      "sha256": "44e8d1bd4edfd516271f4f4c9c6e021012a739bcc8f03f18cd8fb03e236c64c1",
+      "git_blob": "77ecdbab06ca61b8509ca008c6f331de7b3f4e24"
+    },
+    {
+      "path": "source/scripts/check_offline.mjs",
+      "bytes": 21993,
+      "sha256": "f1de0e90b972144a49304288f818f4eb677b95b0dfa49f36f81ac0093b04b3a4",
+      "git_blob": "9dbf932456d7d5f8b2df5df53d8f29328387e266"
+    },
+    {
+      "path": "source/scripts/tests/html-review.test.mjs",
+      "bytes": 5953,
+      "sha256": "2c991c75f5f0132c90ba315ebddb67f5e2ac68e621787f57864c1fab3db4c711",
+      "git_blob": "2e7c0db428107faa2cb49a8efbd6e117ed507638"
+    },
+    {
+      "path": "source/data/edition-config.json",
+      "bytes": 5215,
+      "sha256": "af7ae5da45b30eda07ddb02c300381223b0865232d41bca9d65b80a004d19569",
+      "git_blob": "afc61471a5f9e929a22362cbc9968bd392282dc1"
+    }
+  ],
+  "initial_findings_preserved": true,
+  "correction_deltas": [
+    {
+      "path": "docs/qa/2-samuel-01-04/capture-samuel-chart.mjs",
+      "initial_sha256": "98b017b393af3ea3c2607ced4a692fc9a946744d059c9f8af9047cc5a1b7e553",
+      "accepted_sha256": "ea813191694e5c2afe3cfafeaa06cb752d91ee0fb99791d455327e1e7ec80137"
+    },
+    {
+      "path": "docs/qa/2-samuel-01-04/dependency-preflight.json",
+      "initial_sha256": "2cebb166482d24cca05da389767370d233f97008c0c2993301bce9206b2e3e56",
+      "accepted_sha256": "c5fb39be4176067e0903cc17e255e8a94f9045faa6c28e30ae7c4ccdaa66cd28"
+    }
+  ],
+  "findings": [
+    {
+      "id": "2SAM-RUNTIME-001",
+      "severity": "minor",
+      "status": "RESOLVED_INDEPENDENTLY_VERIFIED",
+      "resolution": "The exact one-literal code change corrects report.method from “1 Samuel outline” to “2 Samuel outline”. The actual asset and selector remain unchanged. The corrected file passes node --check."
+    },
+    {
+      "id": "2SAM-RUNTIME-OBS-001",
+      "severity": "observation",
+      "status": "RESOLVED_INDEPENDENTLY_VERIFIED",
+      "resolution": "The source/node_modules symlink is absent and was not staged. Dependency provenance corrects the earlier ignore claim and records temporary use and removal. Clean checks can use an external QA_RUNTIME_ROOT."
+    }
+  ],
+  "checks": [
+    {
+      "id": "ownership",
+      "status": "PASS_CODE_REVIEW",
+      "detail": "Separate coordinator/author and independent reviewer identities are recorded. Fifteen exact files were snapshotted before review findings. Recorded ownership covers the intended build, configuration, QA and test changes."
+    },
+    {
+      "id": "new_scope",
+      "status": "PASS_CODE_REVIEW",
+      "detail": "HTML review registration adds 2 Samuel chapters 1–4 only. Existing 1 Samuel chapters 1–31 and the illustrated Genesis, Exodus and Leviticus registrations remain unchanged."
+    },
+    {
+      "id": "canonical_counts",
+      "status": "PASS_CODE_REVIEW",
+      "detail": "The builder retains 24 canonical 2 Samuel chapters and the unchanged corpus-derived 695 verses. Static checks assert those counts, four available studies, 271 total working studies and 117 illustrated-release studies separately."
+    },
+    {
+      "id": "boundary_build",
+      "status": "PASS_CODE_REVIEW",
+      "detail": "The builder calls connectStudyBoundary only when 1 Samuel ends at chapter 31 and the first 2 Samuel study is chapter 1. It changes rendered navigation without editing manuscript inputs, chapter selection or styles."
+    },
+    {
+      "id": "boundary_consistency",
+      "status": "PASS_CODE_REVIEW",
+      "detail": "The boundary helper updates both each chapter HTML and its collection HTML. It rejects missing navigation/article identifiers or mismatched collection content and labels the links with the book names."
+    },
+    {
+      "id": "selection_tests",
+      "status": "PASS_CODE_REVIEW",
+      "detail": "The updated regression suite preserves existing cases, adds a bidirectional boundary and stop-before-study-5 fixture, extends the selection assertion, and uses the genuinely unregistered 1 Kings for the unknown-book case. The coordinator reported 10 passing tests; this reviewer did not repeat that execution."
+    },
+    {
+      "id": "runner_pin",
+      "status": "PASS_CODE_REVIEW",
+      "detail": "The Mac runner requires a 40-character hexadecimal commit, verifies its object type and ancestry under cloned origin/main, checks out that exact commit, records the actual head/tree/parents, and requires runner bytes identical to the committed copy."
+    },
+    {
+      "id": "baseline",
+      "status": "PASS_CODE_REVIEW",
+      "detail": "The baseline is accepted main f1a723ff4bd0ed6caa1121b223064d4b63d90931. Both fresh checkouts must have empty Git status before and after testing."
+    },
+    {
+      "id": "existing_chrome",
+      "status": "PASS_CODE_REVIEW",
+      "detail": "Preflight requires macOS, Node 24 and an executable existing Google Chrome application. The runner has no browser installation, download, retry or alternate-browser routing logic."
+    },
+    {
+      "id": "dependencies",
+      "status": "PASS_CODE_REVIEW",
+      "detail": "The pinned package and lock files are copied outside both checkouts. npm ci disables lifecycle scripts, audit and funding requests; PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD is set. Preparation networking is explicitly distinguished from offline browser execution."
+    },
+    {
+      "id": "offline",
+      "status": "PASS_CODE_REVIEW",
+      "detail": "Every called browser context uses offline mode and file URLs. Route, general-document and chart checks inspect network attempts, failed resources, script errors and console errors; interactive harnesses also assert navigator.onLine is false."
+    },
+    {
+      "id": "no_rebuild",
+      "status": "PASS_CODE_REVIEW",
+      "detail": "After checkout, the owner runner invokes only source/render, route, general-document and chart checks. It invokes no builder, asset generator, source edit or macOS security-setting change."
+    },
+    {
+      "id": "new_routes",
+      "status": "PASS_CODE_REVIEW",
+      "detail": "The dedicated harness clicks all four studies from the index, opens each complete KJV chapter and returns to the index at 1440×1000 and 390×844. It checks eight questions and the expected navigation for each study."
+    },
+    {
+      "id": "boundary_runtime",
+      "status": "PASS_CODE_REVIEW",
+      "detail": "The harness clicks 2 Samuel 1 → 1 Samuel 31 and the reverse link, captures the boundary footer and arrival, clicks next-study links 1 → 2 → 3 → 4, and rejects a study 5/link or 1 Samuel 32 article."
+    },
+    {
+      "id": "canonical_runtime",
+      "status": "PASS_CODE_REVIEW",
+      "detail": "Every 2 Samuel KJV chapter from 1 through 24 is opened and its exact verse rows compared with retained KJV data. The general harness also exercises all 31 earlier 1 Samuel study/KJV/index routes and checks the new boundary navigation."
+    },
+    {
+      "id": "metadata",
+      "status": "PASS_CODE_REVIEW",
+      "detail": "Checks cover Markdown and HTML chapter indexes, runtime GUIDE_DATA, canonical and available-study metadata, the manifest and the visible 271-study count. The other 65 books retain their baseline chapter counts and status text."
+    },
+    {
+      "id": "source_render",
+      "status": "PASS_CODE_REVIEW",
+      "detail": "Browser and static checks compare all 271 registered studies with Marked-rendered source using the existing source-note transform. They reject missing, duplicate or unexpected study articles and bind every loaded range research, artwork-plan and visuals fragment."
+    },
+    {
+      "id": "assets_layout",
+      "status": "PASS_CODE_REVIEW",
+      "detail": "The general harness checks seven documents, all loaded local images, five bundled font faces, browser/resource errors, page overflow and 130% SVG dimensions, focusability and reachable right edges."
+    },
+    {
+      "id": "chart_print",
+      "status": "PASS_CODE_REVIEW",
+      "detail": "The dedicated harness exercises actual keyboard panning on the 2 Samuel outline. Chart captures record its initial and right-edge views. Print-media checks compare every SVG source and dimensions in five documents against the accepted baseline; no PDF verification is claimed."
+    },
+    {
+      "id": "screenshots",
+      "status": "PASS_CODE_REVIEW",
+      "detail": "Capture helpers await fonts, visible-image decoding and two animation frames. The owner runner recursively inventories every actual PNG, including failure captures, with size and SHA-256. Component reports and logs are archived with explicit independent-review-pending status."
+    },
+    {
+      "id": "input_binding",
+      "status": "PASS_CODE_REVIEW",
+      "detail": "The runtime-input union reconciles four reports, preserved files, documents, print comparisons and captured-image hashes. Each input must match a published Git blob. Every final checkout file is independently hashed against the Git tree."
+    },
+    {
+      "id": "preservation",
+      "status": "PASS_CODE_REVIEW",
+      "detail": "The runner checks baseline path/mode preservation, protected blobs, allowed additions, six complete historical suffixes, the immutable KJV checksum and absence of 2 Samuel 05.md. All 31 earlier 1 Samuel manuscripts are explicitly compared with baseline."
+    },
+    {
+      "id": "failure_retention",
+      "status": "PASS_CODE_REVIEW",
+      "detail": "There is no retry or browser fallback. Failed command logs remain, failure status is retained, and final screenshot inventory/archive creation is attempted. The required new output directory prevents replacement of an earlier run."
+    },
+    {
+      "id": "gate_separation",
+      "status": "PASS_CODE_REVIEW",
+      "detail": "Runtime reports require separate evidence and screenshot review. Runner success remains machine-checks-passed/review-pending. Static results remain STATIC ONLY. This code review claims no new browser, visual or manuscript acceptance."
+    },
+    {
+      "id": "syntax",
+      "status": "PASS_CODE_REVIEW",
+      "detail": "Ten JavaScript syntax checks and one Python AST parse passed without launching a browser or creating Python cache files. All snapshotted JSON files parsed successfully."
+    },
+    {
+      "id": "correction_precision",
+      "status": "PASS_CODE_REVIEW",
+      "detail": "The only code correction changes the chart report description from 1 Samuel to 2 Samuel. The separate dependency record now accurately describes temporary symlink use. Thirteen other snapshotted files remain byte-identical."
+    },
+    {
+      "id": "dependency_cleanup",
+      "status": "PASS_CODE_REVIEW",
+      "detail": "The temporary source/node_modules symlink is absent and has no staged entry. Its directory-only ignore mismatch is acknowledged in the corrected dependency record."
+    }
+  ],
+  "blocking_findings": 0,
+  "unresolved_findings": 0,
+  "reviewed_code_checks": 27,
+  "execution": {
+    "browser_sessions": 0,
+    "screenshots": 0,
+    "rebuilds": 0,
+    "new_content_reviews": 0,
+    "candidate_static_reader_execution": 0,
+    "published_file_readback": 0,
+    "javascript_syntax_checks": 10,
+    "python_ast_checks": 1,
+    "corrected_file_syntax_recheck": 1
+  },
+  "reader_runtime_accepted": false,
+  "milestone_complete": false,
+  "required_next_steps": [
+    "Integrate the independently accepted source and build the working reader.",
+    "Independently inspect actual candidate static results, source preservation and exact final files.",
+    "Publish through an authorized PR with verified expected heads; verify actual parents, complete trees and files, and run fresh static checks without rebuilding the published checkout.",
+    "Run the existing-Chrome owner procedure pinned to actual published main, then independently inspect every report, exact input and actual screenshot before runtime acceptance."
+  ],
+  "limits": [
+    "Syntax and code review do not establish runtime behavior or screenshot appearance.",
+    "This reviewer authored no study and has not performed the separate manuscript content review.",
+    "The future owner preservation check covers published Git files, not inaccessible historical worktrees, private archives or independent backups.",
+    "The generated reader is not built or accepted by this receipt. The preserved earlier 1 Samuel milestone is not being reopened."
+  ]
+}

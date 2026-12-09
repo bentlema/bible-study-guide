@@ -1,3 +1,35 @@
+# Resumed 2 Samuel 1–4 publication — fresh runtime remains pending
+
+December 9, 2026 (America/Boise). The interrupted first attempt is preserved and its completed source work is reused. **The four studies are independently accepted; the new reader still requires fresh browser execution and independent evidence review. Stop before 2 Samuel 5.**
+
+Live main at resumption was `f1a723ff4bd0ed6caa1121b223064d4b63d90931`. Published integration `529c20cd9a70b8197ab674ab292f6092f422086e` and retained local ancestry checkpoint `ccfa90333c9f12cf179534172b0d21c80f9a5a6e` share tree `36e646f822708757d000e4778f9ec8ee95edfd85`. Accepted source remains `d3694baeac505d4757862ff17d8535fa6207f4ee`. These are references, never reset targets.
+
+The reader contains **271 studies**, including **2 Samuel 1–4: 110 verses, 14,503 words, 32 questions**. All 267 preceding manuscripts remain unchanged. All 24 canonical 2 Samuel chapters / 695 verses remain available; both indexes and the 1 Samuel 31 ↔ 2 Samuel 1 navigation are integrated, with no study 5. Illustrated registration remains separately **117**.
+
+Continuation reviews verify the completed original content acceptance, all three corrections, unchanged focused-validation inputs, the 27-check implementation review, and the original successful static execution. This does not create a substitute browser pass. The existing Chrome runner is unchanged. A fresh installed-runtime check found the same absent Chromium binary; no browser download, denied-action retry, alternate routing, new session or screenshot occurred. The actual final-main command and complete published-tree/file verification are recorded in the integration PR's final post-merge record and completion response. See [resumption evidence](qa/2-samuel-01-04/resumption/README.md).
+
+`reader_runtime_accepted: false`; `milestone_complete: false`. Prior 1 Samuel milestones remain accepted under PRs #15 and #17. Preserve original reports, screenshots, privacy derivatives, Scripture, artwork/fonts/SVGs and the shared 130% chart/panning/print behavior. Teacher-series, four painting plans, four chart plans, nine register proposals, illustrated/PDF/release, deferred navigation, maps/Visual Bible, historical-source and private-archive gates remain separate. The next prompt completes **2 Samuel 1–4 acceptance only** and must carry the prompt-at-completion instruction forward.
+
+All preceding text remains below as an exact byte suffix.
+
+---
+
+# 2 Samuel 1–4 — reviewed source and working reader; fresh runtime pending
+
+December 8, 2026 (America/Boise). This assignment stops before **2 Samuel 5**.
+
+Four independently reviewed studies cover all **110 assigned verses**, contain **14,503 manuscript words**, and provide **32 study questions**. Accepted source is `d3694baeac505d4757862ff17d8535fa6207f4ee` on `book/2-samuel-01-04`; exact source identities, original drafts, findings, correction verification and unchanged-validator reports are preserved under [range QA](qa/2-samuel-01-04/README.md). All 267 earlier manuscripts remain unchanged. The accepted 1 Samuel 25–28 and 29–31 milestones remain accepted under PRs #15 and #17; historical pending labels below do not reopen them.
+
+The root offline reader and Markdown chapter index now include **271 studies across ten books**. The 2 Samuel index selects **1–4**, while the KJV reader retains all **24 complete chapters / 695 verses**. Study navigation connects **1 Samuel 31 ↔ 2 Samuel 1**, advances through study 4, and stops before study 5. Illustrated-release registration stays **117**. Existing artwork, fonts, SVGs, shared 130% screen chart size, horizontal panning and ordinary print CSS remain unchanged.
+
+**Fresh browser acceptance is pending.** Current environment discovery found a broken Chromium launcher with its binary absent; no browser download, denied-action retry or alternate routing was attempted. The new runner and harnesses passed independent code review, and a pinned owner command using existing Google Chrome will be supplied with the actual published main. Runtime execution must use a fresh published checkout without rebuilding, local files, disabled browser networking, and desktop 1440×1000 / mobile 390×844. Every returned report, exact input and actual screenshot still requires independent inspection. `reader_runtime_accepted: false`; `milestone_complete: false`. Static, source and publication results have their own exact scopes in range QA and the integration PR's final record.
+
+Four opening paintings, four charts and nine register entries remain plans or proposals. Teacher-series comparisons, illustrated/PDF/release production, deferred navigation, maps/Visual Bible, historical deferred-source findings and private archive/restore work remain separate. Preserve every prior original report, mapped privacy derivative, screenshot, review finding and the unchanged Windows-1252 KJV source. Automatically provide the next ready-to-paste prompt with actual published checkpoints; while runtime remains pending, that next prompt completes **2 Samuel 1–4 acceptance only**. Do not begin chapter 5.
+
+All preceding text follows unchanged as an exact byte suffix.
+
+---
+
 # Accepted checkpoint — 1 Samuel 29–31 published reader
 
 December 8, 2026 (America/Boise). **Fresh 29–31 published-reader execution and independent evidence/screenshot acceptance passed.** The owner tested main `f9ea625c76c51b108b8b6978c9229030e16f71b1`, tree `7d2baf911223e68ffcdfa6ad024218943c6ba1a2`, using existing Google Chrome 158.0.8127.109, offline local files, fresh checkouts without rebuilding, and desktop 1440×1000 / mobile 390×844 viewports. Earlier publication/static work under PR #16 and 25–28 acceptance under PR #15 remain complete.

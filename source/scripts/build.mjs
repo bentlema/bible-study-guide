@@ -5,7 +5,7 @@ import path from 'node:path';
 import crypto from 'node:crypto';
 import {fileURLToPath} from 'node:url';
 import {marked} from 'marked';
-import {loadArtwork,artFigure,loadBookAudit,loadBookChapters,buildBookVolume} from './expansion.mjs';
+import {loadArtwork,artFigure,loadBookAudit,loadBookChapters,buildBookVolume,connectStudyBoundary} from './expansion.mjs';
 import {EDITION,EDITION_DATE,KJV_SHA256,EXPANDED_BOOKS,HTML_REVIEW_BOOKS,getHTMLReviewChapters,EDITORIAL_NOTES,SUPPLEMENTAL_VOLUMES} from './edition-config.mjs';
 import {chartFigure} from './chart-figure.mjs';
 import {loadReviewMaterial} from './html-review.mjs';
@@ -95,6 +95,11 @@ for (const book of HTML_REVIEW_BOOKS) {
  const chapters = loadBookChapters(ROOT,book,marked,esc,material.paintings,true,{config,...material});
  htmlStudies.set(book,chapters);
  reviewPaintings += material.paintings.length;
+}
+// The two Samuel books share an explicit reading boundary. Only connect it
+// when the completed first book and the first study of the second are present.
+if(htmlStudies.get('1 Samuel')?.chapters.at(-1)?.chapter===31 && htmlStudies.get('2 Samuel')?.chapters[0]?.chapter===1){
+ connectStudyBoundary(htmlStudies.get('1 Samuel'),htmlStudies.get('2 Samuel'),esc);
 }
 const htmlChapterCount = [...htmlStudies.values()].reduce((total, study) => total + study.chapters.length, 0);
 const audits=new Map(EXPANDED_BOOKS.map(c=>[c.book,loadBookAudit(ROOT,c.book)]));

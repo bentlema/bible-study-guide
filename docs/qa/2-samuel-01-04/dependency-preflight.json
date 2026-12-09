@@ -1,0 +1,23 @@
+{
+  "node": "24.22.3",
+  "npm": "11.21.3",
+  "offline_npm_attempt": {
+    "result": "ENOTCACHED",
+    "package": "sharp@0.35.5",
+    "flags": [
+      "--offline",
+      "--ignore-scripts",
+      "--no-audit",
+      "--no-fund"
+    ],
+    "browser_download_attempted": false
+  },
+  "build_runtime": "Existing primary runtime packages through a temporary source/node_modules symlink, removed before clean-checkout checks",
+  "verified_versions": {
+    "marked": "17.0.5",
+    "playwright": "1.62.1",
+    "sharp": "0.35.5"
+  },
+  "locked_package_files_changed": false,
+  "initial_symlink_ignore_claim_corrected": "Directory-only node_modules/ rule did not ignore a symlink; reviewer detected it before any source integration/publication. The symlink was never staged."
+}

@@ -1,0 +1,61 @@
+{
+  "scope": "Exact preserved receipts; original inputs unchanged. No test or review is implied by copying.",
+  "files": [
+    {
+      "source": "/workspace/scratch/5cd06442da51/coordinator-evidence/initial-live-state.json",
+      "destination": "docs/qa/2-samuel-01-04/resumption/initial-live-state.json",
+      "bytes": 18144,
+      "sha256": "031e8fd36b316cbc5311b1d103eec0f49a0e1d56bb45670353172e15afc0f387",
+      "exact_copy": true
+    },
+    {
+      "source": "/workspace/scratch/5cd06442da51/runtime-author/ownership-before-writing.json",
+      "destination": "docs/qa/2-samuel-01-04/resumption/runtime-continuity/ownership-before-writing.json",
+      "bytes": 652,
+      "sha256": "be9ce81ecead633cb0e30c6eb82cefb96ff5599d4eb6fd6f93085f621970ef70",
+      "exact_copy": true
+    },
+    {
+      "source": "/workspace/scratch/5cd06442da51/runtime-author/runtime-continuity-and-inventory.json",
+      "destination": "docs/qa/2-samuel-01-04/resumption/runtime-continuity/runtime-continuity-and-inventory.json",
+      "bytes": 9413,
+      "sha256": "619e053f27dd3d2f50f8abba31e44f45a40ac9361f3308edf44869a51bbddd89",
+      "exact_copy": true
+    },
+    {
+      "source": "/workspace/scratch/915d1dc3f99e/runtime-review/candidate-static-reader.json",
+      "destination": "docs/qa/2-samuel-01-04/resumption/original-static/candidate-static-reader.json",
+      "bytes": 264588,
+      "sha256": "8804d1bc3215b770f44d0809f42bde8c07eb2234baa2438371f240dc1ffa1bbb",
+      "exact_copy": true
+    },
+    {
+      "source": "/workspace/scratch/915d1dc3f99e/runtime-review/candidate-static-execution.json",
+      "destination": "docs/qa/2-samuel-01-04/resumption/original-static/candidate-static-execution.json",
+      "bytes": 1166,
+      "sha256": "18b8fdb64cc5c7f314f534ea214bac1c9328541ebe0738df06ec1f9eb99711e0",
+      "exact_copy": true
+    },
+    {
+      "source": "/workspace/scratch/915d1dc3f99e/runtime-review/candidate-checkout-provenance.json",
+      "destination": "docs/qa/2-samuel-01-04/resumption/original-static/candidate-checkout-provenance.json",
+      "bytes": 1471,
+      "sha256": "5cdb78419c33974f890ab9b48bee0ae748cadf9697fa82aeb45cadc781c58b2e",
+      "exact_copy": true
+    },
+    {
+      "source": "/workspace/scratch/915d1dc3f99e/runtime-review/candidate-static-reader.stdout.txt",
+      "destination": "docs/qa/2-samuel-01-04/resumption/original-static/candidate-static-reader.stdout.txt",
+      "bytes": 159,
+      "sha256": "7b1391b5e423e7fa7f18e27bc02e53c3f170727d8a14a297650ea5d0da372d84",
+      "exact_copy": true
+    },
+    {
+      "source": "/workspace/scratch/915d1dc3f99e/runtime-review/candidate-static-reader.stderr.txt",
+      "destination": "docs/qa/2-samuel-01-04/resumption/original-static/candidate-static-reader.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "exact_copy": true
+    }
+  ]
+}

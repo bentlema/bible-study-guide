@@ -1,15 +1,15 @@
-# Chapter studies · through 1 Samuel 31
+# Chapter studies · through 2 Samuel 4
 
 For offline reading, open [the HTML guide](../index.html), choose a book in Contents, then use the chapter-index link beneath the book title.
 
 To read the Markdown sources here, choose a book, then select a chapter to open its complete study. Each study includes a reading map, exposition, Scripture connections and questions.
 
-[Genesis](#genesis) · [Exodus](#exodus) · [Leviticus](#leviticus) · [Numbers](#numbers) · [Deuteronomy](#deuteronomy) · [Joshua](#joshua) · [Judges](#judges) · [Ruth](#ruth) · [1 Samuel](#1-samuel)
+[Genesis](#genesis) · [Exodus](#exodus) · [Leviticus](#leviticus) · [Numbers](#numbers) · [Deuteronomy](#deuteronomy) · [Joshua](#joshua) · [Judges](#judges) · [Ruth](#ruth) · [1 Samuel](#1-samuel) · [2 Samuel](#2-samuel)
 
 | Review milestone | Coverage |
 |---|---|
-| Chapters collected on main | 267 studies across nine books |
-| Added in this milestone | 1 Samuel 29–31, all 55 verses |
+| Chapters collected on main | 271 studies across ten books |
+| Added in this milestone | 2 Samuel 1–4, all 110 verses |
 | Existing expanded offline edition | Genesis, Exodus and Leviticus, 117 studies |
 | Approved map reference | [Exodus map](../source/maps/painted-atlas-v1/output/exodus-map-sample.png) · [Painted Atlas style and sources](maps/STYLE-GUIDE.md) |
 
@@ -326,3 +326,14 @@ All 31 chapter studies are available, covering the complete book’s 810 verses.
 | 29 | [Dismissed from the Battle, Preserved for Another Task](../source/1-samuel-chapters/29.md) |
 | 30 | [Strength in the LORD, Recovery at Ziklag](../source/1-samuel-chapters/30.md) |
 | 31 | [Gilboa, the Fallen King, and the Kindness of Jabesh](../source/1-samuel-chapters/31.md) |
+
+## 2 Samuel
+
+Four independently reviewed chapter studies are available, covering chapters 1–4 and all 110 assigned verses. All 24 complete KJV chapters (695 verses) remain readable offline. Study navigation joins 1 Samuel 31 and 2 Samuel 1 in both directions, proceeds through study 4 and stops before study 5. Fresh acceptance of this updated reader is tracked separately from the accepted 1 Samuel milestones and illustrated-edition production.
+
+| Chapter | Study |
+|---|---|
+| 1 | [The Crown Received, the Fallen Lamented](../source/2-samuel-chapters/01.md) |
+| 2 | [Anointed in Hebron, Divided at Gibeon](../source/2-samuel-chapters/02.md) |
+| 3 | [A Kingdom Growing, a Peace Betrayed](../source/2-samuel-chapters/03.md) |
+| 4 | [A Murder Offered as Good News](../source/2-samuel-chapters/04.md) |
