@@ -1,0 +1,48 @@
+{
+  "baseline": "f1b710508874af1ccbd6a901980f2ae924f88699",
+  "method": "Prepend a current six-field checkpoint; retain every complete original byte as an exact suffix. The already accepted book handoff is untouched.",
+  "files": [
+    {
+      "path": "docs/PROJECT-CONTEXT.md",
+      "old_bytes": 129545,
+      "old_sha256": "28fa5184b360c106ab348a609679584712e00c74394af341280978b56b0eaa3b",
+      "new_prefix_bytes": 6675,
+      "exact_complete_suffix": true
+    },
+    {
+      "path": "docs/STATUS.md",
+      "old_bytes": 129862,
+      "old_sha256": "7bf361d6e643ab0c29ed9928b877a7af73b26e5637091fe7c78a9bc569c58aae",
+      "new_prefix_bytes": 6675,
+      "exact_complete_suffix": true
+    },
+    {
+      "path": "docs/WORKFLOW.md",
+      "old_bytes": 83517,
+      "old_sha256": "c03a2f4d18c9c6c3885a39698fbe6508d9a09a77e430392bc219be5fddfc021f",
+      "new_prefix_bytes": 6675,
+      "exact_complete_suffix": true
+    },
+    {
+      "path": "docs/CHAPTER-EXPANSION-PRIORITY.md",
+      "old_bytes": 50934,
+      "old_sha256": "8a682403bbe684881717dc77189467fae77bd6cdca0ac06d3a72d2a28661b36b",
+      "new_prefix_bytes": 6675,
+      "exact_complete_suffix": true
+    },
+    {
+      "path": "source/PROJECT-PLAN.md",
+      "old_bytes": 67489,
+      "old_sha256": "122cae0270145a0ac9592b9800d5b54910ad474788be389a158f0d00eceec773",
+      "new_prefix_bytes": 6675,
+      "exact_complete_suffix": true
+    },
+    {
+      "path": "docs/handoffs/00-coordination.md",
+      "old_bytes": 311272,
+      "old_sha256": "7a09317bb46f78b1a619e3c3ace9554dfeaadcf09370aa4b48c57790a0e53412",
+      "new_prefix_bytes": 6675,
+      "exact_complete_suffix": true
+    }
+  ]
+}
