@@ -1,0 +1,38 @@
+{
+  "operator": "/root",
+  "scope": "Preservation after six additive shared-document prefixes and acceptance-only assignment. Original reports remain unchanged. Exact final committed identity is recorded in independent final-candidate review.",
+  "bindings": [
+    {
+      "scope": "accepted_content_validation",
+      "record": "content-review/final-content-validation-inputs.json",
+      "record_sha256": "da955d32b11ff731b72aa21c441db9f1564b9e613ad0aed8a50f744280b00d22",
+      "paths": 19,
+      "all_current_bytes_exact": true
+    },
+    {
+      "scope": "executed_static_union",
+      "record": "implementation-review/candidate-static-input-union-46c4e5d.json",
+      "record_sha256": "73e8b445ec800ec7e4f9ba57c5f3c95e9f474a4c5c73293fd5de296d27438242",
+      "paths": 730,
+      "all_current_bytes_exact": true
+    },
+    {
+      "scope": "prospective_runtime_preservation_only",
+      "record": "implementation-review/candidate-prospective-runtime-preservation-46c4e5d.json",
+      "record_sha256": "41b5c91db72220bba48124b1dd60a66640b44e259bb159e44318301335cbb36b",
+      "paths": 430,
+      "all_current_bytes_exact": true
+    },
+    {
+      "scope": "prospective_runtime_verifiers_and_lock",
+      "record": "implementation-review/candidate-prospective-runtime-preservation-46c4e5d.json",
+      "record_sha256": "41b5c91db72220bba48124b1dd60a66640b44e259bb159e44318301335cbb36b",
+      "paths": 7,
+      "all_current_bytes_exact": true
+    }
+  ],
+  "actual_new_runtime_union": null,
+  "browser_runs": 0,
+  "reader_runtime_accepted": false,
+  "milestone_complete": false
+}

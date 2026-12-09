@@ -1,0 +1,460 @@
+{
+  "reviewer": "/root/implementation_review",
+  "status": "PASS_ADDITIONAL_INTEGRATION_PRESERVATION",
+  "candidate_commit": "46c4e5dba1c03ac47625bc9dc8cc98e97057227e",
+  "candidate_tree": "16f54e40c9c377a03ccfee11f6dc1012aa207c5f",
+  "volumes": [
+    {
+      "path": "Genesis-Study.html",
+      "only_change": "2Samuel reading-plan count8of24\u219212of24",
+      "candidate_sha256": "508f8c623ac9722dd31809f4823b8c53c3321d7c11f3050af187811dcd8e012a"
+    },
+    {
+      "path": "Exodus-Study.html",
+      "only_change": "2Samuel reading-plan count8of24\u219212of24",
+      "candidate_sha256": "23b1d17cace34e0a8b1dedf768ee75b75df38a05eb81d9a429996e4364829124"
+    },
+    {
+      "path": "Leviticus-Study.html",
+      "only_change": "2Samuel reading-plan count8of24\u219212of24",
+      "candidate_sha256": "3dc8d2c90f2a893d25d5595ad842e4ea17c38223a8859381e63365cc9767255b"
+    }
+  ],
+  "guide_data_only_changes": "2Samuel books/plan records; other65books and all other guide data exact",
+  "book_overview_scope": "Complete66 overview DOMs excluding their separate nested chapter-index/study containers; all275 prior complete study articles and full navigation/indexes have separate exact checks.",
+  "book_overview_doms": [
+    {
+      "id": "genesis",
+      "preserved_dom_sha256": "a44533436160ef038dbaff2f2c1db0780c6fe020a2029ee7f942ebb639f284ba",
+      "normalization": null
+    },
+    {
+      "id": "exodus",
+      "preserved_dom_sha256": "7c58ccb8a17c90c89915f30e646be8d04437888b4920d540404584c6cd441a46",
+      "normalization": null
+    },
+    {
+      "id": "leviticus",
+      "preserved_dom_sha256": "13214c709a43a57a56063e01460e6dc91c8065cce4a917804a2696ee8775a650",
+      "normalization": null
+    },
+    {
+      "id": "numbers",
+      "preserved_dom_sha256": "16083f0cc424c04e73b14611d0e28388aa7470356c74c2cf8d37c2ffb63c7916",
+      "normalization": null
+    },
+    {
+      "id": "deuteronomy",
+      "preserved_dom_sha256": "ffa38345b0c68003b896bd12f1839cde20478bc4b73666dabc52ab5599c766de",
+      "normalization": null
+    },
+    {
+      "id": "joshua",
+      "preserved_dom_sha256": "3713570a453786c34553eb5a5b2ac9fe3aa3ebc75d4e938ff82f7afd513f6b5a",
+      "normalization": null
+    },
+    {
+      "id": "judges",
+      "preserved_dom_sha256": "abec7386cf0ba2b111628f473996cd1cfc7c2eb51d848f5962a4f4293271f938",
+      "normalization": null
+    },
+    {
+      "id": "ruth",
+      "preserved_dom_sha256": "3e11f6e56ea07484e9a251e4f04c7f735aaa4c19aea8bf1ae66c31842810959f",
+      "normalization": null
+    },
+    {
+      "id": "1-samuel",
+      "preserved_dom_sha256": "13239cd142a8f8efbe5b82c1733ce2dfc68699e6d1b71ec1506683ef75a898a2",
+      "normalization": null
+    },
+    {
+      "id": "2-samuel",
+      "preserved_dom_sha256": "d638dcc021c80a43d701cc9d951639c22a38dd2318f0e333c0d69d7e06d50aa1",
+      "normalization": "Only direct book overview Browse12 text normalized to8."
+    },
+    {
+      "id": "1-kings",
+      "preserved_dom_sha256": "e7dcf865895ffbe4e8029428b1045354d700204814505ca67181b418f7ba2c5e",
+      "normalization": null
+    },
+    {
+      "id": "2-kings",
+      "preserved_dom_sha256": "2fc489c16c760b702b92230121f29189840787afee5f4a422b730d5b78cc3e63",
+      "normalization": null
+    },
+    {
+      "id": "1-chronicles",
+      "preserved_dom_sha256": "7624a0ddb49777675594d3be90414b1246e6ff560ec68619589a9e65962f80fc",
+      "normalization": null
+    },
+    {
+      "id": "2-chronicles",
+      "preserved_dom_sha256": "3229a7e6d7cfe964325d3c19a1c3962b4fd3a9a588e0776b9b739b9a993c00c6",
+      "normalization": null
+    },
+    {
+      "id": "ezra",
+      "preserved_dom_sha256": "df7c1a0d446dc55526f5d8c6aea52f5b4e0d67eaf73e7bcbbf37d03c3e623911",
+      "normalization": null
+    },
+    {
+      "id": "nehemiah",
+      "preserved_dom_sha256": "476a639cafb33ebd3c0a97c82108eacf4226552520e708051745c3ce3ba4f5ed",
+      "normalization": null
+    },
+    {
+      "id": "esther",
+      "preserved_dom_sha256": "080944a035da10bac9edf86c67bb662d55a28d3741ae735892d6ad2fdfe43d4e",
+      "normalization": null
+    },
+    {
+      "id": "job",
+      "preserved_dom_sha256": "72c8e99a8c7c6e9ad250302c6a76f285bc4bba0a8e9a4c9d7a51d1a56ec7894a",
+      "normalization": null
+    },
+    {
+      "id": "psalms",
+      "preserved_dom_sha256": "c17b3bec5d40e8b13d3faba79676db44bca9a6d4a68c1909ba2d272f462341ff",
+      "normalization": null
+    },
+    {
+      "id": "proverbs",
+      "preserved_dom_sha256": "d9ce37781b464b89d78f4825ee608ca9d574bf8dfca910d24be8fd933579a818",
+      "normalization": null
+    },
+    {
+      "id": "ecclesiastes",
+      "preserved_dom_sha256": "1e626cba2038c689cd0d846352fcdfe66c093b32786f5bba4f0415bdc4e725fb",
+      "normalization": null
+    },
+    {
+      "id": "song-of-solomon",
+      "preserved_dom_sha256": "9f559e9db1cfb77f42a68d4fb57ce065a8cc01814f661f576d2b424612ce9d76",
+      "normalization": null
+    },
+    {
+      "id": "isaiah",
+      "preserved_dom_sha256": "edf617a186ce550f0d785d10118ead1bee2d17ca3f8232eb88d73406ab15decf",
+      "normalization": null
+    },
+    {
+      "id": "jeremiah",
+      "preserved_dom_sha256": "3cc824063e40dad188b268236db4fe86486bd2ef571d6f497cb1e436f49cf140",
+      "normalization": null
+    },
+    {
+      "id": "lamentations",
+      "preserved_dom_sha256": "da62581809425b820e0fbd0da33311dcced18df82a53b23f95aa218a0d4fb6ac",
+      "normalization": null
+    },
+    {
+      "id": "ezekiel",
+      "preserved_dom_sha256": "c6418ef7b5a839063d23358b56f547da6b3d4d65ca7a3cb831021ec97ddd155f",
+      "normalization": null
+    },
+    {
+      "id": "daniel",
+      "preserved_dom_sha256": "345083d65d6b997c05f5391da34f79138c36781d0e3a56f24d4171f7a04fbe30",
+      "normalization": null
+    },
+    {
+      "id": "hosea",
+      "preserved_dom_sha256": "d6875144a0979bc6290c6e55ac7783d61360f280fbc7101691918bb0e1bc751c",
+      "normalization": null
+    },
+    {
+      "id": "joel",
+      "preserved_dom_sha256": "a1607b3a009ae20b1bcb18f4ca69f44ebc9d5c393728f7200d2b587a4d95a993",
+      "normalization": null
+    },
+    {
+      "id": "amos",
+      "preserved_dom_sha256": "02272a5f5a3db1156f147021e38df081349bfac56c0d70cbde2e3cdcb74183d7",
+      "normalization": null
+    },
+    {
+      "id": "obadiah",
+      "preserved_dom_sha256": "ac953f3dbdbcc9e3d0cd75e3a5c0891c4ed5369e27ea0c6e8623a3eceb8023d0",
+      "normalization": null
+    },
+    {
+      "id": "jonah",
+      "preserved_dom_sha256": "b53f5c1caf847c1e5d58cd759e6858c46709f805eb2ecfc841309f176f62e3fc",
+      "normalization": null
+    },
+    {
+      "id": "micah",
+      "preserved_dom_sha256": "02472e1a14c975c4efbdd69a08f4a8b613daea8698ba90acdbdea1ba1612be2d",
+      "normalization": null
+    },
+    {
+      "id": "nahum",
+      "preserved_dom_sha256": "9e721178094a7545df2a732b3c5477265b6f833d9acd449f965030a8e3a9557c",
+      "normalization": null
+    },
+    {
+      "id": "habakkuk",
+      "preserved_dom_sha256": "c9c66bf120aa99fea4d6cd5bd90eeec25007061afa74769afc64bca64dea2c5e",
+      "normalization": null
+    },
+    {
+      "id": "zephaniah",
+      "preserved_dom_sha256": "2f246aa724c7b8a0756a93293d195ce07050bba6013977ba9abb3d2fab78c9dd",
+      "normalization": null
+    },
+    {
+      "id": "haggai",
+      "preserved_dom_sha256": "844cda260b661f85e015939fca05f1cc7cf1427ddb39a1c8fe10e791a6ccfcf4",
+      "normalization": null
+    },
+    {
+      "id": "zechariah",
+      "preserved_dom_sha256": "cc7ae0f1669578d31a0eb8a5f115daa34b29b4ca98b7c9e5aa036566f0543635",
+      "normalization": null
+    },
+    {
+      "id": "malachi",
+      "preserved_dom_sha256": "7525d554389340877c0abbcc71db826607a7ab363329bc9bb2d24234e18fe7db",
+      "normalization": null
+    },
+    {
+      "id": "matthew",
+      "preserved_dom_sha256": "a4a1bb78919e767e200d2831339b35d90b4b12db73a9ee0f73a37d36b6bf6e0a",
+      "normalization": null
+    },
+    {
+      "id": "mark",
+      "preserved_dom_sha256": "747bd55ea4655db6031eb4f39e4628bca5a92698e67e8bb512399098889ea02f",
+      "normalization": null
+    },
+    {
+      "id": "luke",
+      "preserved_dom_sha256": "47d85aafb78513200ebedb0579e1b9d9879f240f5d961166aead0ba195d9213c",
+      "normalization": null
+    },
+    {
+      "id": "john",
+      "preserved_dom_sha256": "71a29e13a1d08b236f0ca7f51103853e260b8e54e7d08f5f535844e910525014",
+      "normalization": null
+    },
+    {
+      "id": "acts",
+      "preserved_dom_sha256": "511534fcbb02c24e4e9a7fe1392b5ec8d066cb77bdc5fe0bd3f5b6ee18520723",
+      "normalization": null
+    },
+    {
+      "id": "romans",
+      "preserved_dom_sha256": "a7243422a92d899a343fd7d4c6e13845176ad0d34fbdf42c970ce49d7b967324",
+      "normalization": null
+    },
+    {
+      "id": "1-corinthians",
+      "preserved_dom_sha256": "71531a57ee0900a09ed623ef6e32eca768a82567c31145d860868625645e9b32",
+      "normalization": null
+    },
+    {
+      "id": "2-corinthians",
+      "preserved_dom_sha256": "ff184598a1c387634c8ec7874dea278287ff5e421348daa5cb7a21d7d17a3851",
+      "normalization": null
+    },
+    {
+      "id": "galatians",
+      "preserved_dom_sha256": "54915534a3a335bec03ee17d4c9ece782702be198ffa8641c388af2227a8e662",
+      "normalization": null
+    },
+    {
+      "id": "ephesians",
+      "preserved_dom_sha256": "dab601947c7b4315431c280606b5d62312597f91c3c957a924c2ee9bf87eec41",
+      "normalization": null
+    },
+    {
+      "id": "philippians",
+      "preserved_dom_sha256": "f32b40b1a3ed700f11664d4e09a02902251415f0158c8db54b5f9ea0b0243506",
+      "normalization": null
+    },
+    {
+      "id": "colossians",
+      "preserved_dom_sha256": "2c4fe794732f4c01b6c29009f21eaebb45ec3a68b4785a2120403718aa1a1f7d",
+      "normalization": null
+    },
+    {
+      "id": "1-thessalonians",
+      "preserved_dom_sha256": "900aa06ea7580236d5eca412811afb870e234cb0d28a09f616bbb7abb65f0f39",
+      "normalization": null
+    },
+    {
+      "id": "2-thessalonians",
+      "preserved_dom_sha256": "ae1a1da3b7bad928eae38bc43148d1c26616ea08122ff669a6334de7c6c7f9cd",
+      "normalization": null
+    },
+    {
+      "id": "1-timothy",
+      "preserved_dom_sha256": "f27c5444a6351ed1bfee7ae1fe3eeabf6499f296140918861bdb71c80e3481d1",
+      "normalization": null
+    },
+    {
+      "id": "2-timothy",
+      "preserved_dom_sha256": "656506f4ac11f3ba78a7b60a390df8b02cae9d23c19c258ec1c9bea7c03c3afa",
+      "normalization": null
+    },
+    {
+      "id": "titus",
+      "preserved_dom_sha256": "832575c7c0ba15327d6a3bc9fd5a42dc3607b1c22a0e24ed49ecb3f364208dcc",
+      "normalization": null
+    },
+    {
+      "id": "philemon",
+      "preserved_dom_sha256": "d5c42df9506890683880a83e50d0c58e5b81fc4ba0fa2735bf4c13cadfc5ab8a",
+      "normalization": null
+    },
+    {
+      "id": "hebrews",
+      "preserved_dom_sha256": "f3f7f4b10c7d9fd95496f833ee102fd03bea9be335724a9e5bc8132b38807a2f",
+      "normalization": null
+    },
+    {
+      "id": "james",
+      "preserved_dom_sha256": "d7697f7d9e315b6de42f76717fddee12e96e4ed34a01ac254fe2e6b8aa80088d",
+      "normalization": null
+    },
+    {
+      "id": "1-peter",
+      "preserved_dom_sha256": "d222c8215a0fbb98491f3e93cdf7c1d0b6edbb67a69f3c4e9937380dec488ceb",
+      "normalization": null
+    },
+    {
+      "id": "2-peter",
+      "preserved_dom_sha256": "35e42872c08f4cee65b45bc17ce8fc2d723b255ad22e97d1f6a84b9c27f19f04",
+      "normalization": null
+    },
+    {
+      "id": "1-john",
+      "preserved_dom_sha256": "a9d5d2f19cbcd6740d87dd8b671dde2042feb5e0cbf6380e481f3f789426d091",
+      "normalization": null
+    },
+    {
+      "id": "2-john",
+      "preserved_dom_sha256": "dca62c49ef007c8ec48ca4c940b1476688910f36a453197d71e647a3e250aeeb",
+      "normalization": null
+    },
+    {
+      "id": "3-john",
+      "preserved_dom_sha256": "7ad36dab400356a259086e6f836b4366547bc9f00367ec9132915e4a40985404",
+      "normalization": null
+    },
+    {
+      "id": "jude",
+      "preserved_dom_sha256": "e046ccfac025cdd7aad576b91806a79a77375757795c1eb35de34a6c57a1e625",
+      "normalization": null
+    },
+    {
+      "id": "revelation",
+      "preserved_dom_sha256": "468cfde97ffe6f87fa1024267013f61d3b0d371d657e1a45922b74be2110a0f0",
+      "normalization": null
+    }
+  ],
+  "svg_figure_markup": [
+    {
+      "document": "index.html",
+      "svg_placements": 129,
+      "all_svg_figure_markup_unchanged": true
+    },
+    {
+      "document": "Genesis-Study.html",
+      "svg_placements": 23,
+      "all_svg_figure_markup_unchanged": true
+    },
+    {
+      "document": "Exodus-Study.html",
+      "svg_placements": 21,
+      "all_svg_figure_markup_unchanged": true
+    },
+    {
+      "document": "Leviticus-Study.html",
+      "svg_placements": 32,
+      "all_svg_figure_markup_unchanged": true
+    },
+    {
+      "document": "Leviticus-Visual-Atlas.html",
+      "svg_placements": 15,
+      "all_svg_figure_markup_unchanged": true
+    },
+    {
+      "document": "KJV-Prophecy-Passages.html",
+      "svg_placements": 0,
+      "all_svg_figure_markup_unchanged": true
+    },
+    {
+      "document": "README.html",
+      "svg_placements": 0,
+      "all_svg_figure_markup_unchanged": true
+    }
+  ],
+  "total_svg_placements": 220,
+  "shared_CSS_chart_helper": "Already byte-protected against baseline; actual screen/panning/print measurements remain pending.",
+  "QA_executables": [
+    {
+      "path": "docs/qa/2-samuel-09-12/capture-samuel-chart.mjs",
+      "sha256": "ea813191694e5c2afe3cfafeaa06cb752d91ee0fb99791d455327e1e7ec80137",
+      "same_as_independently_reviewed_initial_QA": true
+    },
+    {
+      "path": "docs/qa/2-samuel-09-12/check-offline.mjs",
+      "sha256": "e6fe33680d3aa7f241338acc022239ad7d94645729605a9750af21c9073fd3da",
+      "same_as_independently_reviewed_initial_QA": true
+    },
+    {
+      "path": "docs/qa/2-samuel-09-12/check-source-to-html.mjs",
+      "sha256": "93441c272ad90323c0d05131274aacb15e19db1ec188f687831e3ba85516d882",
+      "same_as_independently_reviewed_initial_QA": true
+    },
+    {
+      "path": "docs/qa/2-samuel-09-12/check-static-reader.mjs",
+      "sha256": "1964530bfa0b51ded0fe8b22cf1297f1bfd1991b6217a3199973afc4e1179c9f",
+      "same_as_independently_reviewed_initial_QA": true
+    },
+    {
+      "path": "docs/qa/2-samuel-09-12/run-macos-offline.mjs",
+      "sha256": "6319db806f5105d2ba14d37f3b29c0a28f2ca2d954b51fa0a65487c4154f5a3e",
+      "same_as_independently_reviewed_initial_QA": true
+    },
+    {
+      "path": "docs/qa/2-samuel-09-12/static-reader-parser.py",
+      "sha256": "56e4d28bd4e6709b3219068618f6fe8d3cdd59004c45d1d4a75e8e4735c323bb",
+      "same_as_independently_reviewed_initial_QA": true
+    },
+    {
+      "path": "docs/qa/2-samuel-09-12/verify-samuel-reader.mjs",
+      "sha256": "a639ae8a648244203655aaff0770e7a6c201d237c462fb101a29e9a469388529",
+      "same_as_independently_reviewed_initial_QA": true
+    }
+  ],
+  "source_evidence_imports": [
+    {
+      "package": "author-evidence",
+      "files": 32,
+      "all_original_bytes_exact": true
+    },
+    {
+      "package": "content-review",
+      "files": 71,
+      "all_original_bytes_exact": true
+    }
+  ],
+  "coordinator_execution_input_identity_match_count": 23,
+  "existing_tests": {
+    "observed_coordinator_pass": 10,
+    "test_file_change": "Only current2Samuel expected selection extended1..8\u21921..12",
+    "independent_rerun": false,
+    "reuse_basis": "Actual frozen test/implementation/config inputs match observed coordinator execution identities; broader rerun not needed."
+  },
+  "accepted_content_validation_inputs_exact": 19,
+  "word_count_scope": {
+    "complete_markdown_whitespace_words": 17659,
+    "unchanged_builder_approximate_counter_increment": 17663,
+    "difference_explanation": "Existing expansion.mjs md.split(/\\s+/).length counts the final empty token of each newline-terminated chapter; accepted complete-Markdown word total uses nonempty whitespace words. No counting implementation was changed."
+  },
+  "review_helper_observation": "candidate-review-helper-observation.json preserves the initial overly broad descendant-link assumption; actual nested existing structure inspected and corrected reviewer selector used. No product change was required.",
+  "reader_runtime_accepted": false
+}
