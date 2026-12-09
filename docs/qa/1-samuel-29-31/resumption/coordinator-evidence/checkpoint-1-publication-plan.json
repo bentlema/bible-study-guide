@@ -1,0 +1,1967 @@
+{
+  "base": "e602ef30cf90d3d291f72b1d47bee1f5cbc9158c",
+  "base_tree": "571e069f5d280d1f558ba21306368e6286965c19",
+  "head": "6583736e9fe4ddcd064ed7003c18f569af09d0ed",
+  "tree": "a803dc858f2b1af40d1caa95a7a78a84cc50d71a",
+  "parents": [
+    "e602ef30cf90d3d291f72b1d47bee1f5cbc9158c",
+    "7e6b224be5df5d497fd5a66873b3c7e275f02cac"
+  ],
+  "entries": [
+    {
+      "path": "Exodus-Study.html",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "69c0970267e067b15004cee0dc8bf2f86c4209ad"
+    },
+    {
+      "path": "Genesis-Study.html",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fb1359390b8f25f7ab6139b432228a10c25aa45c"
+    },
+    {
+      "path": "Leviticus-Study.html",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "029a14eabf76bdd3391869fd05023977edb8c0a1"
+    },
+    {
+      "path": "README.html",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "69b19f6c3c8dd942cc33c3f7bd20ee9cc1b6f882"
+    },
+    {
+      "path": "README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c1151c3d6957e009ead4e1d1901275cbfe447c74"
+    },
+    {
+      "path": "assets/guide-data.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "98b7c0b058bbfbc121caaab4cfd65f7b5d981f8d"
+    },
+    {
+      "path": "docs/CHAPTER-STUDIES.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6ff04aa975dc078b688a21126d2e65075cb2a43a"
+    },
+    {
+      "path": "docs/handoffs/09-1-samuel.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "478449039dcf1e4bb382031cd0e286142530c2a9"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/author-evidence/author-integration-review.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ba0ec68a90079c629d6335fa9a0af294be728b1a"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/author-evidence/author-revision-log.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ba71048152d9411d8b1a85be94a5d94818af56b7"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/author-evidence/book-handoff-original.bin",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bab15c5eb465a7e232b83a8c81092448c349b9dd"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/author-evidence/book-handoff-prefix.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "64ff9ec56337825a84a3aa79336038121a3709c2"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/author-evidence/candidate-nine-files.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2185eea7cfc0cd8a030f1038aa9ef6260a6ba8c0"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/author-evidence/candidate-preservation.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "11b4176903033c7600fb92090ca1e7e8b66cb654"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/author-evidence/final-nine-files.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2e07ff28b6f3c055e6b8c4dbb94b95658de6d869"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/author-evidence/ownership-before-editing.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fb9153a17eca521ba21860a080a41841da154694"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/author-evidence/read-passages.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6e839f9748c0022de605b06092bf25e02274c9ea"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/author-evidence/resolved-passages.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1403c56f411861e91daf5042abcc5b8a86cfb315"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/author-evidence/validation-after-map-fix/pilot-1-samuel-29-31.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6bd12c289c7e1933052a05b8fcfa2fe51bf425dc"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/author-evidence/validation-final.stderr.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/author-evidence/validation-final.stdout.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cd8b1e1bb95ef05124b532bf437c8be0f09e7c04"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/author-evidence/validation-final/pilot-1-samuel-29-31.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cd8b1e1bb95ef05124b532bf437c8be0f09e7c04"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/author-evidence/validation-initial-editorial-inputs/manifest.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "797949e3d2417bc2054750b8d173f65dbdae749f"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/author-evidence/validation-initial-editorial-inputs/source/1-samuel-chapters/29.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5065340d24fa6dfae5889db9561f9b59381f8184"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/author-evidence/validation-initial-editorial-inputs/source/1-samuel-chapters/30.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7f4941590c28f566cbe2c9bc0dffe8187178742d"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/author-evidence/validation-initial-editorial-inputs/source/1-samuel-chapters/31.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "50cf4b05a1948418c8eb85ac6dab017099a01dae"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/author-evidence/validation-initial-editorial-inputs/source/data/1-samuel-audit-29-31.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "19b4297d6541889f8fde4f9b17119bf039832197"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/author-evidence/validation-initial-editorial-inputs/source/data/artwork-plan-1-samuel-29-31.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0633257af4b6c1e50da015a245765a2a49b6a2ec"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/author-evidence/validation-initial-editorial-inputs/source/data/prophecy-1-samuel-29-31.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9a63f3b9aecafce9983d8357814889d2f7558f1c"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/author-evidence/validation-initial-editorial-inputs/source/data/research-1-samuel-29-31.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "affe1abd42cf9e32588deef4eea6c614635c1fbe"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/author-evidence/validation-initial-editorial-inputs/source/data/visuals-1-samuel-29-31.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "56cd9ec07ebc3f0a62280ad752af165424b7ddf9"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/author-evidence/validation-initial/pilot-1-samuel-29-31.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "79db813772ce58cfe467c37f9479174d2cc14b16"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/author-evidence/write-fragments.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2a578f3f8d2c8c53834a74ad59ad326c7da98879"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/coordinator-evidence/base-file-identities.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "15df08b5f15b5a93d9ebc15026049602b5fc6b1f"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/coordinator-evidence/checkpoint-1-api-tree.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "19f1d7ab57b08f88f7b8a41a519ae43279f07244"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/coordinator-evidence/checkpoint-1-publication.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "94a6a4b029e182255fed47983c49d435bc5a18f0"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/coordinator-evidence/checkpoint-1-push.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3a3c1b778dffddc55444a8693e932f93bf7b7ff1"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/coordinator-evidence/checkpoint-2-api-tree.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ba2b02810065c4420afdcadd321a3242049239a3"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/coordinator-evidence/checkpoint-2-publication.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7885222ffacd096dc4843bd93ba902e61de370cc"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/coordinator-evidence/coordination-read-01.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "941a4c5858876899114c10a522d2b11f0b56636a"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/coordinator-evidence/coordination-read-02.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3003d92094487ad015138cf6ec75aea6dbdfb575"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/coordinator-evidence/coordination-read-03.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ee06056291767449087147b588a3f46f036f8851"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/coordinator-evidence/coordination-read-04.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d108f2270dd44edc201b76e265c59f613c5c3f64"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/coordinator-evidence/coordination-read-05.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "24d7f22c389cbd27a73dc5c57aa7b9ed9fead231"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/coordinator-evidence/coordination-read-06.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b5675246b71b69ebf5d971d5a5262a35f95b0f15"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/coordinator-evidence/coordination-read-07.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0e214f921b9a02830b2074df97145830fb2b279c"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/coordinator-evidence/coordination-read-08.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e53341389f89d8e5d967f6f20900114de5e1c95f"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/coordinator-evidence/coordination-read-09.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bad3653903ccf36ae3e87228bf0daa2ca4a00db0"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/coordinator-evidence/coordination-read-10.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "edefc3423dd8cf06cb1d21722f2854b1238a3561"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/coordinator-evidence/coordination-read-11.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f497cefde2d4ba367c8c5253707d42f7c425685e"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/coordinator-evidence/coordination-read-12.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "34b42bc80bc0248094e468bc03fb51be215ae03b"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/coordinator-evidence/coordination-read-map.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9716c29a31f495e9c6c22305b11d0f1de009d982"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/coordinator-evidence/coordinator-ownership-before-editing.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a2e08e85e4064851d97ea4a9d97b92c0a58babc5"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/coordinator-evidence/editorial-ownership.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "738b5f42d5f18afbdcf9383a54a8a03a2eae4095"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/coordinator-evidence/html-review-regression.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3426273991c5563a3b2f6f14bb73fb80c58ecacd"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/coordinator-evidence/initial-advertised-refs.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ab30f76e2f8e056f2b141db6e56cbc7d0afc3a0d"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/coordinator-evidence/initial-branch-inspection.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a2f89c8771a1fe8439ca991a6868b63ff7321389"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/coordinator-evidence/initial-summary.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "da0b6e964f24d4e7c15a3e82e6277c46697abb0c"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/coordinator-evidence/initial-worktrees.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "00329958fc9287fbc060a7c19e977c6303f5c1d7"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/coordinator-evidence/ownership-before-editing.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4684b1e760cf1a028e07e3cb6652ba2e286c62d0"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/coordinator-evidence/qa-code-review.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a602da4b00c1c4a6b42abb0edc6ba7d3e18eea17"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/coordinator-evidence/source-api-commit.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ce756cf53bf77ebec71bc70f6e62b45a25ec7de3"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/coordinator-evidence/source-api-tree.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "21116a95acf41764e7da1131be1fa35ea8c9342b"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/coordinator-evidence/source-publication-binding.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d482a21bc9400f5c8efa2aff11551faaafb3a466"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/coordinator-evidence/source-publication-plan.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "562bfabf2633494d2c6862658b167611081e4100"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/coordinator-evidence/source-publication-readback.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e835c7cb4ae9438eadbac8c4a2783c795fada0bd"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/coordinator-evidence/trusted-validator-identities.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5033c1adfda204a4e6d4f915d7d01ebc33075d42"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/coordinator-evidence/validation-candidate-2e48c868/pilot-1-samuel-29-31.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6bd12c289c7e1933052a05b8fcfa2fe51bf425dc"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/coordinator-evidence/validation-final-2f160cc3/pilot-1-samuel-29-31.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cd8b1e1bb95ef05124b532bf437c8be0f09e7c04"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/qa-evidence/audit-candidate-preservation.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4adbd8261fffed0745b27ee66c46c52e01752db7"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/qa-evidence/baseline-all-file-identities.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2e2afd94eadef423e745f91453299a595108246a"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/qa-evidence/candidate-all-file-identities.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8c70cf303ead256a54fac6ed702c894048fe6e95"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/qa-evidence/candidate-audit-literal-correction.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e73ab1da776be13a5a12824128b5a3754b1f9f31"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/qa-evidence/candidate-preservation-audit-final.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "565f34351bce7582f388c1bcef7652ee60611008"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/qa-evidence/candidate-preservation-audit.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f30722ad37f4fc29b4dd649547ce5b78c628d496"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/qa-evidence/candidate-static-environment.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6d761c5c24b91227bc0eb147117f5dfe18c709dc"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/qa-evidence/candidate-static-execution.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7f2bcd1c7a94f1f26735d080c33b483c8c4b487d"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/qa-evidence/candidate-static-input-binding.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6fb919a1f782102874701ac11e4783e55f639c6b"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/qa-evidence/candidate-static-reader.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c983ba91b837aa4432f31338cfe2c71fe95423fa"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/qa-evidence/candidate-static.stderr.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/qa-evidence/candidate-static.stdout.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "03ca1e8219a79e718fcbbbd8d2ed651eae173a39"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/qa-evidence/coordinator-helper-code-review.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f3a071a449b58fdbd86e242d738a30d96727ef47"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/qa-evidence/current-browser-inventory.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "130870c1bb0a1852c340fcba0f04ccac25e753e0"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/qa-evidence/harness-precision-verification.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b0ea6cd3a788e8ed82873f40ae836fa20d1ec813"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/qa-evidence/harness-syntax-initial.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6edd5aa70cf646519badf52fdf8fa1c2934c13c3"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/qa-evidence/instruction-read-inventory.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0deb4f20caf83e8800e2a0dbe5454c43c365716e"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/qa-evidence/integration-audit-plan.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b4d5115ad0be88898279f8205d5e5c9202e4b73d"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/qa-evidence/material-input-binding-verification.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "103c63a2bf26be40967c565e4a5465a34b3b3eaf"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/qa-evidence/original-harness-identities.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b634cc0c304ac5312f7c639ffba4c42c11d49c2d"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/qa-evidence/ownership-before-editing.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "11ec086679d8d0e50c59cfce4ba061b9c030d34e"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/retained-reader-summary.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f2dda207eaadd4cfe2d33d5616efa55e7e47ae5c"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/reviewer-evidence/book-handoff-reading-00.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cffafe61fb08e834b16124fb0939d54f813477dd"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/reviewer-evidence/book-handoff-reading-01.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3f6dcc012bb1f3f6c8cc1427422396210a666b56"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/reviewer-evidence/book-handoff-reading-02.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "05502695cb1cbf9bf1758591bbbeccf0da38b88a"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/reviewer-evidence/book-handoff-reading-03.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "80e666dc71264b30a941bab6c74bf10035c2ee23"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/reviewer-evidence/book-handoff-reading-map.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "266ce4fda70d14a2c90367b465d6fab8211955e4"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/reviewer-evidence/citation-reconciliation-final.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5de2ca1c3c15618662f34c0d91288ea229b7e537"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/reviewer-evidence/citation-reconciliation-initial-nine.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e878fa8d4937ba8e33ca664fda602a8ef3ea881f"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/reviewer-evidence/continuity-and-initial-scripture-reading.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e562d9d340ce4a614a0a601247a81c5e2fdafbcf"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/reviewer-evidence/continuity-reading-00.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "80976502c5423ea73a5c38275f60158d631f4017"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/reviewer-evidence/continuity-reading-01.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "37c8633b7186a1a19f8898006a59d7cb129c4861"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/reviewer-evidence/continuity-reading-02.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "504081a7f90337f29460287a20ea254b2496bfa3"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/reviewer-evidence/continuity-reading-03.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "65f25e95be619dbcafa47a823611d80f40df18ec"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/reviewer-evidence/continuity-reading-04.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3f276740bbdc1c550c98832a3c574f6dfea209f3"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/reviewer-evidence/continuity-reading-05.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1a72aa2f5bd0183059718489a45d4dc6d46b831c"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/reviewer-evidence/continuity-reading-06.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "31f16403a3a0750fdc831529119370af60cf5dd2"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/reviewer-evidence/continuity-reading-07.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "46e2d886b2e98a3142f66fe4c7b08cd9a692b97f"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/reviewer-evidence/continuity-reading-08.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3d0d0978099dc5ab4e51f35faf60e3a2ff5d00a2"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/reviewer-evidence/continuity-reading-map.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d2d55b273c91fbef3a7a5699dfa6b7cf3bcd5195"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/reviewer-evidence/corrected-29.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5065340d24fa6dfae5889db9561f9b59381f8184"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/reviewer-evidence/declared-reading-reconciliation.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8de990a043715dd1fd09d2fb26ced8d9a5672a04"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/reviewer-evidence/final-review-metrics.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "db59dc8b239264bbe9254933157fb021e5dd1c64"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/reviewer-evidence/final-validation-binding.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "af29366a484ed6ab31b40518f2a59d9c7bf7285c"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/reviewer-evidence/finalize-evidence.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3222bcd6e4b2bc462f6bcf1f1931051a59877465"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/reviewer-evidence/incremental-manuscript-review.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bba9826de0dd45d88ff1db936b1458783c21fb1f"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/reviewer-evidence/independent-review.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5ab068aa7173233936124c973168aed646651a97"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/reviewer-evidence/initial-29-manifest.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2fe3a202a431631e9402a1edf26e5d05997d55fa"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/reviewer-evidence/initial-29.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1a5ed08d2cb28b8ca568b1cee1ce139a503af368"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/reviewer-evidence/initial-30-manifest.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9f1adeab8c835ef792e7647b09e61e4d42fe0168"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/reviewer-evidence/initial-30.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7f4941590c28f566cbe2c9bc0dffe8187178742d"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/reviewer-evidence/initial-31-manifest.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "94084d3ab53b4efd8b2ff9bdac35bb013d297f59"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/reviewer-evidence/initial-31.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d025ae329e0b5931a3d7f13e3d8fedad7f78916a"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/reviewer-evidence/initial-content-finding-002.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b0b6128e908272c3a4d29028d8d5235d7c36684d"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/reviewer-evidence/initial-content-finding-003.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5af902a3efdeb676ffd628ec586ea54169865433"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/reviewer-evidence/initial-content-findings.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "251b60d9106793cffb139f754edff6aadbe74769"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/reviewer-evidence/ownership-before-review.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dd71f18dc674964869b155978c1345c892462077"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/reviewer-evidence/preserved-initial-validation-verification.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ffe0dd0efc92f53f18da62b388eaa856441ed688"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/reviewer-evidence/read-passages.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "16d0f8487cea193495a8da0d254e1d07595af40e"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/reviewer-evidence/reconcile-citations.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "61d91ea5085d0bb5599ab4561c42a5d83b18d3a8"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/reviewer-evidence/reviewer-resolved-passages-initial.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a84014151ee6bf09b34d0fd58452617df25ec519"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/reviewer-evidence/revision-verification-001.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "aa68e12d057b5e395a2275dfe43a8807bbebd222"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/reviewer-evidence/revision-verification-002.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "63287a724f642beed2bd5700d10d747d517ea1c6"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/reviewer-evidence/revision-verification-003.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "196167a875e2024339d58a0d594d0c7c644f561c"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/reviewer-evidence/scripture-reading-00.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8a79e23494c74a698bbaf27464c91f5ce485e6ae"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/reviewer-evidence/scripture-reading-01.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bfc5f050e4249306f887a9e526ec40af4505944e"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/reviewer-evidence/scripture-reading-02.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2a7e440745c743d24036531a42f861e079acd95b"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/reviewer-evidence/scripture-reading-03.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2f85d9668ad6e02f60e556e2c0107e7077fc1c2d"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/reviewer-evidence/scripture-reading-04.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cc0483cf03b502bd29d734e4c4c8d47df8dbbc3e"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/reviewer-evidence/snapshot-candidate.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b611f91c90c4db19bafa83e6cdc32b2244c1c5af"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/reviewer-evidence/snapshot-final-manifest.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0bf87b3b02ae4f566402e1ff07cd8139b1c89614"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/reviewer-evidence/snapshot-final/docs/handoffs/09-1-samuel.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "478449039dcf1e4bb382031cd0e286142530c2a9"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/reviewer-evidence/snapshot-final/new-handoff-prefix.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c8fde67b46bd9d1e4f9953d7a574e2e60551e4ee"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/reviewer-evidence/snapshot-final/source/1-samuel-chapters/29.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d9235affe4b6d996e13dc42bd463b610fb936d90"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/reviewer-evidence/snapshot-final/source/1-samuel-chapters/30.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b13c8ca5a3ff766f43f1fc8e3678167ca99da36d"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/reviewer-evidence/snapshot-final/source/1-samuel-chapters/31.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bf51ae56d45346c29bc682b0a90483a65f227372"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/reviewer-evidence/snapshot-final/source/data/1-samuel-audit-29-31.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "093ec4ab8407a19359d399f3fb78a12f91d432fb"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/reviewer-evidence/snapshot-final/source/data/artwork-plan-1-samuel-29-31.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0633257af4b6c1e50da015a245765a2a49b6a2ec"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/reviewer-evidence/snapshot-final/source/data/prophecy-1-samuel-29-31.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9a63f3b9aecafce9983d8357814889d2f7558f1c"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/reviewer-evidence/snapshot-final/source/data/research-1-samuel-29-31.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "affe1abd42cf9e32588deef4eea6c614635c1fbe"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/reviewer-evidence/snapshot-final/source/data/visuals-1-samuel-29-31.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "56cd9ec07ebc3f0a62280ad752af165424b7ddf9"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/reviewer-evidence/snapshot-initial-nine-manifest.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9ebb2bff65e25dcaa64c89de3d1efd3b97a4564c"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/reviewer-evidence/snapshot-initial-nine/docs/handoffs/09-1-samuel.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5fb7682a00aa91a9b98fd420872cfd705aabbd39"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/reviewer-evidence/snapshot-initial-nine/new-handoff-prefix.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "64ff9ec56337825a84a3aa79336038121a3709c2"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/reviewer-evidence/snapshot-initial-nine/source/1-samuel-chapters/29.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d9235affe4b6d996e13dc42bd463b610fb936d90"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/reviewer-evidence/snapshot-initial-nine/source/1-samuel-chapters/30.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b13c8ca5a3ff766f43f1fc8e3678167ca99da36d"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/reviewer-evidence/snapshot-initial-nine/source/1-samuel-chapters/31.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bf51ae56d45346c29bc682b0a90483a65f227372"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/reviewer-evidence/snapshot-initial-nine/source/data/1-samuel-audit-29-31.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "19b4297d6541889f8fde4f9b17119bf039832197"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/reviewer-evidence/snapshot-initial-nine/source/data/artwork-plan-1-samuel-29-31.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0633257af4b6c1e50da015a245765a2a49b6a2ec"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/reviewer-evidence/snapshot-initial-nine/source/data/prophecy-1-samuel-29-31.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9a63f3b9aecafce9983d8357814889d2f7558f1c"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/reviewer-evidence/snapshot-initial-nine/source/data/research-1-samuel-29-31.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "affe1abd42cf9e32588deef4eea6c614635c1fbe"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/reviewer-evidence/snapshot-initial-nine/source/data/visuals-1-samuel-29-31.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "56cd9ec07ebc3f0a62280ad752af165424b7ddf9"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/original-session/reviewer-evidence/write-final-review.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e84fab8f0ffa20250c155b35b5f4954426fdd0f3"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/reader.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c9904ae6890b2ae21f4afc322252b8aaf5dd8faa"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/resumption/coordinator-evidence/fresh-validation/pilot-1-samuel-29-31.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0bbd7a3bace360dc4544e46233566341b7a5ce65"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/resumption/coordinator-evidence/initial-advertised-refs.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "680a91b4e65daeaa6d779591aefc05a6fe5e9c1c"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/resumption/coordinator-evidence/initial-git-inspection.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4709850fa2f0f3630b014e3aa6791f301b8a88a9"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/resumption/coordinator-evidence/initial-remote-api.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bde6f9af2c17426761c6a7ec88fd3aaa13e684b3"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/resumption/coordinator-evidence/ownership-before-editing.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1d0ae25ae70be6394386f9f953a25a5244961613"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/resumption/coordinator-evidence/pr-13-actual-body.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ace5d0aa66a9abd6678ad865b84f19a9229c58d2"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/resumption/coordinator-evidence/pr-14-actual-body.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5ed3944112d3948c33b7a1abfdee26884bebf9c9"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/resumption/coordinator-evidence/pr-15-actual-body.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d43af7cbd5df772ccc0076e8d4aab4b12c0039c2"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/resumption/coordinator-evidence/preserved-input-whitespace.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fe2bd4a31d82f6c09f04480aac16c198e69bc6b1"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/resumption/coordinator-evidence/retained-candidate-comparison.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f2089a9959ceb37a1c457985e776845bd6266889"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/resumption/editorial-audit/editorial-continuity-review.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1b7ffc798caff2bcdff07e4315f394f8f086663a"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/resumption/editorial-audit/original-review-receipt-integrity.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "05a866647dc1876c69585ee65d7443003d691f8d"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/resumption/editorial-audit/ownership-before-audit.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "97c47a79ec50157b34bfbdd85ac468b006fcc33e"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/resumption/editorial-audit/published-source-identity.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "71799a743ee6fbd2cb6d830611afa6a01078953c"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/resumption/editorial-audit/reconcile-retained-resolver.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cea549711ec9137a8ab83c6a0f410391f15b3cc0"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/resumption/editorial-audit/resolver-reconciliation.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cba5fd09336d0d0e980a8a55cb580d6dbb8806d9"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/resumption/editorial-audit/retained-evidence-inventory.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "acb7b3fb02ae7bc5bc2e730b23783377922440ee"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/resumption/editorial-audit/retained-identity-checks.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b16afc5aa189ab9b7fca4f7b5d3beadb74e2e6f9"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/resumption/preservation-audit/live-samuel-branch-content-audit.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a4edbc419f0848017af2ced193b94308e01cd3ab"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/resumption/preservation-audit/ownership-before-editing.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1fe5d381cbfa51e0252ffc3fad50bcc56b63f930"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/resumption/reader-audit/current-bounded-runtime-search.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e7cf30cd4eb1bb381d50ad114f311aeae8d5241d"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/resumption/reader-audit/current-browser-inventory.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "22a5898f17e6097a0a488692775b96d28b4c7a21"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/resumption/reader-audit/harness-continuity-code-review.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c7cd295ffebbe8ca0fcbdb4f08b2585a523dfcd1"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/resumption/reader-audit/ownership-before-editing.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0a78ed07b90798c55f8e49576b33a896e5253a0d"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/resumption/reader-audit/retained-input-identity-review.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c1720d5da60990ef16b8132a326c9e801e98cea9"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/resumption/reader-audit/summary.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c1c533159228ddb677dd0edb023e6dfff3bfe614"
+    },
+    {
+      "path": "index.html",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b5e29743a9e0ab5072bbe613c6fab71fb285cd60"
+    },
+    {
+      "path": "manifest.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3a61cdf70778a8a4d0d2fb325ff3674e7eb09bd7"
+    },
+    {
+      "path": "source/1-samuel-chapters/29.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d9235affe4b6d996e13dc42bd463b610fb936d90"
+    },
+    {
+      "path": "source/1-samuel-chapters/30.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b13c8ca5a3ff766f43f1fc8e3678167ca99da36d"
+    },
+    {
+      "path": "source/1-samuel-chapters/31.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bf51ae56d45346c29bc682b0a90483a65f227372"
+    },
+    {
+      "path": "source/data/1-samuel-audit-29-31.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "093ec4ab8407a19359d399f3fb78a12f91d432fb"
+    },
+    {
+      "path": "source/data/artwork-plan-1-samuel-29-31.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0633257af4b6c1e50da015a245765a2a49b6a2ec"
+    },
+    {
+      "path": "source/data/books.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fdf6e9bac763db7cccbbcfb2bed143defc9a5fb5"
+    },
+    {
+      "path": "source/data/edition-config.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c7a43538f22b5901d14ddfa7340bd3f681e37b65"
+    },
+    {
+      "path": "source/data/prophecy-1-samuel-29-31.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9a63f3b9aecafce9983d8357814889d2f7558f1c"
+    },
+    {
+      "path": "source/data/reading-plan.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "68815d1e6ed8d89ce240c95d808ef9bd1f6f5b2a"
+    },
+    {
+      "path": "source/data/research-1-samuel-29-31.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "affe1abd42cf9e32588deef4eea6c614635c1fbe"
+    },
+    {
+      "path": "source/data/visuals-1-samuel-29-31.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "56cd9ec07ebc3f0a62280ad752af165424b7ddf9"
+    },
+    {
+      "path": "source/scripts/tests/html-review.test.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "848297343605bb75bc5b1c50a27ea6c171f503ea"
+    }
+  ],
+  "uploads": [
+    {
+      "sha": "69c0970267e067b15004cee0dc8bf2f86c4209ad",
+      "path": "Exodus-Study.html",
+      "bytes": 744460
+    },
+    {
+      "sha": "fb1359390b8f25f7ab6139b432228a10c25aa45c",
+      "path": "Genesis-Study.html",
+      "bytes": 933989
+    },
+    {
+      "sha": "029a14eabf76bdd3391869fd05023977edb8c0a1",
+      "path": "Leviticus-Study.html",
+      "bytes": 669789
+    },
+    {
+      "sha": "69b19f6c3c8dd942cc33c3f7bd20ee9cc1b6f882",
+      "path": "README.html",
+      "bytes": 13043
+    },
+    {
+      "sha": "c1151c3d6957e009ead4e1d1901275cbfe447c74",
+      "path": "README.md",
+      "bytes": 11489
+    },
+    {
+      "sha": "98b7c0b058bbfbc121caaab4cfd65f7b5d981f8d",
+      "path": "assets/guide-data.js",
+      "bytes": 665199
+    },
+    {
+      "sha": "6ff04aa975dc078b688a21126d2e65075cb2a43a",
+      "path": "docs/CHAPTER-STUDIES.md",
+      "bytes": 26133
+    },
+    {
+      "sha": "ba0ec68a90079c629d6335fa9a0af294be728b1a",
+      "path": "docs/qa/1-samuel-29-31/original-session/author-evidence/author-integration-review.json",
+      "bytes": 8764
+    },
+    {
+      "sha": "ba71048152d9411d8b1a85be94a5d94818af56b7",
+      "path": "docs/qa/1-samuel-29-31/original-session/author-evidence/author-revision-log.json",
+      "bytes": 2530
+    },
+    {
+      "sha": "64ff9ec56337825a84a3aa79336038121a3709c2",
+      "path": "docs/qa/1-samuel-29-31/original-session/author-evidence/book-handoff-prefix.md",
+      "bytes": 15332
+    },
+    {
+      "sha": "2185eea7cfc0cd8a030f1038aa9ef6260a6ba8c0",
+      "path": "docs/qa/1-samuel-29-31/original-session/author-evidence/candidate-nine-files.json",
+      "bytes": 2781
+    },
+    {
+      "sha": "11b4176903033c7600fb92090ca1e7e8b66cb654",
+      "path": "docs/qa/1-samuel-29-31/original-session/author-evidence/candidate-preservation.json",
+      "bytes": 2644
+    },
+    {
+      "sha": "2e07ff28b6f3c055e6b8c4dbb94b95658de6d869",
+      "path": "docs/qa/1-samuel-29-31/original-session/author-evidence/final-nine-files.json",
+      "bytes": 3686
+    },
+    {
+      "sha": "fb9153a17eca521ba21860a080a41841da154694",
+      "path": "docs/qa/1-samuel-29-31/original-session/author-evidence/ownership-before-editing.json",
+      "bytes": 881
+    },
+    {
+      "sha": "6e839f9748c0022de605b06092bf25e02274c9ea",
+      "path": "docs/qa/1-samuel-29-31/original-session/author-evidence/read-passages.mjs",
+      "bytes": 3007
+    },
+    {
+      "sha": "1403c56f411861e91daf5042abcc5b8a86cfb315",
+      "path": "docs/qa/1-samuel-29-31/original-session/author-evidence/resolved-passages.json",
+      "bytes": 113708
+    },
+    {
+      "sha": "6bd12c289c7e1933052a05b8fcfa2fe51bf425dc",
+      "path": "docs/qa/1-samuel-29-31/original-session/author-evidence/validation-after-map-fix/pilot-1-samuel-29-31.json",
+      "bytes": 5248
+    },
+    {
+      "sha": "cd8b1e1bb95ef05124b532bf437c8be0f09e7c04",
+      "path": "docs/qa/1-samuel-29-31/original-session/author-evidence/validation-final.stdout.json",
+      "bytes": 5248
+    },
+    {
+      "sha": "797949e3d2417bc2054750b8d173f65dbdae749f",
+      "path": "docs/qa/1-samuel-29-31/original-session/author-evidence/validation-initial-editorial-inputs/manifest.json",
+      "bytes": 1297
+    },
+    {
+      "sha": "5065340d24fa6dfae5889db9561f9b59381f8184",
+      "path": "docs/qa/1-samuel-29-31/original-session/author-evidence/validation-initial-editorial-inputs/source/1-samuel-chapters/29.md",
+      "bytes": 19071
+    },
+    {
+      "sha": "7f4941590c28f566cbe2c9bc0dffe8187178742d",
+      "path": "docs/qa/1-samuel-29-31/original-session/author-evidence/validation-initial-editorial-inputs/source/1-samuel-chapters/30.md",
+      "bytes": 23260
+    },
+    {
+      "sha": "50cf4b05a1948418c8eb85ac6dab017099a01dae",
+      "path": "docs/qa/1-samuel-29-31/original-session/author-evidence/validation-initial-editorial-inputs/source/1-samuel-chapters/31.md",
+      "bytes": 21512
+    },
+    {
+      "sha": "19b4297d6541889f8fde4f9b17119bf039832197",
+      "path": "docs/qa/1-samuel-29-31/original-session/author-evidence/validation-initial-editorial-inputs/source/data/1-samuel-audit-29-31.json",
+      "bytes": 21742
+    },
+    {
+      "sha": "79db813772ce58cfe467c37f9479174d2cc14b16",
+      "path": "docs/qa/1-samuel-29-31/original-session/author-evidence/validation-initial/pilot-1-samuel-29-31.json",
+      "bytes": 7015
+    },
+    {
+      "sha": "2a578f3f8d2c8c53834a74ad59ad326c7da98879",
+      "path": "docs/qa/1-samuel-29-31/original-session/author-evidence/write-fragments.py",
+      "bytes": 24187
+    },
+    {
+      "sha": "19f1d7ab57b08f88f7b8a41a519ae43279f07244",
+      "path": "docs/qa/1-samuel-29-31/original-session/coordinator-evidence/checkpoint-1-api-tree.json",
+      "bytes": 634515
+    },
+    {
+      "sha": "3a3c1b778dffddc55444a8693e932f93bf7b7ff1",
+      "path": "docs/qa/1-samuel-29-31/original-session/coordinator-evidence/checkpoint-1-push.json",
+      "bytes": 288
+    },
+    {
+      "sha": "ba2b02810065c4420afdcadd321a3242049239a3",
+      "path": "docs/qa/1-samuel-29-31/original-session/coordinator-evidence/checkpoint-2-api-tree.json",
+      "bytes": 642073
+    },
+    {
+      "sha": "7885222ffacd096dc4843bd93ba902e61de370cc",
+      "path": "docs/qa/1-samuel-29-31/original-session/coordinator-evidence/checkpoint-2-publication.json",
+      "bytes": 533
+    },
+    {
+      "sha": "941a4c5858876899114c10a522d2b11f0b56636a",
+      "path": "docs/qa/1-samuel-29-31/original-session/coordinator-evidence/coordination-read-01.txt",
+      "bytes": 22010
+    },
+    {
+      "sha": "3003d92094487ad015138cf6ec75aea6dbdfb575",
+      "path": "docs/qa/1-samuel-29-31/original-session/coordinator-evidence/coordination-read-02.txt",
+      "bytes": 21647
+    },
+    {
+      "sha": "ee06056291767449087147b588a3f46f036f8851",
+      "path": "docs/qa/1-samuel-29-31/original-session/coordinator-evidence/coordination-read-03.txt",
+      "bytes": 22063
+    },
+    {
+      "sha": "d108f2270dd44edc201b76e265c59f613c5c3f64",
+      "path": "docs/qa/1-samuel-29-31/original-session/coordinator-evidence/coordination-read-04.txt",
+      "bytes": 21999
+    },
+    {
+      "sha": "24d7f22c389cbd27a73dc5c57aa7b9ed9fead231",
+      "path": "docs/qa/1-samuel-29-31/original-session/coordinator-evidence/coordination-read-05.txt",
+      "bytes": 21939
+    },
+    {
+      "sha": "b5675246b71b69ebf5d971d5a5262a35f95b0f15",
+      "path": "docs/qa/1-samuel-29-31/original-session/coordinator-evidence/coordination-read-06.txt",
+      "bytes": 21661
+    },
+    {
+      "sha": "0e214f921b9a02830b2074df97145830fb2b279c",
+      "path": "docs/qa/1-samuel-29-31/original-session/coordinator-evidence/coordination-read-07.txt",
+      "bytes": 21596
+    },
+    {
+      "sha": "e53341389f89d8e5d967f6f20900114de5e1c95f",
+      "path": "docs/qa/1-samuel-29-31/original-session/coordinator-evidence/coordination-read-08.txt",
+      "bytes": 21961
+    },
+    {
+      "sha": "bad3653903ccf36ae3e87228bf0daa2ca4a00db0",
+      "path": "docs/qa/1-samuel-29-31/original-session/coordinator-evidence/coordination-read-09.txt",
+      "bytes": 20512
+    },
+    {
+      "sha": "edefc3423dd8cf06cb1d21722f2854b1238a3561",
+      "path": "docs/qa/1-samuel-29-31/original-session/coordinator-evidence/coordination-read-10.txt",
+      "bytes": 21177
+    },
+    {
+      "sha": "f497cefde2d4ba367c8c5253707d42f7c425685e",
+      "path": "docs/qa/1-samuel-29-31/original-session/coordinator-evidence/coordination-read-11.txt",
+      "bytes": 21959
+    },
+    {
+      "sha": "34b42bc80bc0248094e468bc03fb51be215ae03b",
+      "path": "docs/qa/1-samuel-29-31/original-session/coordinator-evidence/coordination-read-12.txt",
+      "bytes": 14147
+    },
+    {
+      "sha": "9716c29a31f495e9c6c22305b11d0f1de009d982",
+      "path": "docs/qa/1-samuel-29-31/original-session/coordinator-evidence/coordination-read-map.json",
+      "bytes": 6100
+    },
+    {
+      "sha": "3426273991c5563a3b2f6f14bb73fb80c58ecacd",
+      "path": "docs/qa/1-samuel-29-31/original-session/coordinator-evidence/html-review-regression.json",
+      "bytes": 817
+    },
+    {
+      "sha": "4684b1e760cf1a028e07e3cb6652ba2e286c62d0",
+      "path": "docs/qa/1-samuel-29-31/original-session/coordinator-evidence/ownership-before-editing.json",
+      "bytes": 1610
+    },
+    {
+      "sha": "ce756cf53bf77ebec71bc70f6e62b45a25ec7de3",
+      "path": "docs/qa/1-samuel-29-31/original-session/coordinator-evidence/source-api-commit.json",
+      "bytes": 1732
+    },
+    {
+      "sha": "21116a95acf41764e7da1131be1fa35ea8c9342b",
+      "path": "docs/qa/1-samuel-29-31/original-session/coordinator-evidence/source-api-tree.json",
+      "bytes": 633132
+    },
+    {
+      "sha": "d482a21bc9400f5c8efa2aff11551faaafb3a466",
+      "path": "docs/qa/1-samuel-29-31/original-session/coordinator-evidence/source-publication-binding.json",
+      "bytes": 9750
+    },
+    {
+      "sha": "562bfabf2633494d2c6862658b167611081e4100",
+      "path": "docs/qa/1-samuel-29-31/original-session/coordinator-evidence/source-publication-plan.json",
+      "bytes": 2798
+    },
+    {
+      "sha": "e835c7cb4ae9438eadbac8c4a2783c795fada0bd",
+      "path": "docs/qa/1-samuel-29-31/original-session/coordinator-evidence/source-publication-readback.json",
+      "bytes": 506732
+    },
+    {
+      "sha": "5033c1adfda204a4e6d4f915d7d01ebc33075d42",
+      "path": "docs/qa/1-samuel-29-31/original-session/coordinator-evidence/trusted-validator-identities.json",
+      "bytes": 1152
+    },
+    {
+      "sha": "4adbd8261fffed0745b27ee66c46c52e01752db7",
+      "path": "docs/qa/1-samuel-29-31/original-session/qa-evidence/audit-candidate-preservation.py",
+      "bytes": 20479
+    },
+    {
+      "sha": "2e2afd94eadef423e745f91453299a595108246a",
+      "path": "docs/qa/1-samuel-29-31/original-session/qa-evidence/baseline-all-file-identities.json",
+      "bytes": 699637
+    },
+    {
+      "sha": "8c70cf303ead256a54fac6ed702c894048fe6e95",
+      "path": "docs/qa/1-samuel-29-31/original-session/qa-evidence/candidate-all-file-identities.json",
+      "bytes": 715371
+    },
+    {
+      "sha": "e73ab1da776be13a5a12824128b5a3754b1f9f31",
+      "path": "docs/qa/1-samuel-29-31/original-session/qa-evidence/candidate-audit-literal-correction.json",
+      "bytes": 2274
+    },
+    {
+      "sha": "565f34351bce7582f388c1bcef7652ee60611008",
+      "path": "docs/qa/1-samuel-29-31/original-session/qa-evidence/candidate-preservation-audit-final.json",
+      "bytes": 126061
+    },
+    {
+      "sha": "f30722ad37f4fc29b4dd649547ce5b78c628d496",
+      "path": "docs/qa/1-samuel-29-31/original-session/qa-evidence/candidate-preservation-audit.json",
+      "bytes": 125377
+    },
+    {
+      "sha": "6d761c5c24b91227bc0eb147117f5dfe18c709dc",
+      "path": "docs/qa/1-samuel-29-31/original-session/qa-evidence/candidate-static-environment.json",
+      "bytes": 1618
+    },
+    {
+      "sha": "7f2bcd1c7a94f1f26735d080c33b483c8c4b487d",
+      "path": "docs/qa/1-samuel-29-31/original-session/qa-evidence/candidate-static-execution.json",
+      "bytes": 733
+    },
+    {
+      "sha": "6fb919a1f782102874701ac11e4783e55f639c6b",
+      "path": "docs/qa/1-samuel-29-31/original-session/qa-evidence/candidate-static-input-binding.json",
+      "bytes": 304497
+    },
+    {
+      "sha": "c983ba91b837aa4432f31338cfe2c71fe95423fa",
+      "path": "docs/qa/1-samuel-29-31/original-session/qa-evidence/candidate-static-reader.json",
+      "bytes": 268932
+    },
+    {
+      "sha": "03ca1e8219a79e718fcbbbd8d2ed651eae173a39",
+      "path": "docs/qa/1-samuel-29-31/original-session/qa-evidence/candidate-static.stdout.txt",
+      "bytes": 156
+    },
+    {
+      "sha": "f3a071a449b58fdbd86e242d738a30d96727ef47",
+      "path": "docs/qa/1-samuel-29-31/original-session/qa-evidence/coordinator-helper-code-review.json",
+      "bytes": 2186
+    },
+    {
+      "sha": "b4d5115ad0be88898279f8205d5e5c9202e4b73d",
+      "path": "docs/qa/1-samuel-29-31/original-session/qa-evidence/integration-audit-plan.json",
+      "bytes": 1914
+    },
+    {
+      "sha": "f2dda207eaadd4cfe2d33d5616efa55e7e47ae5c",
+      "path": "docs/qa/1-samuel-29-31/original-session/retained-reader-summary.json",
+      "bytes": 3135
+    },
+    {
+      "sha": "cffafe61fb08e834b16124fb0939d54f813477dd",
+      "path": "docs/qa/1-samuel-29-31/original-session/reviewer-evidence/book-handoff-reading-00.txt",
+      "bytes": 23630
+    },
+    {
+      "sha": "3f6dcc012bb1f3f6c8cc1427422396210a666b56",
+      "path": "docs/qa/1-samuel-29-31/original-session/reviewer-evidence/book-handoff-reading-01.txt",
+      "bytes": 23335
+    },
+    {
+      "sha": "05502695cb1cbf9bf1758591bbbeccf0da38b88a",
+      "path": "docs/qa/1-samuel-29-31/original-session/reviewer-evidence/book-handoff-reading-02.txt",
+      "bytes": 23689
+    },
+    {
+      "sha": "80e666dc71264b30a941bab6c74bf10035c2ee23",
+      "path": "docs/qa/1-samuel-29-31/original-session/reviewer-evidence/book-handoff-reading-03.txt",
+      "bytes": 16256
+    },
+    {
+      "sha": "266ce4fda70d14a2c90367b465d6fab8211955e4",
+      "path": "docs/qa/1-samuel-29-31/original-session/reviewer-evidence/book-handoff-reading-map.json",
+      "bytes": 259
+    },
+    {
+      "sha": "5de2ca1c3c15618662f34c0d91288ea229b7e537",
+      "path": "docs/qa/1-samuel-29-31/original-session/reviewer-evidence/citation-reconciliation-final.json",
+      "bytes": 62553
+    },
+    {
+      "sha": "e878fa8d4937ba8e33ca664fda602a8ef3ea881f",
+      "path": "docs/qa/1-samuel-29-31/original-session/reviewer-evidence/citation-reconciliation-initial-nine.json",
+      "bytes": 64177
+    },
+    {
+      "sha": "e562d9d340ce4a614a0a601247a81c5e2fdafbcf",
+      "path": "docs/qa/1-samuel-29-31/original-session/reviewer-evidence/continuity-and-initial-scripture-reading.json",
+      "bytes": 11794
+    },
+    {
+      "sha": "80976502c5423ea73a5c38275f60158d631f4017",
+      "path": "docs/qa/1-samuel-29-31/original-session/reviewer-evidence/continuity-reading-00.txt",
+      "bytes": 23890
+    },
+    {
+      "sha": "37c8633b7186a1a19f8898006a59d7cb129c4861",
+      "path": "docs/qa/1-samuel-29-31/original-session/reviewer-evidence/continuity-reading-01.txt",
+      "bytes": 23746
+    },
+    {
+      "sha": "504081a7f90337f29460287a20ea254b2496bfa3",
+      "path": "docs/qa/1-samuel-29-31/original-session/reviewer-evidence/continuity-reading-02.txt",
+      "bytes": 24027
+    },
+    {
+      "sha": "65f25e95be619dbcafa47a823611d80f40df18ec",
+      "path": "docs/qa/1-samuel-29-31/original-session/reviewer-evidence/continuity-reading-03.txt",
+      "bytes": 23408
+    },
+    {
+      "sha": "3f276740bbdc1c550c98832a3c574f6dfea209f3",
+      "path": "docs/qa/1-samuel-29-31/original-session/reviewer-evidence/continuity-reading-04.txt",
+      "bytes": 23812
+    },
+    {
+      "sha": "1a72aa2f5bd0183059718489a45d4dc6d46b831c",
+      "path": "docs/qa/1-samuel-29-31/original-session/reviewer-evidence/continuity-reading-05.txt",
+      "bytes": 23640
+    },
+    {
+      "sha": "31f16403a3a0750fdc831529119370af60cf5dd2",
+      "path": "docs/qa/1-samuel-29-31/original-session/reviewer-evidence/continuity-reading-06.txt",
+      "bytes": 23487
+    },
+    {
+      "sha": "46e2d886b2e98a3142f66fe4c7b08cd9a692b97f",
+      "path": "docs/qa/1-samuel-29-31/original-session/reviewer-evidence/continuity-reading-07.txt",
+      "bytes": 23458
+    },
+    {
+      "sha": "3d0d0978099dc5ab4e51f35faf60e3a2ff5d00a2",
+      "path": "docs/qa/1-samuel-29-31/original-session/reviewer-evidence/continuity-reading-08.txt",
+      "bytes": 9451
+    },
+    {
+      "sha": "d2d55b273c91fbef3a7a5699dfa6b7cf3bcd5195",
+      "path": "docs/qa/1-samuel-29-31/original-session/reviewer-evidence/continuity-reading-map.json",
+      "bytes": 8829
+    },
+    {
+      "sha": "8de990a043715dd1fd09d2fb26ced8d9a5672a04",
+      "path": "docs/qa/1-samuel-29-31/original-session/reviewer-evidence/declared-reading-reconciliation.json",
+      "bytes": 2913
+    },
+    {
+      "sha": "db59dc8b239264bbe9254933157fb021e5dd1c64",
+      "path": "docs/qa/1-samuel-29-31/original-session/reviewer-evidence/final-review-metrics.json",
+      "bytes": 646
+    },
+    {
+      "sha": "af29366a484ed6ab31b40518f2a59d9c7bf7285c",
+      "path": "docs/qa/1-samuel-29-31/original-session/reviewer-evidence/final-validation-binding.json",
+      "bytes": 10006
+    },
+    {
+      "sha": "3222bcd6e4b2bc462f6bcf1f1931051a59877465",
+      "path": "docs/qa/1-samuel-29-31/original-session/reviewer-evidence/finalize-evidence.py",
+      "bytes": 9709
+    },
+    {
+      "sha": "bba9826de0dd45d88ff1db936b1458783c21fb1f",
+      "path": "docs/qa/1-samuel-29-31/original-session/reviewer-evidence/incremental-manuscript-review.json",
+      "bytes": 4630
+    },
+    {
+      "sha": "5ab068aa7173233936124c973168aed646651a97",
+      "path": "docs/qa/1-samuel-29-31/original-session/reviewer-evidence/independent-review.json",
+      "bytes": 28705
+    },
+    {
+      "sha": "2fe3a202a431631e9402a1edf26e5d05997d55fa",
+      "path": "docs/qa/1-samuel-29-31/original-session/reviewer-evidence/initial-29-manifest.json",
+      "bytes": 354
+    },
+    {
+      "sha": "1a5ed08d2cb28b8ca568b1cee1ce139a503af368",
+      "path": "docs/qa/1-samuel-29-31/original-session/reviewer-evidence/initial-29.md",
+      "bytes": 19069
+    },
+    {
+      "sha": "9f1adeab8c835ef792e7647b09e61e4d42fe0168",
+      "path": "docs/qa/1-samuel-29-31/original-session/reviewer-evidence/initial-30-manifest.json",
+      "bytes": 354
+    },
+    {
+      "sha": "94084d3ab53b4efd8b2ff9bdac35bb013d297f59",
+      "path": "docs/qa/1-samuel-29-31/original-session/reviewer-evidence/initial-31-manifest.json",
+      "bytes": 354
+    },
+    {
+      "sha": "d025ae329e0b5931a3d7f13e3d8fedad7f78916a",
+      "path": "docs/qa/1-samuel-29-31/original-session/reviewer-evidence/initial-31.md",
+      "bytes": 21521
+    },
+    {
+      "sha": "b0b6128e908272c3a4d29028d8d5235d7c36684d",
+      "path": "docs/qa/1-samuel-29-31/original-session/reviewer-evidence/initial-content-finding-002.json",
+      "bytes": 1056
+    },
+    {
+      "sha": "5af902a3efdeb676ffd628ec586ea54169865433",
+      "path": "docs/qa/1-samuel-29-31/original-session/reviewer-evidence/initial-content-finding-003.json",
+      "bytes": 1461
+    },
+    {
+      "sha": "251b60d9106793cffb139f754edff6aadbe74769",
+      "path": "docs/qa/1-samuel-29-31/original-session/reviewer-evidence/initial-content-findings.json",
+      "bytes": 1093
+    },
+    {
+      "sha": "dd71f18dc674964869b155978c1345c892462077",
+      "path": "docs/qa/1-samuel-29-31/original-session/reviewer-evidence/ownership-before-review.json",
+      "bytes": 1009
+    },
+    {
+      "sha": "ffe0dd0efc92f53f18da62b388eaa856441ed688",
+      "path": "docs/qa/1-samuel-29-31/original-session/reviewer-evidence/preserved-initial-validation-verification.json",
+      "bytes": 3680
+    },
+    {
+      "sha": "16d0f8487cea193495a8da0d254e1d07595af40e",
+      "path": "docs/qa/1-samuel-29-31/original-session/reviewer-evidence/read-passages.mjs",
+      "bytes": 2549
+    },
+    {
+      "sha": "61d91ea5085d0bb5599ab4561c42a5d83b18d3a8",
+      "path": "docs/qa/1-samuel-29-31/original-session/reviewer-evidence/reconcile-citations.mjs",
+      "bytes": 3679
+    },
+    {
+      "sha": "a84014151ee6bf09b34d0fd58452617df25ec519",
+      "path": "docs/qa/1-samuel-29-31/original-session/reviewer-evidence/reviewer-resolved-passages-initial.json",
+      "bytes": 114227
+    },
+    {
+      "sha": "aa68e12d057b5e395a2275dfe43a8807bbebd222",
+      "path": "docs/qa/1-samuel-29-31/original-session/reviewer-evidence/revision-verification-001.json",
+      "bytes": 848
+    },
+    {
+      "sha": "63287a724f642beed2bd5700d10d747d517ea1c6",
+      "path": "docs/qa/1-samuel-29-31/original-session/reviewer-evidence/revision-verification-002.json",
+      "bytes": 1077
+    },
+    {
+      "sha": "196167a875e2024339d58a0d594d0c7c644f561c",
+      "path": "docs/qa/1-samuel-29-31/original-session/reviewer-evidence/revision-verification-003.json",
+      "bytes": 1405
+    },
+    {
+      "sha": "8a79e23494c74a698bbaf27464c91f5ce485e6ae",
+      "path": "docs/qa/1-samuel-29-31/original-session/reviewer-evidence/scripture-reading-00.txt",
+      "bytes": 17976
+    },
+    {
+      "sha": "bfc5f050e4249306f887a9e526ec40af4505944e",
+      "path": "docs/qa/1-samuel-29-31/original-session/reviewer-evidence/scripture-reading-01.txt",
+      "bytes": 15953
+    },
+    {
+      "sha": "2a7e440745c743d24036531a42f861e079acd95b",
+      "path": "docs/qa/1-samuel-29-31/original-session/reviewer-evidence/scripture-reading-02.txt",
+      "bytes": 16862
+    },
+    {
+      "sha": "2f85d9668ad6e02f60e556e2c0107e7077fc1c2d",
+      "path": "docs/qa/1-samuel-29-31/original-session/reviewer-evidence/scripture-reading-03.txt",
+      "bytes": 17888
+    },
+    {
+      "sha": "cc0483cf03b502bd29d734e4c4c8d47df8dbbc3e",
+      "path": "docs/qa/1-samuel-29-31/original-session/reviewer-evidence/scripture-reading-04.txt",
+      "bytes": 2197
+    },
+    {
+      "sha": "b611f91c90c4db19bafa83e6cdc32b2244c1c5af",
+      "path": "docs/qa/1-samuel-29-31/original-session/reviewer-evidence/snapshot-candidate.py",
+      "bytes": 2586
+    },
+    {
+      "sha": "0bf87b3b02ae4f566402e1ff07cd8139b1c89614",
+      "path": "docs/qa/1-samuel-29-31/original-session/reviewer-evidence/snapshot-final-manifest.json",
+      "bytes": 3323
+    },
+    {
+      "sha": "c8fde67b46bd9d1e4f9953d7a574e2e60551e4ee",
+      "path": "docs/qa/1-samuel-29-31/original-session/reviewer-evidence/snapshot-final/new-handoff-prefix.md",
+      "bytes": 15335
+    },
+    {
+      "sha": "9ebb2bff65e25dcaa64c89de3d1efd3b97a4564c",
+      "path": "docs/qa/1-samuel-29-31/original-session/reviewer-evidence/snapshot-initial-nine-manifest.json",
+      "bytes": 3330
+    },
+    {
+      "sha": "5fb7682a00aa91a9b98fd420872cfd705aabbd39",
+      "path": "docs/qa/1-samuel-29-31/original-session/reviewer-evidence/snapshot-initial-nine/docs/handoffs/09-1-samuel.md",
+      "bytes": 96785
+    },
+    {
+      "sha": "e84fab8f0ffa20250c155b35b5f4954426fdd0f3",
+      "path": "docs/qa/1-samuel-29-31/original-session/reviewer-evidence/write-final-review.py",
+      "bytes": 16790
+    },
+    {
+      "sha": "c9904ae6890b2ae21f4afc322252b8aaf5dd8faa",
+      "path": "docs/qa/1-samuel-29-31/reader.json",
+      "bytes": 4335
+    },
+    {
+      "sha": "0bbd7a3bace360dc4544e46233566341b7a5ce65",
+      "path": "docs/qa/1-samuel-29-31/resumption/coordinator-evidence/fresh-validation/pilot-1-samuel-29-31.json",
+      "bytes": 5253
+    },
+    {
+      "sha": "680a91b4e65daeaa6d779591aefc05a6fe5e9c1c",
+      "path": "docs/qa/1-samuel-29-31/resumption/coordinator-evidence/initial-advertised-refs.txt",
+      "bytes": 3855
+    },
+    {
+      "sha": "4709850fa2f0f3630b014e3aa6791f301b8a88a9",
+      "path": "docs/qa/1-samuel-29-31/resumption/coordinator-evidence/initial-git-inspection.json",
+      "bytes": 491159
+    },
+    {
+      "sha": "bde6f9af2c17426761c6a7ec88fd3aaa13e684b3",
+      "path": "docs/qa/1-samuel-29-31/resumption/coordinator-evidence/initial-remote-api.json",
+      "bytes": 10361
+    },
+    {
+      "sha": "1d0ae25ae70be6394386f9f953a25a5244961613",
+      "path": "docs/qa/1-samuel-29-31/resumption/coordinator-evidence/ownership-before-editing.json",
+      "bytes": 2492
+    },
+    {
+      "sha": "5ed3944112d3948c33b7a1abfdee26884bebf9c9",
+      "path": "docs/qa/1-samuel-29-31/resumption/coordinator-evidence/pr-14-actual-body.md",
+      "bytes": 8876
+    },
+    {
+      "sha": "d43af7cbd5df772ccc0076e8d4aab4b12c0039c2",
+      "path": "docs/qa/1-samuel-29-31/resumption/coordinator-evidence/pr-15-actual-body.md",
+      "bytes": 22313
+    },
+    {
+      "sha": "fe2bd4a31d82f6c09f04480aac16c198e69bc6b1",
+      "path": "docs/qa/1-samuel-29-31/resumption/coordinator-evidence/preserved-input-whitespace.json",
+      "bytes": 2834
+    },
+    {
+      "sha": "f2089a9959ceb37a1c457985e776845bd6266889",
+      "path": "docs/qa/1-samuel-29-31/resumption/coordinator-evidence/retained-candidate-comparison.json",
+      "bytes": 481483
+    },
+    {
+      "sha": "1b7ffc798caff2bcdff07e4315f394f8f086663a",
+      "path": "docs/qa/1-samuel-29-31/resumption/editorial-audit/editorial-continuity-review.json",
+      "bytes": 11534
+    },
+    {
+      "sha": "05a866647dc1876c69585ee65d7443003d691f8d",
+      "path": "docs/qa/1-samuel-29-31/resumption/editorial-audit/original-review-receipt-integrity.json",
+      "bytes": 17078
+    },
+    {
+      "sha": "97c47a79ec50157b34bfbdd85ac468b006fcc33e",
+      "path": "docs/qa/1-samuel-29-31/resumption/editorial-audit/ownership-before-audit.json",
+      "bytes": 1675
+    },
+    {
+      "sha": "71799a743ee6fbd2cb6d830611afa6a01078953c",
+      "path": "docs/qa/1-samuel-29-31/resumption/editorial-audit/published-source-identity.json",
+      "bytes": 12249
+    },
+    {
+      "sha": "cea549711ec9137a8ab83c6a0f410391f15b3cc0",
+      "path": "docs/qa/1-samuel-29-31/resumption/editorial-audit/reconcile-retained-resolver.mjs",
+      "bytes": 2636
+    },
+    {
+      "sha": "cba5fd09336d0d0e980a8a55cb580d6dbb8806d9",
+      "path": "docs/qa/1-samuel-29-31/resumption/editorial-audit/resolver-reconciliation.json",
+      "bytes": 2088
+    },
+    {
+      "sha": "acb7b3fb02ae7bc5bc2e730b23783377922440ee",
+      "path": "docs/qa/1-samuel-29-31/resumption/editorial-audit/retained-evidence-inventory.json",
+      "bytes": 25584
+    },
+    {
+      "sha": "b16afc5aa189ab9b7fca4f7b5d3beadb74e2e6f9",
+      "path": "docs/qa/1-samuel-29-31/resumption/editorial-audit/retained-identity-checks.json",
+      "bytes": 21904
+    },
+    {
+      "sha": "a4edbc419f0848017af2ced193b94308e01cd3ab",
+      "path": "docs/qa/1-samuel-29-31/resumption/preservation-audit/live-samuel-branch-content-audit.json",
+      "bytes": 788461
+    },
+    {
+      "sha": "1fe5d381cbfa51e0252ffc3fad50bcc56b63f930",
+      "path": "docs/qa/1-samuel-29-31/resumption/preservation-audit/ownership-before-editing.json",
+      "bytes": 774
+    },
+    {
+      "sha": "e7cf30cd4eb1bb381d50ad114f311aeae8d5241d",
+      "path": "docs/qa/1-samuel-29-31/resumption/reader-audit/current-bounded-runtime-search.json",
+      "bytes": 810
+    },
+    {
+      "sha": "22a5898f17e6097a0a488692775b96d28b4c7a21",
+      "path": "docs/qa/1-samuel-29-31/resumption/reader-audit/current-browser-inventory.json",
+      "bytes": 2358
+    },
+    {
+      "sha": "c7cd295ffebbe8ca0fcbdb4f08b2585a523dfcd1",
+      "path": "docs/qa/1-samuel-29-31/resumption/reader-audit/harness-continuity-code-review.json",
+      "bytes": 4968
+    },
+    {
+      "sha": "0a78ed07b90798c55f8e49576b33a896e5253a0d",
+      "path": "docs/qa/1-samuel-29-31/resumption/reader-audit/ownership-before-editing.json",
+      "bytes": 416
+    },
+    {
+      "sha": "c1720d5da60990ef16b8132a326c9e801e98cea9",
+      "path": "docs/qa/1-samuel-29-31/resumption/reader-audit/retained-input-identity-review.json",
+      "bytes": 1356
+    },
+    {
+      "sha": "c1c533159228ddb677dd0edb023e6dfff3bfe614",
+      "path": "docs/qa/1-samuel-29-31/resumption/reader-audit/summary.json",
+      "bytes": 3271
+    },
+    {
+      "sha": "b5e29743a9e0ab5072bbe613c6fab71fb285cd60",
+      "path": "index.html",
+      "bytes": 6056993
+    },
+    {
+      "sha": "3a61cdf70778a8a4d0d2fb325ff3674e7eb09bd7",
+      "path": "manifest.json",
+      "bytes": 1167
+    },
+    {
+      "sha": "fdf6e9bac763db7cccbbcfb2bed143defc9a5fb5",
+      "path": "source/data/books.json",
+      "bytes": 18343
+    },
+    {
+      "sha": "c7a43538f22b5901d14ddfa7340bd3f681e37b65",
+      "path": "source/data/edition-config.json",
+      "bytes": 5177
+    },
+    {
+      "sha": "68815d1e6ed8d89ce240c95d808ef9bd1f6f5b2a",
+      "path": "source/data/reading-plan.json",
+      "bytes": 31821
+    },
+    {
+      "sha": "848297343605bb75bc5b1c50a27ea6c171f503ea",
+      "path": "source/scripts/tests/html-review.test.mjs",
+      "bytes": 5192
+    }
+  ]
+}

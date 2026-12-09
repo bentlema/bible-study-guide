@@ -1,0 +1,36 @@
+{
+  "status": "MINOR_PRECISION_CORRECTIONS_REQUESTED",
+  "reviewer": "/root/preservation_audit",
+  "candidate_head": "dd3fe36e7e18482aefe3ec2fcb07a07c4aba937a",
+  "recorded_utc": "2026-12-09T01:20:55.398824+00:00",
+  "findings": [
+    {
+      "id": "SAM2931-META-001",
+      "severity": "minor",
+      "path": "docs/handoffs/00-coordination.md",
+      "statement": "195 paintings, 104 SVGs and six font files",
+      "finding": "The preserved assets/fonts group contains five .ttf files and LICENSE.txt. The count of six preserved files is correct, but all six are not font files.",
+      "requested_correction": "Say \"five bundled fonts and their license\" or \"six files in the fonts directory, including the license\".",
+      "status": "OPEN"
+    },
+    {
+      "id": "SAM2931-META-002",
+      "severity": "minor",
+      "paths": [
+        "docs/CHAPTER-EXPANSION-PRIORITY.md",
+        "docs/PROJECT-CONTEXT.md",
+        "docs/STATUS.md",
+        "docs/WORKFLOW.md",
+        "source/PROJECT-PLAN.md"
+      ],
+      "statement": "final-main static execution and full readback are separately recorded after publication in PR #16",
+      "finding": "At the reviewed candidate, final-main merge and fresh static/readback have not occurred. Coordinator handoff correctly marks these future. The repeated shorter prefix uses present tense that can be read as already recorded.",
+      "requested_correction": "Use \"will be recorded separately after final-main publication in PR #16\" to keep actual and planned operations explicit.",
+      "status": "OPEN"
+    }
+  ],
+  "blocking_source_or_runtime_acceptance_findings": 0,
+  "source_edits_requested": false,
+  "runtime_gate_properly_pending": true,
+  "preserve_this_initial_report": true
+}

@@ -1,3 +1,21 @@
+# Current checkpoint · 1 Samuel 29–31 source and working reader
+
+December 8, 2026 (America/Boise). The preceding **1 Samuel 25–28 milestone is accepted** under PR #15's actual final post-merge record. Older pending wording below remains historical and does not reopen that work.
+
+All **31 Samuel chapter studies** are now prepared in both chapter indexes and the root offline reader. The three new, independently reviewed studies cover **55 verses**, contain **10,166 words** and provide **24 questions**. The actual working guide has **267 studies**, while illustrated-release registration remains **117**. All **31 complete Samuel KJV chapters / 810 verses** remain available. Study navigation crosses **28 ↔ 29** and stops at **31**.
+
+The unchanged nine accepted editorial files come from published source `7e6b224be5df5d497fd5a66873b3c7e275f02cac`. They include the 96,788-byte book handoff with its exact 81,453-byte prior suffix. Original authorship, separate actual content review, Scripture reading, three minor corrections, initial failures and final identity bindings remain preserved. Current continuation audits verify identity and provenance; they are not relabeled as a new substantive review.
+
+Fresh unchanged-main focused validation passes **55/55 mapped and audited verses, 349 reference strings, 20 inputs and zero issues**. Retained static execution passes **267/267 texts** and **707 bound inputs**; final-main static execution and full readback will be recorded separately after final-main publication in [PR #16](https://github.com/bentlema/bible-study-guide/pull/16). The source/reader/evidence checkpoint `81e2e687e2a0ba04ae2f3fd63cdf4c0a1851ef20`, tree `a803dc858f2b1af40d1caa95a7a78a84cc50d71a`, is published on `integration/1-samuel-29-31`.
+
+**Fresh browser acceptance for 29–31 remains blocked.** The current Chromium launcher points to an absent executable; no usable runtime or archive was found. There were zero fresh browser sessions, screenshots or screenshot inspections, and no download/install/retry/rerouting attempt. An independently reviewed new-range Mac runner is prepared for the actual published main SHA. It uses existing Google Chrome, fresh local-file checkouts without rebuilding, offline contexts and planned 1440 × 1000 / 390 × 844 viewports. Execution and independent inspection of every returned screenshot remain required.
+
+Preserve all earlier source/artwork/fonts/SVGs/Scripture and the shared 130% chart default, panning and print rules. Preserve PR #11's original discrepancy/supplement, PR #12's mobile-cover wording correction and all 25–28 owner evidence/capture descriptions, including the nonblocking small-outline-label observation. Three new paintings, three charts and six register entries remain plans/proposals. Teacher-series, illustrated/PDF/release, deferred navigation, map/Visual Bible, historical deferred-source and six private-archive gaps retain separate gates.
+
+The immediate continuation is **29–31 acceptance only**. Keep the runtime gate and full milestone pending, report actual publication checkpoints, automatically provide the next ready-to-paste prompt, and **stop before 2 Samuel 1**. See the current coordinator handoff and `docs/qa/1-samuel-29-31/reader.json` for exact records. All earlier text below remains an exact byte suffix.
+
+---
+
 # Current acceptance evidence · 1 Samuel 25–28 · December 8, 2026
 
 **Fresh published offline runtime and independent inspection of all 57 original screenshots PASS, with no blocking discrepancy.** The owner tested actual published commit `ec7c08355ece901a23327d09c8dcba411e83a8ea`, tree `7461c22bfe5584722844805b60f3eeda7d9cb5fe`, in a fresh checkout without rebuilding. Runtime was headless Google Chrome **158.0.8127.108**, **Darwin 25.6.0 arm64**, at **1440 × 1000** and **390 × 844**, reading local `file://` documents with networking disabled. Separate reviewers inspected provenance/reports and all 57 original images. These are recorded Chrome viewport and print-media checks, not physical-device, Safari, Firefox, PDF or printed-page verification.

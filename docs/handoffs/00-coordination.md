@@ -1,3 +1,61 @@
+# 1 Samuel 29–31 · reviewed source and working reader · fresh runtime pending
+
+Last updated: December 8, 2026 (America/Boise). Scope ends before a 2 Samuel 1 study.
+
+## 1. Starting version and ownership
+
+This continuation inspected live main `e4abee25425276934130b8d52f35c78c995d42f2`, tree `dd5ff257d7348a2dff0ad890bed8896b5cc73f5f`, **37 branches, 55 advertised refs, all PRs 1–15 merged and no open PRs**. The newer source branch `book/1-samuel-29-31` is `7e6b224be5df5d497fd5a66873b3c7e275f02cac`; the task branch `integration/1-samuel-29-31` was `e602ef30cf90d3d291f72b1d47bee1f5cbc9158c`. Eighteen live Samuel branches were inspected. Six historical navigation/Visual Bible branches remain outside main and unaccepted.
+
+Original author `/root/author` and separate actual content reviewer `/root/content_review` completed their isolated work in the preceding session. Their exact ownership, original findings, full reading evidence and final corrections are retained under [original-session](../qa/1-samuel-29-31/original-session/). Current coordinator `/root` resumes on isolated local branch `integration/1-samuel-29-31-resume`; `/root/editorial_continuity`, `/root/reader_runtime` and `/root/preservation_audit` perform separate identity, reader and preservation audits. Their reports distinguish these continuation audits from the original substantive content review. [Current ownership](../qa/1-samuel-29-31/resumption/coordinator-evidence/ownership-before-editing.json).
+
+Five preceding working directories and their evidence remain available, but their Git pointers reference unavailable metadata. They were read without repair, pruning or a recovery claim. A new independent clone and isolated worktrees provide valid current Git operations. Historical inventories retain their original scope.
+
+## 2. Completed source and reader work
+
+| Chapter | Study | Verses | Words | Questions |
+|---|---|---:|---:|---:|
+| [29](../../source/1-samuel-chapters/29.md) | Dismissed from the Battle, Preserved for Another Task | 11 | 3,015 | 8 |
+| [30](../../source/1-samuel-chapters/30.md) | Strength in the LORD, Recovery at Ziklag | 31 | 3,742 | 8 |
+| [31](../../source/1-samuel-chapters/31.md) | Gilboa, the Fallen King, and the Kindness of Jabesh | 13 | 3,409 | 8 |
+
+The three substantial original studies total **55 assigned verses, 10,166 whitespace-delimited words and 24 questions**. The five matching fragments and complete six-field book handoff make **nine accepted editorial files**. The original reviewer actually read all nine against the supplied KJV resolver: 55 assigned plus 348 supporting distinct verses, **403 unique verses** in total. Three minor content/citation findings and the separate reading-map formatting failure were corrected and independently verified. Initial findings, failed reports and exact initial inputs remain unchanged.
+
+The final nine Git blobs and SHA-256 digests still match published source `7e6b224be5df5d497fd5a66873b3c7e275f02cac`, source tree `0578ec105b1f6e2a78169e35c846b77ecb3aa9a4`. The **96,788-byte** reviewed book handoff remains unchanged, including its exact **81,453-byte** prior suffix, SHA-256 `8daa5099a7661ceca4f02e4dcfc6e68dc11efdc7a2e3116938359b266866530e`. No redrafting or additional handoff prefix changes that accepted identity. [Original actual review](../qa/1-samuel-29-31/original-session/reviewer-evidence/independent-review.json) · [Source binding](../qa/1-samuel-29-31/original-session/coordinator-evidence/source-publication-binding.json) · [Current identity audit](../qa/1-samuel-29-31/resumption/editorial-audit/editorial-continuity-review.json).
+
+Both chapter indexes and root `index.html` expose **31 Samuel studies** and all **31 complete KJV chapters / 810 verses**. The actual working-guide count is **267 studies**; the existing illustrated-release registration remains **117**. Metadata distinguishes these scopes. Study links join **28 ↔ 29** and stop at **31**. The existing 130% chart implementation, horizontal panning, ordinary print rules, paintings, fonts, SVG sources and immutable Scripture are preserved.
+
+## 3. Verification and outstanding acceptance
+
+The unchanged current-main focused validator ran with explicit `--root`, `--book "1 Samuel"`, `--chapters 29-31` and an external report directory: **PASS, 55 expected/mapped/audited verses, 349 reference strings, 20 exact inputs and zero issues**. The validator's generic pending labels remain unchanged; the separate actual review establishes content acceptance. [Fresh validation](../qa/1-samuel-29-31/resumption/coordinator-evidence/fresh-validation/pilot-1-samuel-29-31.json).
+
+The retained actual candidate static execution passes **267/267 source/rendered study texts**, both indexes, all canonical chapters, boundaries, stop and count metadata. It checks seven HTML documents, 540 image placements, 220 SVG placements and 308 local resources. All **707 deduplicated static input identities**, including 397 direct input hashes, were independently verified against the retained execution. Earlier 627/328 counts belong to the preceding milestone. A fresh static run and complete file readback of final published main must be recorded after merge without rebuilding.
+
+**Fresh 29–31 browser acceptance remains BLOCKED.** The actual `/usr/bin/chromium --version` probe exits 127: the launcher targets `/usr/lib/chromium/chromium`, while `/usr/lib/chromium` points to absent `/opt/codex/browsers/chromium`. Read-only inventory found no usable executable or archive. Actual current browser/version/viewports: **none**. Fresh browser sessions, screenshots and independent screenshot inspections: **zero**. No browser download, installation, denied-action retry or alternate-surface routing occurred. Static checks do not certify browser interaction, image/font settlement, layout, chart geometry/panning or print-media dimensions.
+
+The [new-range Mac runner](../qa/1-samuel-29-31/MACOS-OFFLINE-VERIFICATION.md) has separate code-review evidence and uses an existing Google Chrome application. It must run against the actual published main SHA, using fresh local-file checkouts, offline browser contexts and no rebuild. Intended viewports are 1440 × 1000 and 390 × 844; these are planned, not tested here. Returned provenance, exact inputs, reports and every original screenshot require independent inspection. The previous 25–28 run cannot satisfy this new gate. No physical-device, Safari, Firefox or PDF verification is claimed.
+
+## 4. Decisions and preservation
+
+**The preceding 25–28 milestone remains accepted** by PR #15's actual final post-merge record. Its original review-pending owner summary remains historical input alongside the separate acceptance. Do not repeat that acceptance or redraft those studies.
+
+All 28 preceding Samuel manuscripts, 821 preceding QA files, 195 paintings, 104 SVGs and five bundled fonts and their license were preserved byte-for-byte. This includes all 277 PR #11/#12 evidence files and 311 files in the preceding 25–28 QA directory. Preserve PR #11's original discrepancy and stable supplement, PR #12's mobile-cover wording correction, the exact 25–28 owner-run capture descriptions and the nonblocking small-mobile-outline-label observation.
+
+Three paintings, three explanatory charts and six register entries remain **plans/proposals**. Teacher-series comparison, illustrated edition, PDF/release, deferred navigation, maps/Visual Bible, ten historical deferred-source findings and six private second-copy/restoration gaps retain their separate gates. Completing all Samuel manuscript coverage does not close them. All prior shared-document text remains an exact byte suffix under this current status.
+
+## 5. Published checkpoint and evidence
+
+The source/reader/evidence checkpoint is published at **`81e2e687e2a0ba04ae2f3fd63cdf4c0a1851ef20`**, tree **`a803dc858f2b1af40d1caa95a7a78a84cc50d71a`**, with ordered parents `e602ef30cf90d3d291f72b1d47bee1f5cbc9158c` and `7e6b224be5df5d497fd5a66873b3c7e275f02cac`. Its tree matches local `6583736e9fe4ddcd064ed7003c18f569af09d0ed`. This records an already published checkpoint, not this prefix's containing commit. Its fresh, clean, unrebuilt checkout matches the full untruncated API/Git tree: **2,104 published files**, zero differences. [Complete readback](../qa/1-samuel-29-31/resumption/coordinator-evidence/checkpoint-1-publication-readback.json).
+
+The [integration PR #16](https://github.com/bentlema/bible-study-guide/pull/16) must record its actual expected task head, merge parents, complete published tree/file readback, fresh static execution and final queue inspection after those operations occur. Use verified expected heads and force disabled. Preserve all initial failures and discrepancies, including the preservation-audit expected-hash typo and its separate correction; the corpus itself never changed. [Current range status](../qa/1-samuel-29-31/reader.json).
+
+## 6. Next action and stop
+
+Complete publication/readback of this continuation and report the actual final checkpoints. Then finish **29–31 fresh published-reader acceptance only**, using the commit-pinned owner runner if necessary. Inspect every returned report, identity and screenshot before accepting the milestone. Until then keep `reader_runtime_accepted: false` and `milestone_complete: false`.
+
+Automatically provide the ready-to-paste [bounded continuation](Bible-Study-Guide-After-1-Samuel-29-31-Review.txt) with actual final checkpoints and pause. **Do not draft 2 Samuel 1.** Once fresh acceptance actually passes, supply a later prompt for **2 Samuel 1–4 only**, with a stop before chapter 5, without beginning that assignment here.
+
+---
+
 # 1 Samuel 25–28 · fresh published runtime and screenshot acceptance · December 8, 2026
 
 ## 1. Starting version and ownership
