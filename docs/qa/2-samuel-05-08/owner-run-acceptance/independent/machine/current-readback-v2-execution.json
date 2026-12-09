@@ -1,0 +1,37 @@
+{
+  "reviewer": "/root/implementation_review",
+  "recorded_utc": "2026-12-09T16:48:19.383767+00:00",
+  "argv": [
+    "python",
+    "/workspace/scratch/bee9e653baae/implementation-review/verify-checkout.py",
+    "--root",
+    "/workspace/scratch/bee9e653baae/implementation-review/published-main-final",
+    "--output",
+    "/workspace/scratch/bee9e653baae/acceptance-2-samuel-05-08/machine-review/current-published-full-file-readback-v2.json",
+    "--baseline",
+    "/workspace/scratch/bee9e653baae/baseline-start",
+    "--api-tree",
+    "/workspace/scratch/bee9e653baae/implementation-review/final-publication/main-tree.json",
+    "--expected-head",
+    "7e8e1f7ca0a569e583c6b1322b6cbfb3c459fac0",
+    "--expected-tree",
+    "d0cd352fccddab9b3c7dd29aed8effbf837b700c",
+    "--expected-parents",
+    "d7c1d5a0aedb266734b08cc573d65a3f47197a37",
+    "336b3b1bf99d6def28af8ba0764c105378d25565"
+  ],
+  "exit_code": 0,
+  "logs": [
+    {
+      "path": "current-readback-v2.stdout.txt",
+      "bytes": 468,
+      "sha256": "1e8539e0e881201660aa838871e82afc407265253a4c9841a505d47ee7e70b04"
+    },
+    {
+      "path": "current-readback-v2.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "scope": "Fresh present-day read of actual published checkout and exact existing baseline; not a historical claim or browser rerun."
+}

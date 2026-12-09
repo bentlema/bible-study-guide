@@ -1,0 +1,773 @@
+{
+  "reviewer": "/root/implementation_review",
+  "reviewed_utc": "2026-12-09T17:00:55.229529+00:00",
+  "decision": "ACCEPTED_ACTUAL_PUBLISHED_IMPORT_IDENTITY",
+  "actual_published_commit": "e686be0a6829ebddbb05758a3d05ef4f577350b2",
+  "actual_tree": "aab86748a1884f96dc458fba13fdab407ccdfe2e",
+  "ordered_parents": [
+    "7e8e1f7ca0a569e583c6b1322b6cbfb3c459fac0"
+  ],
+  "equivalent_independently_reviewed_local_commit": "c1be7250aec8c083ce8bc54db1f558d91c61df86",
+  "actual_API_ref_commit_tree_and_Git_exact": true,
+  "complete_local_published_Git_tree_inventories_exact": true,
+  "all91_import_milestone_changed_or_added_files_actually_read": true,
+  "all88_public_evidence_files_and_map_exact_to_accepted_import": true,
+  "public_PNGs_exact": 63,
+  "file_readback": [
+    {
+      "path": "docs/handoffs/00-coordination.md",
+      "bytes": 304397,
+      "sha256": "767c080d4708aebf16755449fc81a134e67188fb4cae0cbe026239be3a5b97cc",
+      "mode": "100644",
+      "git_blob": "1e2540f3af61f28ae2d678fb2f76cd7c106e3b1a",
+      "actual_disk_raw_Git_and_accepted_local_exact": true
+    },
+    {
+      "path": "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/chart-captures.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "mode": "100644",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "actual_disk_raw_Git_and_accepted_local_exact": true
+    },
+    {
+      "path": "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/chart-captures.stdout.txt",
+      "bytes": 84,
+      "sha256": "1a650378d2ed0cbea02acd8d438a9278ba99377ad82471e047cca5f2d0348827",
+      "mode": "100644",
+      "git_blob": "2fe13deb2c588d1ce72e11f862c374102b505e1d",
+      "actual_disk_raw_Git_and_accepted_local_exact": true
+    },
+    {
+      "path": "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/checkout-baseline.stderr.txt",
+      "bytes": 43,
+      "sha256": "fc5fa4b52456a4e3890152d2f2aa9bbc9e79833f3c42472461987ea9855aa6e5",
+      "mode": "100644",
+      "git_blob": "c687347ff6e97b08e95591668df2265c7fb20a02",
+      "actual_disk_raw_Git_and_accepted_local_exact": true
+    },
+    {
+      "path": "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/checkout-baseline.stdout.txt",
+      "bytes": 79,
+      "sha256": "1cfc8acb804d7d9e870d2ea43c1ed9c3f4208447d54b0446180a85abe656273d",
+      "mode": "100644",
+      "git_blob": "e239e799c17d10597ff987be0dfbfaf5ce7fd1a6",
+      "actual_disk_raw_Git_and_accepted_local_exact": true
+    },
+    {
+      "path": "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/checkout-published.stderr.txt",
+      "bytes": 80,
+      "sha256": "5f4dcc0ddfddd754cc8269ac0f6e685de0cbaa67b830401328fa3c6ad72aa04e",
+      "mode": "100644",
+      "git_blob": "c3631494698e9ae79f54c32aa8e8e941582694e1",
+      "actual_disk_raw_Git_and_accepted_local_exact": true
+    },
+    {
+      "path": "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/checkout-published.stdout.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "mode": "100644",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "actual_disk_raw_Git_and_accepted_local_exact": true
+    },
+    {
+      "path": "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/clone.stderr.txt",
+      "bytes": 50,
+      "sha256": "b421ea7d36d862eb04f0094708b1fe29097401152a7c469f73dcec2e90ba486b",
+      "mode": "100644",
+      "git_blob": "7c3a7f72e50930e9f9d4571b8e8fc1c397e46945",
+      "actual_disk_raw_Git_and_accepted_local_exact": true
+    },
+    {
+      "path": "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/clone.stdout.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "mode": "100644",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "actual_disk_raw_Git_and_accepted_local_exact": true
+    },
+    {
+      "path": "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/install-locked-packages.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "mode": "100644",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "actual_disk_raw_Git_and_accepted_local_exact": true
+    },
+    {
+      "path": "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/install-locked-packages.stdout.txt",
+      "bytes": 28,
+      "sha256": "9059b0c96a488da3c6a0bfd41a8ce031cbf62afe16aba16450202525ddfb99d2",
+      "mode": "100644",
+      "git_blob": "acd53c1c50cc47a71e93504b35151fca2593d81d",
+      "actual_disk_raw_Git_and_accepted_local_exact": true
+    },
+    {
+      "path": "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/macos-run-summary.json",
+      "bytes": 17600,
+      "sha256": "9c11615ca909a1ce0ff4d09e885baa2edaafb7d8ade3c8c50e8a7e7f6d69dce7",
+      "mode": "100644",
+      "git_blob": "b7839d26cf7f249ed63e7fb4c6fcb9ae4dfdd7b2",
+      "actual_disk_raw_Git_and_accepted_local_exact": true
+    },
+    {
+      "path": "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/npm-version.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "mode": "100644",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "actual_disk_raw_Git_and_accepted_local_exact": true
+    },
+    {
+      "path": "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/npm-version.stdout.txt",
+      "bytes": 8,
+      "sha256": "3dbc807e13de125e909bea5877613d5d67989a43fb8e982fd79ba0efa46ac952",
+      "mode": "100644",
+      "git_blob": "a03dc570038e2febbac0068c431685df42df0176",
+      "actual_disk_raw_Git_and_accepted_local_exact": true
+    },
+    {
+      "path": "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/published-charts/2-samuel-chart-initial-1440.png",
+      "bytes": 137615,
+      "sha256": "d04efebbf58e4dade685d81d3cd6dd85dfeeeb77cfda9fa2bf3aaaaf73bbdfa8",
+      "mode": "100644",
+      "git_blob": "58b5d0696887066307fbf5b9c86a92d01d208909",
+      "actual_disk_raw_Git_and_accepted_local_exact": true
+    },
+    {
+      "path": "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/published-charts/2-samuel-chart-initial-390.png",
+      "bytes": 74720,
+      "sha256": "631781df6e340fef592721a5b0656cd75d9ca2dfe37b229054f46c671c314d96",
+      "mode": "100644",
+      "git_blob": "b48cc8e900dbfd45e11f97e7413a97e586f1c5c5",
+      "actual_disk_raw_Git_and_accepted_local_exact": true
+    },
+    {
+      "path": "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/published-charts/2-samuel-chart-right-1440.png",
+      "bytes": 127120,
+      "sha256": "6d05e42497837bcb6232aa3ee9b853f6a55c2eff2699043554495299947fe682",
+      "mode": "100644",
+      "git_blob": "2c41d3632f238f631571cdd71246982759b8dc3f",
+      "actual_disk_raw_Git_and_accepted_local_exact": true
+    },
+    {
+      "path": "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/published-charts/2-samuel-chart-right-390.png",
+      "bytes": 70956,
+      "sha256": "ab00caabf4dd775bed9c640ce7e28c8332a544082a32c6d07b9036a0dc5bef81",
+      "mode": "100644",
+      "git_blob": "d90cf9195f76ed27da0a829bd371c9492e796e40",
+      "actual_disk_raw_Git_and_accepted_local_exact": true
+    },
+    {
+      "path": "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/published-charts/samuel-chart-captures.json",
+      "bytes": 6026,
+      "sha256": "2b27ef8cb3dadb8d188602e6bb11d1ae7057a7aad232a98edff09872001aa8ea",
+      "mode": "100644",
+      "git_blob": "2b1de3f8d8a055ecb5c7d4e73210da094e7b7e54",
+      "actual_disk_raw_Git_and_accepted_local_exact": true
+    },
+    {
+      "path": "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/published-git-preservation.json",
+      "bytes": 1560673,
+      "sha256": "e1663a94cf3ac977e51c61309eca8cc39b2e2a11c15bfc03cb0c5802f00a5fed",
+      "mode": "100644",
+      "git_blob": "686f058f78e98187ddda4f87a0033d4d92b986a3",
+      "actual_disk_raw_Git_and_accepted_local_exact": true
+    },
+    {
+      "path": "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/published-offline/Exodus-Study-desktop.png",
+      "bytes": 820001,
+      "sha256": "88ed9637ff5cd4b267acaa68cb523a0a40ef9c91c2f3acceb715415e5f2aa242",
+      "mode": "100644",
+      "git_blob": "0e4546a971ba7dcee61db2aa55c61f636f09e719",
+      "actual_disk_raw_Git_and_accepted_local_exact": true
+    },
+    {
+      "path": "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/published-offline/Exodus-Study-mobile.png",
+      "bytes": 69478,
+      "sha256": "a6b1f5c1b43d60395ad24b059dc0ff6bbb60f70935aa320b477149879ac13e6c",
+      "mode": "100644",
+      "git_blob": "33f4a38e8d7fb01b25204e1a881170618fdb118b",
+      "actual_disk_raw_Git_and_accepted_local_exact": true
+    },
+    {
+      "path": "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/published-offline/Exodus-Study-reading-desktop.png",
+      "bytes": 1332704,
+      "sha256": "00d772582821da6b4c74135f6ef35d286b8eed99a365c6880f742b60945bc7bf",
+      "mode": "100644",
+      "git_blob": "ea7a0b5d4448c9fbdb63da1cfb62d3f46030d8f3",
+      "actual_disk_raw_Git_and_accepted_local_exact": true
+    },
+    {
+      "path": "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/published-offline/Exodus-Study-reading-mobile.png",
+      "bytes": 189990,
+      "sha256": "f30feefdd21aa6914c60702bb0e6daec450bf3d6dcf03ceebbc2e9faafc981fd",
+      "mode": "100644",
+      "git_blob": "ee709073318cf559fbf5151125e56337c748295b",
+      "actual_disk_raw_Git_and_accepted_local_exact": true
+    },
+    {
+      "path": "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/published-offline/Exodus-Study-scripture-desktop.png",
+      "bytes": 273450,
+      "sha256": "e93a4715ffe42b7f5c3049b5b1fce2361c90dbddb0768b252a8221f0a8e1e4c2",
+      "mode": "100644",
+      "git_blob": "2aa08724186aeb6f6a0b240bc965b3ddd791c2da",
+      "actual_disk_raw_Git_and_accepted_local_exact": true
+    },
+    {
+      "path": "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/published-offline/Exodus-Study-scripture-mobile.png",
+      "bytes": 89288,
+      "sha256": "f87f05bb5b4e57f03433a08cd92668261490a1ba6e2e034b7f15de7dd59a9ae7",
+      "mode": "100644",
+      "git_blob": "9640bfd9ffc70a9d393c1c1dc9db67b5f0ef7092",
+      "actual_disk_raw_Git_and_accepted_local_exact": true
+    },
+    {
+      "path": "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/published-offline/Genesis-Study-desktop.png",
+      "bytes": 891273,
+      "sha256": "fe257a4a272477ab320363a766e2b4bae0c6046cd37ba093301a54b8eeb1cd73",
+      "mode": "100644",
+      "git_blob": "15bd8954ffe6acd4e83d42a0e60e7961b9159590",
+      "actual_disk_raw_Git_and_accepted_local_exact": true
+    },
+    {
+      "path": "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/published-offline/Genesis-Study-mobile.png",
+      "bytes": 74798,
+      "sha256": "af6b25c06238d45aba1a525e68434bacbf0c37d3d5410b457af822e1e6f2c5fb",
+      "mode": "100644",
+      "git_blob": "3b89c545f7e6472ed84e7d89abdc95d640e8bf39",
+      "actual_disk_raw_Git_and_accepted_local_exact": true
+    },
+    {
+      "path": "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/published-offline/Genesis-Study-reading-desktop.png",
+      "bytes": 1459140,
+      "sha256": "4e8e2455be354102b9555fdc281e122b237fc0bb8a0198b78755b5746e0b2acf",
+      "mode": "100644",
+      "git_blob": "65514889f876f89d5f69ad63786052ba090e4b03",
+      "actual_disk_raw_Git_and_accepted_local_exact": true
+    },
+    {
+      "path": "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/published-offline/Genesis-Study-reading-mobile.png",
+      "bytes": 195398,
+      "sha256": "ff56b11b4f40d9ca896bf723796327a97e5c66fb73e26053c28e80654cddfe81",
+      "mode": "100644",
+      "git_blob": "1cc3ad2dbdc91c4d48a19dafcc47f3a8cbd93a2f",
+      "actual_disk_raw_Git_and_accepted_local_exact": true
+    },
+    {
+      "path": "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/published-offline/Genesis-Study-scripture-desktop.png",
+      "bytes": 273513,
+      "sha256": "286f78af39abee40d7767205605f46a31643e5936098f6aff3d11f5d5253ae8d",
+      "mode": "100644",
+      "git_blob": "72cb5627a32538db929d3ef452ebe97863448e18",
+      "actual_disk_raw_Git_and_accepted_local_exact": true
+    },
+    {
+      "path": "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/published-offline/Genesis-Study-scripture-mobile.png",
+      "bytes": 89878,
+      "sha256": "d0aaa092fde8307e369a95f7634c5df1702306222db97e282406e110caa66e29",
+      "mode": "100644",
+      "git_blob": "5b2ee0a78c56a798dd0789fcfa80e5ad9d3b62b9",
+      "actual_disk_raw_Git_and_accepted_local_exact": true
+    },
+    {
+      "path": "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/published-offline/KJV-Prophecy-Passages-desktop.png",
+      "bytes": 153077,
+      "sha256": "89aa39e910606d7eedd08d396a4045e3b9b3e83856f3305ff38405f799df6cbd",
+      "mode": "100644",
+      "git_blob": "5c10d8352aa6e2eb38f186e70ae26ca791a73710",
+      "actual_disk_raw_Git_and_accepted_local_exact": true
+    },
+    {
+      "path": "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/published-offline/KJV-Prophecy-Passages-mobile.png",
+      "bytes": 88480,
+      "sha256": "837eb909d83cd3fdcc1095bf98214315038db51a6b122c004c67651d1f8971cf",
+      "mode": "100644",
+      "git_blob": "0eec3b4d67193b2bac6ec396727e678783542739",
+      "actual_disk_raw_Git_and_accepted_local_exact": true
+    },
+    {
+      "path": "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/published-offline/Leviticus-Study-desktop.png",
+      "bytes": 835871,
+      "sha256": "948fc7805a1c8a2f1b9f900cd23efdad340ade3db9470470c7eeb08d684892c6",
+      "mode": "100644",
+      "git_blob": "29efce95d0d4735e7f7cffd57dad5648ab316083",
+      "actual_disk_raw_Git_and_accepted_local_exact": true
+    },
+    {
+      "path": "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/published-offline/Leviticus-Study-mobile.png",
+      "bytes": 71471,
+      "sha256": "a983c0bcbc71b18aca582e140783038ec37f57ff17d7deb1938d4c4e2f3d8346",
+      "mode": "100644",
+      "git_blob": "741d672297228bb2bda0fbc8994bb9e2631c6673",
+      "actual_disk_raw_Git_and_accepted_local_exact": true
+    },
+    {
+      "path": "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/published-offline/Leviticus-Study-reading-desktop.png",
+      "bytes": 1365470,
+      "sha256": "c1cc23bc2f7e464d82a1b5f59ad490e091e00fa70c3210fde6baac9c4230cc45",
+      "mode": "100644",
+      "git_blob": "977f8ad0152a0010c7a36cb00275f83926ca3c0c",
+      "actual_disk_raw_Git_and_accepted_local_exact": true
+    },
+    {
+      "path": "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/published-offline/Leviticus-Study-reading-mobile.png",
+      "bytes": 190862,
+      "sha256": "c46d1e2b805b598a235fe8ab2d5348a159552312734cc797ae8845558cbeabbc",
+      "mode": "100644",
+      "git_blob": "b848e5026e50c0a375be377b9f331647aaa4ddfe",
+      "actual_disk_raw_Git_and_accepted_local_exact": true
+    },
+    {
+      "path": "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/published-offline/Leviticus-Study-scripture-desktop.png",
+      "bytes": 273566,
+      "sha256": "3e205fa6407f323b5d344c69d0cab3b938a3dd247577dc0b386485feafc34c4a",
+      "mode": "100644",
+      "git_blob": "c3c73949bf55e455d62b9318dbf26123324f93ae",
+      "actual_disk_raw_Git_and_accepted_local_exact": true
+    },
+    {
+      "path": "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/published-offline/Leviticus-Study-scripture-mobile.png",
+      "bytes": 89288,
+      "sha256": "f87f05bb5b4e57f03433a08cd92668261490a1ba6e2e034b7f15de7dd59a9ae7",
+      "mode": "100644",
+      "git_blob": "9640bfd9ffc70a9d393c1c1dc9db67b5f0ef7092",
+      "actual_disk_raw_Git_and_accepted_local_exact": true
+    },
+    {
+      "path": "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/published-offline/Leviticus-Visual-Atlas-desktop.png",
+      "bytes": 926789,
+      "sha256": "17f4d6897e487fe8c64a5e4e81685104406158d80fb27dc4229c18dea4561384",
+      "mode": "100644",
+      "git_blob": "743d0c28dcc50b615855f9682aeae6072576a91b",
+      "actual_disk_raw_Git_and_accepted_local_exact": true
+    },
+    {
+      "path": "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/published-offline/Leviticus-Visual-Atlas-mobile.png",
+      "bytes": 215201,
+      "sha256": "bcf7bc29275a5e376c41d9b992cc0bea9cdf37c4c81ae244996d94c44b7021ba",
+      "mode": "100644",
+      "git_blob": "5f8a245b2103802f78db803cf348f4b32071b414",
+      "actual_disk_raw_Git_and_accepted_local_exact": true
+    },
+    {
+      "path": "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/published-offline/README-commands-mobile.png",
+      "bytes": 109781,
+      "sha256": "6f76f13e0efcecc430876ed8a55274c56c48993490e5cb9bba7db82e68bd2ba1",
+      "mode": "100644",
+      "git_blob": "353992f1e24c9fc79f1732c33b86955854e9b15d",
+      "actual_disk_raw_Git_and_accepted_local_exact": true
+    },
+    {
+      "path": "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/published-offline/README-desktop.png",
+      "bytes": 224414,
+      "sha256": "dcc600437382d9d4881bd37eecd2dc6817e973bf68780f0017f21d187920d3ad",
+      "mode": "100644",
+      "git_blob": "74a1abc95b48acf2ef3d5a9c9e57600dfa12b8c9",
+      "actual_disk_raw_Git_and_accepted_local_exact": true
+    },
+    {
+      "path": "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/published-offline/README-mobile.png",
+      "bytes": 103109,
+      "sha256": "afa934fbcfeb3a2ab7481f5832d44b8df5136ba8e60d7ec2c002acfa55ffb897",
+      "mode": "100644",
+      "git_blob": "367a48b213d2bb9122aa5ec88cd6a3fe8d5d1f4d",
+      "actual_disk_raw_Git_and_accepted_local_exact": true
+    },
+    {
+      "path": "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/published-offline/index-desktop.png",
+      "bytes": 196493,
+      "sha256": "74eed44867b517298a3b927d5d6b986461ac9cce7a266120fcaf0b17803ca6d1",
+      "mode": "100644",
+      "git_blob": "b041441e8da52359e794a096e7c3bb4ee4a3bc35",
+      "actual_disk_raw_Git_and_accepted_local_exact": true
+    },
+    {
+      "path": "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/published-offline/index-mobile.png",
+      "bytes": 49446,
+      "sha256": "a0b3b5b9fb67d97097551cb841efb8481662cb72d26c67406c18e4808961375a",
+      "mode": "100644",
+      "git_blob": "09b2a8e56e11674757ac6768bd37aad6171be513",
+      "actual_disk_raw_Git_and_accepted_local_exact": true
+    },
+    {
+      "path": "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/published-offline/index-reading-desktop.png",
+      "bytes": 1457955,
+      "sha256": "ca967818416ef2970a4a6227457dd96afc789f91e1433a1ac55ac1eabcd2626a",
+      "mode": "100644",
+      "git_blob": "b15cd1e7a03376b89dde13e4605ebf7d62715250",
+      "actual_disk_raw_Git_and_accepted_local_exact": true
+    },
+    {
+      "path": "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/published-offline/index-reading-mobile.png",
+      "bytes": 195410,
+      "sha256": "84fa97243633e3dd153c98da364a6aef27dd756eb43b89c33c792dae186f4d3f",
+      "mode": "100644",
+      "git_blob": "69dc4e1065d412e85f4d5262b2240f309df44e4e",
+      "actual_disk_raw_Git_and_accepted_local_exact": true
+    },
+    {
+      "path": "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/published-offline/index-scripture-desktop.png",
+      "bytes": 273891,
+      "sha256": "0793ab26e05a5966ae2e4df524ac5178afde94a3dad762186be2bfaf8843bf8f",
+      "mode": "100644",
+      "git_blob": "d4102e4c25682aac41f2e7268435f0e03da6c02c",
+      "actual_disk_raw_Git_and_accepted_local_exact": true
+    },
+    {
+      "path": "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/published-offline/index-scripture-mobile.png",
+      "bytes": 88944,
+      "sha256": "e66462fc1f8854c598592f25c0e3c03c8b2ce056b02fdd784ef2b10e1cf4db3b",
+      "mode": "100644",
+      "git_blob": "6d2953c14eeef24729b39b968702b1b47e624e21",
+      "actual_disk_raw_Git_and_accepted_local_exact": true
+    },
+    {
+      "path": "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/published-offline/offline-report.json",
+      "bytes": 36938,
+      "sha256": "f32e39d624845ed9ca68a866f76bc986ed3a4bc4fb8b2e79d8347af7a5882b5d",
+      "mode": "100644",
+      "git_blob": "2a0bc6b64bf484edd3e1df0514bd484c2224fef5",
+      "actual_disk_raw_Git_and_accepted_local_exact": true
+    },
+    {
+      "path": "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/published-runtime-input-identities.json",
+      "bytes": 150226,
+      "sha256": "d73f406ab2fd671b0b95e1043b40f3694e5a257fc31504e3b00a1147415225d0",
+      "mode": "100644",
+      "git_blob": "2f78bcea05c316e27d70060d74686d4fbe0b414f",
+      "actual_disk_raw_Git_and_accepted_local_exact": true
+    },
+    {
+      "path": "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/published-samuel/2-samuel-5-kjv-1440.png",
+      "bytes": 244463,
+      "sha256": "bb972ed30a15f65015fc9a55775744c7f5f3c0d1187e335236942aa8be49e31b",
+      "mode": "100644",
+      "git_blob": "5f0721d4690afcced6009a1efe1bdfd32a4e24fe",
+      "actual_disk_raw_Git_and_accepted_local_exact": true
+    },
+    {
+      "path": "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/published-samuel/2-samuel-5-kjv-390.png",
+      "bytes": 81275,
+      "sha256": "7170a24bbaf54e171be1a18bcb5d6ec3f241e718ce25ef3c66a1a0abf83dd536",
+      "mode": "100644",
+      "git_blob": "9c8d7e04984551afa6ac43b5d9bae7c520878472",
+      "actual_disk_raw_Git_and_accepted_local_exact": true
+    },
+    {
+      "path": "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/published-samuel/2-samuel-6-kjv-1440.png",
+      "bytes": 257686,
+      "sha256": "e0bd99189c9a8fad5f5950400cd6688a2ed169234db46b26f7bb05722c632554",
+      "mode": "100644",
+      "git_blob": "e54458f5d0fbeb3bfcef199109997a0efcd73c8d",
+      "actual_disk_raw_Git_and_accepted_local_exact": true
+    },
+    {
+      "path": "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/published-samuel/2-samuel-6-kjv-390.png",
+      "bytes": 80398,
+      "sha256": "b10a978079f6db4f719017335b23c3b672501c6426c616322a73105d03399765",
+      "mode": "100644",
+      "git_blob": "0412814b3172c8075760b688c7897388492ed8bd",
+      "actual_disk_raw_Git_and_accepted_local_exact": true
+    },
+    {
+      "path": "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/published-samuel/2-samuel-7-kjv-1440.png",
+      "bytes": 237890,
+      "sha256": "fbec23156a60715c708f4bc94cb0561f00dd82bb26019b4b034104f7a62c3c03",
+      "mode": "100644",
+      "git_blob": "e4c8b34fa2d5a8e7c2c3dcca8b1f7e33b7fe1fc5",
+      "actual_disk_raw_Git_and_accepted_local_exact": true
+    },
+    {
+      "path": "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/published-samuel/2-samuel-7-kjv-390.png",
+      "bytes": 77868,
+      "sha256": "b1da3807d8e6f34eaae7f7d54ba7845ac18dd50766f29f9dbbd629015f82d2cd",
+      "mode": "100644",
+      "git_blob": "8ada6bb07222b5d736e2ee5e926ef3c241967129",
+      "actual_disk_raw_Git_and_accepted_local_exact": true
+    },
+    {
+      "path": "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/published-samuel/2-samuel-8-kjv-1440.png",
+      "bytes": 271936,
+      "sha256": "d19be78798e0efed0ee5484aa6e1e5ceebb76b832d7431840b7c1f16dd19b09a",
+      "mode": "100644",
+      "git_blob": "500ffee7b9adef6db68e648307cc865cef7fe400",
+      "actual_disk_raw_Git_and_accepted_local_exact": true
+    },
+    {
+      "path": "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/published-samuel/2-samuel-8-kjv-390.png",
+      "bytes": 89891,
+      "sha256": "f546e6af3428ae319854a50ec914a547b2b82df8cd0d83fdba2f7d5ddf56ac35",
+      "mode": "100644",
+      "git_blob": "2779315dcc6e7061699b9ee6d358eb119d0058fa",
+      "actual_disk_raw_Git_and_accepted_local_exact": true
+    },
+    {
+      "path": "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/published-samuel/2-samuel-chapter-5-1440.png",
+      "bytes": 213482,
+      "sha256": "5f0130f339415e80dca5f4068ec823a68c328720d41c550d2a46f077ef4e7127",
+      "mode": "100644",
+      "git_blob": "ed01d30ff557344c7fed2563d7d89ebaa9e87720",
+      "actual_disk_raw_Git_and_accepted_local_exact": true
+    },
+    {
+      "path": "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/published-samuel/2-samuel-chapter-5-390.png",
+      "bytes": 85063,
+      "sha256": "412fa7d3412ffb79077c6fd46f0b8b7264050d02074e47f54dcfbf376af85a0d",
+      "mode": "100644",
+      "git_blob": "67fc36fbde2960b4a1630be4427dc9140f51b060",
+      "actual_disk_raw_Git_and_accepted_local_exact": true
+    },
+    {
+      "path": "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/published-samuel/2-samuel-chapter-6-1440.png",
+      "bytes": 220330,
+      "sha256": "409a2f41b94249cb08401f6295e893f81cd87cb956535f208106c68988fa1143",
+      "mode": "100644",
+      "git_blob": "1bcba97d4e651acc910ce81049590692daa17344",
+      "actual_disk_raw_Git_and_accepted_local_exact": true
+    },
+    {
+      "path": "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/published-samuel/2-samuel-chapter-6-390.png",
+      "bytes": 83385,
+      "sha256": "4c9e4498a10631149d044631ea975d5d02ad40188e666bf9fcc9f57c86023fdd",
+      "mode": "100644",
+      "git_blob": "5918179536bb88bbc59ec891f6ba9e7ce8e97ee8",
+      "actual_disk_raw_Git_and_accepted_local_exact": true
+    },
+    {
+      "path": "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/published-samuel/2-samuel-chapter-7-1440.png",
+      "bytes": 216670,
+      "sha256": "35fa5329b7e97119bb9d9c4a1a6e8ceb2a18a6488308ddf9598f044c8b66110a",
+      "mode": "100644",
+      "git_blob": "faef7c7576f2970aabb66b49a831bb32da83117c",
+      "actual_disk_raw_Git_and_accepted_local_exact": true
+    },
+    {
+      "path": "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/published-samuel/2-samuel-chapter-7-390.png",
+      "bytes": 89168,
+      "sha256": "60f96c00d0b0d9effaa00add49a37c76e33b975c9c15ab358bbabbf23cc62b3c",
+      "mode": "100644",
+      "git_blob": "ff625022192a416b6db96810da07f439f285d7a4",
+      "actual_disk_raw_Git_and_accepted_local_exact": true
+    },
+    {
+      "path": "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/published-samuel/2-samuel-chapter-8-1440.png",
+      "bytes": 222986,
+      "sha256": "eaa95de807b75b34f25bd29d43b2c1e167a673680d07eba6e0abbe88bf89bed5",
+      "mode": "100644",
+      "git_blob": "9da8a0c05cb052ea0a84a1e61cbd6bcd228940fd",
+      "actual_disk_raw_Git_and_accepted_local_exact": true
+    },
+    {
+      "path": "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/published-samuel/2-samuel-chapter-8-390.png",
+      "bytes": 88185,
+      "sha256": "1e8fc7da4f21e9380183151f15545efc505c0f15d4a0d7b7f4d71f414a1791f2",
+      "mode": "100644",
+      "git_blob": "5f3ab20193e85d2030c870c5c077979e603eb56e",
+      "actual_disk_raw_Git_and_accepted_local_exact": true
+    },
+    {
+      "path": "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/published-samuel/2-samuel-chapter-index-1440.png",
+      "bytes": 188935,
+      "sha256": "57aacf1b2af6281c068af912376799be8abf35879da899391ae8687858a5e9d5",
+      "mode": "100644",
+      "git_blob": "aef423c9a5f9cfa751fc6bf2e16c867eeab1d47c",
+      "actual_disk_raw_Git_and_accepted_local_exact": true
+    },
+    {
+      "path": "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/published-samuel/2-samuel-chapter-index-390.png",
+      "bytes": 66161,
+      "sha256": "ee1961c53e3151e3515b745c5875cdf4381ac072a3dfd7a5e534e23c2ed9e290",
+      "mode": "100644",
+      "git_blob": "d8bfb9649cf26da085accda183b438dce8600cbf",
+      "actual_disk_raw_Git_and_accepted_local_exact": true
+    },
+    {
+      "path": "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/published-samuel/2-samuel-study-stop-8-1440.png",
+      "bytes": 622489,
+      "sha256": "72c65d98dd6be858109f809862ad79ad0df4200417f22cf776fa1b858b2344c4",
+      "mode": "100644",
+      "git_blob": "94e3b6ea65582973cbd015297e3d5fdefd290928",
+      "actual_disk_raw_Git_and_accepted_local_exact": true
+    },
+    {
+      "path": "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/published-samuel/2-samuel-study-stop-8-390.png",
+      "bytes": 164775,
+      "sha256": "b53d0e608958361eafcff485fe5f401ba4e7b64935905e52c5559a0d95205fcb",
+      "mode": "100644",
+      "git_blob": "b14f3e655cd29f159ebf615fff01638dc6ddd87f",
+      "actual_disk_raw_Git_and_accepted_local_exact": true
+    },
+    {
+      "path": "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/published-samuel/boundary-1-samuel-31-footer-1440.png",
+      "bytes": 509835,
+      "sha256": "f98a020cb7eb921621573687cf3b28c9bc4282a4b5d2b1f01179143148d2cd88",
+      "mode": "100644",
+      "git_blob": "19b1fa8e65a2d7e04d54e8322b11e651a6bfd199",
+      "actual_disk_raw_Git_and_accepted_local_exact": true
+    },
+    {
+      "path": "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/published-samuel/boundary-1-samuel-31-footer-390.png",
+      "bytes": 138042,
+      "sha256": "74ee32120c8e7397f1b525b8f3661c822ae0b9909adc16fad6b652d44d95cd8f",
+      "mode": "100644",
+      "git_blob": "cebbebbca0c5abfff542e96eb33bdc65e055da12",
+      "actual_disk_raw_Git_and_accepted_local_exact": true
+    },
+    {
+      "path": "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/published-samuel/boundary-2-samuel-1-arrival-1440.png",
+      "bytes": 183043,
+      "sha256": "e65c9226039932921d09acb1c1c04d06c3b75c41d619341834b3ed79a74c8673",
+      "mode": "100644",
+      "git_blob": "e7b232722bf26ccdec44c10c9798970818076976",
+      "actual_disk_raw_Git_and_accepted_local_exact": true
+    },
+    {
+      "path": "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/published-samuel/boundary-2-samuel-1-arrival-390.png",
+      "bytes": 80031,
+      "sha256": "f8624bde0b5eb48f322929a84c5136507cf55a406fd6d24b944e3ce58fdb6aaa",
+      "mode": "100644",
+      "git_blob": "18251a9707816fe0119a7161f46f5cd2b14d5a9c",
+      "actual_disk_raw_Git_and_accepted_local_exact": true
+    },
+    {
+      "path": "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/published-samuel/boundary-2-samuel-4-footer-1440.png",
+      "bytes": 240862,
+      "sha256": "9afa0be11a5a5f80a73b2ba9ffeaeafbbc79eb479e5fc4de3d3a98d56c124786",
+      "mode": "100644",
+      "git_blob": "43a6bad5f3423cf6306b4198a297daa263ce1759",
+      "actual_disk_raw_Git_and_accepted_local_exact": true
+    },
+    {
+      "path": "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/published-samuel/boundary-2-samuel-4-footer-390.png",
+      "bytes": 93531,
+      "sha256": "ba5a6f8ce594f4c285397384d75ca2795aeafa3520784bc556f3bff16e149b78",
+      "mode": "100644",
+      "git_blob": "2334bd057e7a830c2911e09cb0584ae4245fc7ba",
+      "actual_disk_raw_Git_and_accepted_local_exact": true
+    },
+    {
+      "path": "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/published-samuel/boundary-2-samuel-5-arrival-1440.png",
+      "bytes": 213505,
+      "sha256": "58e189ea2e8c0ba5a5eea88d06a72aee7507e86eb0b76a979aa4540b4e80d75c",
+      "mode": "100644",
+      "git_blob": "a10eef5862f0b644f6333b02480e219dca3fe139",
+      "actual_disk_raw_Git_and_accepted_local_exact": true
+    },
+    {
+      "path": "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/published-samuel/boundary-2-samuel-5-arrival-390.png",
+      "bytes": 85063,
+      "sha256": "412fa7d3412ffb79077c6fd46f0b8b7264050d02074e47f54dcfbf376af85a0d",
+      "mode": "100644",
+      "git_blob": "67fc36fbde2960b4a1630be4427dc9140f51b060",
+      "actual_disk_raw_Git_and_accepted_local_exact": true
+    },
+    {
+      "path": "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/published-samuel/samuel-reader.json",
+      "bytes": 37261,
+      "sha256": "59b5bd41acfeb6130c5a4a5a5fb88f1b1de40a2e6de35183bc5a6efc922b4280",
+      "mode": "100644",
+      "git_blob": "d1d0151d77f9f9ade617a573c7ed9a8deb0aac23",
+      "actual_disk_raw_Git_and_accepted_local_exact": true
+    },
+    {
+      "path": "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/published-source-to-html.json",
+      "bytes": 170390,
+      "sha256": "08b7f87ccf2509f9766ee36ed28d28cb5eb630e404968bf7cd16bd33898e0d51",
+      "mode": "100644",
+      "git_blob": "8acc18be3c6f0ca1f6ec97ac90bb0f608dd48ca8",
+      "actual_disk_raw_Git_and_accepted_local_exact": true
+    },
+    {
+      "path": "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/samuel-routes.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "mode": "100644",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "actual_disk_raw_Git_and_accepted_local_exact": true
+    },
+    {
+      "path": "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/samuel-routes.stdout.txt",
+      "bytes": 54,
+      "sha256": "2394ff81f3eef4ebcc5e0018bf950b54fff75e23ecd51e89df7834f84013475a",
+      "mode": "100644",
+      "git_blob": "fcaa34a55c1a9dcaef743117ca1c9c217d5317ab",
+      "actual_disk_raw_Git_and_accepted_local_exact": true
+    },
+    {
+      "path": "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/seven-documents.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "mode": "100644",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "actual_disk_raw_Git_and_accepted_local_exact": true
+    },
+    {
+      "path": "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/seven-documents.stdout.txt",
+      "bytes": 331,
+      "sha256": "3be206257f6a561798abf7f3a9f45c24a9f8d40e9a36f16701a012d8b1600b73",
+      "mode": "100644",
+      "git_blob": "3e59bdbcd59d781815c206d943002b702f909580",
+      "actual_disk_raw_Git_and_accepted_local_exact": true
+    },
+    {
+      "path": "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/source-to-html.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "mode": "100644",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "actual_disk_raw_Git_and_accepted_local_exact": true
+    },
+    {
+      "path": "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/source-to-html.stdout.txt",
+      "bytes": 132,
+      "sha256": "c9bb3fb3cdf4f55d77b6d107152bc56abec22f3d87809639ded146fbb073fa9b",
+      "mode": "100644",
+      "git_blob": "802f07d0342d577be1e98612e7ef5378cd51fc78",
+      "actual_disk_raw_Git_and_accepted_local_exact": true
+    },
+    {
+      "path": "docs/qa/2-samuel-05-08/owner-run-acceptance/ownership-before-editing.json",
+      "bytes": 1346,
+      "sha256": "833aefdf024f91a0eae830e5b4da945aafd2f9c646b01f992f170097c1ef7ded",
+      "mode": "100644",
+      "git_blob": "27072eefa04995b8e73c8b2486ffcc2b90ebb198",
+      "actual_disk_raw_Git_and_accepted_local_exact": true
+    },
+    {
+      "path": "docs/qa/2-samuel-05-08/owner-run-acceptance/publication-file-map.json",
+      "bytes": 51655,
+      "sha256": "7b8467075457a2c5619b3c2fd51f500121aeb38865d9c98deabfa0d79d1a3522",
+      "mode": "100644",
+      "git_blob": "8d08b1578cd260a0353be1b23619921c75631703",
+      "actual_disk_raw_Git_and_accepted_local_exact": true
+    }
+  ],
+  "missing_blob_upload_observation_resolution": {
+    "original_observations_preserved": "publication/initial-tree-creation-observation.json, expected-tree-diagnostic-read.json, tree-creation-diagnostic-response.json and missing-image-upload-followup.json",
+    "initial_failed_create_tree_full_response_not_retained": true,
+    "later_diagnostic_422_invalid_blob_preserved": true,
+    "text_only_PNG_fetch_capability_error_preserved": true,
+    "no_text_connector_binary_readback_claim": true,
+    "ordinary_published_Git_readback_completed": true,
+    "actual_PNG": {
+      "path": "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/published-offline/README-mobile.png",
+      "bytes": 103109,
+      "sha256": "afa934fbcfeb3a2ab7481f5832d44b8df5136ba8e60d7ec2c002acfa55ffb897",
+      "mode": "100644",
+      "git_blob": "367a48b213d2bb9122aa5ec88cd6a3fe8d5d1f4d",
+      "actual_disk_raw_Git_and_accepted_local_exact": true
+    },
+    "actual_PNG_identical_to_raw_owner_evidence": true,
+    "PNG_dimensions": [
+      390,
+      844
+    ],
+    "PNG_integrity_valid": true,
+    "resolution": "The final ordinary Git checkout contains the exact acknowledged blob and all expected bytes; the actual published tree is the exact expected aab86748 tree. No remaining publication identity defect."
+  },
+  "frozen_machine_review_manifest_still_exact": true,
+  "no_browser_or_rebuild": true,
+  "full_base_file_readback_scope": "Previously accepted owner-tested main remains preserved by exact tree/object comparison for this interim import; full all-file readback is reserved for final acceptance task and final main.",
+  "findings": []
+}

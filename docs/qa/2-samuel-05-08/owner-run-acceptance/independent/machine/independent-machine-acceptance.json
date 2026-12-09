@@ -1,0 +1,324 @@
+{
+  "schema": "independent-owner-machine-provenance-input-acceptance/v1",
+  "reviewer": "/root/implementation_review",
+  "reviewed_utc": "2026-12-09T16:51:54.348579+00:00",
+  "decision": "ACCEPTED_MACHINE_PROVENANCE_AND_INPUTS_ONLY",
+  "scope": "2 Samuel5\u20138 owner-run reader evidence; stop before9. Accepted source is bound without reopening editorial review. Actual screenshot visual review and acceptance publication remain separate.",
+  "tested_published_main": "7e8e1f7ca0a569e583c6b1322b6cbfb3c459fac0",
+  "tested_tree": "d0cd352fccddab9b3c7dd29aed8effbf837b700c",
+  "ordered_parents": [
+    "d7c1d5a0aedb266734b08cc573d65a3f47197a37",
+    "336b3b1bf99d6def28af8ba0764c105378d25565"
+  ],
+  "starting_baseline": "d7c1d5a0aedb266734b08cc573d65a3f47197a37",
+  "archive": {
+    "archive_name": "Bible-Study-Guide-2-Samuel-05-08-offline-evidence.tar.gz",
+    "archive_bytes": 18431646,
+    "archive_sha256": "8c57c2544c77e62e5efb6b891427bd01acf038f8ee2a64a1ec1a831482d89e08",
+    "checksum_file_sha256": "4a3e7916d9bbfcfc5b2bf409249961fdab43ba31fb522b403fa8201a9025b1be",
+    "substantive_files": 88,
+    "actual_pngs": 63,
+    "macOS_metadata_companions": 92
+  },
+  "all_180_archive_regular_files_and_extraction_bytes_exact": true,
+  "raw_originals_and_metadata_companions_preserved": true,
+  "owner_execution": {
+    "operator": "owner-run macOS verification",
+    "finished_utc": "2026-12-09T16:40:49.211Z",
+    "host_reported": {
+      "platform": "darwin",
+      "release": "27.2.0",
+      "architecture": "arm64"
+    },
+    "node": "v24.17.0",
+    "npm": "11.13.0",
+    "browser_reported": {
+      "product": "Google Chrome",
+      "selected_executable_basename": "Google Chrome",
+      "sha256": "4ab5990d1ac700b6739b9e0ed463c3fb2d1421d95f5d43859250213d7c267620",
+      "bytes": 349152,
+      "downloaded": false,
+      "sandbox_enabled_on_macos": true,
+      "version": "158.0.8127.109"
+    },
+    "four_component_CDP_identities_consistent": {
+      "protocolVersion": "1.3",
+      "product": "Chrome/158.0.8127.109",
+      "revision": "@6794c5eca2c577a2a8105e641fd90a474e3259ff",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+      "jsVersion": "15.8.62.84"
+    },
+    "fresh_published_and_baseline_checkouts": true,
+    "rebuilt": false,
+    "network_preparation": "Git/npm preparation only; all actual browser contexts use local files and offline:true.",
+    "five_published_QA_scripts_exact": [
+      {
+        "path": "docs/qa/2-samuel-05-08/run-macos-offline.mjs",
+        "mode": "100644",
+        "git_blob": "e0c5b0394f33bb686c63fe6d9bb5111e601f0984",
+        "bytes": 14027,
+        "sha256": "12558c9b168285c3dcf8c7ec68d83bad1d96fc985992b02b0159b64d948341be",
+        "raw_git_and_disk_exact": true
+      },
+      {
+        "path": "docs/qa/2-samuel-05-08/verify-samuel-reader.mjs",
+        "mode": "100644",
+        "git_blob": "acb5ec77c2fe0c7379d6f742aa15a04476664eec",
+        "bytes": 21084,
+        "sha256": "7e5de9d033d8e138363fc787bd6505024916b3d2a03a37f413e904ef639f3274",
+        "raw_git_and_disk_exact": true
+      },
+      {
+        "path": "docs/qa/2-samuel-05-08/check-source-to-html.mjs",
+        "mode": "100644",
+        "git_blob": "8f583f58ffb91382fd4dde4e8313201a328b034b",
+        "bytes": 9170,
+        "sha256": "4f9e783505b1b22a477ff0dbd21782a13e4852c59600634811dc9592e2b05c58",
+        "raw_git_and_disk_exact": true
+      },
+      {
+        "path": "docs/qa/2-samuel-05-08/check-offline.mjs",
+        "mode": "100644",
+        "git_blob": "fdecf5555ba1e332796792612e6003def89898c2",
+        "bytes": 24905,
+        "sha256": "1d54c06f4260ed7daf3745c27d3644516ef91f75c786159dacc9f44c6630c85a",
+        "raw_git_and_disk_exact": true
+      },
+      {
+        "path": "docs/qa/2-samuel-05-08/capture-samuel-chart.mjs",
+        "mode": "100644",
+        "git_blob": "63b639936e94b66ac506f92da3a89a69cd7efbfc",
+        "bytes": 7641,
+        "sha256": "ea813191694e5c2afe3cfafeaa06cb752d91ee0fb99791d455327e1e7ec80137",
+        "raw_git_and_disk_exact": true
+      }
+    ],
+    "locked_package_and_lock_exact": true,
+    "lifecycle_scripts_disabled": true,
+    "browser_download_disabled": true,
+    "all_nine_stages_exit_zero": true,
+    "all_18_stdout_stderr_logs_read": true,
+    "no_component_stderr_errors": true
+  },
+  "source_to_render": {
+    "all_275_statuses_and_source_hashes_checked": true,
+    "all_275_expected_and_actual_text_hashes_match_prior_static_source_proof": true,
+    "all_275_character_counts_match": true,
+    "unexpected_ids": [],
+    "normalization_limitations": [
+      "Whitespace and heading levels are normalized. Known generated chapter kicker, reading links, figure captions, related-reading blocks and navigation are excluded.",
+      "Source-note identifiers use the existing reader transform. This check does not validate Scripture interpretation, source attribution, link destinations, visual layout or running page interactions."
+    ]
+  },
+  "route_and_canonical_acceptance": {
+    "viewports": [
+      {
+        "width": 1440,
+        "height": 1000
+      },
+      {
+        "width": 390,
+        "height": 844
+      }
+    ],
+    "new_studies": [
+      5,
+      6,
+      7,
+      8
+    ],
+    "new_assigned_verses": 95,
+    "questions": 32,
+    "both_indexes": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "canonical_chapters": 24,
+    "canonical_verses": 695,
+    "complete_KJV_text_comparisons_each_viewport": true,
+    "actual_5_to_4_to_5_clicks": true,
+    "actual_5_to_6_to_7_to_8_clicks": true,
+    "stop_before_study9": true,
+    "both_1_Samuel31_2_Samuel1_boundary_clicks": true,
+    "working_studies": 275,
+    "reviewed_of_canonical": "8 of24",
+    "illustrated_release_studies": 117,
+    "all39_named_route_preservation_inputs_exact": true
+  },
+  "seven_document_runtime": {
+    "all_seven_document_identities_exact": true,
+    "local_file_stylesheets": true,
+    "browser_online_false": true,
+    "all_images_loaded": true,
+    "all_five_bundled_font_faces_loaded": true,
+    "no_network_attempts_failed_requests_script_or_console_errors": true,
+    "desktop_and_mobile_document_widths_equal_viewports": true,
+    "reviewed_controls": "Contents/index/study navigation; book navigation and search; KJV ranges and invalid-range response; modal close controls; passage filters/no-result/clear/count; reading progress persistence/export/import; mobile modal fit and README command-table layout."
+  },
+  "chart_and_print_scope": {
+    "all220_SVG_placements_checked_at_each_viewport": true,
+    "scale_formula": "Bound checker asserts actual width/height within1px of1.3 times actual original-size measurements; focusability, within-page frame and programmatic right-edge reachability checked for every placement.",
+    "selected_outline_actual_keyboard_pan": [
+      {
+        "width": 1440,
+        "height": 1000,
+        "left": 9,
+        "frame": 1146,
+        "chart": 1360
+      },
+      {
+        "width": 390,
+        "height": 844,
+        "left": 4,
+        "frame": 366,
+        "chart": 455
+      }
+    ],
+    "selected_outline_initial_and_programmatic_right_edge_geometry": [
+      {
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        },
+        "positions": [
+          {
+            "position": "initial",
+            "scroll_left": 0,
+            "client_width": 1146,
+            "scroll_width": 1360,
+            "frame_left": 282,
+            "frame_right": 1428,
+            "image_width": 1359.796875,
+            "image_height": 930.609375,
+            "viewport_width": 1440
+          },
+          {
+            "position": "right",
+            "scroll_left": 214,
+            "client_width": 1146,
+            "scroll_width": 1360,
+            "frame_left": 282,
+            "frame_right": 1428,
+            "image_width": 1359.796875,
+            "image_height": 930.609375,
+            "viewport_width": 1440
+          }
+        ]
+      },
+      {
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "positions": [
+          {
+            "position": "initial",
+            "scroll_left": 0,
+            "client_width": 366,
+            "scroll_width": 455,
+            "frame_left": 12,
+            "frame_right": 378,
+            "image_width": 455,
+            "image_height": 311.390625,
+            "viewport_width": 390
+          },
+          {
+            "position": "right",
+            "scroll_left": 89,
+            "client_width": 366,
+            "scroll_width": 455,
+            "frame_left": 12,
+            "frame_right": 378,
+            "image_width": 455,
+            "image_height": 311.390625,
+            "viewport_width": 390
+          }
+        ]
+      }
+    ],
+    "ordinary_print_documents": 5,
+    "ordinary_print_SVG_placements": 220,
+    "print_assertion": "Bound verifier compares every matching SVG width and height to the exact baseline with absolute differences below0.1px. Reports retain document counts/hashes/PASS; individual per-chart print coordinate arrays were not retained.",
+    "physical_device_Safari_Firefox_or_PDF_acceptance": false
+  },
+  "input_and_publication_identity": {
+    "runtime_union423_reconstructed_from_all_components": true,
+    "runtime_union_record": {
+      "path": "runtime-input-union-review.json",
+      "bytes": 174318,
+      "sha256": "82de980875d8e6c8a28e771d7c4456c0222774c58854400fabf229ee935b73f1"
+    },
+    "static_union723_separately_rehashed": true,
+    "source10_and_content_validation18_exact": true,
+    "separate_static_source_record": {
+      "path": "separate-static-and-source-binding.json",
+      "bytes": 221339,
+      "sha256": "4bd760ab12ef315ce1e4ab0d3235f018ca5c84bd5022ce16d404da60f5f0240f"
+    },
+    "owner_all2703_file_ledger_exact_to_fresh_independent_Git_disk_readback": true,
+    "tree_entries": 2906,
+    "files": 2703,
+    "bytes": 381009684,
+    "protected_prior_files": 2499,
+    "whole_historical_suffixes": 7,
+    "immutable_Scripture_hash_exact": true
+  },
+  "capture_identity": {
+    "actual_PNGs": 63,
+    "all_file_hashes_and_byte_counts_match_summary": true,
+    "all_63_capture_settlements_and_dimensions_checked": true,
+    "all_63_PNGs_fully_decoded_for_integrity_only": true,
+    "record": {
+      "path": "png-provenance-and-capture-review.json",
+      "bytes": 43138,
+      "sha256": "ee1a01b4fec6902d97938d3bdfc503ae5ded51b558c3de3311930ac9a3807004"
+    },
+    "actual_visual_review_by_this_reviewer": false
+  },
+  "original_observations_preserved": [
+    "General index-desktop capture follows prior navigation and is not a homepage claim; its recorded scroll position remains preserved. Modal PNGs show their visible portions, while complete chapter text is separately checked.",
+    "The selected chart captures use programmatic initial/right-edge positions. Keyboard panning is a separate actual-control check, with positive9px desktop and4px mobile scroll; it is not a claim of keyboard panning every chart to its end.",
+    "Chrome reports fallback SVG natural dimensions219\u00d7150 for the selected outline; actual measured display geometry is separately recorded. No artwork/resolution correction or replacement capture is inferred.",
+    "Chrome protocol user agent retains its own generic Intel/MacOS10_15_7 text, while the owner host reports Darwin27.2.0 arm64; the browser user agent is not used to infer the physical host OS or architecture.",
+    "The machine reports retain their original pending-independent-review labels. This separate receipt accepts the machine/provenance/input evidence only.",
+    "An unrelated prior hosted scratch baseline path was unavailable during this resumed review. That actual readback error is recorded separately; the complete successful fresh read used the existing clean identical baseline-start checkout. No owner/browser execution was repeated."
+  ],
+  "evidence": {
+    "reports_and_logs": {
+      "path": "report-and-log-identities.json",
+      "bytes": 4370,
+      "sha256": "2da0ed8b01e5186288e107e50c6fa206c61e6aa4c8183047c8b9eb2ac8cebec4"
+    },
+    "fresh_full_readback": {
+      "path": "current-published-full-file-readback-v2.json",
+      "bytes": 872970,
+      "sha256": "39ed2e6960b941ac48eda63ab4acec9fe5917440626ff0e56c35a87f62398fb2"
+    },
+    "fresh_readback_execution": {
+      "path": "current-readback-v2-execution.json",
+      "bytes": 1393,
+      "sha256": "f994c7538a66ca926cdef2017eb9094d59b499e8d8cd6bb84a4ac3d5b3720943"
+    },
+    "archive_review": {
+      "path": "archive-extraction-review.json",
+      "bytes": 54848,
+      "sha256": "5a86375f56d26dd58015214aa4ad88d180d56a71f58c6c9891fd634919406873"
+    }
+  },
+  "machine_provenance_and_inputs_accepted": true,
+  "blocking_machine_findings": [],
+  "owner_report_errors": [],
+  "visual_acceptance_by_this_reviewer": false,
+  "combined_runtime_acceptance_requires_separate_visual_receipt": true,
+  "published_runtime_and_milestone_flags_at_review": false,
+  "reviewer_browser_launches": 0,
+  "reviewer_browser_downloads": 0,
+  "reviewer_browser_reruns": 0,
+  "remaining": "Separate actual visual acceptance of every one of these63 exact PNGs, exact public privacy mapping/import review and independent acceptance-only publication preserving runtime423/static723/source10/dependency18. Other teacher/art/chart/register/PDF/release/navigation/maps/history/private-archive gates remain separate."
+}

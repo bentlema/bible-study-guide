@@ -1,0 +1,1197 @@
+{
+  "schema": "bsg.actual-visual-review.v1",
+  "reviewer": "/root/book_author",
+  "role": "Independent actual visual review of the 31 general-document captures only",
+  "ownership_note": "This reviewer previously authored the accepted chapter manuscripts. This bounded role reviews general-document screenshots; the reviewer did not implement the reader integration, author the runtime checker, or operate the owner browser run. This receipt does not approve its own source content or replace the separate implementation, machine-evidence, and Samuel/chart reviews.",
+  "review_completed_utc": "2026-12-09T16:51:52.729058+00:00",
+  "tested_main": "7e8e1f7ca0a569e583c6b1322b6cbfb3c459fac0",
+  "tested_tree": "d0cd352fccddab9b3c7dd29aed8effbf837b700c",
+  "scope": {
+    "book": "2 Samuel",
+    "chapter_study_range": "5–8",
+    "stop_before_study": 9,
+    "image_directory": "evidence/published-offline",
+    "required_actual_png_count": 31,
+    "actual_pngs_personally_opened": 31,
+    "distinct_png_sha256_count": 30,
+    "desktop_count": 15,
+    "mobile_count": 16,
+    "image_bytes": 12668429,
+    "other_32_samuel_and_chart_captures": "Separately assigned and outside this receipt"
+  },
+  "source_report": {
+    "path": "evidence/published-offline/offline-report.json",
+    "bytes": 37239,
+    "sha256": "30aa7aa254f2ddb96fadca727559d399b812a24b7dd60a59f47dc039d0131b27",
+    "recorded_status": "PASS",
+    "original_independent_review_status": "PENDING_SEPARATE_EVIDENCE_AND_SCREENSHOT_REVIEW",
+    "original_label_preserved": true,
+    "report_use": "Read document checks, errors/resources/layout, tested identities, and all 31 capture settlements for capture context. Independent machine/input acceptance is separately owned."
+  },
+  "capture_code": {
+    "published_path": "docs/qa/2-samuel-05-08/check-offline.mjs",
+    "published_commit": "7e8e1f7ca0a569e583c6b1322b6cbfb3c459fac0",
+    "sha256": "1d54c06f4260ed7daf3745c27d3644516ef91f75c786159dacc9f44c6630c85a",
+    "exact_published_bytes_verified": true,
+    "ordering_read": "settledScreenshot; checkReviewChapters; interactions; main document/capture loop",
+    "state_conclusions": [
+      "The index desktop image is taken after canonical checks and shows the local reader at 2 Samuel 24; it is not a homepage image.",
+      "Reading images follow the first book-navigation link and show book overviews.",
+      "Scripture images follow the first data-ref link and show the Genesis 49 modal; screenshots cover visible panel portions.",
+      "The README commands image follows scrollIntoViewIfNeeded on the first pre element. No horizontal code-pane pan is performed before this capture.",
+      "General mobile captures follow a return to page scroll position zero."
+    ]
+  },
+  "archive_classification": {
+    "path": "archive-classification.json",
+    "sha256": "d7cbaa3c210e6d9a39be74fef270cdda163650d70c7d01d3110af7ff254ad7e9",
+    "31_scoped_png_identities_match": true,
+    "excluded_png_named_appledouble_companions": [
+      {
+        "path": "evidence/published-offline/._Exodus-Study-desktop.png",
+        "bytes": 163,
+        "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+        "classification": "AppleDouble metadata companion; not PNG"
+      },
+      {
+        "path": "evidence/published-offline/._Exodus-Study-mobile.png",
+        "bytes": 163,
+        "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+        "classification": "AppleDouble metadata companion; not PNG"
+      },
+      {
+        "path": "evidence/published-offline/._Exodus-Study-reading-desktop.png",
+        "bytes": 163,
+        "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+        "classification": "AppleDouble metadata companion; not PNG"
+      },
+      {
+        "path": "evidence/published-offline/._Exodus-Study-reading-mobile.png",
+        "bytes": 163,
+        "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+        "classification": "AppleDouble metadata companion; not PNG"
+      },
+      {
+        "path": "evidence/published-offline/._Exodus-Study-scripture-desktop.png",
+        "bytes": 163,
+        "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+        "classification": "AppleDouble metadata companion; not PNG"
+      },
+      {
+        "path": "evidence/published-offline/._Exodus-Study-scripture-mobile.png",
+        "bytes": 163,
+        "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+        "classification": "AppleDouble metadata companion; not PNG"
+      },
+      {
+        "path": "evidence/published-offline/._Genesis-Study-desktop.png",
+        "bytes": 163,
+        "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+        "classification": "AppleDouble metadata companion; not PNG"
+      },
+      {
+        "path": "evidence/published-offline/._Genesis-Study-mobile.png",
+        "bytes": 163,
+        "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+        "classification": "AppleDouble metadata companion; not PNG"
+      },
+      {
+        "path": "evidence/published-offline/._Genesis-Study-reading-desktop.png",
+        "bytes": 163,
+        "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+        "classification": "AppleDouble metadata companion; not PNG"
+      },
+      {
+        "path": "evidence/published-offline/._Genesis-Study-reading-mobile.png",
+        "bytes": 163,
+        "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+        "classification": "AppleDouble metadata companion; not PNG"
+      },
+      {
+        "path": "evidence/published-offline/._Genesis-Study-scripture-desktop.png",
+        "bytes": 163,
+        "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+        "classification": "AppleDouble metadata companion; not PNG"
+      },
+      {
+        "path": "evidence/published-offline/._Genesis-Study-scripture-mobile.png",
+        "bytes": 163,
+        "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+        "classification": "AppleDouble metadata companion; not PNG"
+      },
+      {
+        "path": "evidence/published-offline/._KJV-Prophecy-Passages-desktop.png",
+        "bytes": 163,
+        "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+        "classification": "AppleDouble metadata companion; not PNG"
+      },
+      {
+        "path": "evidence/published-offline/._KJV-Prophecy-Passages-mobile.png",
+        "bytes": 163,
+        "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+        "classification": "AppleDouble metadata companion; not PNG"
+      },
+      {
+        "path": "evidence/published-offline/._Leviticus-Study-desktop.png",
+        "bytes": 163,
+        "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+        "classification": "AppleDouble metadata companion; not PNG"
+      },
+      {
+        "path": "evidence/published-offline/._Leviticus-Study-mobile.png",
+        "bytes": 163,
+        "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+        "classification": "AppleDouble metadata companion; not PNG"
+      },
+      {
+        "path": "evidence/published-offline/._Leviticus-Study-reading-desktop.png",
+        "bytes": 163,
+        "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+        "classification": "AppleDouble metadata companion; not PNG"
+      },
+      {
+        "path": "evidence/published-offline/._Leviticus-Study-reading-mobile.png",
+        "bytes": 163,
+        "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+        "classification": "AppleDouble metadata companion; not PNG"
+      },
+      {
+        "path": "evidence/published-offline/._Leviticus-Study-scripture-desktop.png",
+        "bytes": 163,
+        "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+        "classification": "AppleDouble metadata companion; not PNG"
+      },
+      {
+        "path": "evidence/published-offline/._Leviticus-Study-scripture-mobile.png",
+        "bytes": 163,
+        "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+        "classification": "AppleDouble metadata companion; not PNG"
+      },
+      {
+        "path": "evidence/published-offline/._Leviticus-Visual-Atlas-desktop.png",
+        "bytes": 163,
+        "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+        "classification": "AppleDouble metadata companion; not PNG"
+      },
+      {
+        "path": "evidence/published-offline/._Leviticus-Visual-Atlas-mobile.png",
+        "bytes": 163,
+        "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+        "classification": "AppleDouble metadata companion; not PNG"
+      },
+      {
+        "path": "evidence/published-offline/._README-commands-mobile.png",
+        "bytes": 163,
+        "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+        "classification": "AppleDouble metadata companion; not PNG"
+      },
+      {
+        "path": "evidence/published-offline/._README-desktop.png",
+        "bytes": 163,
+        "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+        "classification": "AppleDouble metadata companion; not PNG"
+      },
+      {
+        "path": "evidence/published-offline/._README-mobile.png",
+        "bytes": 163,
+        "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+        "classification": "AppleDouble metadata companion; not PNG"
+      },
+      {
+        "path": "evidence/published-offline/._index-desktop.png",
+        "bytes": 163,
+        "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+        "classification": "AppleDouble metadata companion; not PNG"
+      },
+      {
+        "path": "evidence/published-offline/._index-mobile.png",
+        "bytes": 163,
+        "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+        "classification": "AppleDouble metadata companion; not PNG"
+      },
+      {
+        "path": "evidence/published-offline/._index-reading-desktop.png",
+        "bytes": 163,
+        "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+        "classification": "AppleDouble metadata companion; not PNG"
+      },
+      {
+        "path": "evidence/published-offline/._index-reading-mobile.png",
+        "bytes": 163,
+        "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+        "classification": "AppleDouble metadata companion; not PNG"
+      },
+      {
+        "path": "evidence/published-offline/._index-scripture-desktop.png",
+        "bytes": 163,
+        "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+        "classification": "AppleDouble metadata companion; not PNG"
+      },
+      {
+        "path": "evidence/published-offline/._index-scripture-mobile.png",
+        "bytes": 163,
+        "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+        "classification": "AppleDouble metadata companion; not PNG"
+      }
+    ]
+  },
+  "overall_decision": "PASS — all 31 original general-document screenshots actually opened and visually reviewed; no blocking visual defect found within captured scope",
+  "blocking_findings": [],
+  "capture_observations": [
+    {
+      "id": "OFFLINE-VISUAL-STATE-01",
+      "severity": "information",
+      "paths": [
+        "evidence/published-offline/index-desktop.png"
+      ],
+      "observation": "The original root desktop capture is at the 2 Samuel 24 KJV reader after canonical checks. The visible controls and verses are clear. Preserve this state; do not describe it as the homepage."
+    },
+    {
+      "id": "OFFLINE-VISUAL-STATE-02",
+      "severity": "scope limitation",
+      "paths": [
+        "evidence/published-offline/Exodus-Study-scripture-desktop.png",
+        "evidence/published-offline/Exodus-Study-scripture-mobile.png",
+        "evidence/published-offline/Genesis-Study-scripture-desktop.png",
+        "evidence/published-offline/Genesis-Study-scripture-mobile.png",
+        "evidence/published-offline/Leviticus-Study-scripture-desktop.png",
+        "evidence/published-offline/Leviticus-Study-scripture-mobile.png",
+        "evidence/published-offline/index-scripture-desktop.png",
+        "evidence/published-offline/index-scripture-mobile.png"
+      ],
+      "observation": "The eight modal screenshots show the beginning of Genesis 49 and preserve the lower scroll-boundary clipping. Desktop shows verses 1–9 and the start of 10; mobile shows verses 1–4 and the start of 5. Full chapter text was separately machine-checked and is not visually proved by these viewport images."
+    },
+    {
+      "id": "OFFLINE-VISUAL-STATE-03",
+      "severity": "scope limitation",
+      "paths": [
+        "evidence/published-offline/README-commands-mobile.png"
+      ],
+      "observation": "Long code lines extend beyond the code viewport at the initial horizontal position. The image does not show a completed pan or hidden right-hand text. Body paragraphs remain within the page width. No supplemental image or edit was made."
+    },
+    {
+      "id": "OFFLINE-VISUAL-STATE-04",
+      "severity": "historical state",
+      "paths": [
+        "evidence/published-offline/README-desktop.png"
+      ],
+      "observation": "The original runtime-tested README says new-range browser acceptance remains pending, consistent with its capture before this separate evidence review. Preserve the screenshot and original report label; later acceptance records are separate."
+    },
+    {
+      "id": "OFFLINE-VISUAL-STATE-05",
+      "severity": "scope limitation",
+      "paths": [
+        "evidence/published-offline/Genesis-Study-mobile.png",
+        "evidence/published-offline/Exodus-Study-mobile.png",
+        "evidence/published-offline/Leviticus-Study-mobile.png"
+      ],
+      "observation": "Mobile cover screenshots contain only the upper strip of cover artwork at the viewport bottom. The full overview artwork is separately visible in the corresponding reading screenshots."
+    }
+  ],
+  "preservation": {
+    "all31_png_bytes_reread_unchanged_after_review": true,
+    "source_report_bytes_unchanged": true,
+    "original_crops_retained": true,
+    "screenshots_edited_or_replaced": false,
+    "supplemental_captures_created": false,
+    "browser_launched_downloaded_or_rerun": false,
+    "source_or_repo_files_changed_by_this_role": false,
+    "all_output_paths_within_owned_review_directory": true
+  },
+  "limitations": [
+    "This is a review of actual saved desktop 1440×1000 and mobile 390×844 captures, not a new browser execution or physical-device test.",
+    "No claim of whole-page or whole-modal visual completeness beyond visible pixels.",
+    "No new chart-scale/panning/print conclusion is made from these introduction/reading captures; those images and machine checks are separately reviewed.",
+    "No claim of PDF or illustrated-release acceptance.",
+    "No next-batch study was begun."
+  ],
+  "images": [
+    {
+      "path": "evidence/published-offline/Exodus-Study-desktop.png",
+      "bytes": 820001,
+      "sha256": "88ed9637ff5cd4b267acaa68cb523a0a40ef9c91c2f3acceb715415e5f2aa242",
+      "dimensions": [
+        1440,
+        1000
+      ],
+      "actual_image_opened": true,
+      "inspection_method": "tools.view_image on this individual original PNG; visually inspected the returned image",
+      "inspection_order": 13,
+      "actual_visual_observation": "Desktop Exodus cover has a centered title and subtitle, a rendered panoramic sea-crossing painting, edition/date and doctrinal lines, and an uncluttered chapter sidebar. Text is legible and separated from the banner; no missing artwork or overlapping navigation.",
+      "decision": "PASS — desktop cover layout",
+      "machine_capture_context": {
+        "filename": "Exodus-Study-desktop.png",
+        "scroll_x": 0,
+        "scroll_y": 0,
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        },
+        "images": [
+          {
+            "src": "assets/paintings/book-02-exodus.jpg",
+            "complete": true,
+            "natural_width": 1672,
+            "natural_height": 941
+          }
+        ],
+        "font_status": "loaded"
+      }
+    },
+    {
+      "path": "evidence/published-offline/Exodus-Study-mobile.png",
+      "bytes": 69478,
+      "sha256": "a6b1f5c1b43d60395ad24b059dc0ff6bbb60f70935aa320b477149879ac13e6c",
+      "dimensions": [
+        390,
+        844
+      ],
+      "actual_image_opened": true,
+      "inspection_method": "tools.view_image on this individual original PNG; visually inspected the returned image",
+      "inspection_order": 14,
+      "actual_visual_observation": "Mobile Exodus cover stacks clear search/navigation controls, a visible two-column chapter menu, and title/subtitle. A narrow top strip of the cover artwork is visible at the bottom; this capture does not show the entire painting. The visible text fits the viewport without collision or side overflow.",
+      "decision": "PASS — visible mobile cover portion",
+      "machine_capture_context": {
+        "filename": "Exodus-Study-mobile.png",
+        "scroll_x": 0,
+        "scroll_y": 0,
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "images": [
+          {
+            "src": "assets/paintings/book-02-exodus.jpg",
+            "complete": true,
+            "natural_width": 1672,
+            "natural_height": 941
+          }
+        ],
+        "font_status": "loaded"
+      }
+    },
+    {
+      "path": "evidence/published-offline/Exodus-Study-reading-desktop.png",
+      "bytes": 1332704,
+      "sha256": "00d772582821da6b4c74135f6ef35d286b8eed99a365c6880f742b60945bc7bf",
+      "dimensions": [
+        1440,
+        1000
+      ],
+      "actual_image_opened": true,
+      "inspection_method": "tools.view_image on this individual original PNG; visually inspected the returned image",
+      "inspection_order": 15,
+      "actual_visual_observation": "Desktop Exodus overview shows its heading, all-40-studies link, full sea-crossing illustration, Exodus 14 caption/reference, and the beginning of the Passover quotation. Text and artwork occupy a separate column from chapter navigation with no visible overlap or broken image.",
+      "decision": "PASS — desktop overview reading layout",
+      "machine_capture_context": {
+        "filename": "Exodus-Study-reading-desktop.png",
+        "scroll_x": 0,
+        "scroll_y": 8590,
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        },
+        "images": [
+          {
+            "src": "assets/paintings/book-02-exodus.jpg",
+            "complete": true,
+            "natural_width": 1672,
+            "natural_height": 941
+          }
+        ],
+        "font_status": "loaded"
+      }
+    },
+    {
+      "path": "evidence/published-offline/Exodus-Study-reading-mobile.png",
+      "bytes": 189990,
+      "sha256": "f30feefdd21aa6914c60702bb0e6daec450bf3d6dcf03ceebbc2e9faafc981fd",
+      "dimensions": [
+        390,
+        844
+      ],
+      "actual_image_opened": true,
+      "inspection_method": "tools.view_image on this individual original PNG; visually inspected the returned image",
+      "inspection_order": 16,
+      "actual_visual_observation": "Mobile Exodus overview shows a legible heading and all-40-studies link, the complete scaled sea-crossing image, caption/reference, and complete visible Exodus 12:13 quotation. The At a glance section begins below. No horizontal clipping, missing image, or text overlap is visible.",
+      "decision": "PASS — mobile overview reading layout",
+      "machine_capture_context": {
+        "filename": "Exodus-Study-reading-mobile.png",
+        "scroll_x": 0,
+        "scroll_y": 15035,
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "images": [
+          {
+            "src": "assets/paintings/book-02-exodus.jpg",
+            "complete": true,
+            "natural_width": 1672,
+            "natural_height": 941
+          }
+        ],
+        "font_status": "loaded"
+      }
+    },
+    {
+      "path": "evidence/published-offline/Exodus-Study-scripture-desktop.png",
+      "bytes": 273450,
+      "sha256": "e93a4715ffe42b7f5c3049b5b1fce2361c90dbddb0768b252a8221f0a8e1e4c2",
+      "dimensions": [
+        1440,
+        1000
+      ],
+      "actual_image_opened": true,
+      "inspection_method": "tools.view_image on this individual original PNG; visually inspected the returned image",
+      "inspection_order": 17,
+      "actual_visual_observation": "The Exodus volume's scripture capture shows the requested Genesis 49 modal, not an Exodus passage. The centered panel, close button, and visible verses 1–9 are clear; verse 10 starts at the lower scroll boundary. The volume's sidebar is dimmed behind it, with no content/control collision.",
+      "decision": "PASS — correct visible modal state; full chapter not visually claimed",
+      "machine_capture_context": {
+        "filename": "Exodus-Study-scripture-desktop.png",
+        "scroll_x": 0,
+        "scroll_y": 1333,
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        },
+        "images": [],
+        "font_status": "loaded"
+      }
+    },
+    {
+      "path": "evidence/published-offline/Exodus-Study-scripture-mobile.png",
+      "bytes": 89288,
+      "sha256": "f87f05bb5b4e57f03433a08cd92668261490a1ba6e2e034b7f15de7dd59a9ae7",
+      "dimensions": [
+        390,
+        844
+      ],
+      "actual_image_opened": true,
+      "inspection_method": "tools.view_image on this individual original PNG; visually inspected the returned image",
+      "inspection_order": 18,
+      "actual_visual_observation": "Mobile Exodus-volume scripture capture displays a Genesis 49 modal with clear headings, accessible-looking close control, and readable wrapped verses 1–4. Verse 5 begins at the modal lower boundary. No side overflow or overlapping text is visible; whole-chapter completeness is outside this image.",
+      "decision": "PASS — modal viewport portion; full chapter not visually claimed",
+      "machine_capture_context": {
+        "filename": "Exodus-Study-scripture-mobile.png",
+        "scroll_x": 0,
+        "scroll_y": 2143,
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "images": [],
+        "font_status": "loaded"
+      }
+    },
+    {
+      "path": "evidence/published-offline/Genesis-Study-desktop.png",
+      "bytes": 891273,
+      "sha256": "fe257a4a272477ab320363a766e2b4bae0c6046cd37ba093301a54b8eeb1cd73",
+      "dimensions": [
+        1440,
+        1000
+      ],
+      "actual_image_opened": true,
+      "inspection_method": "tools.view_image on this individual original PNG; visually inspected the returned image",
+      "inspection_order": 7,
+      "actual_visual_observation": "Desktop Genesis cover has a centered title/subtitle, panoramic landscape artwork, edition/date and theological-position lines, with chapter navigation in a separate fixed sidebar. The banner artwork is a wide cover crop rather than the full overview image. All visible text is legible; no overlap or broken image.",
+      "decision": "PASS — desktop cover layout",
+      "machine_capture_context": {
+        "filename": "Genesis-Study-desktop.png",
+        "scroll_x": 0,
+        "scroll_y": 0,
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        },
+        "images": [
+          {
+            "src": "assets/paintings/book-01-genesis.jpg",
+            "complete": true,
+            "natural_width": 1672,
+            "natural_height": 941
+          }
+        ],
+        "font_status": "loaded"
+      }
+    },
+    {
+      "path": "evidence/published-offline/Genesis-Study-mobile.png",
+      "bytes": 74798,
+      "sha256": "af6b25c06238d45aba1a525e68434bacbf0c37d3d5410b457af822e1e6f2c5fb",
+      "dimensions": [
+        390,
+        844
+      ],
+      "actual_image_opened": true,
+      "inspection_method": "tools.view_image on this individual original PNG; visually inspected the returned image",
+      "inspection_order": 8,
+      "actual_visual_observation": "Mobile Genesis cover stacks the masthead, chapter search and wrapped links above a two-column visible chapter menu and clear Genesis title/subtitle. Only the upper strip of the artwork is within this viewport, so the full cover image is not inspected in this capture. All visible text fits cleanly.",
+      "decision": "PASS — visible mobile cover portion",
+      "machine_capture_context": {
+        "filename": "Genesis-Study-mobile.png",
+        "scroll_x": 0,
+        "scroll_y": 0,
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "images": [
+          {
+            "src": "assets/paintings/book-01-genesis.jpg",
+            "complete": true,
+            "natural_width": 1672,
+            "natural_height": 941
+          }
+        ],
+        "font_status": "loaded"
+      }
+    },
+    {
+      "path": "evidence/published-offline/Genesis-Study-reading-desktop.png",
+      "bytes": 1459140,
+      "sha256": "4e8e2455be354102b9555fdc281e122b237fc0bb8a0198b78755b5746e0b2acf",
+      "dimensions": [
+        1440,
+        1000
+      ],
+      "actual_image_opened": true,
+      "inspection_method": "tools.view_image on this individual original PNG; visually inspected the returned image",
+      "inspection_order": 9,
+      "actual_visual_observation": "Desktop Genesis overview displays the book heading, all-50-studies link, full landscape painting, caption with Genesis references, and the opening quotation below. The chapter sidebar is separate and legible. Image and text align within the broad content column without clipping or overlap.",
+      "decision": "PASS — desktop overview reading layout",
+      "machine_capture_context": {
+        "filename": "Genesis-Study-reading-desktop.png",
+        "scroll_x": 0,
+        "scroll_y": 8583,
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        },
+        "images": [
+          {
+            "src": "assets/paintings/book-01-genesis.jpg",
+            "complete": true,
+            "natural_width": 1672,
+            "natural_height": 941
+          }
+        ],
+        "font_status": "loaded"
+      }
+    },
+    {
+      "path": "evidence/published-offline/Genesis-Study-reading-mobile.png",
+      "bytes": 195398,
+      "sha256": "ff56b11b4f40d9ca896bf723796327a97e5c66fb73e26053c28e80654cddfe81",
+      "dimensions": [
+        390,
+        844
+      ],
+      "actual_image_opened": true,
+      "inspection_method": "tools.view_image on this individual original PNG; visually inspected the returned image",
+      "inspection_order": 10,
+      "actual_visual_observation": "Mobile Genesis overview shows the clear heading, all-50-studies link, correctly scaled landscape artwork, readable caption/reference links, complete Genesis 3:15 quotation, and beginning of At a glance. The narrow reading column wraps cleanly and does not collide with artwork or labels.",
+      "decision": "PASS — mobile overview reading layout",
+      "machine_capture_context": {
+        "filename": "Genesis-Study-reading-mobile.png",
+        "scroll_x": 0,
+        "scroll_y": 15081,
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "images": [
+          {
+            "src": "assets/paintings/book-01-genesis.jpg",
+            "complete": true,
+            "natural_width": 1672,
+            "natural_height": 941
+          }
+        ],
+        "font_status": "loaded"
+      }
+    },
+    {
+      "path": "evidence/published-offline/Genesis-Study-scripture-desktop.png",
+      "bytes": 273513,
+      "sha256": "286f78af39abee40d7767205605f46a31643e5936098f6aff3d11f5d5253ae8d",
+      "dimensions": [
+        1440,
+        1000
+      ],
+      "actual_image_opened": true,
+      "inspection_method": "tools.view_image on this individual original PNG; visually inspected the returned image",
+      "inspection_order": 11,
+      "actual_visual_observation": "The Genesis volume displays a centered Genesis 49 modal over its dimmed guide. The close button is unobstructed; headings and verses 1–9 are readable, with verse 10 beginning at the lower scroll boundary. This viewport does not visually contain the whole chapter. No visible line overlap or horizontal overflow.",
+      "decision": "PASS — modal viewport portion; full chapter not visually claimed",
+      "machine_capture_context": {
+        "filename": "Genesis-Study-scripture-desktop.png",
+        "scroll_x": 0,
+        "scroll_y": 1327,
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        },
+        "images": [],
+        "font_status": "loaded"
+      }
+    },
+    {
+      "path": "evidence/published-offline/Genesis-Study-scripture-mobile.png",
+      "bytes": 89878,
+      "sha256": "d0aaa092fde8307e369a95f7634c5df1702306222db97e282406e110caa66e29",
+      "dimensions": [
+        390,
+        844
+      ],
+      "actual_image_opened": true,
+      "inspection_method": "tools.view_image on this individual original PNG; visually inspected the returned image",
+      "inspection_order": 12,
+      "actual_visual_observation": "Mobile Genesis 49 modal presents title, close control, and verses 1–4 within the narrow panel with comfortable line spacing. Verse 5 begins at the lower clipping boundary. The background is dimmed and separate; no visible text/control collision or side clipping.",
+      "decision": "PASS — modal viewport portion; full chapter not visually claimed",
+      "machine_capture_context": {
+        "filename": "Genesis-Study-scripture-mobile.png",
+        "scroll_x": 0,
+        "scroll_y": 2189,
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "images": [],
+        "font_status": "loaded"
+      }
+    },
+    {
+      "path": "evidence/published-offline/KJV-Prophecy-Passages-desktop.png",
+      "bytes": 153077,
+      "sha256": "89aa39e910606d7eedd08d396a4045e3b9b3e83856f3305ff38405f799df6cbd",
+      "dimensions": [
+        1440,
+        1000
+      ],
+      "actual_image_opened": true,
+      "inspection_method": "tools.view_image on this individual original PNG; visually inspected the returned image",
+      "inspection_order": 27,
+      "actual_visual_observation": "Desktop Scripture Companion introduction shows a clear title, the visible 1,313-entry/7,775-verse counts, scope/source notes, return/PDF links, and a three-column book list. Body and smaller notes remain legible with separated columns. The book list continues below the viewport; no overlap or horizontal clipping is visible.",
+      "decision": "PASS — desktop companion introduction layout",
+      "machine_capture_context": {
+        "filename": "KJV-Prophecy-Passages-desktop.png",
+        "scroll_x": 0,
+        "scroll_y": 0,
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        },
+        "images": [],
+        "font_status": "loaded"
+      }
+    },
+    {
+      "path": "evidence/published-offline/KJV-Prophecy-Passages-mobile.png",
+      "bytes": 88480,
+      "sha256": "837eb909d83cd3fdcc1095bf98214315038db51a6b122c004c67651d1f8971cf",
+      "dimensions": [
+        390,
+        844
+      ],
+      "actual_image_opened": true,
+      "inspection_method": "tools.view_image on this individual original PNG; visually inspected the returned image",
+      "inspection_order": 28,
+      "actual_visual_observation": "Mobile Scripture Companion intro shows a two-line title, readable entry/verse counts, wrapped scope and source notes, and return/PDF links within the page margins. No missing text within the visible paragraph portions, overlap, or horizontal clipping is apparent; the book index is below this viewport.",
+      "decision": "PASS — mobile companion introduction layout",
+      "machine_capture_context": {
+        "filename": "KJV-Prophecy-Passages-mobile.png",
+        "scroll_x": 0,
+        "scroll_y": 0,
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "images": [],
+        "font_status": "loaded"
+      }
+    },
+    {
+      "path": "evidence/published-offline/Leviticus-Study-desktop.png",
+      "bytes": 835871,
+      "sha256": "948fc7805a1c8a2f1b9f900cd23efdad340ade3db9470470c7eeb08d684892c6",
+      "dimensions": [
+        1440,
+        1000
+      ],
+      "actual_image_opened": true,
+      "inspection_method": "tools.view_image on this individual original PNG; visually inspected the returned image",
+      "inspection_order": 19,
+      "actual_visual_observation": "Desktop Leviticus cover displays a clear title/subtitle, panoramic tabernacle-court artwork, edition/date and doctrinal lines, and a separate chapter sidebar. No visible image-loading defect, overlapping labels, or horizontally cut text.",
+      "decision": "PASS — desktop cover layout",
+      "machine_capture_context": {
+        "filename": "Leviticus-Study-desktop.png",
+        "scroll_x": 0,
+        "scroll_y": 0,
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        },
+        "images": [
+          {
+            "src": "assets/paintings/book-03-leviticus.jpg",
+            "complete": true,
+            "natural_width": 1672,
+            "natural_height": 941
+          }
+        ],
+        "font_status": "loaded"
+      }
+    },
+    {
+      "path": "evidence/published-offline/Leviticus-Study-mobile.png",
+      "bytes": 71471,
+      "sha256": "a983c0bcbc71b18aca582e140783038ec37f57ff17d7deb1938d4c4e2f3d8346",
+      "dimensions": [
+        390,
+        844
+      ],
+      "actual_image_opened": true,
+      "inspection_method": "tools.view_image on this individual original PNG; visually inspected the returned image",
+      "inspection_order": 20,
+      "actual_visual_observation": "Mobile Leviticus cover stacks the masthead and search, wrapped guide links, visible two-column chapter menu, and title/subtitle. A small top strip of artwork reaches the lower edge; the full image lies beyond this viewport. Visible text remains legible and within the page width.",
+      "decision": "PASS — visible mobile cover portion",
+      "machine_capture_context": {
+        "filename": "Leviticus-Study-mobile.png",
+        "scroll_x": 0,
+        "scroll_y": 0,
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "images": [
+          {
+            "src": "assets/paintings/book-03-leviticus.jpg",
+            "complete": true,
+            "natural_width": 1672,
+            "natural_height": 941
+          }
+        ],
+        "font_status": "loaded"
+      }
+    },
+    {
+      "path": "evidence/published-offline/Leviticus-Study-reading-desktop.png",
+      "bytes": 1365470,
+      "sha256": "c1cc23bc2f7e464d82a1b5f59ad490e091e00fa70c3210fde6baac9c4230cc45",
+      "dimensions": [
+        1440,
+        1000
+      ],
+      "actual_image_opened": true,
+      "inspection_method": "tools.view_image on this individual original PNG; visually inspected the returned image",
+      "inspection_order": 21,
+      "actual_visual_observation": "Desktop Leviticus overview shows the book heading, all-27-studies link, full tabernacle-court illustration, Leviticus 1 and 16 caption links, and opening Leviticus 17:11 quotation below. Content and sidebar are separate; the painting and visible text render without overlap or horizontal clipping.",
+      "decision": "PASS — desktop overview reading layout",
+      "machine_capture_context": {
+        "filename": "Leviticus-Study-reading-desktop.png",
+        "scroll_x": 0,
+        "scroll_y": 8535,
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        },
+        "images": [
+          {
+            "src": "assets/paintings/book-03-leviticus.jpg",
+            "complete": true,
+            "natural_width": 1672,
+            "natural_height": 941
+          }
+        ],
+        "font_status": "loaded"
+      }
+    },
+    {
+      "path": "evidence/published-offline/Leviticus-Study-reading-mobile.png",
+      "bytes": 190862,
+      "sha256": "c46d1e2b805b598a235fe8ab2d5348a159552312734cc797ae8845558cbeabbc",
+      "dimensions": [
+        390,
+        844
+      ],
+      "actual_image_opened": true,
+      "inspection_method": "tools.view_image on this individual original PNG; visually inspected the returned image",
+      "inspection_order": 22,
+      "actual_visual_observation": "Mobile Leviticus overview shows a clean heading, all-27-studies link, complete scaled tabernacle-court painting, wrapped caption/references, and complete visible Leviticus 17:11 quotation. The At a glance heading begins at the bottom. No visible overlap, image failure, or horizontal overflow.",
+      "decision": "PASS — mobile overview reading layout",
+      "machine_capture_context": {
+        "filename": "Leviticus-Study-reading-mobile.png",
+        "scroll_x": 0,
+        "scroll_y": 15035,
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "images": [
+          {
+            "src": "assets/paintings/book-03-leviticus.jpg",
+            "complete": true,
+            "natural_width": 1672,
+            "natural_height": 941
+          }
+        ],
+        "font_status": "loaded"
+      }
+    },
+    {
+      "path": "evidence/published-offline/Leviticus-Study-scripture-desktop.png",
+      "bytes": 273566,
+      "sha256": "3e205fa6407f323b5d344c69d0cab3b938a3dd247577dc0b386485feafc34c4a",
+      "dimensions": [
+        1440,
+        1000
+      ],
+      "actual_image_opened": true,
+      "inspection_method": "tools.view_image on this individual original PNG; visually inspected the returned image",
+      "inspection_order": 23,
+      "actual_visual_observation": "The Leviticus volume's scripture capture shows Genesis 49 in a centered modal over its dimmed page. Titles, close button, verses 1–9, and the start of verse 10 are clear. Continued text is clipped at the panel lower scroll boundary rather than missing from a claimed full-chapter screenshot.",
+      "decision": "PASS — modal viewport portion; full chapter not visually claimed",
+      "machine_capture_context": {
+        "filename": "Leviticus-Study-scripture-desktop.png",
+        "scroll_x": 0,
+        "scroll_y": 1278,
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        },
+        "images": [],
+        "font_status": "loaded"
+      }
+    },
+    {
+      "path": "evidence/published-offline/Leviticus-Study-scripture-mobile.png",
+      "bytes": 89288,
+      "sha256": "f87f05bb5b4e57f03433a08cd92668261490a1ba6e2e034b7f15de7dd59a9ae7",
+      "dimensions": [
+        390,
+        844
+      ],
+      "actual_image_opened": true,
+      "inspection_method": "tools.view_image on this individual original PNG; visually inspected the returned image",
+      "inspection_order": 24,
+      "actual_visual_observation": "Mobile Leviticus-volume scripture capture shows the Genesis 49 panel, readable headings and wrapped verses 1–4, and an unobstructed close control. Verse 5 starts at the panel lower boundary. No side overflow or label collision is visible; the image shows only a viewport portion.",
+      "decision": "PASS — modal viewport portion; full chapter not visually claimed",
+      "machine_capture_context": {
+        "filename": "Leviticus-Study-scripture-mobile.png",
+        "scroll_x": 0,
+        "scroll_y": 2143,
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "images": [],
+        "font_status": "loaded"
+      }
+    },
+    {
+      "path": "evidence/published-offline/Leviticus-Visual-Atlas-desktop.png",
+      "bytes": 926789,
+      "sha256": "17f4d6897e487fe8c64a5e4e81685104406158d80fb27dc4229c18dea4561384",
+      "dimensions": [
+        1440,
+        1000
+      ],
+      "actual_image_opened": true,
+      "inspection_method": "tools.view_image on this individual original PNG; visually inspected the returned image",
+      "inspection_order": 25,
+      "actual_visual_observation": "Desktop atlas introduction shows its two-line title, fifteen-charts description, complete tabernacle-court artwork, explanatory paragraph, and three destination links. The centered content has ample margins; all visible labels and prose are legible, with no image failure or overlap. No individual chart is in this capture.",
+      "decision": "PASS — atlas introduction layout",
+      "machine_capture_context": {
+        "filename": "Leviticus-Visual-Atlas-desktop.png",
+        "scroll_x": 0,
+        "scroll_y": 0,
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        },
+        "images": [
+          {
+            "src": "assets/paintings/book-03-leviticus.jpg",
+            "complete": true,
+            "natural_width": 1672,
+            "natural_height": 941
+          }
+        ],
+        "font_status": "loaded"
+      }
+    },
+    {
+      "path": "evidence/published-offline/Leviticus-Visual-Atlas-mobile.png",
+      "bytes": 215201,
+      "sha256": "bcf7bc29275a5e376c41d9b992cc0bea9cdf37c4c81ae244996d94c44b7021ba",
+      "dimensions": [
+        390,
+        844
+      ],
+      "actual_image_opened": true,
+      "inspection_method": "tools.view_image on this individual original PNG; visually inspected the returned image",
+      "inspection_order": 26,
+      "actual_visual_observation": "Mobile atlas introduction wraps the title and descriptive prose cleanly above a complete scaled tabernacle-court illustration. The explanatory paragraph and three links wrap inside the viewport, including Open the atlas PDF across two lines. No visible overlap, image failure, or page-width clipping; this is the introduction rather than a chart capture.",
+      "decision": "PASS — mobile atlas introduction layout",
+      "machine_capture_context": {
+        "filename": "Leviticus-Visual-Atlas-mobile.png",
+        "scroll_x": 0,
+        "scroll_y": 0,
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "images": [
+          {
+            "src": "assets/paintings/book-03-leviticus.jpg",
+            "complete": true,
+            "natural_width": 1672,
+            "natural_height": 941
+          }
+        ],
+        "font_status": "loaded"
+      }
+    },
+    {
+      "path": "evidence/published-offline/README-commands-mobile.png",
+      "bytes": 109781,
+      "sha256": "6f76f13e0efcecc430876ed8a55274c56c48993490e5cb9bba7db82e68bd2ba1",
+      "dimensions": [
+        390,
+        844
+      ],
+      "actual_image_opened": true,
+      "inspection_method": "tools.view_image on this individual original PNG; visually inspected the returned image",
+      "inspection_order": 31,
+      "actual_visual_observation": "The mobile README is scrolled to the build-command section. Body prose and short code lines are legible. Several long command lines extend beyond the right edge of the code viewport at its initial horizontal position; the screenshot preserves that clipping. This single image does not show a completed horizontal pan or the hidden right ends. Text above and below stays within the page margins without collision.",
+      "decision": "PASS WITH CAPTURE LIMIT — initial code-pane position; panning not visually proved",
+      "machine_capture_context": {
+        "filename": "README-commands-mobile.png",
+        "scroll_x": 0,
+        "scroll_y": 8546,
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "images": [],
+        "font_status": "loaded"
+      }
+    },
+    {
+      "path": "evidence/published-offline/README-desktop.png",
+      "bytes": 224414,
+      "sha256": "dcc600437382d9d4881bd37eecd2dc6817e973bf68780f0017f21d187920d3ad",
+      "dimensions": [
+        1440,
+        1000
+      ],
+      "actual_image_opened": true,
+      "inspection_method": "tools.view_image on this individual original PNG; visually inspected the returned image",
+      "inspection_order": 29,
+      "actual_visual_observation": "Desktop README displays the 2 Samuel 8 reading link, 275 working studies, eight 2 Samuel studies/all 24 KJV chapters, navigation boundary/stop description, 130% chart note, and separate 117-study release distinction. The fresh runtime acceptance statement remains pending in this original pre-acceptance capture and is preserved as historical state. Heading, prose, links, and start-reading list are legible with no collision or horizontal overflow.",
+      "decision": "PASS — visible README layout; original pending-status state preserved",
+      "machine_capture_context": {
+        "filename": "README-desktop.png",
+        "scroll_x": 0,
+        "scroll_y": 0,
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        },
+        "images": [],
+        "font_status": "loaded"
+      }
+    },
+    {
+      "path": "evidence/published-offline/README-mobile.png",
+      "bytes": 103109,
+      "sha256": "afa934fbcfeb3a2ab7481f5832d44b8df5136ba8e60d7ec2c002acfa55ffb897",
+      "dimensions": [
+        390,
+        844
+      ],
+      "actual_image_opened": true,
+      "inspection_method": "tools.view_image on this individual original PNG; visually inspected the returned image",
+      "inspection_order": 30,
+      "actual_visual_observation": "Mobile README has a clear single-line guide title, a wrapped 2 Samuel 8 reading link, and readable prose describing 275 studies, eight-of-24 availability, the study-8 stop, 130% chart scaling, and separate 117-study release. The next paragraph continues below the viewport. Text wraps inside the margins without horizontal overflow or overlap.",
+      "decision": "PASS — visible mobile README layout",
+      "machine_capture_context": {
+        "filename": "README-mobile.png",
+        "scroll_x": 0,
+        "scroll_y": 0,
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "images": [],
+        "font_status": "loaded"
+      }
+    },
+    {
+      "path": "evidence/published-offline/index-desktop.png",
+      "bytes": 196493,
+      "sha256": "74eed44867b517298a3b927d5d6b986461ac9cce7a266120fcaf0b17803ca6d1",
+      "dimensions": [
+        1440,
+        1000
+      ],
+      "actual_image_opened": true,
+      "inspection_method": "tools.view_image on this individual original PNG; visually inspected the returned image",
+      "inspection_order": 1,
+      "actual_visual_observation": "Actual desktop capture shows the root reader scrolled to local KJV text for 2 Samuel 24 after the canonical checks. The fixed left navigation, passage field, book/chapter controls, heading, and visible verses 1–5 are legible and separated. The page continues below the viewport; this is not a homepage capture. No visible overlap, missing image placeholder, or clipped horizontal text.",
+      "decision": "PASS — visible capture state and layout",
+      "machine_capture_context": {
+        "filename": "index-desktop.png",
+        "scroll_x": 0,
+        "scroll_y": 2274967,
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        },
+        "images": [],
+        "font_status": "loaded"
+      }
+    },
+    {
+      "path": "evidence/published-offline/index-mobile.png",
+      "bytes": 49446,
+      "sha256": "a0b3b5b9fb67d97097551cb841efb8481662cb72d26c67406c18e4808961375a",
+      "dimensions": [
+        390,
+        844
+      ],
+      "actual_image_opened": true,
+      "inspection_method": "tools.view_image on this individual original PNG; visually inspected the returned image",
+      "inspection_order": 2,
+      "actual_visual_observation": "Mobile root cover shows stacked masthead and search, wrapped guide links, a two-column visible book-navigation area (Genesis through Ruth), and the beginning of the Bible Study Guide cover below. All visible labels fit without collision; the subtitle reaches the lower viewport edge as the page continues. No visible broken image or horizontal page clipping.",
+      "decision": "PASS — visible mobile cover layout",
+      "machine_capture_context": {
+        "filename": "index-mobile.png",
+        "scroll_x": 0,
+        "scroll_y": 0,
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "images": [],
+        "font_status": "loaded"
+      }
+    },
+    {
+      "path": "evidence/published-offline/index-reading-desktop.png",
+      "bytes": 1457955,
+      "sha256": "ca967818416ef2970a4a6227457dd96afc789f91e1433a1ac55ac1eabcd2626a",
+      "dimensions": [
+        1440,
+        1000
+      ],
+      "actual_image_opened": true,
+      "inspection_method": "tools.view_image on this individual original PNG; visually inspected the returned image",
+      "inspection_order": 3,
+      "actual_visual_observation": "Desktop root reading capture shows the Genesis overview, chapter-study link, a fully rendered landscape painting, its caption and references, and the opening quoted verse below. Fixed navigation remains separate from the broad reading column. Heading, link, caption, and visible verse text are legible with no overlap or broken artwork.",
+      "decision": "PASS — visible overview reading layout",
+      "machine_capture_context": {
+        "filename": "index-reading-desktop.png",
+        "scroll_x": 0,
+        "scroll_y": 10348,
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        },
+        "images": [
+          {
+            "src": "assets/paintings/book-01-genesis.jpg",
+            "complete": true,
+            "natural_width": 1672,
+            "natural_height": 941
+          }
+        ],
+        "font_status": "loaded"
+      }
+    },
+    {
+      "path": "evidence/published-offline/index-reading-mobile.png",
+      "bytes": 195410,
+      "sha256": "84fa97243633e3dd153c98da364a6aef27dd756eb43b89c33c792dae186f4d3f",
+      "dimensions": [
+        390,
+        844
+      ],
+      "actual_image_opened": true,
+      "inspection_method": "tools.view_image on this individual original PNG; visually inspected the returned image",
+      "inspection_order": 4,
+      "actual_visual_observation": "Mobile Genesis overview has a clear heading and chapter-study link, scaled landscape artwork, wrapped caption/reference links, and the complete visible Genesis 3:15 quotation. The At a glance heading and table start continue at the lower edge. Text and image remain inside the reading margins without overlap.",
+      "decision": "PASS — visible mobile reading layout",
+      "machine_capture_context": {
+        "filename": "index-reading-mobile.png",
+        "scroll_x": 0,
+        "scroll_y": 18893,
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "images": [
+          {
+            "src": "assets/paintings/book-01-genesis.jpg",
+            "complete": true,
+            "natural_width": 1672,
+            "natural_height": 941
+          }
+        ],
+        "font_status": "loaded"
+      }
+    },
+    {
+      "path": "evidence/published-offline/index-scripture-desktop.png",
+      "bytes": 273891,
+      "sha256": "0793ab26e05a5966ae2e4df524ac5178afde94a3dad762186be2bfaf8843bf8f",
+      "dimensions": [
+        1440,
+        1000
+      ],
+      "actual_image_opened": true,
+      "inspection_method": "tools.view_image on this individual original PNG; visually inspected the returned image",
+      "inspection_order": 5,
+      "actual_visual_observation": "A centered Genesis 49 modal overlays the dimmed root guide. The close control, both title levels, verses 1–9, and the start of verse 10 are visible and legible. The modal clips its continued text at its lower scroll boundary; the screenshot does not show the entire chapter. No horizontal text collision or overlapping close button.",
+      "decision": "PASS — modal viewport portion; full chapter not visually claimed",
+      "machine_capture_context": {
+        "filename": "index-scripture-desktop.png",
+        "scroll_x": 0,
+        "scroll_y": 3092,
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        },
+        "images": [],
+        "font_status": "loaded"
+      }
+    },
+    {
+      "path": "evidence/published-offline/index-scripture-mobile.png",
+      "bytes": 88944,
+      "sha256": "e66462fc1f8854c598592f25c0e3c03c8b2ce056b02fdd784ef2b10e1cf4db3b",
+      "dimensions": [
+        390,
+        844
+      ],
+      "actual_image_opened": true,
+      "inspection_method": "tools.view_image on this individual original PNG; visually inspected the returned image",
+      "inspection_order": 6,
+      "actual_visual_observation": "The Genesis 49 modal fits within the mobile viewport with clear side margins, a distinct close control, and readable wrapped verses 1–4. The start of verse 5 is cut at the modal lower scroll boundary; dimmed guide text remains behind it. No visible horizontal overflow or heading/control collision.",
+      "decision": "PASS — modal viewport portion; full chapter not visually claimed",
+      "machine_capture_context": {
+        "filename": "index-scripture-mobile.png",
+        "scroll_x": 0,
+        "scroll_y": 6002,
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "images": [],
+        "font_status": "loaded"
+      }
+    }
+  ]
+}

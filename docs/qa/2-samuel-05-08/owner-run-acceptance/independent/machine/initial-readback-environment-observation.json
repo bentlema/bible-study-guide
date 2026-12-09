@@ -1,0 +1,13 @@
+{
+  "reviewer": "/root/implementation_review",
+  "recorded_utc": "2026-12-09T16:48:16.600160+00:00",
+  "classification": "local retained-scratch path unavailable, not an owner evidence or product failure",
+  "actual_attempt_exit_code": 1,
+  "original_tool_session": 35171,
+  "attempted_report": "current-published-full-file-readback.json",
+  "report_written": false,
+  "original_error_excerpt": "fatal: cannot change to prior scratch baseline checkout: No such file or directory; git ls-tree failed with exit status128 during baseline comparison.",
+  "original_error_scope": "The actual tool output retained in this session contains the full prior absolute path and Python traceback; this public review note abbreviates the unrelated prior scratch path.",
+  "resolution": "Use the existing clean baseline-start worktree at the identical d7c1d5a0aedb266734b08cc573d65a3f47197a37 commit for a separately named current readback report. No repository or uploaded-evidence modification. No browser rerun.",
+  "new_report": "current-published-full-file-readback-v2.json"
+}

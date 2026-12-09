@@ -1,0 +1,1471 @@
+{
+  "reviewer": "/root/implementation_review",
+  "reviewed_utc": "2026-12-09T16:46:49.340355+00:00",
+  "status": "PASS_INDEPENDENT_ARCHIVE_AND_EXTRACTION_IDENTITY",
+  "archive_name": "Bible-Study-Guide-2-Samuel-05-08-offline-evidence.tar.gz",
+  "archive_bytes": 18431646,
+  "archive_sha256": "8c57c2544c77e62e5efb6b891427bd01acf038f8ee2a64a1ec1a831482d89e08",
+  "checksum_file_bytes": 123,
+  "checksum_file_sha256": "4a3e7916d9bbfcfc5b2bf409249961fdab43ba31fb522b403fa8201a9025b1be",
+  "checksum_matches": true,
+  "checksum_declared_basename_matches_archive": true,
+  "safe_regular_files_and_directories_only": true,
+  "absolute_parent_traversal_duplicates_symlinks_or_devices": false,
+  "directories": [
+    "evidence",
+    "evidence/published-samuel",
+    "evidence/published-charts",
+    "evidence/published-offline"
+  ],
+  "all_180_extracted_file_bytes_exact": true,
+  "no_extra_or_missing_extracted_files": true,
+  "substantive_files": 88,
+  "actual_pngs": 63,
+  "macOS_metadata_companions": 92,
+  "metadata_preserved": true,
+  "files": [
+    {
+      "archive_path": "._evidence",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "tar_mode": "0o755",
+      "class": "macOS metadata companion",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/._seven-documents.stderr.txt",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "tar_mode": "0o644",
+      "class": "macOS metadata companion",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/seven-documents.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "tar_mode": "0o644",
+      "class": "substantive evidence",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/._samuel-routes.stdout.txt",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "tar_mode": "0o644",
+      "class": "macOS metadata companion",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/samuel-routes.stdout.txt",
+      "bytes": 54,
+      "sha256": "2394ff81f3eef4ebcc5e0018bf950b54fff75e23ecd51e89df7834f84013475a",
+      "tar_mode": "0o644",
+      "class": "substantive evidence",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/._checkout-published.stdout.txt",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "tar_mode": "0o644",
+      "class": "macOS metadata companion",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/checkout-published.stdout.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "tar_mode": "0o644",
+      "class": "substantive evidence",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/._chart-captures.stderr.txt",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "tar_mode": "0o644",
+      "class": "macOS metadata companion",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/chart-captures.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "tar_mode": "0o644",
+      "class": "substantive evidence",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/._install-locked-packages.stderr.txt",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "tar_mode": "0o644",
+      "class": "macOS metadata companion",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/install-locked-packages.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "tar_mode": "0o644",
+      "class": "substantive evidence",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/._npm-version.stdout.txt",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "tar_mode": "0o644",
+      "class": "macOS metadata companion",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/npm-version.stdout.txt",
+      "bytes": 8,
+      "sha256": "3dbc807e13de125e909bea5877613d5d67989a43fb8e982fd79ba0efa46ac952",
+      "tar_mode": "0o644",
+      "class": "substantive evidence",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/._clone.stdout.txt",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "tar_mode": "0o644",
+      "class": "macOS metadata companion",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/clone.stdout.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "tar_mode": "0o644",
+      "class": "substantive evidence",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/._published-runtime-input-identities.json",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "tar_mode": "0o644",
+      "class": "macOS metadata companion",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/published-runtime-input-identities.json",
+      "bytes": 150226,
+      "sha256": "d73f406ab2fd671b0b95e1043b40f3694e5a257fc31504e3b00a1147415225d0",
+      "tar_mode": "0o644",
+      "class": "substantive evidence",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/._source-to-html.stderr.txt",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "tar_mode": "0o644",
+      "class": "macOS metadata companion",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/source-to-html.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "tar_mode": "0o644",
+      "class": "substantive evidence",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/._checkout-baseline.stderr.txt",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "tar_mode": "0o644",
+      "class": "macOS metadata companion",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/checkout-baseline.stderr.txt",
+      "bytes": 43,
+      "sha256": "fc5fa4b52456a4e3890152d2f2aa9bbc9e79833f3c42472461987ea9855aa6e5",
+      "tar_mode": "0o644",
+      "class": "substantive evidence",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/._published-samuel",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "tar_mode": "0o755",
+      "class": "macOS metadata companion",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/._published-charts",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "tar_mode": "0o755",
+      "class": "macOS metadata companion",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/._checkout-published.stderr.txt",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "tar_mode": "0o644",
+      "class": "macOS metadata companion",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/checkout-published.stderr.txt",
+      "bytes": 80,
+      "sha256": "5f4dcc0ddfddd754cc8269ac0f6e685de0cbaa67b830401328fa3c6ad72aa04e",
+      "tar_mode": "0o644",
+      "class": "substantive evidence",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/._chart-captures.stdout.txt",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "tar_mode": "0o644",
+      "class": "macOS metadata companion",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/chart-captures.stdout.txt",
+      "bytes": 84,
+      "sha256": "1a650378d2ed0cbea02acd8d438a9278ba99377ad82471e047cca5f2d0348827",
+      "tar_mode": "0o644",
+      "class": "substantive evidence",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/._seven-documents.stdout.txt",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "tar_mode": "0o644",
+      "class": "macOS metadata companion",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/seven-documents.stdout.txt",
+      "bytes": 374,
+      "sha256": "56f01392fc9cb37e4a0dac602c36fce6d486e5acd2ce2433d72ee70988a55338",
+      "tar_mode": "0o644",
+      "class": "substantive evidence",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/._samuel-routes.stderr.txt",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "tar_mode": "0o644",
+      "class": "macOS metadata companion",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/samuel-routes.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "tar_mode": "0o644",
+      "class": "substantive evidence",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/._published-source-to-html.json",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "tar_mode": "0o644",
+      "class": "macOS metadata companion",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/published-source-to-html.json",
+      "bytes": 170390,
+      "sha256": "08b7f87ccf2509f9766ee36ed28d28cb5eb630e404968bf7cd16bd33898e0d51",
+      "tar_mode": "0o644",
+      "class": "substantive evidence",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/._published-offline",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "tar_mode": "0o755",
+      "class": "macOS metadata companion",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/._published-git-preservation.json",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "tar_mode": "0o644",
+      "class": "macOS metadata companion",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/published-git-preservation.json",
+      "bytes": 1560673,
+      "sha256": "e1663a94cf3ac977e51c61309eca8cc39b2e2a11c15bfc03cb0c5802f00a5fed",
+      "tar_mode": "0o644",
+      "class": "substantive evidence",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/._install-locked-packages.stdout.txt",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "tar_mode": "0o644",
+      "class": "macOS metadata companion",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/install-locked-packages.stdout.txt",
+      "bytes": 28,
+      "sha256": "9059b0c96a488da3c6a0bfd41a8ce031cbf62afe16aba16450202525ddfb99d2",
+      "tar_mode": "0o644",
+      "class": "substantive evidence",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/._macos-run-summary.json",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "tar_mode": "0o644",
+      "class": "macOS metadata companion",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/macos-run-summary.json",
+      "bytes": 17600,
+      "sha256": "9c11615ca909a1ce0ff4d09e885baa2edaafb7d8ade3c8c50e8a7e7f6d69dce7",
+      "tar_mode": "0o644",
+      "class": "substantive evidence",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/._npm-version.stderr.txt",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "tar_mode": "0o644",
+      "class": "macOS metadata companion",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/npm-version.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "tar_mode": "0o644",
+      "class": "substantive evidence",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/._clone.stderr.txt",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "tar_mode": "0o644",
+      "class": "macOS metadata companion",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/clone.stderr.txt",
+      "bytes": 93,
+      "sha256": "7f88c5432d2b0f3786fae2f6bb1d855f11c2369cf12e336f562f1969f7b42310",
+      "tar_mode": "0o644",
+      "class": "substantive evidence",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/._source-to-html.stdout.txt",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "tar_mode": "0o644",
+      "class": "macOS metadata companion",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/source-to-html.stdout.txt",
+      "bytes": 175,
+      "sha256": "91186c3f0c1bf1f518de19ed46c8f81d996759349e8dbe12bc851db2e1acba83",
+      "tar_mode": "0o644",
+      "class": "substantive evidence",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/._checkout-baseline.stdout.txt",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "tar_mode": "0o644",
+      "class": "macOS metadata companion",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/checkout-baseline.stdout.txt",
+      "bytes": 79,
+      "sha256": "1cfc8acb804d7d9e870d2ea43c1ed9c3f4208447d54b0446180a85abe656273d",
+      "tar_mode": "0o644",
+      "class": "substantive evidence",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/published-offline/._index-reading-mobile.png",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "tar_mode": "0o644",
+      "class": "macOS metadata companion",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/published-offline/index-reading-mobile.png",
+      "bytes": 195410,
+      "sha256": "84fa97243633e3dd153c98da364a6aef27dd756eb43b89c33c792dae186f4d3f",
+      "tar_mode": "0o644",
+      "class": "substantive evidence",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/published-offline/._Exodus-Study-reading-mobile.png",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "tar_mode": "0o644",
+      "class": "macOS metadata companion",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/published-offline/Exodus-Study-reading-mobile.png",
+      "bytes": 189990,
+      "sha256": "f30feefdd21aa6914c60702bb0e6daec450bf3d6dcf03ceebbc2e9faafc981fd",
+      "tar_mode": "0o644",
+      "class": "substantive evidence",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/published-offline/._index-desktop.png",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "tar_mode": "0o644",
+      "class": "macOS metadata companion",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/published-offline/index-desktop.png",
+      "bytes": 196493,
+      "sha256": "74eed44867b517298a3b927d5d6b986461ac9cce7a266120fcaf0b17803ca6d1",
+      "tar_mode": "0o644",
+      "class": "substantive evidence",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/published-offline/._Leviticus-Study-scripture-mobile.png",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "tar_mode": "0o644",
+      "class": "macOS metadata companion",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/published-offline/Leviticus-Study-scripture-mobile.png",
+      "bytes": 89288,
+      "sha256": "f87f05bb5b4e57f03433a08cd92668261490a1ba6e2e034b7f15de7dd59a9ae7",
+      "tar_mode": "0o644",
+      "class": "substantive evidence",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/published-offline/._Leviticus-Study-reading-mobile.png",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "tar_mode": "0o644",
+      "class": "macOS metadata companion",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/published-offline/Leviticus-Study-reading-mobile.png",
+      "bytes": 190862,
+      "sha256": "c46d1e2b805b598a235fe8ab2d5348a159552312734cc797ae8845558cbeabbc",
+      "tar_mode": "0o644",
+      "class": "substantive evidence",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/published-offline/._README-mobile.png",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "tar_mode": "0o644",
+      "class": "macOS metadata companion",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/published-offline/README-mobile.png",
+      "bytes": 103109,
+      "sha256": "afa934fbcfeb3a2ab7481f5832d44b8df5136ba8e60d7ec2c002acfa55ffb897",
+      "tar_mode": "0o644",
+      "class": "substantive evidence",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/published-offline/._index-reading-desktop.png",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "tar_mode": "0o644",
+      "class": "macOS metadata companion",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/published-offline/index-reading-desktop.png",
+      "bytes": 1457955,
+      "sha256": "ca967818416ef2970a4a6227457dd96afc789f91e1433a1ac55ac1eabcd2626a",
+      "tar_mode": "0o644",
+      "class": "substantive evidence",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/published-offline/._Exodus-Study-scripture-desktop.png",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "tar_mode": "0o644",
+      "class": "macOS metadata companion",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/published-offline/Exodus-Study-scripture-desktop.png",
+      "bytes": 273450,
+      "sha256": "e93a4715ffe42b7f5c3049b5b1fce2361c90dbddb0768b252a8221f0a8e1e4c2",
+      "tar_mode": "0o644",
+      "class": "substantive evidence",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/published-offline/._Genesis-Study-scripture-desktop.png",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "tar_mode": "0o644",
+      "class": "macOS metadata companion",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/published-offline/Genesis-Study-scripture-desktop.png",
+      "bytes": 273513,
+      "sha256": "286f78af39abee40d7767205605f46a31643e5936098f6aff3d11f5d5253ae8d",
+      "tar_mode": "0o644",
+      "class": "substantive evidence",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/published-offline/._Exodus-Study-scripture-mobile.png",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "tar_mode": "0o644",
+      "class": "macOS metadata companion",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/published-offline/Exodus-Study-scripture-mobile.png",
+      "bytes": 89288,
+      "sha256": "f87f05bb5b4e57f03433a08cd92668261490a1ba6e2e034b7f15de7dd59a9ae7",
+      "tar_mode": "0o644",
+      "class": "substantive evidence",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/published-offline/._Leviticus-Study-scripture-desktop.png",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "tar_mode": "0o644",
+      "class": "macOS metadata companion",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/published-offline/Leviticus-Study-scripture-desktop.png",
+      "bytes": 273566,
+      "sha256": "3e205fa6407f323b5d344c69d0cab3b938a3dd247577dc0b386485feafc34c4a",
+      "tar_mode": "0o644",
+      "class": "substantive evidence",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/published-offline/._Leviticus-Visual-Atlas-mobile.png",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "tar_mode": "0o644",
+      "class": "macOS metadata companion",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/published-offline/Leviticus-Visual-Atlas-mobile.png",
+      "bytes": 215201,
+      "sha256": "bcf7bc29275a5e376c41d9b992cc0bea9cdf37c4c81ae244996d94c44b7021ba",
+      "tar_mode": "0o644",
+      "class": "substantive evidence",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/published-offline/._Leviticus-Study-reading-desktop.png",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "tar_mode": "0o644",
+      "class": "macOS metadata companion",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/published-offline/Leviticus-Study-reading-desktop.png",
+      "bytes": 1365470,
+      "sha256": "c1cc23bc2f7e464d82a1b5f59ad490e091e00fa70c3210fde6baac9c4230cc45",
+      "tar_mode": "0o644",
+      "class": "substantive evidence",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/published-offline/._Genesis-Study-desktop.png",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "tar_mode": "0o644",
+      "class": "macOS metadata companion",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/published-offline/Genesis-Study-desktop.png",
+      "bytes": 891273,
+      "sha256": "fe257a4a272477ab320363a766e2b4bae0c6046cd37ba093301a54b8eeb1cd73",
+      "tar_mode": "0o644",
+      "class": "substantive evidence",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/published-offline/._Genesis-Study-scripture-mobile.png",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "tar_mode": "0o644",
+      "class": "macOS metadata companion",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/published-offline/Genesis-Study-scripture-mobile.png",
+      "bytes": 89878,
+      "sha256": "d0aaa092fde8307e369a95f7634c5df1702306222db97e282406e110caa66e29",
+      "tar_mode": "0o644",
+      "class": "substantive evidence",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/published-offline/._Genesis-Study-mobile.png",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "tar_mode": "0o644",
+      "class": "macOS metadata companion",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/published-offline/Genesis-Study-mobile.png",
+      "bytes": 74798,
+      "sha256": "af6b25c06238d45aba1a525e68434bacbf0c37d3d5410b457af822e1e6f2c5fb",
+      "tar_mode": "0o644",
+      "class": "substantive evidence",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/published-offline/._Exodus-Study-mobile.png",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "tar_mode": "0o644",
+      "class": "macOS metadata companion",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/published-offline/Exodus-Study-mobile.png",
+      "bytes": 69478,
+      "sha256": "a6b1f5c1b43d60395ad24b059dc0ff6bbb60f70935aa320b477149879ac13e6c",
+      "tar_mode": "0o644",
+      "class": "substantive evidence",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/published-offline/._Exodus-Study-desktop.png",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "tar_mode": "0o644",
+      "class": "macOS metadata companion",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/published-offline/Exodus-Study-desktop.png",
+      "bytes": 820001,
+      "sha256": "88ed9637ff5cd4b267acaa68cb523a0a40ef9c91c2f3acceb715415e5f2aa242",
+      "tar_mode": "0o644",
+      "class": "substantive evidence",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/published-offline/._Exodus-Study-reading-desktop.png",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "tar_mode": "0o644",
+      "class": "macOS metadata companion",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/published-offline/Exodus-Study-reading-desktop.png",
+      "bytes": 1332704,
+      "sha256": "00d772582821da6b4c74135f6ef35d286b8eed99a365c6880f742b60945bc7bf",
+      "tar_mode": "0o644",
+      "class": "substantive evidence",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/published-offline/._index-scripture-desktop.png",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "tar_mode": "0o644",
+      "class": "macOS metadata companion",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/published-offline/index-scripture-desktop.png",
+      "bytes": 273891,
+      "sha256": "0793ab26e05a5966ae2e4df524ac5178afde94a3dad762186be2bfaf8843bf8f",
+      "tar_mode": "0o644",
+      "class": "substantive evidence",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/published-offline/._KJV-Prophecy-Passages-desktop.png",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "tar_mode": "0o644",
+      "class": "macOS metadata companion",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/published-offline/KJV-Prophecy-Passages-desktop.png",
+      "bytes": 153077,
+      "sha256": "89aa39e910606d7eedd08d396a4045e3b9b3e83856f3305ff38405f799df6cbd",
+      "tar_mode": "0o644",
+      "class": "substantive evidence",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/published-offline/._Leviticus-Visual-Atlas-desktop.png",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "tar_mode": "0o644",
+      "class": "macOS metadata companion",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/published-offline/Leviticus-Visual-Atlas-desktop.png",
+      "bytes": 926789,
+      "sha256": "17f4d6897e487fe8c64a5e4e81685104406158d80fb27dc4229c18dea4561384",
+      "tar_mode": "0o644",
+      "class": "substantive evidence",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/published-offline/._offline-report.json",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "tar_mode": "0o644",
+      "class": "macOS metadata companion",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/published-offline/offline-report.json",
+      "bytes": 37239,
+      "sha256": "30aa7aa254f2ddb96fadca727559d399b812a24b7dd60a59f47dc039d0131b27",
+      "tar_mode": "0o644",
+      "class": "substantive evidence",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/published-offline/._Leviticus-Study-mobile.png",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "tar_mode": "0o644",
+      "class": "macOS metadata companion",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/published-offline/Leviticus-Study-mobile.png",
+      "bytes": 71471,
+      "sha256": "a983c0bcbc71b18aca582e140783038ec37f57ff17d7deb1938d4c4e2f3d8346",
+      "tar_mode": "0o644",
+      "class": "substantive evidence",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/published-offline/._README-desktop.png",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "tar_mode": "0o644",
+      "class": "macOS metadata companion",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/published-offline/README-desktop.png",
+      "bytes": 224414,
+      "sha256": "dcc600437382d9d4881bd37eecd2dc6817e973bf68780f0017f21d187920d3ad",
+      "tar_mode": "0o644",
+      "class": "substantive evidence",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/published-offline/._Genesis-Study-reading-mobile.png",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "tar_mode": "0o644",
+      "class": "macOS metadata companion",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/published-offline/Genesis-Study-reading-mobile.png",
+      "bytes": 195398,
+      "sha256": "ff56b11b4f40d9ca896bf723796327a97e5c66fb73e26053c28e80654cddfe81",
+      "tar_mode": "0o644",
+      "class": "substantive evidence",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/published-offline/._README-commands-mobile.png",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "tar_mode": "0o644",
+      "class": "macOS metadata companion",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/published-offline/README-commands-mobile.png",
+      "bytes": 109781,
+      "sha256": "6f76f13e0efcecc430876ed8a55274c56c48993490e5cb9bba7db82e68bd2ba1",
+      "tar_mode": "0o644",
+      "class": "substantive evidence",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/published-offline/._index-scripture-mobile.png",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "tar_mode": "0o644",
+      "class": "macOS metadata companion",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/published-offline/index-scripture-mobile.png",
+      "bytes": 88944,
+      "sha256": "e66462fc1f8854c598592f25c0e3c03c8b2ce056b02fdd784ef2b10e1cf4db3b",
+      "tar_mode": "0o644",
+      "class": "substantive evidence",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/published-offline/._Leviticus-Study-desktop.png",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "tar_mode": "0o644",
+      "class": "macOS metadata companion",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/published-offline/Leviticus-Study-desktop.png",
+      "bytes": 835871,
+      "sha256": "948fc7805a1c8a2f1b9f900cd23efdad340ade3db9470470c7eeb08d684892c6",
+      "tar_mode": "0o644",
+      "class": "substantive evidence",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/published-offline/._Genesis-Study-reading-desktop.png",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "tar_mode": "0o644",
+      "class": "macOS metadata companion",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/published-offline/Genesis-Study-reading-desktop.png",
+      "bytes": 1459140,
+      "sha256": "4e8e2455be354102b9555fdc281e122b237fc0bb8a0198b78755b5746e0b2acf",
+      "tar_mode": "0o644",
+      "class": "substantive evidence",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/published-offline/._index-mobile.png",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "tar_mode": "0o644",
+      "class": "macOS metadata companion",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/published-offline/index-mobile.png",
+      "bytes": 49446,
+      "sha256": "a0b3b5b9fb67d97097551cb841efb8481662cb72d26c67406c18e4808961375a",
+      "tar_mode": "0o644",
+      "class": "substantive evidence",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/published-offline/._KJV-Prophecy-Passages-mobile.png",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "tar_mode": "0o644",
+      "class": "macOS metadata companion",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/published-offline/KJV-Prophecy-Passages-mobile.png",
+      "bytes": 88480,
+      "sha256": "837eb909d83cd3fdcc1095bf98214315038db51a6b122c004c67651d1f8971cf",
+      "tar_mode": "0o644",
+      "class": "substantive evidence",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/published-charts/._2-samuel-chart-right-1440.png",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "tar_mode": "0o644",
+      "class": "macOS metadata companion",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/published-charts/2-samuel-chart-right-1440.png",
+      "bytes": 127120,
+      "sha256": "6d05e42497837bcb6232aa3ee9b853f6a55c2eff2699043554495299947fe682",
+      "tar_mode": "0o644",
+      "class": "substantive evidence",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/published-charts/._2-samuel-chart-initial-1440.png",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "tar_mode": "0o644",
+      "class": "macOS metadata companion",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/published-charts/2-samuel-chart-initial-1440.png",
+      "bytes": 137615,
+      "sha256": "d04efebbf58e4dade685d81d3cd6dd85dfeeeb77cfda9fa2bf3aaaaf73bbdfa8",
+      "tar_mode": "0o644",
+      "class": "substantive evidence",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/published-charts/._2-samuel-chart-initial-390.png",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "tar_mode": "0o644",
+      "class": "macOS metadata companion",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/published-charts/2-samuel-chart-initial-390.png",
+      "bytes": 74720,
+      "sha256": "631781df6e340fef592721a5b0656cd75d9ca2dfe37b229054f46c671c314d96",
+      "tar_mode": "0o644",
+      "class": "substantive evidence",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/published-charts/._2-samuel-chart-right-390.png",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "tar_mode": "0o644",
+      "class": "macOS metadata companion",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/published-charts/2-samuel-chart-right-390.png",
+      "bytes": 70956,
+      "sha256": "ab00caabf4dd775bed9c640ce7e28c8332a544082a32c6d07b9036a0dc5bef81",
+      "tar_mode": "0o644",
+      "class": "substantive evidence",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/published-charts/._samuel-chart-captures.json",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "tar_mode": "0o644",
+      "class": "macOS metadata companion",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/published-charts/samuel-chart-captures.json",
+      "bytes": 6026,
+      "sha256": "2b27ef8cb3dadb8d188602e6bb11d1ae7057a7aad232a98edff09872001aa8ea",
+      "tar_mode": "0o644",
+      "class": "substantive evidence",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/published-samuel/._2-samuel-study-stop-8-1440.png",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "tar_mode": "0o644",
+      "class": "macOS metadata companion",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/published-samuel/2-samuel-study-stop-8-1440.png",
+      "bytes": 622489,
+      "sha256": "72c65d98dd6be858109f809862ad79ad0df4200417f22cf776fa1b858b2344c4",
+      "tar_mode": "0o644",
+      "class": "substantive evidence",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/published-samuel/._2-samuel-chapter-5-390.png",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "tar_mode": "0o644",
+      "class": "macOS metadata companion",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/published-samuel/2-samuel-chapter-5-390.png",
+      "bytes": 85063,
+      "sha256": "412fa7d3412ffb79077c6fd46f0b8b7264050d02074e47f54dcfbf376af85a0d",
+      "tar_mode": "0o644",
+      "class": "substantive evidence",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/published-samuel/._2-samuel-6-kjv-390.png",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "tar_mode": "0o644",
+      "class": "macOS metadata companion",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/published-samuel/2-samuel-6-kjv-390.png",
+      "bytes": 80398,
+      "sha256": "b10a978079f6db4f719017335b23c3b672501c6426c616322a73105d03399765",
+      "tar_mode": "0o644",
+      "class": "substantive evidence",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/published-samuel/._boundary-2-samuel-1-arrival-390.png",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "tar_mode": "0o644",
+      "class": "macOS metadata companion",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/published-samuel/boundary-2-samuel-1-arrival-390.png",
+      "bytes": 80031,
+      "sha256": "f8624bde0b5eb48f322929a84c5136507cf55a406fd6d24b944e3ce58fdb6aaa",
+      "tar_mode": "0o644",
+      "class": "substantive evidence",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/published-samuel/._2-samuel-chapter-8-1440.png",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "tar_mode": "0o644",
+      "class": "macOS metadata companion",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/published-samuel/2-samuel-chapter-8-1440.png",
+      "bytes": 222986,
+      "sha256": "eaa95de807b75b34f25bd29d43b2c1e167a673680d07eba6e0abbe88bf89bed5",
+      "tar_mode": "0o644",
+      "class": "substantive evidence",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/published-samuel/._samuel-reader.json",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "tar_mode": "0o644",
+      "class": "macOS metadata companion",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/published-samuel/samuel-reader.json",
+      "bytes": 37261,
+      "sha256": "59b5bd41acfeb6130c5a4a5a5fb88f1b1de40a2e6de35183bc5a6efc922b4280",
+      "tar_mode": "0o644",
+      "class": "substantive evidence",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/published-samuel/._boundary-1-samuel-31-footer-390.png",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "tar_mode": "0o644",
+      "class": "macOS metadata companion",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/published-samuel/boundary-1-samuel-31-footer-390.png",
+      "bytes": 138042,
+      "sha256": "74ee32120c8e7397f1b525b8f3661c822ae0b9909adc16fad6b652d44d95cd8f",
+      "tar_mode": "0o644",
+      "class": "substantive evidence",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/published-samuel/._boundary-1-samuel-31-footer-1440.png",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "tar_mode": "0o644",
+      "class": "macOS metadata companion",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/published-samuel/boundary-1-samuel-31-footer-1440.png",
+      "bytes": 509835,
+      "sha256": "f98a020cb7eb921621573687cf3b28c9bc4282a4b5d2b1f01179143148d2cd88",
+      "tar_mode": "0o644",
+      "class": "substantive evidence",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/published-samuel/._2-samuel-chapter-index-390.png",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "tar_mode": "0o644",
+      "class": "macOS metadata companion",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/published-samuel/2-samuel-chapter-index-390.png",
+      "bytes": 66161,
+      "sha256": "ee1961c53e3151e3515b745c5875cdf4381ac072a3dfd7a5e534e23c2ed9e290",
+      "tar_mode": "0o644",
+      "class": "substantive evidence",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/published-samuel/._2-samuel-7-kjv-1440.png",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "tar_mode": "0o644",
+      "class": "macOS metadata companion",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/published-samuel/2-samuel-7-kjv-1440.png",
+      "bytes": 237890,
+      "sha256": "fbec23156a60715c708f4bc94cb0561f00dd82bb26019b4b034104f7a62c3c03",
+      "tar_mode": "0o644",
+      "class": "substantive evidence",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/published-samuel/._boundary-2-samuel-4-footer-390.png",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "tar_mode": "0o644",
+      "class": "macOS metadata companion",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/published-samuel/boundary-2-samuel-4-footer-390.png",
+      "bytes": 93531,
+      "sha256": "ba5a6f8ce594f4c285397384d75ca2795aeafa3520784bc556f3bff16e149b78",
+      "tar_mode": "0o644",
+      "class": "substantive evidence",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/published-samuel/._2-samuel-chapter-6-390.png",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "tar_mode": "0o644",
+      "class": "macOS metadata companion",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/published-samuel/2-samuel-chapter-6-390.png",
+      "bytes": 83385,
+      "sha256": "4c9e4498a10631149d044631ea975d5d02ad40188e666bf9fcc9f57c86023fdd",
+      "tar_mode": "0o644",
+      "class": "substantive evidence",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/published-samuel/._2-samuel-chapter-5-1440.png",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "tar_mode": "0o644",
+      "class": "macOS metadata companion",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/published-samuel/2-samuel-chapter-5-1440.png",
+      "bytes": 213482,
+      "sha256": "5f0130f339415e80dca5f4068ec823a68c328720d41c550d2a46f077ef4e7127",
+      "tar_mode": "0o644",
+      "class": "substantive evidence",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/published-samuel/._2-samuel-6-kjv-1440.png",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "tar_mode": "0o644",
+      "class": "macOS metadata companion",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/published-samuel/2-samuel-6-kjv-1440.png",
+      "bytes": 257686,
+      "sha256": "e0bd99189c9a8fad5f5950400cd6688a2ed169234db46b26f7bb05722c632554",
+      "tar_mode": "0o644",
+      "class": "substantive evidence",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/published-samuel/._2-samuel-chapter-7-390.png",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "tar_mode": "0o644",
+      "class": "macOS metadata companion",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/published-samuel/2-samuel-chapter-7-390.png",
+      "bytes": 89168,
+      "sha256": "60f96c00d0b0d9effaa00add49a37c76e33b975c9c15ab358bbabbf23cc62b3c",
+      "tar_mode": "0o644",
+      "class": "substantive evidence",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/published-samuel/._2-samuel-5-kjv-390.png",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "tar_mode": "0o644",
+      "class": "macOS metadata companion",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/published-samuel/2-samuel-5-kjv-390.png",
+      "bytes": 81275,
+      "sha256": "7170a24bbaf54e171be1a18bcb5d6ec3f241e718ce25ef3c66a1a0abf83dd536",
+      "tar_mode": "0o644",
+      "class": "substantive evidence",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/published-samuel/._boundary-2-samuel-4-footer-1440.png",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "tar_mode": "0o644",
+      "class": "macOS metadata companion",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/published-samuel/boundary-2-samuel-4-footer-1440.png",
+      "bytes": 240862,
+      "sha256": "9afa0be11a5a5f80a73b2ba9ffeaeafbbc79eb479e5fc4de3d3a98d56c124786",
+      "tar_mode": "0o644",
+      "class": "substantive evidence",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/published-samuel/._boundary-2-samuel-1-arrival-1440.png",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "tar_mode": "0o644",
+      "class": "macOS metadata companion",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/published-samuel/boundary-2-samuel-1-arrival-1440.png",
+      "bytes": 183043,
+      "sha256": "e65c9226039932921d09acb1c1c04d06c3b75c41d619341834b3ed79a74c8673",
+      "tar_mode": "0o644",
+      "class": "substantive evidence",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/published-samuel/._boundary-2-samuel-5-arrival-390.png",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "tar_mode": "0o644",
+      "class": "macOS metadata companion",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/published-samuel/boundary-2-samuel-5-arrival-390.png",
+      "bytes": 85063,
+      "sha256": "412fa7d3412ffb79077c6fd46f0b8b7264050d02074e47f54dcfbf376af85a0d",
+      "tar_mode": "0o644",
+      "class": "substantive evidence",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/published-samuel/._boundary-2-samuel-5-arrival-1440.png",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "tar_mode": "0o644",
+      "class": "macOS metadata companion",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/published-samuel/boundary-2-samuel-5-arrival-1440.png",
+      "bytes": 213505,
+      "sha256": "58e189ea2e8c0ba5a5eea88d06a72aee7507e86eb0b76a979aa4540b4e80d75c",
+      "tar_mode": "0o644",
+      "class": "substantive evidence",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/published-samuel/._2-samuel-5-kjv-1440.png",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "tar_mode": "0o644",
+      "class": "macOS metadata companion",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/published-samuel/2-samuel-5-kjv-1440.png",
+      "bytes": 244463,
+      "sha256": "bb972ed30a15f65015fc9a55775744c7f5f3c0d1187e335236942aa8be49e31b",
+      "tar_mode": "0o644",
+      "class": "substantive evidence",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/published-samuel/._2-samuel-7-kjv-390.png",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "tar_mode": "0o644",
+      "class": "macOS metadata companion",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/published-samuel/2-samuel-7-kjv-390.png",
+      "bytes": 77868,
+      "sha256": "b1da3807d8e6f34eaae7f7d54ba7845ac18dd50766f29f9dbbd629015f82d2cd",
+      "tar_mode": "0o644",
+      "class": "substantive evidence",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/published-samuel/._2-samuel-study-stop-8-390.png",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "tar_mode": "0o644",
+      "class": "macOS metadata companion",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/published-samuel/2-samuel-study-stop-8-390.png",
+      "bytes": 164775,
+      "sha256": "b53d0e608958361eafcff485fe5f401ba4e7b64935905e52c5559a0d95205fcb",
+      "tar_mode": "0o644",
+      "class": "substantive evidence",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/published-samuel/._2-samuel-chapter-6-1440.png",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "tar_mode": "0o644",
+      "class": "macOS metadata companion",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/published-samuel/2-samuel-chapter-6-1440.png",
+      "bytes": 220330,
+      "sha256": "409a2f41b94249cb08401f6295e893f81cd87cb956535f208106c68988fa1143",
+      "tar_mode": "0o644",
+      "class": "substantive evidence",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/published-samuel/._2-samuel-chapter-7-1440.png",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "tar_mode": "0o644",
+      "class": "macOS metadata companion",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/published-samuel/2-samuel-chapter-7-1440.png",
+      "bytes": 216670,
+      "sha256": "35fa5329b7e97119bb9d9c4a1a6e8ceb2a18a6488308ddf9598f044c8b66110a",
+      "tar_mode": "0o644",
+      "class": "substantive evidence",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/published-samuel/._2-samuel-chapter-8-390.png",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "tar_mode": "0o644",
+      "class": "macOS metadata companion",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/published-samuel/2-samuel-chapter-8-390.png",
+      "bytes": 88185,
+      "sha256": "1e8fc7da4f21e9380183151f15545efc505c0f15d4a0d7b7f4d71f414a1791f2",
+      "tar_mode": "0o644",
+      "class": "substantive evidence",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/published-samuel/._2-samuel-8-kjv-1440.png",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "tar_mode": "0o644",
+      "class": "macOS metadata companion",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/published-samuel/2-samuel-8-kjv-1440.png",
+      "bytes": 271936,
+      "sha256": "d19be78798e0efed0ee5484aa6e1e5ceebb76b832d7431840b7c1f16dd19b09a",
+      "tar_mode": "0o644",
+      "class": "substantive evidence",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/published-samuel/._2-samuel-8-kjv-390.png",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "tar_mode": "0o644",
+      "class": "macOS metadata companion",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/published-samuel/2-samuel-8-kjv-390.png",
+      "bytes": 89891,
+      "sha256": "f546e6af3428ae319854a50ec914a547b2b82df8cd0d83fdba2f7d5ddf56ac35",
+      "tar_mode": "0o644",
+      "class": "substantive evidence",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/published-samuel/._2-samuel-chapter-index-1440.png",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "tar_mode": "0o644",
+      "class": "macOS metadata companion",
+      "extracted_bytes_exact": true
+    },
+    {
+      "archive_path": "evidence/published-samuel/2-samuel-chapter-index-1440.png",
+      "bytes": 188935,
+      "sha256": "57aacf1b2af6281c068af912376799be8abf35879da899391ae8687858a5e9d5",
+      "tar_mode": "0o644",
+      "class": "substantive evidence",
+      "extracted_bytes_exact": true
+    }
+  ],
+  "original_attachments_after_read_unchanged": true,
+  "no_archive_code_executed": true,
+  "actual_visual_review_not_performed": true
+}

@@ -1,0 +1,66 @@
+{
+  "schema": "independent-actual-visual-review/v1",
+  "reviewer": "/root/content_review",
+  "reviewed_utc": "2026-12-09T16:53:08.946582+00:00",
+  "decision": "PASS_SAMUEL_AND_CHART_ACTUAL_VISUAL_SCOPE",
+  "tested_main": "7e8e1f7ca0a569e583c6b1322b6cbfb3c459fac0",
+  "tested_tree": "d0cd352fccddab9b3c7dd29aed8effbf837b700c",
+  "scope": "All 28 actual Samuel-route PNGs and all 4 actual chart PNGs, individually opened. No source re-review, browser execution, recapture, general-document image review, full machine/input acceptance or complete publication acceptance.",
+  "counts": {
+    "actual_images": 32,
+    "samuel_images": 28,
+    "chart_images": 4,
+    "desktop_images": 16,
+    "mobile_images": 16,
+    "unique_image_hashes": 31,
+    "individually_opened": 32,
+    "blocking_findings": 0,
+    "supplemental_captures_requested": 0
+  },
+  "inventory": "reviewed-image-inventory.json",
+  "inventory_sha256": "c486aa7d115311ee40a2474ba932ea0ce2ae301e8cb4df8dcbbf7933638821e7",
+  "provenance_reports": [
+    {
+      "path": "published-samuel/samuel-reader.json",
+      "bytes": 37261,
+      "sha256": "59b5bd41acfeb6130c5a4a5a5fb88f1b1de40a2e6de35183bc5a6efc922b4280",
+      "scope_actually_read": "Capture method, tested identities, viewport study/event records, screenshot hash/viewport records, all capture settlements and relevant geometry/limitations. Samuel canonical/count metadata was also read. Full machine/input acceptance remains assigned separately."
+    },
+    {
+      "path": "published-charts/samuel-chart-captures.json",
+      "bytes": 6026,
+      "sha256": "2b27ef8cb3dadb8d188602e6bb11d1ae7057a7aad232a98edff09872001aa8ea",
+      "scope_actually_read": "Capture method, tested identities, viewport study/event records, screenshot hash/viewport records, all capture settlements and relevant geometry/limitations. Samuel canonical/count metadata was also read. Full machine/input acceptance remains assigned separately."
+    }
+  ],
+  "original_report_review_pending_labels_preserved": true,
+  "observations": "preserved-observations.json",
+  "blocking_findings": [],
+  "visible_results": {
+    "index": "All eight chapter links and 8-of 24 study metadata are visible at desktop and mobile, with the all 24 KJV-chapters link.",
+    "study_openings": "Correct titles for 5\u20138, KJV openers, readable introductory paragraphs and aligned opening reading maps at both sizes.",
+    "kjv_modals": "Correct chapter 5\u20138 titles, close controls, readable verse text and bounded overlays at both sizes; only visible portions accepted by images.",
+    "samuel_boundary": "1 Samuel 31 footer visibly provides 2 Samuel 1 link; arrival images show the correct 2 Samuel 1 study. Both-direction click evidence is separately recorded in samuel-reader.json.",
+    "range_boundary": "Chapter 4 footer visibly includes new Chapter 5 next link, and separate arrival images show the correct study 5 opening. Report records actual 5\u21924\u21925 clicks.",
+    "sequential_and_stop": "Study 5\u20138 captures agree with report sequence. Final 8 footer visibly has only Chapter 7/index links and then 1 Kings overview; no study 9 next link.",
+    "charts": "All seven outline bands render; initial/right-edge pairs show the expected horizontal view change at both sizes. Shared 130% geometry, keyboard movement and ordinary print dimensions remain machine evidence, not newly inferred from PNGs."
+  },
+  "duplicate_event_files": {
+    "paths": [
+      "published-samuel/2-samuel-chapter-5-390.png",
+      "published-samuel/boundary-2-samuel-5-arrival-390.png"
+    ],
+    "sha256": "412fa7d3412ffb79077c6fd46f0b8b7264050d02074e47f54dcfbf376af85a0d",
+    "both_individually_opened": true,
+    "both_original_files_retained": true
+  },
+  "metadata_companions_excluded": true,
+  "original_pngs_unchanged": true,
+  "browser_execution_attempted": false,
+  "supplemental_capture_requested": false,
+  "prior_1_4_acceptance_reopened": false,
+  "source_content_rereviewed": false,
+  "accepted_for_assigned_visual_scope": true,
+  "overall_runtime_or_milestone_flag_set_by_this_review": false,
+  "overall_acceptance_owner": "Coordinator after independent complete machine/input review, remaining general-document actual PNG review and all required preservation/publication checks."
+}

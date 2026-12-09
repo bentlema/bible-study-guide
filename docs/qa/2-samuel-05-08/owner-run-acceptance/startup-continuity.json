@@ -1,0 +1,33 @@
+{
+  "status": "PASS_STARTUP_BRANCH_CONTINUITY",
+  "branches": 43,
+  "advertised_refs": 66,
+  "all_previous_final_branch_heads_exact": true,
+  "main": "7e8e1f7ca0a569e583c6b1322b6cbfb3c459fac0",
+  "open_prs": [],
+  "merged_prs": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+  ],
+  "preexisting_worktrees_preserved": true,
+  "root_worktree_clean": true,
+  "inspection_note": "Prior API wrapper uses structuredContent.content; an initial exploratory parse of its content display-block list was corrected without changing any source/evidence."
+}

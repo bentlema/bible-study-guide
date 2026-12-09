@@ -1,0 +1,49 @@
+{
+  "reviewer": "/root/content_review",
+  "frozen_utc": "2026-12-09T16:53:39.690557+00:00",
+  "files_count": 8,
+  "total_bytes": 121472,
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 4390,
+      "sha256": "482d7438185abc026b69a75b97edb0b31854a7b745c08f3b0bff0c780695fa3f"
+    },
+    {
+      "path": "actual-view-observations.jsonl",
+      "bytes": 19397,
+      "sha256": "2cdb5ce3d83774c31ec59ec29d84aaf03495fa715de324ee9fd2a762a011a504"
+    },
+    {
+      "path": "actual-visual-review.json",
+      "bytes": 4275,
+      "sha256": "72f938f30f609e6466371d7b7c9d2549314b9c6681517d4906391326a2356265"
+    },
+    {
+      "path": "capture-provenance.json",
+      "bytes": 25202,
+      "sha256": "0341b3e7669b46062a5f583902f65f51da5d9da1a0a900da3c6754b5a05a9961"
+    },
+    {
+      "path": "initial-image-inventory.json",
+      "bytes": 22388,
+      "sha256": "6cf360fd66affd32fa8b26cce7f8838b8686916c5ef7294e7415834056fa741e"
+    },
+    {
+      "path": "ownership.json",
+      "bytes": 1053,
+      "sha256": "c1dc7451543f8c52c0d4bcfacab5d9689a9ae8a367bf430c1a195eef1c71d8c5"
+    },
+    {
+      "path": "preserved-observations.json",
+      "bytes": 3085,
+      "sha256": "a056360d601f0a4e0f458ceb016437c206cdcd35ae68eabc35f82ce824ce7d1c"
+    },
+    {
+      "path": "reviewed-image-inventory.json",
+      "bytes": 41682,
+      "sha256": "c486aa7d115311ee40a2474ba932ea0ce2ae301e8cb4df8dcbbf7933638821e7"
+    }
+  ],
+  "scope": "Reviewer-owned reports only; manifest excludes itself. Original images/reports remain read-only and are separately bound by their evidence-relative identities."
+}
