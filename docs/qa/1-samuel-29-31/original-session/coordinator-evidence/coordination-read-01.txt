@@ -1,0 +1,114 @@
+[0] # 1 Samuel 25–28 · fresh published runtime and screenshot acceptance · December 8, 2026
+
+[1] ## 1. Starting version and ownership
+
+[2] The owner tested actual published commit `ec7c08355ece901a23327d09c8dcba411e83a8ea`, tree `7461c22bfe5584722844805b60f3eeda7d9cb5fe`, in a fresh checkout without rebuilding. This is the runtime-tested checkpoint, not a claim about this prefix's containing commit. Coordinator `/root` owns acceptance-only publication on `acceptance/1-samuel-25-28-owner-run`, created from that checkpoint. The owner executed the existing-Chrome Mac runner; `/root/runtime_inventory` independently inspected provenance and runtime evidence, `/root/continuity_audit` inspected 31 general screenshots, and `/root/gate_audit` inspected 26 Samuel/chart screenshots. The reviewers did not execute the owner's browser run.
+
+[3] Before edits, three current worktrees were present and clean; an isolated owner-acceptance worktree was then created. The six older locations under the earlier `5d`/`a067` roots are absent. Earlier retained-file inventories, including the 10,102-file observation, keep their historical scope; this continuation does not claim a fresh verification of those absent locations, repair, pruning or recovery.
+
+[4] ## 2. Completed acceptance
+
+[5] **Fresh published runtime evidence and independent inspection of all 57 original screenshots PASS, with no blocking discrepancy.** The recorded runtime is headless Google Chrome **158.0.8127.108**, on **Darwin 25.6.0 arm64**, with desktop **1440 × 1000** and mobile **390 × 844** viewports. The reader was opened through `file://` with browser networking disabled. Capture helpers awaited ordinary image decode, loaded fonts and layout settlement. This does not imply a physical device, Safari, Firefox, PDF rendering or printed-page inspection.
+
+[6] The independent provenance/runtime receipt passes all 26 checks. Evidence covers **264 source/rendered study texts**, all **28 Samuel study/KJV/index routes** at both sizes, **all 31 KJV chapters / 810 verses**, the **24 ↔ 25** boundary and study navigation stopping at **28**. It verifies **540 image placements**, all **five bundled font faces**, browser/resource/error checks, **220 chart placements** at the shared **130%** screen size, horizontal panning and unchanged print-media dimensions. The **328 directly bound runtime inputs** are a defined subset of the **627 static-reader inputs**; the complete tested **1,791-file** checkout also matches its published Git identities.
+
+[7] The four previously accepted studies remain 106 verses, 13,389 words and 32 questions. The nine manuscript/fragment files remain whole-file identical. The original ten-file accepted payload is preserved: the book handoff gains only acceptance metadata, with its entire previous **74,912 bytes** retained as an exact suffix, SHA-256 `cb26dc67ff1c46d44b1f7a4049dfb8a18361b678afde56794b80f50f848276d3`. Do not describe all ten current whole files as unchanged after adding that prefix. The original actual content reviews, final corrections and focused validation of 106 verses / 503 reference strings / zero issues retain their own scopes.
+
+[8] ## 3. Outstanding work
+
+[9] Complete publication/readback of this acceptance checkpoint, record actual final main/task/tree/PR identities, and recheck live refs and the PR queue. The runtime itself was tested at the published checkpoint above; no browser rerun against a later documentation-only acceptance commit is claimed. Continued reuse requires all 627 reader inputs to remain identical.
+
+[10] Four paintings and four charts remain plans; nine register records remain proposals. Teacher-series comparison, illustrated/PDF/release production, historical navigation, map/Visual Bible, ten historical deferred-source findings and six private-archive second-copy/restoration gaps retain their separate gates. The illustrated 1.3.0 release remains 117 Genesis–Leviticus studies. An empty PR queue does not accept unrelated historical branches.
+
+[11] ## 4. Decisions and preservation
+
+[12] Keep the original owner summary's review-pending wording as historical input; the separate acceptance record resolves that pending status through the actual independent reviews. Preserve all original images and discrepancies. The small labels in the existing mobile outline remain a nonblocking observation: they render without collisions but may require zoom for comfortable reading. This acceptance makes no large-print accessibility claim and requests no redesign.
+
+[13] Keep screenshot descriptions exact: root desktop shows the KJV reader at 1 Samuel 31, not a cover or a chapter-31 study; root mobile shows navigation/title with no artwork visible; standalone Genesis/Exodus/Leviticus mobile top captures show only a thin artwork strip, with most artwork below the viewport. Preserve PR #11's original discrepancy and stable supplement, PR #12's mobile-cover wording correction, and all earlier evidence as historical records. No study, shared reader implementation, artwork or Scripture bytes were changed. No browser download, denied-action retry/rerouting or policy change is claimed.
+
+[14] ## 5. Evidence and publication
+
+[15] The [owner-run evidence](../qa/1-samuel-25-28/owner-run-2026-12-08/) retains **57 PNGs and 13 text files exactly**, with **three path-only privacy derivatives containing nine prefix substitutions** separately mapped to their originals. Original archive SHA-256: `6b0d047d101b1fdc5bab10fe695edde10b153c316bd09dc6bdd845cb894e88fc`. The raw archive remains unchanged. [Provenance/runtime review](../qa/1-samuel-25-28/owner-run-2026-12-08/reviews/provenance-and-runtime-review.json), [general screenshot review](../qa/1-samuel-25-28/owner-run-2026-12-08/reviews/screenshot-review-general.json) and [Samuel/chart screenshot review](../qa/1-samuel-25-28/owner-run-2026-12-08/reviews/screenshot-review-samuel-charts.json) keep execution, identity review and pixel inspection distinct.
+
+[16] The evidence checkpoint is published at `8c68a94445076ea45fad95c63023bd7dc15cd690`, tree `3ba0f182743eb52f6105b78219f92bbc6c712546`, with parent `ec7c08355ece901a23327d09c8dcba411e83a8ea`; local checkpoint `6ada38c8979f0eeda7a9c506af050ff114ded575` has the identical tree. Its [complete publication readback](../qa/1-samuel-25-28/owner-run-2026-12-08/checkpoint-1-publication.json) verified all 1,875 files. [PR #15](https://github.com/bentlema/bible-study-guide/pull/15) carries this acceptance publication and records actual final main/task/tree identities and final published-file readback after merge. This prefix does not claim its own containing commit. Use verified expected heads with force disabled and preserve the complete preceding text below as an exact suffix.
+
+[17] ## 6. Next action
+
+[18] Finish acceptance publication, read back the published files, verify unchanged reader inputs, and recheck the PR queue. Then automatically provide the ready-to-paste prompt for **1 Samuel 29–31 only**, carrying actual final checkpoints, continuity records and preservation instructions, and pause. That later manuscript assignment covers **55 verses**, **24 questions** and **nine owned editorial files**. No chapter 29 manuscript work has begun in this continuation. The next assignment must stop before **2 Samuel 1**.
+
+[19] ---
+
+[20] # Acceptance-only continuation · 1 Samuel 25–28 · December 8, 2026
+
+[21] Live main is `45c51126c79d83f6e707997f3d847f2eeff32bee`, tree `69dac6268854d316a704e8ce662b90f1782a9376`. PR #13 is merged; its actual post-merge record confirms completed publication/readback and fresh static verification. The original task branch `integration/1-samuel-25-28` remains at `20391e5993233e21574ff4df4b5cdb078c4f253f`. Initial inspection found 33 branches, 49 advertised refs and no open PRs. These are references, never reset targets.
+
+[22] Coordinator `/root` owns only the new [resumption3 evidence](../qa/1-samuel-25-28/resumption3/summary.json) and additive prefixes in this handoff, PROJECT-CONTEXT and STATUS, on isolated branch `acceptance/1-samuel-25-28`. Separate agents inspected runtime availability, continuity/identity and the acceptance gates. The clean fresh published clone was neither rebuilt nor edited. Six actually retained historical worktrees were also inspected and left untouched; no absent worktree was repaired, pruned or claimed recovered.
+
+[23] ## 2. Completed work
+
+[24] The existing ten-file editorial acceptance is intact. Independent identity checks matched all ten accepted files, all twenty focused-validator inputs and all 627 static-reader inputs. All 24 earlier manuscripts and 277 PR #11/#12 evidence files are unchanged. This is an identity/continuity audit, not a new substantive content review or a rerun of validation/static tests.
+
+[25] Fresh readback compared all 1,778 published files with the complete untruncated API/Git tree; zero discrepancies. The nine actually retained post-merge receipts match their hashes in PR #13. All 6,504 entries in the preceding retained-file inventory still match; the broader current inventory records 10,102 actually present files under its stated exclusions. These counts do not recover older absent locations.
+
+[26] **Fresh browser acceptance remains BLOCKED.** One `chromium --version` probe exited 127 because `/usr/bin/chromium` is only a shell launcher and its required binary is absent. Independent read-only discovery found no usable retained browser executable or archive. There were **zero fresh browser sessions, zero screenshots and zero independent fresh screenshot inspections**. No browser download, installation, denied-action retry or alternate-surface routing was attempted. The cause and time of the historical runtime becoming unavailable are unknown.
+
+[27] No study, book handoff, reader output, shared implementation or earlier evidence was changed. The accepted complete book handoff remains byte-identical. Preserve the existing 130% chart implementation, horizontal panning and print sizing; their fresh measurements remain unverified. Preserve PR #11's original discrepancy/stable supplement, PR #12's mobile-cover wording correction and original captures, and all artwork/register/teacher/PDF/release/navigation/map/Visual Bible/deferred-source/private-archive gates. The six historical nonancestor navigation/Visual Bible branches remain unaccepted.
+
+[28] [Current runtime observation](../qa/1-samuel-25-28/resumption3/runtime-discovery.json) · [Independent continuity/identity review](../qa/1-samuel-25-28/resumption3/independent-continuity-review.json) · [Actual PR #13 record read](../qa/1-samuel-25-28/resumption3/pr13-postmerge-record.md). The full preceding text below remains an exact byte suffix. Publication uses verified expected heads and force disabled; final actual commit/tree/PR identities and readback are recorded after publication, not guessed within this containing commit.
+
+[29] **Continue acceptance of 25–28 only; do not begin chapter 29.** Use a permitted available browser or the [prepared existing-Chrome Mac runner](../qa/1-samuel-25-28/MACOS-OFFLINE-VERIFICATION.md) against the final actual published checkpoint. Inspect provenance, exact inputs, reports and every screenshot; preserve any discrepancy and supplemental capture separately. A prepared runner is not execution evidence. Once fresh offline desktop/mobile execution and independent screenshot acceptance actually pass, provide the ready-to-paste **29–31** prompt and pause. That later manuscript assignment stops before **2 Samuel 1**. No physical-device, Safari, Firefox or PDF verification is implied.
+
+[30] # Second-retry publication checkpoint · 1 Samuel 25–28
+
+[31] The current retry inspected live main `130cefd6037169a55eb02e8e9c9fa96e87862172`, all 33 branches / 48 advertised refs, fourteen Samuel branches, PRs 1–12 and the empty initial PR queue. The newer published integration head `be61f2545ffcf7230ebc5500d8863388c7a5c906` and retained local `dc2252222a41d54d319f8d04763bf2c2e7a1ac4f` share tree `d9ca04768f21d7e164d829bb0c84039d596c1264`; newer files were preserved.
+
+[32] Coordinator `/root` uses isolated local branch `integration/1-samuel-25-28-resume2` at `/workspace/scratch/a0675fa3d716/integration`, based on the published head. The retained previous worktrees are untouched except normal Git fetch/registration metadata. `/root/content_continuity`, `/root/integration_audit` and `/root/runtime_inventory` independently verify editorial identity, integration preservation and static/runtime availability. Original author and actual reviewer identities remain intact. [Recorded ownership](../qa/1-samuel-25-28/resumption2/ownership-before-editing.json).
+
+[33] The four accepted studies and five fragments plus book handoff remain exactly those from published source `bddee02daca6aff4f8674cc79e7601e107588e7c`: 106 verses, 13,389 words and 32 questions. No redrafting was needed. Both indexes and the root reader expose 28 Samuel studies; all 31 complete KJV chapters / 810 verses remain available. Total working studies: 264. Illustrated-release studies: 117. The existing 130% chart implementation, panning and print sizing are preserved.
+
+[34] The first new evidence checkpoint is published at `f4e188644e545cca1bc235b877ce138629acf9f4`, tree `1e9fc47144015ebc944668485947439e94a7474d`, with parent `be61f2545ffcf7230ebc5500d8863388c7a5c906`. It exactly matches local checkpoint `57d2dd52202e517db2bf61eaae266ba4f0e832fe` by full tree. [PR #13](https://github.com/bentlema/bible-study-guide/pull/13) carries the integration; its actual final head, merge parents, full published tree/file readback and fresh-checkout results belong in the PR's post-merge record.
+
+[35] ## 3. Outstanding scope
+
+[36] **Fresh actual browser acceptance is still BLOCKED.** Read-only inventory found a shell launcher and a missing required binary. No browser installation, download, denied-action retry, alternative browser surface, browser launch or screenshot occurred. Actual tested browser and viewports are none. Prepared tests and the optional existing-Chrome Mac runner remain unexecuted. The full milestone remains incomplete.
+
+[37] Four paintings and four charts remain plans; nine register entries remain proposals. Full teacher-series work, illustrated/PDF/release production, deferred navigation, map/Visual Bible, ten historical deferred source findings and six private second-copy gaps retain their independent gates.
+
+[38] Publish the reviewed source and statically checked working reader under Mark's existing integration instruction while keeping runtime acceptance explicitly false. This publication does not waive that requirement or accept the separate historical branches. Preserve all earlier source and review files, the ten frozen editorial blobs, seven complete historical suffixes, PR #11's original capture discrepancy/stable supplement, and PR #12's mobile-cover description correction.
+
+[39] The new 6,504-file retained inventory describes currently present files under explicit exclusions; it does not replace or claim recovery of older missing inventories/worktrees. All branch updates use verified expected heads with force disabled. Frequent local and published checkpoints carry this retry's completed work.
+
+[40] ## 5. Verification and evidence
+
+[41] Independent continuity checks confirm all ten files and the complete 57,008-byte prior book-handoff suffix, plus the saved reading of 106 assigned and 350 supporting verses. The original substantive reviews and their final corrections retain their actual scopes; identity checking is not relabeled as a new substantive rereview.
+
+[42] The unchanged live-main validator ran with explicit root/book/25-28 range and external report directory: PASS, 106 expected/mapped/audited verses, 503 reference strings, zero issues; all twenty inputs bound. Fresh candidate static execution without rebuilding matched 264/264 study texts and 627 exact input identities, checked both indexes/counts/static link targets/all 31 KJV chapters, and found seven HTML documents, 540 image placements, 220 SVG placements and 308 local resources. This does not establish actual browser behavior.
+
+[43] Independent full-tree inspection preserved all 1,561 starting-main paths, including 1,541 unchanged files, and all twenty-four earlier Samuel manuscripts. Actual publication and post-merge fresh-checkout verification must be separately recorded in PR #13. [Current summary](../qa/1-samuel-25-28/resumption2/summary.json).
+
+[44] ## 6. Next assignment
+
+[45] **Stop before drafting 1 Samuel 29.** Finish the missing actual published local-file offline desktop/mobile tests and separate screenshot inspection when a permitted browser is available. Test the actual published SHA in a fresh checkout without rebuilding, retain original discrepancies and supplement separately, and report the actual browser/version/viewports. No physical-device, Safari or PDF verification is implied. When that acceptance is complete, automatically supply Mark the next ready-to-paste **1 Samuel 29–31** prompt and pause. The existing [conditional next assignment](Bible-Study-Guide-After-1-Samuel-25-28-Review.txt) preserves this gate.
+
+[46] # Resumption checkpoint · 1 Samuel 25–28
+
+[47] The interrupted work has been carried into a fresh independent integration checkout from the actual published source `bddee02daca6aff4f8674cc79e7601e107588e7c`, based on inspected main `130cefd6037169a55eb02e8e9c9fa96e87862172`. The complete retained reader, QA and uncommitted coordinator changes were copied by exact file identity. Retained directories were left untouched; missing earlier Git objects/worktree locations were neither repaired nor claimed recovered.
+
+[48] The separate continuation reviewer reread all four final studies and five fragments, the complete new book-handoff prefix and all 106 assigned plus 350 distinct supporting KJV verses. All ten editorial files match the original accepted Git blobs and SHA-256 digests; no new content finding remains. Fresh unchanged-main focused validation passed with 106 expected/mapped/audited verses, 503 reference strings and zero issues. Original authorship, review and correction evidence retain their own identities.
+
+[49] The reader contains **264 working studies**, including **28 Samuel studies**, and all **31 complete Samuel KJV chapters**; the illustrated release remains 117 studies. Existing candidate static evidence is reusable only because its 627 bound input files are identical. Actual published-tree/file readback and a fresh-checkout static check are separately required after merge, without rebuilding; their final commit and PR results belong in the integration PR.
+
+[50] **The 25–28 milestone is not fully accepted: fresh browser testing remains BLOCKED.** Current read-only preflight again found no usable browser executable. No download, installation, denied-action retry, alternate-browser rerouting or new screenshot occurred. Static verification does not establish browser clicks, image/font decoding, layout, chart dimensions, panning or print geometry. Keep the 130% implementation and every historical source/artwork/teacher/PDF/release/navigation/map/Visual Bible/private-archive gate unchanged. Preserve PR #11's discrepancy/supplement and PR #12's mobile-cover wording correction.
+
+[51] **Pause before chapter 29.** Finish only the outstanding actual published offline desktop/mobile acceptance and independent screenshot inspection when a permitted runtime is available. The next drafting range remains 29–31, recorded only for a later Mark-authorized resumption. [Current continuation evidence](../qa/1-samuel-25-28/resumption/summary.json) distinguishes this observation from the complete earlier records preserved below.
+
+[52] # 1 Samuel 25–28 · reviewed source and integrated reader; browser acceptance pending
+
+[53] Live main started at `130cefd6037169a55eb02e8e9c9fa96e87862172`, tree `2a7f5506510a25ff6de549be541dd146ef903dfc`, with PR #12 merged and no open PR. Initial inspection covered **31 live branches, 46 advertised refs including HEAD**, all PRs, recent commits, local worktrees and existing changes. All twelve then-live Samuel branch heads were main ancestors; their actual contents were inspected. Six separate historical navigation/Visual Bible tips remain outside main and unaccepted. Empty PR queues do not accept those branches. [Initial inspection](../qa/1-samuel-25-28/initial-inspection.json).
+
+[54] Author `/root/author`, separate content reviewer `/root/content_review`, reader/preservation auditor `/root/reader_auditor` and coordinator `/root` used isolated `author`, `review`, `audit` and `repository` worktrees under `/workspace/scratch/784ed9ac58d5`, all starting at inspected main. A separate clean `baseline` retains the unchanged validator and print reference. Exact identities, starting heads and path ownership were recorded before edits. [Editorial ownership](../qa/1-samuel-25-28/ownership-before-editing.json) · [Shared ownership](../qa/1-samuel-25-28/coordinator-ownership-before-editing.json).
+
+[55] The six extant preceding-task worktrees have usable metadata and were clean at initial inspection. The current retained inventory records **9,306 existing files, metadata/pointers and symlinks**, excluding node_modules and without following symlinks. Older missing locations and metadata remain unavailable. No worktree repair, pruning, reset, recovery claim or new private backup occurred. These are current observations, distinct from earlier inventory counts. Every one of the **1,561 starting-main file blobs** was read back and verified.
+
+[56] Four substantial original studies contain **13,389 whitespace-delimited manuscript words and 32 questions**, with complete contiguous coverage of **106 assigned verses**. Reviewed source is published at [`bddee02daca6aff4f8674cc79e7601e107588e7c`](https://github.com/bentlema/bible-study-guide/commit/bddee02daca6aff4f8674cc79e7601e107588e7c).
+

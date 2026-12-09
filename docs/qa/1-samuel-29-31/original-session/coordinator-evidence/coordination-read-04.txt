@@ -1,0 +1,160 @@
+[152] The reader uses an explicit list of available chapter studies. Canonical chapter counts remain intact, and previous/next controls stop at the available boundary. SVG charts continue through the unchanged shared `chartFigure` helper at 130% on screen, with horizontal panning and retained print sizing.
+
+[153] The independent reviewer read all four manuscripts, five fragments and the six-field book handoff against assigned and supporting Scripture. One minor source finding was corrected and verified; no new source-content finding remained unresolved. The unchanged focused validator passed against the nine manuscript and fragment inputs; the complete handoff is separately bound as the tenth editorially reviewed file. [Independent review](../qa/1-samuel-01-04/independent-review.json) · [Bound file identities](../qa/1-samuel-01-04/bound-files.json) · [Focused validation](../qa/1-samuel-01-04/validation.json).
+
+[154] The seven reader implementation files received separate review and nine focused regression tests. Final reader checks compare all 240 manuscripts with the actual HTML and exercise the local offline reader at 1440 × 1000 and 390 × 844, including each new study, full KJV chapters, index returns, chart sizing and keyboard panning. Print-media chart dimensions are compared with the starting main; this is not a new PDF acceptance claim. [Reader verification](../qa/1-samuel-01-04/reader.json).
+
+[155] Final integration uses a reviewed PR into main with an expected head and no force. The actual merged main SHA and PR outcome are read back and reported with the next-chat prompt; the file does not claim its own containing commit hash.
+
+[156] Use [the 1 Samuel 5–8 continuation](Bible-Study-Guide-After-1-Samuel-01-04-Review.txt) only after Mark resumes. Inspect live main, PRs, branch heads and local changes, preserve newer work, extend both chapter indexes and the explicit HTML selection after separate review, integrate all open PR work, and pause before chapter 9. Always supply the next ready-to-paste prompt at completion.
+
+[157] # Ruth 1–4 and HTML chart sizing
+
+[158] **Ownership before edits.** The coordinator inspected main at `7e77aeea8b794440155fd67cbdf4843edf5e19eb`, PRs, remote refs and registered worktrees. No Ruth author branch or open PR existed. The new `book/08-ruth` worktree belongs to `/root/ruth_author` for four manuscripts, five book-specific fragments and the Ruth handoff. `/root/ruth_review` owns the separate content review. The coordinator owns the reader configuration and build, default HTML chart presentation, related tests, review index, project status and publication on `integration/ruth-reader`.
+
+[159] **Completed.** Ruth 1–4 contributes 8,669 manuscript words, 32 study questions and contiguous coverage of all 85 verses. Each chapter is available in the [chapter index](../CHAPTER-STUDIES.md#ruth) and the root HTML under the Ruth overview. Matthew’s genealogy and the Christian typological reading of Boaz are distinguished in the fourth study. [Reviewed source commit](https://github.com/bentlema/bible-study-guide/commit/c0589303b20886b4f4c254c56c6a470e270be1a6) · [Ruth handoff](08-ruth.md).
+
+[160] **Source checks.** The separate reviewer checked each manuscript, its questions and supporting passages, the five records and the book handoff. Five minor findings were corrected and verified. No new content finding remained open. The focused validator from the inspected starting main ran with explicit root, book and chapter range. The coordinator matched both checks to the same ten final files before publishing the book branch. [Review and corrections](../qa/ruth-01-04/independent-review.json) · [Final file identities](../qa/ruth-01-04/bound-files.json) · [Focused validator output](../qa/ruth-01-04/validation.json).
+
+[161] **Reader and chart checks.** The book uses the existing chapter navigation, full-chapter local KJV lookup and source links. The common chart renderer applies 130% screen sizing with a keyboard- and touch-scrollable frame. No SVG artwork needed regeneration. See [offline reader verification](../qa/ruth-01-04/reader.json) for chapter navigation, source-to-HTML checks and chart measurements.
+
+[162] **Preservation and next action.** The separate published 1.3.0 edition, accepted Numbers pilot, deferred navigation, teacher access, art and second-copy history retain their recorded scopes. Ruth’s new visual assets are plans. Pause before 1 Samuel. Use [the next assignment](Bible-Study-Guide-After-Ruth-Review.txt) after Mark resumes, integrate all open PR work into main at that checkpoint, and supply the next prompt.
+
+[163] # Offline HTML reading checkpoint through Judges
+
+[164] **Starting point and ownership.** The coordinator owns the shared HTML builder, chapter renderer, reader configuration, generated reading outputs, related validation and navigation documentation in the isolated `reader/through-judges` worktree. The inspected starting main was `73758d8c532d3d24ed51872046227c2404cedb4e` with no open PRs. Mark reported that the Numbers book link reached only its survey.
+
+[165] **Completed.** The working `index.html` includes all 232 chapters in canonical book order. The four added books use the existing chapter-index, previous/next and local KJV controls. Their reviewed paintings and diagrams use the recorded asset hashes. Each of the seven books has a shortcut under its title. The HTML review list is separate from illustrated-edition registration and uses the original Markdown on rebuild.
+
+[166] **Checks.** All 232 manuscripts matched their rendered articles. Source validation passed. Chromium opened the local guide offline and exercised Contents → book → chapter → KJV → chapter index at 1440 × 1000 and 390 × 844. All seven HTML documents passed their offline checks. [Test results and reader identity](../qa/html-reader-through-judges.json).
+
+[167] **Remaining work and preservation.** The published 1.3.0 PDF still covers the first 117 chapter studies. The earlier pilot navigation, visual, teacher-source and archive gates retain their recorded scopes. The KJV corpus, prior manuscripts, artwork and historical evidence remain available in the integration history.
+
+[168] **Next owner action.** Pause for Mark to read through Judges. On resumption, use the [Ruth 1–4 continuation prompt](Bible-Study-Guide-After-Judges-Review.txt), expose the reviewed Ruth chapters through the same HTML navigation, integrate all open project PRs and pause before 1 Samuel.
+
+[169] # Genesis through Judges · coordinator review handoff
+
+[170] ## 1. Starting versions and ownership
+
+[171] Mark extended the previous Numbers and Deuteronomy assignment through Judges 21 and requested integration of all open PRs on main before further batches. The inspected starting main was `939416a6136bac92840e316a81ddcf6c2f218fe5`. The original Numbers, Deuteronomy and Joshua source heads and all author/reviewer assignments are recorded in [integration QA](../qa/through-judges/integration.json).
+
+[172] ## 2. What to read
+
+[173] The 43 new manuscripts cover 1,343 verses and include 344 study questions. All 232 chapter studies from Genesis through Judges are collected on main. Mark’s requested review point is Judges 21. [Open the book and chapter index](../CHAPTER-STUDIES.md).
+
+[174] | Book | New chapters | Assigned verses | Markdown words | Questions |
+|---|---|---:|---:|---:|
+| Numbers | 25–36 | 421 | 24,457 | 96 |
+| Deuteronomy | 25–34 | 304 | 19,374 | 80 |
+| Judges | 1–21 | 618 | 46,785 | 168 |
+
+[175] ## 3. What remains open
+
+[176] The accepted Numbers pilot, the separate navigation candidate’s open gates, the historical editorial findings, teacher-source access limits, and the six private-bundle second-copy gaps keep their recorded status. New visual records are plans and new register records are proposals. Full-book teacher, visual and release acceptance remain separate from the source review.
+
+[177] ## 4. Integration decisions
+
+[178] Painted Atlas PR #3 contributed the approved map, the style guidance and its reproducible source package. Its two overlapping status documents retain the complete prior main text plus the map guidance. For each earlier book whose handoff differed across branches, main preserves the complete author copy alongside the coordinator snapshots. Joshua’s existing 24 studies were brought into the review collection with the previously approved source bytes.
+
+[179] ## 5. Verification records
+
+[180] The individual QA files linked by [the integration record](../qa/through-judges/integration.json) contain the full independent content reviews, correction evidence, validator results and exact range publication identities. The bound handoff version for each earlier batch remains available at its published commit. The final PR and publication receipt identify the containing main commit.
+
+[181] Pause manuscript expansion here for Mark’s review. Ruth 1–4 is the next available range when Mark resumes. The 117-chapter offline edition retains its existing release scope.
+
+[182] # Coordinator handoff · December 7, 2026
+
+[183] ## 1. Starting state and ownership
+
+[184] The coordinator started on `coordinator/chapter-expansion-21-24` from main at `83c1a175cdcb13d01125eba6d1d1a7320b07bd8d`. Inspection covered all advertised refs and branches, recent commits, and the open Painted Atlas PR #3. The 13–16 and 17–20 clones each held five clean worktrees. Their registrations, metadata, refs and checkout bytes were recorded before editing. A fresh clone at `/workspace/scratch/7b80e1643acb/repository` and four isolated task worktrees served this batch. The recorded ownership identifies each author and separate reviewer, starting head, branch and ten paths. [Source review and publication evidence](../qa/chapter-expansion-21-24-2026-12-07.json)
+
+[185] ## 2. Published source
+
+[186] Twelve studies cover all 359 assigned verses and contain 96 study questions. The complete Markdown totals 30,320 whitespace-delimited words, including tables, questions and source notes.
+
+[187] | Book | Assigned verses | Markdown words | Questions | Reference strings checked | Findings resolved | Published source |
+|---|---:|---:|---:|---:|---:|---|
+| Numbers | 131 | 10,433 | 32 | 434 | 6 | [6b756b4f027b](https://github.com/bentlema/bible-study-guide/commit/6b756b4f027ba8ac58d643cd8427d59054b916f5) |
+| Deuteronomy | 100 | 9,618 | 32 | 345 | 6 | [0be5e82fc09f](https://github.com/bentlema/bible-study-guide/commit/0be5e82fc09f0dd526d3a50b000bc6cc36f09165) |
+| Joshua | 128 | 10,269 | 32 | 446 | 6 | [a187dee10c2c](https://github.com/bentlema/bible-study-guide/commit/a187dee10c2ce01bf6b44bade97e4bec50ccd8e8) |
+
+[188] The guide has 189 drafted chapter studies. The integrated Genesis–Leviticus edition contains 117, and the three book branches hold 72.
+
+[189] The accepted Numbers 1–4 pilot and the separate, unaccepted navigation candidate retain their recorded status. Runtime, layout and relocated-output checks, full teacher comparisons, second copies of the six private bundles, new artwork for these chapter studies, HTML/PDF production and release remain deferred. The available historical objects and the location and hash records of earlier missing bytes are enumerated in QA.
+
+[190] **Numbers**. Six corrections clarify what Arad heard before the encounter, what the LORD said to Moses at Edrei, and who heard Balaam speak on the heights. The text leaves the duration of Balaam’s customary riding unmeasured, identifies Israel as already blessed when God speaks to him, and gives the future wording of the oracle.
+
+[191] **Deuteronomy**. Six corrections narrow the elders’ testimony to their own hands and eyes, distinguish the location of a hearing from the original accusation, and clarify the count of assembly restrictions. They also distinguish Boaz’s declaration before the witnesses from the later report of his marriage to Ruth, specify which pledge rule concerns a poor borrower, and place the finder’s care of a lost animal within the conditions Moses gives.
+
+[192] **Joshua**. Six corrections distinguish the delegation’s accusation from the builders’ explanation of the altar, identify the people as the hearers of Joshua’s statement about the stone, and distinguish the two named witnesses from the written covenant record. The plans now anchor the Gilead hearing and leave room for the later charge at Shechem. The audit identifies the men who returned to share the spoil.
+
+[193] The separate 21–24 reviews closed 18 findings. No new source finding remains open. Earlier reviews retain their own counts. Thirteen findings were resolved in chapters 17–20, five in 13–16, five in 9–12 and three in 5–8. The original 432-verse review retains 13 resolved findings, ten deferred and zero blocking.
+
+[194] ## 5. Where to find the evidence
+
+[195] The book publication snapshots link directly to every chapter and the complete author handoffs. Batch QA carries the separate Scripture reviews, validator reports, preservation checks and published identities. The external publication receipt binds the coordinator document review to the containing main commit. All new visual entries are plans and all new register entries are proposals. Inherited teacher records retain their stated access and coverage limits.
+
+[196] The next bounded assignment is Numbers 25–28 and Deuteronomy 25–28. It has not begun. Joshua now has a source study for each of its 24 chapters. Complete-book review and integration remain deferred. Inspect live refs, pull requests and worktrees again before any new edits. Read the current assignment and actual source and supply a ready-to-paste continuation after the next publication.
+
+[197] The coordinator started on `coordinator/chapter-expansion-17-20` at `86709df26adce47027429c1d82810e6d69377b39`. This session found the 13–16 clone and its five clean checkouts. A separate clone at `/workspace/scratch/acac0192d54f/repository` hosts this task’s four isolated worktrees. The open Painted Atlas PR #3, the Visual Bible branches, advertised PR refs and tags were inspected. The ownership table, exact working paths, earlier registrations and branch identities are in the QA record. [Batch review and publication evidence](../qa/chapter-expansion-17-20-2026-12-07.json)
+
+[198] Twelve studies cover 285 assigned verses and contain 96 study questions. The complete chapter Markdown totals 30,780 whitespace-delimited words, including tables, references, questions and notes.
+
+[199] | Book, chapters 17–20 | Assigned verses | Markdown words | Questions | References checked | Findings resolved | Source commit |
+|---|---:|---:|---:|---:|---:|---|
+| Numbers | 96 | 10,187 | 32 | 366 | 6 | [a31451c583d9](https://github.com/bentlema/bible-study-guide/commit/a31451c583d928ff4bc2660ce8c20381573aa4fc) |
+| Deuteronomy | 83 | 10,016 | 32 | 349 | 4 | [07654b7a42a9](https://github.com/bentlema/bible-study-guide/commit/07654b7a42a9ad2f1be07a617299007a4224e083) |
+| Joshua | 106 | 10,577 | 32 | 396 | 3 | [85b130da50b5](https://github.com/bentlema/bible-study-guide/commit/85b130da50b5ed03e7e9d1972bea59af6c5a749c) |
+
+[200] The guide now has 177 drafted chapter studies. The integrated Genesis–Leviticus edition contains 117. The three book branches contain the other 60, covering chapters 1–20 of Numbers, Deuteronomy and Joshua.
+
+[201] The accepted Numbers 1–4 reader retains its delivered checksum. Runtime, layout and relocated-output acceptance for the separate navigation candidate remain open and deferred. All six private bundles still await a second independent durable copy. Full teacher comparisons, paintings, rendered editions and canonical integration retain their separate completion requirements. Historical local-only sibling objects and changed-file bytes retain the access limits and locators in QA.
+
+[202] Numbers 17–20 follows the sign on Aaron’s rod, the households supported by tabernacle service, purification after contact with death, and the transfer of Aaron’s garments to Eleazar. Four corrections sharpened the exposition, including who witnessed the ascent of Mount Hor and what the narrator reports about the summit. Two more corrections extended the Scripture references for planned paintings in chapters 17 and 19.
+
+[203] Deuteronomy 17–20 studies the limits on kings, the Prophet Israel must hear, refuge and witnesses, and Israel’s covenant laws of war. Four corrections clarified the near-altar wording, the start of the LORD’s reply, the passage establishing Naboth’s ancestral inheritance, and whom the Samaritan village refused to receive.
+
+[204] Joshua 17–20 traces Zelophehad’s daughters receiving their inheritance, the written survey at Shiloh, the tribal allotments and Joshua’s own city, and the six cities of refuge. Three corrections clarified the daughters’ prior grant, the single land description divided into seven parts, and the difference between a boundary assigned to Benjamin and evidence of occupation.
+
+[205] The 17–20 reviewers recorded 13 resolved findings and zero open findings. Earlier source reviews retain their own counts. The 5–8 batch resolved three minor findings, 9–12 resolved five, and 13–16 resolved five. The original 432-verse review retains 13 resolved findings, ten deferred and zero blocking.
+
+[206] ## 5. Source and verification records
+
+[207] The book branches hold the four chapter studies and their book-specific audit, research, proposed register, artwork plan and visual plan. The final QA records the reviewers’ actual Scripture reading, decisions, validator results and Git readback. Main contains publication snapshots. Historical teacher locators carry their original coverage and access limits. Each new artwork entry is a plan and each new register entry is a proposal.
+
+[208] ## 6. Next bounded assignment
+
+[209] The next source assignment is Numbers 21–24, Deuteronomy 21–24 and Joshua 21–24. It is recorded for a later session. Work stopped at the reviewed 17–20 source publication. Inspect current live heads, refs, open PRs and available worktrees again. Use current main for shared authority and each live book for its actual source. Provide a ready-to-paste next-chat prompt after the next reviewed publication.
+
+[210] # Project coordination — chapters 13–16 source milestone
+
+[211] ## Current six-field handoff
+
+[212] **2026-12-07 (America/Boise).** The twelve assigned studies are separately reviewed and published on their book branches. This coordinator snapshot records those actual source publications. Its separate documentation/evidence review and final main-publication binding are recorded in [batch QA](../qa/chapter-expansion-13-16-2026-12-07.json) and the final publication receipt. The containing main commit is supplied after publication in the ready-to-paste next-chat prompt; no self-referential commit hash is claimed here.
+
+[213] ### 1. Starting version and actual ownership
+
+[214] Coordinator `/root` inspected live main `4854eb4256600c6d09f02cbaf6fc44cf3026a227` and owns `coordinator/chapter-expansion-13-16` at `/workspace/scratch/d352085e9bfb/chapter-expansion-13-16/coord`. Initial inspection covered all 14 branches, 20 API-advertised refs plus Git’s HEAD advertisement, open PR #3, recent commits, every available registration and all available local changes. Ownership and actual author acknowledgments were recorded before editing.
+
+[215] | Book | Actual author | Separate source-content reviewer | Isolated task branch |
+|---|---|---|---|
+| Numbers | `/root/author_numbers_13_16` | `/root/author_joshua_13_16` | `expand/numbers-13-16` |
+| Deuteronomy | `/root/author_deuteronomy_13_16` | `/root/author_numbers_13_16` | `expand/deuteronomy-13-16` |
+| Joshua | `/root/author_joshua_13_16` | `/root` | `expand/joshua-13-16` |
+
+[216] 
+Each author owned exactly `source/<book>-chapters/13.md` through `16.md`, its five 13-16 audit/research/prophecy-proposal/artwork-plan/visual-plan fragments, and its additive book handoff. All original batch authors performed their own narrow corrections and retained their attribution. Separate reviewers did not edit the reviewed book. The coordinator’s ten paths are the priority/context/status/workflow/plan documents, four handoffs and batch QA; source remains on book branches.
+
+[217] ### 2. Completed work and evidence
+
+[218] | Published source | Assigned verses | Complete Markdown words | Questions | Published commit |
+|---|---:|---:|---:|---|
+| Numbers 13–16 | 169 | 12,157 | 32 | [f0e1dbffcf91](https://github.com/bentlema/bible-study-guide/commit/f0e1dbffcf917f5a49e4fffe1eaac3dbf2f34566) |
+| Deuteronomy 13–16 | 92 | 11,994 | 32 | [c8dcebf9e624](https://github.com/bentlema/bible-study-guide/commit/c8dcebf9e6249d4ad6931589bb8ea9ee317aa9a4) |
+| Joshua 13–16 | 121 | 11,369 | 32 | [cf92f93a4631](https://github.com/bentlema/bible-study-guide/commit/cf92f93a4631b8b72989c48db44e81d38cea74a2) |
+| **Batch total** | **382** | **35,520** | **96** | **Three reviewed source publications** |
+
+[219] Each chapter has complete single-coverage reading maps, developed exposition, difficult-passage treatment, checked supporting passages, explicit interpretive distinctions, eight questions and honest source notes. Twenty new local register proposals, twelve painting plans and five diagram plans remain unintegrated and unproduced.
+
+[220] Separate reviewers actually read all four manuscripts, all five fragments, the current additive handoff and every assigned/supporting passage for each book: Numbers 169 + 411 = 580 unique verses; Deuteronomy 92 + 472 = 564; Joshua 121 + 320 = 441. Numbers had zero new content findings. Three minor Deuteronomy context/reading/caption findings and two minor Joshua reading/citation findings were corrected and verified. Zero unresolved new content findings remain. These are separate scopes from the original 432-verse review and the 5–8 and 9–12 batches.
+

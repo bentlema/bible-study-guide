@@ -1,0 +1,48 @@
+{
+  "author": "/root/author",
+  "separate_reviewer": "/root/content_review",
+  "final_source_commit": "2f160cc35f14ff568b09a102cf3d30c5106d7b75",
+  "final_source_tree": "0578ec105b1f6e2a78169e35c846b77ecb3aa9a4",
+  "scope": "Exact nine editorial files for 1 Samuel 29–31; no 2 Samuel manuscript, shared integration or production artwork edits.",
+  "revisions": [
+    {
+      "finding": "CONTENT-001",
+      "reviewer_finding": "Chapter 29 called chapter 27 misleading reports the preceding chapter.",
+      "correction": "Changed to earlier misleading reports in chapter 27.",
+      "commit": "0e2b87a3763d80113327b3f460c513e9f2267314",
+      "reviewer_verified": true
+    },
+    {
+      "finding": "CONTENT-002",
+      "reviewer_finding": "Chapter 31 described an unreported motive for Jabesh categorically.",
+      "correction": "Described the deed’s effect: removing the defeated dead from the enemy’s public display.",
+      "commit": "2e48c868d5c781675ef7b78156ca6579c0652151",
+      "reviewer_verified": true
+    },
+    {
+      "finding": "CONTENT-003",
+      "reviewer_finding": "New audit and handoff named Psalm 68 as quotation scope despite reading verse 18.",
+      "correction": "Narrowed both new-source locators to Psalm 68:18, preserving all old handoff bytes.",
+      "commit": "2f160cc35f14ff568b09a102cf3d30c5106d7b75",
+      "reviewer_verified": true
+    },
+    {
+      "finding": "Initial focused structural validation FAIL",
+      "reviewer_finding": null,
+      "correction": "Moved only the three introductory prose paragraphs before Reading map headings, retaining exact contiguous tables.",
+      "commit": "2e48c868d5c781675ef7b78156ca6579c0652151",
+      "reviewer_verified": true
+    }
+  ],
+  "evidence": {
+    "ownership": "ownership-before-editing.json",
+    "complete_actual_reading": "resolved-passages.json",
+    "initial_failed_report": "validation-initial/pilot-1-samuel-29-31.json",
+    "failed_input_snapshots": "validation-initial-editorial-inputs/manifest.json",
+    "first_pass_report": "validation-after-map-fix/pilot-1-samuel-29-31.json",
+    "final_pass_report": "validation-final/pilot-1-samuel-29-31.json",
+    "final_file_manifest": "final-nine-files.json"
+  },
+  "acceptance_boundary": "The separate reviewer confirmed no unresolved findings and final citation coverage in its actual review. The separate reviewer owns the formal PASS report; this author log is not self-acceptance. Root owns publication, final tree readback and fresh runtime acceptance.",
+  "frozen": true
+}

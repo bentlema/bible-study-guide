@@ -1,0 +1,153 @@
+{
+  "status": "PASS_CODE_REVIEW_RUNTIME_UNEXECUTED",
+  "reviewer": "/root",
+  "script_author": "/root/reader_qa",
+  "recorded_utc": "2026-12-09T00:15:01.895923+00:00",
+  "initial_review_commit": "d4d9076b78ba98046e17116ef83b5b30b15f1a3c",
+  "final_review_commit": "32800dc7566f7c87c370108d6a90aff0e6c612d0",
+  "files_read_complete": [
+    {
+      "path": "docs/qa/1-samuel-29-31/MACOS-OFFLINE-VERIFICATION.md",
+      "bytes": 5893,
+      "sha256": "8cb5ac7e83b834aa700179c89f23aab06da98f4e4dcb351c6753a419e311d30a",
+      "git_blob": "120e127f457f14df7d9931adfdc4608842933965",
+      "initial": {
+        "bytes": 5855,
+        "sha256": "7372b79f51514488dd7c49713366f44efe2571796333fcc7fcafcf21a3a3d5a1",
+        "git_blob": "8e0d5bdcac03343afa4b4151478457796e1e85ee"
+      },
+      "initial_snapshot": "docs/qa/1-samuel-29-31/qa-script-review-initial/MACOS-OFFLINE-VERIFICATION.md"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/run-macos-offline.mjs",
+      "bytes": 14050,
+      "sha256": "de54c34ff686172f483af45b5baff3eaf6e4405a94efe053bc09e25b8485add5",
+      "git_blob": "69c626ebe43ac18ce72e2b7cdae8a7cac999ffab",
+      "initial": {
+        "bytes": 14050,
+        "sha256": "de54c34ff686172f483af45b5baff3eaf6e4405a94efe053bc09e25b8485add5",
+        "git_blob": "69c626ebe43ac18ce72e2b7cdae8a7cac999ffab"
+      },
+      "initial_snapshot": null
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/check-source-to-html.mjs",
+      "bytes": 9183,
+      "sha256": "61c5f2f8782d25834e2cf9c65328ba1850e9349d9e940daecb85583dfef27fc2",
+      "git_blob": "d667a6111facbb080a0b724f313bf08d0b4cddcc",
+      "initial": {
+        "bytes": 8892,
+        "sha256": "1127806751a28542a695e49a5aa8ba0b185c1b5874970ed71d1d737713f281ba",
+        "git_blob": "cc3ca1282b646c954757dcb89ab4fe21378aa874"
+      },
+      "initial_snapshot": "docs/qa/1-samuel-29-31/qa-script-review-initial/check-source-to-html.mjs"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/check-static-reader.mjs",
+      "bytes": 9014,
+      "sha256": "22d3202730bc21369328de93df5d2b848a4e0aa9b845061542766e1b4160b320",
+      "git_blob": "8f314765fda9bc7ac8399d025fd9f2972f33298d",
+      "initial": {
+        "bytes": 8723,
+        "sha256": "537aa8a0fb5f1ca6d5aaa0c0429ad415afb13be124387794243443a47d958553",
+        "git_blob": "42a5a448bcba7dfedb8ce35ab8039c4ef46beaf9"
+      },
+      "initial_snapshot": "docs/qa/1-samuel-29-31/qa-script-review-initial/check-static-reader.mjs"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/static-reader-parser.py",
+      "bytes": 6843,
+      "sha256": "36ab43ed2b978a240b860fe06ce0ee90d56001d1affff28ae5d367da432e425f",
+      "git_blob": "472f62ee503b25beb72fc20a9275b7178230bbb5",
+      "initial": {
+        "bytes": 6843,
+        "sha256": "36ab43ed2b978a240b860fe06ce0ee90d56001d1affff28ae5d367da432e425f",
+        "git_blob": "472f62ee503b25beb72fc20a9275b7178230bbb5"
+      },
+      "initial_snapshot": null
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/check-offline.mjs",
+      "bytes": 24636,
+      "sha256": "ef27799358e0ac37a2af341e11fd7acaba2b2a5e8e1f3d35ca1d243fbac9a0e7",
+      "git_blob": "a67dc3caaefbc4eaa0b0017686145b47c11c8518",
+      "initial": {
+        "bytes": 24624,
+        "sha256": "0ac17a1c26382c0da56429fbd6ca4099c731080fd1ed98964cbb063ab535d807",
+        "git_blob": "10dde024b6382c3f0ad0263a4373b9caf01749d8"
+      },
+      "initial_snapshot": "docs/qa/1-samuel-29-31/qa-script-review-initial/check-offline.mjs"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/verify-samuel-reader.mjs",
+      "bytes": 19411,
+      "sha256": "c7810ad2aaf94b4a71c37957da66f3b4ed2d2274187519fa5896df5cb7273378",
+      "git_blob": "cf04af2c06a8bcd2164ca0b1fb2a40129449b82f",
+      "initial": {
+        "bytes": 19411,
+        "sha256": "c7810ad2aaf94b4a71c37957da66f3b4ed2d2274187519fa5896df5cb7273378",
+        "git_blob": "cf04af2c06a8bcd2164ca0b1fb2a40129449b82f"
+      },
+      "initial_snapshot": null
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/capture-samuel-chart.mjs",
+      "bytes": 7661,
+      "sha256": "9e7513ac04ef7396a8522fc7b7a670f6942e9910bdbfe464c9dc3f4c34fc2185",
+      "git_blob": "5d02b3d09f5d2f4109b0f870d75177cab62a1764",
+      "initial": {
+        "bytes": 7661,
+        "sha256": "9e7513ac04ef7396a8522fc7b7a670f6942e9910bdbfe464c9dc3f4c34fc2185",
+        "git_blob": "5d02b3d09f5d2f4109b0f870d75177cab62a1764"
+      },
+      "initial_snapshot": null
+    }
+  ],
+  "initial_findings": [
+    {
+      "id": "QA29-DOC-001",
+      "severity": "minor",
+      "finding": "Mac connection wording exceeded actual runtime observation.",
+      "resolved": "Wording now limits claim to inability to execute the Mac browser directly."
+    },
+    {
+      "id": "QA29-DOC-002",
+      "severity": "minor",
+      "finding": "Usage/help strings did not require actual required report arguments or identify new range.",
+      "resolved": "All affected usage/help strings agree with required external report paths and new range."
+    },
+    {
+      "id": "QA29-DOC-003",
+      "severity": "minor",
+      "finding": "Derivative report extension wording could imply its own checker unchanged.",
+      "resolved": "Distinguishes new 31-study derivative from preserved earlier checker."
+    },
+    {
+      "id": "QA29-BIND-001",
+      "severity": "moderate",
+      "finding": "loadReviewMaterial reads matching artwork-plan and visuals fragments absent from initial direct input binding.",
+      "resolved": "Both source/static checker hash all matching research/artwork-plan/visuals range fragments before helper; actual count is derived."
+    }
+  ],
+  "unresolved_findings": [],
+  "inspection_checks": [
+    "Range29\u201331, all31study routes, boundary28/29 and stop31; no2Samuel1 study",
+    "267working studies vs117illustrated registration and complete31KJVchapters810verses",
+    "Exact source/rendered text comparisons and count/metadata/index checks",
+    "Local file URLs and offline browser contexts",
+    "Ordinary visible image.decode, document.fonts.ready and two animation frames before captures",
+    "Seven document resources/errors/geometry and five fonts per document",
+    "Shared130% chart measurements, keyboard pan and baseline print-media comparison",
+    "Fresh published and baseline checkouts; requested commit ancestor of live main; no rebuild",
+    "Runner exact bytes compared against supplied publication; pinned dependency lock separate from checkouts",
+    "Mac existing Google Chrome and sandbox; no browser download or denied action retry",
+    "All final files and explicit ownership; seven complete historical suffixes; immutableKJV",
+    "Actual script/operator/browser identities kept separate; machine PASS requires independent reports and every screenshot review"
+  ],
+  "limits": [
+    "This is actual source code review only; no browser run, screenshots or fresh runtime acceptance.",
+    "Candidate/published static execution follows after the final source and generated reader are available.",
+    "Every original25\u201328 harness/evidence remains unchanged.",
+    "Initial QA findings and exact changed file snapshots are preserved."
+  ]
+}

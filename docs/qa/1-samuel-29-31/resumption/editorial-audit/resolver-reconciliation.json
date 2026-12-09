@@ -1,0 +1,48 @@
+{
+  "reviewer": "/root/editorial_continuity",
+  "generated_at_utc": "2026-12-09T01:08:20.673Z",
+  "scope": "Fresh machine reconciliation of all retained author/reviewer resolver outputs against the unchanged supplied resolver and KJV bundle. This is not a new claim to have substantively reread all 403 verses in this continuation; the original separate actual content review retains that reading scope.",
+  "source_inputs": [
+    {
+      "path": "source/data/TEXT-PCE.txt",
+      "bytes": 4492936,
+      "sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5",
+      "current_bytes": 4492936,
+      "current_sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5",
+      "matches_retained": true
+    },
+    {
+      "path": "assets/kjv-data.js",
+      "bytes": 4409101,
+      "sha256": "bb35796b232a41e23c8e323092873a45889063383ce5d44ebc70a34d4b20e26d",
+      "current_bytes": 4409101,
+      "current_sha256": "bb35796b232a41e23c8e323092873a45889063383ce5d44ebc70a34d4b20e26d",
+      "matches_retained": true
+    },
+    {
+      "path": "source/scripts/scripture.mjs",
+      "bytes": 1112,
+      "sha256": "d090114eecbec53138aaa3924ea74702c20856df59f349ff10689c2d0e6cf6b9",
+      "current_bytes": 1112,
+      "current_sha256": "d090114eecbec53138aaa3924ea74702c20856df59f349ff10689c2d0e6cf6b9",
+      "matches_retained": true
+    },
+    {
+      "path": "assets/app.js",
+      "bytes": 7180,
+      "sha256": "d1272a6f1bf2013af78d3c5514268b4c5cac4285f84e3f878beb4ae9e731068c",
+      "current_bytes": 7180,
+      "current_sha256": "d1272a6f1bf2013af78d3c5514268b4c5cac4285f84e3f878beb4ae9e731068c",
+      "matches_retained": true
+    }
+  ],
+  "all_author_and_reviewer_verse_texts_match_fresh_resolver": true,
+  "declared_ranges": 55,
+  "verse_instances": 425,
+  "assigned_unique": 55,
+  "supporting_unique": 348,
+  "total_unique": 403,
+  "retained_author_sha256": "7e954df5602c0ff61b24efdcadbbb149f59df890165b9e3e063a1e7efe3448d0",
+  "retained_reviewer_sha256": "003911a3a4d8590bbf49efe7ef1fd4822a810328fc85b2b5aa4900add70dc9cd",
+  "status": "PASS"
+}

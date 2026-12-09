@@ -1,0 +1,38 @@
+{
+  "status": "PASS",
+  "operator": "/root/reader_qa",
+  "recorded_utc": "2026-12-09T00:12:44.449138+00:00",
+  "review_snapshot": "d4d9076b78ba98046e17116ef83b5b30b15f1a3c",
+  "changes": "Three root-requested documentation/usage precision fixes. Independent root code-review binding is separate.",
+  "scope": "Syntax and CLI help only; no browser execution or runtime acceptance",
+  "checks": [
+    {
+      "path": "docs/qa/1-samuel-29-31/check-static-reader.mjs",
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": "",
+      "sha256": "5b0b60c2a5ed4ebea8c7327606d8b0b4309ae927740433fa2f4475b4a814cf0a"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/check-source-to-html.mjs",
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": "",
+      "sha256": "d33cf25d3b40c1ec72cfd2dcf26408891b52ee07636dc83d462eef29c858506e"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/check-offline.mjs",
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": "",
+      "sha256": "ef27799358e0ac37a2af341e11fd7acaba2b2a5e8e1f3d35ca1d243fbac9a0e7"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/check-offline.mjs",
+      "check": "--help exits before runtime initialization",
+      "exit_code": 0,
+      "stdout": "Usage: node docs/qa/1-samuel-29-31/check-offline.mjs --root DIRECTORY --report-dir DIRECTORY\nRequires source/node_modules/playwright and its Chromium browser (or CHROMIUM_PATH).\n",
+      "stderr": ""
+    }
+  ]
+}

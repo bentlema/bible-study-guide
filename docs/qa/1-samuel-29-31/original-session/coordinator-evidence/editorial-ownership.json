@@ -1,0 +1,66 @@
+{
+  "milestone": "1 Samuel 29\u201331",
+  "recorded_before_editorial_edits": true,
+  "starting_main": "e4abee25425276934130b8d52f35c78c995d42f2",
+  "source_author": {
+    "agent": "/root/author",
+    "branch": "book/1-samuel-29-31",
+    "worktree": "/workspace/scratch/91ca2aa4d755/author",
+    "starting_head": "e4abee25425276934130b8d52f35c78c995d42f2",
+    "owned_paths": [
+      "source/1-samuel-chapters/29.md",
+      "source/1-samuel-chapters/30.md",
+      "source/1-samuel-chapters/31.md",
+      "source/data/1-samuel-audit-29-31.json",
+      "source/data/research-1-samuel-29-31.json",
+      "source/data/prophecy-1-samuel-29-31.json",
+      "source/data/artwork-plan-1-samuel-29-31.json",
+      "source/data/visuals-1-samuel-29-31.json",
+      "docs/handoffs/09-1-samuel.md"
+    ]
+  },
+  "separate_content_reviewer": {
+    "agent": "/root/content_review",
+    "branch": "review/1-samuel-29-31",
+    "worktree": "/workspace/scratch/91ca2aa4d755/content-review",
+    "starting_head": "e4abee25425276934130b8d52f35c78c995d42f2",
+    "owned_paths": []
+  },
+  "qa_preparer": {
+    "agent": "/root/reader_qa",
+    "branch": "qa/1-samuel-29-31",
+    "worktree": "/workspace/scratch/91ca2aa4d755/reader-qa",
+    "starting_head": "e4abee25425276934130b8d52f35c78c995d42f2",
+    "owned_paths": [
+      "docs/qa/1-samuel-29-31/"
+    ]
+  },
+  "coordinator": {
+    "agent": "/root",
+    "branch": "integration/1-samuel-29-31",
+    "worktree": "/workspace/scratch/91ca2aa4d755/integration",
+    "starting_head": "e4abee25425276934130b8d52f35c78c995d42f2",
+    "owned_paths": [
+      "Exodus-Study.html",
+      "Genesis-Study.html",
+      "Leviticus-Study.html",
+      "README.html",
+      "README.md",
+      "assets/guide-data.js",
+      "docs/CHAPTER-EXPANSION-PRIORITY.md",
+      "docs/CHAPTER-STUDIES.md",
+      "docs/PROJECT-CONTEXT.md",
+      "docs/STATUS.md",
+      "docs/WORKFLOW.md",
+      "docs/handoffs/00-coordination.md",
+      "index.html",
+      "manifest.json",
+      "source/PROJECT-PLAN.md",
+      "source/data/books.json",
+      "source/data/edition-config.json",
+      "source/data/reading-plan.json",
+      "source/scripts/tests/html-review.test.mjs"
+    ]
+  },
+  "scope": "Three substantial manuscripts and five fragments plus six-field handoff;55 assigned verses;24 questions. Separate actual source review, static integration review, and fresh published runtime/screenshot acceptance. 25\u201328 accepted and preserved."
+}

@@ -1,0 +1,36 @@
+{
+  "reviewer": "/root/editorial_continuity",
+  "recorded_utc": "2026-12-09T01:06:08.863709+00:00",
+  "scope": "Independent continuity and exact-input identity audit of retained 1 Samuel 29\u201331 substantive content acceptance; no editorial authorship, no claimed repeat substantive review, no retained-file edits or metadata repair.",
+  "owned_outputs": "/workspace/scratch/75409d1ae055/editorial-audit/**",
+  "retained_root": "/workspace/scratch/91ca2aa4d755",
+  "observed_git_heads": [
+    {
+      "path": "/workspace/scratch/91ca2aa4d755/author",
+      "exit_code": 128,
+      "stdout": "",
+      "stderr": "fatal: gitfile does not point to a valid repository: /workspace/scratch/91ca2aa4d755/author/.git\n"
+    },
+    {
+      "path": "/workspace/scratch/91ca2aa4d755/content-review",
+      "exit_code": 128,
+      "stdout": "",
+      "stderr": "fatal: gitfile does not point to a valid repository: /workspace/scratch/91ca2aa4d755/content-review/.git\n"
+    },
+    {
+      "path": "/workspace/scratch/91ca2aa4d755/integration",
+      "exit_code": 128,
+      "stdout": "",
+      "stderr": "fatal: gitfile does not point to a valid repository: /workspace/scratch/91ca2aa4d755/integration/.git\n"
+    },
+    {
+      "path": "/workspace/scratch/91ca2aa4d755/published-source",
+      "exit_code": 128,
+      "stdout": "",
+      "stderr": "fatal: gitfile does not point to a valid repository: /workspace/scratch/91ca2aa4d755/published-source/.git\n"
+    }
+  ],
+  "prior_source_commit": "7e6b224be5df5d497fd5a66873b3c7e275f02cac",
+  "prior_local_reviewed_commit": "2f160cc35f14ff568b09a102cf3d30c5106d7b75",
+  "prior_source_tree": "0578ec105b1f6e2a78169e35c846b77ecb3aa9a4"
+}

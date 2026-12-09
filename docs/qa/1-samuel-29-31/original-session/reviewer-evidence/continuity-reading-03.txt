@@ -1,0 +1,136 @@
+
+[paragraph 176]
+The live content-starting SHA was `b95c1a6fd75c8ba461b06b26a108d60211a8baae` on main and all three pilots, with no open PRs. Successor workers `/root/numbers_draft`, `/root/deuteronomy_draft` and `/root/joshua_draft` each recorded ownership and exact paths before editing, then read every assigned KJV verse. Existing clean worktrees were inspected and reused; older dirty worktrees were preserved. Connected GitHub Git-data operations published the exact tested trees because direct command-line push lacked credentials. The fetched remote commits matched each tree, and local book branches were advanced only by verified fast-forward. No MacBook access was assumed or used.
+
+[paragraph 177]
+All three explicit `validate-pilot.mjs` checks passed with complete assigned coverage and zero issues. These are structural draft results, not complete-book or release approvals. Read [first-draft evidence](qa/pilot-drafts-2026-12-04.json), [PILOT-VALIDATION.md](PILOT-VALIDATION.md), and the book handoffs. Main contains current handoff/publication snapshots; chapter manuscripts and fragments remain on their book branches. No partial book is added to `edition-config.json`, and canonical register IDs, shared generated output, existing assets, historical QA and immutable KJV bytes remain unchanged.
+
+[paragraph 178]
+Historical checkpoint sections below preserve their then-current assignments and results. Their earlier next-action wording is historical; the current summary, completed readiness assessment and Numbers HTML contract govern continuation.
+
+[paragraph 179]
+## Published independent review checkpoint
+
+[paragraph 180]
+| Book | Published branch | Published reviewed checkpoint | Resolved / deferred |
+|---|---|---|---:|
+| Numbers | `book/04-numbers` | [`7a2c94b1e6a283eee390b2faea5bc377c37c6baf`](https://github.com/bentlema/bible-study-guide/commit/7a2c94b1e6a283eee390b2faea5bc377c37c6baf) | 5 / 6 |
+| Deuteronomy | `book/05-deuteronomy` | [`c7b2d8335dc837dfba27bc617a2217b57e1feb24`](https://github.com/bentlema/bible-study-guide/commit/c7b2d8335dc837dfba27bc617a2217b57e1feb24) | 4 / 2 |
+| Joshua | `book/06-joshua` | [`c1fb0bbf03ac0bc816afce50332bc98be47ef970`](https://github.com/bentlema/bible-study-guide/commit/c1fb0bbf03ac0bc816afce50332bc98be47ef970) | 4 / 2 |
+
+[paragraph 181]
+All three assigned independent agent reviews are complete with explicitly open findings. The reviewers read every assigned KJV verse, all four manuscripts per book and their actual cited supporting passages; inspected audits, source records, register proposals and visual plans; and recorded exact pre-correction input identities. Thirteen of 23 findings were resolved. Ten questions remain deferred, including major finding **NUM-REV-006**, the 22,300 family subtotal versus the stated 22,000 total. No blocking finding was recorded. This does not claim human theological approval or resolution of every question.
+
+[paragraph 182]
+Fresh explicit range validation passed after the final corrections: Numbers **188 verses / 531 reference strings**, Deuteronomy **161 / 430**, and Joshua **83 / 398**, all with zero issues. The validator does not inspect the additional editorial review JSON and retains its generic independent-review pending label; actual review status is documented separately. All 42 final checked-input hashes match the published trees.
+
+[paragraph 183]
+See [review evidence](qa/pilot-review-2026-12-04.json), the three book handoffs and the preserved [review contract](PILOT-REVIEW.md). Main contains publication snapshots; reviewed manuscript/data source remains on the book branches. Canonical IDs, partial-book isolation, immutable KJV, finished assets, shared generated output and the frozen rebuild are unchanged.
+
+[paragraph 184]
+## Published Numbers initial source-comparison checkpoint
+
+[paragraph 185]
+Numbers `book/04-numbers` now publishes [`5b49a18f680658a2082c7ce98318732f427e5160`](https://github.com/bentlema/bible-study-guide/commit/5b49a18f680658a2082c7ce98318732f427e5160), tree `87c40432245201ad49fa50b8bd960e690d24af88`. The actual remote commit, parent and tree were fetched and verified; the separate Numbers worktree is clean. This is **initial-comparison-with-open-findings**, with two content sources and seven metadata/access-only inventory entries. Read [coordinator evidence](qa/numbers-teacher-comparison-2026-12-04.json) and the [book comparison record](https://github.com/bentlema/bible-study-guide/blob/5b49a18f680658a2082c7ce98318732f427e5160/source/data/comparison-numbers-01-04.json); the historical independent review remains unchanged.
+
+[paragraph 186]
+The selected Breaker English captions cover **11:41–14:57** of *The 7 Priesthoods in the Bible*, with no audio/video review. The Missler comparison covers *The Wilderness Wanderings*, “The Camp of Israel,” actual HTML text paragraphs **1–5** and the selected `bigcamp_400x369.jpg` static image. Five comparisons address the Aaronic/Levitical distinction, a caption-qualified aside, inferred camp geometry, banner/citation limits and exact totals. Missler’s own assumptions and inference are explicitly retained. No complete chapter, commentary session or series comparison is claimed; Missler Sessions 1–2 and handbook contents remain inaccessible through the attempted routes.
+
+[paragraph 187]
+All six deferred Numbers findings remain open, including major NUM-REV-006. Every manuscript byte before `## Source notes` is unchanged. The four source notes, audit comparison metadata and two appended research records accurately describe the limited new work. Fresh explicit Numbers validation passed **188 verses / 534 reference strings / zero issues**; a separate named evidence reviewer accepted the comparison record and preservation limits. The validator does not validate the comparison JSON or certify interpretation.
+
+[paragraph 188]
+Private bundle `BSG-NUM-01-04-SOURCES-2026-12-04` is 229,048 bytes, SHA-256 `ef61d8613bc533b0af965241a5efe023aef90e3d15cb2128a02e0e9a6809825d`. One retained private copy was saved and its same version restored successfully: all 37 archive members and 34 payload files (584,897 bytes) were verified. A second independent durable copy remains pending; **`fully_preserved: false`**. Temporary local/restored copies and public Git do not satisfy that requirement.
+
+[paragraph 189]
+At the Numbers checkpoint, the next assignment was **Deuteronomy 1–4 official teacher-source access and initial comparison**, following [PILOT-TEACHER-COMPARISON.md](PILOT-TEACHER-COMPARISON.md). Numbers retains priority for a targeted follow-up if an authorized missing source becomes available first, and its second-copy preservation gap remains actionable. Do not repeat unchanged failed access searches without a new route. Joshua, later chapters, visual production, offline rendering, full-book integration and release work remain separate. That session stopped at the published Numbers access/comparison checkpoint; the later checkpoints below govern continuation.
+
+[paragraph 190]
+## Published Deuteronomy initial source-comparison checkpoint
+
+[paragraph 191]
+Deuteronomy `book/05-deuteronomy` publishes [`811a67ea0af78399434df9b20944bf410816e4c7`](https://github.com/bentlema/bible-study-guide/commit/811a67ea0af78399434df9b20944bf410816e4c7), tree `bc45eb8b213f49c52eb84c3cb443036bb5422fc9`. The actual remote commit, parent and tree were fetched and verified. Read [coordinator evidence](qa/deuteronomy-teacher-comparison-2026-12-05.json) and the [book comparison record](https://github.com/bentlema/bible-study-guide/blob/811a67ea0af78399434df9b20944bf410816e4c7/source/data/comparison-deuteronomy-01-04.json). This is **initial-comparison-with-open-findings**: ten inventory entries, **three reviewed teaching-content sources**, **seven discovery/access-only entries**, and **six comparisons**.
+
+[paragraph 192]
+Actual scope: Robert Breaker's *Established Covenant with Israel LIVESTREAM on Uptime Community Church Youtube Channel*, five English caption entries beginning **27:58, 28:14, 28:30, 28:45 and 29:01** (next entry 29:19); Chuck Missler's official written adaptations *Deuteronomy: The Value of Trust*, article-body **p46–49**, and *Deuteronomy: The Source of Our Confidence*, **p50–56**. Caption timestamps are entry starts; utterance endpoints were not verified. No audio/video, source image, complete chapter/session/series comparison or actual chapter 3 teaching review is claimed. Missler Sessions 1–2 and handbook contents remain unaccessed; official access/catalog pages were inspected.
+
+[paragraph 193]
+The six comparisons retain the distinction between scouting and refusal, exact wilderness intervals, the qualified Esau/supplies explanation, narrated hardening versus further inference, covenant mercy, and Daniel-based eschatological synthesis. Both **DEU-REV-005** and **DEU-REV-006** remain minor/deferred. No evidence-supported exposition correction was needed. All manuscript bytes before Source notes and the historical independent review remain unchanged. The four source notes, later audit metadata, three appended research records and new comparison evidence record are the only source-maintenance changes apart from the handoff.
+
+[paragraph 194]
+Fresh explicit Deuteronomy validation passed **161 verses / 429 reference strings / zero issues**, with 14 exact checked-input identities. Separate source/evidence/preservation review by `/root/continuity_audit` passed with the explicitly documented independent-copy gap. The validator does not load the new comparison record or certify interpretation. Actual vidIQ use was **three searches and one caption retrieval**, four receipts explicitly reporting five credits each (**20 observed total**); no budget or remaining balance is inferred.
+
+[paragraph 195]
+Private bundle **BSG-DEU-01-04-SOURCES-2026-12-05**: **249,361 bytes**, SHA-256 **`7cb5a0f9ddea30deecaff990ac7dd3851ff602dca2ea5f27b163c179d7547bce`**. One retained private copy was saved, then its exact backing file/version restored. All **43 ZIP members**, **40 payload files / 778,635 bytes**, and **42 checksum-list entries** verified. A second independent durable copy remains pending: **`fully_preserved: false`**. The separate Numbers bundle retains the same one-copy gap; temporary files and public Git do not satisfy either second-copy requirement.
+
+[paragraph 196]
+At the Deuteronomy checkpoint, Joshua 1–4 source access and initial comparison was the next separate assignment; that session stopped without beginning it. The later Joshua checkpoint below completes that bounded assignment and records the new next action. Newly supplied authorized earlier-book evidence still takes canonical priority for a targeted follow-up; do not repeat unchanged failed access routes without a new route.
+
+[paragraph 197]
+The three drafting workers and historical independent reviewers `/root/numbers_review`, `/root/deuteronomy_review` and `/root/joshua_review` completed their earlier assignments. Their review checkpoint created no private dependency or teacher comparison. The historical Numbers source task used actual successor `/root`, source researchers `/root/breaker_sources` and `/root/missler_sources`, and separate evidence reviewer `/root/comparison_evidence_review`; their scope is recorded separately. Future sessions inspect live state, record actual successor ownership and preserve subsequent work. No historical worker, prior filesystem, MacBook or private bundle is assumed available; every SHA is a reference checkpoint, never a reset instruction.
+
+[paragraph 198]
+At each milestone update the assigned handoff; coordinator updates this context and STATUS.md when integrated state changes. No future work is assumed to occur outside an active session or separately configured execution task.
+
+[paragraph 199]
+Standing handoff preference: after completing a milestone, automatically provide a ready-to-paste next-chat prompt with the latest published checkpoint, live-state inspection instructions and the next recorded milestone. This requirement is also in AGENTS.md and WORKFLOW.md so it survives a new conversation.
+
+[paragraph 200]
+The Deuteronomy successor `/root`, source researchers `/root/breaker_deuteronomy_sources` and `/root/missler_deuteronomy_sources`, and separately assigned continuity/evidence reviewer `/root/continuity_audit` completed this bounded assignment. Their exact roles, actual reading and preservation limits are recorded in the new evidence. No background worker remains implied.
+
+[paragraph 201]
+## Published Joshua initial source-comparison checkpoint
+
+[paragraph 202]
+Joshua `book/06-joshua` publishes [ac5e0f417804639c94a287b6aad365c18f0657b8](https://github.com/bentlema/bible-study-guide/commit/ac5e0f417804639c94a287b6aad365c18f0657b8), parent `c1fb0bbf03ac0bc816afce50332bc98be47ef970`, tree `06c83273ace4d2af15b5787f44d936faf7703f5a`. The actual remote ref, commit, parent and tree were fetched and verified against the reviewed local tree. Read [coordinator evidence](qa/joshua-teacher-comparison-2026-12-05.json), the [book comparison record](https://github.com/bentlema/bible-study-guide/blob/ac5e0f417804639c94a287b6aad365c18f0657b8/source/data/comparison-joshua-01-04.json) and [Joshua handoff](handoffs/06-joshua.md). This is **initial-comparison-with-open-findings**: thirteen inventory entries, **three reviewed teaching-content sources**, **ten discovery/access-only entries**, and **five comparisons**.
+
+[paragraph 203]
+Actual teaching scope: Robert Breaker / The Cloud Church, *James 2:21 to 26*, English-caption entries beginning **57:41, 58:00, 58:17 and 58:34**; next entry **58:49**. Fourteen immediate-context entries beginning **56:03 through 59:39** were separately inspected. Chuck Missler / Koinonia House, *The Conquering Hero - Joshua*, article-body **p3–4, p17, p19 and Notes 1–2**; and *According To The Scriptures*, **p10–20**, with the opening transition in p10 treated as context. Exact HTML paragraph numbering, source URLs, original hashes and extraction provenance are in the book record. Caption starts are not verified utterance endpoints; uncertain strings remain uncertainties, not proof of speaker error.
+
+[paragraph 204]
+The comparisons distinguish the qualified ethical argument about Rahab, cord/three-day allusion, two memorial settings and further typology, a later memorial/site identification, and explicit genealogy/household rescue. **JOS-REVIEW-005** (Rahab deception/war ethics) and **JOS-REVIEW-006** (three-day notices and spy chronology) remain **minor/deferred** with concrete source-specific next actions. No evidence-supported exposition correction was required. All manuscript bytes before Source notes and the historical independent review remain unchanged.
+
+[paragraph 205]
+No audio/video, whiteboard, source image, complete chapter/session/series or full-article theological review occurred. No actual chapter 1 teacher exposition was compared; chapter 3 coverage is limited to related crossing/memorial interpretation. Missler Sessions 1–2 instructional media and handbook contents remain unaccessed; official catalogs/access pages were inspected. No independent Hebrew lexical or archaeological verification is claimed.
+
+[paragraph 206]
+Fresh explicit Joshua validation passed **83 verses / 398 reference strings / zero issues**. All fourteen input identities and three implementation identities still match. Separate evidence review passed **64 checks**; final mechanical acceptance confirmation passed **7 checks**. The pilot validator does not load the new comparison JSON or certify interpretation. Actual vidIQ use was **three searches and one caption retrieval**, four receipts explicitly reporting five credits each: **20 observed credits**; no budget or balance inferred.
+
+[paragraph 207]
+Private bundle **BSG-JOS-01-04-SOURCES-2026-12-05**, filename `Bible-Study-Guide-Joshua-01-04-private-sources-2026-12-05.zip`: **541,470 bytes**, SHA-256 **`00f9e300b0e344696482fc8bded8b3b7f736fda6023bdfd54908cdf6c0fb82d8`**. One retained private copy was saved and its exact version restored. All **52 ZIP members**, **49 payload files / 2,196,655 bytes**, and **51 checksum-list entries** verified. The second independently durable copy remains pending; **`fully_preserved: false`**. Numbers and Deuteronomy each retain their separate one-copy gap; temporary restores and public Git do not count as second backups.
+
+[paragraph 208]
+Stop at this published Joshua source milestone. The next separately bounded assignment is **Numbers 1–4 visual production and independent visual review**, under the [current continuation contract](PILOT-TEACHER-COMPARISON.md#next-separately-bounded-assignment-numbers-14-visuals). Newly supplied authorized missing teacher evidence takes canonical priority for a specifically bounded follow-up. No visual production, later chapter, offline edition, integration or release work was begun in this milestone.
+
+[paragraph 209]
+The Joshua successor `/root`, source researchers `/root/breaker_joshua_sources` and `/root/missler_joshua_sources`, and separate evidence reviewer `/root/evidence_review` completed the recorded task. Their exact reading and roles remain separately attributed. A read-only check of the published Numbers visual plans informed the next assignment; no production or new earlier-book teaching comparison occurred. No background execution is implied.
+
+[paragraph 210]
+## Numbers 1–4 visual production and review checkpoint — 2026-12-05
+
+[paragraph 211]
+Numbers visual publication reference: `26bc82b0fc09135e85557f21bd5e6f650559f686`. Four final reader JPEGs and both deterministic SVGs have been independently inspected and accepted by `/root/visual_reviewer` against the actual plans, manuscripts and Scripture. The painting work used **eight actual image-generation calls: four new images and four edits**. Generation records identify the original PNG masters and the final reader asset hashes. The separate generator review passed **17 checks**; deterministic regeneration reproduced both SVGs byte-for-byte. Read [the visual evidence](qa/numbers-visuals-2026-12-05.json) and [Numbers handoff](handoffs/04-numbers.md) for the exact production, correction, inspection and publication scope.
+
+[paragraph 212]
+Validation: **PASS: 188 expected/mapped/audited verses, 534 reference strings, 21 checked input identities and zero issues**; exit 0 from the explicit Numbers 1–4 command, raw report SHA-256 `84d6ba3b65a3bad95a64e82297e12e9d832aaa443451c6b7ec67afc3ff9bf378`. The validator's generic pending labels remain unchanged; actual visual acceptance is established by the named review and the book's `artwork-validation-numbers-01-04.json` plus each diagram's `review` object. Inkscape rendered the two standalone SVGs; neither this rendering nor the image checks constitute offline chapter-edition rendering. The optional local Chromium check could not launch because the available wrapper/configuration had no executable browser binary.
+
+[paragraph 213]
+All four Numbers manuscripts, the historical independent review, and the selected-source comparison remain byte-identical. Their older source-task notes about pending artwork are historical scope statements; the current visual record and handoff establish the later work without rewriting those manuscripts. All six Numbers findings remain deferred, including major NUM-REV-006. No source comparison, demographic model, name normalization, age reconciliation, or single reconstructed procession was added by making the visuals.
+
+[paragraph 214]
+New incremental private visual bundle: `BSG-NUM-01-04-VISUALS-2026-12-05`, filename `Bible-Study-Guide-Numbers-01-04-private-visuals-2026-12-05.zip`. Private visual preservation: **one retained private copy saved and its exact backing file/version restored and verified**; **34,376,963 bytes**, SHA-256 `9daadfbc871da67908cd960d5e19ff46a08b6dd88ed26f6c90a5fdde937fb274`; **38 ZIP members**, **35 payload files / 35,032,781 bytes**, **37 checksum entries**, and all 38 extracted members verified. A second independently durable private copy remains required; `fully_preserved: false` until both independent copies are verified. The three earlier source bundles retain their separate one-copy gaps. Temporary restores, worktrees and public Git do not close those gaps.
+
+[paragraph 215]
+This milestone stops at Numbers visuals. The next separately bounded assignment is **Deuteronomy 1–4 visual production and independent visual review**, under the [current continuation contract](PILOT-TEACHER-COMPARISON.md#next-separately-bounded-assignment-deuteronomy-14-visuals). Newly supplied authorized missing teacher evidence takes canonical priority for a bounded follow-up in Numbers, then Deuteronomy, then Joshua. No Deuteronomy/Joshua production, later chapter, offline pilot edition, complete-book integration or release began here. The integrated edition, canonical IDs P0674/P0687/P0688, immutable KJV, completed assets/fonts, historical evidence/tags/archives and frozen rebuild remain unchanged.
+
+[paragraph 216]
+## Deuteronomy 1–4 visual production and review checkpoint — 2026-12-05
+
+[paragraph 217]
+Published book checkpoint: [`13771f2371a65e302b4430899739d676a854b6c8`](https://github.com/bentlema/bible-study-guide/commit/13771f2371a65e302b4430899739d676a854b6c8), parent `811a67ea0af78399434df9b20944bf410816e4c7`, tree `94095f505361802cfff95a197ca8ca3e3e4bef12`. The connected GitHub Git-data API published the exact reviewed tree with an expected-head check and no force after ordinary HTTPS push lacked credentials. The fetched remote commit/parent/tree and live branch matched. Local reviewed sibling `af52c864e17ac028819681ef93e07c2292306c1c` is retained; the current published Deuteronomy worktree is clean. Read [the actual visual QA](qa/deuteronomy-visuals-2026-12-05.json) and [the current book handoff](handoffs/05-deuteronomy.md).
+
+[paragraph 218]
+Four final reader JPEGs and the **one** deterministic `deuteronomy-01-04-covenant-journey.svg` were actually inspected and accepted by separately named reviewer `/root/visual_reviewer`. The reviewer read 161 assigned and 71 supporting KJV verses, **232 unique verses**. There were **zero new independent visual/textual defects**. Three diagram producer corrections and one generator guard correction were resolved separately; they do not change the historical 13 resolved / ten deferred / zero blocking findings across 432 assigned verses. Both Deuteronomy findings remain minor/deferred, all six Numbers findings remain deferred including major NUM-REV-006, and both Joshua findings remain minor/deferred.
+
+[paragraph 219]
+Production used **four actual built-in image-generation calls, zero edits**. All four original PNG masters are retained privately; the JPEGs are 1672 × 941 RGB encodings without resizing, cropping or retouching. The precise SVG is a textual sequence, with eleven days Horeb–Kadesh, thirty-eight years Kadesh–Zered and the wider forty-year summary visibly distinct. Protected possessions, conquest, eastern allotments and duty to help the brethren remain clear. The separate prospective covenant panel retains wholehearted seeking, turning/obedience, mercy and the sworn oath. The Pisgah painting visualizes the command in 3:23–28, not an execution narrated there. Scene/caption/alt-text limits are preserved.

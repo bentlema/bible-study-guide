@@ -1,0 +1,58 @@
+{
+  "status": "READER_IMPLEMENTED_STATIC_CONTINUITY_VERIFIED_RUNTIME_BLOCKED",
+  "reviewer": "/root/reader_runtime",
+  "recorded_utc": "2026-12-09T01:08:12.957643+00:00",
+  "prior_candidate": {
+    "head": "d46f60e9874d1ca1308d359c4b907aba96e4042d",
+    "tree": "8b84f3fc6807b80aefc64019881afeef211a8550",
+    "identity_verified_files": 1924,
+    "identity_verified_static_inputs": 707
+  },
+  "prior_static_execution": {
+    "status": "PASS_STATIC_ONLY",
+    "actual_studies": 267,
+    "matched_studies": 267,
+    "direct_input_hashes": 397,
+    "resource_identities": 308,
+    "documents": 7,
+    "image_placements": 540,
+    "svg_placements": 220,
+    "runtime_execution": false
+  },
+  "new_current_checks": [
+    "All retained candidate files and modes/Git blob/SHA256 identities match recorded candidate.",
+    "All deduplicated static inputs match recorded candidate execution.",
+    "Eight complete QA/runner/doc files read and match prior separate review; no new code finding.",
+    "One chromium --version probe failed exit 127; required executable target absent; bounded inventory found no retained browser/archive."
+  ],
+  "prior_preserved_findings": [
+    "Initial preservation audit FAIL was only an accidentally truncated expected KJV checksum literal. Actual Scripture bytes and recorded digest were correct. Preserve the original failed report, original audit script, correction supplement and final audit together.",
+    "Four earlier QA code-review findings are preserved; current files match recorded corrections."
+  ],
+  "remaining_work": [
+    "Carry retained evidence and final reader files into an isolated fresh checkout without altering retained dirs or pretending to restore historical metadata.",
+    "Preserve all nine accepted editorial identities; publish source-review/validation/static audit evidence and exact original failed reports.",
+    "Add six coordinator continuity prefixes preserving exact old byte suffixes, refresh reader.json using a separately retained original snapshot, and provide bounded acceptance handoff.",
+    "Run unchanged focused validator and current range static checker on clean fresh actual publication; no rebuilding. Verify entire published tree/files and all PR/branch heads.",
+    "Provide exact committed owner Mac runner against actual final main SHA; await returned archive/checksum and independently inspect provenance, exact inputs/reports and every screenshot before marking reader accepted."
+  ],
+  "current_runtime": {
+    "browser": null,
+    "version": null,
+    "actual_viewports": [],
+    "sessions": 0,
+    "screenshots": 0,
+    "acceptance": "BLOCKED",
+    "reason": "Chromium shell launcher exists but /usr/lib/chromium/chromium target absent because /usr/lib/chromium -> /opt/codex/browsers/chromium is dangling.",
+    "download_install_retry_or_reroute_attempted": false
+  },
+  "previous_25_28": "Accepted via PR #15 actual post-merge record; do not reopen historical review-pending inputs.",
+  "stop": "Before 2 Samuel 1; no manuscript there written or accepted.",
+  "reports": [
+    "ownership-before-editing.json",
+    "current-browser-inventory.json",
+    "current-bounded-runtime-search.json",
+    "retained-input-identity-review.json",
+    "harness-continuity-code-review.json"
+  ]
+}

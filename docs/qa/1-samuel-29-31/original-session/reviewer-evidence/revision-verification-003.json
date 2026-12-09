@@ -1,0 +1,29 @@
+{
+  "reviewer": "/root/content_review",
+  "finding": "1SA-29-31-CONTENT-003",
+  "disposition": "resolved",
+  "verified_at_utc": "2026-12-09T00:27:40.302602+00:00",
+  "correcting_commit": "2f160cc35f14ff568b09a102cf3d30c5106d7b75",
+  "final_files": [
+    {
+      "path": "source/data/1-samuel-audit-29-31.json",
+      "bytes": 21745,
+      "sha256": "a1259f2775e2e05f4dab0a4098befc643d02ad058fb0bc7e2ff1f732fcb6f132",
+      "git_blob": "093ec4ab8407a19359d399f3fb78a12f91d432fb"
+    },
+    {
+      "path": "docs/handoffs/09-1-samuel.md",
+      "bytes": 96788,
+      "sha256": "841e947618c5accb09241dd37c7e36e3058a501b1c5215b9ce0cc30687ea0870",
+      "git_blob": "478449039dcf1e4bb382031cd0e286142530c2a9"
+    }
+  ],
+  "method": "Actually read the entire original audit and complete new handoff prefix, then the complete affected audit explanation and handoff paragraph with the final exact two-line Git diff. Both now cite Psalm 68:18. No historical suffix byte changed; all final references are covered by the actual 403-verse reading.",
+  "initial_finding_retained": "initial-content-finding-003.json",
+  "initial_snapshot_retained": "snapshot-initial-nine",
+  "final_reference_reconciliation": {
+    "path": "/workspace/scratch/91ca2aa4d755/reviewer-evidence/citation-reconciliation-final.json",
+    "bytes": 62553,
+    "sha256": "693de1be9f2ad045a1583e766b9e97bf8833a84d2a56e85003be2a792ede185e"
+  }
+}

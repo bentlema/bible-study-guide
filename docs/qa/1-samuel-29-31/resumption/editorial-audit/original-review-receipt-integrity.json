@@ -1,0 +1,332 @@
+{
+  "reviewer": "/root/editorial_continuity",
+  "checked_at_utc": "2026-12-09T01:08:32.482968+00:00",
+  "original_report_sha256": "de6f463d4c7df954c3c34365c67c13e32fa1686da2a6557e5907a6ee7cafb872",
+  "status": "PASS",
+  "receipts": [
+    {
+      "record_location": "/ownership_before_review",
+      "recorded_path": "ownership-before-review.json",
+      "sha256_expected": "52ab4ea1233c367636c183497a018ea7dea99a78666d8ff9e07a1d87335e161e",
+      "actual_path": "/workspace/scratch/91ca2aa4d755/reviewer-evidence/ownership-before-review.json",
+      "bytes": 1009,
+      "sha256": "52ab4ea1233c367636c183497a018ea7dea99a78666d8ff9e07a1d87335e161e",
+      "matches_expected": true
+    },
+    {
+      "record_location": "/continuity/record",
+      "recorded_path": "continuity-and-initial-scripture-reading.json",
+      "sha256_expected": "3209dedc737d541dbcbd304273c86bdf675eb8d65517d83551f0716bcf9fdc44",
+      "actual_path": "/workspace/scratch/91ca2aa4d755/reviewer-evidence/continuity-and-initial-scripture-reading.json",
+      "bytes": 11794,
+      "sha256": "3209dedc737d541dbcbd304273c86bdf675eb8d65517d83551f0716bcf9fdc44",
+      "matches_expected": true
+    },
+    {
+      "record_location": "/scripture_reading/reading_source_inputs/0",
+      "recorded_path": "source/data/TEXT-PCE.txt",
+      "sha256_expected": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5",
+      "actual_path": "/workspace/scratch/91ca2aa4d755/integration/source/data/TEXT-PCE.txt",
+      "bytes": 4492936,
+      "sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5",
+      "matches_expected": true
+    },
+    {
+      "record_location": "/scripture_reading/reading_source_inputs/1",
+      "recorded_path": "assets/kjv-data.js",
+      "sha256_expected": "bb35796b232a41e23c8e323092873a45889063383ce5d44ebc70a34d4b20e26d",
+      "actual_path": "/workspace/scratch/91ca2aa4d755/integration/assets/kjv-data.js",
+      "bytes": 4409101,
+      "sha256": "bb35796b232a41e23c8e323092873a45889063383ce5d44ebc70a34d4b20e26d",
+      "matches_expected": true
+    },
+    {
+      "record_location": "/scripture_reading/reading_source_inputs/2",
+      "recorded_path": "source/scripts/scripture.mjs",
+      "sha256_expected": "d090114eecbec53138aaa3924ea74702c20856df59f349ff10689c2d0e6cf6b9",
+      "actual_path": "/workspace/scratch/91ca2aa4d755/integration/source/scripts/scripture.mjs",
+      "bytes": 1112,
+      "sha256": "d090114eecbec53138aaa3924ea74702c20856df59f349ff10689c2d0e6cf6b9",
+      "matches_expected": true
+    },
+    {
+      "record_location": "/scripture_reading/reading_source_inputs/3",
+      "recorded_path": "assets/app.js",
+      "sha256_expected": "d1272a6f1bf2013af78d3c5514268b4c5cac4285f84e3f878beb4ae9e731068c",
+      "actual_path": "/workspace/scratch/91ca2aa4d755/integration/assets/app.js",
+      "bytes": 7180,
+      "sha256": "d1272a6f1bf2013af78d3c5514268b4c5cac4285f84e3f878beb4ae9e731068c",
+      "matches_expected": true
+    },
+    {
+      "record_location": "/scripture_reading/complete_resolver_output",
+      "recorded_path": "reviewer-resolved-passages-initial.json",
+      "sha256_expected": "003911a3a4d8590bbf49efe7ef1fd4822a810328fc85b2b5aa4900add70dc9cd",
+      "actual_path": "/workspace/scratch/91ca2aa4d755/reviewer-evidence/reviewer-resolved-passages-initial.json",
+      "bytes": 114227,
+      "sha256": "003911a3a4d8590bbf49efe7ef1fd4822a810328fc85b2b5aa4900add70dc9cd",
+      "matches_expected": true
+    },
+    {
+      "record_location": "/scripture_reading/actual_reading_receipt",
+      "recorded_path": "continuity-and-initial-scripture-reading.json",
+      "sha256_expected": "3209dedc737d541dbcbd304273c86bdf675eb8d65517d83551f0716bcf9fdc44",
+      "actual_path": "/workspace/scratch/91ca2aa4d755/reviewer-evidence/continuity-and-initial-scripture-reading.json",
+      "bytes": 11794,
+      "sha256": "3209dedc737d541dbcbd304273c86bdf675eb8d65517d83551f0716bcf9fdc44",
+      "matches_expected": true
+    },
+    {
+      "record_location": "/scripture_reading/reconciliation",
+      "recorded_path": "declared-reading-reconciliation.json",
+      "sha256_expected": "c06b5a4cefdd21c792b4ddf38a181c223eef9bd41ea8b019ff1ef75f8c923b79",
+      "actual_path": "/workspace/scratch/91ca2aa4d755/reviewer-evidence/declared-reading-reconciliation.json",
+      "bytes": 2913,
+      "sha256": "c06b5a4cefdd21c792b4ddf38a181c223eef9bd41ea8b019ff1ef75f8c923b79",
+      "matches_expected": true
+    },
+    {
+      "record_location": "/scripture_reading/supplemental_final_scan",
+      "recorded_path": "citation-reconciliation-final.json",
+      "sha256_expected": "693de1be9f2ad045a1583e766b9e97bf8833a84d2a56e85003be2a792ede185e",
+      "actual_path": "/workspace/scratch/91ca2aa4d755/reviewer-evidence/citation-reconciliation-final.json",
+      "bytes": 62553,
+      "sha256": "693de1be9f2ad045a1583e766b9e97bf8833a84d2a56e85003be2a792ede185e",
+      "matches_expected": true
+    },
+    {
+      "record_location": "/manuscripts/0/final_file",
+      "recorded_path": "source/1-samuel-chapters/29.md",
+      "sha256_expected": "c5215b45a398bb500c54639c11d65dad3929c0214456174e28650f6aeedbb28b",
+      "actual_path": "/workspace/scratch/91ca2aa4d755/integration/source/1-samuel-chapters/29.md",
+      "bytes": 19071,
+      "sha256": "c5215b45a398bb500c54639c11d65dad3929c0214456174e28650f6aeedbb28b",
+      "matches_expected": true
+    },
+    {
+      "record_location": "/manuscripts/1/final_file",
+      "recorded_path": "source/1-samuel-chapters/30.md",
+      "sha256_expected": "66f55ba03161526f42f7d562ba646fe3d416d461c68fc68fe4c4826e49d1e4fb",
+      "actual_path": "/workspace/scratch/91ca2aa4d755/integration/source/1-samuel-chapters/30.md",
+      "bytes": 23260,
+      "sha256": "66f55ba03161526f42f7d562ba646fe3d416d461c68fc68fe4c4826e49d1e4fb",
+      "matches_expected": true
+    },
+    {
+      "record_location": "/manuscripts/2/final_file",
+      "recorded_path": "source/1-samuel-chapters/31.md",
+      "sha256_expected": "b8bd017c3796f7120170a2f3332439ce4e578c282474d11ed9357c58d2842910",
+      "actual_path": "/workspace/scratch/91ca2aa4d755/integration/source/1-samuel-chapters/31.md",
+      "bytes": 21512,
+      "sha256": "b8bd017c3796f7120170a2f3332439ce4e578c282474d11ed9357c58d2842910",
+      "matches_expected": true
+    },
+    {
+      "record_location": "/findings/0/initial_evidence",
+      "recorded_path": "initial-content-findings.json",
+      "sha256_expected": "7af56dc8cb42f2f9b3043df05484cf7c477d212193c895dceb5237cf96ec3a74",
+      "actual_path": "/workspace/scratch/91ca2aa4d755/reviewer-evidence/initial-content-findings.json",
+      "bytes": 1093,
+      "sha256": "7af56dc8cb42f2f9b3043df05484cf7c477d212193c895dceb5237cf96ec3a74",
+      "matches_expected": true
+    },
+    {
+      "record_location": "/findings/0/independent_revision_verification",
+      "recorded_path": "revision-verification-001.json",
+      "sha256_expected": "f349602f48f8ee5e05be3c7babd0baba2276444efdd7d1a56e1cd90a40e925fb",
+      "actual_path": "/workspace/scratch/91ca2aa4d755/reviewer-evidence/revision-verification-001.json",
+      "bytes": 848,
+      "sha256": "f349602f48f8ee5e05be3c7babd0baba2276444efdd7d1a56e1cd90a40e925fb",
+      "matches_expected": true
+    },
+    {
+      "record_location": "/findings/1/initial_evidence",
+      "recorded_path": "initial-content-finding-002.json",
+      "sha256_expected": "6df575c7ef19a5228405ba0cf756afa829033304a9a5631601be7b7a12f472ab",
+      "actual_path": "/workspace/scratch/91ca2aa4d755/reviewer-evidence/initial-content-finding-002.json",
+      "bytes": 1056,
+      "sha256": "6df575c7ef19a5228405ba0cf756afa829033304a9a5631601be7b7a12f472ab",
+      "matches_expected": true
+    },
+    {
+      "record_location": "/findings/1/independent_revision_verification",
+      "recorded_path": "revision-verification-002.json",
+      "sha256_expected": "8c8f35589947c14b15d22b2de9d6551879417ed2abfe81d040b29f15b845d483",
+      "actual_path": "/workspace/scratch/91ca2aa4d755/reviewer-evidence/revision-verification-002.json",
+      "bytes": 1077,
+      "sha256": "8c8f35589947c14b15d22b2de9d6551879417ed2abfe81d040b29f15b845d483",
+      "matches_expected": true
+    },
+    {
+      "record_location": "/findings/2/initial_evidence",
+      "recorded_path": "initial-content-finding-003.json",
+      "sha256_expected": "5fcc3b141b8e5640bc55bc9a36efaee13720b41332d180451560b00c648d051c",
+      "actual_path": "/workspace/scratch/91ca2aa4d755/reviewer-evidence/initial-content-finding-003.json",
+      "bytes": 1461,
+      "sha256": "5fcc3b141b8e5640bc55bc9a36efaee13720b41332d180451560b00c648d051c",
+      "matches_expected": true
+    },
+    {
+      "record_location": "/findings/2/independent_revision_verification",
+      "recorded_path": "revision-verification-003.json",
+      "sha256_expected": "4d8b9057577ac0e38387dab3c4fd7660998ac5214a34dd958f9c7bf0307c3a5f",
+      "actual_path": "/workspace/scratch/91ca2aa4d755/reviewer-evidence/revision-verification-003.json",
+      "bytes": 1405,
+      "sha256": "4d8b9057577ac0e38387dab3c4fd7660998ac5214a34dd958f9c7bf0307c3a5f",
+      "matches_expected": true
+    },
+    {
+      "record_location": "/separate_structural_correction/original_failed_report_and_inputs",
+      "recorded_path": "preserved-initial-validation-verification.json",
+      "sha256_expected": "95c6e94665c195c056e6d42ffeb40b39ec0763e1b66dbbc038b65d9b39814fc9",
+      "actual_path": "/workspace/scratch/91ca2aa4d755/reviewer-evidence/preserved-initial-validation-verification.json",
+      "bytes": 3680,
+      "sha256": "95c6e94665c195c056e6d42ffeb40b39ec0763e1b66dbbc038b65d9b39814fc9",
+      "matches_expected": true
+    },
+    {
+      "record_location": "/final_files/0",
+      "recorded_path": "source/1-samuel-chapters/29.md",
+      "sha256_expected": "c5215b45a398bb500c54639c11d65dad3929c0214456174e28650f6aeedbb28b",
+      "actual_path": "/workspace/scratch/91ca2aa4d755/integration/source/1-samuel-chapters/29.md",
+      "bytes": 19071,
+      "sha256": "c5215b45a398bb500c54639c11d65dad3929c0214456174e28650f6aeedbb28b",
+      "matches_expected": true
+    },
+    {
+      "record_location": "/final_files/1",
+      "recorded_path": "source/1-samuel-chapters/30.md",
+      "sha256_expected": "66f55ba03161526f42f7d562ba646fe3d416d461c68fc68fe4c4826e49d1e4fb",
+      "actual_path": "/workspace/scratch/91ca2aa4d755/integration/source/1-samuel-chapters/30.md",
+      "bytes": 23260,
+      "sha256": "66f55ba03161526f42f7d562ba646fe3d416d461c68fc68fe4c4826e49d1e4fb",
+      "matches_expected": true
+    },
+    {
+      "record_location": "/final_files/2",
+      "recorded_path": "source/1-samuel-chapters/31.md",
+      "sha256_expected": "b8bd017c3796f7120170a2f3332439ce4e578c282474d11ed9357c58d2842910",
+      "actual_path": "/workspace/scratch/91ca2aa4d755/integration/source/1-samuel-chapters/31.md",
+      "bytes": 21512,
+      "sha256": "b8bd017c3796f7120170a2f3332439ce4e578c282474d11ed9357c58d2842910",
+      "matches_expected": true
+    },
+    {
+      "record_location": "/final_files/3",
+      "recorded_path": "source/data/1-samuel-audit-29-31.json",
+      "sha256_expected": "a1259f2775e2e05f4dab0a4098befc643d02ad058fb0bc7e2ff1f732fcb6f132",
+      "actual_path": "/workspace/scratch/91ca2aa4d755/integration/source/data/1-samuel-audit-29-31.json",
+      "bytes": 21745,
+      "sha256": "a1259f2775e2e05f4dab0a4098befc643d02ad058fb0bc7e2ff1f732fcb6f132",
+      "matches_expected": true
+    },
+    {
+      "record_location": "/final_files/4",
+      "recorded_path": "source/data/research-1-samuel-29-31.json",
+      "sha256_expected": "7aefcb904cb0a5867bfe82bad92e19a8c21a8aa9daaebb8b1bb22beba404f75e",
+      "actual_path": "/workspace/scratch/91ca2aa4d755/integration/source/data/research-1-samuel-29-31.json",
+      "bytes": 6106,
+      "sha256": "7aefcb904cb0a5867bfe82bad92e19a8c21a8aa9daaebb8b1bb22beba404f75e",
+      "matches_expected": true
+    },
+    {
+      "record_location": "/final_files/5",
+      "recorded_path": "source/data/prophecy-1-samuel-29-31.json",
+      "sha256_expected": "2813797b470d556a2fcd18dee73ad91046b7baa247fdecdeba34b5b714bd2eee",
+      "actual_path": "/workspace/scratch/91ca2aa4d755/integration/source/data/prophecy-1-samuel-29-31.json",
+      "bytes": 8395,
+      "sha256": "2813797b470d556a2fcd18dee73ad91046b7baa247fdecdeba34b5b714bd2eee",
+      "matches_expected": true
+    },
+    {
+      "record_location": "/final_files/6",
+      "recorded_path": "source/data/artwork-plan-1-samuel-29-31.json",
+      "sha256_expected": "d4b05ead9b91182b2c5ce67e3da7ee1a4285544865bbe3d2b8c095d5aa35c6df",
+      "actual_path": "/workspace/scratch/91ca2aa4d755/integration/source/data/artwork-plan-1-samuel-29-31.json",
+      "bytes": 7260,
+      "sha256": "d4b05ead9b91182b2c5ce67e3da7ee1a4285544865bbe3d2b8c095d5aa35c6df",
+      "matches_expected": true
+    },
+    {
+      "record_location": "/final_files/7",
+      "recorded_path": "source/data/visuals-1-samuel-29-31.json",
+      "sha256_expected": "faa570fa900d0b2f669e216e55b5a23e6cfcf04bb1e9f038abccb451489920ca",
+      "actual_path": "/workspace/scratch/91ca2aa4d755/integration/source/data/visuals-1-samuel-29-31.json",
+      "bytes": 4755,
+      "sha256": "faa570fa900d0b2f669e216e55b5a23e6cfcf04bb1e9f038abccb451489920ca",
+      "matches_expected": true
+    },
+    {
+      "record_location": "/final_files/8",
+      "recorded_path": "docs/handoffs/09-1-samuel.md",
+      "sha256_expected": "841e947618c5accb09241dd37c7e36e3058a501b1c5215b9ce0cc30687ea0870",
+      "actual_path": "/workspace/scratch/91ca2aa4d755/integration/docs/handoffs/09-1-samuel.md",
+      "bytes": 96788,
+      "sha256": "841e947618c5accb09241dd37c7e36e3058a501b1c5215b9ce0cc30687ea0870",
+      "matches_expected": true
+    },
+    {
+      "record_location": "/final_validation/report",
+      "recorded_path": "/workspace/scratch/91ca2aa4d755/coordinator-evidence/validation-final-2f160cc3/pilot-1-samuel-29-31.json",
+      "sha256_expected": "3297745acf9518d0a78e03260d879c2035d90677eaec5e6140e07366430be040",
+      "actual_path": "/workspace/scratch/91ca2aa4d755/coordinator-evidence/validation-final-2f160cc3/pilot-1-samuel-29-31.json",
+      "bytes": 5248,
+      "sha256": "3297745acf9518d0a78e03260d879c2035d90677eaec5e6140e07366430be040",
+      "matches_expected": true
+    },
+    {
+      "record_location": "/final_validation/binding",
+      "recorded_path": "final-validation-binding.json",
+      "sha256_expected": "3495cef570abf96e88d4e065baca3c6aaacda1d8a82ca9bcfd3469f3a299d4bf",
+      "actual_path": "/workspace/scratch/91ca2aa4d755/reviewer-evidence/final-validation-binding.json",
+      "bytes": 10006,
+      "sha256": "3495cef570abf96e88d4e065baca3c6aaacda1d8a82ca9bcfd3469f3a299d4bf",
+      "matches_expected": true
+    },
+    {
+      "record_location": "/final_validation/unchanged_implementation/0",
+      "recorded_path": "source/scripts/validate-pilot.mjs",
+      "sha256_expected": "7570968a9635ed95c0386bcca1116672a3a670a9329fc4019c3267b072928c62",
+      "actual_path": "/workspace/scratch/91ca2aa4d755/integration/source/scripts/validate-pilot.mjs",
+      "bytes": 35160,
+      "sha256": "7570968a9635ed95c0386bcca1116672a3a670a9329fc4019c3267b072928c62",
+      "matches_expected": true
+    },
+    {
+      "record_location": "/final_validation/unchanged_implementation/1",
+      "recorded_path": "source/scripts/scripture.mjs",
+      "sha256_expected": "d090114eecbec53138aaa3924ea74702c20856df59f349ff10689c2d0e6cf6b9",
+      "actual_path": "/workspace/scratch/91ca2aa4d755/integration/source/scripts/scripture.mjs",
+      "bytes": 1112,
+      "sha256": "d090114eecbec53138aaa3924ea74702c20856df59f349ff10689c2d0e6cf6b9",
+      "matches_expected": true
+    },
+    {
+      "record_location": "/final_validation/unchanged_implementation/2",
+      "recorded_path": "assets/app.js",
+      "sha256_expected": "d1272a6f1bf2013af78d3c5514268b4c5cac4285f84e3f878beb4ae9e731068c",
+      "actual_path": "/workspace/scratch/91ca2aa4d755/integration/assets/app.js",
+      "bytes": 7180,
+      "sha256": "d1272a6f1bf2013af78d3c5514268b4c5cac4285f84e3f878beb4ae9e731068c",
+      "matches_expected": true
+    },
+    {
+      "record_location": "/preservation/complete_final_snapshot",
+      "recorded_path": "snapshot-final-manifest.json",
+      "sha256_expected": "41dab897f3d659fa1b9fd7c42eb54cb67e48ddd403bba72cfed0d10e1b05092a",
+      "actual_path": "/workspace/scratch/91ca2aa4d755/reviewer-evidence/snapshot-final-manifest.json",
+      "bytes": 3323,
+      "sha256": "41dab897f3d659fa1b9fd7c42eb54cb67e48ddd403bba72cfed0d10e1b05092a",
+      "matches_expected": true
+    },
+    {
+      "record_location": "/preservation/initial_complete_candidate_snapshot",
+      "recorded_path": "snapshot-initial-nine-manifest.json",
+      "sha256_expected": "8f67a777a5357f8cb81b193f99e75fd6df6bdcd5b74e8d08a46de498e6376b0d",
+      "actual_path": "/workspace/scratch/91ca2aa4d755/reviewer-evidence/snapshot-initial-nine-manifest.json",
+      "bytes": 3330,
+      "sha256": "8f67a777a5357f8cb81b193f99e75fd6df6bdcd5b74e8d08a46de498e6376b0d",
+      "matches_expected": true
+    }
+  ]
+}

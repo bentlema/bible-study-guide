@@ -1,0 +1,251 @@
+{
+  "reviewer": "/root/author",
+  "review_type": "Read-only independent review of coordinator-owned reader integration; not acceptance of this reviewer’s authored manuscripts.",
+  "candidate_commit": "d46f60e9874d1ca1308d359c4b907aba96e4042d",
+  "candidate_tree": "8b84f3fc6807b80aefc64019881afeef211a8550",
+  "immediate_prebuild_source_merge_parent": "dda2aa6003eae5d9658d002bf4fad5d78a2ef444",
+  "status": "PASS_STATIC_INTEGRATION_REVIEW_FRESH_RUNTIME_PENDING",
+  "reviewed_file_count": 14,
+  "reviewed_files": [
+    {
+      "path": "Exodus-Study.html",
+      "git_blob": "69c0970267e067b15004cee0dc8bf2f86c4209ad",
+      "bytes": 744460,
+      "sha256": "862cbf629468cd8048a614509df7fa7a994d6be333a8870a1a7951b5e20d66ca"
+    },
+    {
+      "path": "Genesis-Study.html",
+      "git_blob": "fb1359390b8f25f7ab6139b432228a10c25aa45c",
+      "bytes": 933989,
+      "sha256": "d528a953b0afbb43d61a656044d45584e1e913923a235e486c5a7bf93e557715"
+    },
+    {
+      "path": "Leviticus-Study.html",
+      "git_blob": "029a14eabf76bdd3391869fd05023977edb8c0a1",
+      "bytes": 669789,
+      "sha256": "578e77dbb572d973a59288639baa5282a0bc8084a55c2ef275b9baa01a6d6ffa"
+    },
+    {
+      "path": "README.html",
+      "git_blob": "69b19f6c3c8dd942cc33c3f7bd20ee9cc1b6f882",
+      "bytes": 13043,
+      "sha256": "606961c6890aaa5dd800322dbaa20179e285f35ae13f2c8f15cff624c56f02f2"
+    },
+    {
+      "path": "README.md",
+      "git_blob": "c1151c3d6957e009ead4e1d1901275cbfe447c74",
+      "bytes": 11489,
+      "sha256": "2d45d1a9fc8cf5df9b4fba4c869de2357f360f5db64fc061576d703b0df027d7"
+    },
+    {
+      "path": "assets/guide-data.js",
+      "git_blob": "98b7c0b058bbfbc121caaab4cfd65f7b5d981f8d",
+      "bytes": 665199,
+      "sha256": "0c7e9ad437f6d043fba789c8c035a593dc54bd72bdcd3249244981872cca0ccc"
+    },
+    {
+      "path": "docs/CHAPTER-STUDIES.md",
+      "git_blob": "6ff04aa975dc078b688a21126d2e65075cb2a43a",
+      "bytes": 26133,
+      "sha256": "cb2489cc53e76e97f6f7687472381500ebcd02e3b44ee1f4744808e0c1567d4c"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/reader.json",
+      "git_blob": "f2dda207eaadd4cfe2d33d5616efa55e7e47ae5c",
+      "bytes": 3135,
+      "sha256": "4e4260e80d0615dda737bc9fa7cc3b7ffced2d77a724a44ab174a990887fdd51"
+    },
+    {
+      "path": "index.html",
+      "git_blob": "b5e29743a9e0ab5072bbe613c6fab71fb285cd60",
+      "bytes": 6056993,
+      "sha256": "66a2e1633762ed56ccc988d67a082a61a9bcc525ff17e5eaf76a18a73fa4aa81"
+    },
+    {
+      "path": "manifest.json",
+      "git_blob": "3a61cdf70778a8a4d0d2fb325ff3674e7eb09bd7",
+      "bytes": 1167,
+      "sha256": "00c52bbe6962add14de4da4a31518e33947d46cf0b5068299f0ed7d9e8098cca"
+    },
+    {
+      "path": "source/data/books.json",
+      "git_blob": "fdf6e9bac763db7cccbbcfb2bed143defc9a5fb5",
+      "bytes": 18343,
+      "sha256": "86ede880ba18d6bce2800dc5f77697632626fe9251cfaacaec749c3253cb6281"
+    },
+    {
+      "path": "source/data/edition-config.json",
+      "git_blob": "c7a43538f22b5901d14ddfa7340bd3f681e37b65",
+      "bytes": 5177,
+      "sha256": "efbde05e5b6791fe408ed0a6b63d513a0f6712738be75bbb199e4a9069d06e72"
+    },
+    {
+      "path": "source/data/reading-plan.json",
+      "git_blob": "68815d1e6ed8d89ce240c95d808ef9bd1f6f5b2a",
+      "bytes": 31821,
+      "sha256": "a9e4da3d667a80f5fb458d115ee234fc29b2b93a4e2108011ef0297f5a42c19d"
+    },
+    {
+      "path": "source/scripts/tests/html-review.test.mjs",
+      "git_blob": "848297343605bb75bc5b1c50a27ea6c171f503ea",
+      "bytes": 5192,
+      "sha256": "709d118bdf266b39b33fbf22e74b6be23ee293bdffef60567ceba03d9a3b6077"
+    }
+  ],
+  "actual_inspection": [
+    "Read the complete focused README Markdown/HTML, chapter-index, configuration, books/reading-plan, manifest and selection-regression diffs.",
+    "Parsed exact before/after GUIDE_DATA values: only Samuel expanded_words/status and reading-plan commentary/count/next-action changed.",
+    "Compared the three existing illustrated volume changes as HTML tokens: only the next expansion book and Samuel study-count text changed.",
+    "Read exact candidate chapter openings, headings, source-note links, chapter index and navigation markup for 28–31; inspected root Contents/book/index anchors.",
+    "Read all of range reader.json, including actual absent runtime, zero sessions/screenshots, planned viewports distinguished from observed runs, accepted 25–28 status and separate gates.",
+    "Read unchanged builder selection/navigation/word-count logic relevant to the integration. No new test was written and no test suite was rerun by this reviewer."
+  ],
+  "actual_counts": {
+    "rendered_chapter_studies": 267,
+    "samuel_study_chapters": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31
+    ],
+    "explicit_samuel_selection": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31
+    ],
+    "canonical_samuel_chapters": 31,
+    "canonical_samuel_verses": 810,
+    "canonical_whole_bible_verses": 31102,
+    "illustrated_release_registered_studies": 117,
+    "unchanged_illustrated_registration": [
+      {
+        "book": "Genesis",
+        "count": 50
+      },
+      {
+        "book": "Exodus",
+        "count": 40
+      },
+      {
+        "book": "Leviticus",
+        "count": 27
+      }
+    ],
+    "figures": 300,
+    "approximate_study_words": 629180
+  },
+  "navigation_markup": {
+    "contents_target": "#1-samuel",
+    "book_study_index_target": "#1-samuel-chapter-index",
+    "new_index_entries": [
+      29,
+      30,
+      31
+    ],
+    "new_titles_match_accepted_source": true,
+    "new_complete_kjv_links": [
+      "1 Samuel 29",
+      "1 Samuel 30",
+      "1 Samuel 31"
+    ],
+    "boundary_28_to_29": true,
+    "boundary_29_to_28": true,
+    "chapter_30_previous_next": [
+      29,
+      31
+    ],
+    "chapter_31_previous": 30,
+    "chapter_31_next": null,
+    "new_studies_return_to_index": true,
+    "samuel_32_target_count": 0,
+    "second_samuel_study_ids": [],
+    "scope": "Static target markup only; no browser actions or runtime acceptance claimed."
+  },
+  "preserved_shared_behavior": {
+    "assets/style.css": true,
+    "assets/app.js": true,
+    "assets/kjv-data.js": true,
+    "source/scripts/build.mjs": true,
+    "source/scripts/expansion.mjs": true
+  },
+  "approximate_word_count_note": "The existing md.split(/\\s+/).length includes one terminal empty token per new manuscript: generated metadata rises by 10,169 while the three manuscript whitespace word counts total 10,166. The metadata is approximate and the longstanding builder behavior is unchanged.",
+  "initial_observations": [
+    {
+      "id": "INTEGRATION-OBS-001",
+      "observation": "Initially thought the generated next-book wording still said 1 Samuel.",
+      "cause": "Read baseline text from a very long HTML diff whose candidate side was truncated in tool output.",
+      "resolution": "Root identified the baseline/candidate distinction; reviewer then read exact candidate bytes and compared HTML token changes. All four generated readers correctly say the next book for detailed expansion is 2 Samuel. No change requested.",
+      "state": "RESOLVED_NO_DEFECT",
+      "actual_candidates": [
+        "index.html",
+        "Genesis-Study.html",
+        "Exodus-Study.html",
+        "Leviticus-Study.html"
+      ]
+    }
+  ],
+  "unresolved_findings": [],
+  "execution_note": "One initial read-only extraction attempted an unavailable bs4 import and stopped before examining files; subsequent standard-library extraction completed. No checkout edits, dependency installation or browser action occurred.",
+  "existing_selection_regression": "Root reports actual execution of the existing regression: 9/9 PASS. This reviewer inspected the changed expectation and full existing tests but did not rerun them.",
+  "remaining_gates": [
+    "Separate QA reviewer’s full static and preservation evidence.",
+    "Fresh actual published-checkout browser verification and independent inspection of every screenshot.",
+    "Final review of six coordinator continuity prefixes when provided."
+  ],
+  "source_acceptance_boundary": "The separate content reviewer owns the formal PASS for all nine source files at 2f160cc35f14ff568b09a102cf3d30c5106d7b75. This integration review does not substitute for that review or alter its frozen bytes."
+}

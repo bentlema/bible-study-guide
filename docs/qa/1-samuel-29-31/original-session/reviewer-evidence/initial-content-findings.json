@@ -1,0 +1,25 @@
+{
+  "reviewer": "/root/content_review",
+  "author": "/root/author",
+  "recorded_at_utc": "2026-12-09T00:16:49.427489+00:00",
+  "status": "OPEN \u2014 incremental actual review; full nine-file acceptance pending",
+  "reviewed_snapshots": [
+    "initial-29-manifest.json"
+  ],
+  "findings": [
+    {
+      "id": "1SA-29-31-CONTENT-001",
+      "severity": "minor",
+      "path": "source/1-samuel-chapters/29.md",
+      "location": "Difficult passages and reading cautions \u2014 Was David really upright?",
+      "original_text": "The preceding chapter's misleading reports are part of the evidence the reader possesses.",
+      "finding": "The literal preceding chapter is28, while David\u2019s misleading raid reports occur in27:10\u201312. The manuscript otherwise cites and explains27 correctly, so this is an inaccurate relative locator, not a disputed interpretation.",
+      "requested_correction": "Identify the earlier reports in chapter27 explicitly.",
+      "scripture_checked": [
+        "1 Samuel 27:10-12",
+        "1 Samuel 28:1-25"
+      ],
+      "disposition": "open"
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "reviewer": "/root/content_review",
+  "stage": "final",
+  "snapshot_at_utc": "2026-12-09T00:26:19.924075+00:00",
+  "read_status": "Captured for actual review; content verdict recorded separately after reading.",
+  "commit": "2f160cc35f14ff568b09a102cf3d30c5106d7b75",
+  "tree": "0578ec105b1f6e2a78169e35c846b77ecb3aa9a4",
+  "parents": [
+    "2e48c868d5c781675ef7b78156ca6579c0652151"
+  ],
+  "source_worktree": "/workspace/scratch/91ca2aa4d755/content-review",
+  "files": [
+    {
+      "path": "source/1-samuel-chapters/29.md",
+      "bytes": 19071,
+      "sha256": "c5215b45a398bb500c54639c11d65dad3929c0214456174e28650f6aeedbb28b",
+      "git_blob": "d9235affe4b6d996e13dc42bd463b610fb936d90"
+    },
+    {
+      "path": "source/1-samuel-chapters/30.md",
+      "bytes": 23260,
+      "sha256": "66f55ba03161526f42f7d562ba646fe3d416d461c68fc68fe4c4826e49d1e4fb",
+      "git_blob": "b13c8ca5a3ff766f43f1fc8e3678167ca99da36d"
+    },
+    {
+      "path": "source/1-samuel-chapters/31.md",
+      "bytes": 21512,
+      "sha256": "b8bd017c3796f7120170a2f3332439ce4e578c282474d11ed9357c58d2842910",
+      "git_blob": "bf51ae56d45346c29bc682b0a90483a65f227372"
+    },
+    {
+      "path": "source/data/1-samuel-audit-29-31.json",
+      "bytes": 21745,
+      "sha256": "a1259f2775e2e05f4dab0a4098befc643d02ad058fb0bc7e2ff1f732fcb6f132",
+      "git_blob": "093ec4ab8407a19359d399f3fb78a12f91d432fb"
+    },
+    {
+      "path": "source/data/research-1-samuel-29-31.json",
+      "bytes": 6106,
+      "sha256": "7aefcb904cb0a5867bfe82bad92e19a8c21a8aa9daaebb8b1bb22beba404f75e",
+      "git_blob": "affe1abd42cf9e32588deef4eea6c614635c1fbe"
+    },
+    {
+      "path": "source/data/prophecy-1-samuel-29-31.json",
+      "bytes": 8395,
+      "sha256": "2813797b470d556a2fcd18dee73ad91046b7baa247fdecdeba34b5b714bd2eee",
+      "git_blob": "9a63f3b9aecafce9983d8357814889d2f7558f1c"
+    },
+    {
+      "path": "source/data/artwork-plan-1-samuel-29-31.json",
+      "bytes": 7260,
+      "sha256": "d4b05ead9b91182b2c5ce67e3da7ee1a4285544865bbe3d2b8c095d5aa35c6df",
+      "git_blob": "0633257af4b6c1e50da015a245765a2a49b6a2ec"
+    },
+    {
+      "path": "source/data/visuals-1-samuel-29-31.json",
+      "bytes": 4755,
+      "sha256": "faa570fa900d0b2f669e216e55b5a23e6cfcf04bb1e9f038abccb451489920ca",
+      "git_blob": "56cd9ec07ebc3f0a62280ad752af165424b7ddf9"
+    },
+    {
+      "path": "docs/handoffs/09-1-samuel.md",
+      "bytes": 96788,
+      "sha256": "841e947618c5accb09241dd37c7e36e3058a501b1c5215b9ce0cc30687ea0870",
+      "git_blob": "478449039dcf1e4bb382031cd0e286142530c2a9"
+    }
+  ],
+  "exact_changed_paths": [
+    "docs/handoffs/09-1-samuel.md",
+    "source/1-samuel-chapters/29.md",
+    "source/1-samuel-chapters/30.md",
+    "source/1-samuel-chapters/31.md",
+    "source/data/1-samuel-audit-29-31.json",
+    "source/data/artwork-plan-1-samuel-29-31.json",
+    "source/data/prophecy-1-samuel-29-31.json",
+    "source/data/research-1-samuel-29-31.json",
+    "source/data/visuals-1-samuel-29-31.json"
+  ],
+  "baseline_unowned_paths_preserved": 1881,
+  "baseline_complete_tree_entries": 1882,
+  "candidate_complete_tree_entries": 1890,
+  "handoff_suffix": {
+    "bytes": 81453,
+    "sha256": "8daa5099a7661ceca4f02e4dcfc6e68dc11efdc7a2e3116938359b266866530e",
+    "exact_suffix_preserved": true,
+    "new_prefix_bytes": 15335
+  }
+}

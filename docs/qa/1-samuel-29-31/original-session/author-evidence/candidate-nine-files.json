@@ -1,0 +1,71 @@
+{
+  "source_commit": "2e48c868d5c781675ef7b78156ca6579c0652151",
+  "source_tree": "b4364e797be23afb197cb620e5645a30d161405d",
+  "author": "/root/author",
+  "reviewer": "/root/content_review",
+  "status": "Nine-file candidate for actual separate review; not a reviewer acceptance.",
+  "files": [
+    {
+      "path": "source/1-samuel-chapters/29.md",
+      "bytes": 19071,
+      "git_blob": "d9235affe4b6d996e13dc42bd463b610fb936d90",
+      "sha256": "c5215b45a398bb500c54639c11d65dad3929c0214456174e28650f6aeedbb28b"
+    },
+    {
+      "path": "source/1-samuel-chapters/30.md",
+      "bytes": 23260,
+      "git_blob": "b13c8ca5a3ff766f43f1fc8e3678167ca99da36d",
+      "sha256": "66f55ba03161526f42f7d562ba646fe3d416d461c68fc68fe4c4826e49d1e4fb"
+    },
+    {
+      "path": "source/1-samuel-chapters/31.md",
+      "bytes": 21512,
+      "git_blob": "bf51ae56d45346c29bc682b0a90483a65f227372",
+      "sha256": "b8bd017c3796f7120170a2f3332439ce4e578c282474d11ed9357c58d2842910"
+    },
+    {
+      "path": "source/data/1-samuel-audit-29-31.json",
+      "bytes": 21742,
+      "git_blob": "19b4297d6541889f8fde4f9b17119bf039832197",
+      "sha256": "22634a163d0dda38ac14beae7521fe4f79819a4d862c257f24958940df3c185a"
+    },
+    {
+      "path": "source/data/research-1-samuel-29-31.json",
+      "bytes": 6106,
+      "git_blob": "affe1abd42cf9e32588deef4eea6c614635c1fbe",
+      "sha256": "7aefcb904cb0a5867bfe82bad92e19a8c21a8aa9daaebb8b1bb22beba404f75e"
+    },
+    {
+      "path": "source/data/prophecy-1-samuel-29-31.json",
+      "bytes": 8395,
+      "git_blob": "9a63f3b9aecafce9983d8357814889d2f7558f1c",
+      "sha256": "2813797b470d556a2fcd18dee73ad91046b7baa247fdecdeba34b5b714bd2eee"
+    },
+    {
+      "path": "source/data/artwork-plan-1-samuel-29-31.json",
+      "bytes": 7260,
+      "git_blob": "0633257af4b6c1e50da015a245765a2a49b6a2ec",
+      "sha256": "d4b05ead9b91182b2c5ce67e3da7ee1a4285544865bbe3d2b8c095d5aa35c6df"
+    },
+    {
+      "path": "source/data/visuals-1-samuel-29-31.json",
+      "bytes": 4755,
+      "git_blob": "56cd9ec07ebc3f0a62280ad752af165424b7ddf9",
+      "sha256": "faa570fa900d0b2f669e216e55b5a23e6cfcf04bb1e9f038abccb451489920ca"
+    },
+    {
+      "path": "docs/handoffs/09-1-samuel.md",
+      "bytes": 96785,
+      "git_blob": "5fb7682a00aa91a9b98fd420872cfd705aabbd39",
+      "sha256": "88a702ae5986bc60232760f379f473e47677f819d6af17c012eb14d326c653ec"
+    }
+  ],
+  "old_handoff_suffix": {
+    "bytes": 81453,
+    "sha256": "8daa5099a7661ceca4f02e4dcfc6e68dc11efdc7a2e3116938359b266866530e"
+  },
+  "source_kjv_sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5",
+  "reading_output_sha256": "7e954df5602c0ff61b24efdcadbbb149f59df890165b9e3e063a1e7efe3448d0",
+  "source_manuscript_count": 267,
+  "samuel_manuscript_count": 31
+}
