@@ -1,0 +1,241 @@
+{
+  "schema": 1,
+  "reviewer": "/root/implementation_review",
+  "reviewed_utc": "2026-12-09T14:03:38.655833+00:00",
+  "status": "PASS_INDEPENDENT_QA_CODE_REVIEW_ONLY",
+  "candidate_head": "1b492690752eb139ba01cb37909f4ae5244779b6",
+  "candidate_tree": "1113ef7821d50f821d9f906316f0904976eafc70",
+  "complete_read_files": [
+    {
+      "path": "docs/qa/2-samuel-05-08/capture-samuel-chart.mjs",
+      "bytes": 7641,
+      "sha256": "ea813191694e5c2afe3cfafeaa06cb752d91ee0fb99791d455327e1e7ec80137",
+      "git_blob": "63b639936e94b66ac506f92da3a89a69cd7efbfc"
+    },
+    {
+      "path": "docs/qa/2-samuel-05-08/check-offline.mjs",
+      "bytes": 24905,
+      "sha256": "1d54c06f4260ed7daf3745c27d3644516ef91f75c786159dacc9f44c6630c85a",
+      "git_blob": "fdecf5555ba1e332796792612e6003def89898c2"
+    },
+    {
+      "path": "docs/qa/2-samuel-05-08/check-source-to-html.mjs",
+      "bytes": 9170,
+      "sha256": "4f9e783505b1b22a477ff0dbd21782a13e4852c59600634811dc9592e2b05c58",
+      "git_blob": "8f583f58ffb91382fd4dde4e8313201a328b034b"
+    },
+    {
+      "path": "docs/qa/2-samuel-05-08/check-static-reader.mjs",
+      "bytes": 9138,
+      "sha256": "446ad518771fd4f10de2fb014297d68c5f8da6098d017287449d76c482b9a8f2",
+      "git_blob": "870730fbfa933d47d146d7e68d35aa6ff17cdc1b"
+    },
+    {
+      "path": "docs/qa/2-samuel-05-08/coordinator-ownership-before-editing.json",
+      "bytes": 1401,
+      "sha256": "f06e623ba7d60dad8b304f4a410abc0bb7721ef0ca2ff5f2f26f61c2e49cb7a0",
+      "git_blob": "be39112ba2d56f336a5d58f4b386dd21b7b80965"
+    },
+    {
+      "path": "docs/qa/2-samuel-05-08/ownership-before-editing.json",
+      "bytes": 1214,
+      "sha256": "39a926aa273dcf5728d40f608f998fc731c4d0e85eb810cd4bcf8d063755b560",
+      "git_blob": "b26de6acb902f45fbcb5f59acf0cf0a3caa83b20"
+    },
+    {
+      "path": "docs/qa/2-samuel-05-08/qa-preparation.json",
+      "bytes": 2024,
+      "sha256": "a2723a3390a19fae01fa5a1da8e91ff2dbfc1a669a6734a8dbfc7dae34fd24d8",
+      "git_blob": "47af662f945d7b96dbc5e099cb9af79fc8f04706"
+    },
+    {
+      "path": "docs/qa/2-samuel-05-08/run-macos-offline.mjs",
+      "bytes": 14027,
+      "sha256": "12558c9b168285c3dcf8c7ec68d83bad1d96fc985992b02b0159b64d948341be",
+      "git_blob": "e0c5b0394f33bb686c63fe6d9bb5111e601f0984"
+    },
+    {
+      "path": "docs/qa/2-samuel-05-08/static-reader-parser.py",
+      "bytes": 6958,
+      "sha256": "34ace5606f03359b9838a9958aced1ff9ce64f52f3fb230e79fa5114fc298c14",
+      "git_blob": "ff71670981acb22e1a13f1eb655ae29c8c0535af"
+    },
+    {
+      "path": "docs/qa/2-samuel-05-08/verify-samuel-reader.mjs",
+      "bytes": 21084,
+      "sha256": "7e5de9d033d8e138363fc787bd6505024916b3d2a03a37f413e904ef639f3274",
+      "git_blob": "acb5ec77c2fe0c7379d6f742aa15a04476664eec"
+    }
+  ],
+  "checks": [
+    {
+      "id": "QA-01",
+      "status": "PASS_CODE_REVIEW",
+      "scope": "Seven complete scripts personally read; all derivative changes compared with originals",
+      "basis": "Full run-macos, verify-samuel, check-source-to-html, check-offline, capture-samuel-chart, check-static-reader and static-reader-parser; old/new unified diff; identities bound in snapshot."
+    },
+    {
+      "id": "QA-02",
+      "status": "PASS_CODE_REVIEW",
+      "scope": "Declared ownership is confined to assigned source, working-reader outputs, additive continuity and new-range QA",
+      "basis": "Two ownership records use d7c1d5a0aedb266734b08cc573d65a3f47197a37 and exclude all previous source/QA/assets. Book handoff is author-owned with complete suffix preservation."
+    },
+    {
+      "id": "QA-03",
+      "status": "PASS_CODE_REVIEW",
+      "scope": "Author, independent content review, coordinator and this code/publication reviewer are distinct",
+      "basis": "Ownership identifies /root/book_author, /root/content_review, /root and /root/implementation_review. No independent review role is assigned to the author for their own manuscripts."
+    },
+    {
+      "id": "QA-04",
+      "status": "PASS_CODE_REVIEW",
+      "scope": "Old QA files remain exact; preparation provenance matches actual bytes",
+      "basis": "Seven old source SHA-256 values and seven new SHA-256 values verified; old bytes equal actual starting-main Git blobs. New chart-capture copy is intentionally byte-identical."
+    },
+    {
+      "id": "QA-05",
+      "status": "PASS_CODE_REVIEW",
+      "scope": "Mac runner requires exact published commit syntax, existing Chrome and Node24; fresh output only",
+      "basis": "40-hex input, platform darwin, Node major24, executable access and Chrome basename, nonexistent run directory, exact self-byte comparison with published committed runner."
+    },
+    {
+      "id": "QA-06",
+      "status": "PASS_CODE_REVIEW",
+      "scope": "Published checkout and baseline are fresh, clean and never rebuilt",
+      "basis": "clone --no-checkout, detached exact published commit, starting-main baseline worktree, clean tracked state before/after, no build command; supplied published commit must be an origin/main ancestor."
+    },
+    {
+      "id": "QA-07",
+      "status": "PASS_CODE_REVIEW",
+      "scope": "Dependency setup is separate from tested checkouts and cannot install a browser",
+      "basis": "Copied exact package/lock into external runtime; npm ci --ignore-scripts with PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD=1; existing Chrome explicitly selected."
+    },
+    {
+      "id": "QA-08",
+      "status": "PASS_CODE_REVIEW",
+      "scope": "Failure and capture evidence remain review-pending and preserved",
+      "basis": "run() now retains stdout and stderr for all nine run-wrapped stages; records status/signal/spawn error; failure exits without retry and finally packages available evidence. Helper Git introspections and archive subprocess are not individually logged by run()."
+    },
+    {
+      "id": "QA-09",
+      "status": "PASS_CODE_REVIEW",
+      "scope": "Runtime operator/provenance is distinguished from author and independent reviewer",
+      "basis": "Reports record script_author, execution_operator, actual Browser.getVersion, browser version/product/platform, tested head/tree and pending separate evidence/screenshot review. Runner checks component agreement."
+    },
+    {
+      "id": "QA-10",
+      "status": "PASS_CODE_REVIEW",
+      "scope": "Source-to-HTML compares exactly275 complete article texts",
+      "basis": "Expected count and actual article count must equal275, all275 normalized texts must match, duplicate/missing/unexpected IDs reject; generated wrappers only are excluded. This does not assert theological correctness."
+    },
+    {
+      "id": "QA-11",
+      "status": "PASS_CODE_REVIEW",
+      "scope": "All material loaded by source-note transform is identity-bound",
+      "basis": "Both source-to-html and static checker hash matching research/artwork-plan/visuals range families, every selected manuscript and shared parser/build/config inputs."
+    },
+    {
+      "id": "QA-12",
+      "status": "PASS_CODE_REVIEW",
+      "scope": "Canonical, working-study and illustrated-release counts stay distinct",
+      "basis": "Static and Samuel checks expect275 working studies, explicit1..8 selection,8-of24 visible/book/plan metadata,24 canonical chapters/695 verses, and117 illustrated registrations; 2 Samuel stays outside expanded_books."
+    },
+    {
+      "id": "QA-13",
+      "status": "PASS_CODE_REVIEW",
+      "scope": "Both indexes and title mappings checked",
+      "basis": "Static and runtime index tests compare exactly1..8 ordered targets/titles with actual sources; overview jump and root visible count are checked."
+    },
+    {
+      "id": "QA-14",
+      "status": "PASS_CODE_REVIEW",
+      "scope": "New5\u20138 study/KJV/index routes are actually coded for both required viewports",
+      "basis": "newRange=[5,6,7,8], correct link index chapter-1, expected h2/data attributes, eight questions, exact modal verse text, dialog fit and return; separate1440\u00d71000/390\u00d7844 offline contexts."
+    },
+    {
+      "id": "QA-15",
+      "status": "PASS_CODE_REVIEW",
+      "scope": "Both Samuel book boundary clicks are retained",
+      "basis": "2 Samuel1\u21921 Samuel31 and reverse actual click assertions plus separate named arrival/footer captures."
+    },
+    {
+      "id": "QA-16",
+      "status": "PASS_CODE_REVIEW",
+      "scope": "New4\u21945 boundary and5\u21926\u21927\u21928 stop are explicitly exercised",
+      "basis": "Actual5\u21924\u21925 clicks, assertions and separately named boundary screenshots; actual forward clicks6,7,8; no study9/link or1 Samuel32; static targets confirm expected all1..8 navigation."
+    },
+    {
+      "id": "QA-17",
+      "status": "PASS_CODE_REVIEW",
+      "scope": "All24 canonical2 Samuel chapters remain exercised independently of study coverage",
+      "basis": "Selector exactly1..24; each chapter complete text compared against immutable-preserved KJV_DATA; prior1 Samuel routes remain covered in general document harness."
+    },
+    {
+      "id": "QA-18",
+      "status": "PASS_CODE_REVIEW",
+      "scope": "Baseline preservation includes accepted1\u20134 and all old reports/QA/assets",
+      "basis": "Samuel/static checks compare accepted1..4 manuscript bytes; owner runner compares every non-owned baseline Git blob/mode and requires all baseline paths present; old QA and fragments are not on allowed-change list."
+    },
+    {
+      "id": "QA-19",
+      "status": "PASS_CODE_REVIEW",
+      "scope": "Seven historical suffixes checked including entire old book handoff",
+      "basis": "Exact byte suffix compare for context,status,workflow,priority,plan,coordinator handoff and10-2-samuel.md; immutable Windows-1252 corpus SHA fixed; reject chapter09 source."
+    },
+    {
+      "id": "QA-20",
+      "status": "PASS_CODE_REVIEW",
+      "scope": "Owner evidence binds every final file and runtime input union",
+      "basis": "Recomputed disk Git blob plus SHA-256/size for all published paths; input union incorporates direct inputs, reading assets, documents, preserved files, print current inputs and captured-image identities. No static-union count is mislabeled runtime."
+    },
+    {
+      "id": "QA-21",
+      "status": "PASS_CODE_REVIEW",
+      "scope": "Chart checks distinguish geometry, programmatic reach and actual keyboard panning",
+      "basis": "All SVG placements: 1.3width/height, focusable frame, within-page and programmatic right-edge reach. Actual keyboard panning is selected2 Samuel outline only. Separate initial/right captures remain reproducible programmatic visual evidence."
+    },
+    {
+      "id": "QA-22",
+      "status": "PASS_CODE_REVIEW",
+      "scope": "Print checks preserve ordinary dimensions without PDF claim",
+      "basis": "Five existing HTML documents compare every SVG src,width,height with starting-main baseline under print media; no new chart is assumed produced; no PDF generation or physical print claim."
+    },
+    {
+      "id": "QA-23",
+      "status": "PASS_CODE_REVIEW",
+      "scope": "Resources, errors and layout evidence have actual runtime gates",
+      "basis": "Seven documents check all images/five font faces, no external attempts/failed requests/script/console errors, document widths at both viewports and normal decode/fonts/double-rAF before screenshots. Static resource existence is expressly different."
+    },
+    {
+      "id": "QA-24",
+      "status": "PASS_CODE_REVIEW",
+      "scope": "New-range gates remain false until actual evidence acceptance",
+      "basis": "Ownership has reader_runtime_accepted:false and milestone_complete:false; machine runner status remains MACHINE_CHECKS_PASSED_REVIEW_PENDING, never final acceptance; no browser launched here."
+    },
+    {
+      "id": "QA-25",
+      "status": "PASS_CODE_REVIEW",
+      "scope": "Planned integration remains narrow and is not pre-accepted",
+      "basis": "Only explicit2 Samuel selection and existing regression expectation require source changes; build/expansion/chart/Scripture implementations are unchanged at this QA checkpoint. Actual later config/test diff, generated output, full preservation, static execution and publication must be reviewed separately."
+    }
+  ],
+  "findings": [],
+  "blocking_findings": 0,
+  "unresolved_findings": 0,
+  "executed_checks": "Six node --check syntax parses; one Python ast.parse; seven old/new hash/provenance comparisons; clean detached checkout verification. See syntax-and-provenance.json. No browser/static-reader execution.",
+  "planned_screenshot_inventory_if_all_stages_succeed": {
+    "samuel": 28,
+    "charts": 4,
+    "general_documents": 31,
+    "total": 63,
+    "status": "Code-path expectation only; actual future files/reports govern acceptance."
+  },
+  "limits": [
+    "This accepts the exact prepared QA code only, not a reader output, manuscript, browser run, screenshot or publication.",
+    "The unchanged historical1\u20134 acceptance is not reopened.",
+    "Nine run-wrapped stage stdout/stderr pairs are retained; not every internal helper subprocess has a separate log.",
+    "Later integration/config/test edits and generated files require separate exact review before publication."
+  ],
+  "input_snapshot": "qa-initial/snapshot/",
+  "syntax_receipt_sha256": "0e23c8811b988dfabbfd8d6d282afc965e4b8bc969e4d25eeb1e776610622e19"
+}

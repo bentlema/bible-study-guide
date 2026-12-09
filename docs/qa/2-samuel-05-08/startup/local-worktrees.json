@@ -1,0 +1,326 @@
+[
+  {
+    "path": "/workspace/scratch/5cd06442da51/publication-review/published-task",
+    "identity": {
+      "command": [
+        "git",
+        "rev-parse",
+        "HEAD",
+        "HEAD^{tree}"
+      ],
+      "returncode": 0,
+      "stdout": "2fc5e06f814ae41c993c2de2f39412d7e6f10ba2\n45c941d7651483ea675ec83479b8ba5ac054fe89\n",
+      "stderr": ""
+    },
+    "status": {
+      "command": [
+        "git",
+        "status",
+        "--short",
+        "--branch"
+      ],
+      "returncode": 0,
+      "stdout": "## HEAD (no branch)\n",
+      "stderr": ""
+    },
+    "worktrees": {
+      "command": [
+        "git",
+        "worktree",
+        "list",
+        "--porcelain"
+      ],
+      "returncode": 0,
+      "stdout": "worktree /workspace/scratch/5cd06442da51/publication-review/published-task\nHEAD 2fc5e06f814ae41c993c2de2f39412d7e6f10ba2\ndetached\n\nworktree /workspace/scratch/5cd06442da51/publication-review/baseline\nHEAD f1a723ff4bd0ed6caa1121b223064d4b63d90931\ndetached\n\nworktree /workspace/scratch/5cd06442da51/publication-review/published-main\nHEAD 3452183925235f4c160c3a37341f3c6bf4c94049\ndetached\n\n",
+      "stderr": ""
+    }
+  },
+  {
+    "path": "/workspace/scratch/5cd06442da51/publication-review/baseline",
+    "identity": {
+      "command": [
+        "git",
+        "rev-parse",
+        "HEAD",
+        "HEAD^{tree}"
+      ],
+      "returncode": 0,
+      "stdout": "f1a723ff4bd0ed6caa1121b223064d4b63d90931\n5af5f3d1157a9feef759e93046a7e6695fb7d48f\n",
+      "stderr": ""
+    },
+    "status": {
+      "command": [
+        "git",
+        "status",
+        "--short",
+        "--branch"
+      ],
+      "returncode": 0,
+      "stdout": "## HEAD (no branch)\n",
+      "stderr": ""
+    },
+    "worktrees": {
+      "command": [
+        "git",
+        "worktree",
+        "list",
+        "--porcelain"
+      ],
+      "returncode": 0,
+      "stdout": "worktree /workspace/scratch/5cd06442da51/publication-review/published-task\nHEAD 2fc5e06f814ae41c993c2de2f39412d7e6f10ba2\ndetached\n\nworktree /workspace/scratch/5cd06442da51/publication-review/baseline\nHEAD f1a723ff4bd0ed6caa1121b223064d4b63d90931\ndetached\n\nworktree /workspace/scratch/5cd06442da51/publication-review/published-main\nHEAD 3452183925235f4c160c3a37341f3c6bf4c94049\ndetached\n\n",
+      "stderr": ""
+    }
+  },
+  {
+    "path": "/workspace/scratch/5cd06442da51/publication-review/published-main",
+    "identity": {
+      "command": [
+        "git",
+        "rev-parse",
+        "HEAD",
+        "HEAD^{tree}"
+      ],
+      "returncode": 0,
+      "stdout": "3452183925235f4c160c3a37341f3c6bf4c94049\n45c941d7651483ea675ec83479b8ba5ac054fe89\n",
+      "stderr": ""
+    },
+    "status": {
+      "command": [
+        "git",
+        "status",
+        "--short",
+        "--branch"
+      ],
+      "returncode": 0,
+      "stdout": "## HEAD (no branch)\n",
+      "stderr": ""
+    },
+    "worktrees": {
+      "command": [
+        "git",
+        "worktree",
+        "list",
+        "--porcelain"
+      ],
+      "returncode": 0,
+      "stdout": "worktree /workspace/scratch/5cd06442da51/publication-review/published-task\nHEAD 2fc5e06f814ae41c993c2de2f39412d7e6f10ba2\ndetached\n\nworktree /workspace/scratch/5cd06442da51/publication-review/baseline\nHEAD f1a723ff4bd0ed6caa1121b223064d4b63d90931\ndetached\n\nworktree /workspace/scratch/5cd06442da51/publication-review/published-main\nHEAD 3452183925235f4c160c3a37341f3c6bf4c94049\ndetached\n\n",
+      "stderr": ""
+    }
+  },
+  {
+    "path": "/workspace/scratch/5cd06442da51/bible-study-guide",
+    "identity": {
+      "command": [
+        "git",
+        "rev-parse",
+        "HEAD",
+        "HEAD^{tree}"
+      ],
+      "returncode": 128,
+      "stdout": "",
+      "stderr": "fatal: gitfile does not point to a valid repository: /workspace/scratch/5cd06442da51/bible-study-guide/.git\n"
+    },
+    "status": {
+      "command": [
+        "git",
+        "status",
+        "--short",
+        "--branch"
+      ],
+      "returncode": 128,
+      "stdout": "",
+      "stderr": "fatal: gitfile does not point to a valid repository: /workspace/scratch/5cd06442da51/bible-study-guide/.git\n"
+    },
+    "worktrees": {
+      "command": [
+        "git",
+        "worktree",
+        "list",
+        "--porcelain"
+      ],
+      "returncode": 128,
+      "stdout": "",
+      "stderr": "fatal: gitfile does not point to a valid repository: /workspace/scratch/5cd06442da51/bible-study-guide/.git\n"
+    }
+  },
+  {
+    "path": "/workspace/scratch/236973f7b4e1/acceptance-repo",
+    "identity": {
+      "command": [
+        "git",
+        "rev-parse",
+        "HEAD",
+        "HEAD^{tree}"
+      ],
+      "returncode": 0,
+      "stdout": "caebe97fe4781f3f87787b14af42b6ac33a46c56\nd404756c213b7434fe916d6fbe2b6aff3b429ad5\n",
+      "stderr": ""
+    },
+    "status": {
+      "command": [
+        "git",
+        "status",
+        "--short",
+        "--branch"
+      ],
+      "returncode": 0,
+      "stdout": "## acceptance/2-samuel-01-04-owner-run\n",
+      "stderr": ""
+    },
+    "worktrees": {
+      "command": [
+        "git",
+        "worktree",
+        "list",
+        "--porcelain"
+      ],
+      "returncode": 0,
+      "stdout": "worktree /workspace/scratch/236973f7b4e1/acceptance-repo\nHEAD caebe97fe4781f3f87787b14af42b6ac33a46c56\nbranch refs/heads/acceptance/2-samuel-01-04-owner-run\n\n",
+      "stderr": ""
+    }
+  },
+  {
+    "path": "/workspace/scratch/236973f7b4e1/publication-review/actual-main-checkout",
+    "identity": {
+      "command": [
+        "git",
+        "rev-parse",
+        "HEAD",
+        "HEAD^{tree}"
+      ],
+      "returncode": 0,
+      "stdout": "d7c1d5a0aedb266734b08cc573d65a3f47197a37\nd404756c213b7434fe916d6fbe2b6aff3b429ad5\n",
+      "stderr": ""
+    },
+    "status": {
+      "command": [
+        "git",
+        "status",
+        "--short",
+        "--branch"
+      ],
+      "returncode": 0,
+      "stdout": "## HEAD (no branch)\n",
+      "stderr": ""
+    },
+    "worktrees": {
+      "command": [
+        "git",
+        "worktree",
+        "list",
+        "--porcelain"
+      ],
+      "returncode": 0,
+      "stdout": "worktree /workspace/scratch/236973f7b4e1/publication-review/actual-main-checkout\nHEAD d7c1d5a0aedb266734b08cc573d65a3f47197a37\ndetached\n\n",
+      "stderr": ""
+    }
+  },
+  {
+    "path": "/workspace/scratch/236973f7b4e1/publication-review/actual-task-checkout",
+    "identity": {
+      "command": [
+        "git",
+        "rev-parse",
+        "HEAD",
+        "HEAD^{tree}"
+      ],
+      "returncode": 0,
+      "stdout": "d3effdf920949a73b845407d941260f527b3624d\nd404756c213b7434fe916d6fbe2b6aff3b429ad5\n",
+      "stderr": ""
+    },
+    "status": {
+      "command": [
+        "git",
+        "status",
+        "--short",
+        "--branch"
+      ],
+      "returncode": 0,
+      "stdout": "## HEAD (no branch)\n",
+      "stderr": ""
+    },
+    "worktrees": {
+      "command": [
+        "git",
+        "worktree",
+        "list",
+        "--porcelain"
+      ],
+      "returncode": 0,
+      "stdout": "worktree /workspace/scratch/236973f7b4e1/publication-review/actual-task-checkout\nHEAD d3effdf920949a73b845407d941260f527b3624d\ndetached\n\n",
+      "stderr": ""
+    }
+  },
+  {
+    "path": "/workspace/scratch/bee9e653baae/author-2-samuel-05-08",
+    "identity": {
+      "command": [
+        "git",
+        "rev-parse",
+        "HEAD",
+        "HEAD^{tree}"
+      ],
+      "returncode": 0,
+      "stdout": "d7c1d5a0aedb266734b08cc573d65a3f47197a37\nd404756c213b7434fe916d6fbe2b6aff3b429ad5\n",
+      "stderr": ""
+    },
+    "status": {
+      "command": [
+        "git",
+        "status",
+        "--short",
+        "--branch"
+      ],
+      "returncode": 0,
+      "stdout": "## book/2-samuel-05-08\n",
+      "stderr": ""
+    },
+    "worktrees": {
+      "command": [
+        "git",
+        "worktree",
+        "list",
+        "--porcelain"
+      ],
+      "returncode": 0,
+      "stdout": "worktree /workspace/scratch/bee9e653baae/bible-study-guide\nHEAD d7c1d5a0aedb266734b08cc573d65a3f47197a37\nbranch refs/heads/integration/2-samuel-05-08\n\nworktree /workspace/scratch/bee9e653baae/author-2-samuel-05-08\nHEAD d7c1d5a0aedb266734b08cc573d65a3f47197a37\nbranch refs/heads/book/2-samuel-05-08\n\n",
+      "stderr": ""
+    }
+  },
+  {
+    "path": "/workspace/scratch/bee9e653baae/bible-study-guide",
+    "identity": {
+      "command": [
+        "git",
+        "rev-parse",
+        "HEAD",
+        "HEAD^{tree}"
+      ],
+      "returncode": 0,
+      "stdout": "d7c1d5a0aedb266734b08cc573d65a3f47197a37\nd404756c213b7434fe916d6fbe2b6aff3b429ad5\n",
+      "stderr": ""
+    },
+    "status": {
+      "command": [
+        "git",
+        "status",
+        "--short",
+        "--branch"
+      ],
+      "returncode": 0,
+      "stdout": "## integration/2-samuel-05-08...origin/main\n",
+      "stderr": ""
+    },
+    "worktrees": {
+      "command": [
+        "git",
+        "worktree",
+        "list",
+        "--porcelain"
+      ],
+      "returncode": 0,
+      "stdout": "worktree /workspace/scratch/bee9e653baae/bible-study-guide\nHEAD d7c1d5a0aedb266734b08cc573d65a3f47197a37\nbranch refs/heads/integration/2-samuel-05-08\n\nworktree /workspace/scratch/bee9e653baae/author-2-samuel-05-08\nHEAD d7c1d5a0aedb266734b08cc573d65a3f47197a37\nbranch refs/heads/book/2-samuel-05-08\n\n",
+      "stderr": ""
+    }
+  }
+]

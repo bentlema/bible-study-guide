@@ -1,0 +1,80 @@
+{
+  "recorded_utc": "2026-12-09T13:58:15.274375+00:00",
+  "no_browser_executed": true,
+  "path_candidates": {
+    "chromium": {
+      "which": "/usr/bin/chromium",
+      "is_symlink": false,
+      "resolved": "/usr/bin/chromium",
+      "resolved_exists": true,
+      "bytes": 5064,
+      "launcher_text": "#!/bin/sh\n\n# Chromium launcher\n\n# Authors:\n#  Fabien Tassin <fta@sofaraway.org>\n# License: GPLv2 or later\n\nAPPNAME=chromium\n\nGDB=/usr/bin/gdb\nLIBDIR=/usr/lib/$APPNAME\nCHROMIUM_FLAGS=\"\"\n\nusage () {\n  echo \"$APPNAME [-h|--help] [-g|--debug] [--temp-profile] [options] [URL]\"\n  echo\n  echo \"        -g or --debug              Start within $GDB\"\n  echo \"        -h or --help               This help screen\"\n  echo \"        --temp-profile             Start with a new and temporary profile\"\n  echo \"        --enable-remote-extensions Allow extensions from remote sites\"\n  echo\n  echo \" Other supported options are:\"\n  MANWIDTH=80 man chromium | sed -e '1,/OPTIONS/d; /ENVIRONMENT/,$d'\n  echo \" See 'man chromium' for more details\"\n}\n\ndisplay_msg() {\n  if [ -z \"$DISPLAY\" ]; then\n    echo \"$@\" 1>&2\n  else\n    xmessage \"$@\"\n  fi\n}\n\nnosse3=\"\\\nThe hardware on this system lacks support for the sse3 instruction set.\nThe upstream chromium project no longer supports this configuration.\nFor more information, please read and possibly provide input to their\nbug tracking system at http://crbug.com/1123353\"\n\nnoneon=\"\\\nThe hardware on this system lacks support for NEON SIMD extensions.\nWe now require NEON or equivalent architecture extensions on ARM-based\nmachines. See https://lists.debian.org/debian-devel/2023/09/msg00175.html\nfor more information.\"\n\ncase `uname -m` in\n    i386|i586|i686|x86_64)\n        # Check whether this system supports SSE3 (aka PNI)\n        if ! grep -q 'sse3\\|pni' /proc/cpuinfo; then\n            display_msg \"$nosse3\"\n            exit 1\n        fi\n        ;;\n    armv7l)\n        # Check whether this system supports NEON or ASIMD. Even though there\n        # could be ARMv8 systems without ASIMD, we're far more likely to hit\n        # v8 hardware emulating v7 systems with buggy VMs; so don't even\n        # bother checking armv8l for now. If we do check in the future, they\n        # advertise 'asimd' instead of 'neon'.\n        if ! grep -q 'neon\\|asimd' /proc/cpuinfo; then\n            display_msg \"$noneon\"\n            exit 1\n        fi\n        ;;\nesac\n\n# Clean up old crash reports (see https://bugs.debian.org/1015931)\n# after 30 days.\ntest -d \"$HOME/.config/chromium/Crash Reports/pending/\" && \\\n  find \"$HOME/.config/chromium/Crash Reports/pending/\" -mtime +30 \\\n  \\( -name \"*.meta\" -o -name \"*.dmp\" \\) -exec rm \\{\\} \\;\n\n# Source additional settings\nfor file in /etc/chromium.d/*; do\n  test $file = /etc/chromium.d/README || expr $file : .*\\.dpkg > /dev/null || . $file\ndone\n\n# Use the /usr/bin helper script for generated launchers\nif test -z \"$CHROME_WRAPPER\"; then\n    export CHROME_WRAPPER=\"/usr/bin/$APPNAME\"\nfi\n\n# Set the correct file name for the desktop file\nexport CHROME_DESKTOP=\"chromium.desktop\"\n\n# Set CHROME_VERSION_EXTRA text, which is displayed in the About dialog\nexport CHROME_VERSION_EXTRA=\"built on Debian GNU/Linux 13 (trixie)\"\n\nwant_debug=0\nwant_temp_profile=0\nextra_args=0\nwhile [ $# -gt 0 -a $# -ne $extra_args ]; do\n  case \"$1\" in\n    -h | --help | -help )\n      usage\n      exit 0 ;;\n    -g | --debug )\n      want_debug=1\n      shift ;;\n    --temp-profile )\n      want_temp_profile=1\n      shift ;;\n    --enable-remote-extensions )\n      CHROMIUM_FLAGS=\"$CHROMIUM_FLAGS --enable-remote-extensions\"\n      shift ;;\n    -- ) # Stop option processing\n      shift\n      break ;;\n    --* ) # Preserve (unknown to us) chromium flags at the end of the stack\n      set -- \"$@\" \"$1\"\n      extra_args=$((extra_args+1))\n      shift ;;\n    * )\n      break ;;\n  esac\ndone\n\n# Whitelist installed extensions that are specified via --load-extension\nif [ -z \"$(echo $CHROMIUM_FLAGS | grep \\\\-\\\\-enable-remote-extensions)\" ]; then\n  export CHROMIUM_FLAGS=\"$CHROMIUM_FLAGS --disable-background-networking\"\n  export CHROMIUM_FLAGS=\"$CHROMIUM_FLAGS --disable-extensions-except=$(echo $CHROMIUM_FLAGS | tr ' ' \\\\n | grep \\\\-\\\\-load-extension | cut -d= -f2 | tr \\\\n ,)\"\nfi\n\nif [ $want_temp_profile -eq 1 ] ; then\n  TEMP_PROFILE=`mktemp -d`\n  echo \"Using temporary profile: $TEMP_PROFILE\"\n  CHROMIUM_FLAGS=\"$CHROMIUM_FLAGS --user-data-dir=$TEMP_PROFILE\"\nfi\n\nif [ $want_debug -eq 1 ] ; then\n  if [ ! -x $GDB ] ; then\n    echo \"Sorry, can't find usable $GDB. Please install it.\"\n    exit 1\n  fi\n  tmpfile=`mktemp /tmp/chromiumargs.XXXXXX` || { echo \"Cannot create temporary file\" >&2; exit 1; }\n  trap \" [ -f \\\"$tmpfile\\\" ] && /bin/rm -f -- \\\"$tmpfile\\\"\" 0 1 2 3 13 15\n  echo \"set args $CHROMIUM_FLAGS --single-process ${1+\"$@\"}\" > $tmpfile\n  echo \"# Env:\"\n  echo \"#     LD_LIBRARY_PATH=$LD_LIBRARY_PATH\"\n  echo \"#                PATH=$PATH\"\n  echo \"#            GTK_PATH=$GTK_PATH\"\n  echo \"#      CHROMIUM_FLAGS=$CHROMIUM_FLAGS\"\n  echo \"$GDB $LIBDIR/$APPNAME -x $tmpfile\"\n  $GDB \"$LIBDIR/$APPNAME\" -x $tmpfile\n  if [ $want_temp_profile -eq 1 ] ; then\n    rm -rf $TEMP_PROFILE\n  fi\n  exit $?\nelse\n  if [ $want_temp_profile -eq 0 ] ; then\n    exec $LIBDIR/$APPNAME $CHROMIUM_FLAGS \"$@\"\n  else\n    # we can't exec here as we need to clean-up the temporary profile\n    $LIBDIR/$APPNAME $CHROMIUM_FLAGS \"$@\"\n    rm -rf $TEMP_PROFILE\n  fi\nfi\n"
+    },
+    "chromium-browser": {
+      "which": null
+    },
+    "google-chrome": {
+      "which": null
+    },
+    "google-chrome-stable": {
+      "which": null
+    },
+    "firefox": {
+      "which": null
+    },
+    "node": {
+      "which": "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+      "is_symlink": false,
+      "resolved": "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+      "resolved_exists": true
+    },
+    "npm": {
+      "which": "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/npm",
+      "is_symlink": true,
+      "resolved": "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/lib/node_modules/npm/bin/npm-cli.js",
+      "resolved_exists": true
+    }
+  },
+  "known_candidates": [
+    {
+      "path": "/usr/bin/chromium",
+      "exists": true,
+      "symlink": false,
+      "resolved": "/usr/bin/chromium"
+    },
+    {
+      "path": "/usr/bin/chromium-browser",
+      "exists": false,
+      "symlink": false,
+      "resolved": "/usr/bin/chromium-browser"
+    },
+    {
+      "path": "/usr/lib/chromium/chromium",
+      "exists": false,
+      "symlink": false,
+      "resolved": "/opt/codex/browsers/chromium/chromium"
+    },
+    {
+      "path": "/opt/google/chrome/chrome",
+      "exists": false,
+      "symlink": false,
+      "resolved": "/opt/google/chrome/chrome"
+    },
+    {
+      "path": "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
+      "exists": false,
+      "symlink": false,
+      "resolved": "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
+    }
+  ],
+  "cache_files": [
+    {
+      "path": "/opt/codex/runtimes/codex-primary-runtime/dependencies/native/libreoffice-headless/libreoffice/share/config/images_colibre.zip",
+      "size": 2956398
+    },
+    {
+      "path": "/opt/slicer/5.12.4/lib/Python/lib/python3.12/site-packages/dateutil/zoneinfo/dateutil-zoneinfo.tar.gz",
+      "size": 156400
+    }
+  ]
+}

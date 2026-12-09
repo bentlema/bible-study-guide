@@ -1,0 +1,84 @@
+{
+  "reviewer": "/root/implementation_review",
+  "reviewed_utc": "2026-12-09T13:59:53.679238+00:00",
+  "status": "COMPLETE_FOR_ASSIGNED_READING_SCOPE",
+  "files": [
+    {
+      "path": "AGENTS.md",
+      "bytes": 8063,
+      "sha256": "ee23eab818a843ad971268c6dbcd88a5c9ce0a1556df9ca7d494021a7affff8c",
+      "scope": "Complete text personally read through bounded tool output; truncation reread where necessary."
+    },
+    {
+      "path": "docs/WORKFLOW.md",
+      "bytes": 69270,
+      "sha256": "2b0dfa653d8e9b25a0d6e8fbeb2b46a9e61a0229307ff903cd8ab04a30392e8f",
+      "scope": "Complete text personally read through bounded tool output; truncation reread where necessary."
+    },
+    {
+      "path": "docs/PILOT-VALIDATION.md",
+      "bytes": 11160,
+      "sha256": "336834259a2bf3d81e888c4ea792c717d470ce5fea9fd4491adc254b1ea5cf40",
+      "scope": "Complete text personally read through bounded tool output; truncation reread where necessary."
+    },
+    {
+      "path": "docs/handoffs/10-2-samuel.md",
+      "bytes": 22486,
+      "sha256": "b3c092b94f1782d93a5ae6b7fdac2d9a072c09291de7304e609f8b8924abde14",
+      "scope": "Complete text personally read through bounded tool output; truncation reread where necessary."
+    },
+    {
+      "path": "docs/qa/2-samuel-01-04/owner-run-acceptance/README.md",
+      "bytes": 7587,
+      "sha256": "a9e1bb40a302edb394b460da210016934eee0262ce1e63b3c86477a99c8f11db",
+      "scope": "Complete text personally read through bounded tool output; truncation reread where necessary."
+    },
+    {
+      "path": "startup/coordinator-unique-reading-06.txt",
+      "bytes": 21754,
+      "sha256": "73536a12fa1bfc104c91ac2b2634bb75746206dc6cbd9d4a66d18c06aec60977",
+      "scope": "Complete exact unique paragraphs with original source-path labels personally read; part of coordinator deduplicated full-document reading."
+    },
+    {
+      "path": "startup/coordinator-unique-reading-07.txt",
+      "bytes": 21321,
+      "sha256": "96e6bb110cc3c1b9624da669d225adcb8d84b3e807ec934a2a1e44993e8c0a4d",
+      "scope": "Complete exact unique paragraphs with original source-path labels personally read; part of coordinator deduplicated full-document reading."
+    },
+    {
+      "path": "startup/coordinator-unique-reading-08.txt",
+      "bytes": 21980,
+      "sha256": "8afc2adf0f19e167e7a4d80f6078a6a10e61ddba8730457a4e5aa30a890b88b1",
+      "scope": "Complete exact unique paragraphs with original source-path labels personally read; part of coordinator deduplicated full-document reading."
+    },
+    {
+      "path": "startup/coordinator-unique-reading-09.txt",
+      "bytes": 21710,
+      "sha256": "6224048355c1bd6839712a719bdc0295941117c79cba09e4aceb63cd10964149",
+      "scope": "Complete exact unique paragraphs with original source-path labels personally read; part of coordinator deduplicated full-document reading."
+    },
+    {
+      "path": "startup/coordinator-unique-reading-10.txt",
+      "bytes": 21799,
+      "sha256": "9f263d15ff307ec1915180fc37acf0ab9071e41baa70b1a2a822aa8f214fc8a3",
+      "scope": "Complete exact unique paragraphs with original source-path labels personally read; part of coordinator deduplicated full-document reading."
+    },
+    {
+      "path": "startup/coordinator-unique-reading-11.txt",
+      "bytes": 21592,
+      "sha256": "216e42ca43d3457f3c8b4fd5470ea1cee0a1307f2c21a93cf10f924743fa1e14",
+      "scope": "Complete exact unique paragraphs with original source-path labels personally read; part of coordinator deduplicated full-document reading."
+    }
+  ],
+  "constraints": [
+    "Current 2 Samuel 1\u20134 source and reader milestone is accepted; historical pending wording remains historical.",
+    "New 5\u20138 source review, unchanged focused validation, publication and runtime acceptance remain distinct.",
+    "Every old baseline file stays identical unless explicitly owned; all seven historical continuity/book-handoff suffixes remain whole.",
+    "Runtime is blocked: do not retry/reroute denied browsers; existing Chrome owner runner must use published checkout without rebuild and be independently reviewed.",
+    "Preserve all original successful/failed review evidence, privacy originals and mappings, capture discrepancies and separately named supplements.",
+    "Canonical24/695, working275, study8-of24 and illustrated117 must remain separate; all earlier studies remain available.",
+    "Canonical register proposals, planned artwork, full teacher-series, PDF/release, deferred navigation, maps/Visual Bible and six private preservation gaps retain separate status.",
+    "Publish with verified expected heads and force disabled; verify actual parents, complete API/Git tree and every published file; no invented containing SHA.",
+    "Next prompt must be automatic, preserve actual checkpoints, reinspection and stop before study9."
+  ]
+}
