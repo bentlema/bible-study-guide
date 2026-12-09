@@ -18,7 +18,7 @@ The working HTML and both indexes now include chapters 1–8: **275 working stud
 
 ## 3. Outstanding work and separate gates
 
-`source_content_accepted: true`; `reader_runtime_accepted: false`; `milestone_complete: false`. Candidate implementation/static review, actual PR publication and final published readback are recorded separately as they occur; the integration PR's final post-merge record and verification package supply the actual final main/tree/task identities. Containing commit hashes are not self-referentially asserted here.
+`source_content_accepted: true`; `reader_runtime_accepted: false`; `milestone_complete: false`. Independent candidate implementation/static review passed: all 275 source/rendered studies and 723 unique static inputs are exact. All 270 other prior article DOMs remain exact; study 4 changes only by adding its next-study link. The separately preserved initial missing-marked test invocation was resolved with existing installed dependencies; all ten tests passed and the checkout remained clean. PR #20 records actual publication and final published readback; its final post-merge record and verification package supply the actual final main/tree/task identities. Containing commit hashes are not self-referentially asserted here.
 
 The hosted Chromium launcher points to an absent binary; read-only discovery found no usable engine or retained archive. No browser launch, download, retry or rerouting occurred. The independently reviewed existing-Google-Chrome/Node 24 owner runner uses fresh exact published checkouts without rebuilding, local files and disabled browser networking at desktop 1440×1000 and mobile 390×844. Every returned report/input and actual screenshot still needs independent review before acceptance.
 
@@ -38,7 +38,7 @@ Immutable Windows-1252 `source/data/TEXT-PCE.txt` retains SHA-256 `ff6be20054adb
 
 ## 6. Next action and stopping point
 
-Complete independent implementation review and expected-head PR publication, then verify the actual final published parents, complete tree and every file without rebuilding. If browser access remains blocked, supply the exact pinned existing-Google-Chrome/Node 24 owner command and an acceptance-only continuation. Keep the new runtime and milestone gates false until actual evidence passes.
+Complete expected-head PR #20 publication, then verify the actual final published parents, complete tree and every file without rebuilding. Independent candidate implementation/static acceptance is complete. If browser access remains blocked, supply the exact pinned existing-Google-Chrome/Node 24 owner command and an acceptance-only continuation. Keep the new runtime and milestone gates false until actual evidence passes.
 
 Automatically provide the next ready-to-paste prompt with actual final main/tree/task/PR checkpoints and preservation requirements, and carry that instruction forward. Do not reopen accepted 1–4 for historical report labels. **Do not begin 2 Samuel 9 in this task.**
 

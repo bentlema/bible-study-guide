@@ -1,0 +1,19 @@
+✔ the complete Samuel review registers thirty-one studies while keeping the canonical and edition counts (2.63782ms)
+✔ only selected sources are rendered and chapter four has no next chapter five (17.437973ms)
+✔ the Samuel book boundary links both ways without adding study five (3.826584ms)
+✔ neighbour links follow the explicit selection and a complete review keeps its full index (2.603619ms)
+▶ chapter declarations reject empty, duplicate, unordered, fractional and unknown-book selections
+  ✔ [] (3.643858ms)
+  ✔ [1,1] (2.703589ms)
+  ✔ [2,1] (2.524179ms)
+  ✔ [0,1] (5.204173ms)
+  ✔ [1,2.5] (1.600886ms)
+✔ chapter declarations reject empty, duplicate, unordered, fractional and unknown-book selections (18.62947ms)
+ℹ tests 10
+ℹ suites 0
+ℹ pass 10
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 212.985649

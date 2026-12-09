@@ -21,7 +21,7 @@
   "canonical_book_verses": 695,
   "reader_built": true,
   "html_review_tests_passed": 10,
-  "reader_static_candidate_review_complete": false,
+  "reader_static_candidate_review_complete": true,
   "reader_runtime_accepted": false,
   "milestone_complete": false,
   "runtime_blocker": "The installed /usr/bin/chromium launcher resolves through /usr/lib/chromium/chromium to absent /opt/codex/browsers/chromium/chromium. Read-only discovery found no usable installed engine or retained browser archive.",
@@ -31,7 +31,7 @@
   "screenshots": 0,
   "independent_screenshot_inspections": 0,
   "source_validation": "content-review/validation-final/ uses unchanged starting-main validator with explicit root, book 2 Samuel and range 5-8. PASS:95 expected/mapped/audited;495 reference strings;15 report-bound inputs. Separate final-input-union.json binds17 validation dependencies and18 content/validation paths.",
-  "candidate_static": "Separate execution and independent review will be recorded in implementation-review/reader-integration/; never a browser PASS.",
+  "candidate_static": "PASS_STATIC_ONLY: all 275 source/rendered studies; all 723 unique static inputs independently bound. The complete frozen machine reports and separate independent implementation receipt are preserved in implementation-review/reader-integration/. No browser PASS is claimed.",
   "published_static": "Actual final-main fresh-checkout static readback belongs to the integration PR post-merge record and external verification package; no rebuild for acceptance.",
   "owner_runner": "run-macos-offline.mjs",
   "owner_command": "Use exact actual final-main SHA and runner SHA-256 from the integration PR and completion response. Existing Google Chrome and Node24 only; no browser install or retry of a denied action.",
@@ -46,5 +46,14 @@
     "maps/Visual Bible",
     "historical deferred sources",
     "private archive/restore"
-  ]
+  ],
+  "independent_implementation_review_accepted": true,
+  "independent_implementation_review_record": "implementation-review/reader-integration/independent-reader-review.json",
+  "independent_implementation_review_sha256": "4399e190d263652564adbe402537e65d28b28da1616a28368ac0d6581be4df91",
+  "static_input_union_paths": 723,
+  "static_input_union_record": "implementation-review/reader-integration/static-input-union.json",
+  "integration_pr": "https://github.com/bentlema/bible-study-guide/pull/20",
+  "initial_published_reader_candidate": "8d4df36b72a2106ce3261e2363565383b7d5dddf",
+  "initial_published_reader_tree": "b4be47a3e4dd0a5959e6e55798ff6c3d6614521a",
+  "independent_test_execution_observation": "The initial clean-worktree invocation could not resolve installed marked. Original failure is retained. A separate supplemental run linked existing dependencies temporarily, passed all 10 tests, removed the link and left the checkout clean. No source correction or browser action."
 }
