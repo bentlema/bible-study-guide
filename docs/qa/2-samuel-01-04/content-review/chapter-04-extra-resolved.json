@@ -1,0 +1,67 @@
+{
+  "reviewer": "/root/content_review",
+  "generated_at_utc": "2026-12-09T05:21:08.283Z",
+  "reading_status": "Generated; actual displayed-text reading recorded separately.",
+  "source_inputs": [
+    {
+      "path": "source/data/TEXT-PCE.txt",
+      "bytes": 4492936,
+      "sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5"
+    },
+    {
+      "path": "assets/kjv-data.js",
+      "bytes": 4409101,
+      "sha256": "bb35796b232a41e23c8e323092873a45889063383ce5d44ebc70a34d4b20e26d"
+    },
+    {
+      "path": "source/scripts/scripture.mjs",
+      "bytes": 1112,
+      "sha256": "d090114eecbec53138aaa3924ea74702c20856df59f349ff10689c2d0e6cf6b9"
+    },
+    {
+      "path": "assets/app.js",
+      "bytes": 7180,
+      "sha256": "d1272a6f1bf2013af78d3c5514268b4c5cac4285f84e3f878beb4ae9e731068c"
+    }
+  ],
+  "assigned_unique": 0,
+  "supporting_unique": 4,
+  "total_unique": 4,
+  "reference_count": 2,
+  "passages": [
+    {
+      "reference": "Genesis 9:5-6",
+      "verses": [
+        {
+          "book": "Genesis",
+          "c": 9,
+          "v": 5,
+          "text": "And surely your blood of your lives will I require; at the hand of every beast will I require it, and at the hand of man; at the hand of every man’s brother will I require the life of man."
+        },
+        {
+          "book": "Genesis",
+          "c": 9,
+          "v": 6,
+          "text": "Whoso sheddeth man’s blood, by man shall his blood be shed: for in the image of God made he man."
+        }
+      ]
+    },
+    {
+      "reference": "Deuteronomy 21:22-23",
+      "verses": [
+        {
+          "book": "Deuteronomy",
+          "c": 21,
+          "v": 22,
+          "text": "And if a man have committed a sin worthy of death, and he be to be put to death, and thou hang him on a tree:"
+        },
+        {
+          "book": "Deuteronomy",
+          "c": 21,
+          "v": 23,
+          "text": "His body shall not remain all night upon the tree, but thou shalt in any wise bury him that day; (for he that is hanged [is] accursed of God;) that thy land be not defiled, which the LORD thy God giveth thee [for] an inheritance."
+        }
+      ]
+    }
+  ]
+}

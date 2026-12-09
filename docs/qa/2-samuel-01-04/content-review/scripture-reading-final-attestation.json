@@ -1,0 +1,32 @@
+{
+  "reviewer": "/root/content_review",
+  "reviewed_utc": "2026-12-09T05:30:11.242697+00:00",
+  "actual_personal_reading_completed": true,
+  "assigned_unique_verses": 110,
+  "supporting_unique_verses": 288,
+  "total_unique_verses": 398,
+  "declared_ranges": 53,
+  "read_outputs": [
+    "initial-all-resolved.json",
+    "chapter-04-extra-resolved.json"
+  ],
+  "reading_attestation": "All 110 assigned verses and every supporting passage were actually displayed and personally read. The four added verses were Genesis 9:5-6 and Deuteronomy 21:22-23. This attestation is separate from generating resolver output or scanning references.",
+  "raw_source_reconciliation": {
+    "status": "PASS",
+    "encoding": "Windows-1252 decoded independently with Python cp1252",
+    "immutable_corpus_sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5",
+    "raw_verses_parsed": 31102,
+    "read_verse_texts_exactly_match_raw_corpus": 398,
+    "earlier_complete_bundle_reconciliation": "scripture-source-reconciliation.json"
+  },
+  "source_metadata_locators_match_actual_reading_plan": true,
+  "citations": {
+    "report": "final-candidate-citation-reconciliation.json",
+    "files": 9,
+    "occurrences": 558,
+    "distinct_strings": 239,
+    "unresolved": 0,
+    "unread_verses": 0,
+    "limit": "Named-reference scanning supplements complete substantive reading and does not itself establish claim support."
+  }
+}

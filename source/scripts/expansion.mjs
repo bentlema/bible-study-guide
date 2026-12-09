@@ -69,6 +69,26 @@ export function loadBookChapters(root,book,marked,esc,art,strict=true,review=nul
  const index=`<section id="${slug}-chapter-index" class="chapter-index"><p class="eyebrow">${review?"CHAPTER STUDIES":"THE EXPANDED "+book.toUpperCase()+" STUDY"}</p><h2>${book}, chapter by chapter</h2>${indexIntro}<nav class="chapter-toc" aria-label="${book} chapters">${chapters.map(c=>`<a href="#${slug}-chapter-${c.chapter}"><span>${String(c.chapter).padStart(2,'0')}</span>${esc(c.title.replace(new RegExp('^'+book+' \\d+:\\s*'),''))}</a>`).join('')}</nav></section>`;
  return {book,chapters,html:index+chapters.map(c=>c.html).join('\n'),words:chapters.reduce((n,c)=>n+c.words,0)};
 }
+// Connect an explicitly selected book boundary in the working guide only.
+// Callers provide already rendered studies; no manuscript or chapter selection changes.
+export function connectStudyBoundary(before,after,esc){
+ if(!before||!after)return;
+ const last=before.chapters.at(-1),first=after.chapters[0];
+ if(!last||!first)throw Error('Cannot connect an empty study boundary.');
+ function connect(collection,chapter,link,prepend){
+  const original=chapter.html;
+  const pattern=/(<nav class="chapter-navigation screen-only" aria-label="Chapter navigation">)([\s\S]*?)(<\/nav>)/;
+  if(!pattern.test(original))throw Error('Missing navigation at study boundary: '+chapter.title);
+  chapter.html=original.replace(pattern,(_,open,body,close)=>open+(prepend?link+body:body+link)+close);
+  if(!collection.html.includes(original))throw Error('Study boundary differs from its collection.');
+  collection.html=collection.html.replace(original,()=>chapter.html);
+ }
+ const fromId=last.html.match(/<article[^>]* id="([^"]+)"/)?.[1];
+ const toId=first.html.match(/<article[^>]* id="([^"]+)"/)?.[1];
+ if(!fromId||!toId)throw Error('Study boundary lacks article identifiers.');
+ connect(before,last,`<a href="#${esc(toId)}">${esc(after.book)} ${first.chapter} →</a>`,false);
+ connect(after,first,`<a href="#${esc(fromId)}">← ${esc(before.book)} ${last.chapter}</a>`,true);
+}
 export function buildBookVolume(root,book,fullHTML,bookHTML,chapterIndex,esc){
  const {slug,count,number,subtitle,heading,source_reviews,html:volumeHTML,pdf:volumePDF}=getBookConfig(book);
  let h=fullHTML.replace(/<title>Bible Study Guide<\/title>/,`<title>${book} — Bible Study Guide</title>`);

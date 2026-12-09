@@ -1,0 +1,12 @@
+import fs from 'node:fs';import vm from 'node:vm';import crypto from 'node:crypto';import {pathToFileURL} from 'node:url';
+const root='/workspace/scratch/915d1dc3f99e/author',out='/workspace/scratch/915d1dc3f99e/author-evidence';
+const hash=b=>crypto.createHash('sha256').update(b).digest('hex');
+const source_inputs=['source/data/TEXT-PCE.txt','assets/kjv-data.js','source/scripts/scripture.mjs','assets/app.js'].map(path=>{let b=fs.readFileSync(root+'/'+path);return{path,bytes:b.length,sha256:hash(b)}});
+if(source_inputs[0].sha256!=='ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5')throw Error('KJV changed');
+const context={window:{}};vm.createContext(context);vm.runInContext(fs.readFileSync(root+'/assets/kjv-data.js','utf8'),context);
+const {createResolver}=await import(pathToFileURL(root+'/source/scripts/scripture.mjs').href);const resolve=createResolver(context.window.KJV_DATA);
+const refs=JSON.parse(fs.readFileSync(out+'/reading-plan.json'));const passages=refs.map(reference=>({reference,verses:resolve(reference)}));if(passages.some(p=>!p.verses.length))throw Error('Missing Scripture');
+const key=v=>v.book+' '+v.c+':'+v.v;const assigned=new Set(passages[0].verses.map(key));const all=new Set(passages.flatMap(p=>p.verses.map(key)));
+const result={author:'/root/book_author',source_inputs,assigned:assigned.size,supporting_unique:[...all].filter(x=>!assigned.has(x)).length,total_unique:all.size,passages};fs.writeFileSync(out+'/resolved-passages.json',JSON.stringify(result,null,2)+'\n');
+let chunks=[],current='';for(const p of passages){let block='\n'+p.reference+'\n'+p.verses.map(v=>key(v)+' '+v.text).join('\n')+'\n';if(current.length+block.length>16000&&current){chunks.push(current);current='';}current+=block}if(current)chunks.push(current);chunks.forEach((s,i)=>fs.writeFileSync(out+'/scripture-reading-'+i+'.txt',s));
+console.log(JSON.stringify({assigned:assigned.size,supporting:result.supporting_unique,total:all.size,chunks:chunks.length}));

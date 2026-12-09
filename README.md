@@ -1,11 +1,11 @@
 # Bible Study Guide
 
 
-**[Read the chapter studies through 1 Samuel 31](docs/CHAPTER-STUDIES.md)**
+**[Read the chapter studies through 2 Samuel 4](docs/CHAPTER-STUDIES.md)**
 
-Open **index.html** from the current repository to read all 267 chapter studies through 1 Samuel 31 offline. Choose a book in Contents, then the chapter-study link under its title. The 1 Samuel index lists all thirty-one reviewed studies; all 31 complete chapters remain available in the KJV reader. The numbered chapter index opens the full study and its KJV passages. Charts display at 130% of their previous size. On narrower screens, swipe across a chart or focus it and use the arrow keys. The published 1.3.0 PDF and earlier downloads cover 117 chapter studies across Genesis, Exodus and Leviticus.
+Open **index.html** from the current repository to read all 271 chapter studies through 2 Samuel 4 offline. Choose a book in Contents, then the chapter-study link under its title. The 2 Samuel index lists four reviewed studies; all 24 complete chapters remain available in the KJV reader. Study navigation connects 1 Samuel 31 and 2 Samuel 1 and stops at 2 Samuel 4. Charts display at 130% of their previous size. On narrower screens, swipe across a chart or focus it and use the arrow keys. The published 1.3.0 PDF and earlier downloads cover 117 chapter studies across Genesis, Exodus and Leviticus.
 
-The 1 Samuel 29–31 source review is complete. Fresh desktop/mobile browser acceptance for this new update remains pending; the [current verification record](docs/qa/1-samuel-29-31/reader.json) records that gate and the prepared owner-run verifier. The preceding 25–28 milestone remains accepted in [PR #15](https://github.com/bentlema/bible-study-guide/pull/15).
+The 2 Samuel 1–4 source review is complete. Fresh desktop/mobile browser acceptance for this updated reader remains pending; the [current verification record](docs/qa/2-samuel-01-04/reader.json) records the concrete runtime blocker and the independently reviewed owner-run verifier. All 1 Samuel studies remain accepted, including the prior 25–28 and 29–31 milestones under [PR #15](https://github.com/bentlema/bible-study-guide/pull/15) and [PR #17](https://github.com/bentlema/bible-study-guide/pull/17).
 
 An illustrated KJV survey of all sixty-six biblical books, with fifty detailed Genesis, forty detailed Exodus, and twenty-seven detailed Leviticus chapter studies, a prophecy and Messianic passage register, and a young-earth creationist, pretribulational, premillennial, dispensational framework. **Edition 1.3.0.**
 

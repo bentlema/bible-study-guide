@@ -1,0 +1,125 @@
+{
+  "validation_mode": "pilot-draft",
+  "status": "PASS",
+  "book": "2 Samuel",
+  "input_root": "/workspace/scratch/915d1dc3f99e/author",
+  "chapters": {
+    "start": 1,
+    "end": 4
+  },
+  "expected_verses": 110,
+  "reading_map_verses": 110,
+  "reviewed_verses": 110,
+  "complete_book": false,
+  "release_ready": false,
+  "reference_strings_checked": 481,
+  "kjv_sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5",
+  "files_checked": [
+    {
+      "path": "assets/kjv-data.js",
+      "bytes": 4409101,
+      "sha256": "bb35796b232a41e23c8e323092873a45889063383ce5d44ebc70a34d4b20e26d"
+    },
+    {
+      "path": "source/2-samuel-chapters/01.md",
+      "bytes": 22227,
+      "sha256": "8cfa753ba3315e933a4eee879d296e36edcd494e8de52f0d71b3f382955d02f1"
+    },
+    {
+      "path": "source/2-samuel-chapters/02.md",
+      "bytes": 22154,
+      "sha256": "0ff75bb510a559ba7bd0adf5669f8405ec5bb36497a55849c835f79543dd05c8"
+    },
+    {
+      "path": "source/2-samuel-chapters/03.md",
+      "bytes": 24830,
+      "sha256": "d2c26edfb45ca535ec48c9d782578eafe1e16de25ef0d145a5e9906333a588a3"
+    },
+    {
+      "path": "source/2-samuel-chapters/04.md",
+      "bytes": 21861,
+      "sha256": "2520d91098a5c7970b00d6988fb910a3234ef4312f05810dbce5762086d9ed05"
+    },
+    {
+      "path": "source/data/2-samuel-audit-01-04.json",
+      "bytes": 34441,
+      "sha256": "173c6e799e0f2a72ae3efef03f47ed21e7bf2a8ef976fa712268fee6f521c5ff"
+    },
+    {
+      "path": "source/data/artwork-plan-2-samuel-01-04.json",
+      "bytes": 8190,
+      "sha256": "45f5f7ce2f9348e088e0645512f70a713ce067d64af2079a16a044fe42482dd3"
+    },
+    {
+      "path": "source/data/artwork-plan.json",
+      "bytes": 239558,
+      "sha256": "8687f3670baa028c4d5020f2a1ba8153bd6ec785e0e05000d0d58a344f850267"
+    },
+    {
+      "path": "source/data/prophecy-2-samuel-01-04.json",
+      "bytes": 10487,
+      "sha256": "02a682a35bbb07d37597376f14e66fb09b47d5a00cd9919c79ba535692196268"
+    },
+    {
+      "path": "source/data/research-2-samuel-01-04.json",
+      "bytes": 5689,
+      "sha256": "4a57cf22af1ffe9efa83ca7c977bdaa77487a0066d0e31766627d2a2b617228b"
+    },
+    {
+      "path": "source/data/TEXT-PCE.txt",
+      "bytes": 4492936,
+      "sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5"
+    },
+    {
+      "path": "source/data/visuals-2-samuel-01-04.json",
+      "bytes": 3976,
+      "sha256": "4e5bd0b2770111754274b1da6fda9f64bf7051342fcf0e47579020cccf47117a"
+    },
+    {
+      "path": "validator:assets/app.js",
+      "bytes": 7180,
+      "sha256": "d1272a6f1bf2013af78d3c5514268b4c5cac4285f84e3f878beb4ae9e731068c"
+    }
+  ],
+  "pending": [
+    "teacher_comparison",
+    "independent_editorial_review",
+    "chapter_edition_rendering",
+    "private_asset_backup_restore",
+    "artwork_generation_review"
+  ],
+  "scope": "Structural validation of only the selected manuscript, initial audit, source records, register proposals and visual plans. An initial author audit is not independent editorial review. Source metadata cannot prove a source was read or that an attribution is accurate. Reference scanning covers fully named citations and their numeric continuations; ambiguous shorthand still needs human review. Asset metadata does not certify visual accuracy, backup copies or restoration. No edition, release or completed book is asserted.",
+  "issues": [],
+  "errors": [],
+  "assigned_chapters": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "valid_reading_maps": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "valid_audits": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "draft_fragments": {
+    "audit": "source/data/2-samuel-audit-01-04.json",
+    "research": "source/data/research-2-samuel-01-04.json",
+    "prophecy": "source/data/prophecy-2-samuel-01-04.json",
+    "art": "source/data/artwork-plan-2-samuel-01-04.json",
+    "visuals": "source/data/visuals-2-samuel-01-04.json",
+    "review": "source/data/artwork-validation-2-samuel-01-04.json"
+  },
+  "artwork_status_counts": {
+    "planned": 4,
+    "generated": 0,
+    "reviewed": 0
+  }
+}

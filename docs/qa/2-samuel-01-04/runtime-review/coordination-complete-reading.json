@@ -1,0 +1,150 @@
+{
+  "schema": "bsg-independent-continuity-reading-v1",
+  "reviewer": "/root/runtime_review",
+  "role": "Independent runtime and implementation reviewer; no repository authorship",
+  "recorded_utc": "2026-12-09T05:22:25.523189+00:00",
+  "recorded_local": "2026-12-08T22:22:25.523351-07:00",
+  "status": "COMPLETE_READ_ONLY_CONTINUITY_READING",
+  "source": {
+    "path": "/workspace/scratch/915d1dc3f99e/baseline/docs/handoffs/00-coordination.md",
+    "repository_path": "docs/handoffs/00-coordination.md",
+    "commit": "f1a723ff4bd0ed6caa1121b223064d4b63d90931",
+    "tree": "5af5f3d1157a9feef759e93046a7e6695fb7d48f",
+    "bytes": 273180,
+    "lines": 1883,
+    "sha256": "e4241258171bbcb2c9d57547d3ba2374392745eaf49e3fe76b00b53f93ad5308",
+    "git_blob": "126b628ea31018393c0e0cad64ef3ade04769215"
+  },
+  "actual_reading": {
+    "scope": "The complete file, including its current six fields, all retained historical suffixes, and final preservation table.",
+    "method": "Sequential bounded sed output, read directly by the reviewer. Hashing is an identity check and is not represented as reading.",
+    "completed_line_intervals_inclusive": [
+      {
+        "first": 1,
+        "last": 140
+      },
+      {
+        "first": 141,
+        "last": 280
+      },
+      {
+        "first": 281,
+        "last": 430
+      },
+      {
+        "first": 431,
+        "last": 510
+      },
+      {
+        "first": 511,
+        "last": 610
+      },
+      {
+        "first": 611,
+        "last": 710
+      },
+      {
+        "first": 711,
+        "last": 800
+      },
+      {
+        "first": 801,
+        "last": 890
+      },
+      {
+        "first": 891,
+        "last": 985
+      },
+      {
+        "first": 986,
+        "last": 1075
+      },
+      {
+        "first": 1076,
+        "last": 1165
+      },
+      {
+        "first": 1166,
+        "last": 1255
+      },
+      {
+        "first": 1256,
+        "last": 1345
+      },
+      {
+        "first": 1346,
+        "last": 1435
+      },
+      {
+        "first": 1436,
+        "last": 1525
+      },
+      {
+        "first": 1526,
+        "last": 1615
+      },
+      {
+        "first": 1616,
+        "last": 1705
+      },
+      {
+        "first": 1706,
+        "last": 1795
+      },
+      {
+        "first": 1796,
+        "last": 1883
+      }
+    ],
+    "line_coverage": 1883,
+    "gaps": [],
+    "truncation_handling": "An earlier attempted output of lines 431 through 580 was truncated and excluded from the reading claim. The completed 431–510 and 511–610 reads fully cover that interval."
+  },
+  "previous_instruction_inventory": {
+    "path": "/workspace/scratch/915d1dc3f99e/runtime-instruction-reading.json",
+    "sha256": "4ff3e68adcc59e395447c2466efe4bb59a98bf3a23d301e0ad4965d42ecf0ff5",
+    "relationship": "Supplemental report; the complete STATUS and WORKFLOW reading record and all initial evidence remain unchanged."
+  },
+  "additional_material_constraints": [
+    {
+      "subject": "Historical scheduling",
+      "conclusion": "No additional current scope restriction or new blocker was found. Earlier source-only, no-new-reader, and stop-before-later-book instructions are explicitly historical. The current user assignment governs 2 Samuel 1–4 integration, with a stop before study 5."
+    },
+    {
+      "subject": "Historic evidence boundaries",
+      "conclusion": "Retain original source-stage pending wording and separate later dispositions. Generic validator pending labels cannot reopen an accepted source or runtime milestone. Current findings and later privacy or provenance supplements must remain additive."
+    },
+    {
+      "subject": "Test and review accounting",
+      "conclusion": "Overlapping source, preservation, runtime, image-review and publication scopes must not be added into a misleading combined test total. Human content reading, machine checks, actual image inspection and actual browser execution need their own precise evidence."
+    },
+    {
+      "subject": "Publication identity",
+      "conclusion": "Use actual later publication receipts for the containing commit and tree; do not rewrite frozen evidence or an accepted artifact to chase a self-referential hash. Preserve actual tested and published siblings and original expected heads."
+    },
+    {
+      "subject": "Privacy and source attribution",
+      "conclusion": "Private raw teacher materials, private retention identifiers and transfer links remain outside public Git. No blanket publication-rights approval is pending. A specific source attribution requires material actually reviewed; titles, catalog entries, caption starts and cached availability do not establish broader content access."
+    },
+    {
+      "subject": "Independent preservation",
+      "conclusion": "Temporary restores, caches, public Git and duplicate retention in one backend do not close any of the six independent private-copy gaps. No new backup or restoration is claimed by this reading."
+    },
+    {
+      "subject": "Prior browser restrictions",
+      "conclusion": "Keep the historical denied local-file actions and unsuccessful capability records. Do not retry or route around them. Existing owner Google Chrome execution is separately authorized by the current user task; no browser action occurred in this review."
+    }
+  ],
+  "scope_exclusions": {
+    "repository_files_edited": 0,
+    "browser_sessions_executed": 0,
+    "screenshots_generated_or_reviewed": 0,
+    "historical_acceptance_tests_repeated": 0,
+    "teacher_sources_newly_accessed": 0,
+    "private_archives_retrieved_or_copied": 0,
+    "manuscript_content_reviews_claimed": 0,
+    "new_reader_runtime_accepted": false,
+    "new_milestone_complete": false
+  },
+  "next_review": "Await the accepted source-integrated candidate and actual published checkout for independent static, exact-input and complete preservation verification. Runtime remains pending fresh owner execution and actual returned evidence review."
+}
