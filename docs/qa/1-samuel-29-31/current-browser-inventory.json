@@ -1,0 +1,111 @@
+{
+  "operator": "/root/reader_qa",
+  "recorded_utc": "2026-12-09T00:06:32.897551+00:00",
+  "read_only_discovery": true,
+  "download_or_install_attempted": false,
+  "browser_launched": false,
+  "observations": [
+    {
+      "path": "/usr/bin/chromium",
+      "lexists": true,
+      "exists": true,
+      "is_symlink": false,
+      "bytes": 5064,
+      "sha256": "2c8d32d29dc6781c35ae196ea83299d507ac88fc339301abe74672feda299779",
+      "file_type": "/usr/bin/chromium: POSIX shell script, ASCII text executable"
+    },
+    {
+      "path": "/usr/bin/chromium-browser",
+      "lexists": false,
+      "exists": false,
+      "is_symlink": false
+    },
+    {
+      "path": "/usr/bin/google-chrome",
+      "lexists": false,
+      "exists": false,
+      "is_symlink": false
+    },
+    {
+      "path": "/usr/bin/firefox",
+      "lexists": false,
+      "exists": false,
+      "is_symlink": false
+    },
+    {
+      "path": "/usr/lib/chromium",
+      "lexists": true,
+      "exists": false,
+      "is_symlink": true,
+      "symlink_target": "/opt/codex/browsers/chromium"
+    },
+    {
+      "path": "/opt/codex/browsers/chromium",
+      "lexists": false,
+      "exists": false,
+      "is_symlink": false
+    },
+    {
+      "path": "/opt/google/chrome/chrome",
+      "lexists": false,
+      "exists": false,
+      "is_symlink": false
+    },
+    {
+      "path": "/root/.cache/ms-playwright",
+      "lexists": false,
+      "exists": false,
+      "is_symlink": false
+    },
+    {
+      "path": "/home/agent/.cache/ms-playwright",
+      "lexists": false,
+      "exists": false,
+      "is_symlink": false
+    }
+  ],
+  "commands": {
+    "chromium": "/usr/bin/chromium",
+    "chromium-browser": null,
+    "google-chrome": null,
+    "firefox": null,
+    "node": "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+    "npm": "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/npm"
+  },
+  "bounded_retained_search": {
+    "roots": [
+      "/opt/codex/browsers",
+      "/opt/google",
+      "/tmp",
+      "/workspace/scratch",
+      "/home/agent/.cache",
+      "/root/.cache"
+    ],
+    "excluded_directories": [
+      ".git",
+      "node_modules",
+      "__pycache__",
+      ".venv"
+    ],
+    "follow_symlinks": false,
+    "observed_files": 16997,
+    "candidate_names": [
+      "chromium",
+      "chrome",
+      "chrome-headless-shell",
+      "headless_shell",
+      "firefox",
+      "chrome-linux.zip",
+      "chromium.zip",
+      "chromium.tar.gz",
+      "chrome-headless-shell-linux64.zip"
+    ],
+    "hits": []
+  },
+  "conclusion": "No usable browser executable or archive found in the recorded standard paths and bounded retained-file search. Existing Chromium launcher has an absent target; no runtime execution attempted.",
+  "actual_browser": null,
+  "actual_viewports": [],
+  "fresh_browser_sessions": 0,
+  "fresh_screenshots": 0,
+  "reader_runtime_accepted": false
+}

@@ -1,0 +1,33 @@
+{
+  "reviewer": "/root/reader_runtime",
+  "recorded_utc": "2026-12-09T01:07:27.237345+00:00",
+  "roots": [
+    "/opt/codex/browsers",
+    "/opt/google",
+    "/tmp",
+    "/workspace/scratch",
+    "/home/agent/.cache",
+    "/root/.cache"
+  ],
+  "excluded_directories": [
+    ".git",
+    "node_modules",
+    "__pycache__",
+    ".venv"
+  ],
+  "follow_symlinks": false,
+  "observed_files": 11646,
+  "candidate_names": [
+    "chrome",
+    "chrome-headless-shell",
+    "chrome-headless-shell-linux64.zip",
+    "chrome-linux.zip",
+    "chromium",
+    "chromium.tar.gz",
+    "chromium.zip",
+    "firefox",
+    "headless_shell"
+  ],
+  "hits": [],
+  "limitations": "Bounded filename inventory, not proof about every possible executable name or inaccessible host. No browser launch, download, install or policy change."
+}

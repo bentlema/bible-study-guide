@@ -1,0 +1,84 @@
+{
+  "operator": "/root/reader_qa",
+  "base": "e4abee25425276934130b8d52f35c78c995d42f2",
+  "records": [
+    {
+      "path": "AGENTS.md",
+      "bytes": 8063,
+      "sha256": "ee23eab818a843ad971268c6dbcd88a5c9ce0a1556df9ca7d494021a7affff8c",
+      "scope": "full document read"
+    },
+    {
+      "path": "docs/WORKFLOW.md",
+      "bytes": 60959,
+      "sha256": "bb532d26db60cb52ef89639122c9a41fb296a040e891ba74c4c88134141a4f85",
+      "scope": "full document read"
+    },
+    {
+      "path": "docs/CHAPTER-EXPANSION-PRIORITY.md",
+      "bytes": 28376,
+      "sha256": "bdfc4a5b057c390d6c7a7701d54966c5eb55766360979b4a1aef0393d88901d8",
+      "scope": "full document read"
+    },
+    {
+      "path": "docs/PILOT-VALIDATION.md",
+      "bytes": 11160,
+      "sha256": "336834259a2bf3d81e888c4ea792c717d470ce5fea9fd4491adc254b1ea5cf40",
+      "scope": "full document read"
+    },
+    {
+      "path": "coordination-read-04.txt",
+      "bytes": 21999,
+      "sha256": "d5d673a935c00584dd3257a62e2e6d1f890de9350eb95f196a95da6ffb164ed6",
+      "scope": "complete assigned lossless unique-paragraph chunk of coordinator history"
+    },
+    {
+      "path": "coordination-read-05.txt",
+      "bytes": 21939,
+      "sha256": "1077dfa869a91dffa500b8d897223a021a36250798dc0b90ad162d88f4eb4c85",
+      "scope": "complete assigned lossless unique-paragraph chunk of coordinator history"
+    },
+    {
+      "path": "coordination-read-06.txt",
+      "bytes": 21661,
+      "sha256": "5dbcdf9adcb6c71f203f516b0eb4cbd9521417d8df70440261ecb67baa0f9659",
+      "scope": "complete assigned lossless unique-paragraph chunk of coordinator history"
+    },
+    {
+      "path": "coordination-read-07.txt",
+      "bytes": 21596,
+      "sha256": "fcf731b50627b48cfcfe4a53479100e744f9783d1491c1d36f2d491486448415",
+      "scope": "complete assigned lossless unique-paragraph chunk of coordinator history"
+    },
+    {
+      "path": "coordination-read-08.txt",
+      "bytes": 21961,
+      "sha256": "ff3cdd156cc286f1eed444e656abf04833a93631f56d0a18b2b6ff3be511d4a5",
+      "scope": "complete assigned lossless unique-paragraph chunk of coordinator history"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/resumption/summary.json",
+      "bytes": 3487,
+      "sha256": "735d6bc89129ed890831ad76abb503217636ca05b8bcf1e9bac117e820d21da9",
+      "scope": "full prior acceptance/status record read; historical scope retained without reacceptance"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/resumption2/summary.json",
+      "bytes": 2492,
+      "sha256": "dd6c1d4d9189e9eea19fa36882e101f713e73bef484e5ff7cc6703f8a93ba50f",
+      "scope": "full prior acceptance/status record read; historical scope retained without reacceptance"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/resumption3/summary.json",
+      "bytes": 3065,
+      "sha256": "6341dfc76779b6037ad653495922ba7ed54c724e9f6bc56dbc43e4211d0a7a5b",
+      "scope": "full prior acceptance/status record read; historical scope retained without reacceptance"
+    },
+    {
+      "path": "docs/qa/1-samuel-25-28/owner-run-2026-12-08/summary.json",
+      "bytes": 12962,
+      "sha256": "0cf92977dab03649303352eb1173a48dd6cfc232a6c4b94f5ea43f886028fe82",
+      "scope": "full prior acceptance/status record read; historical scope retained without reacceptance"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "recorded_utc": "2026-12-09T01:08:08.146327+00:00",
+  "recorded_before_repository_edits": true,
+  "coordinator": "/root",
+  "original_author": "/root/author",
+  "original_content_reviewer": "/root/content_review",
+  "continuation_reviewers": [
+    "/root/editorial_continuity",
+    "/root/reader_runtime",
+    "/root/preservation_audit"
+  ],
+  "starting_main": "e4abee25425276934130b8d52f35c78c995d42f2",
+  "starting_task": "e602ef30cf90d3d291f72b1d47bee1f5cbc9158c",
+  "accepted_source": "7e6b224be5df5d497fd5a66873b3c7e275f02cac",
+  "local_branch": "integration/1-samuel-29-31-resume",
+  "worktree": "/workspace/scratch/75409d1ae055/integration",
+  "existing_paths_to_integrate": [
+    "Exodus-Study.html",
+    "Genesis-Study.html",
+    "Leviticus-Study.html",
+    "README.html",
+    "README.md",
+    "assets/guide-data.js",
+    "docs/CHAPTER-STUDIES.md",
+    "docs/handoffs/09-1-samuel.md",
+    "index.html",
+    "manifest.json",
+    "source/data/books.json",
+    "source/data/edition-config.json",
+    "source/data/reading-plan.json",
+    "source/scripts/tests/html-review.test.mjs"
+  ],
+  "new_paths_to_integrate": [
+    "docs/qa/1-samuel-29-31/reader.json",
+    "source/1-samuel-chapters/29.md",
+    "source/1-samuel-chapters/30.md",
+    "source/1-samuel-chapters/31.md",
+    "source/data/1-samuel-audit-29-31.json",
+    "source/data/artwork-plan-1-samuel-29-31.json",
+    "source/data/prophecy-1-samuel-29-31.json",
+    "source/data/research-1-samuel-29-31.json",
+    "source/data/visuals-1-samuel-29-31.json"
+  ],
+  "coordinator_owned_additional_paths": [
+    "docs/PROJECT-CONTEXT.md",
+    "docs/STATUS.md",
+    "docs/WORKFLOW.md",
+    "docs/CHAPTER-EXPANSION-PRIORITY.md",
+    "source/PROJECT-PLAN.md",
+    "docs/handoffs/00-coordination.md",
+    "docs/handoffs/Bible-Study-Guide-After-1-Samuel-29-31-Review.txt",
+    "docs/qa/1-samuel-29-31/**"
+  ],
+  "restrictions": [
+    "Retained previous directories read-only; invalid Git pointers recorded, not repaired or pruned.",
+    "Nine accepted editorial files copied exactly without redrafting.",
+    "All original 25\u201328 evidence remains accepted, byte-identical.",
+    "Unchanged current-main validator, external reports.",
+    "No changes to source/data/TEXT-PCE.txt or earlier manuscripts/artwork/fonts/SVGs/shared behavior.",
+    "No 2 Samuel study drafting; runtime acceptance pending until actual fresh execution and independent screenshot inspection.",
+    "Publication with verified expected heads, no force."
+  ]
+}

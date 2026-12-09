@@ -1,0 +1,16 @@
+{
+  "tested_integration_head": "d46f60e9874d1ca1308d359c4b907aba96e4042d",
+  "command": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+    "--test",
+    "source/scripts/tests/html-review.test.mjs"
+  ],
+  "status": "PASS",
+  "tests": 9,
+  "passed": 9,
+  "failed": 0,
+  "execution": "Actually executed against the exact subsequently committed selection/test bytes, before commit.",
+  "test_file_sha256": "709d118bdf266b39b33fbf22e74b6be23ee293bdffef60567ceba03d9a3b6077",
+  "scope": "Existing selection, index, neighbour-boundary and invalid-selection regression; only the current-range expectation and label changed.",
+  "temporary_dependency_link": "Root-created source/node_modules symlink to exact installed runtime dependencies was removed after build/test. It was not committed."
+}

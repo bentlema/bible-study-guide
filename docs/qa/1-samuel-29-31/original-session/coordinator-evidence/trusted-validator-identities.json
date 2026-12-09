@@ -1,0 +1,29 @@
+{
+  "trusted_validator_checkout": "/workspace/scratch/75971bbb8d09/published-owner-final",
+  "trusted_head": "e4abee25425276934130b8d52f35c78c995d42f2",
+  "checked_source_candidate": "2f160cc35f14ff568b09a102cf3d30c5106d7b75",
+  "files": [
+    {
+      "path": "source/scripts/validate-pilot.mjs",
+      "bytes": 35160,
+      "git_blob": "875d460d2803f919effd137461c8fbdabeea4268",
+      "sha256": "7570968a9635ed95c0386bcca1116672a3a670a9329fc4019c3267b072928c62",
+      "unchanged_from_starting_main": true
+    },
+    {
+      "path": "source/scripts/scripture.mjs",
+      "bytes": 1112,
+      "git_blob": "3b4d40cb71f3a3a05ebf796de0b67da5c027a8c8",
+      "sha256": "d090114eecbec53138aaa3924ea74702c20856df59f349ff10689c2d0e6cf6b9",
+      "unchanged_from_starting_main": true
+    },
+    {
+      "path": "assets/app.js",
+      "bytes": 7180,
+      "git_blob": "adbae2eb7d8abdfea4e4ebff378ba5e64a3ed3cb",
+      "sha256": "d1272a6f1bf2013af78d3c5514268b4c5cac4285f84e3f878beb4ae9e731068c",
+      "unchanged_from_starting_main": true
+    }
+  ],
+  "scope": "Exact trusted code used for explicit-root focused validation; original code remains unchanged."
+}

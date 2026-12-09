@@ -1,0 +1,22 @@
+{
+  "operator": "/root/reader_qa",
+  "started_utc": "2026-12-09T00:29:32.414350+00:00",
+  "finished_utc": "2026-12-09T00:29:35.396910+00:00",
+  "args": [
+    "node",
+    "/workspace/scratch/91ca2aa4d755/integration/docs/qa/1-samuel-29-31/check-static-reader.mjs",
+    "--root",
+    "/workspace/scratch/91ca2aa4d755/integration",
+    "--baseline",
+    "/workspace/scratch/75971bbb8d09/published-owner-final",
+    "--report",
+    "/workspace/scratch/91ca2aa4d755/qa-evidence/candidate-static-reader.json"
+  ],
+  "environment": {
+    "QA_RUNTIME_ROOT": "/opt/codex/runtimes/codex-primary-runtime/dependencies/node",
+    "QA_EXECUTION_OPERATOR": "/root/reader_qa"
+  },
+  "exit_code": 0,
+  "browser_launched": false,
+  "rebuilt": false
+}

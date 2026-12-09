@@ -1,0 +1,40 @@
+{
+  "status": "RESOLVED_AUDIT_LITERAL_ERROR",
+  "reviewer": "/root/reader_qa",
+  "checked_at_utc": "2026-12-09T00:33:36.764841+00:00",
+  "candidate_head": "d46f60e9874d1ca1308d359c4b907aba96e4042d",
+  "candidate_tree": "8b84f3fc6807b80aefc64019881afeef211a8550",
+  "initial_report": {
+    "path": "candidate-preservation-audit.json",
+    "bytes": 125377,
+    "sha256": "77ec51b39bdb630fe536ba61ed8393c6a4dcf31bfe9acefa6d5be8595d0b8465",
+    "retained_status": "FAIL"
+  },
+  "original_audit_script": {
+    "path": "audit-candidate-preservation.py",
+    "bytes": 20479,
+    "sha256": "3dd938eaeac32fa292fe3558d2c8824324e373e01799c18a59d6f8b7f6ed9e15"
+  },
+  "cause": "The external audit script accidentally omitted the characters 93 from its expected KJV hash literal. Its 62-character literal could not equal the correct 64-character SHA-256 digest. The original file identity record, full baseline comparison and separately executed static checker already recorded the correct digest. This is an audit-assertion transcription error, not a corpus or reader discrepancy.",
+  "incorrect_literal": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed020093f5ce237f9c424e5",
+  "correct_expected_sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5",
+  "actual_candidate_and_baseline_sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5",
+  "candidate_and_baseline_bytes": 4492936,
+  "actual_corpus_identity": {
+    "path": "source/data/TEXT-PCE.txt",
+    "git_mode": "100644",
+    "git_type": "blob",
+    "git_blob": "6d599524ddd617893056b37e66894ac87430d06d",
+    "bytes": 4492936,
+    "sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5",
+    "disk_matches_git_blob": true,
+    "disk_matches_git_mode": true
+  },
+  "candidate_equals_baseline_byte_for_byte": true,
+  "other_original_audit_errors": [],
+  "corrective_scope": "Re-read and hash the exact candidate and baseline corpus; confirm the original full-file identity record and unchanged candidate HEAD/status. Preserve the original failed report and script. No product files, earlier reports or checkouts were edited; no build or browser action.",
+  "worktree_status_after": "",
+  "full_tree_reexecution": false,
+  "browser_launched": false,
+  "rebuilt": false
+}

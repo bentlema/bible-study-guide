@@ -1,0 +1,30 @@
+{
+  "reviewer": "/root/reader_runtime",
+  "recorded_utc": "2026-12-09T01:07:17.234765+00:00",
+  "scope": "Read-only identity continuity of retained integration files against recorded final candidate and static-input inventories; no Git repository recovery, new static execution, rebuild or browser claim.",
+  "retained_root": "/workspace/scratch/91ca2aa4d755/integration",
+  "inventories": [
+    {
+      "inventory": "/workspace/scratch/91ca2aa4d755/qa-evidence/candidate-all-file-identities.json",
+      "inventory_sha256": "c3f46fb222d48f01b3a511c8c1c2a5e3aeb2aedf321780b88b0ea7c9877797b6",
+      "recorded_candidate_head": "d46f60e9874d1ca1308d359c4b907aba96e4042d",
+      "recorded_candidate_tree": "8b84f3fc6807b80aefc64019881afeef211a8550",
+      "files": 1924,
+      "missing": [],
+      "mismatches": [],
+      "passed": true
+    },
+    {
+      "inventory": "/workspace/scratch/91ca2aa4d755/qa-evidence/candidate-static-input-binding.json",
+      "inventory_sha256": "4d4d61b0949083c93c5fdbec805a90c92fd67e4835835795452649b397bb5664",
+      "recorded_candidate_head": "d46f60e9874d1ca1308d359c4b907aba96e4042d",
+      "recorded_candidate_tree": "8b84f3fc6807b80aefc64019881afeef211a8550",
+      "files": 707,
+      "missing": [],
+      "mismatches": [],
+      "passed": true
+    }
+  ],
+  "errors": [],
+  "status": "PASS_IDENTITY_CONTINUITY_ONLY"
+}

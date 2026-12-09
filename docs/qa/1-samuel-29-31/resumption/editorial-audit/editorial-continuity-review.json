@@ -1,0 +1,220 @@
+{
+  "status": "PASS",
+  "reviewer": "/root/editorial_continuity",
+  "recorded_at_utc": "2026-12-09T01:09:05.613367+00:00",
+  "review_type": "Independent continuation identity and provenance audit of already completed substantive nine-file review",
+  "decision": "The retained final 1 Samuel 29–31 source can be reused exactly. No manuscript redraft, repeat 25–28 acceptance or new substantive content review is required by the verified unchanged identities. Preserve and publish the original final review, original findings/corrections, original failed structural report and exact inputs, and all reading provenance. Current publication and fresh reader acceptance remain separate.",
+  "actual_original_author": "/root/author",
+  "actual_original_separate_reviewer": "/root/content_review",
+  "original_content_review": {
+    "path": "/workspace/scratch/91ca2aa4d755/reviewer-evidence/independent-review.json",
+    "bytes": 28705,
+    "sha256": "de6f463d4c7df954c3c34365c67c13e32fa1686da2a6557e5907a6ee7cafb872"
+  },
+  "source": {
+    "inspected_main": "e4abee25425276934130b8d52f35c78c995d42f2",
+    "published_source": "7e6b224be5df5d497fd5a66873b3c7e275f02cac",
+    "published_source_tree": "0578ec105b1f6e2a78169e35c846b77ecb3aa9a4",
+    "published_source_parents": [
+      "e4abee25425276934130b8d52f35c78c995d42f2"
+    ],
+    "reviewed_local_source": "2f160cc35f14ff568b09a102cf3d30c5106d7b75",
+    "reviewed_local_tree": "0578ec105b1f6e2a78169e35c846b77ecb3aa9a4",
+    "mapping": "Published source consolidates the accepted local draft sequence. Complete source trees and all nine file identities are equal, while parent sequences and commit metadata remain separately recorded."
+  },
+  "verified_counts": {
+    "editorial_files": 9,
+    "retained_file_copy_checks": 45,
+    "validator_inputs": 20,
+    "current_main_implementation_files": 3,
+    "review_referenced_receipts": 36,
+    "chapters": 3,
+    "assigned_verses": 55,
+    "supporting_verses": 348,
+    "unique_reading_verses": 403,
+    "declared_ranges": 55,
+    "verse_instances_including_overlap": 425,
+    "words": 10166,
+    "questions": 24,
+    "working_source_studies": 267,
+    "samuel_source_studies": 31,
+    "unchanged_unowned_baseline_paths": 1881
+  },
+  "original_review_finding_dispositions": [
+    {
+      "id": "1SA-29-31-CONTENT-001",
+      "severity": "minor",
+      "disposition": "resolved",
+      "correction": "The earlier misleading reports in chapter 27 are part of the evidence the reader possesses."
+    },
+    {
+      "id": "1SA-29-31-CONTENT-002",
+      "severity": "minor",
+      "disposition": "resolved",
+      "correction": "Their deed removes the defeated dead from the enemy's public display."
+    },
+    {
+      "id": "1SA-29-31-CONTENT-003",
+      "severity": "minor",
+      "disposition": "resolved",
+      "correction": "Both locators now specify Psalm 68:18. No new reading is claimed; final source citations resolve entirely within the actual 403-verse reading."
+    }
+  ],
+  "original_structural_failure": {
+    "category": "Strict reading-map formatting",
+    "original_failed_report_and_inputs": {
+      "path": "preserved-initial-validation-verification.json",
+      "bytes": 3680,
+      "sha256": "95c6e94665c195c056e6d42ffeb40b39ec0763e1b66dbbc038b65d9b39814fc9"
+    },
+    "description": "Three introductory paragraphs were moved above their Reading map headings. The unchanged validator rejected them as unrecognized map rows before the move and accepted the unchanged 55-verse maps afterward. This correction is distinct from the three content/citation findings."
+  },
+  "handoff": {
+    "bytes": 81453,
+    "sha256": "8daa5099a7661ceca4f02e4dcfc6e68dc11efdc7a2e3116938359b266866530e",
+    "original_bytes_expected": true,
+    "original_hash_expected": true,
+    "exact_suffix": true,
+    "current_bytes": 96788,
+    "current_sha256": "841e947618c5accb09241dd37c7e36e3058a501b1c5215b9ce0cc30687ea0870"
+  },
+  "unchanged_editorial_files": [
+    {
+      "path": "source/1-samuel-chapters/29.md",
+      "bytes": 19071,
+      "sha256": "c5215b45a398bb500c54639c11d65dad3929c0214456174e28650f6aeedbb28b",
+      "git_blob": "d9235affe4b6d996e13dc42bd463b610fb936d90",
+      "matches_review": true,
+      "matches_author_manifest": true,
+      "retained_integration_identical": true
+    },
+    {
+      "path": "source/1-samuel-chapters/30.md",
+      "bytes": 23260,
+      "sha256": "66f55ba03161526f42f7d562ba646fe3d416d461c68fc68fe4c4826e49d1e4fb",
+      "git_blob": "b13c8ca5a3ff766f43f1fc8e3678167ca99da36d",
+      "matches_review": true,
+      "matches_author_manifest": true,
+      "retained_integration_identical": true
+    },
+    {
+      "path": "source/1-samuel-chapters/31.md",
+      "bytes": 21512,
+      "sha256": "b8bd017c3796f7120170a2f3332439ce4e578c282474d11ed9357c58d2842910",
+      "git_blob": "bf51ae56d45346c29bc682b0a90483a65f227372",
+      "matches_review": true,
+      "matches_author_manifest": true,
+      "retained_integration_identical": true
+    },
+    {
+      "path": "source/data/1-samuel-audit-29-31.json",
+      "bytes": 21745,
+      "sha256": "a1259f2775e2e05f4dab0a4098befc643d02ad058fb0bc7e2ff1f732fcb6f132",
+      "git_blob": "093ec4ab8407a19359d399f3fb78a12f91d432fb",
+      "matches_review": true,
+      "matches_author_manifest": true,
+      "retained_integration_identical": true
+    },
+    {
+      "path": "source/data/research-1-samuel-29-31.json",
+      "bytes": 6106,
+      "sha256": "7aefcb904cb0a5867bfe82bad92e19a8c21a8aa9daaebb8b1bb22beba404f75e",
+      "git_blob": "affe1abd42cf9e32588deef4eea6c614635c1fbe",
+      "matches_review": true,
+      "matches_author_manifest": true,
+      "retained_integration_identical": true
+    },
+    {
+      "path": "source/data/prophecy-1-samuel-29-31.json",
+      "bytes": 8395,
+      "sha256": "2813797b470d556a2fcd18dee73ad91046b7baa247fdecdeba34b5b714bd2eee",
+      "git_blob": "9a63f3b9aecafce9983d8357814889d2f7558f1c",
+      "matches_review": true,
+      "matches_author_manifest": true,
+      "retained_integration_identical": true
+    },
+    {
+      "path": "source/data/artwork-plan-1-samuel-29-31.json",
+      "bytes": 7260,
+      "sha256": "d4b05ead9b91182b2c5ce67e3da7ee1a4285544865bbe3d2b8c095d5aa35c6df",
+      "git_blob": "0633257af4b6c1e50da015a245765a2a49b6a2ec",
+      "matches_review": true,
+      "matches_author_manifest": true,
+      "retained_integration_identical": true
+    },
+    {
+      "path": "source/data/visuals-1-samuel-29-31.json",
+      "bytes": 4755,
+      "sha256": "faa570fa900d0b2f669e216e55b5a23e6cfcf04bb1e9f038abccb451489920ca",
+      "git_blob": "56cd9ec07ebc3f0a62280ad752af165424b7ddf9",
+      "matches_review": true,
+      "matches_author_manifest": true,
+      "retained_integration_identical": true
+    },
+    {
+      "path": "docs/handoffs/09-1-samuel.md",
+      "bytes": 96788,
+      "sha256": "841e947618c5accb09241dd37c7e36e3058a501b1c5215b9ce0cc30687ea0870",
+      "git_blob": "478449039dcf1e4bb382031cd0e286142530c2a9",
+      "matches_review": true,
+      "matches_author_manifest": true,
+      "retained_integration_identical": true
+    }
+  ],
+  "verification_receipts": [
+    {
+      "path": "/workspace/scratch/75409d1ae055/editorial-audit/ownership-before-audit.json",
+      "bytes": 1675,
+      "sha256": "620a9cafe6399b55819248cd54c5eae010ee9629a2388a8c42133a1053b37629"
+    },
+    {
+      "path": "/workspace/scratch/75409d1ae055/editorial-audit/retained-identity-checks.json",
+      "bytes": 21904,
+      "sha256": "3b29f7afc7bcdc1f1d619cb0ddb6bdb9041b41b0584223aca92e8adfe7ba03e5"
+    },
+    {
+      "path": "/workspace/scratch/75409d1ae055/editorial-audit/published-source-identity.json",
+      "bytes": 12249,
+      "sha256": "d4474614f432c57f0283c6270e49b3cd4fe990aabc58e06ed7f8ddfd8be69765"
+    },
+    {
+      "path": "/workspace/scratch/75409d1ae055/editorial-audit/resolver-reconciliation.json",
+      "bytes": 2088,
+      "sha256": "b0a2aaa1d5d8ff35c577c3d824a21818d502126b7cfa6482b9c144236567e765"
+    },
+    {
+      "path": "/workspace/scratch/75409d1ae055/editorial-audit/original-review-receipt-integrity.json",
+      "bytes": 17078,
+      "sha256": "c0ace79e824e75d5eef295d157ae8592fd4380d22275f1f09d2b77d1e1d49d8d"
+    },
+    {
+      "path": "/workspace/scratch/75409d1ae055/editorial-audit/retained-evidence-inventory.json",
+      "bytes": 25584,
+      "sha256": "31f3523211d63684eb5eea9fa25a91b727330a9bd84990f5da65dea782fe4273"
+    }
+  ],
+  "actual_current_inspection": [
+    "Read the original ownership records, complete substantive review decision/method/manuscript/fragment/handoff judgments, all three original findings and all three independent revision verifications, final validation binding and preserved original structural-failure record.",
+    "Inspected complete research provenance and new six-field handoff prefix; inspected manuscript reading maps, study-question sections, source notes and original reviewer per-chapter judgments. This continuation does not claim a second complete theological reread.",
+    "Compared all nine complete published source blobs with the final actual review and author manifest, then compared all nine complete retained copies in five locations by bytes, Git blob and SHA-256.",
+    "Verified all 20 final validator input identities and all 3 unchanged implementation files against currently fetched published source and main. This is identity review, not new validator execution.",
+    "Freshly executed the supplied resolver and checked the entire returned reference/verse/text output against original author and separate reviewer outputs: all 55 declared references and all 403 distinct verses match. The original reviewers retain credit for their actual full passage reading.",
+    "Recounted complete source manuscripts and each new map/question/word count directly; confirmed exactly nine changed source paths and byte/mode preservation of all 1881 unowned baseline files.",
+    "Verified every one of the 36 path/hash receipts embedded in the original independent review and inventoried all currently retained author/reviewer/coordinator evidence files."
+  ],
+  "limits": [
+    "No retained original was changed. Dangling historical Git pointers remain untouched, not repaired/pruned/recovered.",
+    "This report does not claim runtime/browser execution, screenshot inspection, fresh rendering, publication completion or reacceptance of 25–28.",
+    "Original reviewed whole handoff is 96788 bytes. If later metadata prefixes are added, preserve its complete bytes as a suffix and separately review the metadata; do not call the changed whole handoff identical."
+  ],
+  "remaining_concrete_gates": [
+    "Publish preserved original acceptance/evidence and completed reader integration with verified expected heads and complete published readback.",
+    "Bind current validation/publication to these same editorial identities; rerun unchanged focused validation only as required by coordinator gate.",
+    "Test the actual published reader in a fresh checkout without rebuilding using permitted runtime, or retain a concrete pending runtime gate and prepare the commit-pinned owner runner. Independently inspect every resulting screenshot."
+  ],
+  "separate_protected_gates": [
+    "Artwork generation and visual acceptance; proposed register integration.",
+    "Full teacher-series comparison, 117-study illustrated-release registration, PDF and release artifacts.",
+    "Deferred navigation, map/Visual Bible, historical deferred-source findings and all six private second-copy/restoration gaps."
+  ]
+}

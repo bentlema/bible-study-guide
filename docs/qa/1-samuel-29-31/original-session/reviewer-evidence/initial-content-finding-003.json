@@ -1,0 +1,25 @@
+{
+  "reviewer": "/root/content_review",
+  "author": "/root/author",
+  "recorded_at_utc": "2026-12-09T00:25:29.494234+00:00",
+  "snapshot": "snapshot-initial-nine-manifest.json",
+  "id": "1SA-29-31-CONTENT-003",
+  "severity": "minor",
+  "paths": [
+    "source/data/1-samuel-audit-29-31.json",
+    "docs/handoffs/09-1-samuel.md"
+  ],
+  "location": "Chapter30 audit, passage30:26\u201331 explanation; new handoff Chapter30 editorial-decisions paragraph",
+  "original_text": [
+    "Ephesians quotes Psalm 68 rather than this chapter.",
+    "Ephesians' explicit quotation belongs to Psalm 68, not to this raid."
+  ],
+  "finding": "These broad chapter locators expand to all 35 verses, while the precise quotation reference and actual declared reading are Psalm 68:18. The interpretation is supported by the read verse; the shorthand creates an avoidable scope mismatch in the exact reading record. The manuscript and proposed-register entry already cite 68:18 precisely.",
+  "requested_correction": "Use Psalm 68:18 in these two new-source locators, or actually read and record the complete Psalm if broader scope is intended. Preserve the historical handoff suffix unchanged.",
+  "scripture_checked": [
+    "Psalm 68:18",
+    "Ephesians 4:7-12"
+  ],
+  "disposition": "open",
+  "supplemental_detection": "citation-reconciliation-initial-nine.json records 34 unread verses under the single broad audit citation; no unresolved references or other uncovered verses."
+}

@@ -1,0 +1,62 @@
+{
+  "operator": "/root/reader_qa",
+  "recorded_utc": "2026-12-09T00:08:35.190643+00:00",
+  "status": "PASS",
+  "scope": "Syntax only; no browser or new reader execution",
+  "checks": [
+    {
+      "path": "docs/qa/1-samuel-29-31/capture-samuel-chart.mjs",
+      "check": "node --check",
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": "",
+      "sha256": "9e7513ac04ef7396a8522fc7b7a670f6942e9910bdbfe464c9dc3f4c34fc2185"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/check-offline.mjs",
+      "check": "node --check",
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": "",
+      "sha256": "0ac17a1c26382c0da56429fbd6ca4099c731080fd1ed98964cbb063ab535d807"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/check-source-to-html.mjs",
+      "check": "node --check",
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": "",
+      "sha256": "1127806751a28542a695e49a5aa8ba0b185c1b5874970ed71d1d737713f281ba"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/check-static-reader.mjs",
+      "check": "node --check",
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": "",
+      "sha256": "537aa8a0fb5f1ca6d5aaa0c0429ad415afb13be124387794243443a47d958553"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/run-macos-offline.mjs",
+      "check": "node --check",
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": "",
+      "sha256": "de54c34ff686172f483af45b5baff3eaf6e4405a94efe053bc09e25b8485add5"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/verify-samuel-reader.mjs",
+      "check": "node --check",
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": "",
+      "sha256": "c7810ad2aaf94b4a71c37957da66f3b4ed2d2274187519fa5896df5cb7273378"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/static-reader-parser.py",
+      "check": "ast.parse only; no checkout pycache",
+      "status": "PASS",
+      "sha256": "36ab43ed2b978a240b860fe06ce0ee90d56001d1affff28ae5d367da432e425f"
+    }
+  ]
+}

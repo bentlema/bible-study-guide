@@ -1,0 +1,33 @@
+{
+  "main": "e4abee25425276934130b8d52f35c78c995d42f2",
+  "tree": "dd5ff257d7348a2dff0ad890bed8896b5cc73f5f",
+  "branches": 35,
+  "refs": 53,
+  "samuel_branches": 16,
+  "nonancestor_branches": [
+    "refs/heads/tooling/numbers-pilot-scripture-navigation-01-04",
+    "refs/heads/visual-bible/01-genesis",
+    "refs/heads/visual-bible/02-exodus",
+    "refs/heads/visual-bible/03-leviticus",
+    "refs/heads/visual-bible/04-numbers",
+    "refs/heads/visual-bible/05-deuteronomy"
+  ],
+  "base_files": 1882,
+  "base_bytes": 290981432,
+  "worktrees": 9,
+  "all_clean": true,
+  "corpus": {
+    "path": "source/data/TEXT-PCE.txt",
+    "mode": "100644",
+    "git_blob": "6d599524ddd617893056b37e66894ac87430d06d",
+    "sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5",
+    "bytes": 4492936
+  },
+  "handoff": {
+    "path": "docs/handoffs/09-1-samuel.md",
+    "mode": "100644",
+    "git_blob": "bab15c5eb465a7e232b83a8c81092448c349b9dd",
+    "sha256": "8daa5099a7661ceca4f02e4dcfc6e68dc11efdc7a2e3116938359b266866530e",
+    "bytes": 81453
+  }
+}

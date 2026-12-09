@@ -1,0 +1,107 @@
+{
+  "range": "1 Samuel 29\u201331",
+  "status": "SOURCE_ACCEPTED_FRESH_BROWSER_ACCEPTANCE_PENDING",
+  "source_local_head": "2f160cc35f14ff568b09a102cf3d30c5106d7b75",
+  "source_tree": "0578ec105b1f6e2a78169e35c846b77ecb3aa9a4",
+  "source_author": "/root/author",
+  "separate_content_reviewer": "/root/content_review",
+  "chapters": [
+    {
+      "chapter": 29,
+      "title": "Dismissed from the Battle, Preserved for Another Task",
+      "verses": 11,
+      "words": 3015,
+      "questions": 8
+    },
+    {
+      "chapter": 30,
+      "title": "Strength in the LORD, Recovery at Ziklag",
+      "verses": 31,
+      "words": 3742,
+      "questions": 8
+    },
+    {
+      "chapter": 31,
+      "title": "Gilboa, the Fallen King, and the Kindness of Jabesh",
+      "verses": 13,
+      "words": 3409,
+      "questions": 8
+    }
+  ],
+  "editorial_files": 9,
+  "assigned_verses": 55,
+  "study_questions": 24,
+  "manuscript_words": 10166,
+  "working_source_studies": 267,
+  "samuel_source_studies": 31,
+  "canonical_samuel_chapters": 31,
+  "canonical_samuel_verses": 810,
+  "illustrated_release_studies": 117,
+  "focused_validation": {
+    "status": "PASS",
+    "expected_verses": 55,
+    "mapped_verses": 55,
+    "audited_verses": 55,
+    "reference_strings": 349,
+    "inputs": 20,
+    "issues": 0,
+    "scope": "Structural validation, separately bound to actual independent content acceptance."
+  },
+  "static_reader": {
+    "status": "PASS_STATIC_ONLY_RETAINED_INPUTS_VERIFIED",
+    "candidate_local_head": "d46f60e9874d1ca1308d359c4b907aba96e4042d",
+    "source_rendered_texts": 267,
+    "samuel_studies": 31,
+    "canonical_samuel_chapters": 31,
+    "canonical_samuel_verses": 810,
+    "unique_actual_static_inputs": 707,
+    "direct_input_hashes": 397,
+    "documents": 7,
+    "unique_local_resources": 308,
+    "image_placements": 540,
+    "svg_placements": 220,
+    "fresh_published_execution": "PENDING_PUBLICATION",
+    "execution_report": "original-session/qa-evidence/candidate-static-reader.json",
+    "continuity_review": "resumption/reader-audit/retained-input-identity-review.json"
+  },
+  "fresh_published_browser": {
+    "status": "BLOCKED",
+    "actual_browser": null,
+    "actual_browser_version": null,
+    "actual_viewports": [],
+    "sessions": 0,
+    "screenshots": 0,
+    "independent_screenshot_reviews": 0,
+    "blocker": "The local /usr/bin/chromium shell launcher has no executable target: /usr/lib/chromium points to absent /opt/codex/browsers/chromium. Read-only discovery found no usable installed browser or retained browser archive.",
+    "inventory": "resumption/reader-audit/current-browser-inventory.json",
+    "download_install_retry_or_reroute_attempted": false,
+    "prepared_owner_runner": "run-macos-offline.mjs",
+    "instructions": "MACOS-OFFLINE-VERIFICATION.md",
+    "planned_viewports": [
+      {
+        "width": 1440,
+        "height": 1000
+      },
+      {
+        "width": 390,
+        "height": 844
+      }
+    ],
+    "planned_viewports_are_not_execution_evidence": true
+  },
+  "previous_25_28_acceptance": "Accepted by actual PR #15 post-merge record; original historical review-pending reports are retained and are not reopened.",
+  "limits": [
+    "Static evidence does not establish runtime navigation, image/font decoding, layout, chart geometry, panning, print dimensions or screenshots.",
+    "No physical-device, Safari, Firefox or PDF verification is claimed.",
+    "Three painting plans, three explanatory-visual plans and six proposed register records are not accepted production work.",
+    "Teacher-series, illustrated edition, PDF/release, deferred navigation, map/Visual Bible, historical deferred-source and private-archive gates remain separate."
+  ],
+  "stopping_point": "No study of 2 Samuel 1 is authorized in this assignment.",
+  "source_published_head": "7e6b224be5df5d497fd5a66873b3c7e275f02cac",
+  "reader_runtime_accepted": false,
+  "milestone_complete": false,
+  "original_editorial_review": "original-session/reviewer-evidence/independent-review.json",
+  "final_source_binding": "original-session/coordinator-evidence/source-publication-binding.json",
+  "current_editorial_identity_review": "resumption/editorial-audit/editorial-continuity-review.json",
+  "current_focused_validation": "resumption/coordinator-evidence/fresh-validation/pilot-1-samuel-29-31.json"
+}

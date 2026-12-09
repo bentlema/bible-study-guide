@@ -1,0 +1,17 @@
+{
+  "agent": "/root/preservation_audit",
+  "role": "read-only continuation and preservation auditor",
+  "read_root": "/workspace/scratch/91ca2aa4d755/integration",
+  "write_root": "/workspace/scratch/75409d1ae055/preservation-audit",
+  "owned_paths": [
+    "/workspace/scratch/75409d1ae055/preservation-audit/**"
+  ],
+  "repository_mutations_authorized": false,
+  "started_utc": "2026-12-09T01:06:25.106324+00:00",
+  "retained_git_probe": {
+    "exit": 128,
+    "stdout": "",
+    "stderr": "fatal: gitfile does not point to a valid repository: /workspace/scratch/91ca2aa4d755/integration/.git\n"
+  },
+  "scope": "Inspect current retained evidence, preservation requirements and coordinator documentation. No historical source reacceptance, no worktree repair or pruning."
+}

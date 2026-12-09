@@ -1,0 +1,35 @@
+{
+  "status": "PASS_READ_ONLY_CODE_REVIEW",
+  "reviewer": "/root/reader_qa",
+  "recorded_utc": "2026-12-09T00:21:34.532585+00:00",
+  "reviewed_files": [
+    {
+      "path": "/workspace/scratch/91ca2aa4d755/prepare-reader-integration.py",
+      "sha256": "c1b921ce37bf516a475ee0632377a1cc2b95b3882e0bf350a8e9b6c1715cb925",
+      "bytes": 3062
+    },
+    {
+      "path": "/workspace/scratch/91ca2aa4d755/readback-publication.py",
+      "sha256": "b644aeedf552ad7893e1f315cd436a146541c66f95d112a7f845cc03124a8f30",
+      "bytes": 3625
+    }
+  ],
+  "inspected_candidate_head": "59e5784da74da67de60a1dbe6754591df869dcde",
+  "inspected_candidate_tree": "571e069f5d280d1f558ba21306368e6286965c19",
+  "findings": [],
+  "verified_by_reading": [
+    "Selection edit extends only current Samuel HTML list to31 and preserves canonical/illustrated configuration.",
+    "Existing regression changes its selected-count expectation; no new implementation or policy change.",
+    "README and chapter-index current strings match the replacements. Samuel is the last table, so appending29\u201331 rows is currently structurally correct.",
+    "Exact initial config/test assertions prevent a successful accidental second application; script is a one-time staged edit, not a reusable builder.",
+    "Dynamic titles come from actual new manuscripts. Source-review-complete text must be applied only once independent source acceptance actually exists.",
+    "Readback requires exact checkout HEAD and clean status; validates API commit/tree/ordered parents/untruncated full tree.",
+    "Every non-tree entry must be a Git blob; disk bytes/mode/symlink handling match Git tree/blob bytes and independent SHA256/byte length.",
+    "Output receipt is external and new; working tree checked clean again; no checkout mutation or browser claim."
+  ],
+  "limits": [
+    "No helper executed and no new tests performed during this review.",
+    "The caller establishes fresh-checkout creation/no-rebuild provenance; the readback script verifies exact API/Git/disk identity but does not itself create that checkout.",
+    "Raw API observations must come from actual target publication, not an earlier candidate."
+  ]
+}

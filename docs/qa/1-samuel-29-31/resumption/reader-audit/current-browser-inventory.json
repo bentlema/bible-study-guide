@@ -1,0 +1,86 @@
+{
+  "reviewer": "/root/reader_runtime",
+  "recorded_utc": "2026-12-09T01:06:28.210756+00:00",
+  "read_only_discovery": true,
+  "observations": [
+    {
+      "path": "/usr/bin/chromium",
+      "lexists": true,
+      "exists": true,
+      "is_symlink": false,
+      "bytes": 5064,
+      "sha256": "2c8d32d29dc6781c35ae196ea83299d507ac88fc339301abe74672feda299779",
+      "file_type": "/usr/bin/chromium: POSIX shell script, ASCII text executable"
+    },
+    {
+      "path": "/usr/bin/chromium-browser",
+      "lexists": false,
+      "exists": false,
+      "is_symlink": false
+    },
+    {
+      "path": "/usr/bin/google-chrome",
+      "lexists": false,
+      "exists": false,
+      "is_symlink": false
+    },
+    {
+      "path": "/usr/bin/firefox",
+      "lexists": false,
+      "exists": false,
+      "is_symlink": false
+    },
+    {
+      "path": "/usr/lib/chromium",
+      "lexists": true,
+      "exists": false,
+      "is_symlink": true,
+      "symlink_target": "/opt/codex/browsers/chromium"
+    },
+    {
+      "path": "/opt/codex/browsers/chromium",
+      "lexists": false,
+      "exists": false,
+      "is_symlink": false
+    },
+    {
+      "path": "/opt/google/chrome/chrome",
+      "lexists": false,
+      "exists": false,
+      "is_symlink": false
+    },
+    {
+      "path": "/root/.cache/ms-playwright",
+      "lexists": false,
+      "exists": false,
+      "is_symlink": false
+    },
+    {
+      "path": "/home/agent/.cache/ms-playwright",
+      "lexists": false,
+      "exists": false,
+      "is_symlink": false
+    }
+  ],
+  "commands": {
+    "chromium": "/usr/bin/chromium",
+    "chromium-browser": null,
+    "google-chrome": null,
+    "firefox": null,
+    "node": "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+    "npm": "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/npm"
+  },
+  "version_probe": {
+    "argv": [
+      "/usr/bin/chromium",
+      "--version"
+    ],
+    "exit_code": 127,
+    "stdout": "",
+    "stderr": "/usr/bin/chromium: 9: [: 5225701376: unexpected operator\n/usr/bin/chromium: 153: exec: /usr/lib/chromium/chromium: not found\n"
+  },
+  "download_install_retry_or_reroute_attempted": false,
+  "browser_sessions": 0,
+  "screenshots": 0,
+  "conclusion": "BLOCKED: existing Chromium shell launcher lacks its required executable target. No actual browser/version/viewports available."
+}

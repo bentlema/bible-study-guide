@@ -1,0 +1,41 @@
+{
+  "recorded_utc": "2026-12-09T00:07:26.457079+00:00",
+  "coordinator": "/root",
+  "author": "/root/author",
+  "content_reviewer": "/root/content_review",
+  "qa_preparer": "/root/reader_qa",
+  "starting_main": "e4abee25425276934130b8d52f35c78c995d42f2",
+  "starting_tree": "dd5ff257d7348a2dff0ad890bed8896b5cc73f5f",
+  "integration_branch": "integration/1-samuel-29-31",
+  "integration_worktree": "/workspace/scratch/91ca2aa4d755/integration",
+  "author_worktree": "/workspace/scratch/91ca2aa4d755/author",
+  "review_worktree": "/workspace/scratch/91ca2aa4d755/content-review",
+  "qa_worktree": "/workspace/scratch/91ca2aa4d755/reader-qa",
+  "owned_paths": [
+    "README.md",
+    "README.html",
+    "docs/CHAPTER-STUDIES.md",
+    "docs/CHAPTER-STUDIES.html",
+    "source/data/edition-config.json",
+    "source/data/books.json",
+    "source/data/reading-plan.json",
+    "assets/guide-data.js",
+    "index.html",
+    "manifest.json",
+    "docs/PROJECT-CONTEXT.md",
+    "docs/STATUS.md",
+    "docs/WORKFLOW.md",
+    "docs/CHAPTER-EXPANSION-PRIORITY.md",
+    "source/PROJECT-PLAN.md",
+    "docs/handoffs/00-coordination.md",
+    "docs/handoffs/Bible-Study-Guide-After-1-Samuel-29-31-Review.txt",
+    "docs/qa/1-samuel-29-31/**"
+  ],
+  "restrictions": [
+    "Nine editorial source paths owned by author; coordinator integrates exact independently accepted blobs",
+    "No changes to old source/evidence/assets/shared implementation or Scripture",
+    "No force, no repair or pruning of historical worktrees",
+    "No study for 2 Samuel 1",
+    "Full old continuity preserved as exact suffixes when prefixed"
+  ]
+}

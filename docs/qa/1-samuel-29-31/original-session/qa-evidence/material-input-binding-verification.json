@@ -1,0 +1,27 @@
+{
+  "status": "PASS",
+  "operator": "/root/reader_qa",
+  "recorded_utc": "2026-12-09T00:13:45.019867+00:00",
+  "prior_review_snapshot": "70456786c213bb632458fc14bab8afb3765f4cb5",
+  "finding": "Root code review identified that loadReviewMaterial reads matching artwork-plan and visuals files, including planned records, but checker input_sha256 previously bound only research records.",
+  "resolution": "Both new-range checkers now enumerate the helper's exact three filename families and bind each selected file before invoking loadReviewMaterial. Recorded input counts are derived from actual files; historical 627/328 totals are not copied into new evidence. No original harness or shared helper is changed.",
+  "scope": "Syntax verification only. Actual candidate/new published static execution and browser testing remain separate.",
+  "checks": [
+    {
+      "path": "docs/qa/1-samuel-29-31/check-source-to-html.mjs",
+      "check": "node --check",
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": "",
+      "sha256": "61c5f2f8782d25834e2cf9c65328ba1850e9349d9e940daecb85583dfef27fc2"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/check-static-reader.mjs",
+      "check": "node --check",
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": "",
+      "sha256": "22d3202730bc21369328de93df5d2b848a4e0aa9b845061542766e1b4160b320"
+    }
+  ]
+}

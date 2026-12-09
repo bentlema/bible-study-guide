@@ -1,0 +1,83 @@
+{
+  "status": "PASS_CODE_REVIEW_RUNTIME_UNEXECUTED",
+  "reviewer": "/root/reader_runtime",
+  "recorded_utc": "2026-12-09T01:08:12.955665+00:00",
+  "scope": "Current independent full source reading of the eight range-specific QA, runner and instruction files; separate from prior root code review and from any execution evidence.",
+  "original_script_author": "/root/reader_qa (preceding conversation)",
+  "files_read_complete": [
+    {
+      "path": "docs/qa/1-samuel-29-31/MACOS-OFFLINE-VERIFICATION.md",
+      "bytes": 5893,
+      "sha256": "8cb5ac7e83b834aa700179c89f23aab06da98f4e4dcb351c6753a419e311d30a",
+      "git_blob": "120e127f457f14df7d9931adfdc4608842933965",
+      "matches_prior_separate_review": true
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/run-macos-offline.mjs",
+      "bytes": 14050,
+      "sha256": "de54c34ff686172f483af45b5baff3eaf6e4405a94efe053bc09e25b8485add5",
+      "git_blob": "69c626ebe43ac18ce72e2b7cdae8a7cac999ffab",
+      "matches_prior_separate_review": true
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/check-source-to-html.mjs",
+      "bytes": 9183,
+      "sha256": "61c5f2f8782d25834e2cf9c65328ba1850e9349d9e940daecb85583dfef27fc2",
+      "git_blob": "d667a6111facbb080a0b724f313bf08d0b4cddcc",
+      "matches_prior_separate_review": true
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/check-static-reader.mjs",
+      "bytes": 9014,
+      "sha256": "22d3202730bc21369328de93df5d2b848a4e0aa9b845061542766e1b4160b320",
+      "git_blob": "8f314765fda9bc7ac8399d025fd9f2972f33298d",
+      "matches_prior_separate_review": true
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/static-reader-parser.py",
+      "bytes": 6843,
+      "sha256": "36ab43ed2b978a240b860fe06ce0ee90d56001d1affff28ae5d367da432e425f",
+      "git_blob": "472f62ee503b25beb72fc20a9275b7178230bbb5",
+      "matches_prior_separate_review": true
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/check-offline.mjs",
+      "bytes": 24636,
+      "sha256": "ef27799358e0ac37a2af341e11fd7acaba2b2a5e8e1f3d35ca1d243fbac9a0e7",
+      "git_blob": "a67dc3caaefbc4eaa0b0017686145b47c11c8518",
+      "matches_prior_separate_review": true
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/verify-samuel-reader.mjs",
+      "bytes": 19411,
+      "sha256": "c7810ad2aaf94b4a71c37957da66f3b4ed2d2274187519fa5896df5cb7273378",
+      "git_blob": "cf04af2c06a8bcd2164ca0b1fb2a40129449b82f",
+      "matches_prior_separate_review": true
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/capture-samuel-chart.mjs",
+      "bytes": 7661,
+      "sha256": "9e7513ac04ef7396a8522fc7b7a670f6942e9910bdbfe464c9dc3f4c34fc2185",
+      "git_blob": "5d02b3d09f5d2f4109b0f870d75177cab62a1764",
+      "matches_prior_separate_review": true
+    }
+  ],
+  "findings": [],
+  "verified_by_code_reading": [
+    "All 267 source studies compared to actual root reader, complete Samuel 1\u201331 selection and all 810 canonical verses; 117 illustrated-study registration remains separate.",
+    "Both indexes checked; actual offline route script clicks each study/KJV/index return, 28/29 both directions, and no next study at 31 or 2 Samuel 1 article.",
+    "Direct source input binding includes the actual research, artwork-plan and visuals fragments read by loadReviewMaterial; totals derived, not copied from previous milestone.",
+    "Browser scripts use file URLs and offline contexts with 1440x1000 and 390x844 viewports; record product/version/protocol/operator separately.",
+    "Before captures helpers await fonts, ordinary visible image decode and two animation frames. General resource checks load all images and five font faces.",
+    "Shared chart scale measured against the original 100% dimensions; keyboard panning and both chart edges checked; print-media dimensions compared to preceding main without rebuild.",
+    "Mac runner takes explicit full commit, verifies ancestry to live main, creates fresh published and baseline checkouts, requires own exact committed bytes, installs only locked packages outside checkouts with browser downloads and lifecycle scripts disabled.",
+    "Owner runner records actual inputs and all final files, immutable Scripture, protected original files and seven exact historical suffixes; machine PASS leaves evidence and every screenshot pending separate review.",
+    "Existing ownership allows new evidence under the 29\u201331 QA directory and six coordinator prefixes; original accepted nine editorial blobs must remain unchanged."
+  ],
+  "limits": [
+    "No browser session, runtime screenshots, owner execution or acceptance occurred.",
+    "This audit did not rerun static scripts because the retained Git metadata are not usable in this environment; fresh checkout execution belongs to coordinator continuation.",
+    "Do not preassign screenshot descriptions from older milestones; inspect actual new pixels.",
+    "No physical-device, Safari, Firefox, PDF, new-artwork, teacher-series or unrelated branch acceptance."
+  ]
+}

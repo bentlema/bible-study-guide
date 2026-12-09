@@ -1,0 +1,18 @@
+{
+  "reviewer": "/root/content_review",
+  "finding": "1SA-29-31-CONTENT-002",
+  "disposition": "resolved",
+  "verified_at_utc": "2026-12-09T00:27:40.302602+00:00",
+  "correcting_commit": "2e48c868d5c781675ef7b78156ca6579c0652151",
+  "final_commit": "2f160cc35f14ff568b09a102cf3d30c5106d7b75",
+  "final_file": {
+    "path": "source/1-samuel-chapters/31.md",
+    "bytes": 21512,
+    "sha256": "b8bd017c3796f7120170a2f3332439ce4e578c282474d11ed9357c58d2842910",
+    "git_blob": "bf51ae56d45346c29bc682b0a90483a65f227372"
+  },
+  "corrected_text": "Their deed removes the defeated dead from the enemy's public display.",
+  "method": "Actually read the original complete manuscript, then the complete corrected paragraph and its adjacent qualified gratitude paragraph, with exact Git diff, against independently read 1 Samuel 31:11–13, 1 Samuel 11:1–15 and 2 Samuel 2:4–7. The correction describes the action’s effect without asserting an unreported motive.",
+  "initial_finding_retained": "initial-content-finding-002.json",
+  "initial_snapshot_retained": "initial-31.md"
+}

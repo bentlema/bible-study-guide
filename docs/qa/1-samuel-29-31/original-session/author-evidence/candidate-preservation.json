@@ -1,0 +1,75 @@
+{
+  "baseline": "e4abee25425276934130b8d52f35c78c995d42f2",
+  "source_commit": "2e48c868d5c781675ef7b78156ca6579c0652151",
+  "changed_paths": [
+    "docs/handoffs/09-1-samuel.md",
+    "source/1-samuel-chapters/29.md",
+    "source/1-samuel-chapters/30.md",
+    "source/1-samuel-chapters/31.md",
+    "source/data/1-samuel-audit-29-31.json",
+    "source/data/artwork-plan-1-samuel-29-31.json",
+    "source/data/prophecy-1-samuel-29-31.json",
+    "source/data/research-1-samuel-29-31.json",
+    "source/data/visuals-1-samuel-29-31.json"
+  ],
+  "exact_owned_paths_only": true,
+  "working_tree_clean": true,
+  "protected_inputs": [
+    {
+      "path": "source/data/TEXT-PCE.txt",
+      "bytes": 4492936,
+      "sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5",
+      "unchanged_from_starting_main": true
+    },
+    {
+      "path": "assets/kjv-data.js",
+      "bytes": 4409101,
+      "sha256": "bb35796b232a41e23c8e323092873a45889063383ce5d44ebc70a34d4b20e26d",
+      "unchanged_from_starting_main": true
+    },
+    {
+      "path": "assets/app.js",
+      "bytes": 7180,
+      "sha256": "d1272a6f1bf2013af78d3c5514268b4c5cac4285f84e3f878beb4ae9e731068c",
+      "unchanged_from_starting_main": true
+    },
+    {
+      "path": "source/scripts/scripture.mjs",
+      "bytes": 1112,
+      "sha256": "d090114eecbec53138aaa3924ea74702c20856df59f349ff10689c2d0e6cf6b9",
+      "unchanged_from_starting_main": true
+    },
+    {
+      "path": "source/scripts/validate-pilot.mjs",
+      "bytes": 35160,
+      "sha256": "7570968a9635ed95c0386bcca1116672a3a670a9329fc4019c3267b072928c62",
+      "unchanged_from_starting_main": true
+    },
+    {
+      "path": "assets/outline-09-1-samuel.svg",
+      "bytes": 3919,
+      "sha256": "8f2c4c15864ea9d681561983fed37070dedfb88d6053902cb404b6783661a657",
+      "unchanged_from_starting_main": true
+    },
+    {
+      "path": "assets/paintings/book-09-1-samuel.jpg",
+      "bytes": 536002,
+      "sha256": "cac4d5153e99865692ccfbc42526d3f6cbb04de6f3be11bdd82328fde15c491b",
+      "unchanged_from_starting_main": true
+    },
+    {
+      "path": "source/data/prophecy-register.json",
+      "bytes": 723860,
+      "sha256": "8957f1ad1c238a739ace157d789e3fb7c3d1f96beb53439584f3f0b8c80695c6",
+      "unchanged_from_starting_main": true
+    },
+    {
+      "path": "source/data/research-ot-narrative.json",
+      "bytes": 1668,
+      "sha256": "f62227809d5b1548c3c090cd3eed33ec717b487d12dc5532d28d21a339275351",
+      "unchanged_from_starting_main": true
+    }
+  ],
+  "old_handoff_suffix_bytes": 81453,
+  "old_handoff_suffix_sha256": "8daa5099a7661ceca4f02e4dcfc6e68dc11efdc7a2e3116938359b266866530e"
+}

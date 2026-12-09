@@ -1,0 +1,80 @@
+{
+  "reviewer": "/root/content_review",
+  "checked_at_utc": "2026-12-09T00:27:40.302602+00:00",
+  "original_report": {
+    "path": "/workspace/scratch/91ca2aa4d755/author-evidence/validation-initial/pilot-1-samuel-29-31.json",
+    "bytes": 7015,
+    "sha256": "5b555995f40cba681205ffc580f51725917fc6596b3a37e92fcbf7e4ee68a4c6"
+  },
+  "original_inputs_manifest": {
+    "path": "/workspace/scratch/91ca2aa4d755/author-evidence/validation-initial-editorial-inputs/manifest.json",
+    "bytes": 1297,
+    "sha256": "96479bc22c0eb1dca56484d1c283f5dd676d82416c42bedfaeef50b7b9a95e35"
+  },
+  "original_eight_editorial_inputs": [
+    {
+      "path": "source/1-samuel-chapters/29.md",
+      "bytes": 19071,
+      "sha256": "c289afc712eda9f8b6730f910d47359b7849c3257eb3cb7acbea2b2627f48587"
+    },
+    {
+      "path": "source/1-samuel-chapters/30.md",
+      "bytes": 23260,
+      "sha256": "4760f57080a7dd7d512df58078b68c018ac1e26a5c091fb181258a69f6e9cd9b"
+    },
+    {
+      "path": "source/1-samuel-chapters/31.md",
+      "bytes": 21512,
+      "sha256": "55043c189c0539384eebd45a1eb86326a821679356a2ff0c1b867b0787a38c72"
+    },
+    {
+      "path": "source/data/1-samuel-audit-29-31.json",
+      "bytes": 21742,
+      "sha256": "22634a163d0dda38ac14beae7521fe4f79819a4d862c257f24958940df3c185a"
+    },
+    {
+      "path": "source/data/artwork-plan-1-samuel-29-31.json",
+      "bytes": 7260,
+      "sha256": "d4b05ead9b91182b2c5ce67e3da7ee1a4285544865bbe3d2b8c095d5aa35c6df"
+    },
+    {
+      "path": "source/data/prophecy-1-samuel-29-31.json",
+      "bytes": 8395,
+      "sha256": "2813797b470d556a2fcd18dee73ad91046b7baa247fdecdeba34b5b714bd2eee"
+    },
+    {
+      "path": "source/data/research-1-samuel-29-31.json",
+      "bytes": 6106,
+      "sha256": "7aefcb904cb0a5867bfe82bad92e19a8c21a8aa9daaebb8b1bb22beba404f75e"
+    },
+    {
+      "path": "source/data/visuals-1-samuel-29-31.json",
+      "bytes": 4755,
+      "sha256": "faa570fa900d0b2f669e216e55b5a23e6cfcf04bb1e9f038abccb451489920ca"
+    }
+  ],
+  "original_issues": [
+    {
+      "category": "reading_map",
+      "path": "source/1-samuel-chapters/29.md",
+      "message": "Unrecognized reading-map row: Read all eleven verses. The chapter follows David's place in the Philistine army until the commanders send him away; it does not disclose a secret plan for what he would have done in battle."
+    },
+    {
+      "category": "reading_map",
+      "path": "source/1-samuel-chapters/30.md",
+      "message": "Unrecognized reading-map row: Read all thirty-one verses. Follow the movement from shared grief to inquiry, pursuit, recovery, and a dispute about the spoil. The chapter's promise has a specific setting and a narrated fulfillment."
+    },
+    {
+      "category": "reading_map",
+      "path": "source/1-samuel-chapters/31.md",
+      "message": "Unrecognized reading-map row: Read all thirteen verses. The account moves from defeat on Gilboa to the abandonment of cities, the public humiliation of the dead, and the costly kindness of the men of Jabesh-gilead."
+    }
+  ],
+  "preserved_after_map_fix_report": {
+    "path": "/workspace/scratch/91ca2aa4d755/author-evidence/validation-after-map-fix/pilot-1-samuel-29-31.json",
+    "bytes": 5248,
+    "sha256": "3d1f5ab07d0c3b477fde9d517cd536e3d219bf42ebfb52360a7f81bd6c53cb32"
+  },
+  "map_correction_independently_read": true,
+  "method": "Read each actual failure, verified all eight saved original editorial inputs against the failed report, and read the exact three manuscript diffs. The introductory paragraphs were moved before the map headings; their words, maps and exposition were preserved. Original FAIL and its inputs remain separate from later PASS reports."
+}

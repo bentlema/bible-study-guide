@@ -1,0 +1,22 @@
+{
+  "status": "PREPARED_WAITING_FOR_GENERATED_CANDIDATE",
+  "auditor": "/root/reader_qa",
+  "baseline": "e4abee25425276934130b8d52f35c78c995d42f2",
+  "execution_environment": {
+    "QA_RUNTIME_ROOT": "/opt/codex/runtimes/codex-primary-runtime/dependencies/node",
+    "QA_EXECUTION_OPERATOR": "/root/reader_qa"
+  },
+  "audit_scope": [
+    "Independent static source-to-HTML execution on clean committed candidate using reviewed new-range scripts, report outside every checkout.",
+    "Exact union of source/fragment/resource/document inputs to Git blobs/SHA256/bytes; no historical count substitution.",
+    "All nine source-editorial files against final accepted independent-review and validator identities.",
+    "Whole baseline tree preservation: no deletion/mode change, protected files unchanged, edits/additions confined to recorded author/coordinator ownership.",
+    "Seven complete prior continuity byte suffixes, including81453-byte book handoff; every prior QA report/screenshot/script unchanged.",
+    "Source corpus hash and complete canonical31chapter/810verse Samuel data;31 actual Samuel studies and267 working total distinct from117 illustrated registration.",
+    "Prior28 manuscript bytes; all existing painting/SVG/font/style/chart-helper/shared-behavior bytes; proposed artwork/register remains separate.",
+    "Complete new29\u201331 index/read/navigation static targets,28/29 boundary and31stop; no2Samuel1 manuscript/study.",
+    "Exact actual generated metadata and visible labels after partial\u2192full-book selection.",
+    "Separate candidate versus published checkpoint inputs; fresh published repeat after merge without rebuilding."
+  ],
+  "runtime_gate": "No working hosted browser observed. No runtime/navigation-click/image-decode/font/layout/chart/print/screenshot acceptance claimed by static audit. Owner-run exact published evidence remains required if runtime unavailable."
+}
