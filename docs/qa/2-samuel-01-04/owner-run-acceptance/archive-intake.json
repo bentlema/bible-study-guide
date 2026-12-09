@@ -1,0 +1,941 @@
+{
+  "schema": 1,
+  "archive": {
+    "name": "Bible-Study-Guide-2-Samuel-01-04-offline-evidence.tar.gz",
+    "bytes": 17634228,
+    "sha256": "5c69dcb7855c6cc31451a4feeabd9856c2c5be262a7b2691e5f949c51d672375",
+    "checksum_verified": true
+  },
+  "members": 158,
+  "regular_files": 154,
+  "actual_evidence_files": 75,
+  "apple_metadata_files": 79,
+  "png_files": 59,
+  "safe_paths_and_regular_members": true,
+  "files": [
+    {
+      "path": "._evidence",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "apple_metadata": true
+    },
+    {
+      "path": "evidence/._samuel-routes.stdout.txt",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "apple_metadata": true
+    },
+    {
+      "path": "evidence/samuel-routes.stdout.txt",
+      "bytes": 54,
+      "sha256": "15a8990607fb3c42f2d31960d04aee71bbac90d19c7786daa9ab43a2a9959264",
+      "apple_metadata": false
+    },
+    {
+      "path": "evidence/._checkout-published.stdout.txt",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "apple_metadata": true
+    },
+    {
+      "path": "evidence/checkout-published.stdout.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "apple_metadata": false
+    },
+    {
+      "path": "evidence/._npm-version.stdout.txt",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "apple_metadata": true
+    },
+    {
+      "path": "evidence/npm-version.stdout.txt",
+      "bytes": 8,
+      "sha256": "3dbc807e13de125e909bea5877613d5d67989a43fb8e982fd79ba0efa46ac952",
+      "apple_metadata": false
+    },
+    {
+      "path": "evidence/._clone.stdout.txt",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "apple_metadata": true
+    },
+    {
+      "path": "evidence/clone.stdout.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "apple_metadata": false
+    },
+    {
+      "path": "evidence/._published-runtime-input-identities.json",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "apple_metadata": true
+    },
+    {
+      "path": "evidence/published-runtime-input-identities.json",
+      "bytes": 147418,
+      "sha256": "9183967fba01b3de40ea06b022a8f51d876bafef83916948f603c1248d37b2f8",
+      "apple_metadata": false
+    },
+    {
+      "path": "evidence/._published-samuel",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "apple_metadata": true
+    },
+    {
+      "path": "evidence/._published-charts",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "apple_metadata": true
+    },
+    {
+      "path": "evidence/._chart-captures.stdout.txt",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "apple_metadata": true
+    },
+    {
+      "path": "evidence/chart-captures.stdout.txt",
+      "bytes": 84,
+      "sha256": "a576fde360a5874031a33df3eeaf46b3677bcebd7a71f6f99acf2ebde22273b2",
+      "apple_metadata": false
+    },
+    {
+      "path": "evidence/._seven-documents.stdout.txt",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "apple_metadata": true
+    },
+    {
+      "path": "evidence/seven-documents.stdout.txt",
+      "bytes": 374,
+      "sha256": "391ed2daf379d49f8069ec737f004f191665b00a448fedf9a902fe067e3557b6",
+      "apple_metadata": false
+    },
+    {
+      "path": "evidence/._published-source-to-html.json",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "apple_metadata": true
+    },
+    {
+      "path": "evidence/published-source-to-html.json",
+      "bytes": 167795,
+      "sha256": "b90d4957086706f3428c1fad64787d0f464007b64ea23210ed628daac6e1ec48",
+      "apple_metadata": false
+    },
+    {
+      "path": "evidence/._published-offline",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "apple_metadata": true
+    },
+    {
+      "path": "evidence/._published-git-preservation.json",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "apple_metadata": true
+    },
+    {
+      "path": "evidence/published-git-preservation.json",
+      "bytes": 1374685,
+      "sha256": "fbff09cf02b5418d2dfc02eae9754e205d5660d8dba80ab191082efe79368ea2",
+      "apple_metadata": false
+    },
+    {
+      "path": "evidence/._install-locked-packages.stdout.txt",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "apple_metadata": true
+    },
+    {
+      "path": "evidence/install-locked-packages.stdout.txt",
+      "bytes": 25,
+      "sha256": "8ca2a557829ff11470c428cc5677353bc0790c2c5ce7b19379acab63ca5bf703",
+      "apple_metadata": false
+    },
+    {
+      "path": "evidence/._macos-run-summary.json",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "apple_metadata": true
+    },
+    {
+      "path": "evidence/macos-run-summary.json",
+      "bytes": 15845,
+      "sha256": "e7286bbf552da4360e40ac03eff8df4f3c33bc2bdcde0bf0b1e844ac34776766",
+      "apple_metadata": false
+    },
+    {
+      "path": "evidence/._source-to-html.stdout.txt",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "apple_metadata": true
+    },
+    {
+      "path": "evidence/source-to-html.stdout.txt",
+      "bytes": 175,
+      "sha256": "e6171ee72bc7fc54ead914572b88c55eab7f4864eb78a246663c9c1efd80afbb",
+      "apple_metadata": false
+    },
+    {
+      "path": "evidence/._checkout-baseline.stdout.txt",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "apple_metadata": true
+    },
+    {
+      "path": "evidence/checkout-baseline.stdout.txt",
+      "bytes": 98,
+      "sha256": "e3021819ec03d34dd2611e7492b5fcf8ca01a3d556e3a389ca631b2abc1379c1",
+      "apple_metadata": false
+    },
+    {
+      "path": "evidence/published-offline/._index-reading-mobile.png",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "apple_metadata": true
+    },
+    {
+      "path": "evidence/published-offline/index-reading-mobile.png",
+      "bytes": 195410,
+      "sha256": "84fa97243633e3dd153c98da364a6aef27dd756eb43b89c33c792dae186f4d3f",
+      "apple_metadata": false
+    },
+    {
+      "path": "evidence/published-offline/._Exodus-Study-reading-mobile.png",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "apple_metadata": true
+    },
+    {
+      "path": "evidence/published-offline/Exodus-Study-reading-mobile.png",
+      "bytes": 189990,
+      "sha256": "f30feefdd21aa6914c60702bb0e6daec450bf3d6dcf03ceebbc2e9faafc981fd",
+      "apple_metadata": false
+    },
+    {
+      "path": "evidence/published-offline/._index-desktop.png",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "apple_metadata": true
+    },
+    {
+      "path": "evidence/published-offline/index-desktop.png",
+      "bytes": 196305,
+      "sha256": "1252cdd94133120d5867fb0ade6ce0b509b5e2a134620c825f5dfc82da618d8a",
+      "apple_metadata": false
+    },
+    {
+      "path": "evidence/published-offline/._Leviticus-Study-scripture-mobile.png",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "apple_metadata": true
+    },
+    {
+      "path": "evidence/published-offline/Leviticus-Study-scripture-mobile.png",
+      "bytes": 89288,
+      "sha256": "f87f05bb5b4e57f03433a08cd92668261490a1ba6e2e034b7f15de7dd59a9ae7",
+      "apple_metadata": false
+    },
+    {
+      "path": "evidence/published-offline/._Leviticus-Study-reading-mobile.png",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "apple_metadata": true
+    },
+    {
+      "path": "evidence/published-offline/Leviticus-Study-reading-mobile.png",
+      "bytes": 190862,
+      "sha256": "c46d1e2b805b598a235fe8ab2d5348a159552312734cc797ae8845558cbeabbc",
+      "apple_metadata": false
+    },
+    {
+      "path": "evidence/published-offline/._README-mobile.png",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "apple_metadata": true
+    },
+    {
+      "path": "evidence/published-offline/README-mobile.png",
+      "bytes": 101600,
+      "sha256": "07d78fa10d823e1e52995933294a2c0c68aa02033d9e4beba1c39e0cd80cc46a",
+      "apple_metadata": false
+    },
+    {
+      "path": "evidence/published-offline/._index-reading-desktop.png",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "apple_metadata": true
+    },
+    {
+      "path": "evidence/published-offline/index-reading-desktop.png",
+      "bytes": 1457955,
+      "sha256": "ca967818416ef2970a4a6227457dd96afc789f91e1433a1ac55ac1eabcd2626a",
+      "apple_metadata": false
+    },
+    {
+      "path": "evidence/published-offline/._Exodus-Study-scripture-desktop.png",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "apple_metadata": true
+    },
+    {
+      "path": "evidence/published-offline/Exodus-Study-scripture-desktop.png",
+      "bytes": 273450,
+      "sha256": "e93a4715ffe42b7f5c3049b5b1fce2361c90dbddb0768b252a8221f0a8e1e4c2",
+      "apple_metadata": false
+    },
+    {
+      "path": "evidence/published-offline/._Genesis-Study-scripture-desktop.png",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "apple_metadata": true
+    },
+    {
+      "path": "evidence/published-offline/Genesis-Study-scripture-desktop.png",
+      "bytes": 273513,
+      "sha256": "286f78af39abee40d7767205605f46a31643e5936098f6aff3d11f5d5253ae8d",
+      "apple_metadata": false
+    },
+    {
+      "path": "evidence/published-offline/._Exodus-Study-scripture-mobile.png",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "apple_metadata": true
+    },
+    {
+      "path": "evidence/published-offline/Exodus-Study-scripture-mobile.png",
+      "bytes": 89288,
+      "sha256": "f87f05bb5b4e57f03433a08cd92668261490a1ba6e2e034b7f15de7dd59a9ae7",
+      "apple_metadata": false
+    },
+    {
+      "path": "evidence/published-offline/._Leviticus-Study-scripture-desktop.png",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "apple_metadata": true
+    },
+    {
+      "path": "evidence/published-offline/Leviticus-Study-scripture-desktop.png",
+      "bytes": 273566,
+      "sha256": "3e205fa6407f323b5d344c69d0cab3b938a3dd247577dc0b386485feafc34c4a",
+      "apple_metadata": false
+    },
+    {
+      "path": "evidence/published-offline/._Leviticus-Visual-Atlas-mobile.png",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "apple_metadata": true
+    },
+    {
+      "path": "evidence/published-offline/Leviticus-Visual-Atlas-mobile.png",
+      "bytes": 215201,
+      "sha256": "bcf7bc29275a5e376c41d9b992cc0bea9cdf37c4c81ae244996d94c44b7021ba",
+      "apple_metadata": false
+    },
+    {
+      "path": "evidence/published-offline/._Leviticus-Study-reading-desktop.png",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "apple_metadata": true
+    },
+    {
+      "path": "evidence/published-offline/Leviticus-Study-reading-desktop.png",
+      "bytes": 1365470,
+      "sha256": "c1cc23bc2f7e464d82a1b5f59ad490e091e00fa70c3210fde6baac9c4230cc45",
+      "apple_metadata": false
+    },
+    {
+      "path": "evidence/published-offline/._Genesis-Study-desktop.png",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "apple_metadata": true
+    },
+    {
+      "path": "evidence/published-offline/Genesis-Study-desktop.png",
+      "bytes": 891273,
+      "sha256": "fe257a4a272477ab320363a766e2b4bae0c6046cd37ba093301a54b8eeb1cd73",
+      "apple_metadata": false
+    },
+    {
+      "path": "evidence/published-offline/._Genesis-Study-scripture-mobile.png",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "apple_metadata": true
+    },
+    {
+      "path": "evidence/published-offline/Genesis-Study-scripture-mobile.png",
+      "bytes": 89878,
+      "sha256": "d0aaa092fde8307e369a95f7634c5df1702306222db97e282406e110caa66e29",
+      "apple_metadata": false
+    },
+    {
+      "path": "evidence/published-offline/._Genesis-Study-mobile.png",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "apple_metadata": true
+    },
+    {
+      "path": "evidence/published-offline/Genesis-Study-mobile.png",
+      "bytes": 74798,
+      "sha256": "af6b25c06238d45aba1a525e68434bacbf0c37d3d5410b457af822e1e6f2c5fb",
+      "apple_metadata": false
+    },
+    {
+      "path": "evidence/published-offline/._Exodus-Study-mobile.png",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "apple_metadata": true
+    },
+    {
+      "path": "evidence/published-offline/Exodus-Study-mobile.png",
+      "bytes": 69478,
+      "sha256": "a6b1f5c1b43d60395ad24b059dc0ff6bbb60f70935aa320b477149879ac13e6c",
+      "apple_metadata": false
+    },
+    {
+      "path": "evidence/published-offline/._Exodus-Study-desktop.png",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "apple_metadata": true
+    },
+    {
+      "path": "evidence/published-offline/Exodus-Study-desktop.png",
+      "bytes": 820001,
+      "sha256": "88ed9637ff5cd4b267acaa68cb523a0a40ef9c91c2f3acceb715415e5f2aa242",
+      "apple_metadata": false
+    },
+    {
+      "path": "evidence/published-offline/._Exodus-Study-reading-desktop.png",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "apple_metadata": true
+    },
+    {
+      "path": "evidence/published-offline/Exodus-Study-reading-desktop.png",
+      "bytes": 1332704,
+      "sha256": "00d772582821da6b4c74135f6ef35d286b8eed99a365c6880f742b60945bc7bf",
+      "apple_metadata": false
+    },
+    {
+      "path": "evidence/published-offline/._index-scripture-desktop.png",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "apple_metadata": true
+    },
+    {
+      "path": "evidence/published-offline/index-scripture-desktop.png",
+      "bytes": 273891,
+      "sha256": "0793ab26e05a5966ae2e4df524ac5178afde94a3dad762186be2bfaf8843bf8f",
+      "apple_metadata": false
+    },
+    {
+      "path": "evidence/published-offline/._KJV-Prophecy-Passages-desktop.png",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "apple_metadata": true
+    },
+    {
+      "path": "evidence/published-offline/KJV-Prophecy-Passages-desktop.png",
+      "bytes": 153077,
+      "sha256": "89aa39e910606d7eedd08d396a4045e3b9b3e83856f3305ff38405f799df6cbd",
+      "apple_metadata": false
+    },
+    {
+      "path": "evidence/published-offline/._Leviticus-Visual-Atlas-desktop.png",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "apple_metadata": true
+    },
+    {
+      "path": "evidence/published-offline/Leviticus-Visual-Atlas-desktop.png",
+      "bytes": 926789,
+      "sha256": "17f4d6897e487fe8c64a5e4e81685104406158d80fb27dc4229c18dea4561384",
+      "apple_metadata": false
+    },
+    {
+      "path": "evidence/published-offline/._offline-report.json",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "apple_metadata": true
+    },
+    {
+      "path": "evidence/published-offline/offline-report.json",
+      "bytes": 37082,
+      "sha256": "5b0fe4a2e69a77d576c4389dd227e44efad61b4c6ee62362fd454877c6684cce",
+      "apple_metadata": false
+    },
+    {
+      "path": "evidence/published-offline/._Leviticus-Study-mobile.png",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "apple_metadata": true
+    },
+    {
+      "path": "evidence/published-offline/Leviticus-Study-mobile.png",
+      "bytes": 71471,
+      "sha256": "a983c0bcbc71b18aca582e140783038ec37f57ff17d7deb1938d4c4e2f3d8346",
+      "apple_metadata": false
+    },
+    {
+      "path": "evidence/published-offline/._README-desktop.png",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "apple_metadata": true
+    },
+    {
+      "path": "evidence/published-offline/README-desktop.png",
+      "bytes": 216031,
+      "sha256": "ce5b80ef980baf63a9c26ae9b644a1f55cd289e1d733f20be82be6effff41840",
+      "apple_metadata": false
+    },
+    {
+      "path": "evidence/published-offline/._Genesis-Study-reading-mobile.png",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "apple_metadata": true
+    },
+    {
+      "path": "evidence/published-offline/Genesis-Study-reading-mobile.png",
+      "bytes": 195398,
+      "sha256": "ff56b11b4f40d9ca896bf723796327a97e5c66fb73e26053c28e80654cddfe81",
+      "apple_metadata": false
+    },
+    {
+      "path": "evidence/published-offline/._README-commands-mobile.png",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "apple_metadata": true
+    },
+    {
+      "path": "evidence/published-offline/README-commands-mobile.png",
+      "bytes": 110288,
+      "sha256": "f9efacca51f6616ebb6e73ac2e0335430454f82a999d6f3b2f3710aec1b183d0",
+      "apple_metadata": false
+    },
+    {
+      "path": "evidence/published-offline/._index-scripture-mobile.png",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "apple_metadata": true
+    },
+    {
+      "path": "evidence/published-offline/index-scripture-mobile.png",
+      "bytes": 88944,
+      "sha256": "e66462fc1f8854c598592f25c0e3c03c8b2ce056b02fdd784ef2b10e1cf4db3b",
+      "apple_metadata": false
+    },
+    {
+      "path": "evidence/published-offline/._Leviticus-Study-desktop.png",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "apple_metadata": true
+    },
+    {
+      "path": "evidence/published-offline/Leviticus-Study-desktop.png",
+      "bytes": 835871,
+      "sha256": "948fc7805a1c8a2f1b9f900cd23efdad340ade3db9470470c7eeb08d684892c6",
+      "apple_metadata": false
+    },
+    {
+      "path": "evidence/published-offline/._Genesis-Study-reading-desktop.png",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "apple_metadata": true
+    },
+    {
+      "path": "evidence/published-offline/Genesis-Study-reading-desktop.png",
+      "bytes": 1459140,
+      "sha256": "4e8e2455be354102b9555fdc281e122b237fc0bb8a0198b78755b5746e0b2acf",
+      "apple_metadata": false
+    },
+    {
+      "path": "evidence/published-offline/._index-mobile.png",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "apple_metadata": true
+    },
+    {
+      "path": "evidence/published-offline/index-mobile.png",
+      "bytes": 49446,
+      "sha256": "a0b3b5b9fb67d97097551cb841efb8481662cb72d26c67406c18e4808961375a",
+      "apple_metadata": false
+    },
+    {
+      "path": "evidence/published-offline/._KJV-Prophecy-Passages-mobile.png",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "apple_metadata": true
+    },
+    {
+      "path": "evidence/published-offline/KJV-Prophecy-Passages-mobile.png",
+      "bytes": 88480,
+      "sha256": "837eb909d83cd3fdcc1095bf98214315038db51a6b122c004c67651d1f8971cf",
+      "apple_metadata": false
+    },
+    {
+      "path": "evidence/published-charts/._2-samuel-chart-right-1440.png",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "apple_metadata": true
+    },
+    {
+      "path": "evidence/published-charts/2-samuel-chart-right-1440.png",
+      "bytes": 127120,
+      "sha256": "6d05e42497837bcb6232aa3ee9b853f6a55c2eff2699043554495299947fe682",
+      "apple_metadata": false
+    },
+    {
+      "path": "evidence/published-charts/._2-samuel-chart-initial-1440.png",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "apple_metadata": true
+    },
+    {
+      "path": "evidence/published-charts/2-samuel-chart-initial-1440.png",
+      "bytes": 137615,
+      "sha256": "d04efebbf58e4dade685d81d3cd6dd85dfeeeb77cfda9fa2bf3aaaaf73bbdfa8",
+      "apple_metadata": false
+    },
+    {
+      "path": "evidence/published-charts/._2-samuel-chart-initial-390.png",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "apple_metadata": true
+    },
+    {
+      "path": "evidence/published-charts/2-samuel-chart-initial-390.png",
+      "bytes": 74720,
+      "sha256": "631781df6e340fef592721a5b0656cd75d9ca2dfe37b229054f46c671c314d96",
+      "apple_metadata": false
+    },
+    {
+      "path": "evidence/published-charts/._2-samuel-chart-right-390.png",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "apple_metadata": true
+    },
+    {
+      "path": "evidence/published-charts/2-samuel-chart-right-390.png",
+      "bytes": 70956,
+      "sha256": "ab00caabf4dd775bed9c640ce7e28c8332a544082a32c6d07b9036a0dc5bef81",
+      "apple_metadata": false
+    },
+    {
+      "path": "evidence/published-charts/._samuel-chart-captures.json",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "apple_metadata": true
+    },
+    {
+      "path": "evidence/published-charts/samuel-chart-captures.json",
+      "bytes": 6026,
+      "sha256": "21b65bdbe10a8df4248718fccc2f9cf71c4328701cab150c770d44b0c2db135e",
+      "apple_metadata": false
+    },
+    {
+      "path": "evidence/published-samuel/._2-samuel-chapter-2-1440.png",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "apple_metadata": true
+    },
+    {
+      "path": "evidence/published-samuel/2-samuel-chapter-2-1440.png",
+      "bytes": 197125,
+      "sha256": "da6778d5cb20c2067ca0bac63a34222d08c0a355c011d77af48bf97392d7d0e3",
+      "apple_metadata": false
+    },
+    {
+      "path": "evidence/published-samuel/._2-samuel-chapter-3-1440.png",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "apple_metadata": true
+    },
+    {
+      "path": "evidence/published-samuel/2-samuel-chapter-3-1440.png",
+      "bytes": 217771,
+      "sha256": "ce8f724aace6251e971e971ac285a5767894e530e86f90b54467e6597fc55997",
+      "apple_metadata": false
+    },
+    {
+      "path": "evidence/published-samuel/._boundary-2-samuel-1-arrival-390.png",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "apple_metadata": true
+    },
+    {
+      "path": "evidence/published-samuel/boundary-2-samuel-1-arrival-390.png",
+      "bytes": 79833,
+      "sha256": "896d69ca8f52d4bc688656d75239717c8cc5d0c698ac8ce6eb8f9b725dbf28ca",
+      "apple_metadata": false
+    },
+    {
+      "path": "evidence/published-samuel/._samuel-reader.json",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "apple_metadata": true
+    },
+    {
+      "path": "evidence/published-samuel/samuel-reader.json",
+      "bytes": 33896,
+      "sha256": "6fe94b099e9f5ba2234b3f0a8598f5e4902c871666bd9bcdb01c5fc44dc1cbf0",
+      "apple_metadata": false
+    },
+    {
+      "path": "evidence/published-samuel/._boundary-1-samuel-31-footer-390.png",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "apple_metadata": true
+    },
+    {
+      "path": "evidence/published-samuel/boundary-1-samuel-31-footer-390.png",
+      "bytes": 137882,
+      "sha256": "8cf572c9c5fe2a1729d3a49069299322565b64a0a0cfc2cbf1a6e24a1a9b391d",
+      "apple_metadata": false
+    },
+    {
+      "path": "evidence/published-samuel/._2-samuel-study-stop-4-390.png",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "apple_metadata": true
+    },
+    {
+      "path": "evidence/published-samuel/2-samuel-study-stop-4-390.png",
+      "bytes": 168353,
+      "sha256": "dbe7ab91943404a795503ef673d1f71c3bedc82117bdeabd26c5384f5f29d741",
+      "apple_metadata": false
+    },
+    {
+      "path": "evidence/published-samuel/._boundary-1-samuel-31-footer-1440.png",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "apple_metadata": true
+    },
+    {
+      "path": "evidence/published-samuel/boundary-1-samuel-31-footer-1440.png",
+      "bytes": 509674,
+      "sha256": "1b7f7b8c9c0786220deea6ebbdcb15955e2d9e8b10c877e4221637e35646683c",
+      "apple_metadata": false
+    },
+    {
+      "path": "evidence/published-samuel/._2-samuel-chapter-index-390.png",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "apple_metadata": true
+    },
+    {
+      "path": "evidence/published-samuel/2-samuel-chapter-index-390.png",
+      "bytes": 66038,
+      "sha256": "6612e2a409d43ed39f086f241fac36108902d2a34e90cd88f528223a69c47a9e",
+      "apple_metadata": false
+    },
+    {
+      "path": "evidence/published-samuel/._2-samuel-chapter-4-390.png",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "apple_metadata": true
+    },
+    {
+      "path": "evidence/published-samuel/2-samuel-chapter-4-390.png",
+      "bytes": 86158,
+      "sha256": "acb3b149ed81f968f7f00ecf8a891c4f1c15ae894bbf9421dca48c1e404a4104",
+      "apple_metadata": false
+    },
+    {
+      "path": "evidence/published-samuel/._2-samuel-3-kjv-390.png",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "apple_metadata": true
+    },
+    {
+      "path": "evidence/published-samuel/2-samuel-3-kjv-390.png",
+      "bytes": 76779,
+      "sha256": "123af3375f387f497cdfa0222d73d9d3d3694da9df3b98a6370fc9bdc7d5ec73",
+      "apple_metadata": false
+    },
+    {
+      "path": "evidence/published-samuel/._2-samuel-chapter-4-1440.png",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "apple_metadata": true
+    },
+    {
+      "path": "evidence/published-samuel/2-samuel-chapter-4-1440.png",
+      "bytes": 198631,
+      "sha256": "9c614b7eea85affcc680fb1627c68fb5579ea524c03765d03cb7db251eac6def",
+      "apple_metadata": false
+    },
+    {
+      "path": "evidence/published-samuel/._2-samuel-1-kjv-1440.png",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "apple_metadata": true
+    },
+    {
+      "path": "evidence/published-samuel/2-samuel-1-kjv-1440.png",
+      "bytes": 237582,
+      "sha256": "912502b7b933d1ac116a3679878a7b6a0181237e082064b9fae83a18eecaa542",
+      "apple_metadata": false
+    },
+    {
+      "path": "evidence/published-samuel/._2-samuel-study-stop-4-1440.png",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "apple_metadata": true
+    },
+    {
+      "path": "evidence/published-samuel/2-samuel-study-stop-4-1440.png",
+      "bytes": 615069,
+      "sha256": "06c5ea8eaf3c503870639bda53c9f716dd3be8272ad296b89c1767ca9ef642ad",
+      "apple_metadata": false
+    },
+    {
+      "path": "evidence/published-samuel/._2-samuel-2-kjv-390.png",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "apple_metadata": true
+    },
+    {
+      "path": "evidence/published-samuel/2-samuel-2-kjv-390.png",
+      "bytes": 78185,
+      "sha256": "fd8462d2f415c6170746764c75ec4b3ef5a74d20316c94a2b148aeb7952dc32c",
+      "apple_metadata": false
+    },
+    {
+      "path": "evidence/published-samuel/._2-samuel-4-kjv-1440.png",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "apple_metadata": true
+    },
+    {
+      "path": "evidence/published-samuel/2-samuel-4-kjv-1440.png",
+      "bytes": 270381,
+      "sha256": "826a60966a0f3f1d3accc3097c1500f2140660ef37f75e9f742af5bd80b153cd",
+      "apple_metadata": false
+    },
+    {
+      "path": "evidence/published-samuel/._2-samuel-3-kjv-1440.png",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "apple_metadata": true
+    },
+    {
+      "path": "evidence/published-samuel/2-samuel-3-kjv-1440.png",
+      "bytes": 244815,
+      "sha256": "6299d17f125b078a5dbbca897e608acdf556b231d7ae6e1071fb40a607ce0700",
+      "apple_metadata": false
+    },
+    {
+      "path": "evidence/published-samuel/._2-samuel-chapter-2-390.png",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "apple_metadata": true
+    },
+    {
+      "path": "evidence/published-samuel/2-samuel-chapter-2-390.png",
+      "bytes": 78469,
+      "sha256": "c0eba62f8a2104db59288a36e144c58c7ba069d44b3e2982bf08acac8339ea70",
+      "apple_metadata": false
+    },
+    {
+      "path": "evidence/published-samuel/._boundary-2-samuel-1-arrival-1440.png",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "apple_metadata": true
+    },
+    {
+      "path": "evidence/published-samuel/boundary-2-samuel-1-arrival-1440.png",
+      "bytes": 182841,
+      "sha256": "361815c98bff1eeab816f28bdcb4acde1d9cc8d9697daa986bd458ff5eeda171",
+      "apple_metadata": false
+    },
+    {
+      "path": "evidence/published-samuel/._2-samuel-2-kjv-1440.png",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "apple_metadata": true
+    },
+    {
+      "path": "evidence/published-samuel/2-samuel-2-kjv-1440.png",
+      "bytes": 239451,
+      "sha256": "942cae5c9ef8d7ff604e409a6f4a2191cbdc9f82e73f8fe49021079a4e94187e",
+      "apple_metadata": false
+    },
+    {
+      "path": "evidence/published-samuel/._2-samuel-chapter-3-390.png",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "apple_metadata": true
+    },
+    {
+      "path": "evidence/published-samuel/2-samuel-chapter-3-390.png",
+      "bytes": 84003,
+      "sha256": "03ef35f6e7df45c2ee62ecbb31202e81839b39a844c0ea5388a659b02226769e",
+      "apple_metadata": false
+    },
+    {
+      "path": "evidence/published-samuel/._2-samuel-chapter-1-1440.png",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "apple_metadata": true
+    },
+    {
+      "path": "evidence/published-samuel/2-samuel-chapter-1-1440.png",
+      "bytes": 183047,
+      "sha256": "8719b421c2d8cafc132f81dfc94479c847838c4518de159ecb6c37d6b852563f",
+      "apple_metadata": false
+    },
+    {
+      "path": "evidence/published-samuel/._2-samuel-chapter-1-390.png",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "apple_metadata": true
+    },
+    {
+      "path": "evidence/published-samuel/2-samuel-chapter-1-390.png",
+      "bytes": 79833,
+      "sha256": "896d69ca8f52d4bc688656d75239717c8cc5d0c698ac8ce6eb8f9b725dbf28ca",
+      "apple_metadata": false
+    },
+    {
+      "path": "evidence/published-samuel/._2-samuel-4-kjv-390.png",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "apple_metadata": true
+    },
+    {
+      "path": "evidence/published-samuel/2-samuel-4-kjv-390.png",
+      "bytes": 86494,
+      "sha256": "5ce48a2ef47bac1325090c13299857f677d7f3d7b12e2872360f6bffca3760d8",
+      "apple_metadata": false
+    },
+    {
+      "path": "evidence/published-samuel/._2-samuel-chapter-index-1440.png",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "apple_metadata": true
+    },
+    {
+      "path": "evidence/published-samuel/2-samuel-chapter-index-1440.png",
+      "bytes": 184937,
+      "sha256": "5949b77d21abacb7a942b2476150ac933a8210be94841794b358439833398d55",
+      "apple_metadata": false
+    },
+    {
+      "path": "evidence/published-samuel/._2-samuel-1-kjv-390.png",
+      "bytes": 163,
+      "sha256": "0299b74fd85c824d17606fae6c1a68ee7ba94ba63b01535a8fb16c68708446f6",
+      "apple_metadata": true
+    },
+    {
+      "path": "evidence/published-samuel/2-samuel-1-kjv-390.png",
+      "bytes": 80471,
+      "sha256": "3f7bf032b42ec64e93eaa4d3d0a757a4d445848cd5906d9853ae9fe7b7322fe8",
+      "apple_metadata": false
+    }
+  ]
+}
