@@ -1,3 +1,15 @@
+# Accepted checkpoint — 2 Samuel 1–4 published reader
+
+December 9, 2026 (America/Boise). **Fresh published-reader execution and independent evidence/screenshot acceptance passed.** The owner tested main `3452183925235f4c160c3a37341f3c6bf4c94049`, tree `45c941d7651483ea675ec83479b8ba5ac054fe89`, using existing Google Chrome 158.0.8127.109, fresh local-file checkouts without rebuilding, disabled browser networking, and 1440×1000 / 390×844 viewports.
+
+Independent review verifies all **271 source/rendered studies**, all four new study/KJV/index routes, all **24 canonical 2 Samuel chapters / 695 verses**, both Samuel boundary clicks and the stop at study 4. Resources, errors/layout, shared 130% chart size/panning and ordinary print-media dimensions pass. Every one of the **59 original PNGs** was directly opened by separate visual reviewers; zero blocking findings remain. Small mobile outline labels and actual capture-state limitations remain recorded. The public import retains **72 exact originals and three mapped privacy derivatives**; originals and their pending-review labels are unchanged.
+
+`reader_runtime_accepted: true`; `milestone_complete: true` for **2 Samuel 1–4**. The reader remains **271 working studies** and separately **117 illustrated-release registrations**. Accepted source remains `d3694baeac505d4757862ff17d8535fa6207f4ee`; nine editorial files and the complete accepted 12,145-byte handoff suffix remain exact. Final acceptance-metadata main/tree/task/PR identities and runtime/static-input preservation are recorded by the acceptance PR after publication. [Actual evidence, independent reviews and limits](qa/2-samuel-01-04/owner-run-acceptance/README.md).
+
+Prior 1 Samuel acceptance under PRs #15/#17 remains operative. Teacher-series, planned paintings/charts/register entries, illustrated/PDF/release, deferred navigation, maps/Visual Bible, historical sources and private archive/restore gates remain separate. **This task stops before 2 Samuel 5.** The next ready prompt assigns 2 Samuel 5–8 only, stopping before chapter 9; those studies have not begun. Preserve the full historical text below as an exact suffix; earlier pending wording does not reopen accepted milestones.
+
+---
+
 # Resumed 2 Samuel 1–4 publication — fresh runtime remains pending
 
 December 9, 2026 (America/Boise). The interrupted first attempt is preserved and its completed source work is reused. **The four studies are independently accepted; the new reader still requires fresh browser execution and independent evidence review. Stop before 2 Samuel 5.**
