@@ -1,0 +1,862 @@
+{
+  "schema": 1,
+  "reviewer": "/root/implementation_review",
+  "reviewed_utc": "2026-12-09T14:06:27.561749+00:00",
+  "status": "PASS_NO_COMPETING_2_SAMUEL_05_08_SOURCE",
+  "baseline": "d7c1d5a0aedb266734b08cc573d65a3f47197a37",
+  "inspected_original_branch_heads": 41,
+  "all_original_branch_heads_still_live_and_unchanged": true,
+  "assigned_range_conflict_branches": 0,
+  "nonancestor_historical_branches": [
+    {
+      "branch": "tooling/numbers-pilot-scripture-navigation-01-04",
+      "head": "65dd1aba10f92d595a2d646888fa03f2b0986c16"
+    },
+    {
+      "branch": "visual-bible/01-genesis",
+      "head": "fe4e410b89faf5182616017880c99a3a4f230ba0"
+    },
+    {
+      "branch": "visual-bible/02-exodus",
+      "head": "6a33da2585bac5bcfc4f312f2af7f71bfa387742"
+    },
+    {
+      "branch": "visual-bible/03-leviticus",
+      "head": "f030af18721321b6ae28bea66e6760925206d0ff"
+    },
+    {
+      "branch": "visual-bible/04-numbers",
+      "head": "d52dff8d2b8946dbfdb7183ae04335e6bdf7907d"
+    },
+    {
+      "branch": "visual-bible/05-deuteronomy",
+      "head": "3e08cd942177269bb2c4f1927bed7f5117b96166"
+    }
+  ],
+  "branches": [
+    {
+      "branch": "acceptance/1-samuel-25-28-owner-run",
+      "head": "920a67554cb252e09343f641d4892cafbc5133a3",
+      "tree": "dd5ff257d7348a2dff0ad890bed8896b5cc73f5f",
+      "ordered_parents": [
+        "8c68a94445076ea45fad95c63023bd7dc15cd690"
+      ],
+      "baseline_ancestor": true,
+      "file_count": 1882,
+      "relevant_2_samuel_files": [],
+      "conflicting_assigned_range_paths": []
+    },
+    {
+      "branch": "acceptance/1-samuel-25-28",
+      "head": "96e8b8d445391ebecd540149e3e836db49130133",
+      "tree": "7461c22bfe5584722844805b60f3eeda7d9cb5fe",
+      "ordered_parents": [
+        "d0818fdeddc0d3042951d94c7c951e1f6c0853f8"
+      ],
+      "baseline_ancestor": true,
+      "file_count": 1791,
+      "relevant_2_samuel_files": [],
+      "conflicting_assigned_range_paths": []
+    },
+    {
+      "branch": "acceptance/1-samuel-29-31-owner-run",
+      "head": "37751ebba003a19c4d7471ce78722174062b1a96",
+      "tree": "5af5f3d1157a9feef759e93046a7e6695fb7d48f",
+      "ordered_parents": [
+        "0b4b90a950ffec39b65e781685bb08f81a02c203"
+      ],
+      "baseline_ancestor": true,
+      "file_count": 2228,
+      "relevant_2_samuel_files": [],
+      "conflicting_assigned_range_paths": []
+    },
+    {
+      "branch": "acceptance/2-samuel-01-04-owner-run",
+      "head": "d3effdf920949a73b845407d941260f527b3624d",
+      "tree": "d404756c213b7434fe916d6fbe2b6aff3b429ad5",
+      "ordered_parents": [
+        "d20aa3f20fc955f6c70e396b1237af30b95d37bf"
+      ],
+      "baseline_ancestor": true,
+      "file_count": 2519,
+      "relevant_2_samuel_files": [
+        {
+          "path": "docs/handoffs/10-2-samuel.md",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "f31d11e60a277ff0a6ed0331a6da0a81a12ace78",
+          "bytes": 22486,
+          "sha256": "b3c092b94f1782d93a5ae6b7fdac2d9a072c09291de7304e609f8b8924abde14"
+        },
+        {
+          "path": "source/2-samuel-chapters/01.md",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "04ac5be61c06b2725628b411fa923a310e462b1f",
+          "bytes": 22227,
+          "sha256": "8cfa753ba3315e933a4eee879d296e36edcd494e8de52f0d71b3f382955d02f1"
+        },
+        {
+          "path": "source/2-samuel-chapters/02.md",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "937d68644737c4802c18f82ed78337772e4102c3",
+          "bytes": 22154,
+          "sha256": "0ff75bb510a559ba7bd0adf5669f8405ec5bb36497a55849c835f79543dd05c8"
+        },
+        {
+          "path": "source/2-samuel-chapters/03.md",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "1b60bd8a7790f45753ae165ec9da525797df961b",
+          "bytes": 24830,
+          "sha256": "d2c26edfb45ca535ec48c9d782578eafe1e16de25ef0d145a5e9906333a588a3"
+        },
+        {
+          "path": "source/2-samuel-chapters/04.md",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "7b823576073d189cd6ae4910ff282670869ec88e",
+          "bytes": 21861,
+          "sha256": "2520d91098a5c7970b00d6988fb910a3234ef4312f05810dbce5762086d9ed05"
+        },
+        {
+          "path": "source/data/2-samuel-audit-01-04.json",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "054762674f9ec7db7e432cb8f448482953782cd5",
+          "bytes": 34441,
+          "sha256": "173c6e799e0f2a72ae3efef03f47ed21e7bf2a8ef976fa712268fee6f521c5ff"
+        },
+        {
+          "path": "source/data/artwork-plan-2-samuel-01-04.json",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "953aeeeee2a303a5e239db9cb34b5d62f02253a2",
+          "bytes": 8190,
+          "sha256": "45f5f7ce2f9348e088e0645512f70a713ce067d64af2079a16a044fe42482dd3"
+        },
+        {
+          "path": "source/data/prophecy-2-samuel-01-04.json",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "5668cd0e24143146882a931c2ca759ed47b03c50",
+          "bytes": 10487,
+          "sha256": "02a682a35bbb07d37597376f14e66fb09b47d5a00cd9919c79ba535692196268"
+        },
+        {
+          "path": "source/data/research-2-samuel-01-04.json",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "d336e3434e76c1f8a7b6a3612a3975080df25dd0",
+          "bytes": 5689,
+          "sha256": "4a57cf22af1ffe9efa83ca7c977bdaa77487a0066d0e31766627d2a2b617228b"
+        },
+        {
+          "path": "source/data/visuals-2-samuel-01-04.json",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "9eb7ed35927e2901738d283907fbb4e673be31fd",
+          "bytes": 3976,
+          "sha256": "4e5bd0b2770111754274b1da6fda9f64bf7051342fcf0e47579020cccf47117a"
+        }
+      ],
+      "conflicting_assigned_range_paths": []
+    },
+    {
+      "branch": "book/1-samuel-05-08",
+      "head": "5bc1054c2de1c4265acd2ca5324942a28084fb1a",
+      "tree": "060007fc33db2befb279b887ad52293de00e51a6",
+      "ordered_parents": [
+        "394a352093d525b9b129cdfc1e8ba74f4a4f1bbe"
+      ],
+      "baseline_ancestor": true,
+      "file_count": 1079,
+      "relevant_2_samuel_files": [],
+      "conflicting_assigned_range_paths": []
+    },
+    {
+      "branch": "book/1-samuel-09-12",
+      "head": "8e52d7279fcd0462fb685025b72d53b39a3d46e3",
+      "tree": "7dc5e9691a95e00773b2ccbe05abcf66014623a7",
+      "ordered_parents": [
+        "efac74eeb6afca7f8519bb3d637674679003356f"
+      ],
+      "baseline_ancestor": true,
+      "file_count": 1123,
+      "relevant_2_samuel_files": [],
+      "conflicting_assigned_range_paths": []
+    },
+    {
+      "branch": "book/1-samuel-13-16",
+      "head": "3f6cbc0295db0646d60b7b0bba47c2adf6eb9b9f",
+      "tree": "ebffee1a12ff086c19c6a10258f118430a4fecc2",
+      "ordered_parents": [
+        "ce746680d44159957f7e84dd792287caaaccb053"
+      ],
+      "baseline_ancestor": true,
+      "file_count": 1175,
+      "relevant_2_samuel_files": [],
+      "conflicting_assigned_range_paths": []
+    },
+    {
+      "branch": "book/1-samuel-17-20",
+      "head": "250f55314b2ba8156e9bded8075086c15f24164d",
+      "tree": "d8a5f5dd399d4434ff44284d49c148267d3c6371",
+      "ordered_parents": [
+        "4e47b5cf59063f9971ca3494cfb58317b10c1f8a"
+      ],
+      "baseline_ancestor": true,
+      "file_count": 1273,
+      "relevant_2_samuel_files": [],
+      "conflicting_assigned_range_paths": []
+    },
+    {
+      "branch": "book/1-samuel-21-24",
+      "head": "6925d32ea280b3225ae3509df4de735b3b261d99",
+      "tree": "32a83c149b274c2a46857044db8f59f7d1c05356",
+      "ordered_parents": [
+        "bc4578086a203fb790bee0dc0b80a1ee783b3677"
+      ],
+      "baseline_ancestor": true,
+      "file_count": 1410,
+      "relevant_2_samuel_files": [],
+      "conflicting_assigned_range_paths": []
+    },
+    {
+      "branch": "book/1-samuel-25-28",
+      "head": "bddee02daca6aff4f8674cc79e7601e107588e7c",
+      "tree": "bedb93924c54b969d4d06c71845aa95836f7d726",
+      "ordered_parents": [
+        "130cefd6037169a55eb02e8e9c9fa96e87862172"
+      ],
+      "baseline_ancestor": true,
+      "file_count": 1570,
+      "relevant_2_samuel_files": [],
+      "conflicting_assigned_range_paths": []
+    },
+    {
+      "branch": "book/1-samuel-29-31",
+      "head": "7e6b224be5df5d497fd5a66873b3c7e275f02cac",
+      "tree": "0578ec105b1f6e2a78169e35c846b77ecb3aa9a4",
+      "ordered_parents": [
+        "e4abee25425276934130b8d52f35c78c995d42f2"
+      ],
+      "baseline_ancestor": true,
+      "file_count": 1890,
+      "relevant_2_samuel_files": [],
+      "conflicting_assigned_range_paths": []
+    },
+    {
+      "branch": "book/2-samuel-01-04",
+      "head": "d3694baeac505d4757862ff17d8535fa6207f4ee",
+      "tree": "01f16e1f244f73ba6d067d70ff41402a9ae1f07c",
+      "ordered_parents": [
+        "1b571ef062892531ea0990327627171284338749"
+      ],
+      "baseline_ancestor": true,
+      "file_count": 2238,
+      "relevant_2_samuel_files": [
+        {
+          "path": "docs/handoffs/10-2-samuel.md",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "fcd9d7e37438f346ffd107c3fd96a0a21552a8cd",
+          "bytes": 12145,
+          "sha256": "b7bc7c37f0b830bfc23891cc38180c1f8751f0014a04d37affe77323040da02b"
+        },
+        {
+          "path": "source/2-samuel-chapters/01.md",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "04ac5be61c06b2725628b411fa923a310e462b1f",
+          "bytes": 22227,
+          "sha256": "8cfa753ba3315e933a4eee879d296e36edcd494e8de52f0d71b3f382955d02f1"
+        },
+        {
+          "path": "source/2-samuel-chapters/02.md",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "937d68644737c4802c18f82ed78337772e4102c3",
+          "bytes": 22154,
+          "sha256": "0ff75bb510a559ba7bd0adf5669f8405ec5bb36497a55849c835f79543dd05c8"
+        },
+        {
+          "path": "source/2-samuel-chapters/03.md",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "1b60bd8a7790f45753ae165ec9da525797df961b",
+          "bytes": 24830,
+          "sha256": "d2c26edfb45ca535ec48c9d782578eafe1e16de25ef0d145a5e9906333a588a3"
+        },
+        {
+          "path": "source/2-samuel-chapters/04.md",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "7b823576073d189cd6ae4910ff282670869ec88e",
+          "bytes": 21861,
+          "sha256": "2520d91098a5c7970b00d6988fb910a3234ef4312f05810dbce5762086d9ed05"
+        },
+        {
+          "path": "source/data/2-samuel-audit-01-04.json",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "054762674f9ec7db7e432cb8f448482953782cd5",
+          "bytes": 34441,
+          "sha256": "173c6e799e0f2a72ae3efef03f47ed21e7bf2a8ef976fa712268fee6f521c5ff"
+        },
+        {
+          "path": "source/data/artwork-plan-2-samuel-01-04.json",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "953aeeeee2a303a5e239db9cb34b5d62f02253a2",
+          "bytes": 8190,
+          "sha256": "45f5f7ce2f9348e088e0645512f70a713ce067d64af2079a16a044fe42482dd3"
+        },
+        {
+          "path": "source/data/prophecy-2-samuel-01-04.json",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "5668cd0e24143146882a931c2ca759ed47b03c50",
+          "bytes": 10487,
+          "sha256": "02a682a35bbb07d37597376f14e66fb09b47d5a00cd9919c79ba535692196268"
+        },
+        {
+          "path": "source/data/research-2-samuel-01-04.json",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "d336e3434e76c1f8a7b6a3612a3975080df25dd0",
+          "bytes": 5689,
+          "sha256": "4a57cf22af1ffe9efa83ca7c977bdaa77487a0066d0e31766627d2a2b617228b"
+        },
+        {
+          "path": "source/data/visuals-2-samuel-01-04.json",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "9eb7ed35927e2901738d283907fbb4e673be31fd",
+          "bytes": 3976,
+          "sha256": "4e5bd0b2770111754274b1da6fda9f64bf7051342fcf0e47579020cccf47117a"
+        }
+      ],
+      "conflicting_assigned_range_paths": []
+    },
+    {
+      "branch": "book/04-numbers",
+      "head": "f0adceed3592ce7bbf604e798c92a7acdfc50b95",
+      "tree": "e516d7959d681b967036c2a412b00a337027625f",
+      "ordered_parents": [
+        "5115cb1bcac866f3822c3890220bc47dd0efee70"
+      ],
+      "baseline_ancestor": true,
+      "file_count": 722,
+      "relevant_2_samuel_files": [],
+      "conflicting_assigned_range_paths": []
+    },
+    {
+      "branch": "book/05-deuteronomy",
+      "head": "872ece9d612addceff31261c4e722915518db824",
+      "tree": "75a01583a598b9363eda5e375bf8f3b544c5f2f3",
+      "ordered_parents": [
+        "3ef6390e023c70dc50ae67fc18b76659e7638267"
+      ],
+      "baseline_ancestor": true,
+      "file_count": 719,
+      "relevant_2_samuel_files": [],
+      "conflicting_assigned_range_paths": []
+    },
+    {
+      "branch": "book/06-joshua",
+      "head": "a187dee10c2ce01bf6b44bade97e4bec50ccd8e8",
+      "tree": "0804ae4d52f1d7e88ee7806193defc60f9ad1ca2",
+      "ordered_parents": [
+        "85b130da50b5ed03e7e9d1972bea59af6c5a749c"
+      ],
+      "baseline_ancestor": true,
+      "file_count": 694,
+      "relevant_2_samuel_files": [],
+      "conflicting_assigned_range_paths": []
+    },
+    {
+      "branch": "book/07-judges",
+      "head": "8e727aafd5b540a5d4505eb22ad1fb823f172515",
+      "tree": "6d2ff63109ef9b9f3ccd0a8bf0f17045e99d4f38",
+      "ordered_parents": [
+        "25592ef39311ca1717426d9cdf13a69eaae47cee"
+      ],
+      "baseline_ancestor": true,
+      "file_count": 718,
+      "relevant_2_samuel_files": [],
+      "conflicting_assigned_range_paths": []
+    },
+    {
+      "branch": "book/08-ruth",
+      "head": "c0589303b20886b4f4c254c56c6a470e270be1a6",
+      "tree": "6b47164071d8e403f0f23907d71160113fbad730",
+      "ordered_parents": [
+        "7e77aeea8b794440155fd67cbdf4843edf5e19eb"
+      ],
+      "baseline_ancestor": true,
+      "file_count": 1030,
+      "relevant_2_samuel_files": [],
+      "conflicting_assigned_range_paths": []
+    },
+    {
+      "branch": "book/09-1-samuel",
+      "head": "82fd4a45fa6d66ad7323b6fbf870a0f879249619",
+      "tree": "96b2f30b49f0ef27a7eaf688f7ea7c6612beccae",
+      "ordered_parents": [
+        "13a9636d9db255402c3c6729d8a9c9a6681bea14"
+      ],
+      "baseline_ancestor": true,
+      "file_count": 1046,
+      "relevant_2_samuel_files": [],
+      "conflicting_assigned_range_paths": []
+    },
+    {
+      "branch": "coordinator/pilot-readiness",
+      "head": "2234e00ec48c9dd77e051ad3bc826fce22748272",
+      "tree": "8ee76b8c71eb378f1a9c940140baca7bad9fe9b9",
+      "ordered_parents": [
+        "b4778c0d1ba9b0c906697cc5321ade9ace6b03b9"
+      ],
+      "baseline_ancestor": true,
+      "file_count": 631,
+      "relevant_2_samuel_files": [],
+      "conflicting_assigned_range_paths": []
+    },
+    {
+      "branch": "docs/painted-atlas-v1",
+      "head": "d91fe0713c557c0465b465bddb785ab78c256c59",
+      "tree": "e2ee06dbdeb236a268bc9d016cdaf34321cdd082",
+      "ordered_parents": [
+        "0183157f789c8561a362081a8da187958d96b794",
+        "939416a6136bac92840e316a81ddcf6c2f218fe5"
+      ],
+      "baseline_ancestor": true,
+      "file_count": 710,
+      "relevant_2_samuel_files": [],
+      "conflicting_assigned_range_paths": []
+    },
+    {
+      "branch": "integration/review-through-judges",
+      "head": "23898990e1b4afa6c13a8c9d35b6adfae86b0df4",
+      "tree": "2f8aa9c0e5f25a3ef666aa721e2c36b5650156c3",
+      "ordered_parents": [
+        "00591f920c70f1fe9a116a9337f6fd79a685de47",
+        "f0adceed3592ce7bbf604e798c92a7acdfc50b95",
+        "872ece9d612addceff31261c4e722915518db824",
+        "a187dee10c2ce01bf6b44bade97e4bec50ccd8e8",
+        "8e727aafd5b540a5d4505eb22ad1fb823f172515"
+      ],
+      "baseline_ancestor": true,
+      "file_count": 1017,
+      "relevant_2_samuel_files": [],
+      "conflicting_assigned_range_paths": []
+    },
+    {
+      "branch": "integration/ruth-reader",
+      "head": "7c194905e92c1c0fb4e895348d6768eb96f463b6",
+      "tree": "49776adadae9f9aee56bc88a80fd2e21516f510d",
+      "ordered_parents": [
+        "c0589303b20886b4f4c254c56c6a470e270be1a6"
+      ],
+      "baseline_ancestor": true,
+      "file_count": 1036,
+      "relevant_2_samuel_files": [],
+      "conflicting_assigned_range_paths": []
+    },
+    {
+      "branch": "integration/1-samuel-05-08",
+      "head": "0bb22f3fb3f418775dd25667a6da92e4214a0011",
+      "tree": "6dadb365bb5164dc1f93bf2fd16844aa6fec08fc",
+      "ordered_parents": [
+        "5bc1054c2de1c4265acd2ca5324942a28084fb1a"
+      ],
+      "baseline_ancestor": true,
+      "file_count": 1114,
+      "relevant_2_samuel_files": [],
+      "conflicting_assigned_range_paths": []
+    },
+    {
+      "branch": "integration/1-samuel-09-12",
+      "head": "46b4121c78bd6b2988507c751a4e8a67ba3ae865",
+      "tree": "027940a2da61bee0a773af313a3e446a75421f68",
+      "ordered_parents": [
+        "8e52d7279fcd0462fb685025b72d53b39a3d46e3"
+      ],
+      "baseline_ancestor": true,
+      "file_count": 1166,
+      "relevant_2_samuel_files": [],
+      "conflicting_assigned_range_paths": []
+    },
+    {
+      "branch": "integration/1-samuel-13-16",
+      "head": "2703ed040746afa0c29560fe75c3f587c54464de",
+      "tree": "c60c01f07ee3bd85b755dea04c67e0de22b2f9bd",
+      "ordered_parents": [
+        "3f6cbc0295db0646d60b7b0bba47c2adf6eb9b9f"
+      ],
+      "baseline_ancestor": true,
+      "file_count": 1264,
+      "relevant_2_samuel_files": [],
+      "conflicting_assigned_range_paths": []
+    },
+    {
+      "branch": "integration/1-samuel-17-20",
+      "head": "9e0a92781eea42c096f28b22fdda57e7dfc31816",
+      "tree": "6b31c8daaec96f26ffea8d1e022fb2ca8426e9d9",
+      "ordered_parents": [
+        "250f55314b2ba8156e9bded8075086c15f24164d"
+      ],
+      "baseline_ancestor": true,
+      "file_count": 1401,
+      "relevant_2_samuel_files": [],
+      "conflicting_assigned_range_paths": []
+    },
+    {
+      "branch": "integration/1-samuel-21-24",
+      "head": "7c681bd089d3efa014f059b570e2c629f8cfa1cf",
+      "tree": "2a7f5506510a25ff6de549be541dd146ef903dfc",
+      "ordered_parents": [
+        "6925d32ea280b3225ae3509df4de735b3b261d99"
+      ],
+      "baseline_ancestor": true,
+      "file_count": 1561,
+      "relevant_2_samuel_files": [],
+      "conflicting_assigned_range_paths": []
+    },
+    {
+      "branch": "integration/1-samuel-25-28",
+      "head": "20391e5993233e21574ff4df4b5cdb078c4f253f",
+      "tree": "69dac6268854d316a704e8ce662b90f1782a9376",
+      "ordered_parents": [
+        "f4e188644e545cca1bc235b877ce138629acf9f4"
+      ],
+      "baseline_ancestor": true,
+      "file_count": 1778,
+      "relevant_2_samuel_files": [],
+      "conflicting_assigned_range_paths": []
+    },
+    {
+      "branch": "integration/1-samuel-29-31",
+      "head": "e96bdb865ca50e3e9443f2a47a148e6651ffe945",
+      "tree": "7d2baf911223e68ffcdfa6ad024218943c6ba1a2",
+      "ordered_parents": [
+        "81e2e687e2a0ba04ae2f3fd63cdf4c0a1851ef20"
+      ],
+      "baseline_ancestor": true,
+      "file_count": 2120,
+      "relevant_2_samuel_files": [],
+      "conflicting_assigned_range_paths": []
+    },
+    {
+      "branch": "integration/1-samuel-reader",
+      "head": "473c82bbf37a3d0d5670ea4eca6a51418a0dc345",
+      "tree": "decd99c77d5e38803318183cbb94715ac62e10c1",
+      "ordered_parents": [
+        "82fd4a45fa6d66ad7323b6fbf870a0f879249619"
+      ],
+      "baseline_ancestor": true,
+      "file_count": 1070,
+      "relevant_2_samuel_files": [],
+      "conflicting_assigned_range_paths": []
+    },
+    {
+      "branch": "integration/2-samuel-01-04",
+      "head": "2fc5e06f814ae41c993c2de2f39412d7e6f10ba2",
+      "tree": "45c941d7651483ea675ec83479b8ba5ac054fe89",
+      "ordered_parents": [
+        "e3062c77b35f5bde6ea209528ca3f647ecc6d37b"
+      ],
+      "baseline_ancestor": true,
+      "file_count": 2421,
+      "relevant_2_samuel_files": [
+        {
+          "path": "docs/handoffs/10-2-samuel.md",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "5ceffcc3e5310db6f7058fea83bb4e1adf74ba4b",
+          "bytes": 17161,
+          "sha256": "d480562d74bfbdf747723aa2f2a6db7296f38bf18ff021a2173834bae14e4c00"
+        },
+        {
+          "path": "source/2-samuel-chapters/01.md",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "04ac5be61c06b2725628b411fa923a310e462b1f",
+          "bytes": 22227,
+          "sha256": "8cfa753ba3315e933a4eee879d296e36edcd494e8de52f0d71b3f382955d02f1"
+        },
+        {
+          "path": "source/2-samuel-chapters/02.md",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "937d68644737c4802c18f82ed78337772e4102c3",
+          "bytes": 22154,
+          "sha256": "0ff75bb510a559ba7bd0adf5669f8405ec5bb36497a55849c835f79543dd05c8"
+        },
+        {
+          "path": "source/2-samuel-chapters/03.md",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "1b60bd8a7790f45753ae165ec9da525797df961b",
+          "bytes": 24830,
+          "sha256": "d2c26edfb45ca535ec48c9d782578eafe1e16de25ef0d145a5e9906333a588a3"
+        },
+        {
+          "path": "source/2-samuel-chapters/04.md",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "7b823576073d189cd6ae4910ff282670869ec88e",
+          "bytes": 21861,
+          "sha256": "2520d91098a5c7970b00d6988fb910a3234ef4312f05810dbce5762086d9ed05"
+        },
+        {
+          "path": "source/data/2-samuel-audit-01-04.json",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "054762674f9ec7db7e432cb8f448482953782cd5",
+          "bytes": 34441,
+          "sha256": "173c6e799e0f2a72ae3efef03f47ed21e7bf2a8ef976fa712268fee6f521c5ff"
+        },
+        {
+          "path": "source/data/artwork-plan-2-samuel-01-04.json",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "953aeeeee2a303a5e239db9cb34b5d62f02253a2",
+          "bytes": 8190,
+          "sha256": "45f5f7ce2f9348e088e0645512f70a713ce067d64af2079a16a044fe42482dd3"
+        },
+        {
+          "path": "source/data/prophecy-2-samuel-01-04.json",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "5668cd0e24143146882a931c2ca759ed47b03c50",
+          "bytes": 10487,
+          "sha256": "02a682a35bbb07d37597376f14e66fb09b47d5a00cd9919c79ba535692196268"
+        },
+        {
+          "path": "source/data/research-2-samuel-01-04.json",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "d336e3434e76c1f8a7b6a3612a3975080df25dd0",
+          "bytes": 5689,
+          "sha256": "4a57cf22af1ffe9efa83ca7c977bdaa77487a0066d0e31766627d2a2b617228b"
+        },
+        {
+          "path": "source/data/visuals-2-samuel-01-04.json",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "9eb7ed35927e2901738d283907fbb4e673be31fd",
+          "bytes": 3976,
+          "sha256": "4e5bd0b2770111754274b1da6fda9f64bf7051342fcf0e47579020cccf47117a"
+        }
+      ],
+      "conflicting_assigned_range_paths": []
+    },
+    {
+      "branch": "main",
+      "head": "d7c1d5a0aedb266734b08cc573d65a3f47197a37",
+      "tree": "d404756c213b7434fe916d6fbe2b6aff3b429ad5",
+      "ordered_parents": [
+        "3452183925235f4c160c3a37341f3c6bf4c94049",
+        "d3effdf920949a73b845407d941260f527b3624d"
+      ],
+      "baseline_ancestor": true,
+      "file_count": 2519,
+      "relevant_2_samuel_files": [
+        {
+          "path": "docs/handoffs/10-2-samuel.md",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "f31d11e60a277ff0a6ed0331a6da0a81a12ace78",
+          "bytes": 22486,
+          "sha256": "b3c092b94f1782d93a5ae6b7fdac2d9a072c09291de7304e609f8b8924abde14"
+        },
+        {
+          "path": "source/2-samuel-chapters/01.md",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "04ac5be61c06b2725628b411fa923a310e462b1f",
+          "bytes": 22227,
+          "sha256": "8cfa753ba3315e933a4eee879d296e36edcd494e8de52f0d71b3f382955d02f1"
+        },
+        {
+          "path": "source/2-samuel-chapters/02.md",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "937d68644737c4802c18f82ed78337772e4102c3",
+          "bytes": 22154,
+          "sha256": "0ff75bb510a559ba7bd0adf5669f8405ec5bb36497a55849c835f79543dd05c8"
+        },
+        {
+          "path": "source/2-samuel-chapters/03.md",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "1b60bd8a7790f45753ae165ec9da525797df961b",
+          "bytes": 24830,
+          "sha256": "d2c26edfb45ca535ec48c9d782578eafe1e16de25ef0d145a5e9906333a588a3"
+        },
+        {
+          "path": "source/2-samuel-chapters/04.md",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "7b823576073d189cd6ae4910ff282670869ec88e",
+          "bytes": 21861,
+          "sha256": "2520d91098a5c7970b00d6988fb910a3234ef4312f05810dbce5762086d9ed05"
+        },
+        {
+          "path": "source/data/2-samuel-audit-01-04.json",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "054762674f9ec7db7e432cb8f448482953782cd5",
+          "bytes": 34441,
+          "sha256": "173c6e799e0f2a72ae3efef03f47ed21e7bf2a8ef976fa712268fee6f521c5ff"
+        },
+        {
+          "path": "source/data/artwork-plan-2-samuel-01-04.json",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "953aeeeee2a303a5e239db9cb34b5d62f02253a2",
+          "bytes": 8190,
+          "sha256": "45f5f7ce2f9348e088e0645512f70a713ce067d64af2079a16a044fe42482dd3"
+        },
+        {
+          "path": "source/data/prophecy-2-samuel-01-04.json",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "5668cd0e24143146882a931c2ca759ed47b03c50",
+          "bytes": 10487,
+          "sha256": "02a682a35bbb07d37597376f14e66fb09b47d5a00cd9919c79ba535692196268"
+        },
+        {
+          "path": "source/data/research-2-samuel-01-04.json",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "d336e3434e76c1f8a7b6a3612a3975080df25dd0",
+          "bytes": 5689,
+          "sha256": "4a57cf22af1ffe9efa83ca7c977bdaa77487a0066d0e31766627d2a2b617228b"
+        },
+        {
+          "path": "source/data/visuals-2-samuel-01-04.json",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "9eb7ed35927e2901738d283907fbb4e673be31fd",
+          "bytes": 3976,
+          "sha256": "4e5bd0b2770111754274b1da6fda9f64bf7051342fcf0e47579020cccf47117a"
+        }
+      ],
+      "conflicting_assigned_range_paths": []
+    },
+    {
+      "branch": "migration/v1.3.0",
+      "head": "fc485cb97771868731d108150aee085178c0468a",
+      "tree": "fa68f7314cfdda13d723013be5b2b8ed0a0110d2",
+      "ordered_parents": [
+        "01e3671130e6a9319c84a03f9908fa929aef12a5"
+      ],
+      "baseline_ancestor": true,
+      "file_count": 622,
+      "relevant_2_samuel_files": [],
+      "conflicting_assigned_range_paths": []
+    },
+    {
+      "branch": "reader/through-judges",
+      "head": "cf743a9aaf255922180472240d25d71dcfed70a4",
+      "tree": "1b81341ac0aeb1de065c39be4d72bceeff76e311",
+      "ordered_parents": [
+        "73758d8c532d3d24ed51872046227c2404cedb4e"
+      ],
+      "baseline_ancestor": true,
+      "file_count": 1020,
+      "relevant_2_samuel_files": [],
+      "conflicting_assigned_range_paths": []
+    },
+    {
+      "branch": "tooling/numbers-html-pilot-01-04",
+      "head": "d38cb1cd5a2a70f4a9089702cfab9b67cdf1c30c",
+      "tree": "83f8238b0a394b2b2807856063bfb48aacfb3eb8",
+      "ordered_parents": [
+        "c840acc3ffc82875e8981fc4401b95998cd29e31"
+      ],
+      "baseline_ancestor": true,
+      "file_count": 655,
+      "relevant_2_samuel_files": [],
+      "conflicting_assigned_range_paths": []
+    },
+    {
+      "branch": "tooling/numbers-pilot-scripture-navigation-01-04",
+      "head": "65dd1aba10f92d595a2d646888fa03f2b0986c16",
+      "tree": "a3faa11ba48b5ef77a4a30347f93c9c97647af2c",
+      "ordered_parents": [
+        "245a0244fffffa51588e99605d53156429cf9b88"
+      ],
+      "baseline_ancestor": false,
+      "file_count": 658,
+      "relevant_2_samuel_files": [],
+      "conflicting_assigned_range_paths": []
+    },
+    {
+      "branch": "visual-bible/01-genesis",
+      "head": "fe4e410b89faf5182616017880c99a3a4f230ba0",
+      "tree": "17f1c3c99bd1e3f2b50f21012c704ca36f23cc9d",
+      "ordered_parents": [
+        "4ebc535492569c82c07ab244790f2a98513c2086"
+      ],
+      "baseline_ancestor": false,
+      "file_count": 665,
+      "relevant_2_samuel_files": [],
+      "conflicting_assigned_range_paths": []
+    },
+    {
+      "branch": "visual-bible/02-exodus",
+      "head": "6a33da2585bac5bcfc4f312f2af7f71bfa387742",
+      "tree": "47a0a4f699f9ded773feec5742917f8559a56237",
+      "ordered_parents": [
+        "5986e68c7fc9f049da8cfcb77c6686b7ee63c7b9"
+      ],
+      "baseline_ancestor": false,
+      "file_count": 662,
+      "relevant_2_samuel_files": [],
+      "conflicting_assigned_range_paths": []
+    },
+    {
+      "branch": "visual-bible/03-leviticus",
+      "head": "f030af18721321b6ae28bea66e6760925206d0ff",
+      "tree": "a3053d13e141757d1dedf0308a657549fc13bdcb",
+      "ordered_parents": [
+        "58611adb554a9f019bb5d9939a6bee2d27821c75"
+      ],
+      "baseline_ancestor": false,
+      "file_count": 661,
+      "relevant_2_samuel_files": [],
+      "conflicting_assigned_range_paths": []
+    },
+    {
+      "branch": "visual-bible/04-numbers",
+      "head": "d52dff8d2b8946dbfdb7183ae04335e6bdf7907d",
+      "tree": "f7b972c791d296ff3d5225224ca71dd11d50399b",
+      "ordered_parents": [
+        "72db802cf46f1e38dc8274b3ea344e171fd36044"
+      ],
+      "baseline_ancestor": false,
+      "file_count": 664,
+      "relevant_2_samuel_files": [],
+      "conflicting_assigned_range_paths": []
+    },
+    {
+      "branch": "visual-bible/05-deuteronomy",
+      "head": "3e08cd942177269bb2c4f1927bed7f5117b96166",
+      "tree": "b37566dba13ba7de3d6c8bd5fe82b782be855b69",
+      "ordered_parents": [
+        "698a16c14489cbf70b9434430130417a0280f476"
+      ],
+      "baseline_ancestor": false,
+      "file_count": 672,
+      "relevant_2_samuel_files": [],
+      "conflicting_assigned_range_paths": []
+    }
+  ],
+  "scope": "Complete file inventories for all original41 branch heads; every relevant2 Samuel manuscript,range-fragment and book-handoff blob read and hashed. New task branches excluded from conflict search. Historical nonancestor branches preserved, not merged or accepted.",
+  "live_refs_observation": "d7c1d5a0aedb266734b08cc573d65a3f47197a37\tHEAD\n96e8b8d445391ebecd540149e3e836db49130133\trefs/heads/acceptance/1-samuel-25-28\n920a67554cb252e09343f641d4892cafbc5133a3\trefs/heads/acceptance/1-samuel-25-28-owner-run\n37751ebba003a19c4d7471ce78722174062b1a96\trefs/heads/acceptance/1-samuel-29-31-owner-run\nd3effdf920949a73b845407d941260f527b3624d\trefs/heads/acceptance/2-samuel-01-04-owner-run\nf0adceed3592ce7bbf604e798c92a7acdfc50b95\trefs/heads/book/04-numbers\n872ece9d612addceff31261c4e722915518db824\trefs/heads/book/05-deuteronomy\na187dee10c2ce01bf6b44bade97e4bec50ccd8e8\trefs/heads/book/06-joshua\n8e727aafd5b540a5d4505eb22ad1fb823f172515\trefs/heads/book/07-judges\nc0589303b20886b4f4c254c56c6a470e270be1a6\trefs/heads/book/08-ruth\n82fd4a45fa6d66ad7323b6fbf870a0f879249619\trefs/heads/book/09-1-samuel\n5bc1054c2de1c4265acd2ca5324942a28084fb1a\trefs/heads/book/1-samuel-05-08\n8e52d7279fcd0462fb685025b72d53b39a3d46e3\trefs/heads/book/1-samuel-09-12\n3f6cbc0295db0646d60b7b0bba47c2adf6eb9b9f\trefs/heads/book/1-samuel-13-16\n250f55314b2ba8156e9bded8075086c15f24164d\trefs/heads/book/1-samuel-17-20\n6925d32ea280b3225ae3509df4de735b3b261d99\trefs/heads/book/1-samuel-21-24\nbddee02daca6aff4f8674cc79e7601e107588e7c\trefs/heads/book/1-samuel-25-28\n7e6b224be5df5d497fd5a66873b3c7e275f02cac\trefs/heads/book/1-samuel-29-31\nd3694baeac505d4757862ff17d8535fa6207f4ee\trefs/heads/book/2-samuel-01-04\n79825f7f3c893215eee74a068f5cc516d0ce1f01\trefs/heads/book/2-samuel-05-08\n2234e00ec48c9dd77e051ad3bc826fce22748272\trefs/heads/coordinator/pilot-readiness\nd91fe0713c557c0465b465bddb785ab78c256c59\trefs/heads/docs/painted-atlas-v1\n0bb22f3fb3f418775dd25667a6da92e4214a0011\trefs/heads/integration/1-samuel-05-08\n46b4121c78bd6b2988507c751a4e8a67ba3ae865\trefs/heads/integration/1-samuel-09-12\n2703ed040746afa0c29560fe75c3f587c54464de\trefs/heads/integration/1-samuel-13-16\n9e0a92781eea42c096f28b22fdda57e7dfc31816\trefs/heads/integration/1-samuel-17-20\n7c681bd089d3efa014f059b570e2c629f8cfa1cf\trefs/heads/integration/1-samuel-21-24\n20391e5993233e21574ff4df4b5cdb078c4f253f\trefs/heads/integration/1-samuel-25-28\ne96bdb865ca50e3e9443f2a47a148e6651ffe945\trefs/heads/integration/1-samuel-29-31\n473c82bbf37a3d0d5670ea4eca6a51418a0dc345\trefs/heads/integration/1-samuel-reader\n2fc5e06f814ae41c993c2de2f39412d7e6f10ba2\trefs/heads/integration/2-samuel-01-04\n7dc8dc2f5ac66ba635aa6b4ab92ab073e61ba3ed\trefs/heads/integration/2-samuel-05-08\n23898990e1b4afa6c13a8c9d35b6adfae86b0df4\trefs/heads/integration/review-through-judges\n7c194905e92c1c0fb4e895348d6768eb96f463b6\trefs/heads/integration/ruth-reader\nd7c1d5a0aedb266734b08cc573d65a3f47197a37\trefs/heads/main\nfc485cb97771868731d108150aee085178c0468a\trefs/heads/migration/v1.3.0\ncf743a9aaf255922180472240d25d71dcfed70a4\trefs/heads/reader/through-judges\nd38cb1cd5a2a70f4a9089702cfab9b67cdf1c30c\trefs/heads/tooling/numbers-html-pilot-01-04\n65dd1aba10f92d595a2d646888fa03f2b0986c16\trefs/heads/tooling/numbers-pilot-scripture-navigation-01-04\nfe4e410b89faf5182616017880c99a3a4f230ba0\trefs/heads/visual-bible/01-genesis\n6a33da2585bac5bcfc4f312f2af7f71bfa387742\trefs/heads/visual-bible/02-exodus\nf030af18721321b6ae28bea66e6760925206d0ff\trefs/heads/visual-bible/03-leviticus\nd52dff8d2b8946dbfdb7183ae04335e6bdf7907d\trefs/heads/visual-bible/04-numbers\n3e08cd942177269bb2c4f1927bed7f5117b96166\trefs/heads/visual-bible/05-deuteronomy\nfc485cb97771868731d108150aee085178c0468a\trefs/pull/1/head\n2703ed040746afa0c29560fe75c3f587c54464de\trefs/pull/10/head\n9e0a92781eea42c096f28b22fdda57e7dfc31816\trefs/pull/11/head\n7c681bd089d3efa014f059b570e2c629f8cfa1cf\trefs/pull/12/head\n20391e5993233e21574ff4df4b5cdb078c4f253f\trefs/pull/13/head\n96e8b8d445391ebecd540149e3e836db49130133\trefs/pull/14/head\n920a67554cb252e09343f641d4892cafbc5133a3\trefs/pull/15/head\ne96bdb865ca50e3e9443f2a47a148e6651ffe945\trefs/pull/16/head\n37751ebba003a19c4d7471ce78722174062b1a96\trefs/pull/17/head\n2fc5e06f814ae41c993c2de2f39412d7e6f10ba2\trefs/pull/18/head\nd3effdf920949a73b845407d941260f527b3624d\trefs/pull/19/head\n2234e00ec48c9dd77e051ad3bc826fce22748272\trefs/pull/2/head\nd91fe0713c557c0465b465bddb785ab78c256c59\trefs/pull/3/head\n23898990e1b4afa6c13a8c9d35b6adfae86b0df4\trefs/pull/4/head\ncf743a9aaf255922180472240d25d71dcfed70a4\trefs/pull/5/head\n7c194905e92c1c0fb4e895348d6768eb96f463b6\trefs/pull/6/head\n473c82bbf37a3d0d5670ea4eca6a51418a0dc345\trefs/pull/7/head\n0bb22f3fb3f418775dd25667a6da92e4214a0011\trefs/pull/8/head\n46b4121c78bd6b2988507c751a4e8a67ba3ae865\trefs/pull/9/head\n56433c805834a151bf970dae9e9d2596bd91df5a\trefs/tags/v1.3.0\n9de1d979154857b741279bcd55511ee9fa8fd272\trefs/tags/v1.3.0-rebuild-2026-12-04\n"
+}
