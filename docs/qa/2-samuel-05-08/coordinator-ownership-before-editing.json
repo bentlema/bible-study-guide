@@ -1,0 +1,43 @@
+{
+  "schema": 1,
+  "starting_main": "d7c1d5a0aedb266734b08cc573d65a3f47197a37",
+  "starting_tree": "d404756c213b7434fe916d6fbe2b6aff3b429ad5",
+  "owner": "/root",
+  "branch": "integration/2-samuel-05-08",
+  "exact_owned_existing_paths": [
+    "source/data/edition-config.json",
+    "source/scripts/tests/html-review.test.mjs",
+    "index.html",
+    "docs/CHAPTER-STUDIES.md",
+    "manifest.json",
+    "source/data/books.json",
+    "source/data/reading-plan.json",
+    "assets/guide-data.js",
+    "README.md",
+    "README.html",
+    "Genesis-Study.html",
+    "Exodus-Study.html",
+    "Leviticus-Study.html",
+    "docs/PROJECT-CONTEXT.md",
+    "docs/STATUS.md",
+    "docs/WORKFLOW.md",
+    "docs/CHAPTER-EXPANSION-PRIORITY.md",
+    "source/PROJECT-PLAN.md",
+    "docs/handoffs/00-coordination.md"
+  ],
+  "exact_owned_new_paths": [
+    "docs/qa/2-samuel-05-08/",
+    "docs/handoffs/Bible-Study-Guide-After-2-Samuel-05-08-Review.txt"
+  ],
+  "unchanged_shared_paths": [
+    "source/scripts/validate-pilot.mjs",
+    "source/scripts/build.mjs",
+    "source/scripts/expansion.mjs",
+    "source/scripts/check_offline.mjs",
+    "assets/app.js",
+    "assets/style.css",
+    "source/scripts/chart-figure.mjs",
+    "source/data/TEXT-PCE.txt"
+  ],
+  "preservation": "All earlier editorial/QA/assets retained; historical metadata and whole old 2 Samuel handoff must remain exact suffixes. No reset/pruning/force."
+}
