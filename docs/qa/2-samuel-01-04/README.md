@@ -1,3 +1,11 @@
+# Current acceptance — 2 Samuel 1–4
+
+December 9, 2026 (America/Boise). **Fresh owner-run published-reader acceptance passed.** All original machine evidence and all 59 actual screenshots have been independently reviewed. `reader_runtime_accepted: true`; `milestone_complete: true` for this bounded milestone. [Acceptance evidence, exact identities, retained observations and limits](owner-run-acceptance/README.md).
+
+The original source/publication records below remain exact historical evidence. Their pending labels describe the earlier checkpoint. No source was redrafted or reader rebuilt. Stop before 2 Samuel 5; the next bounded task may cover 5–8 after acceptance publication.
+
+---
+
 # 2 Samuel 1–4: accepted source and working reader
 
 **Source content is independently accepted. Fresh browser acceptance remains pending. Stop before 2 Samuel 5.**

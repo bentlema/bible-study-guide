@@ -12,9 +12,15 @@
     "docs/STATUS.md",
     "docs/handoffs/00-coordination.md",
     "docs/handoffs/10-2-samuel.md",
-    "docs/handoffs/Bible-Study-Guide-After-2-Samuel-01-04-Acceptance.txt"
+    "docs/handoffs/Bible-Study-Guide-After-2-Samuel-01-04-Acceptance.txt",
+    "docs/qa/2-samuel-01-04/README.md"
   ],
   "ownership_rule": "New acceptance evidence and additive current metadata only. Preserve all previous tracked bytes, accepted handoff suffix, manuscripts, inputs, assets, original reports and private/public distinctions. Reviewers own separate external review outputs. No edits yet to repository.",
   "private_originals": "Original uploaded archive and checksum retain exact bytes; separately extracted for review outside repository.",
-  "branch_created": "acceptance/2-samuel-01-04-owner-run"
+  "branch_created": "acceptance/2-samuel-01-04-owner-run",
+  "scope_addendum_before_metadata_edit": {
+    "recorded_utc": "2026-12-09T13:35:26.238441+00:00",
+    "path": "docs/qa/2-samuel-01-04/README.md",
+    "rule": "Add an accepted-current-status prefix; preserve the entire preceding README as an exact suffix."
+  }
 }

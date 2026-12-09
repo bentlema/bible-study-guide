@@ -1,0 +1,570 @@
+{
+  "schema_version": 1,
+  "reviewer": "/root/continuity_read",
+  "role": "Independent Samuel and chart screenshot reviewer; not capture author or execution operator",
+  "reviewed_utc": "2026-12-09T13:30:34.373017+00:00",
+  "status": "PASS_WITH_NONBLOCKING_OBSERVATION",
+  "tested_head": "3452183925235f4c160c3a37341f3c6bf4c94049",
+  "tested_tree": "45c941d7651483ea675ec83479b8ba5ac054fe89",
+  "ownership_record": "ownership-before-review.json",
+  "scope": "Direct inspection of every one of the 24 original published-samuel PNGs and four original published-charts PNGs. Index, four study openings, four complete-chapter modal states, chapter-4 stopping footer, Samuel boundary captures, and chart initial/right positions at both recorded viewports.",
+  "screenshots_opened": 28,
+  "unique_screenshot_hashes": 27,
+  "all_assigned_actual_pngs_opened": true,
+  "blocking_findings": [],
+  "nonblocking_findings": [
+    {
+      "id": "2SAM-VIS-001",
+      "severity": "minor",
+      "classification": "readability observation",
+      "status": "accepted_nonblocking",
+      "paths": [
+        "published-charts/2-samuel-chart-initial-390.png",
+        "published-charts/2-samuel-chart-right-390.png"
+      ],
+      "observation": "Mobile outline text is very small at the captured scale, though row labels are distinguishable. The chart remains rendered with its caption in the reading column.",
+      "disposition": "Preserve the actual observation and both original captures; no supplement or source change is required for this bounded acceptance. Existing outline sizing and eventual visual refinement remain separate."
+    }
+  ],
+  "screenshots": [
+    {
+      "path": "published-charts/2-samuel-chart-initial-1440.png",
+      "bytes": 137615,
+      "sha256": "d04efebbf58e4dade685d81d3cd6dd85dfeeeb77cfda9fa2bf3aaaaf73bbdfa8",
+      "dimensions": {
+        "width": 1440,
+        "height": 1000
+      },
+      "opened_directly": true,
+      "method": "functions.exec -> tools.view_image original file; returned original image displayed for actual-pixel inspection",
+      "reported_identity_matches": true,
+      "observations": [
+        "The enlarged 2 Samuel at a glance outline shows the complete title, all seven chapter-range labels and readable row text in the initial horizontal position.",
+        "The chart extends beyond its horizontal frame on the right. The outside Structure heading is partially above the viewport and the caption begins at the lower edge; these are viewport bounds, not missing chart text."
+      ],
+      "finding_ids": [],
+      "status": "PASS"
+    },
+    {
+      "path": "published-charts/2-samuel-chart-initial-390.png",
+      "bytes": 74720,
+      "sha256": "631781df6e340fef592721a5b0656cd75d9ca2dfe37b229054f46c671c314d96",
+      "dimensions": {
+        "width": 390,
+        "height": 844
+      },
+      "opened_directly": true,
+      "method": "functions.exec -> tools.view_image original file; returned original image displayed for actual-pixel inspection",
+      "reported_identity_matches": true,
+      "observations": [
+        "The outline appears below Structure with its title, all seven chapter-range labels and row labels distinguishable at the initial position. The caption stays in the reading column below.",
+        "Mobile outline labels are very small at the captured scale. This is a nonblocking readability observation retained for future visual work; no missing labels or broken rendering is visible."
+      ],
+      "finding_ids": [
+        "2SAM-VIS-001"
+      ],
+      "status": "PASS_WITH_NONBLOCKING_OBSERVATION"
+    },
+    {
+      "path": "published-charts/2-samuel-chart-right-1440.png",
+      "bytes": 127120,
+      "sha256": "6d05e42497837bcb6232aa3ee9b853f6a55c2eff2699043554495299947fe682",
+      "dimensions": {
+        "width": 1440,
+        "height": 1000
+      },
+      "opened_directly": true,
+      "method": "functions.exec -> tools.view_image original file; returned original image displayed for actual-pixel inspection",
+      "reported_identity_matches": true,
+      "observations": [
+        "Right-panned outline shows the rounded right edges of the rows and right margin. The row text remains readable.",
+        "The left title portion and chapter-range labels are deliberately outside the frame in this rightmost position. This is expected panning, not an image corruption or full-page horizontal displacement."
+      ],
+      "finding_ids": [],
+      "status": "PASS"
+    },
+    {
+      "path": "published-charts/2-samuel-chart-right-390.png",
+      "bytes": 70956,
+      "sha256": "ab00caabf4dd775bed9c640ce7e28c8332a544082a32c6d07b9036a0dc5bef81",
+      "dimensions": {
+        "width": 390,
+        "height": 844
+      },
+      "opened_directly": true,
+      "method": "functions.exec -> tools.view_image original file; returned original image displayed for actual-pixel inspection",
+      "reported_identity_matches": true,
+      "observations": [
+        "Right-panned mobile outline reveals the right ends of the row containers and right margin; the left title portion and chapter-range boxes are intentionally clipped. The surrounding prose and caption remain stationary.",
+        "Mobile labels remain very small, though distinguishable. The screenshot pair corroborates different horizontal chart positions; it does not establish a physical-device gesture or by itself measure the exact 130% scale."
+      ],
+      "finding_ids": [
+        "2SAM-VIS-001"
+      ],
+      "status": "PASS_WITH_NONBLOCKING_OBSERVATION"
+    },
+    {
+      "path": "published-samuel/2-samuel-1-kjv-1440.png",
+      "bytes": 237582,
+      "sha256": "912502b7b933d1ac116a3679878a7b6a0181237e082064b9fae83a18eecaa542",
+      "dimensions": {
+        "width": 1440,
+        "height": 1000
+      },
+      "opened_directly": true,
+      "method": "functions.exec -> tools.view_image original file; returned original image displayed for actual-pixel inspection",
+      "reported_identity_matches": true,
+      "observations": [
+        "Foreground modal is correctly titled 2 Samuel 1 and shows readable verses 1 through 9 in the captured portion. The close control is fully visible.",
+        "The study is dimmed behind the modal. Longer chapter content continues within the modal below this viewport; this screenshot alone does not establish all 27 verses."
+      ],
+      "finding_ids": [],
+      "status": "PASS"
+    },
+    {
+      "path": "published-samuel/2-samuel-1-kjv-390.png",
+      "bytes": 80471,
+      "sha256": "3f7bf032b42ec64e93eaa4d3d0a757a4d445848cd5906d9853ae9fe7b7322fe8",
+      "dimensions": {
+        "width": 390,
+        "height": 844
+      },
+      "opened_directly": true,
+      "method": "functions.exec -> tools.view_image original file; returned original image displayed for actual-pixel inspection",
+      "reported_identity_matches": true,
+      "observations": [
+        "Foreground modal is correctly titled 2 Samuel 1, remains inside the mobile viewport, and has a fully visible close control.",
+        "Verses 1 through 3 and the beginning of verse 4 are readable. The modal bottom bounds clip later vertically scrollable content as expected, without horizontal overlap."
+      ],
+      "finding_ids": [],
+      "status": "PASS"
+    },
+    {
+      "path": "published-samuel/2-samuel-2-kjv-1440.png",
+      "bytes": 239451,
+      "sha256": "942cae5c9ef8d7ff604e409a6f4a2191cbdc9f82e73f8fe49021079a4e94187e",
+      "dimensions": {
+        "width": 1440,
+        "height": 1000
+      },
+      "opened_directly": true,
+      "method": "functions.exec -> tools.view_image original file; returned original image displayed for actual-pixel inspection",
+      "reported_identity_matches": true,
+      "observations": [
+        "Foreground modal is correctly titled 2 Samuel 2 with readable verses 1 through 8 and the beginning of further text at its lower edge. The close control is visible.",
+        "Background study is dimmed. Complete chapter coverage is established separately by the text/runtime reviewer, not by this one viewport image."
+      ],
+      "finding_ids": [],
+      "status": "PASS"
+    },
+    {
+      "path": "published-samuel/2-samuel-2-kjv-390.png",
+      "bytes": 78185,
+      "sha256": "fd8462d2f415c6170746764c75ec4b3ef5a74d20316c94a2b148aeb7952dc32c",
+      "dimensions": {
+        "width": 390,
+        "height": 844
+      },
+      "opened_directly": true,
+      "method": "functions.exec -> tools.view_image original file; returned original image displayed for actual-pixel inspection",
+      "reported_identity_matches": true,
+      "observations": [
+        "Foreground modal is correctly titled 2 Samuel 2, with the close control fully inside the viewport.",
+        "Verses 1 through 3 and a portion of verse 4 are visible with readable wrapping; continued verse content extends vertically beyond the modal view."
+      ],
+      "finding_ids": [],
+      "status": "PASS"
+    },
+    {
+      "path": "published-samuel/2-samuel-3-kjv-1440.png",
+      "bytes": 244815,
+      "sha256": "6299d17f125b078a5dbbca897e608acdf556b231d7ae6e1071fb40a607ce0700",
+      "dimensions": {
+        "width": 1440,
+        "height": 1000
+      },
+      "opened_directly": true,
+      "method": "functions.exec -> tools.view_image original file; returned original image displayed for actual-pixel inspection",
+      "reported_identity_matches": true,
+      "observations": [
+        "Foreground modal is correctly titled 2 Samuel 3 and shows verses 1 through 7 plus most of verse 8 within this captured portion. The close control is visible.",
+        "Text is legible with normal verse spacing and supplied-word italics. The final visible verse continues below the modal boundary; no full-chapter screenshot claim is made."
+      ],
+      "finding_ids": [],
+      "status": "PASS"
+    },
+    {
+      "path": "published-samuel/2-samuel-3-kjv-390.png",
+      "bytes": 76779,
+      "sha256": "123af3375f387f497cdfa0222d73d9d3d3694da9df3b98a6370fc9bdc7d5ec73",
+      "dimensions": {
+        "width": 390,
+        "height": 844
+      },
+      "opened_directly": true,
+      "method": "functions.exec -> tools.view_image original file; returned original image displayed for actual-pixel inspection",
+      "reported_identity_matches": true,
+      "observations": [
+        "Foreground modal is correctly titled 2 Samuel 3. The close control and readable verses 1 through 3 are visible.",
+        "Verse 4 continues toward the bottom edge; all text wraps inside the modal width. Later verses are outside the captured vertical region."
+      ],
+      "finding_ids": [],
+      "status": "PASS"
+    },
+    {
+      "path": "published-samuel/2-samuel-4-kjv-1440.png",
+      "bytes": 270381,
+      "sha256": "826a60966a0f3f1d3accc3097c1500f2140660ef37f75e9f742af5bd80b153cd",
+      "dimensions": {
+        "width": 1440,
+        "height": 1000
+      },
+      "opened_directly": true,
+      "method": "functions.exec -> tools.view_image original file; returned original image displayed for actual-pixel inspection",
+      "reported_identity_matches": true,
+      "observations": [
+        "Foreground modal is correctly titled 2 Samuel 4 and shows readable verses 1 through 7 in the captured portion, with a visible close control.",
+        "The dimmed background includes the preceding chapter source notes/footer and the chapter 4 opening. Preserve this actual surrounding scroll state; do not describe the background as only the chapter 4 top. It does not obscure or mislabel the foreground Scripture modal."
+      ],
+      "finding_ids": [],
+      "status": "PASS"
+    },
+    {
+      "path": "published-samuel/2-samuel-4-kjv-390.png",
+      "bytes": 86494,
+      "sha256": "5ce48a2ef47bac1325090c13299857f677d7f3d7b12e2872360f6bffca3760d8",
+      "dimensions": {
+        "width": 390,
+        "height": 844
+      },
+      "opened_directly": true,
+      "method": "functions.exec -> tools.view_image original file; returned original image displayed for actual-pixel inspection",
+      "reported_identity_matches": true,
+      "observations": [
+        "Foreground modal is correctly titled 2 Samuel 4, with a visible close control and readable verses 1 through 3 plus a portion of verse 4.",
+        "Earlier source-note content remains visible behind the modal near the top, while Reading map appears below. This is the original scroll state, not a wrong Scripture chapter; no supplemental capture was made."
+      ],
+      "finding_ids": [],
+      "status": "PASS"
+    },
+    {
+      "path": "published-samuel/2-samuel-chapter-1-1440.png",
+      "bytes": 183047,
+      "sha256": "8719b421c2d8cafc132f81dfc94479c847838c4518de159ecb6c37d6b852563f",
+      "dimensions": {
+        "width": 1440,
+        "height": 1000
+      },
+      "opened_directly": true,
+      "method": "functions.exec -> tools.view_image original file; returned original image displayed for actual-pixel inspection",
+      "reported_identity_matches": true,
+      "observations": [
+        "Correct chapter 1 title, complete-chapter KJV link and introductory paragraph are visible.",
+        "All seven reading-map rows through 1:25-27 fit in the captured desktop width and the Exposition heading begins at the bottom. Table columns and reference links are distinguishable with no overlap."
+      ],
+      "finding_ids": [],
+      "status": "PASS"
+    },
+    {
+      "path": "published-samuel/2-samuel-chapter-1-390.png",
+      "bytes": 79833,
+      "sha256": "896d69ca8f52d4bc688656d75239717c8cc5d0c698ac8ce6eb8f9b725dbf28ca",
+      "dimensions": {
+        "width": 390,
+        "height": 844
+      },
+      "opened_directly": true,
+      "method": "functions.exec -> tools.view_image original file; returned original image displayed for actual-pixel inspection",
+      "reported_identity_matches": true,
+      "observations": [
+        "Correct chapter 1 title wraps cleanly across three lines. The KJV link and introductory paragraph remain readable.",
+        "Reading-map header, first row and the beginning of the second row appear within the mobile width. The image is a viewport portion of the study, not a capture of the complete manuscript."
+      ],
+      "finding_ids": [],
+      "status": "PASS"
+    },
+    {
+      "path": "published-samuel/2-samuel-chapter-2-1440.png",
+      "bytes": 197125,
+      "sha256": "da6778d5cb20c2067ca0bac63a34222d08c0a355c011d77af48bf97392d7d0e3",
+      "dimensions": {
+        "width": 1440,
+        "height": 1000
+      },
+      "opened_directly": true,
+      "method": "functions.exec -> tools.view_image original file; returned original image displayed for actual-pixel inspection",
+      "reported_identity_matches": true,
+      "observations": [
+        "Correct chapter 2 title, complete-chapter KJV link and thirty-two-verse introduction are visible.",
+        "All seven reading-map rows through 2:29-32 are visible with readable columns; Exposition begins at the viewport bottom. No overlap or horizontal text clipping is visible."
+      ],
+      "finding_ids": [],
+      "status": "PASS"
+    },
+    {
+      "path": "published-samuel/2-samuel-chapter-2-390.png",
+      "bytes": 78469,
+      "sha256": "c0eba62f8a2104db59288a36e144c58c7ba069d44b3e2982bf08acac8339ea70",
+      "dimensions": {
+        "width": 390,
+        "height": 844
+      },
+      "opened_directly": true,
+      "method": "functions.exec -> tools.view_image original file; returned original image displayed for actual-pixel inspection",
+      "reported_identity_matches": true,
+      "observations": [
+        "Correct chapter 2 title wraps cleanly across three lines. The KJV link and introductory paragraph are readable within the mobile column.",
+        "Reading-map header and first two rows fit the width with normal wrapping; further rows continue below the viewport."
+      ],
+      "finding_ids": [],
+      "status": "PASS"
+    },
+    {
+      "path": "published-samuel/2-samuel-chapter-3-1440.png",
+      "bytes": 217771,
+      "sha256": "ce8f724aace6251e971e971ac285a5767894e530e86f90b54467e6597fc55997",
+      "dimensions": {
+        "width": 1440,
+        "height": 1000
+      },
+      "opened_directly": true,
+      "method": "functions.exec -> tools.view_image original file; returned original image displayed for actual-pixel inspection",
+      "reported_identity_matches": true,
+      "observations": [
+        "Correct chapter 3 title, complete-chapter KJV link and thirty-nine-verse introduction are visible.",
+        "Reading-map columns are aligned and readable. Rows through 3:31-37 and the start of the final row are visible; the remaining final-row content lies below the viewport."
+      ],
+      "finding_ids": [],
+      "status": "PASS"
+    },
+    {
+      "path": "published-samuel/2-samuel-chapter-3-390.png",
+      "bytes": 84003,
+      "sha256": "03ef35f6e7df45c2ee62ecbb31202e81839b39a844c0ea5388a659b02226769e",
+      "dimensions": {
+        "width": 390,
+        "height": 844
+      },
+      "opened_directly": true,
+      "method": "functions.exec -> tools.view_image original file; returned original image displayed for actual-pixel inspection",
+      "reported_identity_matches": true,
+      "observations": [
+        "Correct chapter 3 title wraps cleanly across three lines. The KJV link and full introductory paragraph are legible.",
+        "Reading-map header and first row are visible; the next row begins at the bottom edge. No sideways page overflow or overlaid text is visible."
+      ],
+      "finding_ids": [],
+      "status": "PASS"
+    },
+    {
+      "path": "published-samuel/2-samuel-chapter-4-1440.png",
+      "bytes": 198631,
+      "sha256": "9c614b7eea85affcc680fb1627c68fb5579ea524c03765d03cb7db251eac6def",
+      "dimensions": {
+        "width": 1440,
+        "height": 1000
+      },
+      "opened_directly": true,
+      "method": "functions.exec -> tools.view_image original file; returned original image displayed for actual-pixel inspection",
+      "reported_identity_matches": true,
+      "observations": [
+        "Correct chapter 4 title, complete-chapter KJV link and twelve-verse introduction are visible.",
+        "All seven reading-map rows through 4:12 are visible. Text wraps within table cells without overlap or missing column content."
+      ],
+      "finding_ids": [],
+      "status": "PASS"
+    },
+    {
+      "path": "published-samuel/2-samuel-chapter-4-390.png",
+      "bytes": 86158,
+      "sha256": "acb3b149ed81f968f7f00ecf8a891c4f1c15ae894bbf9421dca48c1e404a4104",
+      "dimensions": {
+        "width": 390,
+        "height": 844
+      },
+      "opened_directly": true,
+      "method": "functions.exec -> tools.view_image original file; returned original image displayed for actual-pixel inspection",
+      "reported_identity_matches": true,
+      "observations": [
+        "Correct chapter 4 title wraps across two lines; the KJV link and introduction are readable.",
+        "Reading-map header, first row and beginning of the next row fit the mobile width. Normal vertical continuation is not a clipping defect."
+      ],
+      "finding_ids": [],
+      "status": "PASS"
+    },
+    {
+      "path": "published-samuel/2-samuel-chapter-index-1440.png",
+      "bytes": 184937,
+      "sha256": "5949b77d21abacb7a942b2476150ac933a8210be94841794b358439833398d55",
+      "dimensions": {
+        "width": 1440,
+        "height": 1000
+      },
+      "opened_directly": true,
+      "method": "functions.exec -> tools.view_image original file; returned original image displayed for actual-pixel inspection",
+      "reported_identity_matches": true,
+      "observations": [
+        "Visible heading is 2 Samuel, chapter by chapter. The 4-of-24 study note and all four numbered links with their accepted titles are visible in two columns.",
+        "Chapter 1 begins below the index with its heading, complete-chapter KJV link and readable table opening. Desktop sidebar remains distinct from the reading column; no overlapping or missing text is visible."
+      ],
+      "finding_ids": [],
+      "status": "PASS"
+    },
+    {
+      "path": "published-samuel/2-samuel-chapter-index-390.png",
+      "bytes": 66038,
+      "sha256": "6612e2a409d43ed39f086f241fac36108902d2a34e90cd88f528223a69c47a9e",
+      "dimensions": {
+        "width": 390,
+        "height": 844
+      },
+      "opened_directly": true,
+      "method": "functions.exec -> tools.view_image original file; returned original image displayed for actual-pixel inspection",
+      "reported_identity_matches": true,
+      "observations": [
+        "The index wraps to a single column and shows exactly links 01 through 04 with readable accepted titles. The note states 4 of 24 chapter studies and links to all 24 KJV chapters.",
+        "Chapter 1 heading begins below the index. Ordinary vertical continuation reaches the bottom edge; no horizontal text loss or overlapping controls is visible."
+      ],
+      "finding_ids": [],
+      "status": "PASS"
+    },
+    {
+      "path": "published-samuel/2-samuel-study-stop-4-1440.png",
+      "bytes": 615069,
+      "sha256": "06c5ea8eaf3c503870639bda53c9f716dd3be8272ad296b89c1767ca9ef642ad",
+      "dimensions": {
+        "width": 1440,
+        "height": 1000
+      },
+      "opened_directly": true,
+      "method": "functions.exec -> tools.view_image original file; returned original image displayed for actual-pixel inspection",
+      "reported_identity_matches": true,
+      "observations": [
+        "Chapter 4 source notes and the end of the questions are visible. Its footer contains Chapter 3 and Chapter index links with no Chapter 5 or next-study link.",
+        "The following content is the existing 1 Kings book overview, with Book 11 heading and the upper portion of its painting. This is not evidence of a new 2 Samuel 5 or 1 Kings chapter study."
+      ],
+      "finding_ids": [],
+      "status": "PASS"
+    },
+    {
+      "path": "published-samuel/2-samuel-study-stop-4-390.png",
+      "bytes": 168353,
+      "sha256": "dbe7ab91943404a795503ef673d1f71c3bedc82117bdeabd26c5384f5f29d741",
+      "dimensions": {
+        "width": 390,
+        "height": 844
+      },
+      "opened_directly": true,
+      "method": "functions.exec -> tools.view_image original file; returned original image displayed for actual-pixel inspection",
+      "reported_identity_matches": true,
+      "observations": [
+        "Chapter 4 closing source-note paragraph fits the mobile width. The two visible footer links are Chapter 3 and Chapter index; no Chapter 5 link is present.",
+        "After the divider, the existing 1 Kings overview title and upper part of the painting are visible. No layout overlap is present."
+      ],
+      "finding_ids": [],
+      "status": "PASS"
+    },
+    {
+      "path": "published-samuel/boundary-1-samuel-31-footer-1440.png",
+      "bytes": 509674,
+      "sha256": "1b7f7b8c9c0786220deea6ebbdcb15955e2d9e8b10c877e4221637e35646683c",
+      "dimensions": {
+        "width": 1440,
+        "height": 1000
+      },
+      "opened_directly": true,
+      "method": "functions.exec -> tools.view_image original file; returned original image displayed for actual-pixel inspection",
+      "reported_identity_matches": true,
+      "observations": [
+        "The ending source notes of 1 Samuel 31 are visible, followed by Chapter 30, Chapter index, and 2 Samuel 1 navigation links.",
+        "Below the divider the existing 2 Samuel overview heading, Browse 4 chapter studies link and top of its painting appear. All three footer links are separated and readable."
+      ],
+      "finding_ids": [],
+      "status": "PASS"
+    },
+    {
+      "path": "published-samuel/boundary-1-samuel-31-footer-390.png",
+      "bytes": 137882,
+      "sha256": "8cf572c9c5fe2a1729d3a49069299322565b64a0a0cfc2cbf1a6e24a1a9b391d",
+      "dimensions": {
+        "width": 390,
+        "height": 844
+      },
+      "opened_directly": true,
+      "method": "functions.exec -> tools.view_image original file; returned original image displayed for actual-pixel inspection",
+      "reported_identity_matches": true,
+      "observations": [
+        "The end of the 1 Samuel source notes and all three footer links fit the mobile width: Chapter 30, Chapter index, and 2 Samuel 1.",
+        "The 2 Samuel overview title, Browse 4 chapter studies link and upper painting portion appear below the divider. No overlapping navigation labels are visible."
+      ],
+      "finding_ids": [],
+      "status": "PASS"
+    },
+    {
+      "path": "published-samuel/boundary-2-samuel-1-arrival-1440.png",
+      "bytes": 182841,
+      "sha256": "361815c98bff1eeab816f28bdcb4acde1d9cc8d9697daa986bd458ff5eeda171",
+      "dimensions": {
+        "width": 1440,
+        "height": 1000
+      },
+      "opened_directly": true,
+      "method": "functions.exec -> tools.view_image original file; returned original image displayed for actual-pixel inspection",
+      "reported_identity_matches": true,
+      "observations": [
+        "Arrival capture displays the 2 Samuel 1 study heading, complete-chapter KJV link, introduction and full reading map through 1:25-27.",
+        "The visual arrival agrees with the reported forward boundary route. A static image does not independently prove the click event or reverse navigation; those remain machine-evidence checks."
+      ],
+      "finding_ids": [],
+      "status": "PASS"
+    },
+    {
+      "path": "published-samuel/boundary-2-samuel-1-arrival-390.png",
+      "bytes": 79833,
+      "sha256": "896d69ca8f52d4bc688656d75239717c8cc5d0c698ac8ce6eb8f9b725dbf28ca",
+      "dimensions": {
+        "width": 390,
+        "height": 844
+      },
+      "opened_directly": true,
+      "method": "functions.exec -> tools.view_image original file; returned original image displayed for actual-pixel inspection",
+      "reported_identity_matches": true,
+      "observations": [
+        "Arrival capture shows the readable 2 Samuel 1 heading, KJV link, introduction and opening reading-map rows within the mobile width.",
+        "This file is byte-identical to the chapter-1 mobile capture, but both actual files were separately opened for visual review. No wrong-chapter arrival or visible layout defect appears."
+      ],
+      "finding_ids": [],
+      "status": "PASS"
+    }
+  ],
+  "report_context": [
+    {
+      "path": "published-samuel/samuel-reader.json",
+      "bytes": 33896,
+      "sha256": "6fe94b099e9f5ba2234b3f0a8598f5e4902c871666bd9bcdb01c5fc44dc1cbf0",
+      "use": "Read for expected captured state; its machine PASS was not substituted for visual inspection."
+    },
+    {
+      "path": "published-charts/samuel-chart-captures.json",
+      "bytes": 6026,
+      "sha256": "21b65bdbe10a8df4248718fccc2f9cf71c4328701cab150c770d44b0c2db135e",
+      "use": "Read for expected captured state; its machine PASS was not substituted for visual inspection."
+    }
+  ],
+  "preserved_capture_observations": [
+    "Study-4 footer shows existing 1 Kings overview after the two-link study footer; it is not an additional chapter study.",
+    "Chapter-4 Scripture modals show earlier surrounding source notes behind the foreground overlay; the foreground title/text is 2 Samuel 4.",
+    "Right-panned charts intentionally clip left title/range labels.",
+    "Mobile boundary-arrival and chapter-1 captures share one hash; each actual filename was still directly opened.",
+    "Scripture modal screenshots show viewport portions only; later verses continue beyond the visible modal window."
+  ],
+  "supplemental_captures_created": 0,
+  "originals_modified": false,
+  "browser_actions_performed": 0,
+  "limits": [
+    "Screenshots alone do not prove UI click events, complete 271-study text identity, all canonical chapter contents, network isolation, console/error absence, or exact 130%/print-media measurements; those require the separate machine/provenance review.",
+    "This review does not reopen accepted manuscript theology, teacher comparisons or earlier 1 Samuel acceptance.",
+    "No physical-device, Safari, Firefox, PDF, printed-page, new artwork, deferred navigation or Visual Bible acceptance is claimed.",
+    "AppleDouble ._ metadata files are not PNG images and are excluded from the 28-image review.",
+    "All actual PNG files in the assigned two folders were inspected; other evidence folders belong to separate reviewers."
+  ]
+}

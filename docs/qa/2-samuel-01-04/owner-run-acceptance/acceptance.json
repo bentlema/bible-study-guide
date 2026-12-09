@@ -1,0 +1,197 @@
+{
+  "schema": 1,
+  "status": "ACCEPTED_FRESH_PUBLISHED_READER",
+  "accepted_utc": "2026-12-09T13:35:26.238441+00:00",
+  "coordinator": "/root",
+  "scope": "2 Samuel 1–4 published-reader runtime acceptance only; stop before 2 Samuel 5.",
+  "reader_runtime_accepted": true,
+  "milestone_complete": true,
+  "tested_head": "3452183925235f4c160c3a37341f3c6bf4c94049",
+  "tested_tree": "45c941d7651483ea675ec83479b8ba5ac054fe89",
+  "tested_ordered_parents": [
+    "f1a723ff4bd0ed6caa1121b223064d4b63d90931",
+    "2fc5e06f814ae41c993c2de2f39412d7e6f10ba2"
+  ],
+  "accepted_source": "d3694baeac505d4757862ff17d8535fa6207f4ee",
+  "accepted_source_tree": "01f16e1f244f73ba6d067d70ff41402a9ae1f07c",
+  "original_archive": {
+    "name": "Bible-Study-Guide-2-Samuel-01-04-offline-evidence.tar.gz",
+    "bytes": 17634228,
+    "sha256": "5c69dcb7855c6cc31451a4feeabd9856c2c5be262a7b2691e5f949c51d672375"
+  },
+  "execution": {
+    "operator": "Owner-run macOS verification",
+    "finished_utc": "2026-12-09T13:25:16.219Z",
+    "browser": "Google Chrome 158.0.8127.109",
+    "node": "v24.17.0",
+    "npm": "11.13.0",
+    "playwright": "1.62.1",
+    "platform": "Darwin 27.2.0 arm64",
+    "fresh_checkouts": true,
+    "rebuilt": false,
+    "browser_network_offline": true,
+    "local_files": true,
+    "viewports": [
+      {
+        "width": 1440,
+        "height": 1000
+      },
+      {
+        "width": 390,
+        "height": 844
+      }
+    ],
+    "commands_succeeded": 9,
+    "successful_stdout_logs": 9,
+    "successful_process_stderr_retained": false
+  },
+  "accepted_results": {
+    "source_rendered_studies": 271,
+    "new_studies": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "assigned_verses": 110,
+    "questions": 32,
+    "canonical_2_samuel_chapters": 24,
+    "canonical_2_samuel_verses": 695,
+    "prior_1_samuel_routes": 31,
+    "samuel_boundary": "1 Samuel 31 ↔ 2 Samuel 1, actual clicks both directions",
+    "stop_before_study": 5,
+    "html_documents": 7,
+    "image_placements": 540,
+    "font_faces_per_document": 5,
+    "chart_placements_each_viewport": 220,
+    "screen_chart_scale": 1.3,
+    "keyboard_horizontal_panning": true,
+    "ordinary_print_chart_comparisons": 220,
+    "runtime_input_union": 416,
+    "prior_static_input_union": 716,
+    "published_files_verified": 2421,
+    "published_file_bytes": 339012419,
+    "original_pngs_directly_opened_by_independent_reviewers": 59,
+    "supplemental_captures": 0,
+    "blocking_findings": 0
+  },
+  "independent_reviews": [
+    {
+      "path": "independent/machine/machine-acceptance-review.json",
+      "role": "machine",
+      "bytes": 192446,
+      "sha256": "81d98d04f9812ca826e805602fb50ad3020c48c675098da90df340da13f4fb36",
+      "git_blob": "74af18b5f2880d372dabfcea41ea10c2cc9e668e"
+    },
+    {
+      "path": "independent/machine/published-complete-file-readback.json",
+      "role": "machine",
+      "bytes": 720290,
+      "sha256": "79b0d9716fdf8782894daef5d8762f6cfa91a397d79268b12d790eb625b645dc",
+      "git_blob": "c67ddd2c8cf418551124e91e90bda2291a15accb"
+    },
+    {
+      "path": "independent/machine/ownership-before-review.json",
+      "role": "machine",
+      "bytes": 433,
+      "sha256": "7a9c89ce257db07dcb37a720a224966f5559744fabb0b0af1ed09ac53bb1c5b2",
+      "git_blob": "9526c0325fcaed471c77c3fa75e07b7b2cac2655"
+    },
+    {
+      "path": "independent/samuel/samuel-screenshot-review.json",
+      "role": "samuel",
+      "bytes": 28222,
+      "sha256": "94f8b13c0482f357b044b72d52d9b45e8e26bd5b68a808a4dae1f8d2653dbebd",
+      "git_blob": "0e95bb681c89440dcc8c65b660a223feb79fcf8f"
+    },
+    {
+      "path": "independent/samuel/ownership-before-review.json",
+      "role": "samuel",
+      "bytes": 702,
+      "sha256": "785659048d33cd572ee37a42a0ef384f9996fbda04a0ccbed7ac0d70a3a63556",
+      "git_blob": "5d84a90ad67d57b624a39afdbd10f69de263bb23"
+    },
+    {
+      "path": "independent/offline/offline-screenshot-review.json",
+      "role": "offline",
+      "bytes": 26783,
+      "sha256": "aab4e58315b82da9711fc5400456d45cae029e2a913aca68e3c4342309a17335",
+      "git_blob": "ab93146b171b5faa93e0cafdd7d181853368b01b"
+    },
+    {
+      "path": "independent/offline/ownership-before-review.json",
+      "role": "offline",
+      "bytes": 444,
+      "sha256": "2957f365a3979ca0ec6a7ae3ff80b79bffc1480ce98d377626a4bf1898e71597",
+      "git_blob": "b65fb55b1463b946cbb757bab05b41e829ce96ef"
+    },
+    {
+      "path": "independent/offline/screenshot-inventory.json",
+      "role": "offline",
+      "bytes": 6894,
+      "sha256": "83b6b16b739d7e5f2f8cfc885d03433832b6f1551b9bce10fb6b2fea56b76a32",
+      "git_blob": "db55eb21e2603b28639f40d80137d039cc9059f8"
+    },
+    {
+      "path": "independent/publication/evidence-import-review.json",
+      "role": "publication",
+      "bytes": 49994,
+      "sha256": "3557c0568fdc40e00ab52e3b302c1b1dced91e1add7f71e584887048e4bd529b",
+      "git_blob": "ee6b7721069b996f74277754988f48c524dccdeb"
+    },
+    {
+      "path": "independent/publication/ownership-before-review.json",
+      "role": "publication",
+      "bytes": 518,
+      "sha256": "4d54860f72012999d11ced43073a21ad407e5c58beca7152d4f70c8ed4b9acf1",
+      "git_blob": "299dba634228ae9f896210eb18cb27de54f5187b"
+    }
+  ],
+  "nonblocking_observations": [
+    {
+      "id": "2SAM-VIS-001",
+      "observation": "Mobile outline labels are small but distinguishable at captured scale; accepted with this observation retained. Right-panned views intentionally clip the left edge.",
+      "disposition": "No implementation change or supplement required for this bounded acceptance."
+    },
+    {
+      "id": "2SAM-CAPTURE-001",
+      "observation": "The original general index-desktop.png shows the complete KJV reader at 2 Samuel 24 after the canonical-chapter checks. It is accepted for that actual captured state; filenames are unchanged.",
+      "disposition": "Explained by original settlement and capture order; no replacement."
+    },
+    {
+      "id": "2SAM-CAPTURE-002",
+      "observation": "README-commands-mobile.png shows the initial code-block position. It does not establish right-edge visibility or code-block panning.",
+      "disposition": "No code-block panning claim; required chart panning verified separately."
+    }
+  ],
+  "privacy": {
+    "semantic_files": 75,
+    "exact_public_originals": 72,
+    "public_privacy_derivatives": 3,
+    "exact_substitutions": 9,
+    "appledouble_metadata_files_retained_in_original_archive_only": 79,
+    "mapping": "publication-file-map.json",
+    "originals_modified": false,
+    "original_component_hash_fields_rewritten": false
+  },
+  "publication_scope": "Acceptance evidence and additive current metadata only. The actual final acceptance task/main/tree/parents and complete published-file readback are recorded by the acceptance PR after publication. This receipt does not invent its containing commit hash.",
+  "preserved_separate_gates": [
+    "teacher-series comparisons",
+    "four painting plans",
+    "four chart plans",
+    "nine register proposals",
+    "illustrated/PDF/release",
+    "deferred navigation",
+    "maps/Visual Bible",
+    "historical-source findings",
+    "private archive and independent restore"
+  ],
+  "limits": [
+    "Desktop and mobile viewport emulation in Google Chrome; no physical-device, Safari or Firefox test.",
+    "Print checks measure ordinary browser print-media chart dimensions, not a PDF or physical printed pages.",
+    "Original execution reports retain their pending-review labels; this later independent acceptance supplies the current disposition.",
+    "Runtime 416-file union and historical 716-file static union have distinct scopes; preservation of both is required.",
+    "No hosted browser action, browser install/download, retry, rerouting or reader rebuild occurred during acceptance."
+  ],
+  "next_action": "Publish independently reviewed acceptance-only metadata/evidence through a PR; verify actual resulting parents, complete trees and files; supply the ready 2 Samuel 5–8 prompt. Do not begin chapter 5 here."
+}
