@@ -8,6 +8,8 @@ Coordinator `/root` owns integration, new range QA, and additive shared metadata
 
 ## 2. Completed work
 
+Draft [PR #22](https://github.com/bentlema/bible-study-guide/pull/22) is open. The preparation checkpoint is published at `e69e5c652bf8b493f22b94e493898107e2ebd900`, tree `ec45e9c770e23a838ff008eaa643c00e3b32d1fc`. Separate implementation review read all seven new verifier derivatives and their ownership inputs; syntax checks passed with no blocking code finding. Original frozen scripts and the independent receipt are retained under `implementation-review/`. This code review does not claim browser execution. The initial published checkpoint also passed full independent tree/every-file readback. Exact local-to-published commit mappings and original transport/upload observations are retained in `preparation-publication.json`.
+
 Live GitHub and Git inventories, actual PR #21 final record, current assignment and required continuity were inspected. Earlier accepted evidence is not reopened because retained reports contain historical pending labels. All preceding source, artwork, fonts, SVGs, reports, screenshots, private/public mappings and exact historical suffixes remain protected.
 
 ## 3. Outstanding work

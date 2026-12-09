@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "scope": "Coordinator preparation publication; no reader/source acceptance asserted.",
+  "initial": {
+    "local_commit": "efe6167dfa60771abc404dd939175095034e3f7d",
+    "published_commit": "a3c2300e7185e869c8be7efe199c6dc2213303db",
+    "tree": "d09e54ff01dc43fde05d0e43f9347038b3ba8e18",
+    "parents": [
+      "f1b710508874af1ccbd6a901980f2ae924f88699"
+    ]
+  },
+  "checkpoints": [
+    {
+      "local_commit": "664a55df34bc4a1a2611d82178a03a8e2c361b36",
+      "published_commit": "78c8e9a58d48e7c30b32d34b631f8ef29800bc7b",
+      "tree": "40eae62f6249d589ea1a09a06216dab2219bc4b3",
+      "parents": [
+        "a3c2300e7185e869c8be7efe199c6dc2213303db"
+      ],
+      "files": 9,
+      "message": "Prepare bounded 2 Samuel 9–12 offline and static verifier derivatives",
+      "utc": "2026-12-09T17:48:22.674Z",
+      "branch": "integration/2-samuel-09-12"
+    },
+    {
+      "local_commit": "169a44615e40a4b45009eca7ec99b867deff2cc1",
+      "published_commit": "e69e5c652bf8b493f22b94e493898107e2ebd900",
+      "tree": "ec45e9c770e23a838ff008eaa643c00e3b32d1fc",
+      "parents": [
+        "78c8e9a58d48e7c30b32d34b631f8ef29800bc7b"
+      ],
+      "files": 17,
+      "message": "Preserve independent verifier review and complete starting-ref inspection",
+      "utc": "2026-12-09T17:49:47.503Z",
+      "branch": "integration/2-samuel-09-12"
+    }
+  ],
+  "observations": [
+    {
+      "stage": "ordinary git push",
+      "result": "Could not read Username for https://github.com; no terminal credential available. No remote change from that command.",
+      "disposition": "Used the connected GitHub tools already authorized for this repository. Created exact blobs/trees/ordered-parent commits and expected-head no-force updates."
+    },
+    {
+      "path": "docs/qa/2-samuel-09-12/implementation-review/qa-initial/snapshot/docs/qa/2-samuel-09-12/verify-samuel-reader.mjs",
+      "response": {
+        "error": "Action failed",
+        "error_code": "UNKNOWN"
+      },
+      "ref_advanced": false,
+      "disposition": "Exact duplicate bytes already exist in independently reviewed published QA tree. Reuse verified existing blob identity; no content change, branch force, or browser action."
+    }
+  ],
+  "draft_pr": "https://github.com/bentlema/bible-study-guide/pull/22"
+}
