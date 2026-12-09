@@ -1,0 +1,172 @@
+{
+  "schema": "combined-independent-published-reader-acceptance/v1",
+  "accepted_utc": "2026-12-09T17:01:18.687945+00:00",
+  "coordinator": "/root",
+  "scope": "2 Samuel 5–8 source and published-reader milestone only; stop before 9",
+  "tested_published_main": "7e8e1f7ca0a569e583c6b1322b6cbfb3c459fac0",
+  "tested_tree": "d0cd352fccddab9b3c7dd29aed8effbf837b700c",
+  "tested_ordered_parents": [
+    "d7c1d5a0aedb266734b08cc573d65a3f47197a37",
+    "336b3b1bf99d6def28af8ba0764c105378d25565"
+  ],
+  "integration_pr": 20,
+  "acceptance_pr": 21,
+  "acceptance_branch": "acceptance/2-samuel-05-08-owner-run",
+  "source_content_accepted": true,
+  "accepted_source": "8342058311a9c84a2572171a37e84a566e5279fc",
+  "accepted_source_tree": "fb66b0e85a1c459b940b08b09b1366f676668260",
+  "source_manuscripts": 4,
+  "source_verses": 95,
+  "source_complete_markdown_words": 15867,
+  "source_questions": 32,
+  "all_ten_accepted_editorial_files_unchanged": true,
+  "reader_runtime_accepted": true,
+  "milestone_complete": true,
+  "blocking_findings": [],
+  "review_ownership": {
+    "machine_provenance_inputs_and_publication": "/root/implementation_review",
+    "samuel_and_chart_actual_screenshots": "/root/content_review",
+    "general_document_actual_screenshots": "/root/book_author, assigned separate visual-review role; not reader/checker author or owner-run operator"
+  },
+  "independent_acceptance_receipts": [
+    {
+      "path": "independent/machine/independent-machine-acceptance.json",
+      "bytes": 13473,
+      "sha256": "fc1b74b00e1ba1c2b9c496e85551bc7acbaf90e204ccb9b45ab014027ea737e2"
+    },
+    {
+      "path": "independent/samuel/actual-visual-review.json",
+      "bytes": 4275,
+      "sha256": "72f938f30f609e6466371d7b7c9d2549314b9c6681517d4906391326a2356265"
+    },
+    {
+      "path": "independent/offline/offline-screenshot-review.json",
+      "bytes": 53564,
+      "sha256": "b4f0fe2e7f52ea6a1d5a69a8637f91ae1cf95723f5323734c96b244b1e8c2e5b"
+    },
+    {
+      "path": "independent/machine/public-import-review.json",
+      "bytes": 64198,
+      "sha256": "6d24a0b5acd58a5e1b6c4c916e15e4667e295bcd9684a42e160a453298a32ceb"
+    }
+  ],
+  "original_archive": {
+    "filename": "Bible-Study-Guide-2-Samuel-05-08-offline-evidence.tar.gz",
+    "bytes": 18431646,
+    "sha256": "8c57c2544c77e62e5efb6b891427bd01acf038f8ee2a64a1ec1a831482d89e08",
+    "checksum_matches": true,
+    "raw_originals_preserved_private": true,
+    "substantive_files": 88,
+    "actual_PNGs": 63,
+    "macos_metadata_companions": 92
+  },
+  "owner_execution": {
+    "finished_utc": "2026-12-09T16:40:49.211Z",
+    "node": "v24.17.0",
+    "npm": "11.13.0",
+    "browser_product": "Google Chrome",
+    "browser_version": "158.0.8127.109",
+    "platform": {
+      "platform": "darwin",
+      "release": "27.2.0",
+      "architecture": "arm64"
+    },
+    "fresh_checkouts": true,
+    "rebuilt": false,
+    "browser_networking_disabled": true,
+    "local_files": true,
+    "desktop": {
+      "width": 1440,
+      "height": 1000
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844
+    },
+    "successful_logged_stages": 9,
+    "stdout_stderr_logs_inspected": 18
+  },
+  "accepted_behavior": {
+    "source_rendered_studies": 275,
+    "working_studies": 275,
+    "samuel_studies": 8,
+    "canonical_chapters": 24,
+    "canonical_verses": 695,
+    "cumulative_study_verses": 205,
+    "illustrated_registration": 117,
+    "new_routes": [
+      5,
+      6,
+      7,
+      8
+    ],
+    "actual_boundary_5_4_5": true,
+    "actual_sequence_5_6_7_8": true,
+    "stop_before_9": true,
+    "both_Samuel_boundary_clicks": true,
+    "seven_document_resources_controls_errors_and_layout": true,
+    "all_220_chart_placements_each_viewport_130percent_focusability_and_programmatic_right_edge": true,
+    "selected_outline_actual_keyboard_pan_both_viewports": true,
+    "ordinary_print_media_SVG_comparisons": 220,
+    "ordinary_print_documents": 5,
+    "all_63_actual_PNGs_individually_opened": true
+  },
+  "tested_inputs": {
+    "runtime_union": 423,
+    "runtime_record": "independent/machine/runtime-input-union-review.json",
+    "static_union": 723,
+    "static_and_source_record": "independent/machine/separate-static-and-source-binding.json",
+    "accepted_editorial_files": 10,
+    "content_validation_dependency_union": 18,
+    "complete_tested_tree_entries": 2906,
+    "complete_tested_files": 2703,
+    "complete_tested_bytes": 381009684,
+    "protected_previous_files": 2499,
+    "historical_suffixes": 7,
+    "note": "Runtime and static unions have distinct scopes and must both remain exact on acceptance-only publication."
+  },
+  "public_import": {
+    "file_map": "publication-file-map.json",
+    "exact_original_files": 84,
+    "privacy_derivative_files": 4,
+    "exact_private_prefix_substitutions": 10,
+    "all_actual_PNGs_byte_exact": true,
+    "original_component_hash_fields_unchanged": true,
+    "original_pending_labels_preserved": true
+  },
+  "observations_preserved": [
+    "Small mobile outline labels and expected left-side clipping after rightward pan remain original; no supplemental image was requested.",
+    "Modal captures show visible viewport portions; complete chapter text is independently machine-checked.",
+    "Chapter 8 modal background scroll state and chapter 4 historical source-note wording remain unchanged.",
+    "General root-desktop capture shows KJV 2 Samuel 24 after canonical checks; it is not a homepage claim.",
+    "General scripture-modal captures show Genesis 49. README commands-mobile retains the initial horizontal position; it does not establish code-pane panning.",
+    "Historical source/reader/report pending labels remain unchanged; this separate combined acceptance record supplies the later acceptance.",
+    "The independent fresh file readback used the existing exact baseline-start checkout after an unrelated older scratch path was absent; the original environment observation is retained and no owner/browser run was repeated."
+  ],
+  "source_integrity": {
+    "path": "source/data/TEXT-PCE.txt",
+    "encoding": "Windows-1252",
+    "sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5"
+  },
+  "separate_pending_gates": [
+    "complete teacher-series comparison",
+    "four painting plans",
+    "four chart plans",
+    "thirteen local register proposals and canonical integration",
+    "illustrated/PDF/release",
+    "deferred navigation",
+    "maps/Visual Bible",
+    "historical-source work",
+    "private second-copy and independent archive restoration"
+  ],
+  "limitations": [
+    "No physical-device, Safari, Firefox or PDF acceptance.",
+    "Print evidence covers ordinary browser print-media dimensions; per-chart coordinate arrays were not retained, while the bound verifier assertions and per-document results are preserved.",
+    "Screenshot review accepts actual visible pixels; it does not replace complete-text or input/provenance verification."
+  ],
+  "actual_final_publication_record": "Acceptance PR #21 final post-merge record and external verification package must supply containing final main/tree/task/parents, full tree/every-file readback and exact input-union preservation. No self-referential containing hash is asserted here.",
+  "next_assignment": "docs/handoffs/Bible-Study-Guide-After-2-Samuel-05-08-Acceptance.txt",
+  "next_scope": "2 Samuel 9–12 only, stop before 13; not begun in this task",
+  "automatic_next_prompt_required": true,
+  "owner_command_preference": "Provide future owner runners as a complete command directly pasteable into Terminal; do not require manual script-file creation."
+}
