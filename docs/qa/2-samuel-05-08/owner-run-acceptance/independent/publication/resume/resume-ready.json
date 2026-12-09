@@ -1,0 +1,60 @@
+{
+  "schema": "independent-recovered-acceptance-identity/v1",
+  "reviewer": "/root/check_current_handoff",
+  "reviewed_utc": "2026-12-09T17:15:25.548770+00:00",
+  "status": "PASS_RECOVERED_ACCEPTANCE_IDENTITIES_READY_FOR_PUBLICATION",
+  "candidate_head": "4c0851bb3e5c845724f6c3612b419abf04dd4ca1",
+  "candidate_tree": "ae5b3e8da130e562786e78e1be727f4939ec410a",
+  "candidate_parent": "c1be7250aec8c083ce8bc54db1f558d91c61df86",
+  "mapped_published_import_head": "e686be0a6829ebddbb05758a3d05ef4f577350b2",
+  "mapped_published_import_tree": "aab86748a1884f96dc458fba13fdab407ccdfe2e",
+  "tested_reader_head": "7e8e1f7ca0a569e583c6b1322b6cbfb3c459fac0",
+  "clean_before_and_after": true,
+  "frozen_manifests_verified": 5,
+  "frozen_file_entries_verified": 53,
+  "imported_review_files_exact": 34,
+  "complete_recovered_candidate_files_rehashed": 2833,
+  "complete_recovered_candidate_file_bytes": 403120195,
+  "complete_recovered_candidate_tree_entries": 3047,
+  "original_archive": {
+    "path": "/workspace/scratch/1b491a3b15d0/owner-evidence/Bible-Study-Guide-2-Samuel-05-08-offline-evidence.tar.gz",
+    "bytes": 18431646,
+    "sha256": "8c57c2544c77e62e5efb6b891427bd01acf038f8ee2a64a1ec1a831482d89e08"
+  },
+  "original_checksum_file": {
+    "path": "/workspace/scratch/1b491a3b15d0/owner-evidence/Bible-Study-Guide-2-Samuel-05-08-offline-evidence.tar.gz.sha256",
+    "bytes": 123,
+    "sha256": "4a3e7916d9bbfcfc5b2bf409249961fdab43ba31fb522b403fa8201a9025b1be"
+  },
+  "original_regular_archive_members_exact_to_retained_extraction": 180,
+  "public_evidence_files_verified_against_newly_retrieved_originals": 88,
+  "public_pngs_byte_exact": 63,
+  "public_exact_originals": 84,
+  "public_privacy_derivatives": 4,
+  "private_prefix_substitutions": 10,
+  "reviewed_scoped_inputs_unchanged": {
+    "runtime": 423,
+    "static": 723,
+    "accepted_editorial": 10,
+    "content_validation": 18
+  },
+  "final_candidate_review": {
+    "path": "/workspace/scratch/bee9e653baae/acceptance-2-samuel-05-08/publication-review/final-candidate-review.json",
+    "bytes": 39548,
+    "sha256": "31dd2b2d116848027119d6b73ffeda39baeb52ce90606c2865462486f836bdc3"
+  },
+  "continuity_review": {
+    "path": "/workspace/scratch/bee9e653baae/acceptance-2-samuel-05-08/continuity-review/acceptance-continuity-review.json",
+    "bytes": 13416,
+    "sha256": "a3a3cab50c29413e5e0676d7dccb881bd03e7cddeee96b84a18495b6ea46bf26"
+  },
+  "blocking_findings": [],
+  "details": {
+    "path": "/workspace/scratch/1b491a3b15d0/resume-publication-review/recovered-identity-details.json",
+    "bytes": 68993,
+    "sha256": "d5c7417607f87e38287227aee01311e6a03e3c8b7e6e66d40ecba662d8149c6e"
+  },
+  "scope_limit": "This is a fresh identity and preservation audit of recovered prior independent acceptance, not a new source review, browser run, or visual inspection. Prior screenshot inspection remains attributed to its original reviewers.",
+  "remaining_gate": "Independent actual published task and final main commit/ordered parents/API tree/every raw Git object and disk file readback, with all four scoped input unions preserved. Publication mutations belong to coordinator.",
+  "current_task_stop_before": 9
+}
