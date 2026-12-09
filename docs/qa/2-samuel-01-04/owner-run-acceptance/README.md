@@ -19,7 +19,7 @@ The [machine/provenance review](independent/machine/machine-acceptance-review.js
 - Both actual **1 Samuel 31 ↔ 2 Samuel 1** boundary clicks pass. Navigation proceeds through study 4 and has no study 5. All 31 prior 1 Samuel routes pass.
 - Both indexes and metadata correctly distinguish **271 working studies**, **4 of 24 reviewed 2 Samuel studies**, and **117 illustrated-release registrations**.
 - Seven documents, **540 loaded image placements**, five loaded font faces per document, document widths and resource/script/console/network checks pass.
-- **220 chart placements at each viewport** retain shared **130%** sizing, keyboard panning and right-edge reach. **220 ordinary print-media chart comparisons across five documents** match the baseline.
+- **220 chart placements at each viewport** pass shared **130%** sizing, focusability and right-edge reach checks. Actual keyboard panning passes separately on the **2 Samuel outline at both viewports**. **220 ordinary print-media chart comparisons across five documents** match the baseline.
 - All **416 exact runtime-union inputs** were independently reconstructed and matched to published Git. The earlier **716 static inputs** retain their separate scope; final metadata publication must preserve both unions.
 - The independent reviewer read all **2,421 published files / 339,012,419 bytes**, matched the complete **2,585-entry Git tree**, and verified the 2,206 protected baseline files, six historical suffixes, nine accepted editorial files and exact **12,145-byte accepted book-handoff suffix**. [Complete independent readback](independent/machine/published-complete-file-readback.json).
 
