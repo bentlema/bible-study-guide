@@ -1,0 +1,482 @@
+{
+  "schema": 1,
+  "reviewer": "/root/implementation_review",
+  "reviewed_utc": "2026-12-09T14:30:04.027324+00:00",
+  "status": "PASS_INDEPENDENT_IMPLEMENTATION_AND_STATIC_REVIEW_ONLY",
+  "candidate_head": "3eb13a7e0bdfd42f45f56c827a2662ae6bd3e7eb",
+  "candidate_tree": "b4be47a3e4dd0a5959e6e55798ff6c3d6614521a",
+  "baseline_head": "d7c1d5a0aedb266734b08cc573d65a3f47197a37",
+  "clean_checkout": "/workspace/scratch/bee9e653baae/implementation-review/reader-candidate",
+  "clean_before_and_after": true,
+  "content_acceptance": {
+    "path": "/workspace/scratch/bee9e653baae/implementation-review/reader-candidate/docs/qa/2-samuel-05-08/content-review/final-content-acceptance.json",
+    "bytes": 13216,
+    "sha256": "dab809720c83bac69e6251c6f5c6db602e46816aee8d60849ba72fe72b656d98"
+  },
+  "accepted_editorial_files": [
+    {
+      "path": "source/2-samuel-chapters/05.md",
+      "bytes": 22535,
+      "sha256": "fb1de11ad7ea68ebe419862faed230b7583878bcce1287cf0c7b7993c7af1055",
+      "git_blob": "ff088cd2353b724b5ef7447f5494b96876428a07",
+      "published_git_blob": "ff088cd2353b724b5ef7447f5494b96876428a07",
+      "actual_published_object_read_back": true,
+      "candidate_exact": true
+    },
+    {
+      "path": "source/2-samuel-chapters/06.md",
+      "bytes": 23633,
+      "sha256": "c811d77309cf0dbfcb77d97d1dd0eb76a99941b2e106e5c7de4baea3ae8ddf8c",
+      "git_blob": "bc465237ee9219ff011afb242e13160c39a2c069",
+      "published_git_blob": "bc465237ee9219ff011afb242e13160c39a2c069",
+      "actual_published_object_read_back": true,
+      "candidate_exact": true
+    },
+    {
+      "path": "source/2-samuel-chapters/07.md",
+      "bytes": 29558,
+      "sha256": "7f78ca9e8ef6ad24fc16e7d3216900208a18bc836024697da2b6f715363196af",
+      "git_blob": "369453c041bd822803a6bc0843e9e7c99d9d46ba",
+      "published_git_blob": "369453c041bd822803a6bc0843e9e7c99d9d46ba",
+      "actual_published_object_read_back": true,
+      "candidate_exact": true
+    },
+    {
+      "path": "source/2-samuel-chapters/08.md",
+      "bytes": 25392,
+      "sha256": "f6efd6348fdaec3e62f8c3d052c036959bee83b987af0f658e258df4ac9f7b30",
+      "git_blob": "52f43d26f7a606d007974aeb4c252f9c77821bc7",
+      "published_git_blob": "52f43d26f7a606d007974aeb4c252f9c77821bc7",
+      "actual_published_object_read_back": true,
+      "candidate_exact": true
+    },
+    {
+      "path": "source/data/2-samuel-audit-05-08.json",
+      "bytes": 41494,
+      "sha256": "4f95eff70925c8f878ccc16a73cbc2246eb666376942ad76633719cef53f2c61",
+      "git_blob": "e4e2e323af06d5e8776da29e9bdd31b01f593b12",
+      "published_git_blob": "e4e2e323af06d5e8776da29e9bdd31b01f593b12",
+      "actual_published_object_read_back": true,
+      "candidate_exact": true
+    },
+    {
+      "path": "source/data/research-2-samuel-05-08.json",
+      "bytes": 6584,
+      "sha256": "d86fb202b1cb3716c7f9fce55887b48e594f8edbb293181fb7fb5ed798527a5c",
+      "git_blob": "d4f959a78882e5c3cbac8b2a3969e1b03010c154",
+      "published_git_blob": "d4f959a78882e5c3cbac8b2a3969e1b03010c154",
+      "actual_published_object_read_back": true,
+      "candidate_exact": true
+    },
+    {
+      "path": "source/data/prophecy-2-samuel-05-08.json",
+      "bytes": 16501,
+      "sha256": "4d182767b935a8cc4148d6a8b0e006fc0baced8a8aa9fb84c1fce5e181797659",
+      "git_blob": "c99c774b69ab9bb40a477a36b2c8d3b49a3c31af",
+      "published_git_blob": "c99c774b69ab9bb40a477a36b2c8d3b49a3c31af",
+      "actual_published_object_read_back": true,
+      "candidate_exact": true
+    },
+    {
+      "path": "source/data/artwork-plan-2-samuel-05-08.json",
+      "bytes": 10071,
+      "sha256": "f7d8aa6ace6b3416b02edcf86106663669c4595ff0f845da647051ddf13a504a",
+      "git_blob": "e8f83f5711c6f68eb14363076a88ae548e2d1033",
+      "published_git_blob": "e8f83f5711c6f68eb14363076a88ae548e2d1033",
+      "actual_published_object_read_back": true,
+      "candidate_exact": true
+    },
+    {
+      "path": "source/data/visuals-2-samuel-05-08.json",
+      "bytes": 5209,
+      "sha256": "cf0dda695a6fc3d0c7dabbc0b7183a2c50cdd4dbc6d64fc6e84cfb33f396da32",
+      "git_blob": "5421dce02104bfe858cf7931464fdb9ef2b26967",
+      "published_git_blob": "5421dce02104bfe858cf7931464fdb9ef2b26967",
+      "actual_published_object_read_back": true,
+      "candidate_exact": true
+    },
+    {
+      "path": "docs/handoffs/10-2-samuel.md",
+      "bytes": 36069,
+      "sha256": "aad877b2b62519934a1cca1f39fc1bb55aeb4595593b98df6d0cd2b23a62124b",
+      "git_blob": "d541d8fb7d0eb0e2961de0cd0a83d61f698b9720",
+      "published_git_blob": "d541d8fb7d0eb0e2961de0cd0a83d61f698b9720",
+      "actual_published_object_read_back": true,
+      "candidate_exact": true
+    }
+  ],
+  "checks": [
+    {
+      "subject": "Frozen independent content acceptance and exact editorial binding",
+      "result": "PASS",
+      "details": "All ten accepted manuscripts/fragments/book-handoff identities match; reviewer ownership remains separate."
+    },
+    {
+      "subject": "Whole baseline and ownership preservation",
+      "result": "PASS",
+      "details": "2499 prior files remain byte exact; only 19 coordinator-owned existing files plus the accepted whole book handoff changed; seven complete historical suffixes exact; no deletions."
+    },
+    {
+      "subject": "Implementation delta",
+      "result": "PASS",
+      "details": "Only the explicit 2 Samuel selected-chapter list and its existing current-config assertion changed. Shared builder, expansion, navigation, validation and chart implementation remain exact. Older four-chapter test fixtures intentionally retain their separate fixture scope."
+    },
+    {
+      "subject": "Seven reviewed QA scripts unchanged",
+      "result": "PASS",
+      "details": "Exact bytes of all seven previously independently reviewed scripts retained; the 25-check QA review continues to apply."
+    },
+    {
+      "subject": "Executed static reader report",
+      "result": "PASS",
+      "details": "All 275 registered source/rendered texts, all eight study/KJV/index target structures, both Samuel boundaries, 4\u21945, stop-before-9, metadata, seven document/resource inventories and all 40 named protected inputs independently inspected and bound. This is static inspection only, with no clicks or layout acceptance."
+    },
+    {
+      "subject": "Static report input union",
+      "result": "PASS",
+      "details": "All 723 unique paths independently read and rehashed, including both executed QA files. Direct inputs 411, local resources 308, seven documents; overlapping paths deduplicated."
+    },
+    {
+      "subject": "Generated output preservation",
+      "result": "PASS",
+      "details": "All 270 other prior article DOMs are exact; prior study 4 differs only in its added next-study navigation. Four new articles match accepted source through the static renderer. Genesis/Exodus/Leviticus HTML each differs only in one 4-to-8 reading-plan count replacement."
+    },
+    {
+      "subject": "Generated metadata and immutable Scripture",
+      "result": "PASS",
+      "details": "Guide metadata changes only four expected 2 Samuel fields; manifest changes only working count and derived word count. The derived builder word increment 15,871 is distinct from complete-Markdown whitespace count 15,867. Canonical Scripture bytes, 24/695 coverage and illustrated registration 117 remain protected."
+    },
+    {
+      "subject": "Imported original content/author evidence",
+      "result": "PASS",
+      "details": "Every imported author and content-review evidence file is exact to its retained external original. All 56 content evidence manifest entries and the 18-path content/validation union are independently rebound to current Git bytes. Original pending labels/findings are retained, with final acceptance separate."
+    },
+    {
+      "subject": "Execution evidence and original environment finding",
+      "result": "PASS",
+      "details": "Coordinator build/test logs and their hashes match. Independent static execution passed. The original clean-checkout test failure due to missing package resolution is retained; one separately named supplemental execution used existing runtime dependencies, passed all ten tests, removed its temporary link and left the checkout clean. No build or browser was executed by this reviewer."
+    },
+    {
+      "subject": "Gate separation and owner instructions",
+      "result": "PASS",
+      "details": "Personally read the new complete six-field shared prefix, README/index changes, reader.json and MACOS-OFFLINE-VERIFICATION.md. Counts, source ownership, actual blocker, preserved 1\u20134 acceptance, seven suffixes, nine logged stages, expected 63 screenshots and programmatic-versus-keyboard chart checks are accurately bounded. Fresh browser runtime, all actual screenshots and final publication remain outstanding."
+    }
+  ],
+  "blocking_findings": [],
+  "preserved_execution_observation": {
+    "id": "2SAM-05-08-IMPLEMENTATION-ENV-001",
+    "kind": "environment dependency resolution, not a product defect",
+    "original_result": "Independent existing-test invocation could not resolve marked from clean worktree.",
+    "original_execution": "execution.json",
+    "original_logs": [
+      "html-review-tests.stdout.txt",
+      "html-review-tests.stderr.txt"
+    ],
+    "resolution": "Existing installed runtime dependencies were temporarily linked; supplemental execution passed all ten tests, then the link was removed.",
+    "resolution_execution": "supplemental-test-execution.json",
+    "status": "resolved; original evidence retained"
+  },
+  "full_file_readback": {
+    "tree_entries": 2888,
+    "files": 2686,
+    "bytes": 379592383,
+    "all_raw_git_disk_bytes_and_modes_exact": true,
+    "report": "candidate-full-file-readback.json"
+  },
+  "preservation": {
+    "baseline_head": "d7c1d5a0aedb266734b08cc573d65a3f47197a37",
+    "baseline_tree": "d404756c213b7434fe916d6fbe2b6aff3b429ad5",
+    "baseline_files": 2519,
+    "unchanged_files": 2499,
+    "changed_paths": [
+      "Exodus-Study.html",
+      "Genesis-Study.html",
+      "Leviticus-Study.html",
+      "README.html",
+      "README.md",
+      "assets/guide-data.js",
+      "docs/CHAPTER-EXPANSION-PRIORITY.md",
+      "docs/CHAPTER-STUDIES.md",
+      "docs/PROJECT-CONTEXT.md",
+      "docs/STATUS.md",
+      "docs/WORKFLOW.md",
+      "docs/handoffs/00-coordination.md",
+      "docs/handoffs/10-2-samuel.md",
+      "index.html",
+      "manifest.json",
+      "source/PROJECT-PLAN.md",
+      "source/data/books.json",
+      "source/data/edition-config.json",
+      "source/data/reading-plan.json",
+      "source/scripts/tests/html-review.test.mjs"
+    ],
+    "added_paths": [
+      "docs/qa/2-samuel-05-08/MACOS-OFFLINE-VERIFICATION.md",
+      "docs/qa/2-samuel-05-08/author-evidence/author-baseline-preservation.json",
+      "docs/qa/2-samuel-05-08/author-evidence/author-final-verification.json",
+      "docs/qa/2-samuel-05-08/author-evidence/chapter-5-reading.json",
+      "docs/qa/2-samuel-05-08/author-evidence/chapter-5-reading.txt",
+      "docs/qa/2-samuel-05-08/author-evidence/chapter-6-reading.json",
+      "docs/qa/2-samuel-05-08/author-evidence/chapter-6-reading.txt",
+      "docs/qa/2-samuel-05-08/author-evidence/chapter-7-reading.json",
+      "docs/qa/2-samuel-05-08/author-evidence/chapter-7-reading.txt",
+      "docs/qa/2-samuel-05-08/author-evidence/chapter-8-reading.json",
+      "docs/qa/2-samuel-05-08/author-evidence/chapter-8-reading.txt",
+      "docs/qa/2-samuel-05-08/author-evidence/complete-scripture-reading.json",
+      "docs/qa/2-samuel-05-08/author-evidence/final-handoff-prefix.md",
+      "docs/qa/2-samuel-05-08/author-evidence/initial-chapter-6-reading.json",
+      "docs/qa/2-samuel-05-08/author-evidence/initial-chapter-6-reading.txt",
+      "docs/qa/2-samuel-05-08/author-evidence/initial-complete-scripture-reading.json",
+      "docs/qa/2-samuel-05-08/author-evidence/initial-reading-ranges.json",
+      "docs/qa/2-samuel-05-08/author-evidence/original-book-handoff.bin",
+      "docs/qa/2-samuel-05-08/author-evidence/ownership.json",
+      "docs/qa/2-samuel-05-08/author-evidence/read-scripture.mjs",
+      "docs/qa/2-samuel-05-08/author-evidence/reading-ranges.json",
+      "docs/qa/2-samuel-05-08/author-evidence/source-inputs.json",
+      "docs/qa/2-samuel-05-08/author-evidence/validation-final/pilot-2-samuel-5-8.json",
+      "docs/qa/2-samuel-05-08/author-evidence/validation-initial-inputs/assets/kjv-data.js",
+      "docs/qa/2-samuel-05-08/author-evidence/validation-initial-inputs/source/2-samuel-chapters/05.md",
+      "docs/qa/2-samuel-05-08/author-evidence/validation-initial-inputs/source/2-samuel-chapters/06.md",
+      "docs/qa/2-samuel-05-08/author-evidence/validation-initial-inputs/source/2-samuel-chapters/07.md",
+      "docs/qa/2-samuel-05-08/author-evidence/validation-initial-inputs/source/2-samuel-chapters/08.md",
+      "docs/qa/2-samuel-05-08/author-evidence/validation-initial-inputs/source/data/2-samuel-audit-01-04.json",
+      "docs/qa/2-samuel-05-08/author-evidence/validation-initial-inputs/source/data/2-samuel-audit-05-08.json",
+      "docs/qa/2-samuel-05-08/author-evidence/validation-initial-inputs/source/data/TEXT-PCE.txt",
+      "docs/qa/2-samuel-05-08/author-evidence/validation-initial-inputs/source/data/artwork-plan-2-samuel-05-08.json",
+      "docs/qa/2-samuel-05-08/author-evidence/validation-initial-inputs/source/data/artwork-plan.json",
+      "docs/qa/2-samuel-05-08/author-evidence/validation-initial-inputs/source/data/prophecy-2-samuel-05-08.json",
+      "docs/qa/2-samuel-05-08/author-evidence/validation-initial-inputs/source/data/prophecy-register.json",
+      "docs/qa/2-samuel-05-08/author-evidence/validation-initial-inputs/source/data/research-2-samuel-05-08.json",
+      "docs/qa/2-samuel-05-08/author-evidence/validation-initial-inputs/source/data/visuals-2-samuel-05-08.json",
+      "docs/qa/2-samuel-05-08/author-evidence/validation-initial-inputs/source/scripts/scripture.mjs",
+      "docs/qa/2-samuel-05-08/author-evidence/validation-initial-inputs/source/scripts/validate-pilot.mjs",
+      "docs/qa/2-samuel-05-08/author-evidence/validation-initial-inputs/validator/assets/app.js",
+      "docs/qa/2-samuel-05-08/author-evidence/validation-initial/pilot-2-samuel-5-8.json",
+      "docs/qa/2-samuel-05-08/author-evidence/write-fragments.py",
+      "docs/qa/2-samuel-05-08/capture-samuel-chart.mjs",
+      "docs/qa/2-samuel-05-08/check-offline.mjs",
+      "docs/qa/2-samuel-05-08/check-source-to-html.mjs",
+      "docs/qa/2-samuel-05-08/check-static-reader.mjs",
+      "docs/qa/2-samuel-05-08/content-review/README.md",
+      "docs/qa/2-samuel-05-08/content-review/actual-scripture-reading.json",
+      "docs/qa/2-samuel-05-08/content-review/assigned-scripture.json",
+      "docs/qa/2-samuel-05-08/content-review/author-initial-final-validation-review.json",
+      "docs/qa/2-samuel-05-08/content-review/baseline-handoff-preserved.txt",
+      "docs/qa/2-samuel-05-08/content-review/chapter-05-final-diff.txt",
+      "docs/qa/2-samuel-05-08/content-review/chapter-05-initial-review.json",
+      "docs/qa/2-samuel-05-08/content-review/chapter-06-final-diff.txt",
+      "docs/qa/2-samuel-05-08/content-review/chapter-06-initial-review.json",
+      "docs/qa/2-samuel-05-08/content-review/chapter-07-final-diff.txt",
+      "docs/qa/2-samuel-05-08/content-review/chapter-07-initial-review.json",
+      "docs/qa/2-samuel-05-08/content-review/chapter-08-final-diff.txt",
+      "docs/qa/2-samuel-05-08/content-review/chapter-08-initial-review.json",
+      "docs/qa/2-samuel-05-08/content-review/citation-inventory-before-supplemental-003.json",
+      "docs/qa/2-samuel-05-08/content-review/citation-inventory.json",
+      "docs/qa/2-samuel-05-08/content-review/citation-reading-before-supplemental-003.txt",
+      "docs/qa/2-samuel-05-08/content-review/citation-reading.txt",
+      "docs/qa/2-samuel-05-08/content-review/declared-crossreferences-a.json",
+      "docs/qa/2-samuel-05-08/content-review/declared-crossreferences-b.json",
+      "docs/qa/2-samuel-05-08/content-review/declared-crossreferences-c.json",
+      "docs/qa/2-samuel-05-08/content-review/evidence-manifest.json",
+      "docs/qa/2-samuel-05-08/content-review/final-citation-coverage.json",
+      "docs/qa/2-samuel-05-08/content-review/final-content-acceptance.json",
+      "docs/qa/2-samuel-05-08/content-review/final-editorial-file-identities.json",
+      "docs/qa/2-samuel-05-08/content-review/final-handoff-continuity-reading.json",
+      "docs/qa/2-samuel-05-08/content-review/final-handoff-prefix.txt",
+      "docs/qa/2-samuel-05-08/content-review/final-input-union.json",
+      "docs/qa/2-samuel-05-08/content-review/finding-001-original.json",
+      "docs/qa/2-samuel-05-08/content-review/finding-001-resolution.json",
+      "docs/qa/2-samuel-05-08/content-review/finding-002-original.json",
+      "docs/qa/2-samuel-05-08/content-review/finding-002-resolution.json",
+      "docs/qa/2-samuel-05-08/content-review/finding-003-original.json",
+      "docs/qa/2-samuel-05-08/content-review/finding-003-resolution.json",
+      "docs/qa/2-samuel-05-08/content-review/finding-003-supplemental-location.json",
+      "docs/qa/2-samuel-05-08/content-review/finding-003-supplemental-resolution.json",
+      "docs/qa/2-samuel-05-08/content-review/fragments-and-final-handoff-review.json",
+      "docs/qa/2-samuel-05-08/content-review/initial-fragments/2-samuel-audit-05-08.json",
+      "docs/qa/2-samuel-05-08/content-review/initial-fragments/artwork-plan-2-samuel-05-08.json",
+      "docs/qa/2-samuel-05-08/content-review/initial-fragments/prophecy-2-samuel-05-08.json",
+      "docs/qa/2-samuel-05-08/content-review/initial-fragments/research-2-samuel-05-08.json",
+      "docs/qa/2-samuel-05-08/content-review/initial-fragments/visuals-2-samuel-05-08.json",
+      "docs/qa/2-samuel-05-08/content-review/initial-manuscripts/05.md",
+      "docs/qa/2-samuel-05-08/content-review/initial-manuscripts/06.md",
+      "docs/qa/2-samuel-05-08/content-review/initial-manuscripts/07.md",
+      "docs/qa/2-samuel-05-08/content-review/initial-manuscripts/08.md",
+      "docs/qa/2-samuel-05-08/content-review/inventory-references.mjs",
+      "docs/qa/2-samuel-05-08/content-review/michal-crossreference-review.json",
+      "docs/qa/2-samuel-05-08/content-review/ownership.json",
+      "docs/qa/2-samuel-05-08/content-review/preparatory-scripture-a.json",
+      "docs/qa/2-samuel-05-08/content-review/preparatory-scripture-b.json",
+      "docs/qa/2-samuel-05-08/content-review/read-scripture.mjs",
+      "docs/qa/2-samuel-05-08/content-review/startup-reading.json",
+      "docs/qa/2-samuel-05-08/content-review/unchanged-validator-code.json",
+      "docs/qa/2-samuel-05-08/content-review/validation-final/execution.json",
+      "docs/qa/2-samuel-05-08/content-review/validation-final/pilot-2-samuel-5-8.json",
+      "docs/qa/2-samuel-05-08/content-review/validation-final/stderr.txt",
+      "docs/qa/2-samuel-05-08/content-review/validation-final/stdout.txt",
+      "docs/qa/2-samuel-05-08/coordinator-evidence/qa-syntax-initial.json",
+      "docs/qa/2-samuel-05-08/coordinator-evidence/reader-build/execution.json",
+      "docs/qa/2-samuel-05-08/coordinator-evidence/reader-build/html-review-tests.stderr.txt",
+      "docs/qa/2-samuel-05-08/coordinator-evidence/reader-build/html-review-tests.stdout.txt",
+      "docs/qa/2-samuel-05-08/coordinator-evidence/reader-build/reader-build.stderr.txt",
+      "docs/qa/2-samuel-05-08/coordinator-evidence/reader-build/reader-build.stdout.txt",
+      "docs/qa/2-samuel-05-08/coordinator-ownership-before-editing.json",
+      "docs/qa/2-samuel-05-08/implementation-review/preparation-publication/preparation-commit.json",
+      "docs/qa/2-samuel-05-08/implementation-review/preparation-publication/preparation-full-file-readback.json",
+      "docs/qa/2-samuel-05-08/implementation-review/preparation-publication/preparation-parent-commit.json",
+      "docs/qa/2-samuel-05-08/implementation-review/preparation-publication/preparation-publication-review.json",
+      "docs/qa/2-samuel-05-08/implementation-review/preparation-publication/preparation-ref.json",
+      "docs/qa/2-samuel-05-08/implementation-review/preparation-publication/preparation-tree.json",
+      "docs/qa/2-samuel-05-08/implementation-review/qa-initial/independent-code-review.json",
+      "docs/qa/2-samuel-05-08/implementation-review/qa-initial/ownership-before-review.json",
+      "docs/qa/2-samuel-05-08/implementation-review/qa-initial/snapshot.json",
+      "docs/qa/2-samuel-05-08/implementation-review/qa-initial/snapshot/docs/qa/2-samuel-05-08/capture-samuel-chart.mjs",
+      "docs/qa/2-samuel-05-08/implementation-review/qa-initial/snapshot/docs/qa/2-samuel-05-08/check-offline.mjs",
+      "docs/qa/2-samuel-05-08/implementation-review/qa-initial/snapshot/docs/qa/2-samuel-05-08/check-source-to-html.mjs",
+      "docs/qa/2-samuel-05-08/implementation-review/qa-initial/snapshot/docs/qa/2-samuel-05-08/check-static-reader.mjs",
+      "docs/qa/2-samuel-05-08/implementation-review/qa-initial/snapshot/docs/qa/2-samuel-05-08/coordinator-ownership-before-editing.json",
+      "docs/qa/2-samuel-05-08/implementation-review/qa-initial/snapshot/docs/qa/2-samuel-05-08/ownership-before-editing.json",
+      "docs/qa/2-samuel-05-08/implementation-review/qa-initial/snapshot/docs/qa/2-samuel-05-08/qa-preparation.json",
+      "docs/qa/2-samuel-05-08/implementation-review/qa-initial/snapshot/docs/qa/2-samuel-05-08/run-macos-offline.mjs",
+      "docs/qa/2-samuel-05-08/implementation-review/qa-initial/snapshot/docs/qa/2-samuel-05-08/static-reader-parser.py",
+      "docs/qa/2-samuel-05-08/implementation-review/qa-initial/snapshot/docs/qa/2-samuel-05-08/verify-samuel-reader.mjs",
+      "docs/qa/2-samuel-05-08/implementation-review/qa-initial/syntax-and-provenance.json",
+      "docs/qa/2-samuel-05-08/implementation-review/source-publication/source-ancestor-api-commits.json",
+      "docs/qa/2-samuel-05-08/implementation-review/source-publication/source-commit.json",
+      "docs/qa/2-samuel-05-08/implementation-review/source-publication/source-full-file-readback.json",
+      "docs/qa/2-samuel-05-08/implementation-review/source-publication/source-publication-review.json",
+      "docs/qa/2-samuel-05-08/implementation-review/source-publication/source-ref.json",
+      "docs/qa/2-samuel-05-08/implementation-review/source-publication/source-tree.json",
+      "docs/qa/2-samuel-05-08/ownership-before-editing.json",
+      "docs/qa/2-samuel-05-08/publication/accepted-source-merge-published-map.json",
+      "docs/qa/2-samuel-05-08/publication/author-final-published-map.json",
+      "docs/qa/2-samuel-05-08/qa-preparation.json",
+      "docs/qa/2-samuel-05-08/reader.json",
+      "docs/qa/2-samuel-05-08/run-macos-offline.mjs",
+      "docs/qa/2-samuel-05-08/startup/advertised-refs.json",
+      "docs/qa/2-samuel-05-08/startup/baseline-full-file-readback.json",
+      "docs/qa/2-samuel-05-08/startup/branch-content-inventory.json",
+      "docs/qa/2-samuel-05-08/startup/branches.json",
+      "docs/qa/2-samuel-05-08/startup/instruction-reading.json",
+      "docs/qa/2-samuel-05-08/startup/live-main.json",
+      "docs/qa/2-samuel-05-08/startup/local-worktrees.json",
+      "docs/qa/2-samuel-05-08/startup/pr19.json",
+      "docs/qa/2-samuel-05-08/startup/prs_all.json",
+      "docs/qa/2-samuel-05-08/startup/prs_open.json",
+      "docs/qa/2-samuel-05-08/startup/recent-commits.txt",
+      "docs/qa/2-samuel-05-08/startup/runtime-preflight.json",
+      "docs/qa/2-samuel-05-08/startup/summary.json",
+      "docs/qa/2-samuel-05-08/startup/team-instruction-reading.json",
+      "docs/qa/2-samuel-05-08/static-reader-parser.py",
+      "docs/qa/2-samuel-05-08/verify-samuel-reader.mjs",
+      "source/2-samuel-chapters/05.md",
+      "source/2-samuel-chapters/06.md",
+      "source/2-samuel-chapters/07.md",
+      "source/2-samuel-chapters/08.md",
+      "source/data/2-samuel-audit-05-08.json",
+      "source/data/artwork-plan-2-samuel-05-08.json",
+      "source/data/prophecy-2-samuel-05-08.json",
+      "source/data/research-2-samuel-05-08.json",
+      "source/data/visuals-2-samuel-05-08.json"
+    ],
+    "deleted_paths": [],
+    "whole_prior_suffixes": [
+      {
+        "path": "docs/CHAPTER-EXPANSION-PRIORITY.md",
+        "prior_bytes": 36687,
+        "prior_sha256": "ba2e1646b623e5a897acae365cc33bcb9f136747fdb8cf4bfaff3a8209bca1bd",
+        "exact_suffix": true
+      },
+      {
+        "path": "docs/PROJECT-CONTEXT.md",
+        "prior_bytes": 115298,
+        "prior_sha256": "26eca716968ede6961775b9bf3ccac52c0373c68150d560d70ff497014aef6ae",
+        "exact_suffix": true
+      },
+      {
+        "path": "docs/STATUS.md",
+        "prior_bytes": 115615,
+        "prior_sha256": "20c1521d671946b38a9bf985c2f7951c6862226bdeab5299fc46ece610dcf1d9",
+        "exact_suffix": true
+      },
+      {
+        "path": "docs/WORKFLOW.md",
+        "prior_bytes": 69270,
+        "prior_sha256": "2b0dfa653d8e9b25a0d6e8fbeb2b46a9e61a0229307ff903cd8ab04a30392e8f",
+        "exact_suffix": true
+      },
+      {
+        "path": "docs/handoffs/00-coordination.md",
+        "prior_bytes": 290280,
+        "prior_sha256": "d74d89b9744d80ac722b045111d8c519da599b4d1cdaa7b14f9416e4c6234051",
+        "exact_suffix": true
+      },
+      {
+        "path": "docs/handoffs/10-2-samuel.md",
+        "prior_bytes": 22486,
+        "prior_sha256": "b3c092b94f1782d93a5ae6b7fdac2d9a072c09291de7304e609f8b8924abde14",
+        "exact_suffix": true
+      },
+      {
+        "path": "source/PROJECT-PLAN.md",
+        "prior_bytes": 53242,
+        "prior_sha256": "83999e4f689499cd9be305278ce476734718ee65f21881bf6dcbc041ba98d946",
+        "exact_suffix": true
+      }
+    ]
+  },
+  "evidence_import_identity_checks": [
+    {
+      "directory": "content-review",
+      "files": 57,
+      "all_exact_to_external_originals": true
+    },
+    {
+      "directory": "author-evidence",
+      "files": 41,
+      "all_exact_to_external_originals": true
+    }
+  ],
+  "static_input_union": {
+    "path": "static-input-union.json",
+    "count": 723,
+    "sha256": "e912415c971094ac8b5ca07314b5106b4dbb2baf11810953bc0f3304af0391e3",
+    "scope": "Unique static report inputs/resources/documents plus the two actual QA executables; separate from any browser-runtime input union."
+  },
+  "source_content_accepted_by_separate_reviewer": true,
+  "reader_static_candidate_review_complete": true,
+  "reader_runtime_accepted": false,
+  "milestone_complete": false,
+  "browser_launches": 0,
+  "screenshots": 0,
+  "screenshot_reviews": 0,
+  "runtime_blocker": "The installed /usr/bin/chromium launcher resolves through /usr/lib/chromium/chromium to absent /opt/codex/browsers/chromium/chromium. Read-only discovery found no usable installed engine or retained browser archive.",
+  "reports_independently_inspected": [
+    {
+      "path": "/workspace/scratch/bee9e653baae/implementation-review/reader-integration/static-reader.json",
+      "bytes": 268742,
+      "sha256": "436564a131ff4f2d6df9577dd9ce25c03785ecfcc9bba2cf11dfab7e62ededed"
+    },
+    {
+      "path": "/workspace/scratch/bee9e653baae/implementation-review/reader-integration/execution.json",
+      "bytes": 2418,
+      "sha256": "ff96f4132d709c1e50962cc7b17b3c0ee5d09449ba7619ca6ca90fe26a5a8823"
+    },
+    {
+      "path": "/workspace/scratch/bee9e653baae/implementation-review/reader-integration/supplemental-test-execution.json",
+      "bytes": 1569,
+      "sha256": "e0d6ca6176cbc19058bea28baf514dc90446979077b3edb4b0391a7cf2101d6a"
+    },
+    {
+      "path": "/workspace/scratch/bee9e653baae/implementation-review/reader-integration/candidate-full-file-readback.json",
+      "bytes": 865340,
+      "sha256": "af2027a997ba8ae1151a86bd5a2b8cb25244698e20f8e9fb04d3d3e1b65125a7"
+    }
+  ],
+  "remaining": [
+    "Actual expected-head PR publication and complete published-tree/file/parent readback.",
+    "Fresh permitted existing-Chrome/Node-24 owner execution on exact actual published checkouts without rebuilding.",
+    "Independent inspection of every returned machine report/input and every actual screenshot; only then new runtime and milestone acceptance.",
+    "All teacher/art/chart/register/illustrated/PDF/release/navigation/maps/Visual Bible/historical/private-archive gates remain separate."
+  ]
+}

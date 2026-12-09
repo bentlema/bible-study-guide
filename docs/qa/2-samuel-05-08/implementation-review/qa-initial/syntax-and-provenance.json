@@ -1,0 +1,103 @@
+{
+  "reviewer": "/root/implementation_review",
+  "reviewed_utc": "2026-12-09T14:02:50.972372+00:00",
+  "candidate_head": "1b492690752eb139ba01cb37909f4ae5244779b6",
+  "status": "PASS_SYNTAX_AND_DERIVATIVE_IDENTITIES_ONLY",
+  "node": "v24.22.3",
+  "syntax": [
+    {
+      "path": "docs/qa/2-samuel-05-08/capture-samuel-chart.mjs",
+      "status": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "path": "docs/qa/2-samuel-05-08/check-offline.mjs",
+      "status": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "path": "docs/qa/2-samuel-05-08/check-source-to-html.mjs",
+      "status": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "path": "docs/qa/2-samuel-05-08/check-static-reader.mjs",
+      "status": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "path": "docs/qa/2-samuel-05-08/run-macos-offline.mjs",
+      "status": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "path": "docs/qa/2-samuel-05-08/verify-samuel-reader.mjs",
+      "status": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "path": "docs/qa/2-samuel-05-08/static-reader-parser.py",
+      "status": 0,
+      "method": "ast.parse; no import, execution or bytecode write"
+    }
+  ],
+  "derivative_provenance": [
+    {
+      "new_path": "docs/qa/2-samuel-05-08/run-macos-offline.mjs",
+      "old_path": "docs/qa/2-samuel-01-04/run-macos-offline.mjs",
+      "new_sha256": "12558c9b168285c3dcf8c7ec68d83bad1d96fc985992b02b0159b64d948341be",
+      "old_sha256": "739817ba0f104f1b2a5fa2b869444fd2c861ec01e03a21c9ab6dac219d1ade54",
+      "old_baseline_bytes_preserved": true
+    },
+    {
+      "new_path": "docs/qa/2-samuel-05-08/verify-samuel-reader.mjs",
+      "old_path": "docs/qa/2-samuel-01-04/verify-samuel-reader.mjs",
+      "new_sha256": "7e5de9d033d8e138363fc787bd6505024916b3d2a03a37f413e904ef639f3274",
+      "old_sha256": "0a0bb61d695ba01a4843820df8e5f7da6348ea7ea974231fe85e570b063df79e",
+      "old_baseline_bytes_preserved": true
+    },
+    {
+      "new_path": "docs/qa/2-samuel-05-08/check-source-to-html.mjs",
+      "old_path": "docs/qa/2-samuel-01-04/check-source-to-html.mjs",
+      "new_sha256": "4f9e783505b1b22a477ff0dbd21782a13e4852c59600634811dc9592e2b05c58",
+      "old_sha256": "a32a3a62d4d7709f9ac2ec8526aa28fcbd3bf7e86aa6f382d66ecdc93d69a92a",
+      "old_baseline_bytes_preserved": true
+    },
+    {
+      "new_path": "docs/qa/2-samuel-05-08/check-offline.mjs",
+      "old_path": "docs/qa/2-samuel-01-04/check-offline.mjs",
+      "new_sha256": "1d54c06f4260ed7daf3745c27d3644516ef91f75c786159dacc9f44c6630c85a",
+      "old_sha256": "5cac72c08c0e00ceac550389ab857b80f66d828e29b513474a753bae98035fa0",
+      "old_baseline_bytes_preserved": true
+    },
+    {
+      "new_path": "docs/qa/2-samuel-05-08/capture-samuel-chart.mjs",
+      "old_path": "docs/qa/2-samuel-01-04/capture-samuel-chart.mjs",
+      "new_sha256": "ea813191694e5c2afe3cfafeaa06cb752d91ee0fb99791d455327e1e7ec80137",
+      "old_sha256": "ea813191694e5c2afe3cfafeaa06cb752d91ee0fb99791d455327e1e7ec80137",
+      "old_baseline_bytes_preserved": true
+    },
+    {
+      "new_path": "docs/qa/2-samuel-05-08/check-static-reader.mjs",
+      "old_path": "docs/qa/2-samuel-01-04/check-static-reader.mjs",
+      "new_sha256": "446ad518771fd4f10de2fb014297d68c5f8da6098d017287449d76c482b9a8f2",
+      "old_sha256": "a4ae0aa83499eccac45d422b3987ad99bd0aa781eb150999a63409c9543d8261",
+      "old_baseline_bytes_preserved": true
+    },
+    {
+      "new_path": "docs/qa/2-samuel-05-08/static-reader-parser.py",
+      "old_path": "docs/qa/2-samuel-01-04/static-reader-parser.py",
+      "new_sha256": "34ace5606f03359b9838a9958aced1ff9ce64f52f3fb230e79fa5114fc298c14",
+      "old_sha256": "30a9575d9085691230a186c8c836e2e4f4e5153db89fe5c1aac9a11dd325affd",
+      "old_baseline_bytes_preserved": true
+    }
+  ],
+  "checkout_clean": true,
+  "browser_or_reader_execution": false
+}

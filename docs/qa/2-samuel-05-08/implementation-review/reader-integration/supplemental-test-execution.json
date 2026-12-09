@@ -1,0 +1,31 @@
+{
+  "reviewer": "/root/implementation_review",
+  "recorded_utc": "2026-12-09T14:27:47.647351+00:00",
+  "supplements": "execution.json html-review-tests command",
+  "reason": "Original clean-worktree test execution could not resolve the installed marked package; original stdout/stderr and failure preserved. Temporary source/node_modules link supplies only already installed dependencies for this test command.",
+  "argv": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+    "--test",
+    "/workspace/scratch/bee9e653baae/implementation-review/reader-candidate/source/scripts/tests/html-review.test.mjs"
+  ],
+  "node_version": "v24.22.3",
+  "temporary_dependency_link": "/workspace/scratch/bee9e653baae/implementation-review/reader-candidate/source/node_modules",
+  "dependency_target": "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/node_modules",
+  "temporary_link_removed": true,
+  "exit_code": 0,
+  "logs": [
+    {
+      "path": "/workspace/scratch/bee9e653baae/implementation-review/reader-integration/html-review-tests-with-runtime-dependencies.stdout.txt",
+      "bytes": 858,
+      "sha256": "45af7f3f6b16d6d41cddf8984e84cb45242b03cc61f884723990acb622aeef09"
+    },
+    {
+      "path": "/workspace/scratch/bee9e653baae/implementation-review/reader-integration/html-review-tests-with-runtime-dependencies.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "worktree_status_after": "",
+  "browser_launched": false,
+  "build_executed": false
+}

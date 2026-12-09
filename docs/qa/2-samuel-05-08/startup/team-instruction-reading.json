@@ -1,0 +1,136 @@
+{
+  "schema": 1,
+  "method": "Exact paragraph de-duplication for the three long historical context/status/coordinator documents against the other required documents, with source path labels retained; all unique text read by assigned roles. Current prefixes, active assignment and actual PR19 also read separately.",
+  "parts": [
+    {
+      "file": "coordinator-unique-reading-00.txt",
+      "bytes": 21883,
+      "sha256": "6f8810d7b3936af3986a062063e4393057186df60ab87482ddd514fa08566ec8",
+      "assigned_reader": "/root"
+    },
+    {
+      "file": "coordinator-unique-reading-01.txt",
+      "bytes": 21969,
+      "sha256": "e9a1a95c69fe8148a5b6f9906b7c7e1a0436b769344640b8ba15b08fee2aa980",
+      "assigned_reader": "/root"
+    },
+    {
+      "file": "coordinator-unique-reading-02.txt",
+      "bytes": 21509,
+      "sha256": "6d7110337925020e859ece091985038330d01d7fb678ce2ce5781cf414c86abe",
+      "assigned_reader": "/root"
+    },
+    {
+      "file": "coordinator-unique-reading-03.txt",
+      "bytes": 21777,
+      "sha256": "1dae7f62ae814c3d26fb1fb5c3f613599e21d84416cf34b3fbf3fc34080f98f6",
+      "assigned_reader": "/root"
+    },
+    {
+      "file": "coordinator-unique-reading-04.txt",
+      "bytes": 21790,
+      "sha256": "74663c5cc10e0d45f5cb93795966031f419ce5073597f1dd6620b23b0a86e055",
+      "assigned_reader": "/root"
+    },
+    {
+      "file": "coordinator-unique-reading-05.txt",
+      "bytes": 21326,
+      "sha256": "357b1b6504f87b1a2ffb7d01bea6b9673999e55549daff86f183bacd048bb60f",
+      "assigned_reader": "/root"
+    },
+    {
+      "file": "coordinator-unique-reading-06.txt",
+      "bytes": 21754,
+      "sha256": "73536a12fa1bfc104c91ac2b2634bb75746206dc6cbd9d4a66d18c06aec60977",
+      "assigned_reader": "/root/implementation_review"
+    },
+    {
+      "file": "coordinator-unique-reading-07.txt",
+      "bytes": 21321,
+      "sha256": "96e6bb110cc3c1b9624da669d225adcb8d84b3e807ec934a2a1e44993e8c0a4d",
+      "assigned_reader": "/root/implementation_review"
+    },
+    {
+      "file": "coordinator-unique-reading-08.txt",
+      "bytes": 21980,
+      "sha256": "8afc2adf0f19e167e7a4d80f6078a6a10e61ddba8730457a4e5aa30a890b88b1",
+      "assigned_reader": "/root/implementation_review"
+    },
+    {
+      "file": "coordinator-unique-reading-09.txt",
+      "bytes": 21710,
+      "sha256": "6224048355c1bd6839712a719bdc0295941117c79cba09e4aceb63cd10964149",
+      "assigned_reader": "/root/implementation_review"
+    },
+    {
+      "file": "coordinator-unique-reading-10.txt",
+      "bytes": 21799,
+      "sha256": "9f263d15ff307ec1915180fc37acf0ab9071e41baa70b1a2a822aa8f214fc8a3",
+      "assigned_reader": "/root/implementation_review"
+    },
+    {
+      "file": "coordinator-unique-reading-11.txt",
+      "bytes": 21592,
+      "sha256": "216e42ca43d3457f3c8b4fd5470ea1cee0a1307f2c21a93cf10f924743fa1e14",
+      "assigned_reader": "/root/implementation_review"
+    },
+    {
+      "file": "coordinator-unique-reading-12.txt",
+      "bytes": 21776,
+      "sha256": "bf49e533b82d9b0e506e3aaf5ea06272b0aab007b64e02e7b388a6064c5bac6d",
+      "assigned_reader": "/root/content_review"
+    },
+    {
+      "file": "coordinator-unique-reading-13.txt",
+      "bytes": 21832,
+      "sha256": "e0a2864407b0e733ad5d570a0b0916d97ccbc31db057ef332d0f66ce60c58a75",
+      "assigned_reader": "/root/content_review"
+    },
+    {
+      "file": "coordinator-unique-reading-14.txt",
+      "bytes": 21786,
+      "sha256": "7b2c01a16676034254065ffff69a10d8ebc94e61f1b76b4a73755b2d5c3fb229",
+      "assigned_reader": "/root/content_review"
+    },
+    {
+      "file": "coordinator-unique-reading-15.txt",
+      "bytes": 21748,
+      "sha256": "3f1ad3b8c41408e043dc05ec5599422780107b86ff55dd303e6f1edd8efcfa7e",
+      "assigned_reader": "/root/content_review"
+    },
+    {
+      "file": "coordinator-unique-reading-16.txt",
+      "bytes": 21778,
+      "sha256": "70a3f06272ec48e52fa3bec2cab044181c83a9549d1b42ff098511f0a5236aec",
+      "assigned_reader": "/root/content_review"
+    },
+    {
+      "file": "coordinator-unique-reading-17.txt",
+      "bytes": 9345,
+      "sha256": "116e3515d2771af6316a042f856052797f288178a0c5ce0c63bc68042820aef8",
+      "assigned_reader": "/root/content_review"
+    }
+  ],
+  "current_scope": "2 Samuel5\u20138; historical pending states and then-current stop instructions do not reopen accepted work.",
+  "root_additional_full_reads": [
+    "AGENTS.md",
+    "docs/handoffs/TEMPLATE.md",
+    "docs/handoffs/Bible-Study-Guide-After-2-Samuel-01-04-Acceptance.txt",
+    "docs/handoffs/10-2-samuel.md",
+    "docs/qa/2-samuel-01-04/owner-run-acceptance/README.md"
+  ],
+  "role_complete_reads": {
+    "/root/implementation_review": [
+      "docs/WORKFLOW.md",
+      "docs/PILOT-VALIDATION.md"
+    ],
+    "/root/content_review": [
+      "docs/PILOT-TEACHER-COMPARISON.md"
+    ],
+    "/root/book_author": [
+      "source/PROJECT-PLAN.md",
+      "docs/CHAPTER-EXPANSION-PRIORITY.md"
+    ]
+  },
+  "all_old_bytes_preserved": true
+}

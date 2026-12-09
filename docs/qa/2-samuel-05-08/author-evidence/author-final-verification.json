@@ -1,0 +1,209 @@
+{
+  "recorded_utc": "2026-12-09T14:17:23.598399+00:00",
+  "role": "author verification, not independent acceptance",
+  "start_commit": "d7c1d5a0aedb266734b08cc573d65a3f47197a37",
+  "source_candidate_commit": "27078008a3ee49231fcadaf75aa7c88121107834",
+  "source_candidate_tree": "fb66b0e85a1c459b940b08b09b1366f676668260",
+  "status": "",
+  "changed_paths": [
+    "M\tdocs/handoffs/10-2-samuel.md",
+    "A\tsource/2-samuel-chapters/05.md",
+    "A\tsource/2-samuel-chapters/06.md",
+    "A\tsource/2-samuel-chapters/07.md",
+    "A\tsource/2-samuel-chapters/08.md",
+    "A\tsource/data/2-samuel-audit-05-08.json",
+    "A\tsource/data/artwork-plan-2-samuel-05-08.json",
+    "A\tsource/data/prophecy-2-samuel-05-08.json",
+    "A\tsource/data/research-2-samuel-05-08.json",
+    "A\tsource/data/visuals-2-samuel-05-08.json"
+  ],
+  "owned_paths": [
+    "source/2-samuel-chapters/05.md",
+    "source/2-samuel-chapters/06.md",
+    "source/2-samuel-chapters/07.md",
+    "source/2-samuel-chapters/08.md",
+    "source/data/research-2-samuel-05-08.json",
+    "source/data/prophecy-2-samuel-05-08.json",
+    "source/data/artwork-plan-2-samuel-05-08.json",
+    "source/data/visuals-2-samuel-05-08.json",
+    "source/data/2-samuel-audit-05-08.json",
+    "docs/handoffs/10-2-samuel.md"
+  ],
+  "final_editorial_files": [
+    {
+      "path": "source/2-samuel-chapters/05.md",
+      "bytes": 22535,
+      "sha256": "fb1de11ad7ea68ebe419862faed230b7583878bcce1287cf0c7b7993c7af1055",
+      "git_blob": "ff088cd2353b724b5ef7447f5494b96876428a07"
+    },
+    {
+      "path": "source/2-samuel-chapters/06.md",
+      "bytes": 23633,
+      "sha256": "c811d77309cf0dbfcb77d97d1dd0eb76a99941b2e106e5c7de4baea3ae8ddf8c",
+      "git_blob": "bc465237ee9219ff011afb242e13160c39a2c069"
+    },
+    {
+      "path": "source/2-samuel-chapters/07.md",
+      "bytes": 29558,
+      "sha256": "7f78ca9e8ef6ad24fc16e7d3216900208a18bc836024697da2b6f715363196af",
+      "git_blob": "369453c041bd822803a6bc0843e9e7c99d9d46ba"
+    },
+    {
+      "path": "source/2-samuel-chapters/08.md",
+      "bytes": 25392,
+      "sha256": "f6efd6348fdaec3e62f8c3d052c036959bee83b987af0f658e258df4ac9f7b30",
+      "git_blob": "52f43d26f7a606d007974aeb4c252f9c77821bc7"
+    },
+    {
+      "path": "source/data/research-2-samuel-05-08.json",
+      "bytes": 6584,
+      "sha256": "d86fb202b1cb3716c7f9fce55887b48e594f8edbb293181fb7fb5ed798527a5c",
+      "git_blob": "d4f959a78882e5c3cbac8b2a3969e1b03010c154"
+    },
+    {
+      "path": "source/data/prophecy-2-samuel-05-08.json",
+      "bytes": 16501,
+      "sha256": "4d182767b935a8cc4148d6a8b0e006fc0baced8a8aa9fb84c1fce5e181797659",
+      "git_blob": "c99c774b69ab9bb40a477a36b2c8d3b49a3c31af"
+    },
+    {
+      "path": "source/data/artwork-plan-2-samuel-05-08.json",
+      "bytes": 10071,
+      "sha256": "f7d8aa6ace6b3416b02edcf86106663669c4595ff0f845da647051ddf13a504a",
+      "git_blob": "e8f83f5711c6f68eb14363076a88ae548e2d1033"
+    },
+    {
+      "path": "source/data/visuals-2-samuel-05-08.json",
+      "bytes": 5209,
+      "sha256": "cf0dda695a6fc3d0c7dabbc0b7183a2c50cdd4dbc6d64fc6e84cfb33f396da32",
+      "git_blob": "5421dce02104bfe858cf7931464fdb9ef2b26967"
+    },
+    {
+      "path": "source/data/2-samuel-audit-05-08.json",
+      "bytes": 41494,
+      "sha256": "4f95eff70925c8f878ccc16a73cbc2246eb666376942ad76633719cef53f2c61",
+      "git_blob": "e4e2e323af06d5e8776da29e9bdd31b01f593b12"
+    },
+    {
+      "path": "docs/handoffs/10-2-samuel.md",
+      "bytes": 36069,
+      "sha256": "aad877b2b62519934a1cca1f39fc1bb55aeb4595593b98df6d0cd2b23a62124b",
+      "git_blob": "d541d8fb7d0eb0e2961de0cd0a83d61f698b9720"
+    }
+  ],
+  "preservation_summary": {
+    "baseline_files": 2519,
+    "baseline_bytes": 359469385,
+    "whole_files_exact": 2518,
+    "full_handoff_suffix_bytes": 22486,
+    "deleted_files": 0
+  },
+  "validator": {
+    "command": "node /workspace/scratch/bee9e653baae/bible-study-guide/source/scripts/validate-pilot.mjs --root /workspace/scratch/bee9e653baae/author-2-samuel-05-08 --book '2 Samuel' --chapters 5-8 --report-dir /workspace/scratch/bee9e653baae/author-evidence/validation-final",
+    "exit_code": 0,
+    "report_sha256": "02086d77ceeb869638f5f1d8be2760e45e7771b8f7ee78b460e3cf67156ff782",
+    "implementation": [
+      {
+        "path": "source/scripts/validate-pilot.mjs",
+        "bytes": 35160,
+        "sha256": "7570968a9635ed95c0386bcca1116672a3a670a9329fc4019c3267b072928c62",
+        "unchanged_from_starting_main": true
+      },
+      {
+        "path": "source/scripts/scripture.mjs",
+        "bytes": 1112,
+        "sha256": "d090114eecbec53138aaa3924ea74702c20856df59f349ff10689c2d0e6cf6b9",
+        "unchanged_from_starting_main": true
+      },
+      {
+        "path": "assets/app.js",
+        "bytes": 7180,
+        "sha256": "d1272a6f1bf2013af78d3c5514268b4c5cac4285f84e3f878beb4ae9e731068c",
+        "unchanged_from_starting_main": true
+      }
+    ],
+    "bound_inputs": [
+      {
+        "path": "assets/kjv-data.js",
+        "bytes": 4409101,
+        "sha256": "bb35796b232a41e23c8e323092873a45889063383ce5d44ebc70a34d4b20e26d"
+      },
+      {
+        "path": "source/2-samuel-chapters/05.md",
+        "bytes": 22535,
+        "sha256": "fb1de11ad7ea68ebe419862faed230b7583878bcce1287cf0c7b7993c7af1055"
+      },
+      {
+        "path": "source/2-samuel-chapters/06.md",
+        "bytes": 23633,
+        "sha256": "c811d77309cf0dbfcb77d97d1dd0eb76a99941b2e106e5c7de4baea3ae8ddf8c"
+      },
+      {
+        "path": "source/2-samuel-chapters/07.md",
+        "bytes": 29558,
+        "sha256": "7f78ca9e8ef6ad24fc16e7d3216900208a18bc836024697da2b6f715363196af"
+      },
+      {
+        "path": "source/2-samuel-chapters/08.md",
+        "bytes": 25392,
+        "sha256": "f6efd6348fdaec3e62f8c3d052c036959bee83b987af0f658e258df4ac9f7b30"
+      },
+      {
+        "path": "source/data/2-samuel-audit-01-04.json",
+        "bytes": 34441,
+        "sha256": "173c6e799e0f2a72ae3efef03f47ed21e7bf2a8ef976fa712268fee6f521c5ff"
+      },
+      {
+        "path": "source/data/2-samuel-audit-05-08.json",
+        "bytes": 41494,
+        "sha256": "4f95eff70925c8f878ccc16a73cbc2246eb666376942ad76633719cef53f2c61"
+      },
+      {
+        "path": "source/data/artwork-plan-2-samuel-05-08.json",
+        "bytes": 10071,
+        "sha256": "f7d8aa6ace6b3416b02edcf86106663669c4595ff0f845da647051ddf13a504a"
+      },
+      {
+        "path": "source/data/artwork-plan.json",
+        "bytes": 239558,
+        "sha256": "8687f3670baa028c4d5020f2a1ba8153bd6ec785e0e05000d0d58a344f850267"
+      },
+      {
+        "path": "source/data/prophecy-2-samuel-05-08.json",
+        "bytes": 16501,
+        "sha256": "4d182767b935a8cc4148d6a8b0e006fc0baced8a8aa9fb84c1fce5e181797659"
+      },
+      {
+        "path": "source/data/prophecy-register.json",
+        "bytes": 723860,
+        "sha256": "8957f1ad1c238a739ace157d789e3fb7c3d1f96beb53439584f3f0b8c80695c6"
+      },
+      {
+        "path": "source/data/research-2-samuel-05-08.json",
+        "bytes": 6584,
+        "sha256": "d86fb202b1cb3716c7f9fce55887b48e594f8edbb293181fb7fb5ed798527a5c"
+      },
+      {
+        "path": "source/data/TEXT-PCE.txt",
+        "bytes": 4492936,
+        "sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5"
+      },
+      {
+        "path": "source/data/visuals-2-samuel-05-08.json",
+        "bytes": 5209,
+        "sha256": "cf0dda695a6fc3d0c7dabbc0b7183a2c50cdd4dbc6d64fc6e84cfb33f396da32"
+      },
+      {
+        "path": "validator:assets/app.js",
+        "bytes": 7180,
+        "sha256": "d1272a6f1bf2013af78d3c5514268b4c5cac4285f84e3f878beb4ae9e731068c"
+      }
+    ]
+  },
+  "pending": [
+    "separate final ten-file independent content acceptance",
+    "coordinator reader integration",
+    "actual published checkout browser/evidence acceptance",
+    "separate teacher/art/chart/register/PDF/release/private-archive gates"
+  ]
+}

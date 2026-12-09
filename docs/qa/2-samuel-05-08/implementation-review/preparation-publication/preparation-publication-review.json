@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "reviewer": "/root/implementation_review",
+  "reviewed_utc": "2026-12-09T14:07:03.430462+00:00",
+  "status": "PASS_PUBLISHED_PREPARATION_IDENTITY",
+  "branch": "integration/2-samuel-05-08",
+  "actual_published_head": "7dc8dc2f5ac66ba635aa6b4ab92ab073e61ba3ed",
+  "actual_tree": "1113ef7821d50f821d9f906316f0904976eafc70",
+  "ordered_parent_chain": [
+    "7dc8dc2f5ac66ba635aa6b4ab92ab073e61ba3ed",
+    "e902536b668d54139a426613e87b076c74bf9e87",
+    "d7c1d5a0aedb266734b08cc573d65a3f47197a37"
+  ],
+  "local_reviewed_head": "1b492690752eb139ba01cb37909f4ae5244779b6",
+  "exact_reviewed_tree_match": true,
+  "api_git_recursive_entries": 2706,
+  "api_truncated": false,
+  "all_published_files_read": 2530,
+  "all_published_file_bytes_read": 359572149,
+  "all_disk_bytes_modes_and_raw_git_hashes_match": true,
+  "exact_reviewed_qa_and_metadata_files": 10,
+  "baseline_unchanged_whole_files": 2518,
+  "baseline_document_exact_suffixes": [
+    {
+      "path": "docs/handoffs/00-coordination.md",
+      "prior_bytes": 290280,
+      "prior_sha256": "d74d89b9744d80ac722b045111d8c519da599b4d1cdaa7b14f9416e4c6234051",
+      "exact_suffix": true
+    }
+  ],
+  "added_paths": [
+    "docs/qa/2-samuel-05-08/capture-samuel-chart.mjs",
+    "docs/qa/2-samuel-05-08/check-offline.mjs",
+    "docs/qa/2-samuel-05-08/check-source-to-html.mjs",
+    "docs/qa/2-samuel-05-08/check-static-reader.mjs",
+    "docs/qa/2-samuel-05-08/coordinator-evidence/qa-syntax-initial.json",
+    "docs/qa/2-samuel-05-08/coordinator-ownership-before-editing.json",
+    "docs/qa/2-samuel-05-08/ownership-before-editing.json",
+    "docs/qa/2-samuel-05-08/qa-preparation.json",
+    "docs/qa/2-samuel-05-08/run-macos-offline.mjs",
+    "docs/qa/2-samuel-05-08/static-reader-parser.py",
+    "docs/qa/2-samuel-05-08/verify-samuel-reader.mjs"
+  ],
+  "deleted_paths": [],
+  "source_reader_runtime_accepted": false,
+  "reader_rebuilt": false,
+  "static_or_browser_execution": false,
+  "findings": [],
+  "limitations": [
+    "Preparation publication only. New source drafts are not accepted by this receipt and no new reader output exists in this checkpoint.",
+    "Actual later integrated source/code/output and final publication require separate acceptance and readback.",
+    "This review independently observes actual published identities and parent chain. It performs no remote mutation."
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "finding": "2SAM-05-08-CONTENT-003",
+  "record": "supplemental third-occurrence correction verification",
+  "reviewer": "/root/content_review",
+  "reviewed_utc": "2026-12-09T14:17:11.187669+00:00",
+  "status": "resolved",
+  "correction_commit": "e144ef54d4eb37d414e353b3df28a23f059efb31",
+  "path": "source/2-samuel-chapters/07.md",
+  "corrected_identity": {
+    "bytes": 29558,
+    "sha256": "7f78ca9e8ef6ad24fc16e7d3216900208a18bc836024697da2b6f715363196af",
+    "git_blob": "369453c041bd822803a6bc0843e9e7c99d9d46ba"
+  },
+  "before_record": "finding-003-supplemental-location.json",
+  "before_text": "At the same time, Psalms 89 distinguishes chastening from God's breaking His sworn commitment.",
+  "after_text": "At the same time, Psalms 89:30-37 distinguishes chastening from God's breaking His sworn commitment.",
+  "verification": "Actually inspected the one-line locator correction in its full exposition paragraph. Psalm 89:30\u201337 was independently read in preparatory-scripture-b.json; its conditional chastening and enduring sworn covenant directly support the bounded claim. The initial two-occurrence correction receipt remains preserved unchanged.",
+  "scripture_reading_evidence": [
+    "preparatory-scripture-b.json"
+  ]
+}

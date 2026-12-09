@@ -1,0 +1,389 @@
+[
+  {
+    "local_commit": "eb52eafa2327ecbb5ff318fbc8def1deb703e92a",
+    "local_parent": "d7c1d5a0aedb266734b08cc573d65a3f47197a37",
+    "base_tree": "d404756c213b7434fe916d6fbe2b6aff3b429ad5",
+    "tree": "a3c6296c9154c65a01b47c857b5cb304c9fd5dc6",
+    "message": "Record 2 Samuel 5–8 scope, ownership and acceptance boundary",
+    "files": [
+      {
+        "path": "docs/handoffs/00-coordination.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "e9ea938801671eb1eb75523f14e3fea1c59e6673",
+        "bytes": 293808
+      },
+      {
+        "path": "docs/qa/2-samuel-05-08/coordinator-ownership-before-editing.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "be39112ba2d56f336a5d58f4b386dd21b7b80965",
+        "bytes": 1401
+      },
+      {
+        "path": "docs/qa/2-samuel-05-08/ownership-before-editing.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "b26de6acb902f45fbcb5f59acf0cf0a3caa83b20",
+        "bytes": 1214
+      }
+    ],
+    "published": "e902536b668d54139a426613e87b076c74bf9e87",
+    "published_parent": "d7c1d5a0aedb266734b08cc573d65a3f47197a37"
+  },
+  {
+    "local_commit": "1b492690752eb139ba01cb37909f4ae5244779b6",
+    "local_parent": "eb52eafa2327ecbb5ff318fbc8def1deb703e92a",
+    "base_tree": "a3c6296c9154c65a01b47c857b5cb304c9fd5dc6",
+    "tree": "1113ef7821d50f821d9f906316f0904976eafc70",
+    "message": "Prepare bounded 2 Samuel 5–8 static and owner Chrome checks",
+    "files": [
+      {
+        "path": "docs/qa/2-samuel-05-08/capture-samuel-chart.mjs",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "63b639936e94b66ac506f92da3a89a69cd7efbfc",
+        "bytes": 7641
+      },
+      {
+        "path": "docs/qa/2-samuel-05-08/check-offline.mjs",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "fdecf5555ba1e332796792612e6003def89898c2",
+        "bytes": 24905
+      },
+      {
+        "path": "docs/qa/2-samuel-05-08/check-source-to-html.mjs",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "8f583f58ffb91382fd4dde4e8313201a328b034b",
+        "bytes": 9170
+      },
+      {
+        "path": "docs/qa/2-samuel-05-08/check-static-reader.mjs",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "870730fbfa933d47d146d7e68d35aa6ff17cdc1b",
+        "bytes": 9138
+      },
+      {
+        "path": "docs/qa/2-samuel-05-08/coordinator-evidence/qa-syntax-initial.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "a06314cb1f815c8328b63731c3154d7b7e545c69",
+        "bytes": 1674
+      },
+      {
+        "path": "docs/qa/2-samuel-05-08/qa-preparation.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "47af662f945d7b96dbc5e099cb9af79fc8f04706",
+        "bytes": 2024
+      },
+      {
+        "path": "docs/qa/2-samuel-05-08/run-macos-offline.mjs",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "e0c5b0394f33bb686c63fe6d9bb5111e601f0984",
+        "bytes": 14027
+      },
+      {
+        "path": "docs/qa/2-samuel-05-08/static-reader-parser.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "ff71670981acb22e1a13f1eb655ae29c8c0535af",
+        "bytes": 6958
+      },
+      {
+        "path": "docs/qa/2-samuel-05-08/verify-samuel-reader.mjs",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "acb5ec77c2fe0c7379d6f742aa15a04476664eec",
+        "bytes": 21084
+      }
+    ],
+    "published": "7dc8dc2f5ac66ba635aa6b4ab92ab073e61ba3ed",
+    "published_parent": "e902536b668d54139a426613e87b076c74bf9e87"
+  },
+  {
+    "local_commit": "419ce3252857f61b9424d0d68e511f181c922bbc",
+    "local_parents": [
+      "1b492690752eb139ba01cb37909f4ae5244779b6"
+    ],
+    "base_tree": "1113ef7821d50f821d9f906316f0904976eafc70",
+    "tree": "7a01931f7b5e85ae74a3fdb9d1a2f13e3325f849",
+    "message": "Preserve independent preflight and QA code review",
+    "files": [
+      {
+        "path": "docs/qa/2-samuel-05-08/MACOS-OFFLINE-VERIFICATION.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "0550ac5ac435db0657310a5a8da6f6e22559a25f",
+        "bytes": 4487
+      },
+      {
+        "path": "docs/qa/2-samuel-05-08/implementation-review/qa-initial/independent-code-review.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "24d933ecb9eea11ffca3437a3e973b35721878fc",
+        "bytes": 13272
+      },
+      {
+        "path": "docs/qa/2-samuel-05-08/implementation-review/qa-initial/ownership-before-review.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "6e63a039c6610b0c3fd18fdc2db070293c59ba7d",
+        "bytes": 604
+      },
+      {
+        "path": "docs/qa/2-samuel-05-08/implementation-review/qa-initial/snapshot.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "fc2b1238ead6ef7264d0706c958b747574d3655a",
+        "bytes": 2576
+      },
+      {
+        "path": "docs/qa/2-samuel-05-08/implementation-review/qa-initial/snapshot/docs/qa/2-samuel-05-08/capture-samuel-chart.mjs",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "63b639936e94b66ac506f92da3a89a69cd7efbfc",
+        "bytes": 7641
+      },
+      {
+        "path": "docs/qa/2-samuel-05-08/implementation-review/qa-initial/snapshot/docs/qa/2-samuel-05-08/check-offline.mjs",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "fdecf5555ba1e332796792612e6003def89898c2",
+        "bytes": 24905
+      },
+      {
+        "path": "docs/qa/2-samuel-05-08/implementation-review/qa-initial/snapshot/docs/qa/2-samuel-05-08/check-source-to-html.mjs",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "8f583f58ffb91382fd4dde4e8313201a328b034b",
+        "bytes": 9170
+      },
+      {
+        "path": "docs/qa/2-samuel-05-08/implementation-review/qa-initial/snapshot/docs/qa/2-samuel-05-08/check-static-reader.mjs",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "870730fbfa933d47d146d7e68d35aa6ff17cdc1b",
+        "bytes": 9138
+      },
+      {
+        "path": "docs/qa/2-samuel-05-08/implementation-review/qa-initial/snapshot/docs/qa/2-samuel-05-08/coordinator-ownership-before-editing.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "be39112ba2d56f336a5d58f4b386dd21b7b80965",
+        "bytes": 1401
+      },
+      {
+        "path": "docs/qa/2-samuel-05-08/implementation-review/qa-initial/snapshot/docs/qa/2-samuel-05-08/ownership-before-editing.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "b26de6acb902f45fbcb5f59acf0cf0a3caa83b20",
+        "bytes": 1214
+      },
+      {
+        "path": "docs/qa/2-samuel-05-08/implementation-review/qa-initial/snapshot/docs/qa/2-samuel-05-08/qa-preparation.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "47af662f945d7b96dbc5e099cb9af79fc8f04706",
+        "bytes": 2024
+      },
+      {
+        "path": "docs/qa/2-samuel-05-08/implementation-review/qa-initial/snapshot/docs/qa/2-samuel-05-08/run-macos-offline.mjs",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "e0c5b0394f33bb686c63fe6d9bb5111e601f0984",
+        "bytes": 14027
+      },
+      {
+        "path": "docs/qa/2-samuel-05-08/implementation-review/qa-initial/snapshot/docs/qa/2-samuel-05-08/static-reader-parser.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "ff71670981acb22e1a13f1eb655ae29c8c0535af",
+        "bytes": 6958
+      },
+      {
+        "path": "docs/qa/2-samuel-05-08/implementation-review/qa-initial/snapshot/docs/qa/2-samuel-05-08/verify-samuel-reader.mjs",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "acb5ec77c2fe0c7379d6f742aa15a04476664eec",
+        "bytes": 21084
+      },
+      {
+        "path": "docs/qa/2-samuel-05-08/implementation-review/qa-initial/syntax-and-provenance.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "c44af5c748daca822614a1870adba6f735821b06",
+        "bytes": 3898
+      },
+      {
+        "path": "docs/qa/2-samuel-05-08/startup/advertised-refs.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "2994cccbae8b9f2c13370dab6224f0247964a12a",
+        "bytes": 4702
+      },
+      {
+        "path": "docs/qa/2-samuel-05-08/startup/baseline-full-file-readback.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "c7f0f0a5bd4e0484eed8669fbd5589d688df9ee9",
+        "bytes": 794366
+      },
+      {
+        "path": "docs/qa/2-samuel-05-08/startup/branches.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "8469e1a7672ef4073937a7dd6383c0252eac176f",
+        "bytes": 20504
+      },
+      {
+        "path": "docs/qa/2-samuel-05-08/startup/instruction-reading.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "b2402af9b99b37d683b1578b38b47e278485b2f8",
+        "bytes": 4843
+      },
+      {
+        "path": "docs/qa/2-samuel-05-08/startup/live-main.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "efc2fa3f5c62807ebd057dd199b70a2f8635c922",
+        "bytes": 351
+      },
+      {
+        "path": "docs/qa/2-samuel-05-08/startup/local-worktrees.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "c0a2e696998ceefde1cafd80f088371f812e3746",
+        "bytes": 9280
+      },
+      {
+        "path": "docs/qa/2-samuel-05-08/startup/pr19.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "0c588f017be3e233ed12a673c154260008acd317",
+        "bytes": 24019
+      },
+      {
+        "path": "docs/qa/2-samuel-05-08/startup/prs_all.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "eb13d7bd6ed58bdbcdaa7722d296b7f497d5fa10",
+        "bytes": 245120
+      },
+      {
+        "path": "docs/qa/2-samuel-05-08/startup/prs_open.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "a198d16f6a37e99c6489c8692cafe7ebe3e6c0bd",
+        "bytes": 158
+      },
+      {
+        "path": "docs/qa/2-samuel-05-08/startup/recent-commits.txt",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "eae34819316ae6e85ff26b784423bdc9436ab9c8",
+        "bytes": 5923
+      },
+      {
+        "path": "docs/qa/2-samuel-05-08/startup/runtime-preflight.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "765f90807f637e06b96dbd769e6b8cad70674ce1",
+        "bytes": 7599
+      },
+      {
+        "path": "docs/qa/2-samuel-05-08/startup/summary.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "24ac7c30d9f8a92e09ea41a6862e4695460614b1",
+        "bytes": 1040
+      },
+      {
+        "path": "docs/qa/2-samuel-05-08/startup/team-instruction-reading.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "84810c722cb7382527106458aeab1186e669f2c1",
+        "bytes": 4955
+      }
+    ],
+    "published": "c517c9677bbfe2424b2f98b9ba6fad8afd435c71",
+    "published_parent": "7dc8dc2f5ac66ba635aa6b4ab92ab073e61ba3ed"
+  },
+  {
+    "local_commit": "9c800cba1032d2dd192cbb65cc6f691becfad9dd",
+    "local_parents": [
+      "419ce3252857f61b9424d0d68e511f181c922bbc"
+    ],
+    "base_tree": "7a01931f7b5e85ae74a3fdb9d1a2f13e3325f849",
+    "tree": "51a95c577ee9aac55713dcbb72f73fe73cd3a420",
+    "message": "Record complete branch inspection and preparation publication readback",
+    "files": [
+      {
+        "path": "docs/qa/2-samuel-05-08/implementation-review/preparation-publication/preparation-commit.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "5d4607853bdb30b66e414a64d08943aa46b496ce",
+        "bytes": 3344
+      },
+      {
+        "path": "docs/qa/2-samuel-05-08/implementation-review/preparation-publication/preparation-full-file-readback.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "9917eb2d1317b5ddc1f5daab4a50ee06d39ada04",
+        "bytes": 799068
+      },
+      {
+        "path": "docs/qa/2-samuel-05-08/implementation-review/preparation-publication/preparation-parent-commit.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "a2649dd9025a284cc5d605248cb9ab30b7d62009",
+        "bytes": 3346
+      },
+      {
+        "path": "docs/qa/2-samuel-05-08/implementation-review/preparation-publication/preparation-publication-review.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "51219ce595e613a62a04112d5bf068519dc7c0d9",
+        "bytes": 2367
+      },
+      {
+        "path": "docs/qa/2-samuel-05-08/implementation-review/preparation-publication/preparation-ref.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "b9e10f628c3f25fa8d0b6e0d3c1607c3952b64e0",
+        "bytes": 1598
+      },
+      {
+        "path": "docs/qa/2-samuel-05-08/implementation-review/preparation-publication/preparation-tree.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "134a8e5cf26be390c564767e4718a46cfc94b8ca",
+        "bytes": 1595810
+      },
+      {
+        "path": "docs/qa/2-samuel-05-08/startup/branch-content-inventory.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "5e3f2d1e97b55d7455dc29dab416a6dd87f63547",
+        "bytes": 35109
+      }
+    ],
+    "published": "46d7968ff0cd9ac6bff8564d960a62027afb27c4",
+    "published_parent": "c517c9677bbfe2424b2f98b9ba6fad8afd435c71"
+  },
+  {
+    "local_commit": "514f2eff1f8d11f64b103283ac2e3e559ce4d3dd",
+    "published_commit": "490647f65129e7903e637c9b1e7a3cdfae785a28",
+    "tree": "182d9952c4dbc514274ec9700ce8515ab6bf8571",
+    "parents": [
+      "46d7968ff0cd9ac6bff8564d960a62027afb27c4",
+      "8342058311a9c84a2572171a37e84a566e5279fc"
+    ],
+    "files": 10
+  }
+]

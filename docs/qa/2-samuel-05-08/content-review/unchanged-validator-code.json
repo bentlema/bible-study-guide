@@ -1,0 +1,29 @@
+{
+  "reviewer": "/root/content_review",
+  "verified_utc": "2026-12-09T14:18:54.144792+00:00",
+  "baseline": "d7c1d5a0aedb266734b08cc573d65a3f47197a37",
+  "source_commit": "27078008a3ee49231fcadaf75aa7c88121107834",
+  "execution_code": [
+    {
+      "path": "source/scripts/validate-pilot.mjs",
+      "bytes": 35160,
+      "sha256": "7570968a9635ed95c0386bcca1116672a3a670a9329fc4019c3267b072928c62",
+      "git_blob": "875d460d2803f919effd137461c8fbdabeea4268",
+      "identical_to_baseline": true
+    },
+    {
+      "path": "source/scripts/scripture.mjs",
+      "bytes": 1112,
+      "sha256": "d090114eecbec53138aaa3924ea74702c20856df59f349ff10689c2d0e6cf6b9",
+      "git_blob": "3b4d40cb71f3a3a05ebf796de0b67da5c027a8c8",
+      "identical_to_baseline": true
+    },
+    {
+      "path": "assets/app.js",
+      "bytes": 7180,
+      "sha256": "d1272a6f1bf2013af78d3c5514268b4c5cac4285f84e3f878beb4ae9e731068c",
+      "git_blob": "adbae2eb7d8abdfea4e4ebff378ba5e64a3ed3cb",
+      "identical_to_baseline": true
+    }
+  ]
+}

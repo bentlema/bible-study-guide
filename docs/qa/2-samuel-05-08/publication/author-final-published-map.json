@@ -1,0 +1,217 @@
+[
+  {
+    "local_commit": "da2d234261b74dae0a6c956dbd83d36704a6ee7b",
+    "local_parents": [
+      "d7c1d5a0aedb266734b08cc573d65a3f47197a37"
+    ],
+    "base_tree": "d404756c213b7434fe916d6fbe2b6aff3b429ad5",
+    "tree": "75042269a684fce0263198f8c6397e56955e87a4",
+    "message": "Record 2 Samuel 5–8 authorship ownership and scope",
+    "files": [
+      {
+        "path": "docs/handoffs/10-2-samuel.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "f88ccc2fc9a21048b9005eb9708c3de650334212",
+        "bytes": 25633
+      }
+    ],
+    "published": "b560fb99e7a4cd2c7634a7efb1e6cea3d2267804",
+    "published_parent": "d7c1d5a0aedb266734b08cc573d65a3f47197a37"
+  },
+  {
+    "local_commit": "cce4e6fc22b72bc10d1bed15b4ef50c343f7ceec",
+    "local_parents": [
+      "da2d234261b74dae0a6c956dbd83d36704a6ee7b"
+    ],
+    "base_tree": "75042269a684fce0263198f8c6397e56955e87a4",
+    "tree": "9746976ea5e26967d725bf67d67d0cf831b696ac",
+    "message": "Draft substantial 2 Samuel 5 study and complete verse map",
+    "files": [
+      {
+        "path": "source/2-samuel-chapters/05.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "ff088cd2353b724b5ef7447f5494b96876428a07",
+        "bytes": 22535
+      }
+    ],
+    "published": "ebcdbf6c0ccbd59cfe8026632ba57582db7d17c9",
+    "published_parent": "b560fb99e7a4cd2c7634a7efb1e6cea3d2267804"
+  },
+  {
+    "local_commit": "d1b0485d84715a2c2bee649211760c201f3b4207",
+    "local_parents": [
+      "cce4e6fc22b72bc10d1bed15b4ef50c343f7ceec"
+    ],
+    "base_tree": "9746976ea5e26967d725bf67d67d0cf831b696ac",
+    "tree": "b1519c2cc8aec02790714e77bc12ce36fa2ce62c",
+    "message": "Draft 2 Samuel 6 study on holy presence and ordered worship",
+    "files": [
+      {
+        "path": "source/2-samuel-chapters/06.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "800e399ce0513d40321f530cb439e0c73d97fb64",
+        "bytes": 22796
+      }
+    ],
+    "published": "79825f7f3c893215eee74a068f5cc516d0ce1f01",
+    "published_parent": "ebcdbf6c0ccbd59cfe8026632ba57582db7d17c9"
+  },
+  {
+    "local_commit": "82efdd6e2ed8efef9ff9752574e573d18ea5a4d3",
+    "local_parents": [
+      "d1b0485d84715a2c2bee649211760c201f3b4207"
+    ],
+    "base_tree": "b1519c2cc8aec02790714e77bc12ce36fa2ce62c",
+    "tree": "ca422ce968056891433a97a5a97fdabe14721841",
+    "message": "Draft 2 Samuel 7 covenant study with near and Messianic scopes",
+    "files": [
+      {
+        "path": "source/2-samuel-chapters/07.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "4e875d3ebcb6b45b5b5a893963bcd6fed40cd7c3",
+        "bytes": 29546
+      }
+    ],
+    "published": "97eb2ae87afbeb385a8935659cc260927df3108b",
+    "published_parent": "79825f7f3c893215eee74a068f5cc516d0ce1f01"
+  },
+  {
+    "local_commit": "dd86e048331b9e0ffb8fb32abb40c4b892f99059",
+    "local_parents": [
+      "82efdd6e2ed8efef9ff9752574e573d18ea5a4d3"
+    ],
+    "base_tree": "ca422ce968056891433a97a5a97fdabe14721841",
+    "tree": "fd73a0c37df4103d3e751989f76992f153592f74",
+    "message": "Clarify Michal childlessness and the KJV rearing notice",
+    "files": [
+      {
+        "path": "source/2-samuel-chapters/06.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "bc465237ee9219ff011afb242e13160c39a2c069",
+        "bytes": 23633
+      }
+    ],
+    "published": "2e1e4e338ad5724b1b17a6233e560a564797719e",
+    "published_parent": "97eb2ae87afbeb385a8935659cc260927df3108b"
+  },
+  {
+    "local_commit": "9b2788bf20dd8978307403a3b2f780bcc0dc63a1",
+    "local_parents": [
+      "dd86e048331b9e0ffb8fb32abb40c4b892f99059"
+    ],
+    "base_tree": "fd73a0c37df4103d3e751989f76992f153592f74",
+    "tree": "9d0b483060cdf4aa5dde918d42fd0c9b3257616f",
+    "message": "Tighten chapter 7 preceding-context and supporting passage locators",
+    "files": [
+      {
+        "path": "source/2-samuel-chapters/07.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "2a760a49f27258c02b8b23b7e43595c584c141e6",
+        "bytes": 29552
+      }
+    ],
+    "published": "0ce95f741d08630992a5917612de2c7d75ce07b6",
+    "published_parent": "2e1e4e338ad5724b1b17a6233e560a564797719e"
+  },
+  {
+    "local_commit": "9fcb2717ce11c66753eeb635044dbcf4111ff973",
+    "local_parents": [
+      "9b2788bf20dd8978307403a3b2f780bcc0dc63a1"
+    ],
+    "base_tree": "9d0b483060cdf4aa5dde918d42fd0c9b3257616f",
+    "tree": "9adcbed8f721526f70dae7ee3a2603c0d3725b1d",
+    "message": "Draft 2 Samuel 8 study with campaign parallels and royal justice",
+    "files": [
+      {
+        "path": "source/2-samuel-chapters/08.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "52f43d26f7a606d007974aeb4c252f9c77821bc7",
+        "bytes": 25392
+      }
+    ],
+    "published": "83d43e1cf1cb2ba7496537e2ce69f3451fad7353",
+    "published_parent": "0ce95f741d08630992a5917612de2c7d75ce07b6"
+  },
+  {
+    "local_commit": "e144ef54d4eb37d414e353b3df28a23f059efb31",
+    "local_parents": [
+      "9fcb2717ce11c66753eeb635044dbcf4111ff973"
+    ],
+    "base_tree": "9adcbed8f721526f70dae7ee3a2603c0d3725b1d",
+    "tree": "96c3bc94028ba06aa8a0a74eef5912caeda3777f",
+    "message": "Specify the read Psalm 89 scope for covenant discipline",
+    "files": [
+      {
+        "path": "source/2-samuel-chapters/07.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "369453c041bd822803a6bc0843e9e7c99d9d46ba",
+        "bytes": 29558
+      }
+    ],
+    "published": "a583be5133ed2b8a47aaae71059de5cfba6e0079",
+    "published_parent": "83d43e1cf1cb2ba7496537e2ce69f3451fad7353"
+  },
+  {
+    "local_commit": "27078008a3ee49231fcadaf75aa7c88121107834",
+    "local_parents": [
+      "e144ef54d4eb37d414e353b3df28a23f059efb31"
+    ],
+    "base_tree": "96c3bc94028ba06aa8a0a74eef5912caeda3777f",
+    "tree": "fb66b0e85a1c459b940b08b09b1366f676668260",
+    "message": "Complete 2 Samuel 5–8 source fragments and six-field handoff",
+    "files": [
+      {
+        "path": "docs/handoffs/10-2-samuel.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "d541d8fb7d0eb0e2961de0cd0a83d61f698b9720",
+        "bytes": 36069
+      },
+      {
+        "path": "source/data/2-samuel-audit-05-08.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "e4e2e323af06d5e8776da29e9bdd31b01f593b12",
+        "bytes": 41494
+      },
+      {
+        "path": "source/data/artwork-plan-2-samuel-05-08.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "e8f83f5711c6f68eb14363076a88ae548e2d1033",
+        "bytes": 10071
+      },
+      {
+        "path": "source/data/prophecy-2-samuel-05-08.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "c99c774b69ab9bb40a477a36b2c8d3b49a3c31af",
+        "bytes": 16501
+      },
+      {
+        "path": "source/data/research-2-samuel-05-08.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "d4f959a78882e5c3cbac8b2a3969e1b03010c154",
+        "bytes": 6584
+      },
+      {
+        "path": "source/data/visuals-2-samuel-05-08.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "5421dce02104bfe858cf7931464fdb9ef2b26967",
+        "bytes": 5209
+      }
+    ],
+    "published": "8342058311a9c84a2572171a37e84a566e5279fc",
+    "published_parent": "a583be5133ed2b8a47aaae71059de5cfba6e0079"
+  }
+]

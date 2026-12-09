@@ -1,0 +1,91 @@
+{
+  "date": "2026-12-09T14:05:01.172Z",
+  "reader": "/root/content_review",
+  "references": [
+    "1 Samuel 18:17-21",
+    "2 Samuel 21:7-9"
+  ],
+  "unique_verse_count": 8,
+  "inputs": [
+    {
+      "path": "source/data/TEXT-PCE.txt",
+      "bytes": 4492936,
+      "sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5"
+    },
+    {
+      "path": "assets/kjv-data.js",
+      "bytes": 4409101,
+      "sha256": "bb35796b232a41e23c8e323092873a45889063383ce5d44ebc70a34d4b20e26d"
+    },
+    {
+      "path": "assets/app.js",
+      "bytes": 7180,
+      "sha256": "d1272a6f1bf2013af78d3c5514268b4c5cac4285f84e3f878beb4ae9e731068c"
+    },
+    {
+      "path": "source/scripts/scripture.mjs",
+      "bytes": 1112,
+      "sha256": "d090114eecbec53138aaa3924ea74702c20856df59f349ff10689c2d0e6cf6b9"
+    }
+  ],
+  "entries": [
+    {
+      "reference": "1 Samuel 18:17-21",
+      "verses": [
+        {
+          "book": "1 Samuel",
+          "c": 18,
+          "v": 17,
+          "text": "And Saul said to David, Behold my elder daughter Merab, her will I give thee to wife: only be thou valiant for me, and fight the LORD’s battles. For Saul said, Let not mine hand be upon him, but let the hand of the Philistines be upon him."
+        },
+        {
+          "book": "1 Samuel",
+          "c": 18,
+          "v": 18,
+          "text": "And David said unto Saul, Who [am] I? and what [is] my life, [or] my father’s family in Israel, that I should be son in law to the king?"
+        },
+        {
+          "book": "1 Samuel",
+          "c": 18,
+          "v": 19,
+          "text": "But it came to pass at the time when Merab Saul’s daughter should have been given to David, that she was given unto Adriel the Meholathite to wife."
+        },
+        {
+          "book": "1 Samuel",
+          "c": 18,
+          "v": 20,
+          "text": "And Michal Saul’s daughter loved David: and they told Saul, and the thing pleased him."
+        },
+        {
+          "book": "1 Samuel",
+          "c": 18,
+          "v": 21,
+          "text": "And Saul said, I will give him her, that she may be a snare to him, and that the hand of the Philistines may be against him. Wherefore Saul said to David, Thou shalt this day be my son in law in [the one of] the twain."
+        }
+      ]
+    },
+    {
+      "reference": "2 Samuel 21:7-9",
+      "verses": [
+        {
+          "book": "2 Samuel",
+          "c": 21,
+          "v": 7,
+          "text": "But the king spared Mephibosheth, the son of Jonathan the son of Saul, because of the LORD’s oath that [was] between them, between David and Jonathan the son of Saul."
+        },
+        {
+          "book": "2 Samuel",
+          "c": 21,
+          "v": 8,
+          "text": "But the king took the two sons of Rizpah the daughter of Aiah, whom she bare unto Saul, Armoni and Mephibosheth; and the five sons of Michal the daughter of Saul, whom she brought up for Adriel the son of Barzillai the Meholathite:"
+        },
+        {
+          "book": "2 Samuel",
+          "c": 21,
+          "v": 9,
+          "text": "And he delivered them into the hands of the Gibeonites, and they hanged them in the hill before the LORD: and they fell [all] seven together, and were put to death in the days of harvest, in the first [days], in the beginning of barley harvest."
+        }
+      ]
+    }
+  ]
+}

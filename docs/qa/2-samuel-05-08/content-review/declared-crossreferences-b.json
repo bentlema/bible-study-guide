@@ -1,0 +1,691 @@
+{
+  "date": "2026-12-09T14:01:59.721Z",
+  "reader": "/root/content_review",
+  "references": [
+    "1 Kings 8:27",
+    "1 Kings 9:1-9",
+    "1 Kings 11:1-13",
+    "Psalms 89:3-4",
+    "Psalms 132:11-18",
+    "Isaiah 9:6-7",
+    "Isaiah 11:1-10",
+    "Jeremiah 33:14-26",
+    "Ezekiel 37:21-28",
+    "Hebrews 4:15",
+    "Revelation 19:11-16",
+    "Revelation 20:1-6",
+    "1 Thessalonians 4:13-18",
+    "Romans 11:25-29",
+    "2 Samuel 23:1-5"
+  ],
+  "unique_verse_count": 95,
+  "inputs": [
+    {
+      "path": "source/data/TEXT-PCE.txt",
+      "bytes": 4492936,
+      "sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5"
+    },
+    {
+      "path": "assets/kjv-data.js",
+      "bytes": 4409101,
+      "sha256": "bb35796b232a41e23c8e323092873a45889063383ce5d44ebc70a34d4b20e26d"
+    },
+    {
+      "path": "assets/app.js",
+      "bytes": 7180,
+      "sha256": "d1272a6f1bf2013af78d3c5514268b4c5cac4285f84e3f878beb4ae9e731068c"
+    },
+    {
+      "path": "source/scripts/scripture.mjs",
+      "bytes": 1112,
+      "sha256": "d090114eecbec53138aaa3924ea74702c20856df59f349ff10689c2d0e6cf6b9"
+    }
+  ],
+  "entries": [
+    {
+      "reference": "1 Kings 8:27",
+      "verses": [
+        {
+          "book": "1 Kings",
+          "c": 8,
+          "v": 27,
+          "text": "But will God indeed dwell on the earth? behold, the heaven and heaven of heavens cannot contain thee; how much less this house that I have builded?"
+        }
+      ]
+    },
+    {
+      "reference": "1 Kings 9:1-9",
+      "verses": [
+        {
+          "book": "1 Kings",
+          "c": 9,
+          "v": 1,
+          "text": "And it came to pass, when Solomon had finished the building of the house of the LORD, and the king’s house, and all Solomon’s desire which he was pleased to do,"
+        },
+        {
+          "book": "1 Kings",
+          "c": 9,
+          "v": 2,
+          "text": "That the LORD appeared to Solomon the second time, as he had appeared unto him at Gibeon."
+        },
+        {
+          "book": "1 Kings",
+          "c": 9,
+          "v": 3,
+          "text": "And the LORD said unto him, I have heard thy prayer and thy supplication, that thou hast made before me: I have hallowed this house, which thou hast built, to put my name there for ever; and mine eyes and mine heart shall be there perpetually."
+        },
+        {
+          "book": "1 Kings",
+          "c": 9,
+          "v": 4,
+          "text": "And if thou wilt walk before me, as David thy father walked, in integrity of heart, and in uprightness, to do according to all that I have commanded thee, [and] wilt keep my statutes and my judgments:"
+        },
+        {
+          "book": "1 Kings",
+          "c": 9,
+          "v": 5,
+          "text": "Then I will establish the throne of thy kingdom upon Israel for ever, as I promised to David thy father, saying, There shall not fail thee a man upon the throne of Israel."
+        },
+        {
+          "book": "1 Kings",
+          "c": 9,
+          "v": 6,
+          "text": "[But] if ye shall at all turn from following me, ye or your children, and will not keep my commandments [and] my statutes which I have set before you, but go and serve other gods, and worship them:"
+        },
+        {
+          "book": "1 Kings",
+          "c": 9,
+          "v": 7,
+          "text": "Then will I cut off Israel out of the land which I have given them; and this house, which I have hallowed for my name, will I cast out of my sight; and Israel shall be a proverb and a byword among all people:"
+        },
+        {
+          "book": "1 Kings",
+          "c": 9,
+          "v": 8,
+          "text": "And at this house, [which] is high, every one that passeth by it shall be astonished, and shall hiss; and they shall say, Why hath the LORD done thus unto this land, and to this house?"
+        },
+        {
+          "book": "1 Kings",
+          "c": 9,
+          "v": 9,
+          "text": "And they shall answer, Because they forsook the LORD their God, who brought forth their fathers out of the land of Egypt, and have taken hold upon other gods, and have worshipped them, and served them: therefore hath the LORD brought upon them all this evil."
+        }
+      ]
+    },
+    {
+      "reference": "1 Kings 11:1-13",
+      "verses": [
+        {
+          "book": "1 Kings",
+          "c": 11,
+          "v": 1,
+          "text": "But king Solomon loved many strange women, together with the daughter of Pharaoh, women of the Moabites, Ammonites, Edomites, Zidonians, [and] Hittites;"
+        },
+        {
+          "book": "1 Kings",
+          "c": 11,
+          "v": 2,
+          "text": "Of the nations [concerning] which the LORD said unto the children of Israel, Ye shall not go in to them, neither shall they come in unto you: [for] surely they will turn away your heart after their gods: Solomon clave unto these in love."
+        },
+        {
+          "book": "1 Kings",
+          "c": 11,
+          "v": 3,
+          "text": "And he had seven hundred wives, princesses, and three hundred concubines: and his wives turned away his heart."
+        },
+        {
+          "book": "1 Kings",
+          "c": 11,
+          "v": 4,
+          "text": "For it came to pass, when Solomon was old, [that] his wives turned away his heart after other gods: and his heart was not perfect with the LORD his God, as [was] the heart of David his father."
+        },
+        {
+          "book": "1 Kings",
+          "c": 11,
+          "v": 5,
+          "text": "For Solomon went after Ashtoreth the goddess of the Zidonians, and after Milcom the abomination of the Ammonites."
+        },
+        {
+          "book": "1 Kings",
+          "c": 11,
+          "v": 6,
+          "text": "And Solomon did evil in the sight of the LORD, and went not fully after the LORD, as [did] David his father."
+        },
+        {
+          "book": "1 Kings",
+          "c": 11,
+          "v": 7,
+          "text": "Then did Solomon build an high place for Chemosh, the abomination of Moab, in the hill that [is] before Jerusalem, and for Molech, the abomination of the children of Ammon."
+        },
+        {
+          "book": "1 Kings",
+          "c": 11,
+          "v": 8,
+          "text": "And likewise did he for all his strange wives, which burnt incense and sacrificed unto their gods."
+        },
+        {
+          "book": "1 Kings",
+          "c": 11,
+          "v": 9,
+          "text": "And the LORD was angry with Solomon, because his heart was turned from the LORD God of Israel, which had appeared unto him twice,"
+        },
+        {
+          "book": "1 Kings",
+          "c": 11,
+          "v": 10,
+          "text": "And had commanded him concerning this thing, that he should not go after other gods: but he kept not that which the LORD commanded."
+        },
+        {
+          "book": "1 Kings",
+          "c": 11,
+          "v": 11,
+          "text": "Wherefore the LORD said unto Solomon, Forasmuch as this is done of thee, and thou hast not kept my covenant and my statutes, which I have commanded thee, I will surely rend the kingdom from thee, and will give it to thy servant."
+        },
+        {
+          "book": "1 Kings",
+          "c": 11,
+          "v": 12,
+          "text": "Notwithstanding in thy days I will not do it for David thy father’s sake: [but] I will rend it out of the hand of thy son."
+        },
+        {
+          "book": "1 Kings",
+          "c": 11,
+          "v": 13,
+          "text": "Howbeit I will not rend away all the kingdom; [but] will give one tribe to thy son for David my servant’s sake, and for Jerusalem’s sake which I have chosen."
+        }
+      ]
+    },
+    {
+      "reference": "Psalms 89:3-4",
+      "verses": [
+        {
+          "book": "Psalms",
+          "c": 89,
+          "v": 3,
+          "text": "I have made a covenant with my chosen, I have sworn unto David my servant,"
+        },
+        {
+          "book": "Psalms",
+          "c": 89,
+          "v": 4,
+          "text": "Thy seed will I establish for ever, and build up thy throne to all generations. Selah."
+        }
+      ]
+    },
+    {
+      "reference": "Psalms 132:11-18",
+      "verses": [
+        {
+          "book": "Psalms",
+          "c": 132,
+          "v": 11,
+          "text": "The LORD hath sworn [in] truth unto David; he will not turn from it; Of the fruit of thy body will I set upon thy throne."
+        },
+        {
+          "book": "Psalms",
+          "c": 132,
+          "v": 12,
+          "text": "If thy children will keep my covenant and my testimony that I shall teach them, their children shall also sit upon thy throne for evermore."
+        },
+        {
+          "book": "Psalms",
+          "c": 132,
+          "v": 13,
+          "text": "For the LORD hath chosen Zion; he hath desired [it] for his habitation."
+        },
+        {
+          "book": "Psalms",
+          "c": 132,
+          "v": 14,
+          "text": "This [is] my rest for ever: here will I dwell; for I have desired it."
+        },
+        {
+          "book": "Psalms",
+          "c": 132,
+          "v": 15,
+          "text": "I will abundantly bless her provision: I will satisfy her poor with bread."
+        },
+        {
+          "book": "Psalms",
+          "c": 132,
+          "v": 16,
+          "text": "I will also clothe her priests with salvation: and her saints shall shout aloud for joy."
+        },
+        {
+          "book": "Psalms",
+          "c": 132,
+          "v": 17,
+          "text": "There will I make the horn of David to bud: I have ordained a lamp for mine anointed."
+        },
+        {
+          "book": "Psalms",
+          "c": 132,
+          "v": 18,
+          "text": "His enemies will I clothe with shame: but upon himself shall his crown flourish."
+        }
+      ]
+    },
+    {
+      "reference": "Isaiah 9:6-7",
+      "verses": [
+        {
+          "book": "Isaiah",
+          "c": 9,
+          "v": 6,
+          "text": "For unto us a child is born, unto us a son is given: and the government shall be upon his shoulder: and his name shall be called Wonderful, Counseller, The mighty God, The everlasting Father, The Prince of Peace."
+        },
+        {
+          "book": "Isaiah",
+          "c": 9,
+          "v": 7,
+          "text": "Of the increase of [his] government and peace [there shall be] no end, upon the throne of David, and upon his kingdom, to order it, and to establish it with judgment and with justice from henceforth even for ever. The zeal of the LORD of hosts will perform this."
+        }
+      ]
+    },
+    {
+      "reference": "Isaiah 11:1-10",
+      "verses": [
+        {
+          "book": "Isaiah",
+          "c": 11,
+          "v": 1,
+          "text": "And there shall come forth a rod out of the stem of Jesse, and a Branch shall grow out of his roots:"
+        },
+        {
+          "book": "Isaiah",
+          "c": 11,
+          "v": 2,
+          "text": "And the spirit of the LORD shall rest upon him, the spirit of wisdom and understanding, the spirit of counsel and might, the spirit of knowledge and of the fear of the LORD;"
+        },
+        {
+          "book": "Isaiah",
+          "c": 11,
+          "v": 3,
+          "text": "And shall make him of quick understanding in the fear of the LORD: and he shall not judge after the sight of his eyes, neither reprove after the hearing of his ears:"
+        },
+        {
+          "book": "Isaiah",
+          "c": 11,
+          "v": 4,
+          "text": "But with righteousness shall he judge the poor, and reprove with equity for the meek of the earth: and he shall smite the earth with the rod of his mouth, and with the breath of his lips shall he slay the wicked."
+        },
+        {
+          "book": "Isaiah",
+          "c": 11,
+          "v": 5,
+          "text": "And righteousness shall be the girdle of his loins, and faithfulness the girdle of his reins."
+        },
+        {
+          "book": "Isaiah",
+          "c": 11,
+          "v": 6,
+          "text": "The wolf also shall dwell with the lamb, and the leopard shall lie down with the kid; and the calf and the young lion and the fatling together; and a little child shall lead them."
+        },
+        {
+          "book": "Isaiah",
+          "c": 11,
+          "v": 7,
+          "text": "And the cow and the bear shall feed; their young ones shall lie down together: and the lion shall eat straw like the ox."
+        },
+        {
+          "book": "Isaiah",
+          "c": 11,
+          "v": 8,
+          "text": "And the sucking child shall play on the hole of the asp, and the weaned child shall put his hand on the cockatrice’ den."
+        },
+        {
+          "book": "Isaiah",
+          "c": 11,
+          "v": 9,
+          "text": "They shall not hurt nor destroy in all my holy mountain: for the earth shall be full of the knowledge of the LORD, as the waters cover the sea."
+        },
+        {
+          "book": "Isaiah",
+          "c": 11,
+          "v": 10,
+          "text": "And in that day there shall be a root of Jesse, which shall stand for an ensign of the people; to it shall the Gentiles seek: and his rest shall be glorious."
+        }
+      ]
+    },
+    {
+      "reference": "Jeremiah 33:14-26",
+      "verses": [
+        {
+          "book": "Jeremiah",
+          "c": 33,
+          "v": 14,
+          "text": "Behold, the days come, saith the LORD, that I will perform that good thing which I have promised unto the house of Israel and to the house of Judah."
+        },
+        {
+          "book": "Jeremiah",
+          "c": 33,
+          "v": 15,
+          "text": "In those days, and at that time, will I cause the Branch of righteousness to grow up unto David; and he shall execute judgment and righteousness in the land."
+        },
+        {
+          "book": "Jeremiah",
+          "c": 33,
+          "v": 16,
+          "text": "In those days shall Judah be saved, and Jerusalem shall dwell safely: and this [is the name] wherewith she shall be called, The LORD our righteousness."
+        },
+        {
+          "book": "Jeremiah",
+          "c": 33,
+          "v": 17,
+          "text": "For thus saith the LORD; David shall never want a man to sit upon the throne of the house of Israel;"
+        },
+        {
+          "book": "Jeremiah",
+          "c": 33,
+          "v": 18,
+          "text": "Neither shall the priests the Levites want a man before me to offer burnt offerings, and to kindle meat offerings, and to do sacrifice continually."
+        },
+        {
+          "book": "Jeremiah",
+          "c": 33,
+          "v": 19,
+          "text": "And the word of the LORD came unto Jeremiah, saying,"
+        },
+        {
+          "book": "Jeremiah",
+          "c": 33,
+          "v": 20,
+          "text": "Thus saith the LORD; If ye can break my covenant of the day, and my covenant of the night, and that there should not be day and night in their season;"
+        },
+        {
+          "book": "Jeremiah",
+          "c": 33,
+          "v": 21,
+          "text": "[Then] may also my covenant be broken with David my servant, that he should not have a son to reign upon his throne; and with the Levites the priests, my ministers."
+        },
+        {
+          "book": "Jeremiah",
+          "c": 33,
+          "v": 22,
+          "text": "As the host of heaven cannot be numbered, neither the sand of the sea measured: so will I multiply the seed of David my servant, and the Levites that minister unto me."
+        },
+        {
+          "book": "Jeremiah",
+          "c": 33,
+          "v": 23,
+          "text": "Moreover the word of the LORD came to Jeremiah, saying,"
+        },
+        {
+          "book": "Jeremiah",
+          "c": 33,
+          "v": 24,
+          "text": "Considerest thou not what this people have spoken, saying, The two families which the LORD hath chosen, he hath even cast them off? thus they have despised my people, that they should be no more a nation before them."
+        },
+        {
+          "book": "Jeremiah",
+          "c": 33,
+          "v": 25,
+          "text": "Thus saith the LORD; If my covenant [be] not with day and night, [and if] I have not appointed the ordinances of heaven and earth;"
+        },
+        {
+          "book": "Jeremiah",
+          "c": 33,
+          "v": 26,
+          "text": "Then will I cast away the seed of Jacob, and David my servant, [so] that I will not take [any] of his seed [to be] rulers over the seed of Abraham, Isaac, and Jacob: for I will cause their captivity to return, and have mercy on them."
+        }
+      ]
+    },
+    {
+      "reference": "Ezekiel 37:21-28",
+      "verses": [
+        {
+          "book": "Ezekiel",
+          "c": 37,
+          "v": 21,
+          "text": "And say unto them, Thus saith the Lord GOD; Behold, I will take the children of Israel from among the heathen, whither they be gone, and will gather them on every side, and bring them into their own land:"
+        },
+        {
+          "book": "Ezekiel",
+          "c": 37,
+          "v": 22,
+          "text": "And I will make them one nation in the land upon the mountains of Israel; and one king shall be king to them all: and they shall be no more two nations, neither shall they be divided into two kingdoms any more at all:"
+        },
+        {
+          "book": "Ezekiel",
+          "c": 37,
+          "v": 23,
+          "text": "Neither shall they defile themselves any more with their idols, nor with their detestable things, nor with any of their transgressions: but I will save them out of all their dwellingplaces, wherein they have sinned, and will cleanse them: so shall they be my people, and I will be their God."
+        },
+        {
+          "book": "Ezekiel",
+          "c": 37,
+          "v": 24,
+          "text": "And David my servant [shall be] king over them; and they all shall have one shepherd: they shall also walk in my judgments, and observe my statutes, and do them."
+        },
+        {
+          "book": "Ezekiel",
+          "c": 37,
+          "v": 25,
+          "text": "And they shall dwell in the land that I have given unto Jacob my servant, wherein your fathers have dwelt; and they shall dwell therein, [even] they, and their children, and their children’s children for ever: and my servant David [shall be] their prince for ever."
+        },
+        {
+          "book": "Ezekiel",
+          "c": 37,
+          "v": 26,
+          "text": "Moreover I will make a covenant of peace with them; it shall be an everlasting covenant with them: and I will place them, and multiply them, and will set my sanctuary in the midst of them for evermore."
+        },
+        {
+          "book": "Ezekiel",
+          "c": 37,
+          "v": 27,
+          "text": "My tabernacle also shall be with them: yea, I will be their God, and they shall be my people."
+        },
+        {
+          "book": "Ezekiel",
+          "c": 37,
+          "v": 28,
+          "text": "And the heathen shall know that I the LORD do sanctify Israel, when my sanctuary shall be in the midst of them for evermore."
+        }
+      ]
+    },
+    {
+      "reference": "Hebrews 4:15",
+      "verses": [
+        {
+          "book": "Hebrews",
+          "c": 4,
+          "v": 15,
+          "text": "For we have not an high priest which cannot be touched with the feeling of our infirmities; but was in all points tempted like as [we are, yet] without sin."
+        }
+      ]
+    },
+    {
+      "reference": "Revelation 19:11-16",
+      "verses": [
+        {
+          "book": "Revelation",
+          "c": 19,
+          "v": 11,
+          "text": "And I saw heaven opened, and behold a white horse; and he that sat upon him [was] called Faithful and True, and in righteousness he doth judge and make war."
+        },
+        {
+          "book": "Revelation",
+          "c": 19,
+          "v": 12,
+          "text": "His eyes [were] as a flame of fire, and on his head [were] many crowns; and he had a name written, that no man knew, but he himself."
+        },
+        {
+          "book": "Revelation",
+          "c": 19,
+          "v": 13,
+          "text": "And he [was] clothed with a vesture dipped in blood: and his name is called The Word of God."
+        },
+        {
+          "book": "Revelation",
+          "c": 19,
+          "v": 14,
+          "text": "And the armies [which were] in heaven followed him upon white horses, clothed in fine linen, white and clean."
+        },
+        {
+          "book": "Revelation",
+          "c": 19,
+          "v": 15,
+          "text": "And out of his mouth goeth a sharp sword, that with it he should smite the nations: and he shall rule them with a rod of iron: and he treadeth the winepress of the fierceness and wrath of Almighty God."
+        },
+        {
+          "book": "Revelation",
+          "c": 19,
+          "v": 16,
+          "text": "And he hath on [his] vesture and on his thigh a name written, KING OF KINGS, AND LORD OF LORDS."
+        }
+      ]
+    },
+    {
+      "reference": "Revelation 20:1-6",
+      "verses": [
+        {
+          "book": "Revelation",
+          "c": 20,
+          "v": 1,
+          "text": "And I saw an angel come down from heaven, having the key of the bottomless pit and a great chain in his hand."
+        },
+        {
+          "book": "Revelation",
+          "c": 20,
+          "v": 2,
+          "text": "And he laid hold on the dragon, that old serpent, which is the Devil, and Satan, and bound him a thousand years,"
+        },
+        {
+          "book": "Revelation",
+          "c": 20,
+          "v": 3,
+          "text": "And cast him into the bottomless pit, and shut him up, and set a seal upon him, that he should deceive the nations no more, till the thousand years should be fulfilled: and after that he must be loosed a little season."
+        },
+        {
+          "book": "Revelation",
+          "c": 20,
+          "v": 4,
+          "text": "And I saw thrones, and they sat upon them, and judgment was given unto them: and [I saw] the souls of them that were beheaded for the witness of Jesus, and for the word of God, and which had not worshipped the beast, neither his image, neither had received [his] mark upon their foreheads, or in their hands; and they lived and reigned with Christ a thousand years."
+        },
+        {
+          "book": "Revelation",
+          "c": 20,
+          "v": 5,
+          "text": "But the rest of the dead lived not again until the thousand years were finished. This [is] the first resurrection."
+        },
+        {
+          "book": "Revelation",
+          "c": 20,
+          "v": 6,
+          "text": "Blessed and holy [is] he that hath part in the first resurrection: on such the second death hath no power, but they shall be priests of God and of Christ, and shall reign with him a thousand years."
+        }
+      ]
+    },
+    {
+      "reference": "1 Thessalonians 4:13-18",
+      "verses": [
+        {
+          "book": "1 Thessalonians",
+          "c": 4,
+          "v": 13,
+          "text": "But I would not have you to be ignorant, brethren, concerning them which are asleep, that ye sorrow not, even as others which have no hope."
+        },
+        {
+          "book": "1 Thessalonians",
+          "c": 4,
+          "v": 14,
+          "text": "For if we believe that Jesus died and rose again, even so them also which sleep in Jesus will God bring with him."
+        },
+        {
+          "book": "1 Thessalonians",
+          "c": 4,
+          "v": 15,
+          "text": "For this we say unto you by the word of the Lord, that we which are alive [and] remain unto the coming of the Lord shall not prevent them which are asleep."
+        },
+        {
+          "book": "1 Thessalonians",
+          "c": 4,
+          "v": 16,
+          "text": "For the Lord himself shall descend from heaven with a shout, with the voice of the archangel, and with the trump of God: and the dead in Christ shall rise first:"
+        },
+        {
+          "book": "1 Thessalonians",
+          "c": 4,
+          "v": 17,
+          "text": "Then we which are alive [and] remain shall be caught up together with them in the clouds, to meet the Lord in the air: and so shall we ever be with the Lord."
+        },
+        {
+          "book": "1 Thessalonians",
+          "c": 4,
+          "v": 18,
+          "text": "Wherefore comfort one another with these words."
+        }
+      ]
+    },
+    {
+      "reference": "Romans 11:25-29",
+      "verses": [
+        {
+          "book": "Romans",
+          "c": 11,
+          "v": 25,
+          "text": "For I would not, brethren, that ye should be ignorant of this mystery, lest ye should be wise in your own conceits; that blindness in part is happened to Israel, until the fulness of the Gentiles be come in."
+        },
+        {
+          "book": "Romans",
+          "c": 11,
+          "v": 26,
+          "text": "And so all Israel shall be saved: as it is written, There shall come out of Sion the Deliverer, and shall turn away ungodliness from Jacob:"
+        },
+        {
+          "book": "Romans",
+          "c": 11,
+          "v": 27,
+          "text": "For this [is] my covenant unto them, when I shall take away their sins."
+        },
+        {
+          "book": "Romans",
+          "c": 11,
+          "v": 28,
+          "text": "As concerning the gospel, [they are] enemies for your sakes: but as touching the election, [they are] beloved for the fathers’ sakes."
+        },
+        {
+          "book": "Romans",
+          "c": 11,
+          "v": 29,
+          "text": "For the gifts and calling of God [are] without repentance."
+        }
+      ]
+    },
+    {
+      "reference": "2 Samuel 23:1-5",
+      "verses": [
+        {
+          "book": "2 Samuel",
+          "c": 23,
+          "v": 1,
+          "text": "Now these [be] the last words of David. David the son of Jesse said, and the man [who was] raised up on high, the anointed of the God of Jacob, and the sweet psalmist of Israel, said,"
+        },
+        {
+          "book": "2 Samuel",
+          "c": 23,
+          "v": 2,
+          "text": "The Spirit of the LORD spake by me, and his word [was] in my tongue."
+        },
+        {
+          "book": "2 Samuel",
+          "c": 23,
+          "v": 3,
+          "text": "The God of Israel said, the Rock of Israel spake to me, He that ruleth over men [must be] just, ruling in the fear of God."
+        },
+        {
+          "book": "2 Samuel",
+          "c": 23,
+          "v": 4,
+          "text": "And [he shall be] as the light of the morning, [when] the sun riseth, [even] a morning without clouds; [as] the tender grass [springing] out of the earth by clear shining after rain."
+        },
+        {
+          "book": "2 Samuel",
+          "c": 23,
+          "v": 5,
+          "text": "Although my house [be] not so with God; yet he hath made with me an everlasting covenant, ordered in all [things], and sure: for [this is] all my salvation, and all [my] desire, although he make [it] not to grow."
+        }
+      ]
+    }
+  ]
+}

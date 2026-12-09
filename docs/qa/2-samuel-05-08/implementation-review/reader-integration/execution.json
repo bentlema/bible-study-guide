@@ -1,0 +1,59 @@
+{
+  "reviewer": "/root/implementation_review",
+  "recorded_utc": "2026-12-09T14:27:22.719835+00:00",
+  "tested_head": "3eb13a7e0bdfd42f45f56c827a2662ae6bd3e7eb",
+  "tested_tree": "b4be47a3e4dd0a5959e6e55798ff6c3d6614521a",
+  "node_version": "v24.22.3",
+  "QA_RUNTIME_ROOT": "/opt/codex/runtimes/codex-primary-runtime/dependencies/node",
+  "commands": [
+    {
+      "name": "static-reader",
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "/workspace/scratch/bee9e653baae/implementation-review/reader-candidate/docs/qa/2-samuel-05-08/check-static-reader.mjs",
+        "--root",
+        "/workspace/scratch/bee9e653baae/implementation-review/reader-candidate",
+        "--baseline",
+        "/workspace/scratch/236973f7b4e1/publication-review/actual-main-checkout",
+        "--report",
+        "/workspace/scratch/bee9e653baae/implementation-review/reader-integration/static-reader.json"
+      ],
+      "returncode": 0,
+      "logs": [
+        {
+          "path": "/workspace/scratch/bee9e653baae/implementation-review/reader-integration/static-reader.stdout.txt",
+          "bytes": 175,
+          "sha256": "fe1e7870648b3eb5063ce7179a6fc2108660c3eca2dd6584cac186b4fa944081"
+        },
+        {
+          "path": "/workspace/scratch/bee9e653baae/implementation-review/reader-integration/static-reader.stderr.txt",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ]
+    },
+    {
+      "name": "html-review-tests",
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "--test",
+        "/workspace/scratch/bee9e653baae/implementation-review/reader-candidate/source/scripts/tests/html-review.test.mjs"
+      ],
+      "returncode": 1,
+      "logs": [
+        {
+          "path": "/workspace/scratch/bee9e653baae/implementation-review/reader-integration/html-review-tests.stdout.txt",
+          "bytes": 1549,
+          "sha256": "9ef9e5e75b7e82876fa322894d91cab60b0a2c2b5319e62a4f08790c7acacd71"
+        },
+        {
+          "path": "/workspace/scratch/bee9e653baae/implementation-review/reader-integration/html-review-tests.stderr.txt",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ]
+    }
+  ],
+  "worktree_status_after": "",
+  "browser_launched": false
+}
