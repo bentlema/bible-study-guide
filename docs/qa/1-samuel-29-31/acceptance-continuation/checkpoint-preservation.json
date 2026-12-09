@@ -1,0 +1,27 @@
+{
+  "operator": "/root",
+  "base": "f9ea625c76c51b108b8b6978c9229030e16f71b1",
+  "existing_files": 2120,
+  "unchanged_existing_files": 2118,
+  "deleted_existing_paths": [],
+  "changed_existing_paths": [
+    "docs/PROJECT-CONTEXT.md",
+    "docs/handoffs/00-coordination.md"
+  ],
+  "prior_complete_suffixes": [
+    {
+      "path": "docs/PROJECT-CONTEXT.md",
+      "prior_bytes": 103621,
+      "prior_sha256": "935dbeb0dc1194a7875f03832c66751c710f13263dcdf74d8e770a0d5d92d25a",
+      "exact_suffix": true
+    },
+    {
+      "path": "docs/handoffs/00-coordination.md",
+      "prior_bytes": 262368,
+      "prior_sha256": "06b134b3c0211deb7f51bf9e3a5305a5823e51272ed91146cbe3330a0e35d4b4",
+      "exact_suffix": true
+    }
+  ],
+  "all_other_existing_paths_unchanged": true,
+  "method": "Compute Git blob SHA-1 from each current file and compare with base Git blob; read old bytes for exact suffix comparisons. No rebuild or source/static/browser validation run."
+}

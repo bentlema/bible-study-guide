@@ -1,3 +1,27 @@
+# Accepted checkpoint — 1 Samuel 29–31 published reader
+
+December 8, 2026 (America/Boise). **Fresh 29–31 published-reader execution and independent evidence/screenshot acceptance passed.** The owner tested main `f9ea625c76c51b108b8b6978c9229030e16f71b1`, tree `7d2baf911223e68ffcdfa6ad024218943c6ba1a2`, using existing Google Chrome 158.0.8127.109, offline local files, fresh checkouts without rebuilding, and desktop 1440×1000 / mobile 390×844 viewports. Earlier publication/static work under PR #16 and 25–28 acceptance under PR #15 remain complete.
+
+Independent review verifies all 267 source/rendered studies, 31 Samuel routes / 810 verses, the 28↔29 boundary and stop at 31, counts/resources/errors/layout, shared 130% charts/panning and print-media dimensions. Every one of the 53 original PNGs was actually opened by separate visual reviewers; no blocking finding remains. Original captures and reports retain their exact observations and pending execution labels alongside the later acceptance. The public import preserves 66 exact files and three separately mapped privacy derivatives; originals are unchanged.
+
+`reader_runtime_accepted: true`; `milestone_complete: true`. The guide remains 267 working studies and separately 117 illustrated-release registrations. All nine accepted editorial files, the whole Samuel handoff, immutable KJV text, previous evidence and artwork/fonts/SVGs remain intact. Final acceptance-metadata main/tree/task/PR identities and exact runtime/static input carry-forward are recorded by the acceptance PR after publication. [Actual evidence, independent reviews and limits](qa/1-samuel-29-31/owner-run-acceptance/README.md).
+
+Separate teacher-series, planned artwork/charts/register entries, illustrated/PDF/release, deferred navigation, maps/Visual Bible, historical sources and private archive/restore gates remain unchanged. No physical-device, Safari, Firefox or PDF test is claimed. This task **pauses before 2 Samuel 1**. The next ready prompt assigns **2 Samuel 1–4 only and stops before 2 Samuel 5**; no next-book manuscript has begun. All preceding text is preserved below as an exact byte suffix; historical pending wording does not reopen this accepted milestone.
+
+---
+
+# Current acceptance continuation — 1 Samuel 29–31
+
+December 8, 2026 (America/Boise). **Publication, full published-file readback and fresh published static verification are complete** on main `f9ea625c76c51b108b8b6978c9229030e16f71b1`, tree `7d2baf911223e68ffcdfa6ad024218943c6ba1a2`, under [PR #16's final post-merge record](https://github.com/bentlema/bible-study-guide/pull/16). Earlier pending-publication language below is historical. The accepted nine editorial files remain unchanged, and the prior 25–28 milestone remains accepted.
+
+Only fresh 29–31 browser execution and independent evidence/screenshot acceptance remain. Current read-only discovery establishes no usable hosted browser engine: the existing Chromium launcher cannot execute its missing target. No download/install, denied-action retry or alternate routing was attempted. An independent review found no blocking defect in the complete existing Mac runner and four harnesses. Actual fresh sessions, screenshots and screenshot inspections remain zero; `reader_runtime_accepted: false` and `milestone_complete: false`.
+
+The separate `acceptance/1-samuel-29-31-owner-run` branch preserves the current inventory and eleven original post-merge receipts. Main stays fixed for the owner to run the exact published runner with existing Google Chrome. The [continuation record and ready command](qa/1-samuel-29-31/acceptance-continuation/README.md) identify the actual inputs and remaining review. The reader remains 267 working studies, all 31 Samuel studies and 810 canonical Samuel verses; illustrated registration remains separately 117.
+
+Preserve accepted source, Scripture, all original evidence and artwork/fonts/SVGs, every separate production/archive gate and the user's established theological framework. **Pause before 2 Samuel 1.** After actual acceptance, supply a ready-to-paste 2 Samuel 1–4 prompt with a stop before 2 Samuel 5; do not begin it in this task. All earlier project-context text follows unchanged.
+
+---
+
 # Current checkpoint · 1 Samuel 29–31 source and working reader
 
 December 8, 2026 (America/Boise). The preceding **1 Samuel 25–28 milestone is accepted** under PR #15's actual final post-merge record. Older pending wording below remains historical and does not reopen that work.

@@ -1,0 +1,38 @@
+{
+  "operator": "/root/reader_runtime",
+  "started_utc": "2026-12-09T01:26:58.927751+00:00",
+  "finished_utc": "2026-12-09T01:27:01.220411+00:00",
+  "args": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+    "/workspace/scratch/75409d1ae055/published/docs/qa/1-samuel-29-31/check-static-reader.mjs",
+    "--root",
+    "/workspace/scratch/75409d1ae055/published",
+    "--baseline",
+    "/workspace/scratch/75409d1ae055/repository",
+    "--report",
+    "/workspace/scratch/75409d1ae055/reader-audit/final-published/published-static-reader.json"
+  ],
+  "environment": {
+    "QA_RUNTIME_ROOT": "/opt/codex/runtimes/codex-primary-runtime/dependencies/node",
+    "QA_EXECUTION_OPERATOR": "/root/reader_runtime",
+    "GIT_OPTIONAL_LOCKS": "0"
+  },
+  "tested_head": "f9ea625c76c51b108b8b6978c9229030e16f71b1",
+  "tested_tree": "7d2baf911223e68ffcdfa6ad024218943c6ba1a2",
+  "baseline": "e4abee25425276934130b8d52f35c78c995d42f2",
+  "exit_code": 0,
+  "rebuilt": false,
+  "browser_launched": false,
+  "scripts": {
+    "check-static-reader.mjs": {
+      "bytes": 9014,
+      "sha256": "22d3202730bc21369328de93df5d2b848a4e0aa9b845061542766e1b4160b320",
+      "git_blob": "8f314765fda9bc7ac8399d025fd9f2972f33298d"
+    },
+    "static-reader-parser.py": {
+      "bytes": 6843,
+      "sha256": "36ab43ed2b978a240b860fe06ce0ee90d56001d1affff28ae5d367da432e425f",
+      "git_blob": "472f62ee503b25beb72fc20a9275b7178230bbb5"
+    }
+  }
+}

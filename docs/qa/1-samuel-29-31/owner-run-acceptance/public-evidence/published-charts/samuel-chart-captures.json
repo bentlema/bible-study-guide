@@ -1,0 +1,212 @@
+{
+  "script_author": "/root/reader_qa",
+  "execution_operator": "owner-run macOS verification",
+  "independent_review_status": "PENDING_SEPARATE_EVIDENCE_AND_SCREENSHOT_REVIEW",
+  "status": "PASS",
+  "tested_head": "f9ea625c76c51b108b8b6978c9229030e16f71b1",
+  "tested_tree": "7d2baf911223e68ffcdfa6ad024218943c6ba1a2",
+  "qa_script_sha256": "9e7513ac04ef7396a8522fc7b7a670f6942e9910bdbfe464c9dc3f4c34fc2185",
+  "method": "Actual local file in offline Google Chrome; initial and right-edge positions of the unchanged 1 Samuel outline. Right-edge scrolling is set programmatically for reproducible visual capture. Separate reader acceptance exercises actual keyboard panning.",
+  "input_sha256": {
+    "index.html": "66a2e1633762ed56ccc988d67a082a61a9bcc525ff17e5eaf76a18a73fa4aa81",
+    "assets/style.css": "990ded62b274ed9bf78801abd2380a0e16e95c2857981c1a1f957e07a61523fe",
+    "assets/app.js": "d1272a6f1bf2013af78d3c5514268b4c5cac4285f84e3f878beb4ae9e731068c",
+    "assets/outline-09-1-samuel.svg": "8f2c4c15864ea9d681561983fed37070dedfb88d6053902cb404b6783661a657"
+  },
+  "screenshots": [
+    {
+      "filename": "1-samuel-chart-initial-1440.png",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "position": "initial",
+      "sha256": "6d925e039404f2c41016fa4157ceaa81f78da92409cc606272efdd8051a35300",
+      "bytes": 133233
+    },
+    {
+      "filename": "1-samuel-chart-right-1440.png",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "position": "right",
+      "sha256": "d5c7ec9d04c23bafb50573110c28e2823e1594d357123f033e362f226dba04be",
+      "bytes": 122727
+    },
+    {
+      "filename": "1-samuel-chart-initial-390.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "position": "initial",
+      "sha256": "f050cd82fc76367fada217015c565546317aaf6c110d23b598b631046f4d1bcb",
+      "bytes": 78216
+    },
+    {
+      "filename": "1-samuel-chart-right-390.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "position": "right",
+      "sha256": "b4f048504b8a7509c54c5f884fba87e6b4d9294301126285e9978888884fb0a6",
+      "bytes": 74516
+    }
+  ],
+  "geometry": [
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "positions": [
+        {
+          "position": "initial",
+          "scroll_left": 0,
+          "client_width": 1146,
+          "scroll_width": 1360,
+          "frame_left": 282,
+          "frame_right": 1428,
+          "image_width": 1359.796875,
+          "image_height": 822.953125,
+          "viewport_width": 1440
+        },
+        {
+          "position": "right",
+          "scroll_left": 214,
+          "client_width": 1146,
+          "scroll_width": 1360,
+          "frame_left": 282,
+          "frame_right": 1428,
+          "image_width": 1359.796875,
+          "image_height": 822.953125,
+          "viewport_width": 1440
+        }
+      ]
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "positions": [
+        {
+          "position": "initial",
+          "scroll_left": 0,
+          "client_width": 366,
+          "scroll_width": 455,
+          "frame_left": 12,
+          "frame_right": 378,
+          "image_width": 455,
+          "image_height": 275.359375,
+          "viewport_width": 390
+        },
+        {
+          "position": "right",
+          "scroll_left": 89,
+          "client_width": 366,
+          "scroll_width": 455,
+          "frame_left": 12,
+          "frame_right": 378,
+          "image_width": 455,
+          "image_height": 275.359375,
+          "viewport_width": 390
+        }
+      ]
+    }
+  ],
+  "network_attempts": [],
+  "failed_requests": [],
+  "script_errors": [],
+  "console_errors": [],
+  "limitations": [
+    "Viewport screenshots only; no physical device, Safari, PDF, new artwork or deferred Visual Bible acceptance."
+  ],
+  "browser_version": "158.0.8127.109",
+  "browser_runtime": {
+    "protocolVersion": "1.3",
+    "product": "Chrome/158.0.8127.109",
+    "revision": "@6794c5eca2c577a2a8105e641fd90a474e3259ff",
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+    "jsVersion": "15.8.62.84"
+  },
+  "browser_product": "Google Chrome",
+  "platform": "darwin",
+  "capture_settlements": [
+    {
+      "filename": "1-samuel-chart-initial-1440.png",
+      "scroll_x": 0,
+      "scroll_y": 1212096,
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "images": [
+        {
+          "src": "assets/outline-09-1-samuel.svg",
+          "complete": true,
+          "natural_width": 248,
+          "natural_height": 150
+        }
+      ],
+      "font_status": "loaded"
+    },
+    {
+      "filename": "1-samuel-chart-right-1440.png",
+      "scroll_x": 0,
+      "scroll_y": 1212096,
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "images": [
+        {
+          "src": "assets/outline-09-1-samuel.svg",
+          "complete": true,
+          "natural_width": 248,
+          "natural_height": 150
+        }
+      ],
+      "font_status": "loaded"
+    },
+    {
+      "filename": "1-samuel-chart-initial-390.png",
+      "scroll_x": 0,
+      "scroll_y": 2412871,
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "images": [
+        {
+          "src": "assets/outline-09-1-samuel.svg",
+          "complete": true,
+          "natural_width": 248,
+          "natural_height": 150
+        }
+      ],
+      "font_status": "loaded"
+    },
+    {
+      "filename": "1-samuel-chart-right-390.png",
+      "scroll_x": 0,
+      "scroll_y": 2412871,
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "images": [
+        {
+          "src": "assets/outline-09-1-samuel.svg",
+          "complete": true,
+          "natural_width": 248,
+          "natural_height": 150
+        }
+      ],
+      "font_status": "loaded"
+    }
+  ],
+  "worktree_status_after_tests": ""
+}

@@ -1,0 +1,314 @@
+{
+  "schema": 1,
+  "status": "PASS_CODE_REVIEW_RUNTIME_UNEXECUTED",
+  "reviewer": "/root/acceptance_review",
+  "recorded_utc": "2026-12-09T03:56:15.414028+00:00",
+  "reviewed_commit": "f9ea625c76c51b108b8b6978c9229030e16f71b1",
+  "reviewed_tree": "7d2baf911223e68ffcdfa6ad024218943c6ba1a2",
+  "scope": "Independent review of the already published owner runner, all four executed component harnesses, relevant current instructions, and previous code-review evidence. This is not fresh browser execution, screenshot acceptance, a substantive manuscript review, or repeated static acceptance.",
+  "original_script_author": "/root/reader_qa (preceding conversation)",
+  "prior_independent_review": {
+    "path": "docs/qa/1-samuel-29-31/resumption/reader-audit/harness-continuity-code-review.json",
+    "reviewer": "/root/reader_runtime",
+    "status": "PASS_CODE_REVIEW_RUNTIME_UNEXECUTED",
+    "identity": {
+      "path": "docs/qa/1-samuel-29-31/resumption/reader-audit/harness-continuity-code-review.json",
+      "bytes": 4968,
+      "sha256": "9348a4d728d05825240261ecc32b8d42aeb3a99b98048422bf46abfeb4bab12e",
+      "git_blob": "c7cd295ffebbe8ca0fcbdb4f08b2585a523dfcd1"
+    }
+  },
+  "complete_execution_scripts_read": [
+    {
+      "path": "docs/qa/1-samuel-29-31/run-macos-offline.mjs",
+      "bytes": 14050,
+      "sha256": "de54c34ff686172f483af45b5baff3eaf6e4405a94efe053bc09e25b8485add5",
+      "git_blob": "69c626ebe43ac18ce72e2b7cdae8a7cac999ffab",
+      "read_scope": "complete source; independent code reading, no execution",
+      "matches_prior_independent_review_identity": true
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/check-source-to-html.mjs",
+      "bytes": 9183,
+      "sha256": "61c5f2f8782d25834e2cf9c65328ba1850e9349d9e940daecb85583dfef27fc2",
+      "git_blob": "d667a6111facbb080a0b724f313bf08d0b4cddcc",
+      "read_scope": "complete source; independent code reading, no execution",
+      "matches_prior_independent_review_identity": true
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/verify-samuel-reader.mjs",
+      "bytes": 19411,
+      "sha256": "c7810ad2aaf94b4a71c37957da66f3b4ed2d2274187519fa5896df5cb7273378",
+      "git_blob": "cf04af2c06a8bcd2164ca0b1fb2a40129449b82f",
+      "read_scope": "complete source; independent code reading, no execution",
+      "matches_prior_independent_review_identity": true
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/check-offline.mjs",
+      "bytes": 24636,
+      "sha256": "ef27799358e0ac37a2af341e11fd7acaba2b2a5e8e1f3d35ca1d243fbac9a0e7",
+      "git_blob": "a67dc3caaefbc4eaa0b0017686145b47c11c8518",
+      "read_scope": "complete source; independent code reading, no execution",
+      "matches_prior_independent_review_identity": true
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/capture-samuel-chart.mjs",
+      "bytes": 7661,
+      "sha256": "9e7513ac04ef7396a8522fc7b7a670f6942e9910bdbfe464c9dc3f4c34fc2185",
+      "git_blob": "5d02b3d09f5d2f4109b0f870d75177cab62a1764",
+      "read_scope": "complete source; independent code reading, no execution",
+      "matches_prior_independent_review_identity": true
+    }
+  ],
+  "complete_instruction_and_evidence_files_read": [
+    {
+      "path": "AGENTS.md",
+      "bytes": 8063,
+      "sha256": "ee23eab818a843ad971268c6dbcd88a5c9ce0a1556df9ca7d494021a7affff8c",
+      "git_blob": "9d2f0ce1ca11a6ac463791d07d56f46b9d229bda",
+      "read_scope": "complete"
+    },
+    {
+      "path": "docs/PILOT-VALIDATION.md",
+      "bytes": 11160,
+      "sha256": "336834259a2bf3d81e888c4ea792c717d470ce5fea9fd4491adc254b1ea5cf40",
+      "git_blob": "85e7b35fb6332d10d7b1a39e7d126d48edaa44a1",
+      "read_scope": "complete"
+    },
+    {
+      "path": "docs/handoffs/TEMPLATE.md",
+      "bytes": 3925,
+      "sha256": "a80d8b03348db339e9c55758d9419c879322bf19ac54b30f1dbca705f7967255",
+      "git_blob": "7115ec39a352b6cff129efaf9f5709159b861817",
+      "read_scope": "complete"
+    },
+    {
+      "path": "docs/handoffs/Bible-Study-Guide-After-1-Samuel-29-31-Review.txt",
+      "bytes": 6039,
+      "sha256": "49e5a2aa9fad114aa8e08690429f0f403e676a01fef22122f3f96f0f32171a50",
+      "git_blob": "c7f97da065ed2137f23ab2c4c3cdeb80e1539763",
+      "read_scope": "complete"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/MACOS-OFFLINE-VERIFICATION.md",
+      "bytes": 5893,
+      "sha256": "8cb5ac7e83b834aa700179c89f23aab06da98f4e4dcb351c6753a419e311d30a",
+      "git_blob": "120e127f457f14df7d9931adfdc4608842933965",
+      "read_scope": "complete"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/README.md",
+      "bytes": 2298,
+      "sha256": "df84c0ca6f276e6aa9a9738eec50eaea4ad0160115d3b132fc00031cbf11b7b3",
+      "git_blob": "50341c8133a80b0e85eeb44a6a49ab592bb3ce61",
+      "read_scope": "complete"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/resumption/reader-audit/harness-continuity-code-review.json",
+      "bytes": 4968,
+      "sha256": "9348a4d728d05825240261ecc32b8d42aeb3a99b98048422bf46abfeb4bab12e",
+      "git_blob": "c7cd295ffebbe8ca0fcbdb4f08b2585a523dfcd1",
+      "read_scope": "complete"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/harness-precision-verification.json",
+      "bytes": 1434,
+      "sha256": "ce9eca6e5ce115a31231a29dc7aa5aff2e862445af8eb6897aea7cd0e0b99f67",
+      "git_blob": "b0ea6cd3a788e8ed82873f40ae836fa20d1ec813",
+      "read_scope": "complete"
+    }
+  ],
+  "instruction_sections_read": [
+    {
+      "path": "docs/PROJECT-CONTEXT.md",
+      "bytes": 103621,
+      "sha256": "935dbeb0dc1194a7875f03832c66751c710f13263dcdf74d8e770a0d5d92d25a",
+      "git_blob": "5ec833f406277ab1c615263f7d79f7f31b55bcce",
+      "read_scope": "listed current or relevant sections only; no claim to read every retained historical paragraph",
+      "line_ranges": [
+        {
+          "start": 1,
+          "end": 36
+        },
+        {
+          "start": 405,
+          "end": 458
+        }
+      ]
+    },
+    {
+      "path": "docs/STATUS.md",
+      "bytes": 105946,
+      "sha256": "5fc94b71e86799d19c6b20ce50ed79059240c4e65afda0375b6b364be510e393",
+      "git_blob": "b8e878f164c95c4f25b20286fed298d4b6576502",
+      "read_scope": "listed current or relevant sections only; no claim to read every retained historical paragraph",
+      "line_ranges": [
+        {
+          "start": 1,
+          "end": 36
+        }
+      ]
+    },
+    {
+      "path": "docs/WORKFLOW.md",
+      "bytes": 64299,
+      "sha256": "2e23bad5ef52d9bacf5962440248bab5fcfe3f929629f4af668bf2071a824383",
+      "git_blob": "defbb1c92e8b79ed9e4dcddab3866b6d4c8af0e7",
+      "read_scope": "listed current or relevant sections only; no claim to read every retained historical paragraph",
+      "line_ranges": [
+        {
+          "start": 1,
+          "end": 18
+        },
+        {
+          "start": 296,
+          "end": 381
+        }
+      ]
+    },
+    {
+      "path": "docs/CHAPTER-EXPANSION-PRIORITY.md",
+      "bytes": 31716,
+      "sha256": "3ebaac5dd75e37a540837b600fe5e4ec479c5d7f25f9842d7e24809fb3e9f840",
+      "git_blob": "08483e3579a4acc8341ce8cf28a20598d0bcfab5",
+      "read_scope": "listed current or relevant sections only; no claim to read every retained historical paragraph",
+      "line_ranges": [
+        {
+          "start": 1,
+          "end": 18
+        },
+        {
+          "start": 171,
+          "end": 206
+        }
+      ]
+    },
+    {
+      "path": "source/PROJECT-PLAN.md",
+      "bytes": 48255,
+      "sha256": "f48391cd24873dba4aa1b54f0ee581edf18315ba8b1ba8608ea0eda8f94d82b5",
+      "git_blob": "38c23f22f74548c67c50414777e006bf7f948df7",
+      "read_scope": "listed current or relevant sections only; no claim to read every retained historical paragraph",
+      "line_ranges": [
+        {
+          "start": 1,
+          "end": 18
+        },
+        {
+          "start": 265,
+          "end": 303
+        }
+      ]
+    },
+    {
+      "path": "docs/PILOT-TEACHER-COMPARISON.md",
+      "bytes": 82933,
+      "sha256": "6852363ff2a7162ad4beae6ac45ec0c325832019aeec2cfd66cfb192d5d9a1be",
+      "git_blob": "e89030f2c6cea96e7b23570653b607ae44d43263",
+      "read_scope": "listed current or relevant sections only; no claim to read every retained historical paragraph",
+      "line_ranges": [
+        {
+          "start": 1,
+          "end": 28
+        },
+        {
+          "start": 198,
+          "end": 254
+        },
+        {
+          "start": 438,
+          "end": 448
+        }
+      ]
+    },
+    {
+      "path": "docs/handoffs/00-coordination.md",
+      "bytes": 262368,
+      "sha256": "06b134b3c0211deb7f51bf9e3a5305a5823e51272ed91146cbe3330a0e35d4b4",
+      "git_blob": "75c92c825bb2384fecceab276372d8a1f321f8fb",
+      "read_scope": "listed current or relevant sections only; no claim to read every retained historical paragraph",
+      "line_ranges": [
+        {
+          "start": 1,
+          "end": 58
+        }
+      ]
+    },
+    {
+      "path": "docs/handoffs/09-1-samuel.md",
+      "bytes": 96788,
+      "sha256": "841e947618c5accb09241dd37c7e36e3058a501b1c5215b9ce0cc30687ea0870",
+      "git_blob": "478449039dcf1e4bb382031cd0e286142530c2a9",
+      "read_scope": "listed current or relevant sections only; no claim to read every retained historical paragraph",
+      "line_ranges": [
+        {
+          "start": 1,
+          "end": 119
+        }
+      ]
+    }
+  ],
+  "reading_limit": "An earlier batched instruction read was truncated. The scope inventory intentionally credits only complete files or sections observed in full, including separately re-read current sections. Heading inventories were used to select relevant sections; file hashing is not represented as reading their complete contents.",
+  "findings": [],
+  "blocking_findings": 0,
+  "verified_by_code_reading": [
+    "Runner accepts the explicit published 40-character commit, requires its reachability from live origin/main, and verifies that the downloaded runner equals the committed runner bytes.",
+    "Fresh detached published and baseline checkouts use pinned baseline e4abee25425276934130b8d52f35c78c995d42f2; neither is rebuilt or edited.",
+    "Requires macOS, Node 24.x and an existing executable named Google Chrome; defaults to /Applications/Google Chrome.app/Contents/MacOS/Google Chrome, records actual executable hash and browser protocol identity/version, and enables the Chrome sandbox on macOS.",
+    "Copies the published package and lock outside checkouts and installs pinned dependencies with npm ci --ignore-scripts --no-audit --no-fund and PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD=1; no browser download or security-setting modification.",
+    "Four component checks use file URLs and offline browser contexts; route and general-document checks use desktop 1440x1000 and mobile 390x844 viewports.",
+    "All 267 registered source/rendered study texts are compared under documented whitespace and generated-element normalization by the native browser DOM parser.",
+    "All 31 Samuel study-to-complete-KJV-to-index routes are actually clicked at both viewports; complete modal and canonical-reader text is compared, 28-to-29 and 29-to-28 are clicked, and navigation stops at 31 with no 2 Samuel 1 study.",
+    "Both indexes, canonical count, source configuration, manifest, books, reading plan, runtime data and visible scope note distinguish 267 working studies, 117 illustrated-release studies, and 31 Samuel studies/chapters.",
+    "Seven HTML documents are checked for image loading, all five bundled font faces, browser/script/console/request errors and viewport width; all shared SVG placements are measured against 1.3 times the original geometry.",
+    "Keyboard panning, right-edge chart reach and frame bounds are checked separately; ordinary browser print-media SVG dimensions are compared with the clean preceding-main baseline.",
+    "Capture helpers wait for document.fonts.ready, ordinary decode of visible images and two animation frames. Samuel chart capture additionally recenters after decode.",
+    "Wrapper binds component report identities to exact published inputs and all final Git blobs/bytes, checks protected starting files and seven historical suffixes, and preserves immutable KJV SHA-256.",
+    "Failure stops wrapper progression and retains logs/evidence without alternate-browser retries; machine PASS remains explicitly pending separate provenance and every-screenshot review."
+  ],
+  "owner_command": {
+    "pinned_published_main": "f9ea625c76c51b108b8b6978c9229030e16f71b1",
+    "runner_url": "https://raw.githubusercontent.com/bentlema/bible-study-guide/f9ea625c76c51b108b8b6978c9229030e16f71b1/docs/qa/1-samuel-29-31/run-macos-offline.mjs",
+    "arguments": [
+      "f9ea625c76c51b108b8b6978c9229030e16f71b1",
+      "NEW_NONEXISTENT_OUTPUT_DIRECTORY",
+      "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
+    ],
+    "prerequisites": [
+      "macOS",
+      "Node.js 24.x",
+      "npm",
+      "Git",
+      "existing Google Chrome executable"
+    ],
+    "return_files": [
+      "Bible-Study-Guide-1-Samuel-29-31-offline-evidence.tar.gz",
+      "Bible-Study-Guide-1-Samuel-29-31-offline-evidence.tar.gz.sha256"
+    ],
+    "expected_success_status": "MACHINE_CHECKS_PASSED_REVIEW_PENDING"
+  },
+  "continuity": [
+    "PR #16 actual final post-merge record governs already completed publication and fresh static verification; older pre-merge pending wording does not reopen those gates.",
+    "PR #15 acceptance of 25-28 remains intact. The new runner or historical 25-28 execution does not establish new 29-31 runtime acceptance.",
+    "Original source author /root/author and separate content reviewer /root/content_review retain their identities and actual scope; accepted nine editorial files, immutable KJV, original findings and exact original evidence remain unchanged.",
+    "Independently inspect every actual returned PNG and exact provenance/report inputs. Do not preassign screenshot descriptions from earlier runs; preserve original discrepancies and use separate files for supplemental captures.",
+    "Keep separate artwork/chart/register/teacher-series/illustrated/PDF/release/deferred-navigation/map/Visual-Bible/historical-source/private-copy gates and stop before 2 Samuel 1."
+  ],
+  "execution": {
+    "browser_launches": 0,
+    "browser_sessions": 0,
+    "screenshots_produced": 0,
+    "screenshots_inspected": 0,
+    "browser_downloads": 0,
+    "package_installs": 0,
+    "denied_action_retries_or_reroutes": 0,
+    "source_or_static_acceptance_repeated": false
+  },
+  "reader_runtime_accepted": false,
+  "milestone_complete": false,
+  "limitations": [
+    "Code review establishes only inspected implementation coverage, not successful execution on the owner Mac.",
+    "No physical-device, Safari, Firefox, PDF, printed-page, new-artwork, theological or teacher-series acceptance.",
+    "The only file authored by this follow-up is this separate review receipt for the coordinator; no repository file was changed."
+  ]
+}

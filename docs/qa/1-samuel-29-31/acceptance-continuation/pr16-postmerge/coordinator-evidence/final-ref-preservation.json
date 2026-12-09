@@ -1,0 +1,46 @@
+{
+  "status": "PASS",
+  "observed_utc": "2026-12-09T01:27:35.002460+00:00",
+  "initial_refs": 55,
+  "final_refs": 56,
+  "expected_changed_refs": {
+    "HEAD": {
+      "before": "e4abee25425276934130b8d52f35c78c995d42f2",
+      "after": "f9ea625c76c51b108b8b6978c9229030e16f71b1"
+    },
+    "refs/heads/integration/1-samuel-29-31": {
+      "before": "e602ef30cf90d3d291f72b1d47bee1f5cbc9158c",
+      "after": "e96bdb865ca50e3e9443f2a47a148e6651ffe945"
+    },
+    "refs/heads/main": {
+      "before": "e4abee25425276934130b8d52f35c78c995d42f2",
+      "after": "f9ea625c76c51b108b8b6978c9229030e16f71b1"
+    }
+  },
+  "added_refs": {
+    "refs/pull/16/head": "e96bdb865ca50e3e9443f2a47a148e6651ffe945"
+  },
+  "removed_refs": [],
+  "all_other_initial_refs_unchanged": true,
+  "open_pull_requests": [],
+  "merged_pr_numbers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+  ],
+  "working_tree_inventory": "worktree /workspace/scratch/75409d1ae055/repository\nHEAD e4abee25425276934130b8d52f35c78c995d42f2\nbranch refs/heads/main\n\nworktree /workspace/scratch/75409d1ae055/checkpoint-1\nHEAD 81e2e687e2a0ba04ae2f3fd63cdf4c0a1851ef20\ndetached\n\nworktree /workspace/scratch/75409d1ae055/integration\nHEAD 7baa490d2338589a7655b4820ce45ff273beafd2\nbranch refs/heads/integration/1-samuel-29-31-resume\n\nworktree /workspace/scratch/75409d1ae055/published\nHEAD f9ea625c76c51b108b8b6978c9229030e16f71b1\ndetached\n\nworktree /workspace/scratch/75409d1ae055/published-task\nHEAD e96bdb865ca50e3e9443f2a47a148e6651ffe945\ndetached\n\n",
+  "historical_absent_worktree_repair_prune_recovery": false
+}

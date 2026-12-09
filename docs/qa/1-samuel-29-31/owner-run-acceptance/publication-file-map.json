@@ -1,0 +1,1116 @@
+{
+  "operator": "/root",
+  "method": "Copy all 69 semantic evidence files; preserve 66 exactly, including all 53 PNGs. Three separate public text derivatives replace only nine occurrences of the private owner run-directory prefix with <OWNER_RUN_DIRECTORY>. Original archive/extracted bytes remain untouched. Original summary hashes continue to name original bytes.",
+  "replacement": "<OWNER_RUN_DIRECTORY>",
+  "file_count": 69,
+  "png_count": 53,
+  "exact_copies": 66,
+  "derivatives": 3,
+  "substitutions": 9,
+  "files": [
+    {
+      "archive_path": "evidence/chart-captures.stdout.txt",
+      "public_path": "public-evidence/chart-captures.stdout.txt",
+      "original": {
+        "bytes": 84,
+        "sha256": "1a9c62c806bf27c45e76e61f6d685391711615cd9478040c90efbe5d5941332b",
+        "git_blob": "9639d69ebdc1418c06104be28dec8de771922fc2"
+      },
+      "public": {
+        "bytes": 84,
+        "sha256": "1a9c62c806bf27c45e76e61f6d685391711615cd9478040c90efbe5d5941332b",
+        "git_blob": "9639d69ebdc1418c06104be28dec8de771922fc2"
+      },
+      "exact_original_bytes": true,
+      "privacy_directory_prefix_substitutions": 0
+    },
+    {
+      "archive_path": "evidence/checkout-baseline.stdout.txt",
+      "public_path": "public-evidence/checkout-baseline.stdout.txt",
+      "original": {
+        "bytes": 101,
+        "sha256": "5dbcd5d8b7e64aa6db29b0e37d429086f49bd5fca2bb6bfa512da63c9e173be2",
+        "git_blob": "4f705d3be7202abf894fcc21ec0faf8b2b00f8f7"
+      },
+      "public": {
+        "bytes": 101,
+        "sha256": "5dbcd5d8b7e64aa6db29b0e37d429086f49bd5fca2bb6bfa512da63c9e173be2",
+        "git_blob": "4f705d3be7202abf894fcc21ec0faf8b2b00f8f7"
+      },
+      "exact_original_bytes": true,
+      "privacy_directory_prefix_substitutions": 0
+    },
+    {
+      "archive_path": "evidence/checkout-published.stdout.txt",
+      "public_path": "public-evidence/checkout-published.stdout.txt",
+      "original": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+      },
+      "public": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+      },
+      "exact_original_bytes": true,
+      "privacy_directory_prefix_substitutions": 0
+    },
+    {
+      "archive_path": "evidence/clone.stdout.txt",
+      "public_path": "public-evidence/clone.stdout.txt",
+      "original": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+      },
+      "public": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+      },
+      "exact_original_bytes": true,
+      "privacy_directory_prefix_substitutions": 0
+    },
+    {
+      "archive_path": "evidence/install-locked-packages.stdout.txt",
+      "public_path": "public-evidence/install-locked-packages.stdout.txt",
+      "original": {
+        "bytes": 25,
+        "sha256": "684aa959afe6e88c2ddd13a2920cd49cac88193b15def8b58f27cd58dcf4fcb1",
+        "git_blob": "da33368bb3afb8221e3b6263a54ba4b153b3abbd"
+      },
+      "public": {
+        "bytes": 25,
+        "sha256": "684aa959afe6e88c2ddd13a2920cd49cac88193b15def8b58f27cd58dcf4fcb1",
+        "git_blob": "da33368bb3afb8221e3b6263a54ba4b153b3abbd"
+      },
+      "exact_original_bytes": true,
+      "privacy_directory_prefix_substitutions": 0
+    },
+    {
+      "archive_path": "evidence/macos-run-summary.json",
+      "public_path": "public-evidence/macos-run-summary.json",
+      "original": {
+        "bytes": 14764,
+        "sha256": "9ec23efb0465e9ffa3846d81ad07f4b585d43e058bf448ef5dfaed9048f80ac5",
+        "git_blob": "d5d891c59e760e8368d3524c4a6fe288e2aed398"
+      },
+      "public": {
+        "bytes": 14764,
+        "sha256": "9ec23efb0465e9ffa3846d81ad07f4b585d43e058bf448ef5dfaed9048f80ac5",
+        "git_blob": "d5d891c59e760e8368d3524c4a6fe288e2aed398"
+      },
+      "exact_original_bytes": true,
+      "privacy_directory_prefix_substitutions": 0
+    },
+    {
+      "archive_path": "evidence/npm-version.stdout.txt",
+      "public_path": "public-evidence/npm-version.stdout.txt",
+      "original": {
+        "bytes": 8,
+        "sha256": "3dbc807e13de125e909bea5877613d5d67989a43fb8e982fd79ba0efa46ac952",
+        "git_blob": "a03dc570038e2febbac0068c431685df42df0176"
+      },
+      "public": {
+        "bytes": 8,
+        "sha256": "3dbc807e13de125e909bea5877613d5d67989a43fb8e982fd79ba0efa46ac952",
+        "git_blob": "a03dc570038e2febbac0068c431685df42df0176"
+      },
+      "exact_original_bytes": true,
+      "privacy_directory_prefix_substitutions": 0
+    },
+    {
+      "archive_path": "evidence/published-charts/1-samuel-chart-initial-1440.png",
+      "public_path": "public-evidence/published-charts/1-samuel-chart-initial-1440.png",
+      "original": {
+        "bytes": 133233,
+        "sha256": "6d925e039404f2c41016fa4157ceaa81f78da92409cc606272efdd8051a35300",
+        "git_blob": "8242518b75a5bfbd3ae2c5c9e2f6b5c5eb0516e8"
+      },
+      "public": {
+        "bytes": 133233,
+        "sha256": "6d925e039404f2c41016fa4157ceaa81f78da92409cc606272efdd8051a35300",
+        "git_blob": "8242518b75a5bfbd3ae2c5c9e2f6b5c5eb0516e8"
+      },
+      "exact_original_bytes": true,
+      "privacy_directory_prefix_substitutions": 0
+    },
+    {
+      "archive_path": "evidence/published-charts/1-samuel-chart-initial-390.png",
+      "public_path": "public-evidence/published-charts/1-samuel-chart-initial-390.png",
+      "original": {
+        "bytes": 78216,
+        "sha256": "f050cd82fc76367fada217015c565546317aaf6c110d23b598b631046f4d1bcb",
+        "git_blob": "c85a8fcb2b8870c826791fa920f6b6a451472092"
+      },
+      "public": {
+        "bytes": 78216,
+        "sha256": "f050cd82fc76367fada217015c565546317aaf6c110d23b598b631046f4d1bcb",
+        "git_blob": "c85a8fcb2b8870c826791fa920f6b6a451472092"
+      },
+      "exact_original_bytes": true,
+      "privacy_directory_prefix_substitutions": 0
+    },
+    {
+      "archive_path": "evidence/published-charts/1-samuel-chart-right-1440.png",
+      "public_path": "public-evidence/published-charts/1-samuel-chart-right-1440.png",
+      "original": {
+        "bytes": 122727,
+        "sha256": "d5c7ec9d04c23bafb50573110c28e2823e1594d357123f033e362f226dba04be",
+        "git_blob": "75a2d67c57d5f4c940f1b66230b9f02936a6b276"
+      },
+      "public": {
+        "bytes": 122727,
+        "sha256": "d5c7ec9d04c23bafb50573110c28e2823e1594d357123f033e362f226dba04be",
+        "git_blob": "75a2d67c57d5f4c940f1b66230b9f02936a6b276"
+      },
+      "exact_original_bytes": true,
+      "privacy_directory_prefix_substitutions": 0
+    },
+    {
+      "archive_path": "evidence/published-charts/1-samuel-chart-right-390.png",
+      "public_path": "public-evidence/published-charts/1-samuel-chart-right-390.png",
+      "original": {
+        "bytes": 74516,
+        "sha256": "b4f048504b8a7509c54c5f884fba87e6b4d9294301126285e9978888884fb0a6",
+        "git_blob": "36b7408273cdf27e7132a285cb4e0d286da91977"
+      },
+      "public": {
+        "bytes": 74516,
+        "sha256": "b4f048504b8a7509c54c5f884fba87e6b4d9294301126285e9978888884fb0a6",
+        "git_blob": "36b7408273cdf27e7132a285cb4e0d286da91977"
+      },
+      "exact_original_bytes": true,
+      "privacy_directory_prefix_substitutions": 0
+    },
+    {
+      "archive_path": "evidence/published-charts/samuel-chart-captures.json",
+      "public_path": "public-evidence/published-charts/samuel-chart-captures.json",
+      "original": {
+        "bytes": 6036,
+        "sha256": "d915bc09472bbbcf4d3da1af8edeb7ab5fb18cb670583a7d739b2863a1094744",
+        "git_blob": "674528bbb27ee751eaacd4fb01f80f9230e1d4fc"
+      },
+      "public": {
+        "bytes": 6036,
+        "sha256": "d915bc09472bbbcf4d3da1af8edeb7ab5fb18cb670583a7d739b2863a1094744",
+        "git_blob": "674528bbb27ee751eaacd4fb01f80f9230e1d4fc"
+      },
+      "exact_original_bytes": true,
+      "privacy_directory_prefix_substitutions": 0
+    },
+    {
+      "archive_path": "evidence/published-git-preservation.json",
+      "public_path": "public-evidence/published-git-preservation.json",
+      "original": {
+        "bytes": 1164243,
+        "sha256": "ea6da919d15ac94185a63b33b2d3cf7d3cde404e1e9254ba5ee649cce31ee21f",
+        "git_blob": "fe1f0f1c2c85e4560db52abf92171af2c00be7c4"
+      },
+      "public": {
+        "bytes": 1164243,
+        "sha256": "ea6da919d15ac94185a63b33b2d3cf7d3cde404e1e9254ba5ee649cce31ee21f",
+        "git_blob": "fe1f0f1c2c85e4560db52abf92171af2c00be7c4"
+      },
+      "exact_original_bytes": true,
+      "privacy_directory_prefix_substitutions": 0
+    },
+    {
+      "archive_path": "evidence/published-offline/Exodus-Study-desktop.png",
+      "public_path": "public-evidence/published-offline/Exodus-Study-desktop.png",
+      "original": {
+        "bytes": 820001,
+        "sha256": "88ed9637ff5cd4b267acaa68cb523a0a40ef9c91c2f3acceb715415e5f2aa242",
+        "git_blob": "0e4546a971ba7dcee61db2aa55c61f636f09e719"
+      },
+      "public": {
+        "bytes": 820001,
+        "sha256": "88ed9637ff5cd4b267acaa68cb523a0a40ef9c91c2f3acceb715415e5f2aa242",
+        "git_blob": "0e4546a971ba7dcee61db2aa55c61f636f09e719"
+      },
+      "exact_original_bytes": true,
+      "privacy_directory_prefix_substitutions": 0
+    },
+    {
+      "archive_path": "evidence/published-offline/Exodus-Study-mobile.png",
+      "public_path": "public-evidence/published-offline/Exodus-Study-mobile.png",
+      "original": {
+        "bytes": 69478,
+        "sha256": "a6b1f5c1b43d60395ad24b059dc0ff6bbb60f70935aa320b477149879ac13e6c",
+        "git_blob": "33f4a38e8d7fb01b25204e1a881170618fdb118b"
+      },
+      "public": {
+        "bytes": 69478,
+        "sha256": "a6b1f5c1b43d60395ad24b059dc0ff6bbb60f70935aa320b477149879ac13e6c",
+        "git_blob": "33f4a38e8d7fb01b25204e1a881170618fdb118b"
+      },
+      "exact_original_bytes": true,
+      "privacy_directory_prefix_substitutions": 0
+    },
+    {
+      "archive_path": "evidence/published-offline/Exodus-Study-reading-desktop.png",
+      "public_path": "public-evidence/published-offline/Exodus-Study-reading-desktop.png",
+      "original": {
+        "bytes": 1332704,
+        "sha256": "00d772582821da6b4c74135f6ef35d286b8eed99a365c6880f742b60945bc7bf",
+        "git_blob": "ea7a0b5d4448c9fbdb63da1cfb62d3f46030d8f3"
+      },
+      "public": {
+        "bytes": 1332704,
+        "sha256": "00d772582821da6b4c74135f6ef35d286b8eed99a365c6880f742b60945bc7bf",
+        "git_blob": "ea7a0b5d4448c9fbdb63da1cfb62d3f46030d8f3"
+      },
+      "exact_original_bytes": true,
+      "privacy_directory_prefix_substitutions": 0
+    },
+    {
+      "archive_path": "evidence/published-offline/Exodus-Study-reading-mobile.png",
+      "public_path": "public-evidence/published-offline/Exodus-Study-reading-mobile.png",
+      "original": {
+        "bytes": 189990,
+        "sha256": "f30feefdd21aa6914c60702bb0e6daec450bf3d6dcf03ceebbc2e9faafc981fd",
+        "git_blob": "ee709073318cf559fbf5151125e56337c748295b"
+      },
+      "public": {
+        "bytes": 189990,
+        "sha256": "f30feefdd21aa6914c60702bb0e6daec450bf3d6dcf03ceebbc2e9faafc981fd",
+        "git_blob": "ee709073318cf559fbf5151125e56337c748295b"
+      },
+      "exact_original_bytes": true,
+      "privacy_directory_prefix_substitutions": 0
+    },
+    {
+      "archive_path": "evidence/published-offline/Exodus-Study-scripture-desktop.png",
+      "public_path": "public-evidence/published-offline/Exodus-Study-scripture-desktop.png",
+      "original": {
+        "bytes": 273450,
+        "sha256": "e93a4715ffe42b7f5c3049b5b1fce2361c90dbddb0768b252a8221f0a8e1e4c2",
+        "git_blob": "2aa08724186aeb6f6a0b240bc965b3ddd791c2da"
+      },
+      "public": {
+        "bytes": 273450,
+        "sha256": "e93a4715ffe42b7f5c3049b5b1fce2361c90dbddb0768b252a8221f0a8e1e4c2",
+        "git_blob": "2aa08724186aeb6f6a0b240bc965b3ddd791c2da"
+      },
+      "exact_original_bytes": true,
+      "privacy_directory_prefix_substitutions": 0
+    },
+    {
+      "archive_path": "evidence/published-offline/Exodus-Study-scripture-mobile.png",
+      "public_path": "public-evidence/published-offline/Exodus-Study-scripture-mobile.png",
+      "original": {
+        "bytes": 89288,
+        "sha256": "f87f05bb5b4e57f03433a08cd92668261490a1ba6e2e034b7f15de7dd59a9ae7",
+        "git_blob": "9640bfd9ffc70a9d393c1c1dc9db67b5f0ef7092"
+      },
+      "public": {
+        "bytes": 89288,
+        "sha256": "f87f05bb5b4e57f03433a08cd92668261490a1ba6e2e034b7f15de7dd59a9ae7",
+        "git_blob": "9640bfd9ffc70a9d393c1c1dc9db67b5f0ef7092"
+      },
+      "exact_original_bytes": true,
+      "privacy_directory_prefix_substitutions": 0
+    },
+    {
+      "archive_path": "evidence/published-offline/Genesis-Study-desktop.png",
+      "public_path": "public-evidence/published-offline/Genesis-Study-desktop.png",
+      "original": {
+        "bytes": 891273,
+        "sha256": "fe257a4a272477ab320363a766e2b4bae0c6046cd37ba093301a54b8eeb1cd73",
+        "git_blob": "15bd8954ffe6acd4e83d42a0e60e7961b9159590"
+      },
+      "public": {
+        "bytes": 891273,
+        "sha256": "fe257a4a272477ab320363a766e2b4bae0c6046cd37ba093301a54b8eeb1cd73",
+        "git_blob": "15bd8954ffe6acd4e83d42a0e60e7961b9159590"
+      },
+      "exact_original_bytes": true,
+      "privacy_directory_prefix_substitutions": 0
+    },
+    {
+      "archive_path": "evidence/published-offline/Genesis-Study-mobile.png",
+      "public_path": "public-evidence/published-offline/Genesis-Study-mobile.png",
+      "original": {
+        "bytes": 74798,
+        "sha256": "af6b25c06238d45aba1a525e68434bacbf0c37d3d5410b457af822e1e6f2c5fb",
+        "git_blob": "3b89c545f7e6472ed84e7d89abdc95d640e8bf39"
+      },
+      "public": {
+        "bytes": 74798,
+        "sha256": "af6b25c06238d45aba1a525e68434bacbf0c37d3d5410b457af822e1e6f2c5fb",
+        "git_blob": "3b89c545f7e6472ed84e7d89abdc95d640e8bf39"
+      },
+      "exact_original_bytes": true,
+      "privacy_directory_prefix_substitutions": 0
+    },
+    {
+      "archive_path": "evidence/published-offline/Genesis-Study-reading-desktop.png",
+      "public_path": "public-evidence/published-offline/Genesis-Study-reading-desktop.png",
+      "original": {
+        "bytes": 1459140,
+        "sha256": "4e8e2455be354102b9555fdc281e122b237fc0bb8a0198b78755b5746e0b2acf",
+        "git_blob": "65514889f876f89d5f69ad63786052ba090e4b03"
+      },
+      "public": {
+        "bytes": 1459140,
+        "sha256": "4e8e2455be354102b9555fdc281e122b237fc0bb8a0198b78755b5746e0b2acf",
+        "git_blob": "65514889f876f89d5f69ad63786052ba090e4b03"
+      },
+      "exact_original_bytes": true,
+      "privacy_directory_prefix_substitutions": 0
+    },
+    {
+      "archive_path": "evidence/published-offline/Genesis-Study-reading-mobile.png",
+      "public_path": "public-evidence/published-offline/Genesis-Study-reading-mobile.png",
+      "original": {
+        "bytes": 195398,
+        "sha256": "ff56b11b4f40d9ca896bf723796327a97e5c66fb73e26053c28e80654cddfe81",
+        "git_blob": "1cc3ad2dbdc91c4d48a19dafcc47f3a8cbd93a2f"
+      },
+      "public": {
+        "bytes": 195398,
+        "sha256": "ff56b11b4f40d9ca896bf723796327a97e5c66fb73e26053c28e80654cddfe81",
+        "git_blob": "1cc3ad2dbdc91c4d48a19dafcc47f3a8cbd93a2f"
+      },
+      "exact_original_bytes": true,
+      "privacy_directory_prefix_substitutions": 0
+    },
+    {
+      "archive_path": "evidence/published-offline/Genesis-Study-scripture-desktop.png",
+      "public_path": "public-evidence/published-offline/Genesis-Study-scripture-desktop.png",
+      "original": {
+        "bytes": 273513,
+        "sha256": "286f78af39abee40d7767205605f46a31643e5936098f6aff3d11f5d5253ae8d",
+        "git_blob": "72cb5627a32538db929d3ef452ebe97863448e18"
+      },
+      "public": {
+        "bytes": 273513,
+        "sha256": "286f78af39abee40d7767205605f46a31643e5936098f6aff3d11f5d5253ae8d",
+        "git_blob": "72cb5627a32538db929d3ef452ebe97863448e18"
+      },
+      "exact_original_bytes": true,
+      "privacy_directory_prefix_substitutions": 0
+    },
+    {
+      "archive_path": "evidence/published-offline/Genesis-Study-scripture-mobile.png",
+      "public_path": "public-evidence/published-offline/Genesis-Study-scripture-mobile.png",
+      "original": {
+        "bytes": 89878,
+        "sha256": "d0aaa092fde8307e369a95f7634c5df1702306222db97e282406e110caa66e29",
+        "git_blob": "5b2ee0a78c56a798dd0789fcfa80e5ad9d3b62b9"
+      },
+      "public": {
+        "bytes": 89878,
+        "sha256": "d0aaa092fde8307e369a95f7634c5df1702306222db97e282406e110caa66e29",
+        "git_blob": "5b2ee0a78c56a798dd0789fcfa80e5ad9d3b62b9"
+      },
+      "exact_original_bytes": true,
+      "privacy_directory_prefix_substitutions": 0
+    },
+    {
+      "archive_path": "evidence/published-offline/KJV-Prophecy-Passages-desktop.png",
+      "public_path": "public-evidence/published-offline/KJV-Prophecy-Passages-desktop.png",
+      "original": {
+        "bytes": 153077,
+        "sha256": "89aa39e910606d7eedd08d396a4045e3b9b3e83856f3305ff38405f799df6cbd",
+        "git_blob": "5c10d8352aa6e2eb38f186e70ae26ca791a73710"
+      },
+      "public": {
+        "bytes": 153077,
+        "sha256": "89aa39e910606d7eedd08d396a4045e3b9b3e83856f3305ff38405f799df6cbd",
+        "git_blob": "5c10d8352aa6e2eb38f186e70ae26ca791a73710"
+      },
+      "exact_original_bytes": true,
+      "privacy_directory_prefix_substitutions": 0
+    },
+    {
+      "archive_path": "evidence/published-offline/KJV-Prophecy-Passages-mobile.png",
+      "public_path": "public-evidence/published-offline/KJV-Prophecy-Passages-mobile.png",
+      "original": {
+        "bytes": 88480,
+        "sha256": "837eb909d83cd3fdcc1095bf98214315038db51a6b122c004c67651d1f8971cf",
+        "git_blob": "0eec3b4d67193b2bac6ec396727e678783542739"
+      },
+      "public": {
+        "bytes": 88480,
+        "sha256": "837eb909d83cd3fdcc1095bf98214315038db51a6b122c004c67651d1f8971cf",
+        "git_blob": "0eec3b4d67193b2bac6ec396727e678783542739"
+      },
+      "exact_original_bytes": true,
+      "privacy_directory_prefix_substitutions": 0
+    },
+    {
+      "archive_path": "evidence/published-offline/Leviticus-Study-desktop.png",
+      "public_path": "public-evidence/published-offline/Leviticus-Study-desktop.png",
+      "original": {
+        "bytes": 835871,
+        "sha256": "948fc7805a1c8a2f1b9f900cd23efdad340ade3db9470470c7eeb08d684892c6",
+        "git_blob": "29efce95d0d4735e7f7cffd57dad5648ab316083"
+      },
+      "public": {
+        "bytes": 835871,
+        "sha256": "948fc7805a1c8a2f1b9f900cd23efdad340ade3db9470470c7eeb08d684892c6",
+        "git_blob": "29efce95d0d4735e7f7cffd57dad5648ab316083"
+      },
+      "exact_original_bytes": true,
+      "privacy_directory_prefix_substitutions": 0
+    },
+    {
+      "archive_path": "evidence/published-offline/Leviticus-Study-mobile.png",
+      "public_path": "public-evidence/published-offline/Leviticus-Study-mobile.png",
+      "original": {
+        "bytes": 71471,
+        "sha256": "a983c0bcbc71b18aca582e140783038ec37f57ff17d7deb1938d4c4e2f3d8346",
+        "git_blob": "741d672297228bb2bda0fbc8994bb9e2631c6673"
+      },
+      "public": {
+        "bytes": 71471,
+        "sha256": "a983c0bcbc71b18aca582e140783038ec37f57ff17d7deb1938d4c4e2f3d8346",
+        "git_blob": "741d672297228bb2bda0fbc8994bb9e2631c6673"
+      },
+      "exact_original_bytes": true,
+      "privacy_directory_prefix_substitutions": 0
+    },
+    {
+      "archive_path": "evidence/published-offline/Leviticus-Study-reading-desktop.png",
+      "public_path": "public-evidence/published-offline/Leviticus-Study-reading-desktop.png",
+      "original": {
+        "bytes": 1365470,
+        "sha256": "c1cc23bc2f7e464d82a1b5f59ad490e091e00fa70c3210fde6baac9c4230cc45",
+        "git_blob": "977f8ad0152a0010c7a36cb00275f83926ca3c0c"
+      },
+      "public": {
+        "bytes": 1365470,
+        "sha256": "c1cc23bc2f7e464d82a1b5f59ad490e091e00fa70c3210fde6baac9c4230cc45",
+        "git_blob": "977f8ad0152a0010c7a36cb00275f83926ca3c0c"
+      },
+      "exact_original_bytes": true,
+      "privacy_directory_prefix_substitutions": 0
+    },
+    {
+      "archive_path": "evidence/published-offline/Leviticus-Study-reading-mobile.png",
+      "public_path": "public-evidence/published-offline/Leviticus-Study-reading-mobile.png",
+      "original": {
+        "bytes": 190862,
+        "sha256": "c46d1e2b805b598a235fe8ab2d5348a159552312734cc797ae8845558cbeabbc",
+        "git_blob": "b848e5026e50c0a375be377b9f331647aaa4ddfe"
+      },
+      "public": {
+        "bytes": 190862,
+        "sha256": "c46d1e2b805b598a235fe8ab2d5348a159552312734cc797ae8845558cbeabbc",
+        "git_blob": "b848e5026e50c0a375be377b9f331647aaa4ddfe"
+      },
+      "exact_original_bytes": true,
+      "privacy_directory_prefix_substitutions": 0
+    },
+    {
+      "archive_path": "evidence/published-offline/Leviticus-Study-scripture-desktop.png",
+      "public_path": "public-evidence/published-offline/Leviticus-Study-scripture-desktop.png",
+      "original": {
+        "bytes": 273566,
+        "sha256": "3e205fa6407f323b5d344c69d0cab3b938a3dd247577dc0b386485feafc34c4a",
+        "git_blob": "c3c73949bf55e455d62b9318dbf26123324f93ae"
+      },
+      "public": {
+        "bytes": 273566,
+        "sha256": "3e205fa6407f323b5d344c69d0cab3b938a3dd247577dc0b386485feafc34c4a",
+        "git_blob": "c3c73949bf55e455d62b9318dbf26123324f93ae"
+      },
+      "exact_original_bytes": true,
+      "privacy_directory_prefix_substitutions": 0
+    },
+    {
+      "archive_path": "evidence/published-offline/Leviticus-Study-scripture-mobile.png",
+      "public_path": "public-evidence/published-offline/Leviticus-Study-scripture-mobile.png",
+      "original": {
+        "bytes": 89288,
+        "sha256": "f87f05bb5b4e57f03433a08cd92668261490a1ba6e2e034b7f15de7dd59a9ae7",
+        "git_blob": "9640bfd9ffc70a9d393c1c1dc9db67b5f0ef7092"
+      },
+      "public": {
+        "bytes": 89288,
+        "sha256": "f87f05bb5b4e57f03433a08cd92668261490a1ba6e2e034b7f15de7dd59a9ae7",
+        "git_blob": "9640bfd9ffc70a9d393c1c1dc9db67b5f0ef7092"
+      },
+      "exact_original_bytes": true,
+      "privacy_directory_prefix_substitutions": 0
+    },
+    {
+      "archive_path": "evidence/published-offline/Leviticus-Visual-Atlas-desktop.png",
+      "public_path": "public-evidence/published-offline/Leviticus-Visual-Atlas-desktop.png",
+      "original": {
+        "bytes": 926789,
+        "sha256": "17f4d6897e487fe8c64a5e4e81685104406158d80fb27dc4229c18dea4561384",
+        "git_blob": "743d0c28dcc50b615855f9682aeae6072576a91b"
+      },
+      "public": {
+        "bytes": 926789,
+        "sha256": "17f4d6897e487fe8c64a5e4e81685104406158d80fb27dc4229c18dea4561384",
+        "git_blob": "743d0c28dcc50b615855f9682aeae6072576a91b"
+      },
+      "exact_original_bytes": true,
+      "privacy_directory_prefix_substitutions": 0
+    },
+    {
+      "archive_path": "evidence/published-offline/Leviticus-Visual-Atlas-mobile.png",
+      "public_path": "public-evidence/published-offline/Leviticus-Visual-Atlas-mobile.png",
+      "original": {
+        "bytes": 215201,
+        "sha256": "bcf7bc29275a5e376c41d9b992cc0bea9cdf37c4c81ae244996d94c44b7021ba",
+        "git_blob": "5f8a245b2103802f78db803cf348f4b32071b414"
+      },
+      "public": {
+        "bytes": 215201,
+        "sha256": "bcf7bc29275a5e376c41d9b992cc0bea9cdf37c4c81ae244996d94c44b7021ba",
+        "git_blob": "5f8a245b2103802f78db803cf348f4b32071b414"
+      },
+      "exact_original_bytes": true,
+      "privacy_directory_prefix_substitutions": 0
+    },
+    {
+      "archive_path": "evidence/published-offline/README-commands-mobile.png",
+      "public_path": "public-evidence/published-offline/README-commands-mobile.png",
+      "original": {
+        "bytes": 110208,
+        "sha256": "72422a7c8441bee81af7b265ce64e1b6d58276607911ec5166235e0f009b90d0",
+        "git_blob": "c8cab0501d8f852a761530be73e23cffeb105205"
+      },
+      "public": {
+        "bytes": 110208,
+        "sha256": "72422a7c8441bee81af7b265ce64e1b6d58276607911ec5166235e0f009b90d0",
+        "git_blob": "c8cab0501d8f852a761530be73e23cffeb105205"
+      },
+      "exact_original_bytes": true,
+      "privacy_directory_prefix_substitutions": 0
+    },
+    {
+      "archive_path": "evidence/published-offline/README-desktop.png",
+      "public_path": "public-evidence/published-offline/README-desktop.png",
+      "original": {
+        "bytes": 218706,
+        "sha256": "216926635f46df75ce26878d6617b6af906252d4bfe516ba85733db6f68c3c12",
+        "git_blob": "39b86ed35075484cbc8dd8660c3eb09a92a2511e"
+      },
+      "public": {
+        "bytes": 218706,
+        "sha256": "216926635f46df75ce26878d6617b6af906252d4bfe516ba85733db6f68c3c12",
+        "git_blob": "39b86ed35075484cbc8dd8660c3eb09a92a2511e"
+      },
+      "exact_original_bytes": true,
+      "privacy_directory_prefix_substitutions": 0
+    },
+    {
+      "archive_path": "evidence/published-offline/README-mobile.png",
+      "public_path": "public-evidence/published-offline/README-mobile.png",
+      "original": {
+        "bytes": 102913,
+        "sha256": "0f7f7e5f1cbe913fd449a2c01000c8ea86a36671c4a2a82b01e2c2afbf56ac8f",
+        "git_blob": "b6ffc4a95385bd2d4d24fd81b88c69ad7210416f"
+      },
+      "public": {
+        "bytes": 102913,
+        "sha256": "0f7f7e5f1cbe913fd449a2c01000c8ea86a36671c4a2a82b01e2c2afbf56ac8f",
+        "git_blob": "b6ffc4a95385bd2d4d24fd81b88c69ad7210416f"
+      },
+      "exact_original_bytes": true,
+      "privacy_directory_prefix_substitutions": 0
+    },
+    {
+      "archive_path": "evidence/published-offline/index-desktop.png",
+      "public_path": "public-evidence/published-offline/index-desktop.png",
+      "original": {
+        "bytes": 190402,
+        "sha256": "2f2c6c0ab2d8c768be3d17587df611a00228622c3bbb1cec8c4f5cba33edf536",
+        "git_blob": "65409a6e909b60d12ad8ab42cca4ba9c88867fce"
+      },
+      "public": {
+        "bytes": 190402,
+        "sha256": "2f2c6c0ab2d8c768be3d17587df611a00228622c3bbb1cec8c4f5cba33edf536",
+        "git_blob": "65409a6e909b60d12ad8ab42cca4ba9c88867fce"
+      },
+      "exact_original_bytes": true,
+      "privacy_directory_prefix_substitutions": 0
+    },
+    {
+      "archive_path": "evidence/published-offline/index-mobile.png",
+      "public_path": "public-evidence/published-offline/index-mobile.png",
+      "original": {
+        "bytes": 49442,
+        "sha256": "9b7c95d045c65da7f79e35e681943756e01e3c186a9e515cf578bb6bfafce92e",
+        "git_blob": "d8ee4af067c560d903703d2554ab182352287d96"
+      },
+      "public": {
+        "bytes": 49442,
+        "sha256": "9b7c95d045c65da7f79e35e681943756e01e3c186a9e515cf578bb6bfafce92e",
+        "git_blob": "d8ee4af067c560d903703d2554ab182352287d96"
+      },
+      "exact_original_bytes": true,
+      "privacy_directory_prefix_substitutions": 0
+    },
+    {
+      "archive_path": "evidence/published-offline/index-reading-desktop.png",
+      "public_path": "public-evidence/published-offline/index-reading-desktop.png",
+      "original": {
+        "bytes": 1457955,
+        "sha256": "ca967818416ef2970a4a6227457dd96afc789f91e1433a1ac55ac1eabcd2626a",
+        "git_blob": "b15cd1e7a03376b89dde13e4605ebf7d62715250"
+      },
+      "public": {
+        "bytes": 1457955,
+        "sha256": "ca967818416ef2970a4a6227457dd96afc789f91e1433a1ac55ac1eabcd2626a",
+        "git_blob": "b15cd1e7a03376b89dde13e4605ebf7d62715250"
+      },
+      "exact_original_bytes": true,
+      "privacy_directory_prefix_substitutions": 0
+    },
+    {
+      "archive_path": "evidence/published-offline/index-reading-mobile.png",
+      "public_path": "public-evidence/published-offline/index-reading-mobile.png",
+      "original": {
+        "bytes": 195410,
+        "sha256": "84fa97243633e3dd153c98da364a6aef27dd756eb43b89c33c792dae186f4d3f",
+        "git_blob": "69dc4e1065d412e85f4d5262b2240f309df44e4e"
+      },
+      "public": {
+        "bytes": 195410,
+        "sha256": "84fa97243633e3dd153c98da364a6aef27dd756eb43b89c33c792dae186f4d3f",
+        "git_blob": "69dc4e1065d412e85f4d5262b2240f309df44e4e"
+      },
+      "exact_original_bytes": true,
+      "privacy_directory_prefix_substitutions": 0
+    },
+    {
+      "archive_path": "evidence/published-offline/index-scripture-desktop.png",
+      "public_path": "public-evidence/published-offline/index-scripture-desktop.png",
+      "original": {
+        "bytes": 273891,
+        "sha256": "0793ab26e05a5966ae2e4df524ac5178afde94a3dad762186be2bfaf8843bf8f",
+        "git_blob": "d4102e4c25682aac41f2e7268435f0e03da6c02c"
+      },
+      "public": {
+        "bytes": 273891,
+        "sha256": "0793ab26e05a5966ae2e4df524ac5178afde94a3dad762186be2bfaf8843bf8f",
+        "git_blob": "d4102e4c25682aac41f2e7268435f0e03da6c02c"
+      },
+      "exact_original_bytes": true,
+      "privacy_directory_prefix_substitutions": 0
+    },
+    {
+      "archive_path": "evidence/published-offline/index-scripture-mobile.png",
+      "public_path": "public-evidence/published-offline/index-scripture-mobile.png",
+      "original": {
+        "bytes": 88944,
+        "sha256": "e66462fc1f8854c598592f25c0e3c03c8b2ce056b02fdd784ef2b10e1cf4db3b",
+        "git_blob": "6d2953c14eeef24729b39b968702b1b47e624e21"
+      },
+      "public": {
+        "bytes": 88944,
+        "sha256": "e66462fc1f8854c598592f25c0e3c03c8b2ce056b02fdd784ef2b10e1cf4db3b",
+        "git_blob": "6d2953c14eeef24729b39b968702b1b47e624e21"
+      },
+      "exact_original_bytes": true,
+      "privacy_directory_prefix_substitutions": 0
+    },
+    {
+      "archive_path": "evidence/published-offline/offline-report.json",
+      "public_path": "public-evidence/published-offline/offline-report.json",
+      "original": {
+        "bytes": 36410,
+        "sha256": "9f67d45b932d6b14488d6e1a2b68fd84a44ecab5e476c5c9a455567a0405ff2a",
+        "git_blob": "85076e939bd18a7ccfbb7d2f4b37aeb9a7e35e17"
+      },
+      "public": {
+        "bytes": 36109,
+        "sha256": "030eef051c54904a8204ad5d754816b1a0bf477cb019c785b78c11ef9241c10e",
+        "git_blob": "a79ab206471551b6b8b387e95db9b19222a886f3"
+      },
+      "exact_original_bytes": false,
+      "privacy_directory_prefix_substitutions": 7
+    },
+    {
+      "archive_path": "evidence/published-runtime-input-identities.json",
+      "public_path": "public-evidence/published-runtime-input-identities.json",
+      "original": {
+        "bytes": 145712,
+        "sha256": "209f6bd13505de51edf9cd233b473ad175a2f571b7d8da1670cf26ef02bc0151",
+        "git_blob": "91593e5f28139e0df949d6a2bd1e2168285b1e78"
+      },
+      "public": {
+        "bytes": 145712,
+        "sha256": "209f6bd13505de51edf9cd233b473ad175a2f571b7d8da1670cf26ef02bc0151",
+        "git_blob": "91593e5f28139e0df949d6a2bd1e2168285b1e78"
+      },
+      "exact_original_bytes": true,
+      "privacy_directory_prefix_substitutions": 0
+    },
+    {
+      "archive_path": "evidence/published-samuel/1-samuel-29-kjv-1440.png",
+      "public_path": "public-evidence/published-samuel/1-samuel-29-kjv-1440.png",
+      "original": {
+        "bytes": 262171,
+        "sha256": "de1e39b6cd81188ef127ae75ba53dbecae0fa286b43c1318614ff0079edd86b2",
+        "git_blob": "059578048798462bfb3d198f1a92bce14c77dedf"
+      },
+      "public": {
+        "bytes": 262171,
+        "sha256": "de1e39b6cd81188ef127ae75ba53dbecae0fa286b43c1318614ff0079edd86b2",
+        "git_blob": "059578048798462bfb3d198f1a92bce14c77dedf"
+      },
+      "exact_original_bytes": true,
+      "privacy_directory_prefix_substitutions": 0
+    },
+    {
+      "archive_path": "evidence/published-samuel/1-samuel-29-kjv-390.png",
+      "public_path": "public-evidence/published-samuel/1-samuel-29-kjv-390.png",
+      "original": {
+        "bytes": 80503,
+        "sha256": "1f07b319955a3398c43bc13968077eff79fda521e714a98ae5535adb5ef098f2",
+        "git_blob": "72032ea5b800eee2672ac53472b7ed7fb7dd65cb"
+      },
+      "public": {
+        "bytes": 80503,
+        "sha256": "1f07b319955a3398c43bc13968077eff79fda521e714a98ae5535adb5ef098f2",
+        "git_blob": "72032ea5b800eee2672ac53472b7ed7fb7dd65cb"
+      },
+      "exact_original_bytes": true,
+      "privacy_directory_prefix_substitutions": 0
+    },
+    {
+      "archive_path": "evidence/published-samuel/1-samuel-30-kjv-1440.png",
+      "public_path": "public-evidence/published-samuel/1-samuel-30-kjv-1440.png",
+      "original": {
+        "bytes": 250428,
+        "sha256": "d291e959f54099e5b7ba1ddaa066e5f08b9da7e4c0e6428622d3000112e7f7a9",
+        "git_blob": "a18f72fcc1ebf865df7c339ba8a2d1df10abbd93"
+      },
+      "public": {
+        "bytes": 250428,
+        "sha256": "d291e959f54099e5b7ba1ddaa066e5f08b9da7e4c0e6428622d3000112e7f7a9",
+        "git_blob": "a18f72fcc1ebf865df7c339ba8a2d1df10abbd93"
+      },
+      "exact_original_bytes": true,
+      "privacy_directory_prefix_substitutions": 0
+    },
+    {
+      "archive_path": "evidence/published-samuel/1-samuel-30-kjv-390.png",
+      "public_path": "public-evidence/published-samuel/1-samuel-30-kjv-390.png",
+      "original": {
+        "bytes": 82836,
+        "sha256": "761213e2a0f8a1244b244cdd5d0004580473ca517a66fadd52d01ecba6198a4e",
+        "git_blob": "9aedb06855537da320653acfd733e2b472a6f6a4"
+      },
+      "public": {
+        "bytes": 82836,
+        "sha256": "761213e2a0f8a1244b244cdd5d0004580473ca517a66fadd52d01ecba6198a4e",
+        "git_blob": "9aedb06855537da320653acfd733e2b472a6f6a4"
+      },
+      "exact_original_bytes": true,
+      "privacy_directory_prefix_substitutions": 0
+    },
+    {
+      "archive_path": "evidence/published-samuel/1-samuel-31-kjv-1440.png",
+      "public_path": "public-evidence/published-samuel/1-samuel-31-kjv-1440.png",
+      "original": {
+        "bytes": 257909,
+        "sha256": "4e358a95fdb9b16e73e82c8d43b914ecba50b19360bc0bdb6f1c476d3972522c",
+        "git_blob": "1e630cbccfe595ebff45352a6fd8dfd63c763665"
+      },
+      "public": {
+        "bytes": 257909,
+        "sha256": "4e358a95fdb9b16e73e82c8d43b914ecba50b19360bc0bdb6f1c476d3972522c",
+        "git_blob": "1e630cbccfe595ebff45352a6fd8dfd63c763665"
+      },
+      "exact_original_bytes": true,
+      "privacy_directory_prefix_substitutions": 0
+    },
+    {
+      "archive_path": "evidence/published-samuel/1-samuel-31-kjv-390.png",
+      "public_path": "public-evidence/published-samuel/1-samuel-31-kjv-390.png",
+      "original": {
+        "bytes": 86022,
+        "sha256": "ba0ab2c7b0dbe2f2c0af5261373017cdf2e482d4d4e83443f253999e42e30b00",
+        "git_blob": "b6e3329fb819f9af5bd23b9a5af377788b60559c"
+      },
+      "public": {
+        "bytes": 86022,
+        "sha256": "ba0ab2c7b0dbe2f2c0af5261373017cdf2e482d4d4e83443f253999e42e30b00",
+        "git_blob": "b6e3329fb819f9af5bd23b9a5af377788b60559c"
+      },
+      "exact_original_bytes": true,
+      "privacy_directory_prefix_substitutions": 0
+    },
+    {
+      "archive_path": "evidence/published-samuel/1-samuel-chapter-28-1440.png",
+      "public_path": "public-evidence/published-samuel/1-samuel-chapter-28-1440.png",
+      "original": {
+        "bytes": 217507,
+        "sha256": "c60df2960993b8a0f68072c20d05e60ed23b7036ef138ceadf6a678b5dd16a9f",
+        "git_blob": "006ef557339a0c85c99eb622865506c33c58493f"
+      },
+      "public": {
+        "bytes": 217507,
+        "sha256": "c60df2960993b8a0f68072c20d05e60ed23b7036ef138ceadf6a678b5dd16a9f",
+        "git_blob": "006ef557339a0c85c99eb622865506c33c58493f"
+      },
+      "exact_original_bytes": true,
+      "privacy_directory_prefix_substitutions": 0
+    },
+    {
+      "archive_path": "evidence/published-samuel/1-samuel-chapter-28-390.png",
+      "public_path": "public-evidence/published-samuel/1-samuel-chapter-28-390.png",
+      "original": {
+        "bytes": 78032,
+        "sha256": "cb268815fc87717264ce21e9c878aa7032fc16214a673b4b5ca07fdd99b43ef6",
+        "git_blob": "5d22271e436fba16463d2f63b1b683b315bb80de"
+      },
+      "public": {
+        "bytes": 78032,
+        "sha256": "cb268815fc87717264ce21e9c878aa7032fc16214a673b4b5ca07fdd99b43ef6",
+        "git_blob": "5d22271e436fba16463d2f63b1b683b315bb80de"
+      },
+      "exact_original_bytes": true,
+      "privacy_directory_prefix_substitutions": 0
+    },
+    {
+      "archive_path": "evidence/published-samuel/1-samuel-chapter-29-1440.png",
+      "public_path": "public-evidence/published-samuel/1-samuel-chapter-29-1440.png",
+      "original": {
+        "bytes": 198320,
+        "sha256": "718d7c3c3d1499177d68c5fcc1294f5c33e5e5666cdfbc32850a0a000dd7f681",
+        "git_blob": "a5dca90e0907ef2b402d079a4a486aabbcb6467a"
+      },
+      "public": {
+        "bytes": 198320,
+        "sha256": "718d7c3c3d1499177d68c5fcc1294f5c33e5e5666cdfbc32850a0a000dd7f681",
+        "git_blob": "a5dca90e0907ef2b402d079a4a486aabbcb6467a"
+      },
+      "exact_original_bytes": true,
+      "privacy_directory_prefix_substitutions": 0
+    },
+    {
+      "archive_path": "evidence/published-samuel/1-samuel-chapter-29-390.png",
+      "public_path": "public-evidence/published-samuel/1-samuel-chapter-29-390.png",
+      "original": {
+        "bytes": 72936,
+        "sha256": "8e5159c19471358a0eb9a7368a7d9ca73ac0352c015b876f72453886fa5ec099",
+        "git_blob": "97cc21a93b7596a18e9946d780f85c6eaabe1dc0"
+      },
+      "public": {
+        "bytes": 72936,
+        "sha256": "8e5159c19471358a0eb9a7368a7d9ca73ac0352c015b876f72453886fa5ec099",
+        "git_blob": "97cc21a93b7596a18e9946d780f85c6eaabe1dc0"
+      },
+      "exact_original_bytes": true,
+      "privacy_directory_prefix_substitutions": 0
+    },
+    {
+      "archive_path": "evidence/published-samuel/1-samuel-chapter-30-1440.png",
+      "public_path": "public-evidence/published-samuel/1-samuel-chapter-30-1440.png",
+      "original": {
+        "bytes": 200631,
+        "sha256": "32eff4fc258667c0d2f7779b9de3677c146a22b91f8d765394817291a8f0f5d0",
+        "git_blob": "44c76d5075143e73b1848b694d3e7be2f34f0276"
+      },
+      "public": {
+        "bytes": 200631,
+        "sha256": "32eff4fc258667c0d2f7779b9de3677c146a22b91f8d765394817291a8f0f5d0",
+        "git_blob": "44c76d5075143e73b1848b694d3e7be2f34f0276"
+      },
+      "exact_original_bytes": true,
+      "privacy_directory_prefix_substitutions": 0
+    },
+    {
+      "archive_path": "evidence/published-samuel/1-samuel-chapter-30-390.png",
+      "public_path": "public-evidence/published-samuel/1-samuel-chapter-30-390.png",
+      "original": {
+        "bytes": 75308,
+        "sha256": "ac98f2f3f9a9ca5224c1c15b5be2e73b2e45ae384f82268a4462e1bd04fba171",
+        "git_blob": "9e48b43d27414bcbc89390d55ad4c48277552eb3"
+      },
+      "public": {
+        "bytes": 75308,
+        "sha256": "ac98f2f3f9a9ca5224c1c15b5be2e73b2e45ae384f82268a4462e1bd04fba171",
+        "git_blob": "9e48b43d27414bcbc89390d55ad4c48277552eb3"
+      },
+      "exact_original_bytes": true,
+      "privacy_directory_prefix_substitutions": 0
+    },
+    {
+      "archive_path": "evidence/published-samuel/1-samuel-chapter-31-1440.png",
+      "public_path": "public-evidence/published-samuel/1-samuel-chapter-31-1440.png",
+      "original": {
+        "bytes": 197501,
+        "sha256": "c8c0f310d2bc00a1b9c1f0d6f8fe71a0987d08c2193f5c8eaff6a11259182baa",
+        "git_blob": "aae4ed38e9a965e60e29bfb719ae884cfaca9555"
+      },
+      "public": {
+        "bytes": 197501,
+        "sha256": "c8c0f310d2bc00a1b9c1f0d6f8fe71a0987d08c2193f5c8eaff6a11259182baa",
+        "git_blob": "aae4ed38e9a965e60e29bfb719ae884cfaca9555"
+      },
+      "exact_original_bytes": true,
+      "privacy_directory_prefix_substitutions": 0
+    },
+    {
+      "archive_path": "evidence/published-samuel/1-samuel-chapter-31-390.png",
+      "public_path": "public-evidence/published-samuel/1-samuel-chapter-31-390.png",
+      "original": {
+        "bytes": 72913,
+        "sha256": "3400453ac76953a9b6da2995188beb2aba8dbdfb46a2d17877044f6d67f05f58",
+        "git_blob": "9df1fce5137dfb6eb9ab45e4ac2eb8423d9d36a1"
+      },
+      "public": {
+        "bytes": 72913,
+        "sha256": "3400453ac76953a9b6da2995188beb2aba8dbdfb46a2d17877044f6d67f05f58",
+        "git_blob": "9df1fce5137dfb6eb9ab45e4ac2eb8423d9d36a1"
+      },
+      "exact_original_bytes": true,
+      "privacy_directory_prefix_substitutions": 0
+    },
+    {
+      "archive_path": "evidence/published-samuel/1-samuel-chapter-index-1440.png",
+      "public_path": "public-evidence/published-samuel/1-samuel-chapter-index-1440.png",
+      "original": {
+        "bytes": 190479,
+        "sha256": "279c910bf955d231e3977fb8b9ad6f520e0c9a94136da0125311cdf0524a7602",
+        "git_blob": "218a5b2696ab10e648c965e1b1487df6e2970972"
+      },
+      "public": {
+        "bytes": 190479,
+        "sha256": "279c910bf955d231e3977fb8b9ad6f520e0c9a94136da0125311cdf0524a7602",
+        "git_blob": "218a5b2696ab10e648c965e1b1487df6e2970972"
+      },
+      "exact_original_bytes": true,
+      "privacy_directory_prefix_substitutions": 0
+    },
+    {
+      "archive_path": "evidence/published-samuel/1-samuel-chapter-index-390.png",
+      "public_path": "public-evidence/published-samuel/1-samuel-chapter-index-390.png",
+      "original": {
+        "bytes": 67334,
+        "sha256": "dba890767d27782845a2a65bb39479ebd80f5b572722c79b2fb5bd739e3c9c58",
+        "git_blob": "f2d375993a609e7b8a7503773708e93350733552"
+      },
+      "public": {
+        "bytes": 67334,
+        "sha256": "dba890767d27782845a2a65bb39479ebd80f5b572722c79b2fb5bd739e3c9c58",
+        "git_blob": "f2d375993a609e7b8a7503773708e93350733552"
+      },
+      "exact_original_bytes": true,
+      "privacy_directory_prefix_substitutions": 0
+    },
+    {
+      "archive_path": "evidence/published-samuel/1-samuel-study-stop-31-1440.png",
+      "public_path": "public-evidence/published-samuel/1-samuel-study-stop-31-1440.png",
+      "original": {
+        "bytes": 598819,
+        "sha256": "e715c57057c47ff6f490a14e1b20545710b2ba3c9fd0648ec12288e870e3843f",
+        "git_blob": "7d75ee4aa1aa0d6cc0f01b29510a408c9169fd82"
+      },
+      "public": {
+        "bytes": 598819,
+        "sha256": "e715c57057c47ff6f490a14e1b20545710b2ba3c9fd0648ec12288e870e3843f",
+        "git_blob": "7d75ee4aa1aa0d6cc0f01b29510a408c9169fd82"
+      },
+      "exact_original_bytes": true,
+      "privacy_directory_prefix_substitutions": 0
+    },
+    {
+      "archive_path": "evidence/published-samuel/1-samuel-study-stop-31-390.png",
+      "public_path": "public-evidence/published-samuel/1-samuel-study-stop-31-390.png",
+      "original": {
+        "bytes": 169124,
+        "sha256": "8275c3f5de18366e0e2fa0216996f612e2d75c258628b2481cc95d3b5e5e66fc",
+        "git_blob": "a042593f7d46f9ebad173664890933815f3a74e2"
+      },
+      "public": {
+        "bytes": 169124,
+        "sha256": "8275c3f5de18366e0e2fa0216996f612e2d75c258628b2481cc95d3b5e5e66fc",
+        "git_blob": "a042593f7d46f9ebad173664890933815f3a74e2"
+      },
+      "exact_original_bytes": true,
+      "privacy_directory_prefix_substitutions": 0
+    },
+    {
+      "archive_path": "evidence/published-samuel/samuel-reader.json",
+      "public_path": "public-evidence/published-samuel/samuel-reader.json",
+      "original": {
+        "bytes": 51938,
+        "sha256": "13bbc1f20f0dfcf9e70d98148a947ded3f4ad89cdeab4234888468c5e7493314",
+        "git_blob": "6245dea5a8a7f0a4f4b0050d18db5e5f61a40eb2"
+      },
+      "public": {
+        "bytes": 51938,
+        "sha256": "13bbc1f20f0dfcf9e70d98148a947ded3f4ad89cdeab4234888468c5e7493314",
+        "git_blob": "6245dea5a8a7f0a4f4b0050d18db5e5f61a40eb2"
+      },
+      "exact_original_bytes": true,
+      "privacy_directory_prefix_substitutions": 0
+    },
+    {
+      "archive_path": "evidence/published-source-to-html.json",
+      "public_path": "public-evidence/published-source-to-html.json",
+      "original": {
+        "bytes": 165210,
+        "sha256": "6b24f1b0a484e444777c91a4fcb8474bca93056e8771f3637b56fd9794baa345",
+        "git_blob": "415e30826fc691aa9ba7bddca4f9d3982cf2204a"
+      },
+      "public": {
+        "bytes": 165210,
+        "sha256": "6b24f1b0a484e444777c91a4fcb8474bca93056e8771f3637b56fd9794baa345",
+        "git_blob": "415e30826fc691aa9ba7bddca4f9d3982cf2204a"
+      },
+      "exact_original_bytes": true,
+      "privacy_directory_prefix_substitutions": 0
+    },
+    {
+      "archive_path": "evidence/samuel-routes.stdout.txt",
+      "public_path": "public-evidence/samuel-routes.stdout.txt",
+      "original": {
+        "bytes": 54,
+        "sha256": "c59733d594798be9c388e14f220442d912c020badc605ded6e245bb61543b6a6",
+        "git_blob": "abf7793510dcf4f55fe8362c6124b10f4e017b49"
+      },
+      "public": {
+        "bytes": 54,
+        "sha256": "c59733d594798be9c388e14f220442d912c020badc605ded6e245bb61543b6a6",
+        "git_blob": "abf7793510dcf4f55fe8362c6124b10f4e017b49"
+      },
+      "exact_original_bytes": true,
+      "privacy_directory_prefix_substitutions": 0
+    },
+    {
+      "archive_path": "evidence/seven-documents.stdout.txt",
+      "public_path": "public-evidence/seven-documents.stdout.txt",
+      "original": {
+        "bytes": 374,
+        "sha256": "915be58ba3753a901d68ab98ed20fd43610708ea2646bd005a07c9cd9b729c85",
+        "git_blob": "fa959b8c8bbd986b9205c428e9bf02a388438b12"
+      },
+      "public": {
+        "bytes": 331,
+        "sha256": "3be206257f6a561798abf7f3a9f45c24a9f8d40e9a36f16701a012d8b1600b73",
+        "git_blob": "3e59bdbcd59d781815c206d943002b702f909580"
+      },
+      "exact_original_bytes": false,
+      "privacy_directory_prefix_substitutions": 1
+    },
+    {
+      "archive_path": "evidence/source-to-html.stdout.txt",
+      "public_path": "public-evidence/source-to-html.stdout.txt",
+      "original": {
+        "bytes": 175,
+        "sha256": "7b6803a4d1caf4ebd1d99a3922f6274d528bb5dddc8cc349a8fcab92582787bf",
+        "git_blob": "4d542f0f16a1c58a4666f2d184f8c32943ce0f6e"
+      },
+      "public": {
+        "bytes": 132,
+        "sha256": "a98ae308b04e7ecd04317589e72aa4c17394f2117b020272d1daf69c88a76a35",
+        "git_blob": "3816e4c547839841ad0ea30615c535adf50c4cbb"
+      },
+      "exact_original_bytes": false,
+      "privacy_directory_prefix_substitutions": 1
+    }
+  ]
+}

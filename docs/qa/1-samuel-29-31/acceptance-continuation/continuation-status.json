@@ -1,0 +1,39 @@
+{
+  "recorded_utc": "2026-12-09T03:57:55.429250+00:00",
+  "scope": "1 Samuel 29\u201331 published-reader acceptance only",
+  "main": "f9ea625c76c51b108b8b6978c9229030e16f71b1",
+  "tree": "7d2baf911223e68ffcdfa6ad024218943c6ba1a2",
+  "integration_branch": "integration/1-samuel-29-31",
+  "integration_task_head": "e96bdb865ca50e3e9443f2a47a148e6651ffe945",
+  "acceptance_branch": "acceptance/1-samuel-29-31-owner-run",
+  "accepted_source": "7e6b224be5df5d497fd5a66873b3c7e275f02cac",
+  "accepted_editorial_files": 9,
+  "source_accepted": true,
+  "publication_and_full_file_readback_complete": true,
+  "fresh_published_static_verification_complete": true,
+  "prior_25_28_accepted": true,
+  "source_or_static_acceptance_reopened": false,
+  "actual_new_browser_sessions": 0,
+  "actual_new_screenshots": 0,
+  "actual_independent_screenshot_inspections": 0,
+  "actual_browser": null,
+  "actual_browser_version": null,
+  "actual_viewports": [],
+  "planned_viewports": [
+    {
+      "width": 1440,
+      "height": 1000
+    },
+    {
+      "width": 390,
+      "height": 844
+    }
+  ],
+  "blocker": "No usable browser engine was established by the current hosted inventory. /usr/bin/chromium --version exited 127 because /usr/lib/chromium/chromium is missing. Owner Chrome execution and independent evidence review are required.",
+  "reader_runtime_accepted": false,
+  "milestone_complete": false,
+  "no_2_samuel_manuscript_started": true,
+  "main_held_fixed_for_owner_run": true,
+  "existing_reports_preserved_not_regenerated": true,
+  "separate_production_gates_unchanged": true
+}

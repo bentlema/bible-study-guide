@@ -1,0 +1,18 @@
+{
+  "operator": "/root",
+  "reviewer": "/root/acceptance_review",
+  "recorded_utc": "2026-12-09T03:59:26.054940+00:00",
+  "finding": "The initial generated PR body snapshot appended two trailing LF bytes while the coordinator called it exact. All substantive text matched.",
+  "initial_snapshot": {
+    "path": "pr16-final-record-initial-snapshot.md",
+    "bytes": 27449,
+    "sha256": "cf199f9a0ce81f2be1bcc93195920c4c53f05e1ab7eef176ac93a25b055f30d5"
+  },
+  "correction": {
+    "path": "pr16-final-record.md",
+    "bytes": 27447,
+    "sha256": "842a59044d46ab94e9fc3abbaeca22ecb23296634915abde18ce6c106041b550",
+    "method": "Write the exact UTF-8 bytes returned as body by the GitHub get_pr_info tool; preserve initial snapshot separately."
+  },
+  "source_reader_and_original_external_receipts_changed": false
+}
