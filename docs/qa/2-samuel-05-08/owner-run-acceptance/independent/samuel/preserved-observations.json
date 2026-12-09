@@ -1,0 +1,44 @@
+{
+  "reviewer": "/root/content_review",
+  "recorded_utc": "2026-12-09T16:53:08.946582+00:00",
+  "blocking_findings": [],
+  "observations": [
+    {
+      "id": "SAMUEL-VIS-001",
+      "severity": "nonblocking capture limitation",
+      "scope": "Study/table openings, all KJV modals and boundary/stop images",
+      "observation": "Viewport and modal lower boundaries crop content that continues below them. Modal 5 desktop shows 1\u20137 plus part 8;5 mobile 1\u20133 plus part 4;6 desktop 1\u20138 plus part 9;6 mobile 1\u20133 plus part 4;7 desktop 1\u20138 plus part 9;7 mobile 1\u20135;8 desktop 1\u20138 with lower continuation;8 mobile 1\u20133 plus part 4. These are visible portions, not complete-chapter screenshots.",
+      "disposition": "Preserve originals; complete text/verses are separately checked by machine evidence."
+    },
+    {
+      "id": "SAMUEL-VIS-002",
+      "severity": "nonblocking preserved capture state",
+      "scope": "published-samuel/2-samuel-8-kjv-1440.png and 2-samuel-8-kjv-390.png",
+      "observation": "Chapter 8 modal backdrops use a different scroll framing near the 7\u21928 boundary from the dedicated study 8 opening captures. Correct chapter 8 modal title/text and controls remain visible.",
+      "disposition": "Preserve actual state and filenames; no recapture or replacement requested."
+    },
+    {
+      "id": "SAMUEL-VIS-003",
+      "severity": "nonblocking preserved historical wording",
+      "scope": "published-samuel/boundary-2-samuel-4-footer-1440.png and boundary-2-samuel-4-footer-390.png",
+      "observation": "The unchanged accepted chapter 4 source note says no manuscript for chapter 5 is begun, immediately above the new Chapter 5 link and section. This is original historical source wording retained by instruction, not the current completion status.",
+      "disposition": "Preserve the accepted source and actual screenshots; no reopening or redraft of 1\u20134."
+    },
+    {
+      "id": "SAMUEL-VIS-004",
+      "severity": "nonblocking preserved small-label observation",
+      "scope": "Both published-charts 390 px images",
+      "observation": "The mobile whole-book outline labels and subtitle are visibly much smaller than surrounding body text. All seven bands and the chart frame are present; no new image loss or collision is seen.",
+      "disposition": "Preserve the prior small-chart observation; no claim that labels were enlarged or redesigned."
+    },
+    {
+      "id": "SAMUEL-VIS-005",
+      "severity": "nonblocking expected horizontal-pan clipping",
+      "scope": "Both published-charts right-edge images",
+      "observation": "At the right edge, initial title/range labels on the left leave the frame while rounded right row ends become visible. Desktop/mobile programmatic scroll-left values are 214/89 in the capture report.",
+      "disposition": "Expected panning state retained. Separate reader evidence reports actual keyboard movement; the images are not relabeled as keyboard-driven captures."
+    }
+  ],
+  "originals_overwritten": false,
+  "supplemental_capture_requested": false
+}

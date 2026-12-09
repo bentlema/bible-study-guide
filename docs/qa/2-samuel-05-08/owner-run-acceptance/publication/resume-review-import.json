@@ -1,0 +1,164 @@
+{
+  "schema": "acceptance-resume-receipt-import/v1",
+  "recorded_utc": "2026-12-09T17:17:27.554560+00:00",
+  "scope": "Resume independently accepted 2 Samuel 5\u20138 publication only; stop before 9",
+  "actual_starting_public_main": "7e8e1f7ca0a569e583c6b1322b6cbfb3c459fac0",
+  "actual_starting_public_task": "e686be0a6829ebddbb05758a3d05ef4f577350b2",
+  "recovered_local_candidate": "4c0851bb3e5c845724f6c3612b419abf04dd4ca1",
+  "recovered_candidate_tree": "ae5b3e8da130e562786e78e1be727f4939ec410a",
+  "mapped_local_candidate": "57991a6f59927ac2effda061466084ce26dda450",
+  "mapped_parent": "e686be0a6829ebddbb05758a3d05ef4f577350b2",
+  "mapped_tree_matches_recovered_exactly": true,
+  "restored_evidence_review": "Original archive and all 180 regular members match newly retrieved original; original independent actual visual receipts retained without rerun",
+  "review_import_files": [
+    {
+      "path": "docs/qa/2-samuel-05-08/owner-run-acceptance/independent/continuity/README.md",
+      "source_review_set": "continuity-review/README.md",
+      "bytes": 3405,
+      "sha256": "44e17f1310a8f1b56755510b3d94402df6f7f08d5f819a9bd9e9c04c9e36fee7",
+      "copied_byte_exact": true
+    },
+    {
+      "path": "docs/qa/2-samuel-05-08/owner-run-acceptance/independent/continuity/acceptance-continuity-review.json",
+      "source_review_set": "continuity-review/acceptance-continuity-review.json",
+      "bytes": 13416,
+      "sha256": "a3a3cab50c29413e5e0676d7dccb881bd03e7cddeee96b84a18495b6ea46bf26",
+      "copied_byte_exact": true
+    },
+    {
+      "path": "docs/qa/2-samuel-05-08/owner-run-acceptance/independent/continuity/evidence-manifest.json",
+      "source_review_set": "continuity-review/evidence-manifest.json",
+      "bytes": 1814,
+      "sha256": "25180c221fa2c7123e45deae1b001cf6132a1367e6c947334a20cbebe7f3c0d6",
+      "copied_byte_exact": true
+    },
+    {
+      "path": "docs/qa/2-samuel-05-08/owner-run-acceptance/independent/continuity/initial-identities.json",
+      "source_review_set": "continuity-review/initial-identities.json",
+      "bytes": 1021,
+      "sha256": "220272a11f05593ab54f51ff822a95ba2518125b6253aa6f9cc9c88ce25847f6",
+      "copied_byte_exact": true
+    },
+    {
+      "path": "docs/qa/2-samuel-05-08/owner-run-acceptance/independent/continuity/ownership.json",
+      "source_review_set": "continuity-review/ownership.json",
+      "bytes": 966,
+      "sha256": "90266d2c3035d548e23c079cd128f7e9151b2098b956e6aaffadcc469f90a06c",
+      "copied_byte_exact": true
+    },
+    {
+      "path": "docs/qa/2-samuel-05-08/owner-run-acceptance/independent/publication/final-candidate-evidence-manifest.json",
+      "source_review_set": "publication-review/final-candidate-evidence-manifest.json",
+      "bytes": 2556,
+      "sha256": "5ae67daf3e3768aba45fbb4f1983239c4b2ac6e8d96498295d82ff2f37c7b707",
+      "copied_byte_exact": true
+    },
+    {
+      "path": "docs/qa/2-samuel-05-08/owner-run-acceptance/independent/publication/final-candidate-execution-v2.json",
+      "source_review_set": "publication-review/final-candidate-execution-v2.json",
+      "bytes": 392,
+      "sha256": "73173adaf6f1cd21a2677b11ec9522c2b942e55fd3cafeef662c9ba9d126fc73",
+      "copied_byte_exact": true
+    },
+    {
+      "path": "docs/qa/2-samuel-05-08/owner-run-acceptance/independent/publication/final-candidate-execution-v2.stderr.txt",
+      "source_review_set": "publication-review/final-candidate-execution-v2.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "copied_byte_exact": true
+    },
+    {
+      "path": "docs/qa/2-samuel-05-08/owner-run-acceptance/independent/publication/final-candidate-execution-v2.stdout.txt",
+      "source_review_set": "publication-review/final-candidate-execution-v2.stdout.txt",
+      "bytes": 439,
+      "sha256": "79e2574223c563f6ef63b258ab4f71725fe45bb98ddef85c30d2d995d4fa1d72",
+      "copied_byte_exact": true
+    },
+    {
+      "path": "docs/qa/2-samuel-05-08/owner-run-acceptance/independent/publication/final-candidate-execution.json",
+      "source_review_set": "publication-review/final-candidate-execution.json",
+      "bytes": 386,
+      "sha256": "38a4c8606cc5a059376e8e0492ff51376744addf31066274a38dba7583080cde",
+      "copied_byte_exact": true
+    },
+    {
+      "path": "docs/qa/2-samuel-05-08/owner-run-acceptance/independent/publication/final-candidate-execution.stderr.txt",
+      "source_review_set": "publication-review/final-candidate-execution.stderr.txt",
+      "bytes": 261,
+      "sha256": "4832ada5f14176d73e700096d7e2698eddd6679f6c8df3f276af921505744275",
+      "copied_byte_exact": true
+    },
+    {
+      "path": "docs/qa/2-samuel-05-08/owner-run-acceptance/independent/publication/final-candidate-execution.stdout.txt",
+      "source_review_set": "publication-review/final-candidate-execution.stdout.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "copied_byte_exact": true
+    },
+    {
+      "path": "docs/qa/2-samuel-05-08/owner-run-acceptance/independent/publication/final-candidate-file-ledger.json",
+      "source_review_set": "publication-review/final-candidate-file-ledger.json",
+      "bytes": 976894,
+      "sha256": "b37ac62197fce85577e247c9ba8130461ddd52f644cdf44d854ce6ac82a5d009",
+      "copied_byte_exact": true
+    },
+    {
+      "path": "docs/qa/2-samuel-05-08/owner-run-acceptance/independent/publication/final-candidate-input-bindings.json",
+      "source_review_set": "publication-review/final-candidate-input-bindings.json",
+      "bytes": 504656,
+      "sha256": "fb17e756e4518c9a5d8434c62ec3687a82da909b4fed26d727195443683c5244",
+      "copied_byte_exact": true
+    },
+    {
+      "path": "docs/qa/2-samuel-05-08/owner-run-acceptance/independent/publication/final-candidate-ownership.json",
+      "source_review_set": "publication-review/final-candidate-ownership.json",
+      "bytes": 962,
+      "sha256": "e4071ffd450c4a31c90aa728a207def957f8d622bfd1f8268f93b946c88c753d",
+      "copied_byte_exact": true
+    },
+    {
+      "path": "docs/qa/2-samuel-05-08/owner-run-acceptance/independent/publication/final-candidate-review-utility-initial.py",
+      "source_review_set": "publication-review/final-candidate-review-utility-initial.py",
+      "bytes": 17270,
+      "sha256": "ab70b00f1961e59357f68c95735124cb7022102bb20dd8e242aac2ba1ca031b1",
+      "copied_byte_exact": true
+    },
+    {
+      "path": "docs/qa/2-samuel-05-08/owner-run-acceptance/independent/publication/final-candidate-review.json",
+      "source_review_set": "publication-review/final-candidate-review.json",
+      "bytes": 39548,
+      "sha256": "31dd2b2d116848027119d6b73ffeda39baeb52ce90606c2865462486f836bdc3",
+      "copied_byte_exact": true
+    },
+    {
+      "path": "docs/qa/2-samuel-05-08/owner-run-acceptance/independent/publication/final-candidate-visual-union.json",
+      "source_review_set": "publication-review/final-candidate-visual-union.json",
+      "bytes": 28693,
+      "sha256": "8090f3ef6a3f0a11b509019c2633df0c5205af145bb731ed5b857ec39ba2a317",
+      "copied_byte_exact": true
+    },
+    {
+      "path": "docs/qa/2-samuel-05-08/owner-run-acceptance/independent/publication/review-final-acceptance-candidate.py",
+      "source_review_set": "publication-review/review-final-acceptance-candidate.py",
+      "bytes": 17761,
+      "sha256": "d529e60856f69bf09bb0fbf2392e201b3c6966fa097fc5f0ad2458769109754a",
+      "copied_byte_exact": true
+    },
+    {
+      "path": "docs/qa/2-samuel-05-08/owner-run-acceptance/independent/publication/resume/resume-ready.json",
+      "source_review_set": "resume-review/resume-ready.json",
+      "bytes": 3181,
+      "sha256": "4d54afef37c6e538e0de9154ec0fa97dfc59e3278e4049f573c35734ce8b17ae",
+      "copied_byte_exact": true
+    },
+    {
+      "path": "docs/qa/2-samuel-05-08/owner-run-acceptance/independent/publication/resume/recovered-identity-details.json",
+      "source_review_set": "resume-review/recovered-identity-details.json",
+      "bytes": 68993,
+      "sha256": "d5c7417607f87e38287227aee01311e6a03e3c8b7e6e66d40ecba662d8149c6e",
+      "copied_byte_exact": true
+    }
+  ],
+  "new_source_or_reader_changes": false,
+  "publication": "Expected-head public branch update, final actual task/main readback and merge remain the next step; containing commit identity belongs in PR final record."
+}

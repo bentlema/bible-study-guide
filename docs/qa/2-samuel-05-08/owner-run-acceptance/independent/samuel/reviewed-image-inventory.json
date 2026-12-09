@@ -1,0 +1,978 @@
+{
+  "schema": "actual-visual-image-review-inventory/v1",
+  "reviewer": "/root/content_review",
+  "frozen_utc": "2026-12-09T16:53:08.946582+00:00",
+  "status": "PASS_ALL_32_ACTUAL_PNGS_OPENED",
+  "scope": "Each original actual PNG was personally opened with view_image; no contact sheet, filename or metadata was used as a substitute. The byte-identical event pair was opened separately.",
+  "counts": {
+    "actual_images": 32,
+    "samuel_images": 28,
+    "chart_images": 4,
+    "desktop_images": 16,
+    "mobile_images": 16,
+    "unique_image_hashes": 31,
+    "individually_opened": 32,
+    "blocking_findings": 0,
+    "supplemental_captures_requested": 0
+  },
+  "images": [
+    {
+      "path": "published-samuel/2-samuel-chapter-index-1440.png",
+      "bytes": 188935,
+      "sha256": "57aacf1b2af6281c068af912376799be8abf35879da899391ae8687858a5e9d5",
+      "width": 1440,
+      "height": 1000,
+      "source_report": "published-samuel/samuel-reader.json",
+      "capture_settlement": {
+        "filename": "2-samuel-chapter-index-1440.png",
+        "scroll_x": 0,
+        "scroll_y": 1470576,
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        },
+        "images": [],
+        "font_status": "loaded"
+      },
+      "actual_image_opened": true,
+      "decision": "PASS_VISIBLE_CAPTURE",
+      "what_seen": "Desktop two-column 2 Samuel chapter index shows all eight numbered titles, the 8 of 24 study statement and link to all 24 KJV chapters. Sidebar and chapter 1 heading/opening/read-map below remain legible without overlap.",
+      "observations": [
+        "Only the visible top of the following chapter 1 reading map is captured; ordinary viewport cropping."
+      ],
+      "method": "Personally opened the original PNG with view_image",
+      "reviewed_utc": "2026-12-09T16:47:39.398603+00:00",
+      "original_bytes_rechecked_unchanged_after_review": true
+    },
+    {
+      "path": "published-samuel/2-samuel-chapter-5-1440.png",
+      "bytes": 213482,
+      "sha256": "5f0130f339415e80dca5f4068ec823a68c328720d41c550d2a46f077ef4e7127",
+      "width": 1440,
+      "height": 1000,
+      "source_report": "published-samuel/samuel-reader.json",
+      "capture_settlement": {
+        "filename": "2-samuel-chapter-5-1440.png",
+        "scroll_x": 0,
+        "scroll_y": 1506355,
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        },
+        "images": [],
+        "font_status": "loaded"
+      },
+      "actual_image_opened": true,
+      "decision": "PASS_VISIBLE_CAPTURE",
+      "what_seen": "Desktop study 5 has the complete Shepherd King Established in Zion title, KJV opener, twenty-five-verse introduction and readable three-column reading map. Column text and wrapped passage links stay aligned; sidebar does not overlap content.",
+      "observations": [
+        "The final map row extends below the viewport; this is an opening-state capture rather than the complete study."
+      ],
+      "method": "Personally opened the original PNG with view_image",
+      "reviewed_utc": "2026-12-09T16:47:50.286927+00:00",
+      "original_bytes_rechecked_unchanged_after_review": true
+    },
+    {
+      "path": "published-samuel/2-samuel-5-kjv-1440.png",
+      "bytes": 244463,
+      "sha256": "bb972ed30a15f65015fc9a55775744c7f5f3c0d1187e335236942aa8be49e31b",
+      "width": 1440,
+      "height": 1000,
+      "source_report": "published-samuel/samuel-reader.json",
+      "capture_settlement": {
+        "filename": "2-samuel-5-kjv-1440.png",
+        "scroll_x": 0,
+        "scroll_y": 1506355,
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        },
+        "images": [],
+        "font_status": "loaded"
+      },
+      "actual_image_opened": true,
+      "decision": "PASS_VISIBLE_CAPTURE",
+      "what_seen": "Centered desktop KJV modal is titled 2 Samuel 5, with a visible close button, dimmed study backdrop, readable verse numbers and supplied-word italics. Verses 1\u20137 and the opening of 8 are visible without horizontal clipping.",
+      "observations": [
+        "Verse 8 continues below the modal viewport; the image does not display the complete 25-verse chapter."
+      ],
+      "method": "Personally opened the original PNG with view_image",
+      "reviewed_utc": "2026-12-09T16:48:02.317520+00:00",
+      "original_bytes_rechecked_unchanged_after_review": true
+    },
+    {
+      "path": "published-samuel/2-samuel-chapter-6-1440.png",
+      "bytes": 220330,
+      "sha256": "409a2f41b94249cb08401f6295e893f81cd87cb956535f208106c68988fa1143",
+      "width": 1440,
+      "height": 1000,
+      "source_report": "published-samuel/samuel-reader.json",
+      "capture_settlement": {
+        "filename": "2-samuel-chapter-6-1440.png",
+        "scroll_x": 0,
+        "scroll_y": 1514939,
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        },
+        "images": [],
+        "font_status": "loaded"
+      },
+      "actual_image_opened": true,
+      "decision": "PASS_VISIBLE_CAPTURE",
+      "what_seen": "Desktop study 6 correctly displays Holy Presence and Ordered Joy, the KJV opener, twenty-three-verse introduction and orderly three-column reading map. Title, paragraph and table remain separate and readable.",
+      "observations": [
+        "The final 6:23 map row is only partly visible at the viewport bottom."
+      ],
+      "method": "Personally opened the original PNG with view_image",
+      "reviewed_utc": "2026-12-09T16:48:17.071172+00:00",
+      "original_bytes_rechecked_unchanged_after_review": true
+    },
+    {
+      "path": "published-samuel/2-samuel-6-kjv-1440.png",
+      "bytes": 257686,
+      "sha256": "e0bd99189c9a8fad5f5950400cd6688a2ed169234db46b26f7bb05722c632554",
+      "width": 1440,
+      "height": 1000,
+      "source_report": "published-samuel/samuel-reader.json",
+      "capture_settlement": {
+        "filename": "2-samuel-6-kjv-1440.png",
+        "scroll_x": 0,
+        "scroll_y": 1514939,
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        },
+        "images": [],
+        "font_status": "loaded"
+      },
+      "actual_image_opened": true,
+      "decision": "PASS_VISIBLE_CAPTURE",
+      "what_seen": "Desktop 2 Samuel 6 modal has correct title, close button, dimmed backdrop and clearly spaced KJV verses 1\u20138; verse 9 begins near the bottom. Text and supplied-word italics render cleanly.",
+      "observations": [
+        "Verse 9 continues below the modal viewport; the capture does not show all 23 verses."
+      ],
+      "method": "Personally opened the original PNG with view_image",
+      "reviewed_utc": "2026-12-09T16:48:24.785947+00:00",
+      "original_bytes_rechecked_unchanged_after_review": true
+    },
+    {
+      "path": "published-samuel/2-samuel-chapter-7-1440.png",
+      "bytes": 216670,
+      "sha256": "35fa5329b7e97119bb9d9c4a1a6e8ceb2a18a6488308ddf9598f044c8b66110a",
+      "width": 1440,
+      "height": 1000,
+      "source_report": "published-samuel/samuel-reader.json",
+      "capture_settlement": {
+        "filename": "2-samuel-chapter-7-1440.png",
+        "scroll_x": 0,
+        "scroll_y": 1523911,
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        },
+        "images": [],
+        "font_status": "loaded"
+      },
+      "actual_image_opened": true,
+      "decision": "PASS_VISIBLE_CAPTURE",
+      "what_seen": "Desktop study 7 displays The House the LORD Will Build with the KJV opener, twenty-nine-verse introduction and aligned reading-map columns. The visible covenant-map rows, including discipline and enduring throne, are legible.",
+      "observations": [
+        "Only the upper reading-map rows are captured; later rows and exposition are below the viewport."
+      ],
+      "method": "Personally opened the original PNG with view_image",
+      "reviewed_utc": "2026-12-09T16:48:35.500477+00:00",
+      "original_bytes_rechecked_unchanged_after_review": true
+    },
+    {
+      "path": "published-samuel/2-samuel-7-kjv-1440.png",
+      "bytes": 237890,
+      "sha256": "fbec23156a60715c708f4bc94cb0561f00dd82bb26019b4b034104f7a62c3c03",
+      "width": 1440,
+      "height": 1000,
+      "source_report": "published-samuel/samuel-reader.json",
+      "capture_settlement": {
+        "filename": "2-samuel-7-kjv-1440.png",
+        "scroll_x": 0,
+        "scroll_y": 1523911,
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        },
+        "images": [],
+        "font_status": "loaded"
+      },
+      "actual_image_opened": true,
+      "decision": "PASS_VISIBLE_CAPTURE",
+      "what_seen": "Desktop 2 Samuel 7 KJV modal has correct chapter labels and close control; verses 1\u20138 are readable and verse 9 begins at the lower edge. The modal and dimmed background remain distinct.",
+      "observations": [
+        "Only the opening portion of the 29-verse chapter is visible; verse 9 continues below the modal."
+      ],
+      "method": "Personally opened the original PNG with view_image",
+      "reviewed_utc": "2026-12-09T16:48:46.455995+00:00",
+      "original_bytes_rechecked_unchanged_after_review": true
+    },
+    {
+      "path": "published-samuel/2-samuel-chapter-8-1440.png",
+      "bytes": 222986,
+      "sha256": "eaa95de807b75b34f25bd29d43b2c1e167a673680d07eba6e0abbe88bf89bed5",
+      "width": 1440,
+      "height": 1000,
+      "source_report": "published-samuel/samuel-reader.json",
+      "capture_settlement": {
+        "filename": "2-samuel-chapter-8-1440.png",
+        "scroll_x": 0,
+        "scroll_y": 1535191,
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        },
+        "images": [],
+        "font_status": "loaded"
+      },
+      "actual_image_opened": true,
+      "decision": "PASS_VISIBLE_CAPTURE",
+      "what_seen": "Desktop study 8 correctly displays Victories, Dedicated Wealth, and Justice, its KJV opener and eighteen-verse introduction. Visible reading-map rows have readable aligned text and alternating shading.",
+      "observations": [
+        "The lower map content continues beyond the viewport; the complete study is not represented by this opening capture."
+      ],
+      "method": "Personally opened the original PNG with view_image",
+      "reviewed_utc": "2026-12-09T16:48:55.196533+00:00",
+      "original_bytes_rechecked_unchanged_after_review": true
+    },
+    {
+      "path": "published-samuel/2-samuel-study-stop-8-1440.png",
+      "bytes": 622489,
+      "sha256": "72c65d98dd6be858109f809862ad79ad0df4200417f22cf776fa1b858b2344c4",
+      "width": 1440,
+      "height": 1000,
+      "source_report": "published-samuel/samuel-reader.json",
+      "capture_settlement": {
+        "filename": "2-samuel-study-stop-8-1440.png",
+        "scroll_x": 0,
+        "scroll_y": 1544728,
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        },
+        "images": [
+          {
+            "src": "assets/paintings/book-11-1-kings.jpg",
+            "complete": true,
+            "natural_width": 1672,
+            "natural_height": 941
+          }
+        ],
+        "font_status": "loaded"
+      },
+      "actual_image_opened": true,
+      "decision": "PASS_VISIBLE_CAPTURE",
+      "what_seen": "Desktop study 8 ending shows source notes explicitly stopping before a chapter 9 study. Footer contains only Chapter 7 and Chapter index, with no next-study 9 link. The following 1 Kings overview heading and upper existing painting are visible.",
+      "observations": [
+        "The 1 Kings material is the next book overview, not a 2 Samuel 9 study. Painting extends below the viewport."
+      ],
+      "method": "Personally opened the original PNG with view_image",
+      "reviewed_utc": "2026-12-09T16:50:25.731702+00:00",
+      "original_bytes_rechecked_unchanged_after_review": true
+    },
+    {
+      "path": "published-samuel/2-samuel-8-kjv-1440.png",
+      "bytes": 271936,
+      "sha256": "d19be78798e0efed0ee5484aa6e1e5ceebb76b832d7431840b7c1f16dd19b09a",
+      "width": 1440,
+      "height": 1000,
+      "source_report": "published-samuel/samuel-reader.json",
+      "capture_settlement": {
+        "filename": "2-samuel-8-kjv-1440.png",
+        "scroll_x": 0,
+        "scroll_y": 1535496,
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        },
+        "images": [],
+        "font_status": "loaded"
+      },
+      "actual_image_opened": true,
+      "decision": "PASS_VISIBLE_CAPTURE",
+      "what_seen": "Desktop 2 Samuel 8 modal has correct chapter labels and close control, with readable opening verses 1\u20138 and the next line at the lower boundary. The dimmed backdrop visibly includes the preceding study footer and the study 8 opening.",
+      "observations": [
+        "Preserve this background capture state near the 7\u21928 boundary; it is not the same scroll framing as the dedicated study 8 opening PNG.",
+        "Only the visible modal portion is reviewed; later verses continue below."
+      ],
+      "method": "Personally opened the original PNG with view_image",
+      "reviewed_utc": "2026-12-09T16:49:11.402372+00:00",
+      "original_bytes_rechecked_unchanged_after_review": true
+    },
+    {
+      "path": "published-samuel/boundary-1-samuel-31-footer-1440.png",
+      "bytes": 509835,
+      "sha256": "f98a020cb7eb921621573687cf3b28c9bc4282a4b5d2b1f01179143148d2cd88",
+      "width": 1440,
+      "height": 1000,
+      "source_report": "published-samuel/samuel-reader.json",
+      "capture_settlement": {
+        "filename": "boundary-1-samuel-31-footer-1440.png",
+        "scroll_x": 0,
+        "scroll_y": 1464586,
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        },
+        "images": [
+          {
+            "src": "assets/paintings/book-10-2-samuel.jpg",
+            "complete": true,
+            "natural_width": 1672,
+            "natural_height": 941
+          }
+        ],
+        "font_status": "loaded"
+      },
+      "actual_image_opened": true,
+      "decision": "PASS_VISIBLE_CAPTURE",
+      "what_seen": "Desktop 1 Samuel 31 footer capture shows readable source notes and the three footer links: Chapter 30, Chapter index, and 2 Samuel 1. The next book heading 2 Samuel, Browse 8 chapter studies link and upper portion of its existing painting are visible.",
+      "observations": [
+        "The painting and following overview are only partially inside this viewport. The footer state is tied to 1 Samuel 31 by the capture report."
+      ],
+      "method": "Personally opened the original PNG with view_image",
+      "reviewed_utc": "2026-12-09T16:49:27.678230+00:00",
+      "original_bytes_rechecked_unchanged_after_review": true
+    },
+    {
+      "path": "published-samuel/boundary-2-samuel-1-arrival-1440.png",
+      "bytes": 183043,
+      "sha256": "e65c9226039932921d09acb1c1c04d06c3b75c41d619341834b3ed79a74c8673",
+      "width": 1440,
+      "height": 1000,
+      "source_report": "published-samuel/samuel-reader.json",
+      "capture_settlement": {
+        "filename": "boundary-2-samuel-1-arrival-1440.png",
+        "scroll_x": 0,
+        "scroll_y": 1471675,
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        },
+        "images": [],
+        "font_status": "loaded"
+      },
+      "actual_image_opened": true,
+      "decision": "PASS_VISIBLE_CAPTURE",
+      "what_seen": "Desktop arrival displays 2 Samuel 1: The Crown Received, the Fallen Lamented, its KJV link, twenty-seven-verse introduction and complete visible reading map, followed by the Exposition heading. No overlapping navigation or missing-font symptom is visible.",
+      "observations": [
+        "This is arrival/layout evidence for the already accepted study; its theology is not re-reviewed."
+      ],
+      "method": "Personally opened the original PNG with view_image",
+      "reviewed_utc": "2026-12-09T16:49:39.123541+00:00",
+      "original_bytes_rechecked_unchanged_after_review": true
+    },
+    {
+      "path": "published-samuel/boundary-2-samuel-4-footer-1440.png",
+      "bytes": 240862,
+      "sha256": "9afa0be11a5a5f80a73b2ba9ffeaeafbbc79eb479e5fc4de3d3a98d56c124786",
+      "width": 1440,
+      "height": 1000,
+      "source_report": "published-samuel/samuel-reader.json",
+      "capture_settlement": {
+        "filename": "boundary-2-samuel-4-footer-1440.png",
+        "scroll_x": 0,
+        "scroll_y": 1506454,
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        },
+        "images": [],
+        "font_status": "loaded"
+      },
+      "actual_image_opened": true,
+      "decision": "PASS_VISIBLE_CAPTURE_WITH_PRESERVED_HISTORICAL_NOTE",
+      "what_seen": "Desktop chapter 4 footer displays Chapter 3, Chapter index and the new Chapter 5 next link, followed by the correct study 5 title, KJV opener and introduction. The links and chapter boundary remain well separated.",
+      "observations": [
+        "The unchanged accepted chapter 4 source note still says no manuscript for chapter 5 is begun; this historical statement is visibly preserved above the new chapter 5 section, not treated as the current task status.",
+        "Top question text and lower map are viewport-cropped."
+      ],
+      "method": "Personally opened the original PNG with view_image",
+      "reviewed_utc": "2026-12-09T16:50:02.544994+00:00",
+      "original_bytes_rechecked_unchanged_after_review": true
+    },
+    {
+      "path": "published-samuel/boundary-2-samuel-5-arrival-1440.png",
+      "bytes": 213505,
+      "sha256": "58e189ea2e8c0ba5a5eea88d06a72aee7507e86eb0b76a979aa4540b4e80d75c",
+      "width": 1440,
+      "height": 1000,
+      "source_report": "published-samuel/samuel-reader.json",
+      "capture_settlement": {
+        "filename": "boundary-2-samuel-5-arrival-1440.png",
+        "scroll_x": 0,
+        "scroll_y": 1506994,
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        },
+        "images": [],
+        "font_status": "loaded"
+      },
+      "actual_image_opened": true,
+      "decision": "PASS_VISIBLE_CAPTURE",
+      "what_seen": "Desktop arrival after the 4\u21925 boundary displays the correct study 5 title, KJV opener, introduction and upper reading map. It is visually consistent with the separately opened study 5 route capture.",
+      "observations": [
+        "This separate event image was opened individually despite near-identical framing. The lower map remains viewport-cropped."
+      ],
+      "method": "Personally opened the original PNG with view_image",
+      "reviewed_utc": "2026-12-09T16:50:11.837556+00:00",
+      "original_bytes_rechecked_unchanged_after_review": true
+    },
+    {
+      "path": "published-samuel/2-samuel-chapter-index-390.png",
+      "bytes": 66161,
+      "sha256": "ee1961c53e3151e3515b745c5875cdf4381ac072a3dfd7a5e534e23c2ed9e290",
+      "width": 390,
+      "height": 844,
+      "source_report": "published-samuel/samuel-reader.json",
+      "capture_settlement": {
+        "filename": "2-samuel-chapter-index-390.png",
+        "scroll_x": 0,
+        "scroll_y": 2958103,
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "images": [],
+        "font_status": "loaded"
+      },
+      "actual_image_opened": true,
+      "decision": "PASS_VISIBLE_CAPTURE",
+      "what_seen": "Mobile index reflows into one column; all eight numbered titles and the 8 of 24 statement are fully visible. Scripture-reader link wraps cleanly; text remains readable within the viewport.",
+      "observations": [
+        "The next chapter 1 section label reaches the lower edge; its body lies below the viewport."
+      ],
+      "method": "Personally opened the original PNG with view_image",
+      "reviewed_utc": "2026-12-09T16:47:39.398614+00:00",
+      "original_bytes_rechecked_unchanged_after_review": true
+    },
+    {
+      "path": "published-samuel/2-samuel-chapter-5-390.png",
+      "bytes": 85063,
+      "sha256": "412fa7d3412ffb79077c6fd46f0b8b7264050d02074e47f54dcfbf376af85a0d",
+      "width": 390,
+      "height": 844,
+      "source_report": "published-samuel/samuel-reader.json",
+      "capture_settlement": {
+        "filename": "2-samuel-chapter-5-390.png",
+        "scroll_x": 0,
+        "scroll_y": 3035155,
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "images": [],
+        "font_status": "loaded"
+      },
+      "actual_image_opened": true,
+      "decision": "PASS_VISIBLE_CAPTURE",
+      "what_seen": "Mobile study 5 title wraps cleanly across three lines, KJV opener and introduction are legible, and the three-column reading-map header and first row begin inside the viewport without horizontal document clipping.",
+      "observations": [
+        "Only the beginning of the narrow reading map is visible; its lower content is below the viewport."
+      ],
+      "method": "Personally opened the original PNG with view_image",
+      "reviewed_utc": "2026-12-09T16:47:50.286955+00:00",
+      "original_bytes_rechecked_unchanged_after_review": true
+    },
+    {
+      "path": "published-samuel/2-samuel-5-kjv-390.png",
+      "bytes": 81275,
+      "sha256": "7170a24bbaf54e171be1a18bcb5d6ec3f241e718ce25ef3c66a1a0abf83dd536",
+      "width": 390,
+      "height": 844,
+      "source_report": "published-samuel/samuel-reader.json",
+      "capture_settlement": {
+        "filename": "2-samuel-5-kjv-390.png",
+        "scroll_x": 0,
+        "scroll_y": 3035155,
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "images": [],
+        "font_status": "loaded"
+      },
+      "actual_image_opened": true,
+      "decision": "PASS_VISIBLE_CAPTURE",
+      "what_seen": "Mobile KJV modal fits inside page margins, retains the 2 Samuel 5 title and close control, and shows legible wrapped verses 1\u20133 with the beginning of 4.",
+      "observations": [
+        "Verse 4 is cut by the modal lower viewport boundary; full chapter text is a separate machine check."
+      ],
+      "method": "Personally opened the original PNG with view_image",
+      "reviewed_utc": "2026-12-09T16:48:02.317547+00:00",
+      "original_bytes_rechecked_unchanged_after_review": true
+    },
+    {
+      "path": "published-samuel/2-samuel-chapter-6-390.png",
+      "bytes": 83385,
+      "sha256": "4c9e4498a10631149d044631ea975d5d02ad40188e666bf9fcc9f57c86023fdd",
+      "width": 390,
+      "height": 844,
+      "source_report": "published-samuel/samuel-reader.json",
+      "capture_settlement": {
+        "filename": "2-samuel-chapter-6-390.png",
+        "scroll_x": 0,
+        "scroll_y": 3053904,
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "images": [],
+        "font_status": "loaded"
+      },
+      "actual_image_opened": true,
+      "decision": "PASS_VISIBLE_CAPTURE",
+      "what_seen": "Mobile study 6 title wraps into three clear lines; the complete introduction fits above the reading-map heading. Three table columns remain inside the viewport and the first row wraps legibly.",
+      "observations": [
+        "The first map row continues below the captured lower edge."
+      ],
+      "method": "Personally opened the original PNG with view_image",
+      "reviewed_utc": "2026-12-09T16:48:17.071200+00:00",
+      "original_bytes_rechecked_unchanged_after_review": true
+    },
+    {
+      "path": "published-samuel/2-samuel-6-kjv-390.png",
+      "bytes": 80398,
+      "sha256": "b10a978079f6db4f719017335b23c3b672501c6426c616322a73105d03399765",
+      "width": 390,
+      "height": 844,
+      "source_report": "published-samuel/samuel-reader.json",
+      "capture_settlement": {
+        "filename": "2-samuel-6-kjv-390.png",
+        "scroll_x": 0,
+        "scroll_y": 3053904,
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "images": [],
+        "font_status": "loaded"
+      },
+      "actual_image_opened": true,
+      "decision": "PASS_VISIBLE_CAPTURE",
+      "what_seen": "Mobile 2 Samuel 6 modal fits the screen with readable verses 1\u20133 and the start of 4. Chapter title and close control do not overlap; no text spills horizontally.",
+      "observations": [
+        "Verse 4 continues below the modal viewport."
+      ],
+      "method": "Personally opened the original PNG with view_image",
+      "reviewed_utc": "2026-12-09T16:48:24.785979+00:00",
+      "original_bytes_rechecked_unchanged_after_review": true
+    },
+    {
+      "path": "published-samuel/2-samuel-chapter-7-390.png",
+      "bytes": 89168,
+      "sha256": "60f96c00d0b0d9effaa00add49a37c76e33b975c9c15ab358bbabbf23cc62b3c",
+      "width": 390,
+      "height": 844,
+      "source_report": "published-samuel/samuel-reader.json",
+      "capture_settlement": {
+        "filename": "2-samuel-chapter-7-390.png",
+        "scroll_x": 0,
+        "scroll_y": 3073518,
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "images": [],
+        "font_status": "loaded"
+      },
+      "actual_image_opened": true,
+      "decision": "PASS_VISIBLE_CAPTURE",
+      "what_seen": "Mobile study 7 title wraps across two readable lines. The complete introductory paragraph and KJV link fit naturally above the reading map; the table remains within page width.",
+      "observations": [
+        "The first map row is partly visible at the lower edge."
+      ],
+      "method": "Personally opened the original PNG with view_image",
+      "reviewed_utc": "2026-12-09T16:48:35.500506+00:00",
+      "original_bytes_rechecked_unchanged_after_review": true
+    },
+    {
+      "path": "published-samuel/2-samuel-7-kjv-390.png",
+      "bytes": 77868,
+      "sha256": "b1da3807d8e6f34eaae7f7d54ba7845ac18dd50766f29f9dbbd629015f82d2cd",
+      "width": 390,
+      "height": 844,
+      "source_report": "published-samuel/samuel-reader.json",
+      "capture_settlement": {
+        "filename": "2-samuel-7-kjv-390.png",
+        "scroll_x": 0,
+        "scroll_y": 3073518,
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "images": [],
+        "font_status": "loaded"
+      },
+      "actual_image_opened": true,
+      "decision": "PASS_VISIBLE_CAPTURE",
+      "what_seen": "Mobile 2 Samuel 7 modal shows the chapter heading, close control and fully readable opening verses 1\u20135 within its margins. Line wrapping and italics remain clear.",
+      "observations": [
+        "Later verses lie below the modal viewport; no screenshot claim of full-chapter coverage."
+      ],
+      "method": "Personally opened the original PNG with view_image",
+      "reviewed_utc": "2026-12-09T16:48:46.456044+00:00",
+      "original_bytes_rechecked_unchanged_after_review": true
+    },
+    {
+      "path": "published-samuel/2-samuel-chapter-8-390.png",
+      "bytes": 88185,
+      "sha256": "1e8fc7da4f21e9380183151f15545efc505c0f15d4a0d7b7f4d71f414a1791f2",
+      "width": 390,
+      "height": 844,
+      "source_report": "published-samuel/samuel-reader.json",
+      "capture_settlement": {
+        "filename": "2-samuel-chapter-8-390.png",
+        "scroll_x": 0,
+        "scroll_y": 3097848,
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "images": [],
+        "font_status": "loaded"
+      },
+      "actual_image_opened": true,
+      "decision": "PASS_VISIBLE_CAPTURE",
+      "what_seen": "Mobile study 8 title wraps into three lines without overlap. The KJV link and complete introduction remain legible; reading-map columns begin inside the page margins.",
+      "observations": [
+        "Only the header and beginning of the first table row are visible at the lower edge."
+      ],
+      "method": "Personally opened the original PNG with view_image",
+      "reviewed_utc": "2026-12-09T16:48:55.196561+00:00",
+      "original_bytes_rechecked_unchanged_after_review": true
+    },
+    {
+      "path": "published-samuel/2-samuel-study-stop-8-390.png",
+      "bytes": 164775,
+      "sha256": "b53d0e608958361eafcff485fe5f401ba4e7b64935905e52c5559a0d95205fcb",
+      "width": 390,
+      "height": 844,
+      "source_report": "published-samuel/samuel-reader.json",
+      "capture_settlement": {
+        "filename": "2-samuel-study-stop-8-390.png",
+        "scroll_x": 0,
+        "scroll_y": 3118412,
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "images": [
+          {
+            "src": "assets/paintings/book-11-1-kings.jpg",
+            "complete": true,
+            "natural_width": 1672,
+            "natural_height": 941
+          }
+        ],
+        "font_status": "loaded"
+      },
+      "actual_image_opened": true,
+      "decision": "PASS_VISIBLE_CAPTURE",
+      "what_seen": "Mobile study 8 source-note ending states that no chapter 9 study is begun. Only Chapter 7 and Chapter index footer links appear; the next visible section is 1 Kings with its existing painting.",
+      "observations": [
+        "Source-note opening is above the viewport and the painting is cropped below; no missing next-study 9 control is expected."
+      ],
+      "method": "Personally opened the original PNG with view_image",
+      "reviewed_utc": "2026-12-09T16:50:25.731735+00:00",
+      "original_bytes_rechecked_unchanged_after_review": true
+    },
+    {
+      "path": "published-samuel/2-samuel-8-kjv-390.png",
+      "bytes": 89891,
+      "sha256": "f546e6af3428ae319854a50ec914a547b2b82df8cd0d83fdba2f7d5ddf56ac35",
+      "width": 390,
+      "height": 844,
+      "source_report": "published-samuel/samuel-reader.json",
+      "capture_settlement": {
+        "filename": "2-samuel-8-kjv-390.png",
+        "scroll_x": 0,
+        "scroll_y": 3097653,
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "images": [],
+        "font_status": "loaded"
+      },
+      "actual_image_opened": true,
+      "decision": "PASS_VISIBLE_CAPTURE",
+      "what_seen": "Mobile 2 Samuel 8 modal fits the viewport and shows readable verses 1\u20133 with the start of 4. The title and close control are unobstructed; backdrop text is visible above and below the overlay.",
+      "observations": [
+        "Preserve the different backdrop/scroll state; no recapture requested.",
+        "Verse 4 begins at the cropped modal bottom; complete 18-verse checking belongs to machine evidence."
+      ],
+      "method": "Personally opened the original PNG with view_image",
+      "reviewed_utc": "2026-12-09T16:49:11.402402+00:00",
+      "original_bytes_rechecked_unchanged_after_review": true
+    },
+    {
+      "path": "published-samuel/boundary-1-samuel-31-footer-390.png",
+      "bytes": 138042,
+      "sha256": "74ee32120c8e7397f1b525b8f3661c822ae0b9909adc16fad6b652d44d95cd8f",
+      "width": 390,
+      "height": 844,
+      "source_report": "published-samuel/samuel-reader.json",
+      "capture_settlement": {
+        "filename": "boundary-1-samuel-31-footer-390.png",
+        "scroll_x": 0,
+        "scroll_y": 2950213,
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "images": [
+          {
+            "src": "assets/paintings/book-10-2-samuel.jpg",
+            "complete": true,
+            "natural_width": 1672,
+            "natural_height": 941
+          }
+        ],
+        "font_status": "loaded"
+      },
+      "actual_image_opened": true,
+      "decision": "PASS_VISIBLE_CAPTURE",
+      "what_seen": "Mobile source-note ending and footer links Chapter 30, Chapter index and 2 Samuel 1 fit on one line without collision. Below, the 2 Samuel heading, Browse 8 chapter studies link and top of the painting render clearly.",
+      "observations": [
+        "The source-note start is above the viewport and the painting extends below it; preserve this actual boundary framing."
+      ],
+      "method": "Personally opened the original PNG with view_image",
+      "reviewed_utc": "2026-12-09T16:49:27.678261+00:00",
+      "original_bytes_rechecked_unchanged_after_review": true
+    },
+    {
+      "path": "published-samuel/boundary-2-samuel-1-arrival-390.png",
+      "bytes": 80031,
+      "sha256": "f8624bde0b5eb48f322929a84c5136507cf55a406fd6d24b944e3ce58fdb6aaa",
+      "width": 390,
+      "height": 844,
+      "source_report": "published-samuel/samuel-reader.json",
+      "capture_settlement": {
+        "filename": "boundary-2-samuel-1-arrival-390.png",
+        "scroll_x": 0,
+        "scroll_y": 2958859,
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "images": [],
+        "font_status": "loaded"
+      },
+      "actual_image_opened": true,
+      "decision": "PASS_VISIBLE_CAPTURE",
+      "what_seen": "Mobile arrival shows the correct 2 Samuel 1 title in three lines, KJV link, readable introduction and the start of the reading map within margins.",
+      "observations": [
+        "Lower table rows remain below the viewport; this confirms the arrival state rather than complete source coverage."
+      ],
+      "method": "Personally opened the original PNG with view_image",
+      "reviewed_utc": "2026-12-09T16:49:39.123573+00:00",
+      "original_bytes_rechecked_unchanged_after_review": true
+    },
+    {
+      "path": "published-samuel/boundary-2-samuel-4-footer-390.png",
+      "bytes": 93531,
+      "sha256": "ba5a6f8ce594f4c285397384d75ca2795aeafa3520784bc556f3bff16e149b78",
+      "width": 390,
+      "height": 844,
+      "source_report": "published-samuel/samuel-reader.json",
+      "capture_settlement": {
+        "filename": "boundary-2-samuel-4-footer-390.png",
+        "scroll_x": 0,
+        "scroll_y": 3034693,
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "images": [],
+        "font_status": "loaded"
+      },
+      "actual_image_opened": true,
+      "decision": "PASS_VISIBLE_CAPTURE_WITH_PRESERVED_HISTORICAL_NOTE",
+      "what_seen": "Mobile chapter 4 footer has three legible non-overlapping links including Chapter 5, followed by a clearly wrapped study 5 title and KJV link.",
+      "observations": [
+        "The historical no-chapter 5-manuscript source-note sentence is retained unchanged; do not redraft accepted chapter 4 to remove this capture observation.",
+        "The study 5 introduction continues below the viewport."
+      ],
+      "method": "Personally opened the original PNG with view_image",
+      "reviewed_utc": "2026-12-09T16:50:02.545020+00:00",
+      "original_bytes_rechecked_unchanged_after_review": true
+    },
+    {
+      "path": "published-samuel/boundary-2-samuel-5-arrival-390.png",
+      "bytes": 85063,
+      "sha256": "412fa7d3412ffb79077c6fd46f0b8b7264050d02074e47f54dcfbf376af85a0d",
+      "width": 390,
+      "height": 844,
+      "source_report": "published-samuel/samuel-reader.json",
+      "capture_settlement": {
+        "filename": "boundary-2-samuel-5-arrival-390.png",
+        "scroll_x": 0,
+        "scroll_y": 3035155,
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "images": [],
+        "font_status": "loaded"
+      },
+      "actual_image_opened": true,
+      "decision": "PASS_VISIBLE_CAPTURE",
+      "what_seen": "Mobile 4\u21925 arrival shows the readable three-line study 5 title, KJV link, complete introduction and beginning of the reading map.",
+      "observations": [
+        "This file is byte-identical to 2-samuel-chapter-5-390.png but was opened and inspected separately. Both original event files remain retained."
+      ],
+      "method": "Personally opened the original PNG with view_image",
+      "reviewed_utc": "2026-12-09T16:50:11.837585+00:00",
+      "original_bytes_rechecked_unchanged_after_review": true
+    },
+    {
+      "path": "published-charts/2-samuel-chart-initial-1440.png",
+      "bytes": 137615,
+      "sha256": "d04efebbf58e4dade685d81d3cd6dd85dfeeeb77cfda9fa2bf3aaaaf73bbdfa8",
+      "width": 1440,
+      "height": 1000,
+      "source_report": "published-charts/samuel-chart-captures.json",
+      "capture_settlement": {
+        "filename": "2-samuel-chart-initial-1440.png",
+        "scroll_x": 0,
+        "scroll_y": 1466583,
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        },
+        "images": [
+          {
+            "src": "assets/outline-10-2-samuel.svg",
+            "complete": true,
+            "natural_width": 219,
+            "natural_height": 150
+          }
+        ],
+        "font_status": "loaded"
+      },
+      "actual_image_opened": true,
+      "decision": "PASS_VISIBLE_CAPTURE",
+      "what_seen": "Desktop initial outline shows 2 Samuel at a glance, all seven range bands 1\u20134 through 21\u201324 and readable descriptions. The chart occupies its horizontal frame while the fixed sidebar remains stable.",
+      "observations": [
+        "The outer right chart edge is beyond the initial horizontal frame; top Structure heading and bottom caption are partly viewport-cropped. These are preserved capture limits."
+      ],
+      "method": "Personally opened the original PNG with view_image",
+      "reviewed_utc": "2026-12-09T16:50:47.205880+00:00",
+      "original_bytes_rechecked_unchanged_after_review": true
+    },
+    {
+      "path": "published-charts/2-samuel-chart-right-1440.png",
+      "bytes": 127120,
+      "sha256": "6d05e42497837bcb6232aa3ee9b853f6a55c2eff2699043554495299947fe682",
+      "width": 1440,
+      "height": 1000,
+      "source_report": "published-charts/samuel-chart-captures.json",
+      "capture_settlement": {
+        "filename": "2-samuel-chart-right-1440.png",
+        "scroll_x": 0,
+        "scroll_y": 1466583,
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        },
+        "images": [
+          {
+            "src": "assets/outline-10-2-samuel.svg",
+            "complete": true,
+            "natural_width": 219,
+            "natural_height": 150
+          }
+        ],
+        "font_status": "loaded"
+      },
+      "actual_image_opened": true,
+      "decision": "PASS_VISIBLE_CAPTURE_WITH_EXPECTED_PAN_CLIPPING",
+      "what_seen": "Desktop right-edge capture reveals the rounded right boundary and row ends of the same outline. All seven descriptions remain readable; sidebar and page framing are stable.",
+      "observations": [
+        "The title beginning and left range labels are intentionally clipped after horizontal panning. The report records a programmatically set scroll_left 214; actual keyboard panning is a separate reader check."
+      ],
+      "method": "Personally opened the original PNG with view_image",
+      "reviewed_utc": "2026-12-09T16:50:47.205911+00:00",
+      "original_bytes_rechecked_unchanged_after_review": true
+    },
+    {
+      "path": "published-charts/2-samuel-chart-initial-390.png",
+      "bytes": 74720,
+      "sha256": "631781df6e340fef592721a5b0656cd75d9ca2dfe37b229054f46c671c314d96",
+      "width": 390,
+      "height": 844,
+      "source_report": "published-charts/samuel-chart-captures.json",
+      "capture_settlement": {
+        "filename": "2-samuel-chart-initial-390.png",
+        "scroll_x": 0,
+        "scroll_y": 2952975,
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "images": [
+          {
+            "src": "assets/outline-10-2-samuel.svg",
+            "complete": true,
+            "natural_width": 219,
+            "natural_height": 150
+          }
+        ],
+        "font_status": "loaded"
+      },
+      "actual_image_opened": true,
+      "decision": "PASS_VISIBLE_CAPTURE_WITH_PRESERVED_SMALL_LABELS",
+      "what_seen": "Mobile initial outline is present under Structure with all seven range bands and descriptions; caption and following Prophecy and Messianic passages heading remain within the page. The chart frame stays inside the document width.",
+      "observations": [
+        "Chart labels and subtitle are much smaller than surrounding body text; preserve this existing nonblocking small-label observation.",
+        "The outer right edge lies beyond the initial horizontal frame; no new image loss or layout collision is visible."
+      ],
+      "method": "Personally opened the original PNG with view_image",
+      "reviewed_utc": "2026-12-09T16:51:27.165332+00:00",
+      "original_bytes_rechecked_unchanged_after_review": true
+    },
+    {
+      "path": "published-charts/2-samuel-chart-right-390.png",
+      "bytes": 70956,
+      "sha256": "ab00caabf4dd775bed9c640ce7e28c8332a544082a32c6d07b9036a0dc5bef81",
+      "width": 390,
+      "height": 844,
+      "source_report": "published-charts/samuel-chart-captures.json",
+      "capture_settlement": {
+        "filename": "2-samuel-chart-right-390.png",
+        "scroll_x": 0,
+        "scroll_y": 2952975,
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "images": [
+          {
+            "src": "assets/outline-10-2-samuel.svg",
+            "complete": true,
+            "natural_width": 219,
+            "natural_height": 150
+          }
+        ],
+        "font_status": "loaded"
+      },
+      "actual_image_opened": true,
+      "decision": "PASS_VISIBLE_CAPTURE_WITH_EXPECTED_PAN_CLIPPING_AND_SMALL_LABELS",
+      "what_seen": "Mobile right-edge capture shows the complete rounded right row ends of the same seven-band outline, with surrounding paragraph, caption and next heading unchanged.",
+      "observations": [
+        "Left title/range labels are intentionally outside the horizontal frame after panning; chart text remains small. Both observations are retained without replacement.",
+        "Report records programmatic scroll_left 89; actual keyboard panning is separately evidenced in the reader report."
+      ],
+      "method": "Personally opened the original PNG with view_image",
+      "reviewed_utc": "2026-12-09T16:51:27.165362+00:00",
+      "original_bytes_rechecked_unchanged_after_review": true
+    }
+  ]
+}

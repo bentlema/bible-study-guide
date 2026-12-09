@@ -1,0 +1,137 @@
+{
+  "reviewer": "/root/implementation_review",
+  "tested_head": "7e8e1f7ca0a569e583c6b1322b6cbfb3c459fac0",
+  "non_png_files": 25,
+  "machine_JSON_reports": 7,
+  "retained_stage_logs": 18,
+  "all_files_read": true,
+  "component_report_hash_relationships_exact": true,
+  "raw_machine_pending_labels_preserved": true,
+  "files": [
+    {
+      "path": "chart-captures.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "chart-captures.stdout.txt",
+      "bytes": 84,
+      "sha256": "1a650378d2ed0cbea02acd8d438a9278ba99377ad82471e047cca5f2d0348827"
+    },
+    {
+      "path": "checkout-baseline.stderr.txt",
+      "bytes": 43,
+      "sha256": "fc5fa4b52456a4e3890152d2f2aa9bbc9e79833f3c42472461987ea9855aa6e5"
+    },
+    {
+      "path": "checkout-baseline.stdout.txt",
+      "bytes": 79,
+      "sha256": "1cfc8acb804d7d9e870d2ea43c1ed9c3f4208447d54b0446180a85abe656273d"
+    },
+    {
+      "path": "checkout-published.stderr.txt",
+      "bytes": 80,
+      "sha256": "5f4dcc0ddfddd754cc8269ac0f6e685de0cbaa67b830401328fa3c6ad72aa04e"
+    },
+    {
+      "path": "checkout-published.stdout.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "clone.stderr.txt",
+      "bytes": 93,
+      "sha256": "7f88c5432d2b0f3786fae2f6bb1d855f11c2369cf12e336f562f1969f7b42310"
+    },
+    {
+      "path": "clone.stdout.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "install-locked-packages.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "install-locked-packages.stdout.txt",
+      "bytes": 28,
+      "sha256": "9059b0c96a488da3c6a0bfd41a8ce031cbf62afe16aba16450202525ddfb99d2"
+    },
+    {
+      "path": "macos-run-summary.json",
+      "bytes": 17600,
+      "sha256": "9c11615ca909a1ce0ff4d09e885baa2edaafb7d8ade3c8c50e8a7e7f6d69dce7"
+    },
+    {
+      "path": "npm-version.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "npm-version.stdout.txt",
+      "bytes": 8,
+      "sha256": "3dbc807e13de125e909bea5877613d5d67989a43fb8e982fd79ba0efa46ac952"
+    },
+    {
+      "path": "published-charts/samuel-chart-captures.json",
+      "bytes": 6026,
+      "sha256": "2b27ef8cb3dadb8d188602e6bb11d1ae7057a7aad232a98edff09872001aa8ea"
+    },
+    {
+      "path": "published-git-preservation.json",
+      "bytes": 1560673,
+      "sha256": "e1663a94cf3ac977e51c61309eca8cc39b2e2a11c15bfc03cb0c5802f00a5fed"
+    },
+    {
+      "path": "published-offline/offline-report.json",
+      "bytes": 37239,
+      "sha256": "30aa7aa254f2ddb96fadca727559d399b812a24b7dd60a59f47dc039d0131b27"
+    },
+    {
+      "path": "published-runtime-input-identities.json",
+      "bytes": 150226,
+      "sha256": "d73f406ab2fd671b0b95e1043b40f3694e5a257fc31504e3b00a1147415225d0"
+    },
+    {
+      "path": "published-samuel/samuel-reader.json",
+      "bytes": 37261,
+      "sha256": "59b5bd41acfeb6130c5a4a5a5fb88f1b1de40a2e6de35183bc5a6efc922b4280"
+    },
+    {
+      "path": "published-source-to-html.json",
+      "bytes": 170390,
+      "sha256": "08b7f87ccf2509f9766ee36ed28d28cb5eb630e404968bf7cd16bd33898e0d51"
+    },
+    {
+      "path": "samuel-routes.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "samuel-routes.stdout.txt",
+      "bytes": 54,
+      "sha256": "2394ff81f3eef4ebcc5e0018bf950b54fff75e23ecd51e89df7834f84013475a"
+    },
+    {
+      "path": "seven-documents.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "seven-documents.stdout.txt",
+      "bytes": 374,
+      "sha256": "56f01392fc9cb37e4a0dac602c36fce6d486e5acd2ce2433d72ee70988a55338"
+    },
+    {
+      "path": "source-to-html.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "source-to-html.stdout.txt",
+      "bytes": 175,
+      "sha256": "91186c3f0c1bf1f518de19ed46c8f81d996759349e8dbe12bc851db2e1acba83"
+    }
+  ]
+}

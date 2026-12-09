@@ -1,0 +1,231 @@
+{
+  "schema": "acceptance-continuity-and-next-assignment-review/v1",
+  "reviewer": "/root/content_review",
+  "reviewed_utc": "2026-12-09T17:05:59.090015+00:00",
+  "status": "PASS_BOUNDED_ACCEPTANCE_CONTINUITY_AND_NEXT_ASSIGNMENT",
+  "actual_inspected_local_commit": "4c0851bb3e5c845724f6c3612b419abf04dd4ca1",
+  "actual_inspected_tree": "ae5b3e8da130e562786e78e1be727f4939ec410a",
+  "clean_worktree": true,
+  "scope": "Entire owner-run acceptance README and acceptance.json, latest complete six-field coordinator prefix, and entire next assignment. The review compares claims with exact independent acceptance receipts; it does not rerun or rereview source, images, browser execution, all machine inputs or final publication.",
+  "files": [
+    {
+      "path": "docs/qa/2-samuel-05-08/owner-run-acceptance/README.md",
+      "bytes": 9888,
+      "sha256": "52663f29742ea266d50b47f97dd28d23f02111a34b72afad4bab18e69da8a658",
+      "git_blob": "c14083ed728023b4ba267313fe42c2b930ea4a1b",
+      "actual_read_scope": "Entire file personally read",
+      "initial_snapshot_matches_final_candidate": true
+    },
+    {
+      "path": "docs/qa/2-samuel-05-08/owner-run-acceptance/acceptance.json",
+      "bytes": 7597,
+      "sha256": "daab4a56e6a2349da79c8d4dd209b6be3619a57dcc644a5da13ea8d392020bcd",
+      "git_blob": "e3c7b3577d3998651d686416510317d9926b4a73",
+      "actual_read_scope": "Entire file personally read",
+      "initial_snapshot_matches_final_candidate": true
+    },
+    {
+      "path": "docs/handoffs/00-coordination.md",
+      "bytes": 311272,
+      "sha256": "7a09317bb46f78b1a619e3c3ace9554dfeaadcf09370aa4b48c57790a0e53412",
+      "git_blob": "a1e4c40af139a2845a882f0e5ca977703ad2158d",
+      "actual_read_scope": "Latest six-field prefix only, with whole-file identity and tested-baseline suffix checked",
+      "initial_snapshot_matches_final_candidate": true
+    },
+    {
+      "path": "docs/handoffs/Bible-Study-Guide-After-2-Samuel-05-08-Acceptance.txt",
+      "bytes": 6267,
+      "sha256": "67f21fe9c87c26772efdc8cbe69bf71c58a7f9972293082ca27358935964bb2b",
+      "git_blob": "33ed3fe8da83c8494de671ed13c22f51990f2c5f",
+      "actual_read_scope": "Entire file personally read",
+      "initial_snapshot_matches_final_candidate": true
+    }
+  ],
+  "shared_prefix_identity": {
+    "bytes": 6875,
+    "sha256": "fb0c5c0dd713d8049fed8d55da89edd168b50a70910afc417e258243580e3afe",
+    "personally_read_complete_coordinator_prefix": true,
+    "six_shared_prefix_and_suffix_checks": [
+      {
+        "path": "docs/PROJECT-CONTEXT.md",
+        "current_prefix_bytes": 6875,
+        "current_prefix_sha256": "fb0c5c0dd713d8049fed8d55da89edd168b50a70910afc417e258243580e3afe",
+        "same_prefix_as_actually_read_coordinator": true,
+        "full_tested_document_suffix_bytes": 122670,
+        "full_tested_document_suffix_sha256": "84e6e79c626e8a1980cba1c04c9928c91897c81a6ab45088c689b251193b6d12",
+        "tested_suffix_byte_exact": true
+      },
+      {
+        "path": "docs/STATUS.md",
+        "current_prefix_bytes": 6875,
+        "current_prefix_sha256": "fb0c5c0dd713d8049fed8d55da89edd168b50a70910afc417e258243580e3afe",
+        "same_prefix_as_actually_read_coordinator": true,
+        "full_tested_document_suffix_bytes": 122987,
+        "full_tested_document_suffix_sha256": "d5908565dccaef51e55b5b78212b9b05d8113f85c6cbd20c174a76444150dea4",
+        "tested_suffix_byte_exact": true
+      },
+      {
+        "path": "docs/WORKFLOW.md",
+        "current_prefix_bytes": 6875,
+        "current_prefix_sha256": "fb0c5c0dd713d8049fed8d55da89edd168b50a70910afc417e258243580e3afe",
+        "same_prefix_as_actually_read_coordinator": true,
+        "full_tested_document_suffix_bytes": 76642,
+        "full_tested_document_suffix_sha256": "338cd9ff1cd461103adc97e07a335a280bb652abe67ad616569eb68fff043f8c",
+        "tested_suffix_byte_exact": true
+      },
+      {
+        "path": "docs/CHAPTER-EXPANSION-PRIORITY.md",
+        "current_prefix_bytes": 6875,
+        "current_prefix_sha256": "fb0c5c0dd713d8049fed8d55da89edd168b50a70910afc417e258243580e3afe",
+        "same_prefix_as_actually_read_coordinator": true,
+        "full_tested_document_suffix_bytes": 44059,
+        "full_tested_document_suffix_sha256": "6e6c9596e5b35dab480836f04b7997387bde7469235bffa882db47d30175426a",
+        "tested_suffix_byte_exact": true
+      },
+      {
+        "path": "source/PROJECT-PLAN.md",
+        "current_prefix_bytes": 6875,
+        "current_prefix_sha256": "fb0c5c0dd713d8049fed8d55da89edd168b50a70910afc417e258243580e3afe",
+        "same_prefix_as_actually_read_coordinator": true,
+        "full_tested_document_suffix_bytes": 60614,
+        "full_tested_document_suffix_sha256": "9be26ea0bd26950c9df4748674555ebc9b34b64f99f0373e989e887ad1fccad9",
+        "tested_suffix_byte_exact": true
+      },
+      {
+        "path": "docs/handoffs/00-coordination.md",
+        "current_prefix_bytes": 6875,
+        "current_prefix_sha256": "fb0c5c0dd713d8049fed8d55da89edd168b50a70910afc417e258243580e3afe",
+        "same_prefix_as_actually_read_coordinator": true,
+        "full_tested_document_suffix_bytes": 301180,
+        "full_tested_document_suffix_sha256": "b91481883a2bfb68c4dac7c890d112bd685efe13d6d0a6628bb6b20261050d68",
+        "tested_suffix_byte_exact": true
+      }
+    ]
+  },
+  "independent_receipt_bindings": [
+    {
+      "path": "independent/machine/independent-machine-acceptance.json",
+      "bytes": 13473,
+      "sha256": "fc1b74b00e1ba1c2b9c496e85551bc7acbaf90e204ccb9b45ab014027ea737e2",
+      "git_blob": "69fe0fa0df876057193d1327c9ed2b79a2687d03",
+      "actual_bytes_match_declared_identity": true,
+      "decision": "ACCEPTED_MACHINE_PROVENANCE_AND_INPUTS_ONLY"
+    },
+    {
+      "path": "independent/samuel/actual-visual-review.json",
+      "bytes": 4275,
+      "sha256": "72f938f30f609e6466371d7b7c9d2549314b9c6681517d4906391326a2356265",
+      "git_blob": "7eb95dbba4fe5ea57ddf0d379a0bbdf08db35e3e",
+      "actual_bytes_match_declared_identity": true,
+      "decision": "PASS_SAMUEL_AND_CHART_ACTUAL_VISUAL_SCOPE"
+    },
+    {
+      "path": "independent/offline/offline-screenshot-review.json",
+      "bytes": 53564,
+      "sha256": "b4f0fe2e7f52ea6a1d5a69a8637f91ae1cf95723f5323734c96b244b1e8c2e5b",
+      "git_blob": "dfde0e45a2b98fcbb216c1027a4477312dec79fc",
+      "actual_bytes_match_declared_identity": true,
+      "decision": "PASS \u2014 all 31 original general-document screenshots actually opened and visually reviewed; no blocking visual defect found within captured scope"
+    },
+    {
+      "path": "independent/machine/public-import-review.json",
+      "bytes": 64198,
+      "sha256": "6d24a0b5acd58a5e1b6c4c916e15e4667e295bcd9684a42e160a453298a32ceb",
+      "git_blob": "0580735c75554ca68916a660d54fbbac16b729ca",
+      "actual_bytes_match_declared_identity": true,
+      "decision": "ACCEPTED_EXACT_PUBLIC_PRIVACY_IMPORT_ONLY"
+    }
+  ],
+  "checks": [
+    {
+      "subject": "New accepted gates are supported",
+      "result": "PASS",
+      "detail": "Combined runtime and milestone flags are true only for5\u20138. Four exact separately owned acceptance receipts support machine/input,32Samuel/chart images,31general images and privacy import; no unresolved blocking finding is recorded."
+    },
+    {
+      "subject": "Source and counts remain accurate",
+      "result": "PASS",
+      "detail": "Accepted source8342058311a9c84a2572171a37e84a566e5279fc/treefb66b0e85a1c459b940b08b09b1366f676668260 retains four manuscripts,95verses,15,867complete-Markdown words,32questions and all ten editorial identities. Working275/eight Samuel/24canonical chapters/695verses/205studyverses are distinct from illustrated117."
+    },
+    {
+      "subject": "Runtime execution scope",
+      "result": "PASS",
+      "detail": "Fresh actual published checkouts, no rebuild, local files, offline browser networking,1440\u00d71000 and390\u00d7844; exact owner versions/timing and nine stages/18logs match the machine receipt. Reported host arm64 is kept separate from generic browser-user-agent wording."
+    },
+    {
+      "subject": "Behavior and chart/print limitations",
+      "result": "PASS",
+      "detail": "All275rendered texts, four new routes, both indexes, actual5\u21924\u21925 and5\u21926\u21927\u21928, both Samuel boundaries and stop8 are supported. All220chart placements per viewport receive130%/focus/programmatic-edge checks; keyboard movement is specifically the selected outline. Ordinary print comparisons cover220placements/five documents; missing per-chart coordinate arrays and noPDF/device/other-browser claims remain explicit."
+    },
+    {
+      "subject": "Distinct input unions and whole-file readback",
+      "result": "PASS",
+      "detail": "Runtime423, static723, accepted editorial10 and content/validation18 remain separate. Tested tree2906/files2703/381009684bytes, protected2499 and seven historical suffixes are attributed to independent machine/publication evidence. Both tested unions must remain exact on acceptance-only publication."
+    },
+    {
+      "subject": "All actual images and observations preserved",
+      "result": "PASS",
+      "detail": "The two visual receipts sum to63 individually opened actual PNGs, including equal-byte event files. Small mobile labels, rightward-pan clipping, partial modal/capture boundaries, chapter8backdrop, historical chapter4wording, root-desktop2 Samuel24, Genesis49modals and initial README code-pane position remain explicit; no recapture is claimed."
+    },
+    {
+      "subject": "Private originals and public derivatives",
+      "result": "PASS",
+      "detail": "Original archive18,431,646bytes/hash and88substantive files/92metadata companions remain protected. Public import84exact originals+4text derivatives and10prefix substitutions match the accepted import receipt. Original component hashes/pending labels remain unchanged; no private prefix value is published in these documents."
+    },
+    {
+      "subject": "Historical status and preservation",
+      "result": "PASS",
+      "detail": "Prior1 Samuel and2 Samuel1\u20134milestones remain accepted. The ten source files and accepted book handoff remain unchanged during acceptance. Scripture encoding/hash, assets, original evidence, complete suffixes, framework and separate teacher/art/chart/register/release/navigation/maps/history/private-restoration gates remain protected."
+    },
+    {
+      "subject": "Actual checkpoints and PR21",
+      "result": "PASS",
+      "detail": "Tested main7e8e1f7ca0a569e583c6b1322b6cbfb3c459fac0/tree d0cd352fccddab9b3c7dd29aed8effbf837b700c and its ordered parents are correct. PR21 is identified without inventing the containing final commit; final main/tree/task/parents/full readback and union preservation explicitly belong to its actual post-merge record."
+    },
+    {
+      "subject": "Next assignment and owner-command preference",
+      "result": "PASS",
+      "detail": "Complete next assignment is9\u201312 only, stop13; accepted1\u20138 are not redrafted. It targets275\u2192279 and12-of24 only if live baseline remains unchanged, requires new-range gates false until actual evidence passes, preserves newer work and all evidence, and requires a directly pasteable Terminal command rather than manual script-file creation."
+    },
+    {
+      "subject": "Current stopping point and automatic next prompt",
+      "result": "PASS",
+      "detail": "Current acceptance task stops before9;9\u201312work is explicitly not begun here. Automatically provide the next ready-to-paste prompt with actual final checkpoints and carry that rule forward."
+    },
+    {
+      "subject": "Exact document and shared-prefix binding",
+      "result": "PASS",
+      "detail": "All four initial snapshots exactly match the clean candidate. The personally read6875-byte latest coordinator prefix is identical across the six named shared documents, and each retains its entire tested-main document as an exact suffix."
+    }
+  ],
+  "blocking_findings": [],
+  "required_corrections": [],
+  "reviewed_combined_status": {
+    "source_content_accepted": true,
+    "reader_runtime_accepted": true,
+    "milestone_complete": true,
+    "scope": "Accepted5\u20138 milestone only; new9\u201312runtime and milestone gates are not accepted or begun."
+  },
+  "tested_main": "7e8e1f7ca0a569e583c6b1322b6cbfb3c459fac0",
+  "tested_tree": "d0cd352fccddab9b3c7dd29aed8effbf837b700c",
+  "tested_ordered_parents": [
+    "d7c1d5a0aedb266734b08cc573d65a3f47197a37",
+    "336b3b1bf99d6def28af8ba0764c105378d25565"
+  ],
+  "acceptance_pr": 21,
+  "containing_final_publication_identity": "Deferred to actual PR21 post-merge record; not asserted by this containing candidate or this continuity review.",
+  "current_task_stop_before": 9,
+  "next_assignment_chapters": [
+    9,
+    10,
+    11,
+    12
+  ],
+  "next_assignment_stop_before": 13,
+  "next_assignment_begun_in_this_task": false,
+  "automatic_next_prompt_carried_forward": true,
+  "directly_pasteable_terminal_owner_command_preference_carried_forward": true,
+  "repository_files_edited_by_reviewer": false,
+  "frozen_previous_content_visual_and_continuity_evidence_modified": false,
+  "remaining": "Expected-head acceptance publication and separate final actual parents/tree/every-file readback with exact423-runtime and723-static union preservation. Then deliver the actual final checkpoints and ready-to-paste9\u201312prompt. No new source batch begins here."
+}

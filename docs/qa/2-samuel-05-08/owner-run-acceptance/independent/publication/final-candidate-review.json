@@ -1,0 +1,786 @@
+{
+  "schema": "independent-final-acceptance-candidate-review/v1",
+  "reviewer": "/root/implementation_review",
+  "reviewed_utc": "2026-12-09T17:06:34.068640+00:00",
+  "decision": "ACCEPTED_FINAL_METADATA_EVIDENCE_IMPORT_AND_INPUT_PRESERVATION_FOR_PUBLICATION",
+  "scope": "2 Samuel 5–8 acceptance only; stop before 9. No source re-review, browser execution, rebuild or new runtime run.",
+  "local_candidate": "4c0851bb3e5c845724f6c3612b419abf04dd4ca1",
+  "tree": "ae5b3e8da130e562786e78e1be727f4939ec410a",
+  "local_parent": "c1be7250aec8c083ce8bc54db1f558d91c61df86",
+  "tested_main": "7e8e1f7ca0a569e583c6b1322b6cbfb3c459fac0",
+  "clean_before_and_after": true,
+  "publication_next_gate": "Actual published task and final main API/Git parents, complete tree and every-file/raw-object readback. This local receipt does not assert publication already happened.",
+  "all_new_metadata_actually_read": [
+    "acceptance.json",
+    "README.md",
+    "startup-continuity.json",
+    "complete identical 42-line new prefix in all six shared documents",
+    "docs/handoffs/Bible-Study-Guide-After-2-Samuel-05-08-Acceptance.txt"
+  ],
+  "acceptance_claims_supported_by_frozen_machine_and_actual_visual_receipts": true,
+  "reader_runtime_accepted": true,
+  "milestone_complete": true,
+  "same_scope_gates_only": true,
+  "source_runtime_static_and_other_gates_distinguished": true,
+  "prior_baseline_files": 2703,
+  "whole_files_exact": 2697,
+  "allowed_additive_suffixes": [
+    {
+      "path": "docs/CHAPTER-EXPANSION-PRIORITY.md",
+      "whole_starting_bytes": 44059,
+      "whole_starting_sha256": "6e6c9596e5b35dab480836f04b7997387bde7469235bffa882db47d30175426a",
+      "whole_suffix_exact": true,
+      "added_prefix_bytes": 6875,
+      "added_prefix_sha256": "fb0c5c0dd713d8049fed8d55da89edd168b50a70910afc417e258243580e3afe",
+      "current_file": {
+        "path": "docs/CHAPTER-EXPANSION-PRIORITY.md",
+        "mode": "100644",
+        "type": "blob",
+        "git_blob": "46daa6cd9f9a5cb2481ba75f2c27e6f044468486",
+        "bytes": 50934,
+        "sha256": "8a682403bbe684881717dc77189467fae77bd6cdca0ac06d3a72d2a28661b36b",
+        "disk_bytes_match_Git_object": true
+      }
+    },
+    {
+      "path": "docs/PROJECT-CONTEXT.md",
+      "whole_starting_bytes": 122670,
+      "whole_starting_sha256": "84e6e79c626e8a1980cba1c04c9928c91897c81a6ab45088c689b251193b6d12",
+      "whole_suffix_exact": true,
+      "added_prefix_bytes": 6875,
+      "added_prefix_sha256": "fb0c5c0dd713d8049fed8d55da89edd168b50a70910afc417e258243580e3afe",
+      "current_file": {
+        "path": "docs/PROJECT-CONTEXT.md",
+        "mode": "100644",
+        "type": "blob",
+        "git_blob": "092f2ca0368672bdb94a3501cb026af2242e1517",
+        "bytes": 129545,
+        "sha256": "28fa5184b360c106ab348a609679584712e00c74394af341280978b56b0eaa3b",
+        "disk_bytes_match_Git_object": true
+      }
+    },
+    {
+      "path": "docs/STATUS.md",
+      "whole_starting_bytes": 122987,
+      "whole_starting_sha256": "d5908565dccaef51e55b5b78212b9b05d8113f85c6cbd20c174a76444150dea4",
+      "whole_suffix_exact": true,
+      "added_prefix_bytes": 6875,
+      "added_prefix_sha256": "fb0c5c0dd713d8049fed8d55da89edd168b50a70910afc417e258243580e3afe",
+      "current_file": {
+        "path": "docs/STATUS.md",
+        "mode": "100644",
+        "type": "blob",
+        "git_blob": "d0db437adf354b2254bcdc2c5b3b3bded50bfc79",
+        "bytes": 129862,
+        "sha256": "7bf361d6e643ab0c29ed9928b877a7af73b26e5637091fe7c78a9bc569c58aae",
+        "disk_bytes_match_Git_object": true
+      }
+    },
+    {
+      "path": "docs/WORKFLOW.md",
+      "whole_starting_bytes": 76642,
+      "whole_starting_sha256": "338cd9ff1cd461103adc97e07a335a280bb652abe67ad616569eb68fff043f8c",
+      "whole_suffix_exact": true,
+      "added_prefix_bytes": 6875,
+      "added_prefix_sha256": "fb0c5c0dd713d8049fed8d55da89edd168b50a70910afc417e258243580e3afe",
+      "current_file": {
+        "path": "docs/WORKFLOW.md",
+        "mode": "100644",
+        "type": "blob",
+        "git_blob": "105c87caa3d0c8711a9f727e2f5d67ab10b88da2",
+        "bytes": 83517,
+        "sha256": "c03a2f4d18c9c6c3885a39698fbe6508d9a09a77e430392bc219be5fddfc021f",
+        "disk_bytes_match_Git_object": true
+      }
+    },
+    {
+      "path": "docs/handoffs/00-coordination.md",
+      "whole_starting_bytes": 301180,
+      "whole_starting_sha256": "b91481883a2bfb68c4dac7c890d112bd685efe13d6d0a6628bb6b20261050d68",
+      "whole_suffix_exact": true,
+      "added_prefix_bytes": 10092,
+      "added_prefix_sha256": "2a91e19ee8120e63dff99ae210416f329639c45a599be3a9450f084276392d72",
+      "current_file": {
+        "path": "docs/handoffs/00-coordination.md",
+        "mode": "100644",
+        "type": "blob",
+        "git_blob": "a1e4c40af139a2845a882f0e5ca977703ad2158d",
+        "bytes": 311272,
+        "sha256": "7a09317bb46f78b1a619e3c3ace9554dfeaadcf09370aa4b48c57790a0e53412",
+        "disk_bytes_match_Git_object": true
+      }
+    },
+    {
+      "path": "source/PROJECT-PLAN.md",
+      "whole_starting_bytes": 60614,
+      "whole_starting_sha256": "9be26ea0bd26950c9df4748674555ebc9b34b64f99f0373e989e887ad1fccad9",
+      "whole_suffix_exact": true,
+      "added_prefix_bytes": 6875,
+      "added_prefix_sha256": "fb0c5c0dd713d8049fed8d55da89edd168b50a70910afc417e258243580e3afe",
+      "current_file": {
+        "path": "source/PROJECT-PLAN.md",
+        "mode": "100644",
+        "type": "blob",
+        "git_blob": "bd489e71b4a92a3bd2207f78cfcfbbe9fec17d13",
+        "bytes": 67489,
+        "sha256": "122cae0270145a0ac9592b9800d5b54910ad474788be389a158f0d00eceec773",
+        "disk_bytes_match_Git_object": true
+      }
+    }
+  ],
+  "new_files": 130,
+  "new_file_paths": [
+    "docs/handoffs/Bible-Study-Guide-After-2-Samuel-05-08-Acceptance.txt",
+    "docs/qa/2-samuel-05-08/owner-run-acceptance/README.md",
+    "docs/qa/2-samuel-05-08/owner-run-acceptance/acceptance.json",
+    "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/chart-captures.stderr.txt",
+    "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/chart-captures.stdout.txt",
+    "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/checkout-baseline.stderr.txt",
+    "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/checkout-baseline.stdout.txt",
+    "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/checkout-published.stderr.txt",
+    "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/checkout-published.stdout.txt",
+    "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/clone.stderr.txt",
+    "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/clone.stdout.txt",
+    "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/install-locked-packages.stderr.txt",
+    "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/install-locked-packages.stdout.txt",
+    "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/macos-run-summary.json",
+    "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/npm-version.stderr.txt",
+    "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/npm-version.stdout.txt",
+    "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/published-charts/2-samuel-chart-initial-1440.png",
+    "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/published-charts/2-samuel-chart-initial-390.png",
+    "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/published-charts/2-samuel-chart-right-1440.png",
+    "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/published-charts/2-samuel-chart-right-390.png",
+    "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/published-charts/samuel-chart-captures.json",
+    "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/published-git-preservation.json",
+    "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/published-offline/Exodus-Study-desktop.png",
+    "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/published-offline/Exodus-Study-mobile.png",
+    "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/published-offline/Exodus-Study-reading-desktop.png",
+    "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/published-offline/Exodus-Study-reading-mobile.png",
+    "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/published-offline/Exodus-Study-scripture-desktop.png",
+    "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/published-offline/Exodus-Study-scripture-mobile.png",
+    "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/published-offline/Genesis-Study-desktop.png",
+    "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/published-offline/Genesis-Study-mobile.png",
+    "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/published-offline/Genesis-Study-reading-desktop.png",
+    "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/published-offline/Genesis-Study-reading-mobile.png",
+    "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/published-offline/Genesis-Study-scripture-desktop.png",
+    "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/published-offline/Genesis-Study-scripture-mobile.png",
+    "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/published-offline/KJV-Prophecy-Passages-desktop.png",
+    "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/published-offline/KJV-Prophecy-Passages-mobile.png",
+    "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/published-offline/Leviticus-Study-desktop.png",
+    "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/published-offline/Leviticus-Study-mobile.png",
+    "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/published-offline/Leviticus-Study-reading-desktop.png",
+    "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/published-offline/Leviticus-Study-reading-mobile.png",
+    "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/published-offline/Leviticus-Study-scripture-desktop.png",
+    "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/published-offline/Leviticus-Study-scripture-mobile.png",
+    "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/published-offline/Leviticus-Visual-Atlas-desktop.png",
+    "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/published-offline/Leviticus-Visual-Atlas-mobile.png",
+    "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/published-offline/README-commands-mobile.png",
+    "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/published-offline/README-desktop.png",
+    "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/published-offline/README-mobile.png",
+    "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/published-offline/index-desktop.png",
+    "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/published-offline/index-mobile.png",
+    "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/published-offline/index-reading-desktop.png",
+    "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/published-offline/index-reading-mobile.png",
+    "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/published-offline/index-scripture-desktop.png",
+    "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/published-offline/index-scripture-mobile.png",
+    "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/published-offline/offline-report.json",
+    "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/published-runtime-input-identities.json",
+    "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/published-samuel/2-samuel-5-kjv-1440.png",
+    "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/published-samuel/2-samuel-5-kjv-390.png",
+    "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/published-samuel/2-samuel-6-kjv-1440.png",
+    "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/published-samuel/2-samuel-6-kjv-390.png",
+    "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/published-samuel/2-samuel-7-kjv-1440.png",
+    "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/published-samuel/2-samuel-7-kjv-390.png",
+    "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/published-samuel/2-samuel-8-kjv-1440.png",
+    "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/published-samuel/2-samuel-8-kjv-390.png",
+    "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/published-samuel/2-samuel-chapter-5-1440.png",
+    "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/published-samuel/2-samuel-chapter-5-390.png",
+    "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/published-samuel/2-samuel-chapter-6-1440.png",
+    "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/published-samuel/2-samuel-chapter-6-390.png",
+    "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/published-samuel/2-samuel-chapter-7-1440.png",
+    "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/published-samuel/2-samuel-chapter-7-390.png",
+    "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/published-samuel/2-samuel-chapter-8-1440.png",
+    "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/published-samuel/2-samuel-chapter-8-390.png",
+    "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/published-samuel/2-samuel-chapter-index-1440.png",
+    "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/published-samuel/2-samuel-chapter-index-390.png",
+    "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/published-samuel/2-samuel-study-stop-8-1440.png",
+    "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/published-samuel/2-samuel-study-stop-8-390.png",
+    "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/published-samuel/boundary-1-samuel-31-footer-1440.png",
+    "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/published-samuel/boundary-1-samuel-31-footer-390.png",
+    "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/published-samuel/boundary-2-samuel-1-arrival-1440.png",
+    "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/published-samuel/boundary-2-samuel-1-arrival-390.png",
+    "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/published-samuel/boundary-2-samuel-4-footer-1440.png",
+    "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/published-samuel/boundary-2-samuel-4-footer-390.png",
+    "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/published-samuel/boundary-2-samuel-5-arrival-1440.png",
+    "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/published-samuel/boundary-2-samuel-5-arrival-390.png",
+    "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/published-samuel/samuel-reader.json",
+    "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/published-source-to-html.json",
+    "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/samuel-routes.stderr.txt",
+    "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/samuel-routes.stdout.txt",
+    "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/seven-documents.stderr.txt",
+    "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/seven-documents.stdout.txt",
+    "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/source-to-html.stderr.txt",
+    "docs/qa/2-samuel-05-08/owner-run-acceptance/evidence/source-to-html.stdout.txt",
+    "docs/qa/2-samuel-05-08/owner-run-acceptance/independent/machine/archive-extraction-review.json",
+    "docs/qa/2-samuel-05-08/owner-run-acceptance/independent/machine/current-published-full-file-readback-v2.json",
+    "docs/qa/2-samuel-05-08/owner-run-acceptance/independent/machine/current-readback-v2-execution.json",
+    "docs/qa/2-samuel-05-08/owner-run-acceptance/independent/machine/current-readback-v2.stderr.txt",
+    "docs/qa/2-samuel-05-08/owner-run-acceptance/independent/machine/current-readback-v2.stdout.txt",
+    "docs/qa/2-samuel-05-08/owner-run-acceptance/independent/machine/evidence-manifest.json",
+    "docs/qa/2-samuel-05-08/owner-run-acceptance/independent/machine/independent-machine-acceptance.json",
+    "docs/qa/2-samuel-05-08/owner-run-acceptance/independent/machine/initial-readback-environment-observation.json",
+    "docs/qa/2-samuel-05-08/owner-run-acceptance/independent/machine/ownership-before-review.json",
+    "docs/qa/2-samuel-05-08/owner-run-acceptance/independent/machine/png-provenance-and-capture-review.json",
+    "docs/qa/2-samuel-05-08/owner-run-acceptance/independent/machine/public-import-review.json",
+    "docs/qa/2-samuel-05-08/owner-run-acceptance/independent/machine/report-and-log-identities.json",
+    "docs/qa/2-samuel-05-08/owner-run-acceptance/independent/machine/review-owner-evidence.py",
+    "docs/qa/2-samuel-05-08/owner-run-acceptance/independent/machine/review-public-import.py",
+    "docs/qa/2-samuel-05-08/owner-run-acceptance/independent/machine/runtime-input-union-review.json",
+    "docs/qa/2-samuel-05-08/owner-run-acceptance/independent/machine/separate-static-and-source-binding.json",
+    "docs/qa/2-samuel-05-08/owner-run-acceptance/independent/machine/starting-main-api.json",
+    "docs/qa/2-samuel-05-08/owner-run-acceptance/independent/offline/README.md",
+    "docs/qa/2-samuel-05-08/owner-run-acceptance/independent/offline/actual-visual-observations.json",
+    "docs/qa/2-samuel-05-08/owner-run-acceptance/independent/offline/check-offline.mjs",
+    "docs/qa/2-samuel-05-08/owner-run-acceptance/independent/offline/check_offline.mjs",
+    "docs/qa/2-samuel-05-08/owner-run-acceptance/independent/offline/freeze-manifest.json",
+    "docs/qa/2-samuel-05-08/owner-run-acceptance/independent/offline/offline-screenshot-review.json",
+    "docs/qa/2-samuel-05-08/owner-run-acceptance/independent/offline/ownership-before-review.json",
+    "docs/qa/2-samuel-05-08/owner-run-acceptance/independent/offline/real-png-inventory.json",
+    "docs/qa/2-samuel-05-08/owner-run-acceptance/independent/publication/published-import-review.json",
+    "docs/qa/2-samuel-05-08/owner-run-acceptance/independent/samuel/README.md",
+    "docs/qa/2-samuel-05-08/owner-run-acceptance/independent/samuel/actual-view-observations.jsonl",
+    "docs/qa/2-samuel-05-08/owner-run-acceptance/independent/samuel/actual-visual-review.json",
+    "docs/qa/2-samuel-05-08/owner-run-acceptance/independent/samuel/capture-provenance.json",
+    "docs/qa/2-samuel-05-08/owner-run-acceptance/independent/samuel/evidence-manifest.json",
+    "docs/qa/2-samuel-05-08/owner-run-acceptance/independent/samuel/initial-image-inventory.json",
+    "docs/qa/2-samuel-05-08/owner-run-acceptance/independent/samuel/ownership.json",
+    "docs/qa/2-samuel-05-08/owner-run-acceptance/independent/samuel/preserved-observations.json",
+    "docs/qa/2-samuel-05-08/owner-run-acceptance/independent/samuel/reviewed-image-inventory.json",
+    "docs/qa/2-samuel-05-08/owner-run-acceptance/ownership-before-editing.json",
+    "docs/qa/2-samuel-05-08/owner-run-acceptance/publication-file-map.json",
+    "docs/qa/2-samuel-05-08/owner-run-acceptance/publication/import-published-map.json",
+    "docs/qa/2-samuel-05-08/owner-run-acceptance/startup-continuity.json"
+  ],
+  "all_34_review_files_imported_byte_exact": [
+    {
+      "original_review_folder": "machine-review",
+      "original_name": "archive-extraction-review.json",
+      "imported": {
+        "path": "docs/qa/2-samuel-05-08/owner-run-acceptance/independent/machine/archive-extraction-review.json",
+        "mode": "100644",
+        "type": "blob",
+        "git_blob": "f24caba39a4d6494f28247e1c4900006388a3847",
+        "bytes": 54848,
+        "sha256": "5a86375f56d26dd58015214aa4ad88d180d56a71f58c6c9891fd634919406873",
+        "disk_bytes_match_Git_object": true
+      },
+      "byte_exact": true
+    },
+    {
+      "original_review_folder": "machine-review",
+      "original_name": "current-published-full-file-readback-v2.json",
+      "imported": {
+        "path": "docs/qa/2-samuel-05-08/owner-run-acceptance/independent/machine/current-published-full-file-readback-v2.json",
+        "mode": "100644",
+        "type": "blob",
+        "git_blob": "f420ed0bb6e93f1e3d416f17c16b61f780306bd2",
+        "bytes": 872970,
+        "sha256": "39ed2e6960b941ac48eda63ab4acec9fe5917440626ff0e56c35a87f62398fb2",
+        "disk_bytes_match_Git_object": true
+      },
+      "byte_exact": true
+    },
+    {
+      "original_review_folder": "machine-review",
+      "original_name": "current-readback-v2-execution.json",
+      "imported": {
+        "path": "docs/qa/2-samuel-05-08/owner-run-acceptance/independent/machine/current-readback-v2-execution.json",
+        "mode": "100644",
+        "type": "blob",
+        "git_blob": "effd98187053d0cc3ac52e5db01ff4da89563356",
+        "bytes": 1393,
+        "sha256": "f994c7538a66ca926cdef2017eb9094d59b499e8d8cd6bb84a4ac3d5b3720943",
+        "disk_bytes_match_Git_object": true
+      },
+      "byte_exact": true
+    },
+    {
+      "original_review_folder": "machine-review",
+      "original_name": "current-readback-v2.stderr.txt",
+      "imported": {
+        "path": "docs/qa/2-samuel-05-08/owner-run-acceptance/independent/machine/current-readback-v2.stderr.txt",
+        "mode": "100644",
+        "type": "blob",
+        "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "disk_bytes_match_Git_object": true
+      },
+      "byte_exact": true
+    },
+    {
+      "original_review_folder": "machine-review",
+      "original_name": "current-readback-v2.stdout.txt",
+      "imported": {
+        "path": "docs/qa/2-samuel-05-08/owner-run-acceptance/independent/machine/current-readback-v2.stdout.txt",
+        "mode": "100644",
+        "type": "blob",
+        "git_blob": "6e790a95b9a1f950f52e9644aa8d35a6cb5642d7",
+        "bytes": 468,
+        "sha256": "1e8539e0e881201660aa838871e82afc407265253a4c9841a505d47ee7e70b04",
+        "disk_bytes_match_Git_object": true
+      },
+      "byte_exact": true
+    },
+    {
+      "original_review_folder": "machine-review",
+      "original_name": "evidence-manifest.json",
+      "imported": {
+        "path": "docs/qa/2-samuel-05-08/owner-run-acceptance/independent/machine/evidence-manifest.json",
+        "mode": "100644",
+        "type": "blob",
+        "git_blob": "8039981c5a1b5bb7c578604813da94651391546c",
+        "bytes": 3143,
+        "sha256": "92882e31f6f330d1ea3177e79b4ed6681b7d775366ae2a7dc08f9e41338d6309",
+        "disk_bytes_match_Git_object": true
+      },
+      "byte_exact": true
+    },
+    {
+      "original_review_folder": "machine-review",
+      "original_name": "independent-machine-acceptance.json",
+      "imported": {
+        "path": "docs/qa/2-samuel-05-08/owner-run-acceptance/independent/machine/independent-machine-acceptance.json",
+        "mode": "100644",
+        "type": "blob",
+        "git_blob": "69fe0fa0df876057193d1327c9ed2b79a2687d03",
+        "bytes": 13473,
+        "sha256": "fc1b74b00e1ba1c2b9c496e85551bc7acbaf90e204ccb9b45ab014027ea737e2",
+        "disk_bytes_match_Git_object": true
+      },
+      "byte_exact": true
+    },
+    {
+      "original_review_folder": "machine-review",
+      "original_name": "initial-readback-environment-observation.json",
+      "imported": {
+        "path": "docs/qa/2-samuel-05-08/owner-run-acceptance/independent/machine/initial-readback-environment-observation.json",
+        "mode": "100644",
+        "type": "blob",
+        "git_blob": "88ca6a4c3f9b2567637ea1120c2926cb880b538a",
+        "bytes": 1067,
+        "sha256": "32dd512e394f20ddf933a6a5719648225cbe00ab16633eccc897f9c712430557",
+        "disk_bytes_match_Git_object": true
+      },
+      "byte_exact": true
+    },
+    {
+      "original_review_folder": "machine-review",
+      "original_name": "ownership-before-review.json",
+      "imported": {
+        "path": "docs/qa/2-samuel-05-08/owner-run-acceptance/independent/machine/ownership-before-review.json",
+        "mode": "100644",
+        "type": "blob",
+        "git_blob": "43ebd0d76a71922f90e1d8c983747d7e43586add",
+        "bytes": 985,
+        "sha256": "d8ce2bef225016979970eb99846a50f962530d6b132b1d62372882c5cabb5609",
+        "disk_bytes_match_Git_object": true
+      },
+      "byte_exact": true
+    },
+    {
+      "original_review_folder": "machine-review",
+      "original_name": "png-provenance-and-capture-review.json",
+      "imported": {
+        "path": "docs/qa/2-samuel-05-08/owner-run-acceptance/independent/machine/png-provenance-and-capture-review.json",
+        "mode": "100644",
+        "type": "blob",
+        "git_blob": "918deb7952b34cfff36ed125e2db6f6b5a37f4a7",
+        "bytes": 43138,
+        "sha256": "ee1a01b4fec6902d97938d3bdfc503ae5ded51b558c3de3311930ac9a3807004",
+        "disk_bytes_match_Git_object": true
+      },
+      "byte_exact": true
+    },
+    {
+      "original_review_folder": "machine-review",
+      "original_name": "public-import-review.json",
+      "imported": {
+        "path": "docs/qa/2-samuel-05-08/owner-run-acceptance/independent/machine/public-import-review.json",
+        "mode": "100644",
+        "type": "blob",
+        "git_blob": "0580735c75554ca68916a660d54fbbac16b729ca",
+        "bytes": 64198,
+        "sha256": "6d24a0b5acd58a5e1b6c4c916e15e4667e295bcd9684a42e160a453298a32ceb",
+        "disk_bytes_match_Git_object": true
+      },
+      "byte_exact": true
+    },
+    {
+      "original_review_folder": "machine-review",
+      "original_name": "report-and-log-identities.json",
+      "imported": {
+        "path": "docs/qa/2-samuel-05-08/owner-run-acceptance/independent/machine/report-and-log-identities.json",
+        "mode": "100644",
+        "type": "blob",
+        "git_blob": "36fc2211c036a93f593fac909999fd85031eb5e7",
+        "bytes": 4370,
+        "sha256": "2da0ed8b01e5186288e107e50c6fa206c61e6aa4c8183047c8b9eb2ac8cebec4",
+        "disk_bytes_match_Git_object": true
+      },
+      "byte_exact": true
+    },
+    {
+      "original_review_folder": "machine-review",
+      "original_name": "review-owner-evidence.py",
+      "imported": {
+        "path": "docs/qa/2-samuel-05-08/owner-run-acceptance/independent/machine/review-owner-evidence.py",
+        "mode": "100644",
+        "type": "blob",
+        "git_blob": "c3f60f6fd4478b6bc4ecf3c8fb5ea472f9fb9af9",
+        "bytes": 28887,
+        "sha256": "b3cdfd9610d1ec679a5289956da36dbced3af8d4dc13f957fd035fc4f73a0bee",
+        "disk_bytes_match_Git_object": true
+      },
+      "byte_exact": true
+    },
+    {
+      "original_review_folder": "machine-review",
+      "original_name": "review-public-import.py",
+      "imported": {
+        "path": "docs/qa/2-samuel-05-08/owner-run-acceptance/independent/machine/review-public-import.py",
+        "mode": "100644",
+        "type": "blob",
+        "git_blob": "db18564f441824303f872e15befb80240e7e6735",
+        "bytes": 8627,
+        "sha256": "eb1c5f9e2390da006445a2f150d3142b5013c2032beb12732702462cad1f3a84",
+        "disk_bytes_match_Git_object": true
+      },
+      "byte_exact": true
+    },
+    {
+      "original_review_folder": "machine-review",
+      "original_name": "runtime-input-union-review.json",
+      "imported": {
+        "path": "docs/qa/2-samuel-05-08/owner-run-acceptance/independent/machine/runtime-input-union-review.json",
+        "mode": "100644",
+        "type": "blob",
+        "git_blob": "baa0ab18365af23aa302316891d1313a5b61596e",
+        "bytes": 174318,
+        "sha256": "82de980875d8e6c8a28e771d7c4456c0222774c58854400fabf229ee935b73f1",
+        "disk_bytes_match_Git_object": true
+      },
+      "byte_exact": true
+    },
+    {
+      "original_review_folder": "machine-review",
+      "original_name": "separate-static-and-source-binding.json",
+      "imported": {
+        "path": "docs/qa/2-samuel-05-08/owner-run-acceptance/independent/machine/separate-static-and-source-binding.json",
+        "mode": "100644",
+        "type": "blob",
+        "git_blob": "87c5618af25ad196ca5079b1e1d04b4beeccc370",
+        "bytes": 221339,
+        "sha256": "4bd760ab12ef315ce1e4ab0d3235f018ca5c84bd5022ce16d404da60f5f0240f",
+        "disk_bytes_match_Git_object": true
+      },
+      "byte_exact": true
+    },
+    {
+      "original_review_folder": "machine-review",
+      "original_name": "starting-main-api.json",
+      "imported": {
+        "path": "docs/qa/2-samuel-05-08/owner-run-acceptance/independent/machine/starting-main-api.json",
+        "mode": "100644",
+        "type": "blob",
+        "git_blob": "5f5112123c618824247f9886e4c02c9648ca996e",
+        "bytes": 1350,
+        "sha256": "24ab188372868727d723deb9f829bf21b7f154922e68ee456d27f8f1a89ec1ec",
+        "disk_bytes_match_Git_object": true
+      },
+      "byte_exact": true
+    },
+    {
+      "original_review_folder": "visual-samuel-review",
+      "original_name": "README.md",
+      "imported": {
+        "path": "docs/qa/2-samuel-05-08/owner-run-acceptance/independent/samuel/README.md",
+        "mode": "100644",
+        "type": "blob",
+        "git_blob": "188d9e6a7168f4434a37450bf39387a8fd7abece",
+        "bytes": 4390,
+        "sha256": "482d7438185abc026b69a75b97edb0b31854a7b745c08f3b0bff0c780695fa3f",
+        "disk_bytes_match_Git_object": true
+      },
+      "byte_exact": true
+    },
+    {
+      "original_review_folder": "visual-samuel-review",
+      "original_name": "actual-view-observations.jsonl",
+      "imported": {
+        "path": "docs/qa/2-samuel-05-08/owner-run-acceptance/independent/samuel/actual-view-observations.jsonl",
+        "mode": "100644",
+        "type": "blob",
+        "git_blob": "28c43a38f71eaeb232bda0e5e8b90ab93f29c8ea",
+        "bytes": 19397,
+        "sha256": "2cdb5ce3d83774c31ec59ec29d84aaf03495fa715de324ee9fd2a762a011a504",
+        "disk_bytes_match_Git_object": true
+      },
+      "byte_exact": true
+    },
+    {
+      "original_review_folder": "visual-samuel-review",
+      "original_name": "actual-visual-review.json",
+      "imported": {
+        "path": "docs/qa/2-samuel-05-08/owner-run-acceptance/independent/samuel/actual-visual-review.json",
+        "mode": "100644",
+        "type": "blob",
+        "git_blob": "7eb95dbba4fe5ea57ddf0d379a0bbdf08db35e3e",
+        "bytes": 4275,
+        "sha256": "72f938f30f609e6466371d7b7c9d2549314b9c6681517d4906391326a2356265",
+        "disk_bytes_match_Git_object": true
+      },
+      "byte_exact": true
+    },
+    {
+      "original_review_folder": "visual-samuel-review",
+      "original_name": "capture-provenance.json",
+      "imported": {
+        "path": "docs/qa/2-samuel-05-08/owner-run-acceptance/independent/samuel/capture-provenance.json",
+        "mode": "100644",
+        "type": "blob",
+        "git_blob": "2d46e4c176701c49a40bd7af389f84050bfdcc1a",
+        "bytes": 25202,
+        "sha256": "0341b3e7669b46062a5f583902f65f51da5d9da1a0a900da3c6754b5a05a9961",
+        "disk_bytes_match_Git_object": true
+      },
+      "byte_exact": true
+    },
+    {
+      "original_review_folder": "visual-samuel-review",
+      "original_name": "evidence-manifest.json",
+      "imported": {
+        "path": "docs/qa/2-samuel-05-08/owner-run-acceptance/independent/samuel/evidence-manifest.json",
+        "mode": "100644",
+        "type": "blob",
+        "git_blob": "f4afccc0130ab04f32ed8f3e957aa72a30ccdea8",
+        "bytes": 1598,
+        "sha256": "7100e909c40ae33f2e2e1395b3d86f54aaadd0cf364a541c6dc41e9e96080027",
+        "disk_bytes_match_Git_object": true
+      },
+      "byte_exact": true
+    },
+    {
+      "original_review_folder": "visual-samuel-review",
+      "original_name": "initial-image-inventory.json",
+      "imported": {
+        "path": "docs/qa/2-samuel-05-08/owner-run-acceptance/independent/samuel/initial-image-inventory.json",
+        "mode": "100644",
+        "type": "blob",
+        "git_blob": "23bf27487ace271e768918bd95d63a77bf2ae9d1",
+        "bytes": 22388,
+        "sha256": "6cf360fd66affd32fa8b26cce7f8838b8686916c5ef7294e7415834056fa741e",
+        "disk_bytes_match_Git_object": true
+      },
+      "byte_exact": true
+    },
+    {
+      "original_review_folder": "visual-samuel-review",
+      "original_name": "ownership.json",
+      "imported": {
+        "path": "docs/qa/2-samuel-05-08/owner-run-acceptance/independent/samuel/ownership.json",
+        "mode": "100644",
+        "type": "blob",
+        "git_blob": "55562388d62dbcf3283a274cba91d77f34383729",
+        "bytes": 1053,
+        "sha256": "c1dc7451543f8c52c0d4bcfacab5d9689a9ae8a367bf430c1a195eef1c71d8c5",
+        "disk_bytes_match_Git_object": true
+      },
+      "byte_exact": true
+    },
+    {
+      "original_review_folder": "visual-samuel-review",
+      "original_name": "preserved-observations.json",
+      "imported": {
+        "path": "docs/qa/2-samuel-05-08/owner-run-acceptance/independent/samuel/preserved-observations.json",
+        "mode": "100644",
+        "type": "blob",
+        "git_blob": "5f0fe40aabd0411d65727a13019e9327d7df28e7",
+        "bytes": 3085,
+        "sha256": "a056360d601f0a4e0f458ceb016437c206cdcd35ae68eabc35f82ce824ce7d1c",
+        "disk_bytes_match_Git_object": true
+      },
+      "byte_exact": true
+    },
+    {
+      "original_review_folder": "visual-samuel-review",
+      "original_name": "reviewed-image-inventory.json",
+      "imported": {
+        "path": "docs/qa/2-samuel-05-08/owner-run-acceptance/independent/samuel/reviewed-image-inventory.json",
+        "mode": "100644",
+        "type": "blob",
+        "git_blob": "3d48e206a943f28958e7f7df46b6d9c82adad875",
+        "bytes": 41682,
+        "sha256": "c486aa7d115311ee40a2474ba932ea0ce2ae301e8cb4df8dcbbf7933638821e7",
+        "disk_bytes_match_Git_object": true
+      },
+      "byte_exact": true
+    },
+    {
+      "original_review_folder": "visual-offline-review",
+      "original_name": "README.md",
+      "imported": {
+        "path": "docs/qa/2-samuel-05-08/owner-run-acceptance/independent/offline/README.md",
+        "mode": "100644",
+        "type": "blob",
+        "git_blob": "40cac1d408de46be15ac436b41798a6a9bb5d733",
+        "bytes": 4509,
+        "sha256": "8557b0a1b1ce28dc14620a6104f8e1c363b036c3e00c34015e735e5c9f263596",
+        "disk_bytes_match_Git_object": true
+      },
+      "byte_exact": true
+    },
+    {
+      "original_review_folder": "visual-offline-review",
+      "original_name": "actual-visual-observations.json",
+      "imported": {
+        "path": "docs/qa/2-samuel-05-08/owner-run-acceptance/independent/offline/actual-visual-observations.json",
+        "mode": "100644",
+        "type": "blob",
+        "git_blob": "57a52a024946a911fadd1a426c1924668f042c44",
+        "bytes": 14128,
+        "sha256": "4524181d360134987d1fc07710d1ae555dc281023447879394a7bf353fb4ffeb",
+        "disk_bytes_match_Git_object": true
+      },
+      "byte_exact": true
+    },
+    {
+      "original_review_folder": "visual-offline-review",
+      "original_name": "check-offline.mjs",
+      "imported": {
+        "path": "docs/qa/2-samuel-05-08/owner-run-acceptance/independent/offline/check-offline.mjs",
+        "mode": "100644",
+        "type": "blob",
+        "git_blob": "fdecf5555ba1e332796792612e6003def89898c2",
+        "bytes": 24905,
+        "sha256": "1d54c06f4260ed7daf3745c27d3644516ef91f75c786159dacc9f44c6630c85a",
+        "disk_bytes_match_Git_object": true
+      },
+      "byte_exact": true
+    },
+    {
+      "original_review_folder": "visual-offline-review",
+      "original_name": "check_offline.mjs",
+      "imported": {
+        "path": "docs/qa/2-samuel-05-08/owner-run-acceptance/independent/offline/check_offline.mjs",
+        "mode": "100644",
+        "type": "blob",
+        "git_blob": "9dbf932456d7d5f8b2df5df53d8f29328387e266",
+        "bytes": 21993,
+        "sha256": "f1de0e90b972144a49304288f818f4eb677b95b0dfa49f36f81ac0093b04b3a4",
+        "disk_bytes_match_Git_object": true
+      },
+      "byte_exact": true
+    },
+    {
+      "original_review_folder": "visual-offline-review",
+      "original_name": "freeze-manifest.json",
+      "imported": {
+        "path": "docs/qa/2-samuel-05-08/owner-run-acceptance/independent/offline/freeze-manifest.json",
+        "mode": "100644",
+        "type": "blob",
+        "git_blob": "3ac07a59ee3f3b6e739c47b0d87efa81876db71e",
+        "bytes": 1437,
+        "sha256": "9c4025632a3ceeb052bdc014db719d14243d846bf8890747ccbefc3854366fac",
+        "disk_bytes_match_Git_object": true
+      },
+      "byte_exact": true
+    },
+    {
+      "original_review_folder": "visual-offline-review",
+      "original_name": "offline-screenshot-review.json",
+      "imported": {
+        "path": "docs/qa/2-samuel-05-08/owner-run-acceptance/independent/offline/offline-screenshot-review.json",
+        "mode": "100644",
+        "type": "blob",
+        "git_blob": "dfde0e45a2b98fcbb216c1027a4477312dec79fc",
+        "bytes": 53564,
+        "sha256": "b4f0fe2e7f52ea6a1d5a69a8637f91ae1cf95723f5323734c96b244b1e8c2e5b",
+        "disk_bytes_match_Git_object": true
+      },
+      "byte_exact": true
+    },
+    {
+      "original_review_folder": "visual-offline-review",
+      "original_name": "ownership-before-review.json",
+      "imported": {
+        "path": "docs/qa/2-samuel-05-08/owner-run-acceptance/independent/offline/ownership-before-review.json",
+        "mode": "100644",
+        "type": "blob",
+        "git_blob": "71474263d56ef049372d959f119576af8b626b6c",
+        "bytes": 724,
+        "sha256": "491c021a7f6f2abfe6182aa7857e5bb5e7997b3d4e7cb4780d3a23d6efb61ed8",
+        "disk_bytes_match_Git_object": true
+      },
+      "byte_exact": true
+    },
+    {
+      "original_review_folder": "visual-offline-review",
+      "original_name": "real-png-inventory.json",
+      "imported": {
+        "path": "docs/qa/2-samuel-05-08/owner-run-acceptance/independent/offline/real-png-inventory.json",
+        "mode": "100644",
+        "type": "blob",
+        "git_blob": "50fece22b42ee9332436283bd83ffe734e8c6ef7",
+        "bytes": 7173,
+        "sha256": "0d8e36d912271930a7421d26bd31f7a93d3624c5af85975790f6286fb80a1736",
+        "disk_bytes_match_Git_object": true
+      },
+      "byte_exact": true
+    }
+  ],
+  "frozen_published_import_receipt_and_map_imported_exact": true,
+  "public_evidence": {
+    "files": 88,
+    "exact_originals": 84,
+    "privacy_derivatives": 4,
+    "exact_substitutions": 10,
+    "all_63_PNGs_byte_exact": true,
+    "original_pending_flags_unchanged": true,
+    "private_owner_prefix_absent_from_every_current_file": true
+  },
+  "runtime_inputs": 423,
+  "separate_static_inputs": 723,
+  "accepted_editorial_inputs": 10,
+  "content_validation_inputs": 18,
+  "seven_QA_scripts_and_two_locked_manifests_unchanged": true,
+  "whole_book_handoff_unchanged": true,
+  "all_prior_reports_art_fonts_SVGs_and_Scripture_unchanged": true,
+  "original_archive_unchanged": true,
+  "all_visual_capture_observations_preserved": true,
+  "next_assignment": "2 Samuel 9–12 only, stop before 13; not begun here",
+  "current_task_stops_before": 9,
+  "automatic_next_prompt_requirement_carried": true,
+  "future_owner_command_must_be_directly_pasteable": true,
+  "evidence": [
+    {
+      "path": "final-candidate-file-ledger.json",
+      "bytes": 976894,
+      "sha256": "b37ac62197fce85577e247c9ba8130461ddd52f644cdf44d854ce6ac82a5d009"
+    },
+    {
+      "path": "final-candidate-input-bindings.json",
+      "bytes": 504656,
+      "sha256": "fb17e756e4518c9a5d8434c62ec3687a82da909b4fed26d727195443683c5244"
+    },
+    {
+      "path": "final-candidate-visual-union.json",
+      "bytes": 28693,
+      "sha256": "8090f3ef6a3f0a11b509019c2633df0c5205af145bb731ed5b857ec39ba2a317"
+    }
+  ],
+  "blocking_findings": [],
+  "review_utility_observation": "The first local candidate utility stopped on the descriptive validator:assets/app.js record label before issuing any acceptance receipt. Its original utility and execution output are retained. The corrected utility uses the existing explicit repository_path field, preserving the original label separately. No repository, source, owner evidence, browser run or frozen review was changed.",
+  "independent_source_content_acceptance_not_reopened": true,
+  "raw_owner_reports_and_frozen_machine_import_reviews_unchanged": true
+}

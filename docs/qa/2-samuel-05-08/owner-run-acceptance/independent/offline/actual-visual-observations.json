@@ -1,0 +1,157 @@
+[
+  {
+    "file": "index-desktop.png",
+    "observation": "Actual desktop capture shows the root reader scrolled to local KJV text for 2 Samuel 24 after the canonical checks. The fixed left navigation, passage field, book/chapter controls, heading, and visible verses 1–5 are legible and separated. The page continues below the viewport; this is not a homepage capture. No visible overlap, missing image placeholder, or clipped horizontal text.",
+    "decision": "PASS — visible capture state and layout"
+  },
+  {
+    "file": "index-mobile.png",
+    "observation": "Mobile root cover shows stacked masthead and search, wrapped guide links, a two-column visible book-navigation area (Genesis through Ruth), and the beginning of the Bible Study Guide cover below. All visible labels fit without collision; the subtitle reaches the lower viewport edge as the page continues. No visible broken image or horizontal page clipping.",
+    "decision": "PASS — visible mobile cover layout"
+  },
+  {
+    "file": "index-reading-desktop.png",
+    "observation": "Desktop root reading capture shows the Genesis overview, chapter-study link, a fully rendered landscape painting, its caption and references, and the opening quoted verse below. Fixed navigation remains separate from the broad reading column. Heading, link, caption, and visible verse text are legible with no overlap or broken artwork.",
+    "decision": "PASS — visible overview reading layout"
+  },
+  {
+    "file": "index-reading-mobile.png",
+    "observation": "Mobile Genesis overview has a clear heading and chapter-study link, scaled landscape artwork, wrapped caption/reference links, and the complete visible Genesis 3:15 quotation. The At a glance heading and table start continue at the lower edge. Text and image remain inside the reading margins without overlap.",
+    "decision": "PASS — visible mobile reading layout"
+  },
+  {
+    "file": "index-scripture-desktop.png",
+    "observation": "A centered Genesis 49 modal overlays the dimmed root guide. The close control, both title levels, verses 1–9, and the start of verse 10 are visible and legible. The modal clips its continued text at its lower scroll boundary; the screenshot does not show the entire chapter. No horizontal text collision or overlapping close button.",
+    "decision": "PASS — modal viewport portion; full chapter not visually claimed"
+  },
+  {
+    "file": "index-scripture-mobile.png",
+    "observation": "The Genesis 49 modal fits within the mobile viewport with clear side margins, a distinct close control, and readable wrapped verses 1–4. The start of verse 5 is cut at the modal lower scroll boundary; dimmed guide text remains behind it. No visible horizontal overflow or heading/control collision.",
+    "decision": "PASS — modal viewport portion; full chapter not visually claimed"
+  },
+  {
+    "file": "Genesis-Study-desktop.png",
+    "observation": "Desktop Genesis cover has a centered title/subtitle, panoramic landscape artwork, edition/date and theological-position lines, with chapter navigation in a separate fixed sidebar. The banner artwork is a wide cover crop rather than the full overview image. All visible text is legible; no overlap or broken image.",
+    "decision": "PASS — desktop cover layout"
+  },
+  {
+    "file": "Genesis-Study-mobile.png",
+    "observation": "Mobile Genesis cover stacks the masthead, chapter search and wrapped links above a two-column visible chapter menu and clear Genesis title/subtitle. Only the upper strip of the artwork is within this viewport, so the full cover image is not inspected in this capture. All visible text fits cleanly.",
+    "decision": "PASS — visible mobile cover portion"
+  },
+  {
+    "file": "Genesis-Study-reading-desktop.png",
+    "observation": "Desktop Genesis overview displays the book heading, all-50-studies link, full landscape painting, caption with Genesis references, and the opening quotation below. The chapter sidebar is separate and legible. Image and text align within the broad content column without clipping or overlap.",
+    "decision": "PASS — desktop overview reading layout"
+  },
+  {
+    "file": "Genesis-Study-reading-mobile.png",
+    "observation": "Mobile Genesis overview shows the clear heading, all-50-studies link, correctly scaled landscape artwork, readable caption/reference links, complete Genesis 3:15 quotation, and beginning of At a glance. The narrow reading column wraps cleanly and does not collide with artwork or labels.",
+    "decision": "PASS — mobile overview reading layout"
+  },
+  {
+    "file": "Genesis-Study-scripture-desktop.png",
+    "observation": "The Genesis volume displays a centered Genesis 49 modal over its dimmed guide. The close button is unobstructed; headings and verses 1–9 are readable, with verse 10 beginning at the lower scroll boundary. This viewport does not visually contain the whole chapter. No visible line overlap or horizontal overflow.",
+    "decision": "PASS — modal viewport portion; full chapter not visually claimed"
+  },
+  {
+    "file": "Genesis-Study-scripture-mobile.png",
+    "observation": "Mobile Genesis 49 modal presents title, close control, and verses 1–4 within the narrow panel with comfortable line spacing. Verse 5 begins at the lower clipping boundary. The background is dimmed and separate; no visible text/control collision or side clipping.",
+    "decision": "PASS — modal viewport portion; full chapter not visually claimed"
+  },
+  {
+    "file": "Exodus-Study-desktop.png",
+    "observation": "Desktop Exodus cover has a centered title and subtitle, a rendered panoramic sea-crossing painting, edition/date and doctrinal lines, and an uncluttered chapter sidebar. Text is legible and separated from the banner; no missing artwork or overlapping navigation.",
+    "decision": "PASS — desktop cover layout"
+  },
+  {
+    "file": "Exodus-Study-mobile.png",
+    "observation": "Mobile Exodus cover stacks clear search/navigation controls, a visible two-column chapter menu, and title/subtitle. A narrow top strip of the cover artwork is visible at the bottom; this capture does not show the entire painting. The visible text fits the viewport without collision or side overflow.",
+    "decision": "PASS — visible mobile cover portion"
+  },
+  {
+    "file": "Exodus-Study-reading-desktop.png",
+    "observation": "Desktop Exodus overview shows its heading, all-40-studies link, full sea-crossing illustration, Exodus 14 caption/reference, and the beginning of the Passover quotation. Text and artwork occupy a separate column from chapter navigation with no visible overlap or broken image.",
+    "decision": "PASS — desktop overview reading layout"
+  },
+  {
+    "file": "Exodus-Study-reading-mobile.png",
+    "observation": "Mobile Exodus overview shows a legible heading and all-40-studies link, the complete scaled sea-crossing image, caption/reference, and complete visible Exodus 12:13 quotation. The At a glance section begins below. No horizontal clipping, missing image, or text overlap is visible.",
+    "decision": "PASS — mobile overview reading layout"
+  },
+  {
+    "file": "Exodus-Study-scripture-desktop.png",
+    "observation": "The Exodus volume's scripture capture shows the requested Genesis 49 modal, not an Exodus passage. The centered panel, close button, and visible verses 1–9 are clear; verse 10 starts at the lower scroll boundary. The volume's sidebar is dimmed behind it, with no content/control collision.",
+    "decision": "PASS — correct visible modal state; full chapter not visually claimed"
+  },
+  {
+    "file": "Exodus-Study-scripture-mobile.png",
+    "observation": "Mobile Exodus-volume scripture capture displays a Genesis 49 modal with clear headings, accessible-looking close control, and readable wrapped verses 1–4. Verse 5 begins at the modal lower boundary. No side overflow or overlapping text is visible; whole-chapter completeness is outside this image.",
+    "decision": "PASS — modal viewport portion; full chapter not visually claimed"
+  },
+  {
+    "file": "Leviticus-Study-desktop.png",
+    "observation": "Desktop Leviticus cover displays a clear title/subtitle, panoramic tabernacle-court artwork, edition/date and doctrinal lines, and a separate chapter sidebar. No visible image-loading defect, overlapping labels, or horizontally cut text.",
+    "decision": "PASS — desktop cover layout"
+  },
+  {
+    "file": "Leviticus-Study-mobile.png",
+    "observation": "Mobile Leviticus cover stacks the masthead and search, wrapped guide links, visible two-column chapter menu, and title/subtitle. A small top strip of artwork reaches the lower edge; the full image lies beyond this viewport. Visible text remains legible and within the page width.",
+    "decision": "PASS — visible mobile cover portion"
+  },
+  {
+    "file": "Leviticus-Study-reading-desktop.png",
+    "observation": "Desktop Leviticus overview shows the book heading, all-27-studies link, full tabernacle-court illustration, Leviticus 1 and 16 caption links, and opening Leviticus 17:11 quotation below. Content and sidebar are separate; the painting and visible text render without overlap or horizontal clipping.",
+    "decision": "PASS — desktop overview reading layout"
+  },
+  {
+    "file": "Leviticus-Study-reading-mobile.png",
+    "observation": "Mobile Leviticus overview shows a clean heading, all-27-studies link, complete scaled tabernacle-court painting, wrapped caption/references, and complete visible Leviticus 17:11 quotation. The At a glance heading begins at the bottom. No visible overlap, image failure, or horizontal overflow.",
+    "decision": "PASS — mobile overview reading layout"
+  },
+  {
+    "file": "Leviticus-Study-scripture-desktop.png",
+    "observation": "The Leviticus volume's scripture capture shows Genesis 49 in a centered modal over its dimmed page. Titles, close button, verses 1–9, and the start of verse 10 are clear. Continued text is clipped at the panel lower scroll boundary rather than missing from a claimed full-chapter screenshot.",
+    "decision": "PASS — modal viewport portion; full chapter not visually claimed"
+  },
+  {
+    "file": "Leviticus-Study-scripture-mobile.png",
+    "observation": "Mobile Leviticus-volume scripture capture shows the Genesis 49 panel, readable headings and wrapped verses 1–4, and an unobstructed close control. Verse 5 starts at the panel lower boundary. No side overflow or label collision is visible; the image shows only a viewport portion.",
+    "decision": "PASS — modal viewport portion; full chapter not visually claimed"
+  },
+  {
+    "file": "Leviticus-Visual-Atlas-desktop.png",
+    "observation": "Desktop atlas introduction shows its two-line title, fifteen-charts description, complete tabernacle-court artwork, explanatory paragraph, and three destination links. The centered content has ample margins; all visible labels and prose are legible, with no image failure or overlap. No individual chart is in this capture.",
+    "decision": "PASS — atlas introduction layout"
+  },
+  {
+    "file": "Leviticus-Visual-Atlas-mobile.png",
+    "observation": "Mobile atlas introduction wraps the title and descriptive prose cleanly above a complete scaled tabernacle-court illustration. The explanatory paragraph and three links wrap inside the viewport, including Open the atlas PDF across two lines. No visible overlap, image failure, or page-width clipping; this is the introduction rather than a chart capture.",
+    "decision": "PASS — mobile atlas introduction layout"
+  },
+  {
+    "file": "KJV-Prophecy-Passages-desktop.png",
+    "observation": "Desktop Scripture Companion introduction shows a clear title, the visible 1,313-entry/7,775-verse counts, scope/source notes, return/PDF links, and a three-column book list. Body and smaller notes remain legible with separated columns. The book list continues below the viewport; no overlap or horizontal clipping is visible.",
+    "decision": "PASS — desktop companion introduction layout"
+  },
+  {
+    "file": "KJV-Prophecy-Passages-mobile.png",
+    "observation": "Mobile Scripture Companion intro shows a two-line title, readable entry/verse counts, wrapped scope and source notes, and return/PDF links within the page margins. No missing text within the visible paragraph portions, overlap, or horizontal clipping is apparent; the book index is below this viewport.",
+    "decision": "PASS — mobile companion introduction layout"
+  },
+  {
+    "file": "README-desktop.png",
+    "observation": "Desktop README displays the 2 Samuel 8 reading link, 275 working studies, eight 2 Samuel studies/all 24 KJV chapters, navigation boundary/stop description, 130% chart note, and separate 117-study release distinction. The fresh runtime acceptance statement remains pending in this original pre-acceptance capture and is preserved as historical state. Heading, prose, links, and start-reading list are legible with no collision or horizontal overflow.",
+    "decision": "PASS — visible README layout; original pending-status state preserved"
+  },
+  {
+    "file": "README-mobile.png",
+    "observation": "Mobile README has a clear single-line guide title, a wrapped 2 Samuel 8 reading link, and readable prose describing 275 studies, eight-of-24 availability, the study-8 stop, 130% chart scaling, and separate 117-study release. The next paragraph continues below the viewport. Text wraps inside the margins without horizontal overflow or overlap.",
+    "decision": "PASS — visible mobile README layout"
+  },
+  {
+    "file": "README-commands-mobile.png",
+    "observation": "The mobile README is scrolled to the build-command section. Body prose and short code lines are legible. Several long command lines extend beyond the right edge of the code viewport at its initial horizontal position; the screenshot preserves that clipping. This single image does not show a completed horizontal pan or the hidden right ends. Text above and below stays within the page margins without collision.",
+    "decision": "PASS WITH CAPTURE LIMIT — initial code-pane position; panning not visually proved"
+  }
+]

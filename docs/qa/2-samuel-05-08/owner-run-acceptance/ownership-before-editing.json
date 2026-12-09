@@ -1,0 +1,28 @@
+{
+  "recorded_utc": "2026-12-09T16:46:40.038157+00:00",
+  "scope": "2 Samuel 5\u20138 owner-run acceptance only; stop before 9",
+  "starting_main": "7e8e1f7ca0a569e583c6b1322b6cbfb3c459fac0",
+  "starting_tree": "d0cd352fccddab9b3c7dd29aed8effbf837b700c",
+  "coordinator": "/root",
+  "machine_and_publication_reviewer": "/root/implementation_review",
+  "samuel_chart_visual_reviewer": "/root/content_review",
+  "general_document_visual_reviewer": "/root/book_author (separate visual role; no source authoring in this task)",
+  "branch": "acceptance/2-samuel-05-08-owner-run",
+  "owned_existing_paths": [
+    "docs/PROJECT-CONTEXT.md",
+    "docs/STATUS.md",
+    "docs/WORKFLOW.md",
+    "docs/CHAPTER-EXPANSION-PRIORITY.md",
+    "source/PROJECT-PLAN.md",
+    "docs/handoffs/00-coordination.md"
+  ],
+  "owned_new_paths": [
+    "docs/qa/2-samuel-05-08/owner-run-acceptance/",
+    "docs/handoffs/Bible-Study-Guide-After-2-Samuel-05-08-Acceptance.txt"
+  ],
+  "preservation": "No accepted editorial/reader/code/asset change; original reader.json reports remain historical. Whole starting documents retained as exact suffixes. Raw archive/reports private; public derivatives separately mapped. No rebuild/browser run/reset/pruning/force.",
+  "gates_before_independent_review": {
+    "reader_runtime_accepted": false,
+    "milestone_complete": false
+  }
+}
