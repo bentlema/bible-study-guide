@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "range": "2 Samuel 9\u201312",
+  "date": "2026-12-09",
+  "coordinator": "/root",
+  "starting_main": "f1b710508874af1ccbd6a901980f2ae924f88699",
+  "starting_tree": "908b0ceed4534ce1a0d3d586dcf11a55951f61ed",
+  "accepted_source": {
+    "published_commit": "0dfa80eaf4fb1900da8ab3cf41a5a4d357587a4d",
+    "local_reviewed_commit": "a83fc7c19a19fed52ad6b24bb5fdc0c72f3d3823",
+    "tree": "1854273372e0a2b5a4c79bf269a0db952b22aa3c",
+    "acceptance": "content-review/final-content-acceptance.json",
+    "acceptance_sha256": "92b3ea8e2ad3c495a3eca26549c581ecc99e013987d7613121c06275898ae191",
+    "editorial_files": 10,
+    "content_validation_inputs": 19,
+    "all_bound_inputs_unchanged_after_build": true
+  },
+  "new_range": {
+    "studies": 4,
+    "verses": 90,
+    "complete_markdown_words": 17659,
+    "contextual_reading_map_rows": 35,
+    "study_questions": 32
+  },
+  "working_reader": {
+    "previous_studies": 275,
+    "studies": 279,
+    "samuel_studies": 12,
+    "samuel_studied_verses": 295,
+    "samuel_canonical_chapters": 24,
+    "samuel_canonical_verses": 695,
+    "last_study": 12,
+    "chapter_13_study_started": false,
+    "illustrated_release_studies": 117
+  },
+  "executed": {
+    "focused_validator": "PASS:90 expected/mapped/audited verses;539 reference strings;0 issues/errors; unchanged validator; independent content reviewer execution",
+    "build": "PASS: existing unchanged builder; see coordinator-build-test-execution.json",
+    "existing_tests": "PASS:10 tests,0 failures; see coordinator-build-test-execution.json",
+    "candidate_static": "NOT_YET_EXECUTED",
+    "browser_runs": 0,
+    "screenshots": 0
+  },
+  "gates": {
+    "source_content_accepted": true,
+    "focused_structural_validation_passed": true,
+    "working_reader_built": true,
+    "candidate_static_accepted": false,
+    "publication_verified": false,
+    "reader_runtime_accepted": false,
+    "milestone_complete": false
+  },
+  "concrete_runtime_blocker": "Read-only discovery found only /usr/bin/chromium launcher with missing /usr/lib/chromium/chromium engine and no other usable installed browser or retained archive in inspected paths. No browser launch, download, denied-action retry or rerouting occurred. Fresh actual-published local-file offline desktop/mobile execution is pending owner existing Google Chrome/Node24 evidence.",
+  "previous_milestones": "Accepted1Samuel and2Samuel1\u20138 remain accepted with distinct original evidence. Historical machine pending labels and findings remain unchanged.",
+  "required_next_action": "Complete independent integration/publication verification. Then run the pinned actual published main with existing Google Chrome/Node24 at1440x1000 and390x844, browser networking disabled, without rebuilding; independently inspect exact input identities, reports and every screenshot before setting either runtime/milestone gate true. Stop before2Samuel13."
+}
