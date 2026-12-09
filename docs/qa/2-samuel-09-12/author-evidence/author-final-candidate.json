@@ -1,0 +1,98 @@
+{
+  "status": "Author scope/preservation check passed; independent review is separate",
+  "author": "/root/book_author",
+  "start": "f1b710508874af1ccbd6a901980f2ae924f88699",
+  "candidate_commit": "a83fc7c19a19fed52ad6b24bb5fdc0c72f3d3823",
+  "candidate_tree": "1854273372e0a2b5a4c79bf269a0db952b22aa3c",
+  "changed_paths": [
+    "docs/handoffs/10-2-samuel.md",
+    "source/2-samuel-chapters/09.md",
+    "source/2-samuel-chapters/10.md",
+    "source/2-samuel-chapters/11.md",
+    "source/2-samuel-chapters/12.md",
+    "source/data/2-samuel-audit-09-12.json",
+    "source/data/artwork-plan-2-samuel-09-12.json",
+    "source/data/prophecy-2-samuel-09-12.json",
+    "source/data/research-2-samuel-09-12.json",
+    "source/data/visuals-2-samuel-09-12.json"
+  ],
+  "outside_owned_paths_changed": [],
+  "clean": true,
+  "prior_handoff_suffix_bytes": 36069,
+  "prior_handoff_suffix_sha256": "aad877b2b62519934a1cca1f39fc1bb55aeb4595593b98df6d0cd2b23a62124b",
+  "candidate_handoff_bytes": 50076,
+  "scripture_sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5",
+  "editorial_files": [
+    {
+      "path": "source/2-samuel-chapters/09.md",
+      "bytes": 23653,
+      "sha256": "ec6e37b26d556c6d04db0260d0cf459fd0fc428315a0291c514e434572ef449f",
+      "git_blob": "0e39b445c7cbb6b4abb11d0cd03621d6ead906e8"
+    },
+    {
+      "path": "source/2-samuel-chapters/10.md",
+      "bytes": 25988,
+      "sha256": "2f1eadda0752acf2097cfe3b62e5eaaf84019962e0fb25ccc17138080df5a370",
+      "git_blob": "d9826d4d06ff82f67da2a949d7d395a27fda194c"
+    },
+    {
+      "path": "source/2-samuel-chapters/11.md",
+      "bytes": 28497,
+      "sha256": "4b52ba2f95a7a71bd2b9e4ebeb1720211929441318a47bbad83356c1bc7ddd5a",
+      "git_blob": "151c842720f13ce4d7eb402a9330da2cd6bf5548"
+    },
+    {
+      "path": "source/2-samuel-chapters/12.md",
+      "bytes": 33830,
+      "sha256": "8e0d766dd85852bd493768af85c790ecb810fc1ccb99adb2bb039ad8acc1e535",
+      "git_blob": "ea364dcc7c10b5639e17e56f21304927a2a3a9e4"
+    },
+    {
+      "path": "source/data/2-samuel-audit-09-12.json",
+      "bytes": 39473,
+      "sha256": "012b215c43a038c465f03c2d83af147d4a2ac706f9b196282448d71f0ec35788",
+      "git_blob": "169fb871a5fbdd919e642ef7083c064bc02a1b3f"
+    },
+    {
+      "path": "source/data/research-2-samuel-09-12.json",
+      "bytes": 6645,
+      "sha256": "718dfc22d349ae384d3dfd8331b95707453b34b64fc8343e7f50488d9d17551d",
+      "git_blob": "0b2e7adee32189e86f3563440a6f9f83742e3c75"
+    },
+    {
+      "path": "source/data/prophecy-2-samuel-09-12.json",
+      "bytes": 11557,
+      "sha256": "167ce92d1263caff112e0715e8be429c8e93dac57c736045c9c0ea9a96319299",
+      "git_blob": "963b33e691b728ded9cecbdcbc239825e72eb67b"
+    },
+    {
+      "path": "source/data/artwork-plan-2-samuel-09-12.json",
+      "bytes": 8616,
+      "sha256": "8d9ccbf11b1da893d6f1a5b9b92eafdbbcb7afe07aad0fcbf13aae8d33c05ca5",
+      "git_blob": "547ff0561c2743a1452395503774a11dfc7a0db9"
+    },
+    {
+      "path": "source/data/visuals-2-samuel-09-12.json",
+      "bytes": 4731,
+      "sha256": "38eeac6f28435851b0b83b76ac43dfea3faacb3b35c803b485c087cae8406f30",
+      "git_blob": "ef0a8b79e5e2049219e63b8b4f08321498bc4440"
+    },
+    {
+      "path": "docs/handoffs/10-2-samuel.md",
+      "bytes": 50076,
+      "sha256": "9691b6cae14329d7c63858b4ed39bafdb523f7b03a96ac776857809829989749",
+      "git_blob": "8d8e3e85ee42c61721febf5caa9bab9b95784641"
+    }
+  ],
+  "commit_series": [
+    "96683eb6375dbba972743d6379f666845a9daaff Record bounded 2 Samuel 9\u201312 author ownership before drafting",
+    "94aa213e5d73f1d8bbcdf492f7a3b764cc763705 Draft complete 2 Samuel 9 study on covenant kindness",
+    "c56f6762ded4d418236ac9bf04572334af085a3f Draft complete 2 Samuel 10 study on rejected kindness and war",
+    "9ab8227e17b145f0980cbc366303dca37b06c15d Draft complete 2 Samuel 11 study with careful agency and culpability",
+    "94f8cd31d8ac187c6f961201180443960cd6d72a Preserve John 18:36 conditional in response to content review",
+    "c260a5681875ac86dda6180f59aa2eef848a168c Draft complete 2 Samuel 12 study on judgment pardon and consequences",
+    "2151e0b7a0e4928f13e15b52b15e84321f5ea43f Add complete 2 Samuel 9\u201312 audit source records and visual plans",
+    "db7e4dfbbf13a40b13646cee3a8af7c04955501a Use supported citation separators while preserving chapter 12 meaning",
+    "a83fc7c19a19fed52ad6b24bb5fdc0c72f3d3823 Record complete 2 Samuel 9\u201312 source handoff and separate acceptance gates"
+  ]
+}

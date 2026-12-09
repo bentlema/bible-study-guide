@@ -1,0 +1,117 @@
+{
+  "starting_main": "f1b710508874af1ccbd6a901980f2ae924f88699",
+  "branch": "book/2-samuel-09-12",
+  "source_final_local": "a83fc7c19a19fed52ad6b24bb5fdc0c72f3d3823",
+  "source_published_candidate": "0dfa80eaf4fb1900da8ab3cf41a5a4d357587a4d",
+  "source_tree": "1854273372e0a2b5a4c79bf269a0db952b22aa3c",
+  "checkpoints": [
+    {
+      "local_commit": "96683eb6375dbba972743d6379f666845a9daaff",
+      "published_commit": "2c09e3b5a523a1fe13d85edffae0f703603c9370",
+      "tree": "0426887f857e4dbbe13eb1c751124dfa3f1f2307",
+      "parents": [
+        "f1b710508874af1ccbd6a901980f2ae924f88699"
+      ],
+      "files": 1,
+      "message": "Record bounded 2 Samuel 9–12 author ownership before drafting",
+      "utc": "2026-12-09T17:56:40.726Z",
+      "branch": null
+    },
+    {
+      "local_commit": "94aa213e5d73f1d8bbcdf492f7a3b764cc763705",
+      "published_commit": "69ce22c9a3ae68e7429a2f54493ebb095fed8cb8",
+      "tree": "758091f8270b080f1be64981f81791e7be6d4e40",
+      "parents": [
+        "2c09e3b5a523a1fe13d85edffae0f703603c9370"
+      ],
+      "files": 1,
+      "message": "Draft complete 2 Samuel 9 study on covenant kindness",
+      "utc": "2026-12-09T17:56:43.461Z",
+      "branch": null
+    },
+    {
+      "local_commit": "c56f6762ded4d418236ac9bf04572334af085a3f",
+      "published_commit": "ddf266985f5f92127b6520837de506ac48664e1c",
+      "tree": "0f0543f9a6fc1e253afafa297ea23341696dca3c",
+      "parents": [
+        "69ce22c9a3ae68e7429a2f54493ebb095fed8cb8"
+      ],
+      "files": 1,
+      "message": "Draft complete 2 Samuel 10 study on rejected kindness and war",
+      "utc": "2026-12-09T17:56:46.778Z",
+      "branch": null
+    },
+    {
+      "local_commit": "9ab8227e17b145f0980cbc366303dca37b06c15d",
+      "published_commit": "e5a14c6c09b735a69b3d67c807daf91e5dcf8a70",
+      "tree": "cafd66e9939144d8ccc89110770b34e5f9688da0",
+      "parents": [
+        "ddf266985f5f92127b6520837de506ac48664e1c"
+      ],
+      "files": 1,
+      "message": "Draft complete 2 Samuel 11 study with careful agency and culpability",
+      "utc": "2026-12-09T17:56:49.713Z",
+      "branch": null
+    },
+    {
+      "local_commit": "94f8cd31d8ac187c6f961201180443960cd6d72a",
+      "published_commit": "00194511da26dc08062fba85f26e510891e51137",
+      "tree": "3eef8079e70b1523ac880bb7ecfe1c526eff62e7",
+      "parents": [
+        "e5a14c6c09b735a69b3d67c807daf91e5dcf8a70"
+      ],
+      "files": 1,
+      "message": "Preserve John 18:36 conditional in response to content review",
+      "utc": "2026-12-09T17:56:52.718Z",
+      "branch": null
+    },
+    {
+      "local_commit": "c260a5681875ac86dda6180f59aa2eef848a168c",
+      "published_commit": "c2c1f5e806fd86dd120eea7d692d8ca4855266fe",
+      "tree": "d4a4f6640525826be3d45ffa026b8917f3083352",
+      "parents": [
+        "00194511da26dc08062fba85f26e510891e51137"
+      ],
+      "files": 1,
+      "message": "Draft complete 2 Samuel 12 study on judgment pardon and consequences",
+      "utc": "2026-12-09T18:03:17.675Z",
+      "branch": "book/2-samuel-09-12"
+    },
+    {
+      "local_commit": "2151e0b7a0e4928f13e15b52b15e84321f5ea43f",
+      "published_commit": "fd6df25a5b83964e2308b05cef83933845c9be00",
+      "tree": "00408f2f56d2fcd978d05f2680c9d49616d281dc",
+      "parents": [
+        "c2c1f5e806fd86dd120eea7d692d8ca4855266fe"
+      ],
+      "files": 5,
+      "message": "Add complete 2 Samuel 9–12 audit source records and visual plans",
+      "utc": "2026-12-09T18:03:27.825Z",
+      "branch": "book/2-samuel-09-12"
+    },
+    {
+      "local_commit": "db7e4dfbbf13a40b13646cee3a8af7c04955501a",
+      "published_commit": "b1db755d8768ad1ad9b590eeb21e4bd442e0bdbc",
+      "tree": "b4ac0b7ba27ddbefb5959ec51aab18a666178cc6",
+      "parents": [
+        "fd6df25a5b83964e2308b05cef83933845c9be00"
+      ],
+      "files": 1,
+      "message": "Use supported citation separators while preserving chapter 12 meaning",
+      "utc": "2026-12-09T18:03:32.998Z",
+      "branch": "book/2-samuel-09-12"
+    },
+    {
+      "local_commit": "a83fc7c19a19fed52ad6b24bb5fdc0c72f3d3823",
+      "published_commit": "0dfa80eaf4fb1900da8ab3cf41a5a4d357587a4d",
+      "tree": "1854273372e0a2b5a4c79bf269a0db952b22aa3c",
+      "parents": [
+        "b1db755d8768ad1ad9b590eeb21e4bd442e0bdbc"
+      ],
+      "files": 1,
+      "message": "Record complete 2 Samuel 9–12 source handoff and separate acceptance gates",
+      "utc": "2026-12-09T18:03:38.861Z",
+      "branch": "book/2-samuel-09-12"
+    }
+  ]
+}

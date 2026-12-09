@@ -1,0 +1,715 @@
+{
+  "date": "2026-12-09T17:44:34.702Z",
+  "reader": "/root/book_author",
+  "references": [
+    "2 Samuel 10:1-19",
+    "1 Chronicles 19:1-19",
+    "1 Samuel 11:1-11",
+    "Proverbs 18:13",
+    "Proverbs 18:17",
+    "Proverbs 26:20-22",
+    "Proverbs 15:1",
+    "Romans 12:17-21",
+    "Romans 13:1-4",
+    "John 18:36",
+    "1 Corinthians 16:13-14",
+    "Psalms 20:7-9",
+    "Psalms 33:16-22",
+    "Psalms 2:1-12",
+    "Revelation 19:11-16",
+    "Luke 1:31-33"
+  ],
+  "unique_verse_count": 98,
+  "inputs": [
+    {
+      "path": "source/data/TEXT-PCE.txt",
+      "bytes": 4492936,
+      "sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5"
+    },
+    {
+      "path": "assets/kjv-data.js",
+      "bytes": 4409101,
+      "sha256": "bb35796b232a41e23c8e323092873a45889063383ce5d44ebc70a34d4b20e26d"
+    },
+    {
+      "path": "assets/app.js",
+      "bytes": 7180,
+      "sha256": "d1272a6f1bf2013af78d3c5514268b4c5cac4285f84e3f878beb4ae9e731068c"
+    },
+    {
+      "path": "source/scripts/scripture.mjs",
+      "bytes": 1112,
+      "sha256": "d090114eecbec53138aaa3924ea74702c20856df59f349ff10689c2d0e6cf6b9"
+    }
+  ],
+  "entries": [
+    {
+      "reference": "2 Samuel 10:1-19",
+      "verses": [
+        {
+          "book": "2 Samuel",
+          "c": 10,
+          "v": 1,
+          "text": "And it came to pass after this, that the king of the children of Ammon died, and Hanun his son reigned in his stead."
+        },
+        {
+          "book": "2 Samuel",
+          "c": 10,
+          "v": 2,
+          "text": "Then said David, I will shew kindness unto Hanun the son of Nahash, as his father shewed kindness unto me. And David sent to comfort him by the hand of his servants for his father. And David’s servants came into the land of the children of Ammon."
+        },
+        {
+          "book": "2 Samuel",
+          "c": 10,
+          "v": 3,
+          "text": "And the princes of the children of Ammon said unto Hanun their lord, Thinkest thou that David doth honour thy father, that he hath sent comforters unto thee? hath not David [rather] sent his servants unto thee, to search the city, and to spy it out, and to overthrow it?"
+        },
+        {
+          "book": "2 Samuel",
+          "c": 10,
+          "v": 4,
+          "text": "Wherefore Hanun took David’s servants, and shaved off the one half of their beards, and cut off their garments in the middle, [even] to their buttocks, and sent them away."
+        },
+        {
+          "book": "2 Samuel",
+          "c": 10,
+          "v": 5,
+          "text": "When they told [it] unto David, he sent to meet them, because the men were greatly ashamed: and the king said, Tarry at Jericho until your beards be grown, and [then] return."
+        },
+        {
+          "book": "2 Samuel",
+          "c": 10,
+          "v": 6,
+          "text": "And when the children of Ammon saw that they stank before David, the children of Ammon sent and hired the Syrians of Bethrehob, and the Syrians of Zoba, twenty thousand footmen, and of king Maacah a thousand men, and of Ishtob twelve thousand men."
+        },
+        {
+          "book": "2 Samuel",
+          "c": 10,
+          "v": 7,
+          "text": "And when David heard of [it], he sent Joab, and all the host of the mighty men."
+        },
+        {
+          "book": "2 Samuel",
+          "c": 10,
+          "v": 8,
+          "text": "And the children of Ammon came out, and put the battle in array at the entering in of the gate: and the Syrians of Zoba, and of Rehob, and Ishtob, and Maacah, [were] by themselves in the field."
+        },
+        {
+          "book": "2 Samuel",
+          "c": 10,
+          "v": 9,
+          "text": "When Joab saw that the front of the battle was against him before and behind, he chose of all the choice [men] of Israel, and put [them] in array against the Syrians:"
+        },
+        {
+          "book": "2 Samuel",
+          "c": 10,
+          "v": 10,
+          "text": "And the rest of the people he delivered into the hand of Abishai his brother, that he might put [them] in array against the children of Ammon."
+        },
+        {
+          "book": "2 Samuel",
+          "c": 10,
+          "v": 11,
+          "text": "And he said, If the Syrians be too strong for me, then thou shalt help me: but if the children of Ammon be too strong for thee, then I will come and help thee."
+        },
+        {
+          "book": "2 Samuel",
+          "c": 10,
+          "v": 12,
+          "text": "Be of good courage, and let us play the men for our people, and for the cities of our God: and the LORD do that which seemeth him good."
+        },
+        {
+          "book": "2 Samuel",
+          "c": 10,
+          "v": 13,
+          "text": "And Joab drew nigh, and the people that [were] with him, unto the battle against the Syrians: and they fled before him."
+        },
+        {
+          "book": "2 Samuel",
+          "c": 10,
+          "v": 14,
+          "text": "And when the children of Ammon saw that the Syrians were fled, then fled they also before Abishai, and entered into the city. So Joab returned from the children of Ammon, and came to Jerusalem."
+        },
+        {
+          "book": "2 Samuel",
+          "c": 10,
+          "v": 15,
+          "text": "And when the Syrians saw that they were smitten before Israel, they gathered themselves together."
+        },
+        {
+          "book": "2 Samuel",
+          "c": 10,
+          "v": 16,
+          "text": "And Hadarezer sent, and brought out the Syrians that [were] beyond the river: and they came to Helam; and Shobach the captain of the host of Hadarezer [went] before them."
+        },
+        {
+          "book": "2 Samuel",
+          "c": 10,
+          "v": 17,
+          "text": "And when it was told David, he gathered all Israel together, and passed over Jordan, and came to Helam. And the Syrians set themselves in array against David, and fought with him."
+        },
+        {
+          "book": "2 Samuel",
+          "c": 10,
+          "v": 18,
+          "text": "And the Syrians fled before Israel; and David slew [the men of] seven hundred chariots of the Syrians, and forty thousand horsemen, and smote Shobach the captain of their host, who died there."
+        },
+        {
+          "book": "2 Samuel",
+          "c": 10,
+          "v": 19,
+          "text": "And when all the kings [that were] servants to Hadarezer saw that they were smitten before Israel, they made peace with Israel, and served them. So the Syrians feared to help the children of Ammon any more."
+        }
+      ]
+    },
+    {
+      "reference": "1 Chronicles 19:1-19",
+      "verses": [
+        {
+          "book": "1 Chronicles",
+          "c": 19,
+          "v": 1,
+          "text": "Now it came to pass after this, that Nahash the king of the children of Ammon died, and his son reigned in his stead."
+        },
+        {
+          "book": "1 Chronicles",
+          "c": 19,
+          "v": 2,
+          "text": "And David said, I will shew kindness unto Hanun the son of Nahash, because his father shewed kindness to me. And David sent messengers to comfort him concerning his father. So the servants of David came into the land of the children of Ammon to Hanun, to comfort him."
+        },
+        {
+          "book": "1 Chronicles",
+          "c": 19,
+          "v": 3,
+          "text": "But the princes of the children of Ammon said to Hanun, Thinkest thou that David doth honour thy father, that he hath sent comforters unto thee? are not his servants come unto thee for to search, and to overthrow, and to spy out the land?"
+        },
+        {
+          "book": "1 Chronicles",
+          "c": 19,
+          "v": 4,
+          "text": "Wherefore Hanun took David’s servants, and shaved them, and cut off their garments in the midst hard by their buttocks, and sent them away."
+        },
+        {
+          "book": "1 Chronicles",
+          "c": 19,
+          "v": 5,
+          "text": "Then there went [certain], and told David how the men were served. And he sent to meet them: for the men were greatly ashamed. And the king said, Tarry at Jericho until your beards be grown, and [then] return."
+        },
+        {
+          "book": "1 Chronicles",
+          "c": 19,
+          "v": 6,
+          "text": "And when the children of Ammon saw that they had made themselves odious to David, Hanun and the children of Ammon sent a thousand talents of silver to hire them chariots and horsemen out of Mesopotamia, and out of Syriamaachah, and out of Zobah."
+        },
+        {
+          "book": "1 Chronicles",
+          "c": 19,
+          "v": 7,
+          "text": "So they hired thirty and two thousand chariots, and the king of Maachah and his people; who came and pitched before Medeba. And the children of Ammon gathered themselves together from their cities, and came to battle."
+        },
+        {
+          "book": "1 Chronicles",
+          "c": 19,
+          "v": 8,
+          "text": "And when David heard [of it], he sent Joab, and all the host of the mighty men."
+        },
+        {
+          "book": "1 Chronicles",
+          "c": 19,
+          "v": 9,
+          "text": "And the children of Ammon came out, and put the battle in array before the gate of the city: and the kings that were come [were] by themselves in the field."
+        },
+        {
+          "book": "1 Chronicles",
+          "c": 19,
+          "v": 10,
+          "text": "Now when Joab saw that the battle was set against him before and behind, he chose out of all the choice of Israel, and put [them] in array against the Syrians."
+        },
+        {
+          "book": "1 Chronicles",
+          "c": 19,
+          "v": 11,
+          "text": "And the rest of the people he delivered unto the hand of Abishai his brother, and they set [themselves] in array against the children of Ammon."
+        },
+        {
+          "book": "1 Chronicles",
+          "c": 19,
+          "v": 12,
+          "text": "And he said, If the Syrians be too strong for me, then thou shalt help me: but if the children of Ammon be too strong for thee, then I will help thee."
+        },
+        {
+          "book": "1 Chronicles",
+          "c": 19,
+          "v": 13,
+          "text": "Be of good courage, and let us behave ourselves valiantly for our people, and for the cities of our God: and let the LORD do [that which is] good in his sight."
+        },
+        {
+          "book": "1 Chronicles",
+          "c": 19,
+          "v": 14,
+          "text": "So Joab and the people that [were] with him drew nigh before the Syrians unto the battle; and they fled before him."
+        },
+        {
+          "book": "1 Chronicles",
+          "c": 19,
+          "v": 15,
+          "text": "And when the children of Ammon saw that the Syrians were fled, they likewise fled before Abishai his brother, and entered into the city. Then Joab came to Jerusalem."
+        },
+        {
+          "book": "1 Chronicles",
+          "c": 19,
+          "v": 16,
+          "text": "And when the Syrians saw that they were put to the worse before Israel, they sent messengers, and drew forth the Syrians that [were] beyond the river: and Shophach the captain of the host of Hadarezer [went] before them."
+        },
+        {
+          "book": "1 Chronicles",
+          "c": 19,
+          "v": 17,
+          "text": "And it was told David; and he gathered all Israel, and passed over Jordan, and came upon them, and set [the battle] in array against them. So when David had put the battle in array against the Syrians, they fought with him."
+        },
+        {
+          "book": "1 Chronicles",
+          "c": 19,
+          "v": 18,
+          "text": "But the Syrians fled before Israel; and David slew of the Syrians seven thousand [men which fought in] chariots, and forty thousand footmen, and killed Shophach the captain of the host."
+        },
+        {
+          "book": "1 Chronicles",
+          "c": 19,
+          "v": 19,
+          "text": "And when the servants of Hadarezer saw that they were put to the worse before Israel, they made peace with David, and became his servants: neither would the Syrians help the children of Ammon any more."
+        }
+      ]
+    },
+    {
+      "reference": "1 Samuel 11:1-11",
+      "verses": [
+        {
+          "book": "1 Samuel",
+          "c": 11,
+          "v": 1,
+          "text": "Then Nahash the Ammonite came up, and encamped against Jabeshgilead: and all the men of Jabesh said unto Nahash, Make a covenant with us, and we will serve thee."
+        },
+        {
+          "book": "1 Samuel",
+          "c": 11,
+          "v": 2,
+          "text": "And Nahash the Ammonite answered them, On this [condition] will I make [a covenant] with you, that I may thrust out all your right eyes, and lay it [for] a reproach upon all Israel."
+        },
+        {
+          "book": "1 Samuel",
+          "c": 11,
+          "v": 3,
+          "text": "And the elders of Jabesh said unto him, Give us seven days’ respite, that we may send messengers unto all the coasts of Israel: and then, if [there be] no man to save us, we will come out to thee."
+        },
+        {
+          "book": "1 Samuel",
+          "c": 11,
+          "v": 4,
+          "text": "Then came the messengers to Gibeah of Saul, and told the tidings in the ears of the people: and all the people lifted up their voices, and wept."
+        },
+        {
+          "book": "1 Samuel",
+          "c": 11,
+          "v": 5,
+          "text": "And, behold, Saul came after the herd out of the field; and Saul said, What [aileth] the people that they weep? And they told him the tidings of the men of Jabesh."
+        },
+        {
+          "book": "1 Samuel",
+          "c": 11,
+          "v": 6,
+          "text": "And the Spirit of God came upon Saul when he heard those tidings, and his anger was kindled greatly."
+        },
+        {
+          "book": "1 Samuel",
+          "c": 11,
+          "v": 7,
+          "text": "And he took a yoke of oxen, and hewed them in pieces, and sent [them] throughout all the coasts of Israel by the hands of messengers, saying, Whosoever cometh not forth after Saul and after Samuel, so shall it be done unto his oxen. And the fear of the LORD fell on the people, and they came out with one consent."
+        },
+        {
+          "book": "1 Samuel",
+          "c": 11,
+          "v": 8,
+          "text": "And when he numbered them in Bezek, the children of Israel were three hundred thousand, and the men of Judah thirty thousand."
+        },
+        {
+          "book": "1 Samuel",
+          "c": 11,
+          "v": 9,
+          "text": "And they said unto the messengers that came, Thus shall ye say unto the men of Jabeshgilead, To morrow, by [that time] the sun be hot, ye shall have help. And the messengers came and shewed [it] to the men of Jabesh; and they were glad."
+        },
+        {
+          "book": "1 Samuel",
+          "c": 11,
+          "v": 10,
+          "text": "Therefore the men of Jabesh said, To morrow we will come out unto you, and ye shall do with us all that seemeth good unto you."
+        },
+        {
+          "book": "1 Samuel",
+          "c": 11,
+          "v": 11,
+          "text": "And it was [so] on the morrow, that Saul put the people in three companies; and they came into the midst of the host in the morning watch, and slew the Ammonites until the heat of the day: and it came to pass, that they which remained were scattered, so that two of them were not left together."
+        }
+      ]
+    },
+    {
+      "reference": "Proverbs 18:13",
+      "verses": [
+        {
+          "book": "Proverbs",
+          "c": 18,
+          "v": 13,
+          "text": "He that answereth a matter before he heareth [it], it [is] folly and shame unto him."
+        }
+      ]
+    },
+    {
+      "reference": "Proverbs 18:17",
+      "verses": [
+        {
+          "book": "Proverbs",
+          "c": 18,
+          "v": 17,
+          "text": "[He that is] first in his own cause [seemeth] just; but his neighbour cometh and searcheth him."
+        }
+      ]
+    },
+    {
+      "reference": "Proverbs 26:20-22",
+      "verses": [
+        {
+          "book": "Proverbs",
+          "c": 26,
+          "v": 20,
+          "text": "Where no wood is, [there] the fire goeth out: so where [there is] no talebearer, the strife ceaseth."
+        },
+        {
+          "book": "Proverbs",
+          "c": 26,
+          "v": 21,
+          "text": "[As] coals [are] to burning coals, and wood to fire; so [is] a contentious man to kindle strife."
+        },
+        {
+          "book": "Proverbs",
+          "c": 26,
+          "v": 22,
+          "text": "The words of a talebearer [are] as wounds, and they go down into the innermost parts of the belly."
+        }
+      ]
+    },
+    {
+      "reference": "Proverbs 15:1",
+      "verses": [
+        {
+          "book": "Proverbs",
+          "c": 15,
+          "v": 1,
+          "text": "A soft answer turneth away wrath: but grievous words stir up anger."
+        }
+      ]
+    },
+    {
+      "reference": "Romans 12:17-21",
+      "verses": [
+        {
+          "book": "Romans",
+          "c": 12,
+          "v": 17,
+          "text": "Recompense to no man evil for evil. Provide things honest in the sight of all men."
+        },
+        {
+          "book": "Romans",
+          "c": 12,
+          "v": 18,
+          "text": "If it be possible, as much as lieth in you, live peaceably with all men."
+        },
+        {
+          "book": "Romans",
+          "c": 12,
+          "v": 19,
+          "text": "Dearly beloved, avenge not yourselves, but [rather] give place unto wrath: for it is written, Vengeance [is] mine; I will repay, saith the Lord."
+        },
+        {
+          "book": "Romans",
+          "c": 12,
+          "v": 20,
+          "text": "Therefore if thine enemy hunger, feed him; if he thirst, give him drink: for in so doing thou shalt heap coals of fire on his head."
+        },
+        {
+          "book": "Romans",
+          "c": 12,
+          "v": 21,
+          "text": "Be not overcome of evil, but overcome evil with good."
+        }
+      ]
+    },
+    {
+      "reference": "Romans 13:1-4",
+      "verses": [
+        {
+          "book": "Romans",
+          "c": 13,
+          "v": 1,
+          "text": "Let every soul be subject unto the higher powers. For there is no power but of God: the powers that be are ordained of God."
+        },
+        {
+          "book": "Romans",
+          "c": 13,
+          "v": 2,
+          "text": "Whosoever therefore resisteth the power, resisteth the ordinance of God: and they that resist shall receive to themselves damnation."
+        },
+        {
+          "book": "Romans",
+          "c": 13,
+          "v": 3,
+          "text": "For rulers are not a terror to good works, but to the evil. Wilt thou then not be afraid of the power? do that which is good, and thou shalt have praise of the same:"
+        },
+        {
+          "book": "Romans",
+          "c": 13,
+          "v": 4,
+          "text": "For he is the minister of God to thee for good. But if thou do that which is evil, be afraid; for he beareth not the sword in vain: for he is the minister of God, a revenger to [execute] wrath upon him that doeth evil."
+        }
+      ]
+    },
+    {
+      "reference": "John 18:36",
+      "verses": [
+        {
+          "book": "John",
+          "c": 18,
+          "v": 36,
+          "text": "Jesus answered, My kingdom is not of this world: if my kingdom were of this world, then would my servants fight, that I should not be delivered to the Jews: but now is my kingdom not from hence."
+        }
+      ]
+    },
+    {
+      "reference": "1 Corinthians 16:13-14",
+      "verses": [
+        {
+          "book": "1 Corinthians",
+          "c": 16,
+          "v": 13,
+          "text": "Watch ye, stand fast in the faith, quit you like men, be strong."
+        },
+        {
+          "book": "1 Corinthians",
+          "c": 16,
+          "v": 14,
+          "text": "Let all your things be done with charity."
+        }
+      ]
+    },
+    {
+      "reference": "Psalms 20:7-9",
+      "verses": [
+        {
+          "book": "Psalms",
+          "c": 20,
+          "v": 7,
+          "text": "Some [trust] in chariots, and some in horses: but we will remember the name of the LORD our God."
+        },
+        {
+          "book": "Psalms",
+          "c": 20,
+          "v": 8,
+          "text": "They are brought down and fallen: but we are risen, and stand upright."
+        },
+        {
+          "book": "Psalms",
+          "c": 20,
+          "v": 9,
+          "text": "Save, LORD: let the king hear us when we call."
+        }
+      ]
+    },
+    {
+      "reference": "Psalms 33:16-22",
+      "verses": [
+        {
+          "book": "Psalms",
+          "c": 33,
+          "v": 16,
+          "text": "There is no king saved by the multitude of an host: a mighty man is not delivered by much strength."
+        },
+        {
+          "book": "Psalms",
+          "c": 33,
+          "v": 17,
+          "text": "An horse [is] a vain thing for safety: neither shall he deliver [any] by his great strength."
+        },
+        {
+          "book": "Psalms",
+          "c": 33,
+          "v": 18,
+          "text": "Behold, the eye of the LORD [is] upon them that fear him, upon them that hope in his mercy;"
+        },
+        {
+          "book": "Psalms",
+          "c": 33,
+          "v": 19,
+          "text": "To deliver their soul from death, and to keep them alive in famine."
+        },
+        {
+          "book": "Psalms",
+          "c": 33,
+          "v": 20,
+          "text": "Our soul waiteth for the LORD: he [is] our help and our shield."
+        },
+        {
+          "book": "Psalms",
+          "c": 33,
+          "v": 21,
+          "text": "For our heart shall rejoice in him, because we have trusted in his holy name."
+        },
+        {
+          "book": "Psalms",
+          "c": 33,
+          "v": 22,
+          "text": "Let thy mercy, O LORD, be upon us, according as we hope in thee."
+        }
+      ]
+    },
+    {
+      "reference": "Psalms 2:1-12",
+      "verses": [
+        {
+          "book": "Psalms",
+          "c": 2,
+          "v": 1,
+          "text": "Why do the heathen rage, and the people imagine a vain thing?"
+        },
+        {
+          "book": "Psalms",
+          "c": 2,
+          "v": 2,
+          "text": "The kings of the earth set themselves, and the rulers take counsel together, against the LORD, and against his anointed, [saying],"
+        },
+        {
+          "book": "Psalms",
+          "c": 2,
+          "v": 3,
+          "text": "Let us break their bands asunder, and cast away their cords from us."
+        },
+        {
+          "book": "Psalms",
+          "c": 2,
+          "v": 4,
+          "text": "He that sitteth in the heavens shall laugh: the Lord shall have them in derision."
+        },
+        {
+          "book": "Psalms",
+          "c": 2,
+          "v": 5,
+          "text": "Then shall he speak unto them in his wrath, and vex them in his sore displeasure."
+        },
+        {
+          "book": "Psalms",
+          "c": 2,
+          "v": 6,
+          "text": "Yet have I set my king upon my holy hill of Zion."
+        },
+        {
+          "book": "Psalms",
+          "c": 2,
+          "v": 7,
+          "text": "I will declare the decree: the LORD hath said unto me, Thou [art] my Son; this day have I begotten thee."
+        },
+        {
+          "book": "Psalms",
+          "c": 2,
+          "v": 8,
+          "text": "Ask of me, and I shall give [thee] the heathen [for] thine inheritance, and the uttermost parts of the earth [for] thy possession."
+        },
+        {
+          "book": "Psalms",
+          "c": 2,
+          "v": 9,
+          "text": "Thou shalt break them with a rod of iron; thou shalt dash them in pieces like a potter’s vessel."
+        },
+        {
+          "book": "Psalms",
+          "c": 2,
+          "v": 10,
+          "text": "Be wise now therefore, O ye kings: be instructed, ye judges of the earth."
+        },
+        {
+          "book": "Psalms",
+          "c": 2,
+          "v": 11,
+          "text": "Serve the LORD with fear, and rejoice with trembling."
+        },
+        {
+          "book": "Psalms",
+          "c": 2,
+          "v": 12,
+          "text": "Kiss the Son, lest he be angry, and ye perish [from] the way, when his wrath is kindled but a little. Blessed [are] all they that put their trust in him."
+        }
+      ]
+    },
+    {
+      "reference": "Revelation 19:11-16",
+      "verses": [
+        {
+          "book": "Revelation",
+          "c": 19,
+          "v": 11,
+          "text": "And I saw heaven opened, and behold a white horse; and he that sat upon him [was] called Faithful and True, and in righteousness he doth judge and make war."
+        },
+        {
+          "book": "Revelation",
+          "c": 19,
+          "v": 12,
+          "text": "His eyes [were] as a flame of fire, and on his head [were] many crowns; and he had a name written, that no man knew, but he himself."
+        },
+        {
+          "book": "Revelation",
+          "c": 19,
+          "v": 13,
+          "text": "And he [was] clothed with a vesture dipped in blood: and his name is called The Word of God."
+        },
+        {
+          "book": "Revelation",
+          "c": 19,
+          "v": 14,
+          "text": "And the armies [which were] in heaven followed him upon white horses, clothed in fine linen, white and clean."
+        },
+        {
+          "book": "Revelation",
+          "c": 19,
+          "v": 15,
+          "text": "And out of his mouth goeth a sharp sword, that with it he should smite the nations: and he shall rule them with a rod of iron: and he treadeth the winepress of the fierceness and wrath of Almighty God."
+        },
+        {
+          "book": "Revelation",
+          "c": 19,
+          "v": 16,
+          "text": "And he hath on [his] vesture and on his thigh a name written, KING OF KINGS, AND LORD OF LORDS."
+        }
+      ]
+    },
+    {
+      "reference": "Luke 1:31-33",
+      "verses": [
+        {
+          "book": "Luke",
+          "c": 1,
+          "v": 31,
+          "text": "And, behold, thou shalt conceive in thy womb, and bring forth a son, and shalt call his name JESUS."
+        },
+        {
+          "book": "Luke",
+          "c": 1,
+          "v": 32,
+          "text": "He shall be great, and shall be called the Son of the Highest: and the Lord God shall give unto him the throne of his father David:"
+        },
+        {
+          "book": "Luke",
+          "c": 1,
+          "v": 33,
+          "text": "And he shall reign over the house of Jacob for ever; and of his kingdom there shall be no end."
+        }
+      ]
+    }
+  ]
+}

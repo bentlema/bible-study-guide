@@ -1,0 +1,24 @@
+{
+  "id": "2SAM-09-12-CONTENT-001",
+  "severity": "minor",
+  "status": "open-at-initial-review",
+  "reviewer": "/root/content_review",
+  "date": "2026-12-09",
+  "input": {
+    "commit": "c56f6762ded4d418236ac9bf04572334af085a3f",
+    "path": "source/2-samuel-chapters/10.md",
+    "bytes": 25990,
+    "sha256": "5e4ebe53fd5fef6362ded0c7db6d508a7118c790a94a9b2bc72d31d8dc7e0663",
+    "git_blob": "6935085b1b3d031bbf6a7154f8ee8eb5321d8ef9"
+  },
+  "location": "Prophecy and Messianic connections, paragraph beginning Romans 12:17-21",
+  "observed_text": "John 18:36 records Jesus' explanation that His kingdom is not from this world and that His servants were not fighting to prevent His delivery.",
+  "finding": "The latter paraphrase turns Jesus' conditional explanation into an unqualified past-tense report about the servants. John 18:36 says that if His kingdom were of this world His servants would fight to prevent His delivery; John 18:10-11 separately records Peter's use of the sword and Jesus' prohibition. Preserve the conditional as spoken, avoiding the implication that no servant attempted armed resistance.",
+  "scripture_personally_read": [
+    "John 18:10-11",
+    "John 18:33-37"
+  ],
+  "reading_record": "john-18-counterfactual-reading.json",
+  "requested_correction": "Rephrase the sentence to preserve Jesus' counterfactual, for example: John 18:36 records Jesus' explanation that His kingdom is not from this world: if it were, His servants would fight to prevent His delivery. No new cross-reference is necessary unless the Peter context is added.",
+  "limits": "This does not reject the paragraph's distinction between Israel's campaign, civil authority and Christian personal vengeance; it is a local precision correction."
+}

@@ -1,0 +1,87 @@
+{
+  "prepared_utc": "2026-12-09T17:48:37.033Z",
+  "reviewer": "/root/content_review",
+  "purpose": "Exact Scripture text prepared for personal reading; extraction alone does not certify reading.",
+  "references": [
+    "John 18:10–11",
+    "John 18:33–37"
+  ],
+  "unique_verses": 7,
+  "complete_derived_corpus_matches_immutable_source": true,
+  "inputs": [
+    {
+      "path": "source/data/TEXT-PCE.txt",
+      "bytes": 4492936,
+      "sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5"
+    },
+    {
+      "path": "assets/kjv-data.js",
+      "bytes": 4409101,
+      "sha256": "bb35796b232a41e23c8e323092873a45889063383ce5d44ebc70a34d4b20e26d"
+    },
+    {
+      "path": "assets/app.js",
+      "bytes": 7180,
+      "sha256": "d1272a6f1bf2013af78d3c5514268b4c5cac4285f84e3f878beb4ae9e731068c"
+    },
+    {
+      "path": "source/scripts/scripture.mjs",
+      "bytes": 1112,
+      "sha256": "d090114eecbec53138aaa3924ea74702c20856df59f349ff10689c2d0e6cf6b9"
+    }
+  ],
+  "entries": [
+    {
+      "reference": "John 18:10–11",
+      "verses": [
+        {
+          "book": "John",
+          "c": 18,
+          "v": 10,
+          "text": "Then Simon Peter having a sword drew it, and smote the high priest’s servant, and cut off his right ear. The servant’s name was Malchus."
+        },
+        {
+          "book": "John",
+          "c": 18,
+          "v": 11,
+          "text": "Then said Jesus unto Peter, Put up thy sword into the sheath: the cup which my Father hath given me, shall I not drink it?"
+        }
+      ]
+    },
+    {
+      "reference": "John 18:33–37",
+      "verses": [
+        {
+          "book": "John",
+          "c": 18,
+          "v": 33,
+          "text": "Then Pilate entered into the judgment hall again, and called Jesus, and said unto him, Art thou the King of the Jews?"
+        },
+        {
+          "book": "John",
+          "c": 18,
+          "v": 34,
+          "text": "Jesus answered him, Sayest thou this thing of thyself, or did others tell it thee of me?"
+        },
+        {
+          "book": "John",
+          "c": 18,
+          "v": 35,
+          "text": "Pilate answered, Am I a Jew? Thine own nation and the chief priests have delivered thee unto me: what hast thou done?"
+        },
+        {
+          "book": "John",
+          "c": 18,
+          "v": 36,
+          "text": "Jesus answered, My kingdom is not of this world: if my kingdom were of this world, then would my servants fight, that I should not be delivered to the Jews: but now is my kingdom not from hence."
+        },
+        {
+          "book": "John",
+          "c": 18,
+          "v": 37,
+          "text": "Pilate therefore said unto him, Art thou a king then? Jesus answered, Thou sayest that I am a king. To this end was I born, and for this cause came I into the world, that I should bear witness unto the truth. Every one that is of the truth heareth my voice."
+        }
+      ]
+    }
+  ]
+}
