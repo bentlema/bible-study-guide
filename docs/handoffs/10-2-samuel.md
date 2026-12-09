@@ -1,3 +1,33 @@
+# 2 Samuel 5–8 — active book-source handoff
+
+Last updated: December 9, 2026 (America/Boise). Author `/root/book_author`; separate content reviewer `/root/content_review`; coordinator `/root`. **Assigned chapters 5–8 only; stop before 2 Samuel 9.**
+
+## 1. Starting version and ownership
+
+Actual clean starting commit: `d7c1d5a0aedb266734b08cc573d65a3f47197a37`, tree `d404756c213b7434fe916d6fbe2b6aff3b429ad5`, reference release 1.3.0. Author uses isolated branch `book/2-samuel-05-08`. Owned paths are four chapter manuscripts `source/2-samuel-chapters/05.md` through `08.md`, `source/data/2-samuel-audit-05-08.json`, range fragments `research-2-samuel-05-08.json`, `prophecy-2-samuel-05-08.json`, `artwork-plan-2-samuel-05-08.json`, `visuals-2-samuel-05-08.json`, and this handoff. All fragments live under `source/data/`. Shared implementation, indexes, overview, canonical registers, existing source/evidence and assets are outside author ownership. The entire prior handoff remains an exact suffix.
+
+## 2. Completed work
+
+Ownership and the clean baseline are recorded before manuscript editing. Existing 2 Samuel 1–4 source and published-reader acceptance remain accepted under PR #19; no accepted chapter is being redrafted. New manuscripts and fragments are in preparation, not yet independently accepted.
+
+## 3. Outstanding work
+
+Read all assigned and supporting KJV passages, draft four substantial studies and five matching fragments, obtain separate actual content review, resolve findings, bind unchanged focused validation to the final accepted identities, then hand accepted files to the coordinator. Browser, publication, illustrated/PDF/release, teacher-series and private preservation gates remain separate. No new gate is marked complete here.
+
+## 4. Editorial decisions
+
+Preserve KJV, young-earth/no-gap, dispensational, pretribulational and premillennial commitments. Distinguish narration and reported speech, prediction and covenant promise, warning, explicit New Testament application, limited typological comparison and further inference. Do not turn royal success, reported military severity or planned worship into blanket moral approval. Retain uncertainty where parallel accounts do not explain a detail.
+
+## 5. Source records
+
+Primary Scripture is the immutable Windows-1252 `source/data/TEXT-PCE.txt`, SHA-256 `ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5`. Actual chapter/supporting readings and final input identities will be recorded in the new research fragment and separate author evidence. No new teacher material has been reviewed or attributed.
+
+## 6. Next action
+
+Complete and independently review only chapters 5–8. The coordinator then integrates accepted studies into both indexes and working HTML, preserving all 271 old studies and all 24 canonical 2 Samuel chapters. Keep new runtime and milestone gates false until actual published offline evidence passes. At the completion checkpoint automatically supply the next ready-to-paste prompt with actual checkpoint identities and preservation requirements, carrying that instruction forward. **Do not begin chapter 9.**
+
+---
+
 # 2 Samuel 1–4 — accepted owner-run published-reader handoff
 
 Last updated: December 9, 2026 (America/Boise). **Fresh reader acceptance complete; stop before 2 Samuel 5.** The source studies remain accepted. This prefix preserves the complete preceding handoff unchanged.
