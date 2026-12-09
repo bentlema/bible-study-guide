@@ -1,3 +1,47 @@
+# 1 Samuel 29–31 — fresh published reader accepted
+
+Last updated: December 8, 2026 (America/Boise). This assignment pauses before 2 Samuel 1.
+
+## 1. Starting version and ownership
+
+The owner tested actual published main `f9ea625c76c51b108b8b6978c9229030e16f71b1`, tree `7d2baf911223e68ffcdfa6ad024218943c6ba1a2`, from fresh checkouts without rebuilding. PR #16 remains merged, with integration task head `e96bdb865ca50e3e9443f2a47a148e6651ffe945`. The separate acceptance branch is `acceptance/1-samuel-29-31-owner-run`. Its published preparation checkpoint is `0b4b90a950ffec39b65e781685bb08f81a02c203`, tree `044f42e200cde29b37949b17499d811207808365`; local reviewed `8432272ffa83080e2ae43bf6fc1f2ff7bbca88d6` has that exact tree. Publication used the authenticated connector after the unauthenticated CLI push failed, with the verified expected head and no force.
+
+Coordinator `/root` owns acceptance metadata/evidence and shared continuity prefixes. The original author `/root/author` and content reviewer `/root/content_review` retain their actual roles. The complete nine accepted editorial files, including the 96,788-byte Samuel handoff and its inherited suffix, remain unchanged. [New ownership recorded before editing](../qa/1-samuel-29-31/owner-run-acceptance/ownership-before-editing.json).
+
+## 2. Completed work and actual acceptance
+
+**1 Samuel 29–31 published-reader acceptance now passes.** Source acceptance, publication, full published-file readback and fresh static verification were already complete under PR #16. The accepted studies remain 55 verses, 10,166 manuscript words and 24 questions. Prior 25–28 acceptance remains complete; historical pending labels do not reopen it.
+
+The new actual run used **Google Chrome 158.0.8127.109 on Darwin 27.2.0 arm64**, offline local files at **1440×1000 and 390×844**, finishing at 2026-12-09T04:00:30.468Z (December 8 in America/Boise). It passed all 267 source/rendered texts, every completed Samuel route and 810 verses, both indexes and metadata, 28↔29, study stop at 31, seven documents/resources/fonts/errors/layout, 130% charts, keyboard panning/right edges and ordinary print-media dimensions. The actual runtime union has 408 files; it is distinct from the earlier 707-file static union. The reader remains **267 working studies**, **31 Samuel studies / complete KJV chapters**, and separately **117 illustrated-release studies**.
+
+Reviewer `/root/acceptance_review` independently checked the archive, all reports/logs, 2,120 tested published files, exact inputs and 53 screenshot identities: 40 checks passed, zero blocking findings. Separate visual reviewers `/root/runtime_inventory` and `/root/general_screenshots` actually opened all **22 Samuel/chart and 31 general PNGs**. There is no blocking visual finding and no supplemental capture. [Accepted evidence and exact review scopes](../qa/1-samuel-29-31/owner-run-acceptance/README.md).
+
+## 3. Outstanding work and separate gates
+
+`reader_runtime_accepted: true`; `milestone_complete: true` for this bounded published-reader milestone. The acceptance PR must record the actual final metadata main/tree/task head, full publication readback, unchanged 408 runtime / 707 static inputs and final PR queue after publication; this prefix does not invent its own containing SHA.
+
+Teacher-series comparisons, three planned paintings, three planned charts, six register proposals, illustrated/PDF/release production, deferred navigation, map/Visual Bible work, historical deferred-source findings and six private second-copy/restoration gaps remain separate. This run does not certify physical devices, Safari, Firefox or PDFs. The hosted browser remains unavailable; the actual execution was owner-run Chrome.
+
+## 4. Decisions and preserved observations
+
+No manuscript was redrafted and no 2 Samuel manuscript was begun. Preserve the user's KJV, young-earth/no-gap, dispensational, pretribulational and premillennial framework and the distinctions between explicit text, fulfillment, prediction, promise, warning, type and inference.
+
+Preserve original screenshots and pending machine labels alongside the separate actual acceptance. The desktop root capture shows all 31 Samuel index links; its mobile counterpart shows navigation and the top of the cover. General Scripture modals show Genesis 49; the Samuel-specific modals show 29–31. Mobile chart labels are small but distinguishable; right-panned left clipping is intentional. The README code capture shows an initial horizontally scrollable command viewport, without a claim of executed code panning. The existing 2 Samuel overview after study 31 is not a new chapter study. Prior PR #11/#12 and 25–28 observations remain untouched.
+
+## 5. Source and evidence records
+
+Original archive: 16,389,338 bytes, SHA-256 `370d9402e73edfc07793b121a1b1de0f96251510b1306c5979b78f050714b64c`. The original user attachment/extracted files remain unchanged. The public payload has 69 semantic files: 66 exact copies, including all 53 PNGs, and three mapped privacy derivatives replacing only nine private Mac directory prefixes. Original component hashes still identify original reports. The 73 AppleDouble metadata files are inventoried and omitted from public semantic evidence. No private-source archive or independent restore is claimed.
+
+The separate provenance, visual, file-map and acceptance records are under `docs/qa/1-samuel-29-31/owner-run-acceptance/`. The prior preparation checkpoint and eleven original PR #16 post-merge receipts remain under `acceptance-continuation/`. No identity check is relabeled as new substantive content review.
+
+## 6. Next action and stop
+
+Complete the acceptance publication/readback and supply the actual checkpoints in the final response. Automatically provide the [ready next assignment](Bible-Study-Guide-After-1-Samuel-29-31-Acceptance.txt): **detailed 2 Samuel 1–4 only, stopping before 2 Samuel 5**, with independent review, reader integration and fresh acceptance. **Do not begin those manuscripts in this task. Pause before 2 Samuel 1.**
+
+All previous coordinator text remains below as an exact byte suffix. Earlier pending-status paragraphs describe their original checkpoints, not the completed current acceptance.
+
+---
+
 # 1 Samuel 29–31 acceptance continuation — owner Chrome evidence pending
 
 Last updated: December 8, 2026 (America/Boise). Scope ends before 2 Samuel 1.

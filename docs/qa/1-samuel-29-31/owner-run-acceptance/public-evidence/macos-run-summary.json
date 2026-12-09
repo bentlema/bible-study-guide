@@ -1,0 +1,430 @@
+{
+  "schema": 1,
+  "script_author": "/root/reader_qa",
+  "execution_operator": "owner-run macOS verification",
+  "status": "MACHINE_CHECKS_PASSED_REVIEW_PENDING",
+  "acceptance_status": "PENDING_INDEPENDENT_REVIEW",
+  "scope": "Owner-run exact-published reader checks. Machine results require separate examination of reports and actual screenshots before acceptance.",
+  "repository": "https://github.com/bentlema/bible-study-guide",
+  "requested_published_commit": "f9ea625c76c51b108b8b6978c9229030e16f71b1",
+  "starting_main": "e4abee25425276934130b8d52f35c78c995d42f2",
+  "os": {
+    "platform": "darwin",
+    "release": "27.2.0",
+    "architecture": "arm64"
+  },
+  "node": "v24.17.0",
+  "browser": {
+    "product": "Google Chrome",
+    "selected_executable_basename": "Google Chrome",
+    "sha256": "4ab5990d1ac700b6739b9e0ed463c3fb2d1421d95f5d43859250213d7c267620",
+    "bytes": 349152,
+    "downloaded": false,
+    "sandbox_enabled_on_macos": true,
+    "version": "158.0.8127.109"
+  },
+  "viewports": [
+    {
+      "width": 1440,
+      "height": 1000
+    },
+    {
+      "width": 390,
+      "height": 844
+    }
+  ],
+  "fresh_checkouts": true,
+  "rebuilt": false,
+  "browser_network_offline": true,
+  "commands": [
+    {
+      "label": "npm-version",
+      "program": "npm",
+      "exit_code": 0
+    },
+    {
+      "label": "clone",
+      "program": "git",
+      "exit_code": 0
+    },
+    {
+      "label": "checkout-published",
+      "program": "git",
+      "exit_code": 0
+    },
+    {
+      "label": "checkout-baseline",
+      "program": "git",
+      "exit_code": 0
+    },
+    {
+      "label": "install-locked-packages",
+      "program": "npm",
+      "exit_code": 0
+    },
+    {
+      "label": "source-to-html",
+      "program": "node",
+      "exit_code": 0
+    },
+    {
+      "label": "samuel-routes",
+      "program": "node",
+      "exit_code": 0
+    },
+    {
+      "label": "seven-documents",
+      "program": "node",
+      "exit_code": 0
+    },
+    {
+      "label": "chart-captures",
+      "program": "node",
+      "exit_code": 0
+    }
+  ],
+  "limits": [
+    "Preparation uses the network for Git and locked npm packages; actual browser contexts use file:// URLs with networking disabled.",
+    "A machine PASS does not replace independent direct inspection of every actual PNG and review of the exact evidence.",
+    "No physical-device, Safari, Firefox or PDF verification. Print checks cover browser print-media dimensions.",
+    "Fresh-checkout preservation covers published Git files and the seven historical suffixes, not inaccessible hosted prior worktrees, private archives or independent backups.",
+    "Original capture discrepancies must remain; any supplemental capture belongs in a separate file and review."
+  ],
+  "npm": "11.13.0",
+  "live_main_at_clone": "f9ea625c76c51b108b8b6978c9229030e16f71b1",
+  "tested_head": "f9ea625c76c51b108b8b6978c9229030e16f71b1",
+  "tested_tree": "7d2baf911223e68ffcdfa6ad024218943c6ba1a2",
+  "parents": [
+    "e4abee25425276934130b8d52f35c78c995d42f2",
+    "e96bdb865ca50e3e9443f2a47a148e6651ffe945"
+  ],
+  "scripts": {
+    "run-macos-offline.mjs": {
+      "sha256": "de54c34ff686172f483af45b5baff3eaf6e4405a94efe053bc09e25b8485add5",
+      "bytes": 14050
+    },
+    "verify-samuel-reader.mjs": {
+      "sha256": "c7810ad2aaf94b4a71c37957da66f3b4ed2d2274187519fa5896df5cb7273378",
+      "bytes": 19411
+    },
+    "check-source-to-html.mjs": {
+      "sha256": "61c5f2f8782d25834e2cf9c65328ba1850e9349d9e940daecb85583dfef27fc2",
+      "bytes": 9183
+    },
+    "check-offline.mjs": {
+      "sha256": "ef27799358e0ac37a2af341e11fd7acaba2b2a5e8e1f3d35ca1d243fbac9a0e7",
+      "bytes": 24636
+    },
+    "capture-samuel-chart.mjs": {
+      "sha256": "9e7513ac04ef7396a8522fc7b7a670f6942e9910bdbfe464c9dc3f4c34fc2185",
+      "bytes": 7661
+    }
+  },
+  "locked_dependencies": {
+    "package": {
+      "sha256": "b9defe1ee5c67aeca2ad88b497af0fe4b8eaf6df8662774225eabdde90a8dbb2",
+      "bytes": 958
+    },
+    "lock": {
+      "sha256": "258eb16f60ed6343a6ff61dbb13d15228d48550136e5d0680c3721316779dccf",
+      "bytes": 22038
+    },
+    "installation_outside_checkouts": true,
+    "playwright_skip_browser_download": true,
+    "lifecycle_scripts_disabled": true
+  },
+  "component_reports": [
+    {
+      "name": "published-source-to-html.json",
+      "sha256": "6b24f1b0a484e444777c91a4fcb8474bca93056e8771f3637b56fd9794baa345",
+      "bytes": 165210
+    },
+    {
+      "name": "published-samuel/samuel-reader.json",
+      "sha256": "13bbc1f20f0dfcf9e70d98148a947ded3f4ad89cdeab4234888468c5e7493314",
+      "bytes": 51938
+    },
+    {
+      "name": "published-offline/offline-report.json",
+      "sha256": "9f67d45b932d6b14488d6e1a2b68fd84a44ecab5e476c5c9a455567a0405ff2a",
+      "bytes": 36410
+    },
+    {
+      "name": "published-charts/samuel-chart-captures.json",
+      "sha256": "d915bc09472bbbcf4d3da1af8edeb7ab5fb18cb670583a7d739b2863a1094744",
+      "bytes": 6036
+    }
+  ],
+  "runtime_inputs": 408,
+  "final_files": 2120,
+  "protected_files": 1862,
+  "historical_suffixes": 7,
+  "screenshots": [
+    {
+      "path": "published-charts/1-samuel-chart-initial-1440.png",
+      "sha256": "6d925e039404f2c41016fa4157ceaa81f78da92409cc606272efdd8051a35300",
+      "bytes": 133233
+    },
+    {
+      "path": "published-charts/1-samuel-chart-initial-390.png",
+      "sha256": "f050cd82fc76367fada217015c565546317aaf6c110d23b598b631046f4d1bcb",
+      "bytes": 78216
+    },
+    {
+      "path": "published-charts/1-samuel-chart-right-1440.png",
+      "sha256": "d5c7ec9d04c23bafb50573110c28e2823e1594d357123f033e362f226dba04be",
+      "bytes": 122727
+    },
+    {
+      "path": "published-charts/1-samuel-chart-right-390.png",
+      "sha256": "b4f048504b8a7509c54c5f884fba87e6b4d9294301126285e9978888884fb0a6",
+      "bytes": 74516
+    },
+    {
+      "path": "published-offline/Exodus-Study-desktop.png",
+      "sha256": "88ed9637ff5cd4b267acaa68cb523a0a40ef9c91c2f3acceb715415e5f2aa242",
+      "bytes": 820001
+    },
+    {
+      "path": "published-offline/Exodus-Study-mobile.png",
+      "sha256": "a6b1f5c1b43d60395ad24b059dc0ff6bbb60f70935aa320b477149879ac13e6c",
+      "bytes": 69478
+    },
+    {
+      "path": "published-offline/Exodus-Study-reading-desktop.png",
+      "sha256": "00d772582821da6b4c74135f6ef35d286b8eed99a365c6880f742b60945bc7bf",
+      "bytes": 1332704
+    },
+    {
+      "path": "published-offline/Exodus-Study-reading-mobile.png",
+      "sha256": "f30feefdd21aa6914c60702bb0e6daec450bf3d6dcf03ceebbc2e9faafc981fd",
+      "bytes": 189990
+    },
+    {
+      "path": "published-offline/Exodus-Study-scripture-desktop.png",
+      "sha256": "e93a4715ffe42b7f5c3049b5b1fce2361c90dbddb0768b252a8221f0a8e1e4c2",
+      "bytes": 273450
+    },
+    {
+      "path": "published-offline/Exodus-Study-scripture-mobile.png",
+      "sha256": "f87f05bb5b4e57f03433a08cd92668261490a1ba6e2e034b7f15de7dd59a9ae7",
+      "bytes": 89288
+    },
+    {
+      "path": "published-offline/Genesis-Study-desktop.png",
+      "sha256": "fe257a4a272477ab320363a766e2b4bae0c6046cd37ba093301a54b8eeb1cd73",
+      "bytes": 891273
+    },
+    {
+      "path": "published-offline/Genesis-Study-mobile.png",
+      "sha256": "af6b25c06238d45aba1a525e68434bacbf0c37d3d5410b457af822e1e6f2c5fb",
+      "bytes": 74798
+    },
+    {
+      "path": "published-offline/Genesis-Study-reading-desktop.png",
+      "sha256": "4e8e2455be354102b9555fdc281e122b237fc0bb8a0198b78755b5746e0b2acf",
+      "bytes": 1459140
+    },
+    {
+      "path": "published-offline/Genesis-Study-reading-mobile.png",
+      "sha256": "ff56b11b4f40d9ca896bf723796327a97e5c66fb73e26053c28e80654cddfe81",
+      "bytes": 195398
+    },
+    {
+      "path": "published-offline/Genesis-Study-scripture-desktop.png",
+      "sha256": "286f78af39abee40d7767205605f46a31643e5936098f6aff3d11f5d5253ae8d",
+      "bytes": 273513
+    },
+    {
+      "path": "published-offline/Genesis-Study-scripture-mobile.png",
+      "sha256": "d0aaa092fde8307e369a95f7634c5df1702306222db97e282406e110caa66e29",
+      "bytes": 89878
+    },
+    {
+      "path": "published-offline/KJV-Prophecy-Passages-desktop.png",
+      "sha256": "89aa39e910606d7eedd08d396a4045e3b9b3e83856f3305ff38405f799df6cbd",
+      "bytes": 153077
+    },
+    {
+      "path": "published-offline/KJV-Prophecy-Passages-mobile.png",
+      "sha256": "837eb909d83cd3fdcc1095bf98214315038db51a6b122c004c67651d1f8971cf",
+      "bytes": 88480
+    },
+    {
+      "path": "published-offline/Leviticus-Study-desktop.png",
+      "sha256": "948fc7805a1c8a2f1b9f900cd23efdad340ade3db9470470c7eeb08d684892c6",
+      "bytes": 835871
+    },
+    {
+      "path": "published-offline/Leviticus-Study-mobile.png",
+      "sha256": "a983c0bcbc71b18aca582e140783038ec37f57ff17d7deb1938d4c4e2f3d8346",
+      "bytes": 71471
+    },
+    {
+      "path": "published-offline/Leviticus-Study-reading-desktop.png",
+      "sha256": "c1cc23bc2f7e464d82a1b5f59ad490e091e00fa70c3210fde6baac9c4230cc45",
+      "bytes": 1365470
+    },
+    {
+      "path": "published-offline/Leviticus-Study-reading-mobile.png",
+      "sha256": "c46d1e2b805b598a235fe8ab2d5348a159552312734cc797ae8845558cbeabbc",
+      "bytes": 190862
+    },
+    {
+      "path": "published-offline/Leviticus-Study-scripture-desktop.png",
+      "sha256": "3e205fa6407f323b5d344c69d0cab3b938a3dd247577dc0b386485feafc34c4a",
+      "bytes": 273566
+    },
+    {
+      "path": "published-offline/Leviticus-Study-scripture-mobile.png",
+      "sha256": "f87f05bb5b4e57f03433a08cd92668261490a1ba6e2e034b7f15de7dd59a9ae7",
+      "bytes": 89288
+    },
+    {
+      "path": "published-offline/Leviticus-Visual-Atlas-desktop.png",
+      "sha256": "17f4d6897e487fe8c64a5e4e81685104406158d80fb27dc4229c18dea4561384",
+      "bytes": 926789
+    },
+    {
+      "path": "published-offline/Leviticus-Visual-Atlas-mobile.png",
+      "sha256": "bcf7bc29275a5e376c41d9b992cc0bea9cdf37c4c81ae244996d94c44b7021ba",
+      "bytes": 215201
+    },
+    {
+      "path": "published-offline/README-commands-mobile.png",
+      "sha256": "72422a7c8441bee81af7b265ce64e1b6d58276607911ec5166235e0f009b90d0",
+      "bytes": 110208
+    },
+    {
+      "path": "published-offline/README-desktop.png",
+      "sha256": "216926635f46df75ce26878d6617b6af906252d4bfe516ba85733db6f68c3c12",
+      "bytes": 218706
+    },
+    {
+      "path": "published-offline/README-mobile.png",
+      "sha256": "0f7f7e5f1cbe913fd449a2c01000c8ea86a36671c4a2a82b01e2c2afbf56ac8f",
+      "bytes": 102913
+    },
+    {
+      "path": "published-offline/index-desktop.png",
+      "sha256": "2f2c6c0ab2d8c768be3d17587df611a00228622c3bbb1cec8c4f5cba33edf536",
+      "bytes": 190402
+    },
+    {
+      "path": "published-offline/index-mobile.png",
+      "sha256": "9b7c95d045c65da7f79e35e681943756e01e3c186a9e515cf578bb6bfafce92e",
+      "bytes": 49442
+    },
+    {
+      "path": "published-offline/index-reading-desktop.png",
+      "sha256": "ca967818416ef2970a4a6227457dd96afc789f91e1433a1ac55ac1eabcd2626a",
+      "bytes": 1457955
+    },
+    {
+      "path": "published-offline/index-reading-mobile.png",
+      "sha256": "84fa97243633e3dd153c98da364a6aef27dd756eb43b89c33c792dae186f4d3f",
+      "bytes": 195410
+    },
+    {
+      "path": "published-offline/index-scripture-desktop.png",
+      "sha256": "0793ab26e05a5966ae2e4df524ac5178afde94a3dad762186be2bfaf8843bf8f",
+      "bytes": 273891
+    },
+    {
+      "path": "published-offline/index-scripture-mobile.png",
+      "sha256": "e66462fc1f8854c598592f25c0e3c03c8b2ce056b02fdd784ef2b10e1cf4db3b",
+      "bytes": 88944
+    },
+    {
+      "path": "published-samuel/1-samuel-29-kjv-1440.png",
+      "sha256": "de1e39b6cd81188ef127ae75ba53dbecae0fa286b43c1318614ff0079edd86b2",
+      "bytes": 262171
+    },
+    {
+      "path": "published-samuel/1-samuel-29-kjv-390.png",
+      "sha256": "1f07b319955a3398c43bc13968077eff79fda521e714a98ae5535adb5ef098f2",
+      "bytes": 80503
+    },
+    {
+      "path": "published-samuel/1-samuel-30-kjv-1440.png",
+      "sha256": "d291e959f54099e5b7ba1ddaa066e5f08b9da7e4c0e6428622d3000112e7f7a9",
+      "bytes": 250428
+    },
+    {
+      "path": "published-samuel/1-samuel-30-kjv-390.png",
+      "sha256": "761213e2a0f8a1244b244cdd5d0004580473ca517a66fadd52d01ecba6198a4e",
+      "bytes": 82836
+    },
+    {
+      "path": "published-samuel/1-samuel-31-kjv-1440.png",
+      "sha256": "4e358a95fdb9b16e73e82c8d43b914ecba50b19360bc0bdb6f1c476d3972522c",
+      "bytes": 257909
+    },
+    {
+      "path": "published-samuel/1-samuel-31-kjv-390.png",
+      "sha256": "ba0ab2c7b0dbe2f2c0af5261373017cdf2e482d4d4e83443f253999e42e30b00",
+      "bytes": 86022
+    },
+    {
+      "path": "published-samuel/1-samuel-chapter-28-1440.png",
+      "sha256": "c60df2960993b8a0f68072c20d05e60ed23b7036ef138ceadf6a678b5dd16a9f",
+      "bytes": 217507
+    },
+    {
+      "path": "published-samuel/1-samuel-chapter-28-390.png",
+      "sha256": "cb268815fc87717264ce21e9c878aa7032fc16214a673b4b5ca07fdd99b43ef6",
+      "bytes": 78032
+    },
+    {
+      "path": "published-samuel/1-samuel-chapter-29-1440.png",
+      "sha256": "718d7c3c3d1499177d68c5fcc1294f5c33e5e5666cdfbc32850a0a000dd7f681",
+      "bytes": 198320
+    },
+    {
+      "path": "published-samuel/1-samuel-chapter-29-390.png",
+      "sha256": "8e5159c19471358a0eb9a7368a7d9ca73ac0352c015b876f72453886fa5ec099",
+      "bytes": 72936
+    },
+    {
+      "path": "published-samuel/1-samuel-chapter-30-1440.png",
+      "sha256": "32eff4fc258667c0d2f7779b9de3677c146a22b91f8d765394817291a8f0f5d0",
+      "bytes": 200631
+    },
+    {
+      "path": "published-samuel/1-samuel-chapter-30-390.png",
+      "sha256": "ac98f2f3f9a9ca5224c1c15b5be2e73b2e45ae384f82268a4462e1bd04fba171",
+      "bytes": 75308
+    },
+    {
+      "path": "published-samuel/1-samuel-chapter-31-1440.png",
+      "sha256": "c8c0f310d2bc00a1b9c1f0d6f8fe71a0987d08c2193f5c8eaff6a11259182baa",
+      "bytes": 197501
+    },
+    {
+      "path": "published-samuel/1-samuel-chapter-31-390.png",
+      "sha256": "3400453ac76953a9b6da2995188beb2aba8dbdfb46a2d17877044f6d67f05f58",
+      "bytes": 72913
+    },
+    {
+      "path": "published-samuel/1-samuel-chapter-index-1440.png",
+      "sha256": "279c910bf955d231e3977fb8b9ad6f520e0c9a94136da0125311cdf0524a7602",
+      "bytes": 190479
+    },
+    {
+      "path": "published-samuel/1-samuel-chapter-index-390.png",
+      "sha256": "dba890767d27782845a2a65bb39479ebd80f5b572722c79b2fb5bd739e3c9c58",
+      "bytes": 67334
+    },
+    {
+      "path": "published-samuel/1-samuel-study-stop-31-1440.png",
+      "sha256": "e715c57057c47ff6f490a14e1b20545710b2ba3c9fd0648ec12288e870e3843f",
+      "bytes": 598819
+    },
+    {
+      "path": "published-samuel/1-samuel-study-stop-31-390.png",
+      "sha256": "8275c3f5de18366e0e2fa0216996f612e2d75c258628b2481cc95d3b5e5e66fc",
+      "bytes": 169124
+    }
+  ],
+  "finished_utc": "2026-12-09T04:00:30.468Z"
+}

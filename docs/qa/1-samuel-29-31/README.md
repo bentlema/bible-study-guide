@@ -1,3 +1,11 @@
+# Current acceptance — 1 Samuel 29–31 complete
+
+**The fresh published reader is accepted.** The owner ran existing Google Chrome 158.0.8127.109 against exact published main `f9ea625c76c51b108b8b6978c9229030e16f71b1`, offline at 1440×1000 and 390×844 without rebuilding. All machine checks and independent provenance/every-screenshot review passed. `reader_runtime_accepted: true`; `milestone_complete: true`.
+
+See the [accepted evidence and actual review scope](owner-run-acceptance/README.md), [acceptance record](owner-run-acceptance/acceptance.json), and [current range summary](reader.json). Original reports, captures, earlier pending labels and prior text remain unchanged below. The acceptance PR records final publication/readback identities. Stop before 2 Samuel 1; the next prompt covers 1–4 only and stops before 5.
+
+---
+
 # Current range status · 1 Samuel 29–31
 
 **The nine editorial files are independently accepted and the working reader is integrated. Fresh 29–31 browser acceptance remains pending.** The preceding 25–28 milestone is accepted by PR #15 and is not reopened by its retained original pending reports.

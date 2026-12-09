@@ -1,0 +1,611 @@
+{
+  "schema_version": 1,
+  "reviewer": "/root/runtime_inventory",
+  "reviewed_at_utc": "2026-12-09T04:06:26+00:00",
+  "review_type": "Independent inspection of every actual original PNG in the two assigned directories",
+  "published_input_sha_supplied_by_parent": "f9ea625c76c51b108b8b6978c9229030e16f71b1",
+  "provenance_boundary": "Parent independently verifies owner archive provenance, published identities, exact runtime inputs, source/rendered text, machine reports, and publication. This review independently opens and assesses screenshot pixels and calculates screenshot identities; it does not substitute for those other acceptance checks.",
+  "instructions_read": [
+    "/workspace/scratch/75409d1ae055/published/AGENTS.md",
+    "/workspace/scratch/75409d1ae055/published/docs/qa/1-samuel-29-31/MACOS-OFFLINE-VERIFICATION.md"
+  ],
+  "directories_reviewed": [
+    "/workspace/scratch/03284f3d8b99/owner-evidence/evidence/published-samuel",
+    "/workspace/scratch/03284f3d8b99/owner-evidence/evidence/published-charts"
+  ],
+  "actual_png_count": 22,
+  "counts_by_directory": {
+    "published-samuel": 18,
+    "published-charts": 4
+  },
+  "every_actual_png_opened_individually": true,
+  "original_images_modified": false,
+  "supplemental_captures_created": false,
+  "browser_attempts_by_this_reviewer": 0,
+  "visual_review_result": "PASS_WITH_SCOPED_OBSERVATIONS",
+  "blocking_visual_findings": [],
+  "filename_visible_state_discrepancies": [],
+  "observations": [
+    {
+      "id": "SAM29-31-VIS-001",
+      "severity": "informational",
+      "observation": "All 22 original PNGs show content consistent with their filename and expected desktop/mobile state. No missing-image placeholder, overlapping text, or unintended horizontal text loss was observed in this scope."
+    },
+    {
+      "id": "SAM29-31-VIS-002",
+      "severity": "informational",
+      "observation": "The mobile chart uses much smaller text than surrounding prose. Labels remain distinguishable, with no collisions. Original small-text appearance is preserved and explicitly recorded."
+    },
+    {
+      "id": "SAM29-31-VIS-003",
+      "severity": "informational",
+      "observation": "Right-panned chart screenshots intentionally hide left labels and portions of their title/subtitle while showing the right boundary. This is not classified as a filename mismatch or unintended clipping."
+    },
+    {
+      "id": "SAM29-31-VIS-004",
+      "severity": "informational",
+      "observation": "Chapter 31 footer screenshots show Chapter 30 and Chapter index controls, followed by the existing 2 Samuel book overview. No forward chapter-study control is visible. The overview is not evidence of drafting 2 Samuel 1."
+    }
+  ],
+  "limitations": [
+    "These are viewport screenshots. Long studies, mobile chapter-index entries beyond 12, and most complete-chapter modal text lie outside some frames.",
+    "Screenshot pixels do not independently establish complete verse counts, all 267 source/rendered texts, route targets, keyboard event execution, network isolation, or zero browser errors.",
+    "Numeric 130% SVG sizing, exact horizontal scroll positions, and ordinary print-media dimensions must be checked against the machine reports and tested scripts.",
+    "No physical-device, Safari, Firefox, PDF, or accessibility audit is claimed.",
+    "This scoped visual PASS is not itself a reader_runtime_accepted or milestone_complete decision."
+  ],
+  "originals": [
+    {
+      "relative_path": "published-samuel/1-samuel-29-kjv-1440.png",
+      "absolute_path": "/workspace/scratch/03284f3d8b99/owner-evidence/evidence/published-samuel/1-samuel-29-kjv-1440.png",
+      "filename": "1-samuel-29-kjv-1440.png",
+      "dimensions_px": {
+        "width": 1440,
+        "height": 1000
+      },
+      "bytes": 262171,
+      "sha256": "de1e39b6cd81188ef127ae75ba53dbecae0fa286b43c1318614ff0079edd86b2",
+      "opened_original_with": "tools.view_image",
+      "actual_visual_inspection_completed": true,
+      "visible_state_matches_filename": true,
+      "result": "PASS_WITH_DOCUMENTED_CAPTURE_LIMITS",
+      "visible_content": "Centered KJV modal headed 1 Samuel 29 over a dimmed chapter 29 study. Verses 1–6 and the beginning of verse 7 are visible. Close button appears at the upper right.",
+      "readability_layout": "Scripture text, verse numbers, italics, title, and close control are legible. Modal is inset from the viewport with no horizontal clipping.",
+      "capture_limits": "Lower verses continue below the modal viewport. This screenshot alone does not verify all eleven verses or scrolling behavior.",
+      "discrepancies": []
+    },
+    {
+      "relative_path": "published-samuel/1-samuel-29-kjv-390.png",
+      "absolute_path": "/workspace/scratch/03284f3d8b99/owner-evidence/evidence/published-samuel/1-samuel-29-kjv-390.png",
+      "filename": "1-samuel-29-kjv-390.png",
+      "dimensions_px": {
+        "width": 390,
+        "height": 844
+      },
+      "bytes": 80503,
+      "sha256": "1f07b319955a3398c43bc13968077eff79fda521e714a98ae5535adb5ef098f2",
+      "opened_original_with": "tools.view_image",
+      "actual_visual_inspection_completed": true,
+      "visible_state_matches_filename": true,
+      "result": "PASS_WITH_DOCUMENTED_CAPTURE_LIMITS",
+      "visible_content": "Mobile KJV modal headed 1 Samuel 29, with verses 1–3 and an upper-right close button visible.",
+      "readability_layout": "Modal fits within the mobile viewport with outer margins. Text and italicized supplied words wrap cleanly; the close control does not overlap the title.",
+      "capture_limits": "Only the top part of the chapter is visible. Complete-chapter contents and modal scrolling require the machine evidence.",
+      "discrepancies": []
+    },
+    {
+      "relative_path": "published-samuel/1-samuel-30-kjv-1440.png",
+      "absolute_path": "/workspace/scratch/03284f3d8b99/owner-evidence/evidence/published-samuel/1-samuel-30-kjv-1440.png",
+      "filename": "1-samuel-30-kjv-1440.png",
+      "dimensions_px": {
+        "width": 1440,
+        "height": 1000
+      },
+      "bytes": 250428,
+      "sha256": "d291e959f54099e5b7ba1ddaa066e5f08b9da7e4c0e6428622d3000112e7f7a9",
+      "opened_original_with": "tools.view_image",
+      "actual_visual_inspection_completed": true,
+      "visible_state_matches_filename": true,
+      "result": "PASS_WITH_DOCUMENTED_CAPTURE_LIMITS",
+      "visible_content": "Centered KJV modal headed 1 Samuel 30 over the dimmed chapter 30 study. Verses 1–8 and the beginning of verse 9 are visible, with the close button at upper right.",
+      "readability_layout": "Text, verse numbering, italics, and controls are clear. No horizontal clipping or content overlap is visible.",
+      "capture_limits": "The chapter continues below the modal viewport; this capture cannot by itself establish all thirty-one verses.",
+      "discrepancies": []
+    },
+    {
+      "relative_path": "published-samuel/1-samuel-30-kjv-390.png",
+      "absolute_path": "/workspace/scratch/03284f3d8b99/owner-evidence/evidence/published-samuel/1-samuel-30-kjv-390.png",
+      "filename": "1-samuel-30-kjv-390.png",
+      "dimensions_px": {
+        "width": 390,
+        "height": 844
+      },
+      "bytes": 82836,
+      "sha256": "761213e2a0f8a1244b244cdd5d0004580473ca517a66fadd52d01ecba6198a4e",
+      "opened_original_with": "tools.view_image",
+      "actual_visual_inspection_completed": true,
+      "visible_state_matches_filename": true,
+      "result": "PASS_WITH_DOCUMENTED_CAPTURE_LIMITS",
+      "visible_content": "Mobile KJV modal headed 1 Samuel 30, showing verses 1–3 and the beginning of verse 4, plus its close button.",
+      "readability_layout": "The modal is contained within the viewport. Paragraphs wrap with comfortable line spacing, and the title and close button remain separate.",
+      "capture_limits": "Verse 4 continues below the modal boundary. This is a viewport capture, not a full-chapter image.",
+      "discrepancies": []
+    },
+    {
+      "relative_path": "published-samuel/1-samuel-31-kjv-1440.png",
+      "absolute_path": "/workspace/scratch/03284f3d8b99/owner-evidence/evidence/published-samuel/1-samuel-31-kjv-1440.png",
+      "filename": "1-samuel-31-kjv-1440.png",
+      "dimensions_px": {
+        "width": 1440,
+        "height": 1000
+      },
+      "bytes": 257909,
+      "sha256": "4e358a95fdb9b16e73e82c8d43b914ecba50b19360bc0bdb6f1c476d3972522c",
+      "opened_original_with": "tools.view_image",
+      "actual_visual_inspection_completed": true,
+      "visible_state_matches_filename": true,
+      "result": "PASS_WITH_DOCUMENTED_CAPTURE_LIMITS",
+      "visible_content": "Centered KJV modal headed 1 Samuel 31. Verses 1–8 are visible, with the next verse beginning at the lower edge. Behind the overlay are the preceding study source notes/navigation and the beginning of the chapter 31 study.",
+      "readability_layout": "Modal heading, Scripture text, verse numbers, italics, and close button are clear. The background scroll position does not obscure modal content.",
+      "capture_limits": "Lower verses are outside the modal viewport. Correct modal title and visible text establish the captured chapter, but complete contents require machine verification.",
+      "discrepancies": []
+    },
+    {
+      "relative_path": "published-samuel/1-samuel-31-kjv-390.png",
+      "absolute_path": "/workspace/scratch/03284f3d8b99/owner-evidence/evidence/published-samuel/1-samuel-31-kjv-390.png",
+      "filename": "1-samuel-31-kjv-390.png",
+      "dimensions_px": {
+        "width": 390,
+        "height": 844
+      },
+      "bytes": 86022,
+      "sha256": "ba0ab2c7b0dbe2f2c0af5261373017cdf2e482d4d4e83443f253999e42e30b00",
+      "opened_original_with": "tools.view_image",
+      "actual_visual_inspection_completed": true,
+      "visible_state_matches_filename": true,
+      "result": "PASS_WITH_DOCUMENTED_CAPTURE_LIMITS",
+      "visible_content": "Mobile KJV modal headed 1 Samuel 31, displaying verses 1–3 and the beginning of verse 4. The dimmed background includes source notes and part of the reading map.",
+      "readability_layout": "The modal has visible margins; heading and close control fit without overlap. Scripture text wraps normally with no horizontal loss.",
+      "capture_limits": "Verse 4 continues below the modal viewport; later verses are not shown in this capture.",
+      "discrepancies": []
+    },
+    {
+      "relative_path": "published-samuel/1-samuel-chapter-28-1440.png",
+      "absolute_path": "/workspace/scratch/03284f3d8b99/owner-evidence/evidence/published-samuel/1-samuel-chapter-28-1440.png",
+      "filename": "1-samuel-chapter-28-1440.png",
+      "dimensions_px": {
+        "width": 1440,
+        "height": 1000
+      },
+      "bytes": 217507,
+      "sha256": "c60df2960993b8a0f68072c20d05e60ed23b7036ef138ceadf6a678b5dd16a9f",
+      "opened_original_with": "tools.view_image",
+      "actual_visual_inspection_completed": true,
+      "visible_state_matches_filename": true,
+      "result": "PASS_WITH_DOCUMENTED_CAPTURE_LIMITS",
+      "visible_content": "Desktop study heading: 1 Samuel 28: Saul at Endor and the Word He Cannot Escape. Complete-KJV link, seven-row reading map covering 28:1–25, and the beginning of exposition are visible. Left navigation is present.",
+      "readability_layout": "Heading, links, table, and prose are crisp with adequate margins. Two-column reading map fits the reading area without overlapping text.",
+      "capture_limits": "The exposition continues below the viewport; the cut at the bottom is ordinary vertical viewport cropping.",
+      "discrepancies": []
+    },
+    {
+      "relative_path": "published-samuel/1-samuel-chapter-28-390.png",
+      "absolute_path": "/workspace/scratch/03284f3d8b99/owner-evidence/evidence/published-samuel/1-samuel-chapter-28-390.png",
+      "filename": "1-samuel-chapter-28-390.png",
+      "dimensions_px": {
+        "width": 390,
+        "height": 844
+      },
+      "bytes": 78032,
+      "sha256": "cb268815fc87717264ce21e9c878aa7032fc16214a673b4b5ca07fdd99b43ef6",
+      "opened_original_with": "tools.view_image",
+      "actual_visual_inspection_completed": true,
+      "visible_state_matches_filename": true,
+      "result": "PASS_WITH_DOCUMENTED_CAPTURE_LIMITS",
+      "visible_content": "Mobile study heading for 1 Samuel 28, complete-KJV link, reading-map heading, and rows through 28:19 are visible.",
+      "readability_layout": "Title wraps across three lines. Passage references and observation text wrap within their two table columns. No horizontal text loss or overlapping elements is visible.",
+      "capture_limits": "The remaining reading-map row and exposition are below this screenshot; this image does not itself show the entire study.",
+      "discrepancies": []
+    },
+    {
+      "relative_path": "published-samuel/1-samuel-chapter-29-1440.png",
+      "absolute_path": "/workspace/scratch/03284f3d8b99/owner-evidence/evidence/published-samuel/1-samuel-chapter-29-1440.png",
+      "filename": "1-samuel-chapter-29-1440.png",
+      "dimensions_px": {
+        "width": 1440,
+        "height": 1000
+      },
+      "bytes": 198320,
+      "sha256": "718d7c3c3d1499177d68c5fcc1294f5c33e5e5666cdfbc32850a0a000dd7f681",
+      "opened_original_with": "tools.view_image",
+      "actual_visual_inspection_completed": true,
+      "visible_state_matches_filename": true,
+      "result": "PASS_WITH_DOCUMENTED_CAPTURE_LIMITS",
+      "visible_content": "Desktop study heading: 1 Samuel 29: Dismissed from the Battle, Preserved for Another Task. Complete-KJV link, eleven-verse introduction, five-row reading map covering 29:1–11, and start of exposition are visible.",
+      "readability_layout": "Two-line title and three-column reading map fit cleanly. References, body text, and headings are readable without collisions.",
+      "capture_limits": "Only the opening of the exposition is in view; content below the lower edge is not assessed by this image.",
+      "discrepancies": []
+    },
+    {
+      "relative_path": "published-samuel/1-samuel-chapter-29-390.png",
+      "absolute_path": "/workspace/scratch/03284f3d8b99/owner-evidence/evidence/published-samuel/1-samuel-chapter-29-390.png",
+      "filename": "1-samuel-chapter-29-390.png",
+      "dimensions_px": {
+        "width": 390,
+        "height": 844
+      },
+      "bytes": 72936,
+      "sha256": "8e5159c19471358a0eb9a7368a7d9ca73ac0352c015b876f72453886fa5ec099",
+      "opened_original_with": "tools.view_image",
+      "actual_visual_inspection_completed": true,
+      "visible_state_matches_filename": true,
+      "result": "PASS_WITH_DOCUMENTED_CAPTURE_LIMITS",
+      "visible_content": "Mobile chapter 29 title, complete-KJV link, eleven-verse introduction, and the first two reading-map rows, 29:1–2 and 29:3–5, are visible.",
+      "readability_layout": "Long title wraps across four lines. The three table columns are narrow but their text wraps and remains distinguishable with no overlapping or horizontal clipping.",
+      "capture_limits": "The viewport ends after the second visible reading-map row; the remainder requires vertical scrolling.",
+      "discrepancies": []
+    },
+    {
+      "relative_path": "published-samuel/1-samuel-chapter-30-1440.png",
+      "absolute_path": "/workspace/scratch/03284f3d8b99/owner-evidence/evidence/published-samuel/1-samuel-chapter-30-1440.png",
+      "filename": "1-samuel-chapter-30-1440.png",
+      "dimensions_px": {
+        "width": 1440,
+        "height": 1000
+      },
+      "bytes": 200631,
+      "sha256": "32eff4fc258667c0d2f7779b9de3677c146a22b91f8d765394817291a8f0f5d0",
+      "opened_original_with": "tools.view_image",
+      "actual_visual_inspection_completed": true,
+      "visible_state_matches_filename": true,
+      "result": "PASS_WITH_DOCUMENTED_CAPTURE_LIMITS",
+      "visible_content": "Desktop study heading: 1 Samuel 30: Strength in the LORD, Recovery at Ziklag. Complete-KJV link, thirty-one-verse introduction, seven-row reading map covering 30:1–31, and Exposition heading are visible.",
+      "readability_layout": "Heading and all visible table text fit cleanly. Passage references wrap at some verse ranges, without overlapping the next column.",
+      "capture_limits": "The exposition body continues below the viewport.",
+      "discrepancies": []
+    },
+    {
+      "relative_path": "published-samuel/1-samuel-chapter-30-390.png",
+      "absolute_path": "/workspace/scratch/03284f3d8b99/owner-evidence/evidence/published-samuel/1-samuel-chapter-30-390.png",
+      "filename": "1-samuel-chapter-30-390.png",
+      "dimensions_px": {
+        "width": 390,
+        "height": 844
+      },
+      "bytes": 75308,
+      "sha256": "ac98f2f3f9a9ca5224c1c15b5be2e73b2e45ae384f82268a4462e1bd04fba171",
+      "opened_original_with": "tools.view_image",
+      "actual_visual_inspection_completed": true,
+      "visible_state_matches_filename": true,
+      "result": "PASS_WITH_DOCUMENTED_CAPTURE_LIMITS",
+      "visible_content": "Mobile chapter 30 title, complete-KJV link, thirty-one-verse introduction, reading-map header, and first two rows covering 30:1–6 and 30:7–8 are visible.",
+      "readability_layout": "Title wraps across three lines. Prose stays within the reading column; all three table columns wrap without collisions.",
+      "capture_limits": "A following row begins below the viewport boundary. The whole chapter study is not visible at once.",
+      "discrepancies": []
+    },
+    {
+      "relative_path": "published-samuel/1-samuel-chapter-31-1440.png",
+      "absolute_path": "/workspace/scratch/03284f3d8b99/owner-evidence/evidence/published-samuel/1-samuel-chapter-31-1440.png",
+      "filename": "1-samuel-chapter-31-1440.png",
+      "dimensions_px": {
+        "width": 1440,
+        "height": 1000
+      },
+      "bytes": 197501,
+      "sha256": "c8c0f310d2bc00a1b9c1f0d6f8fe71a0987d08c2193f5c8eaff6a11259182baa",
+      "opened_original_with": "tools.view_image",
+      "actual_visual_inspection_completed": true,
+      "visible_state_matches_filename": true,
+      "result": "PASS_WITH_DOCUMENTED_CAPTURE_LIMITS",
+      "visible_content": "Desktop study heading: 1 Samuel 31: Gilboa, the Fallen King, and the Kindness of Jabesh. Complete-KJV link, thirteen-verse introduction, five-row reading map covering 31:1–13, and opening exposition are visible.",
+      "readability_layout": "The long title wraps onto two lines. The table and exposition align cleanly with no horizontal text loss.",
+      "capture_limits": "The exposition continues below the viewport; ordinary page continuation is visible.",
+      "discrepancies": []
+    },
+    {
+      "relative_path": "published-samuel/1-samuel-chapter-31-390.png",
+      "absolute_path": "/workspace/scratch/03284f3d8b99/owner-evidence/evidence/published-samuel/1-samuel-chapter-31-390.png",
+      "filename": "1-samuel-chapter-31-390.png",
+      "dimensions_px": {
+        "width": 390,
+        "height": 844
+      },
+      "bytes": 72913,
+      "sha256": "3400453ac76953a9b6da2995188beb2aba8dbdfb46a2d17877044f6d67f05f58",
+      "opened_original_with": "tools.view_image",
+      "actual_visual_inspection_completed": true,
+      "visible_state_matches_filename": true,
+      "result": "PASS_WITH_DOCUMENTED_CAPTURE_LIMITS",
+      "visible_content": "Mobile chapter 31 title, complete-KJV link, thirteen-verse introduction, reading-map header, rows 31:1–3 and 31:4–6, and the start of the next row are visible.",
+      "readability_layout": "Title, prose, and table text remain within the mobile reading column. The three table columns wrap without collisions.",
+      "capture_limits": "The next row is cut by the lower viewport edge, requiring vertical scrolling.",
+      "discrepancies": []
+    },
+    {
+      "relative_path": "published-samuel/1-samuel-chapter-index-1440.png",
+      "absolute_path": "/workspace/scratch/03284f3d8b99/owner-evidence/evidence/published-samuel/1-samuel-chapter-index-1440.png",
+      "filename": "1-samuel-chapter-index-1440.png",
+      "dimensions_px": {
+        "width": 1440,
+        "height": 1000
+      },
+      "bytes": 190479,
+      "sha256": "279c910bf955d231e3977fb8b9ad6f520e0c9a94136da0125311cdf0524a7602",
+      "opened_original_with": "tools.view_image",
+      "actual_visual_inspection_completed": true,
+      "visible_state_matches_filename": true,
+      "result": "PASS_WITH_DOCUMENTED_CAPTURE_LIMITS",
+      "visible_content": "1 Samuel, chapter by chapter index in two columns. All numbered entries 01–31 are visible, including chapters 28, 29, 30, and 31. Chapter 01 begins below the index.",
+      "readability_layout": "All 31 visible index titles fit their rows and columns. Numbering and links are clear with no collisions. Chapter 01 has a light highlighted row.",
+      "capture_limits": "The image establishes the visible list; actual link destinations and return navigation require machine evidence.",
+      "discrepancies": []
+    },
+    {
+      "relative_path": "published-samuel/1-samuel-chapter-index-390.png",
+      "absolute_path": "/workspace/scratch/03284f3d8b99/owner-evidence/evidence/published-samuel/1-samuel-chapter-index-390.png",
+      "filename": "1-samuel-chapter-index-390.png",
+      "dimensions_px": {
+        "width": 390,
+        "height": 844
+      },
+      "bytes": 67334,
+      "sha256": "dba890767d27782845a2a65bb39479ebd80f5b572722c79b2fb5bd739e3c9c58",
+      "opened_original_with": "tools.view_image",
+      "actual_visual_inspection_completed": true,
+      "visible_state_matches_filename": true,
+      "result": "PASS_WITH_DOCUMENTED_CAPTURE_LIMITS",
+      "visible_content": "Mobile 1 Samuel, chapter by chapter index with its introductory instruction and entries 01–12 in a single column.",
+      "readability_layout": "The title and longer index entries wrap cleanly. Numbers align with their titles. No horizontal clipping is visible.",
+      "capture_limits": "Entries 13–31 are below the viewport, so this screenshot alone does not visually demonstrate the bottom of the mobile index.",
+      "discrepancies": []
+    },
+    {
+      "relative_path": "published-samuel/1-samuel-study-stop-31-1440.png",
+      "absolute_path": "/workspace/scratch/03284f3d8b99/owner-evidence/evidence/published-samuel/1-samuel-study-stop-31-1440.png",
+      "filename": "1-samuel-study-stop-31-1440.png",
+      "dimensions_px": {
+        "width": 1440,
+        "height": 1000
+      },
+      "bytes": 598819,
+      "sha256": "e715c57057c47ff6f490a14e1b20545710b2ba3c9fd0648ec12288e870e3843f",
+      "opened_original_with": "tools.view_image",
+      "actual_visual_inspection_completed": true,
+      "visible_state_matches_filename": true,
+      "result": "PASS_WITH_DOCUMENTED_CAPTURE_LIMITS",
+      "visible_content": "End of chapter 31 source notes. The text states that the manuscript ends with 1 Samuel 31 and does not begin a study of 2 Samuel 1. The footer has only a Chapter 30 backward link and Chapter index return link. Below a divider is the existing 2 Samuel book heading and the top of its opening painting.",
+      "readability_layout": "Source notes and both footer links are legible and separated. The following book overview is visually distinct.",
+      "capture_limits": "The visible 2 Samuel overview is not a new 2 Samuel 1 chapter study. This still image does not independently prove all navigation destinations.",
+      "discrepancies": []
+    },
+    {
+      "relative_path": "published-samuel/1-samuel-study-stop-31-390.png",
+      "absolute_path": "/workspace/scratch/03284f3d8b99/owner-evidence/evidence/published-samuel/1-samuel-study-stop-31-390.png",
+      "filename": "1-samuel-study-stop-31-390.png",
+      "dimensions_px": {
+        "width": 390,
+        "height": 844
+      },
+      "bytes": 169124,
+      "sha256": "8275c3f5de18366e0e2fa0216996f612e2d75c258628b2481cc95d3b5e5e66fc",
+      "opened_original_with": "tools.view_image",
+      "actual_visual_inspection_completed": true,
+      "visible_state_matches_filename": true,
+      "result": "PASS_WITH_DOCUMENTED_CAPTURE_LIMITS",
+      "visible_content": "Mobile end of the chapter 31 source notes, followed by Chapter 30 and Chapter index footer links. After a divider, the 2 Samuel book heading and opening painting are visible.",
+      "readability_layout": "Paragraphs and both links fit within the mobile reading area. The two footer controls remain separated, with no forward-study control visible.",
+      "capture_limits": "The preceding part of source notes is above the viewport. The visible following content is the existing book overview, not a new chapter manuscript.",
+      "discrepancies": []
+    },
+    {
+      "relative_path": "published-charts/1-samuel-chart-initial-1440.png",
+      "absolute_path": "/workspace/scratch/03284f3d8b99/owner-evidence/evidence/published-charts/1-samuel-chart-initial-1440.png",
+      "filename": "1-samuel-chart-initial-1440.png",
+      "dimensions_px": {
+        "width": 1440,
+        "height": 1000
+      },
+      "bytes": 133233,
+      "sha256": "6d925e039404f2c41016fa4157ceaa81f78da92409cc606272efdd8051a35300",
+      "opened_original_with": "tools.view_image",
+      "actual_visual_inspection_completed": true,
+      "visible_state_matches_filename": true,
+      "result": "PASS_WITH_DOCUMENTED_CAPTURE_LIMITS",
+      "visible_content": "Structure section and enlarged 1 Samuel at a glance chart. Its title, subtitle, six chapter-range blocks (1–7, 8–12, 13–15, 16–20, 21–26, 27–31), their descriptions, and the caption are visible.",
+      "readability_layout": "Chart labels and descriptions are large and clear. The chart extends to the right edge of its horizontal viewing area; the reading-column caption stays below. No label collisions are visible.",
+      "capture_limits": "The far right outer chart boundary is beyond the initial horizontal position. This is consistent with a pannable enlarged chart, not text overlap. Numeric 130% sizing requires geometry evidence.",
+      "discrepancies": []
+    },
+    {
+      "relative_path": "published-charts/1-samuel-chart-initial-390.png",
+      "absolute_path": "/workspace/scratch/03284f3d8b99/owner-evidence/evidence/published-charts/1-samuel-chart-initial-390.png",
+      "filename": "1-samuel-chart-initial-390.png",
+      "dimensions_px": {
+        "width": 390,
+        "height": 844
+      },
+      "bytes": 78216,
+      "sha256": "f050cd82fc76367fada217015c565546317aaf6c110d23b598b631046f4d1bcb",
+      "opened_original_with": "tools.view_image",
+      "actual_visual_inspection_completed": true,
+      "visible_state_matches_filename": true,
+      "result": "PASS_WITH_DOCUMENTED_CAPTURE_LIMITS",
+      "visible_content": "Mobile overview passage above Structure, then the 1 Samuel at a glance chart with title, six chapter-range rows, and caption. The Prophecy and Messianic passages heading and top of its table follow below.",
+      "readability_layout": "Chart labels are substantially smaller than surrounding prose but distinguishable in the original screenshot. Rows do not collide; the chart and caption stay within their intended containers. The far right chart extent lies beyond the initial horizontal view.",
+      "capture_limits": "The mobile chart is visually dense. This review records the small text rather than equating it with desktop text size. Numeric scaling, horizontal reachability, and print dimensions require machine evidence.",
+      "discrepancies": []
+    },
+    {
+      "relative_path": "published-charts/1-samuel-chart-right-1440.png",
+      "absolute_path": "/workspace/scratch/03284f3d8b99/owner-evidence/evidence/published-charts/1-samuel-chart-right-1440.png",
+      "filename": "1-samuel-chart-right-1440.png",
+      "dimensions_px": {
+        "width": 1440,
+        "height": 1000
+      },
+      "bytes": 122727,
+      "sha256": "d5c7ec9d04c23bafb50573110c28e2823e1594d357123f033e362f226dba04be",
+      "opened_original_with": "tools.view_image",
+      "actual_visual_inspection_completed": true,
+      "visible_state_matches_filename": true,
+      "result": "PASS_WITH_DOCUMENTED_CAPTURE_LIMITS",
+      "visible_content": "The same desktop chart after rightward panning. All six description rows and the rounded right boundary are visible; the left part of the title, subtitle, and chapter-range blocks is outside the chart viewport. Caption remains aligned below.",
+      "readability_layout": "Right-side descriptions remain readable. Left-edge clipping follows the horizontal viewport boundary and is intentional for this right-panned capture.",
+      "capture_limits": "This screenshot intentionally does not show the full left labels. A still image alone does not prove the keyboard action or scroll position value.",
+      "discrepancies": []
+    },
+    {
+      "relative_path": "published-charts/1-samuel-chart-right-390.png",
+      "absolute_path": "/workspace/scratch/03284f3d8b99/owner-evidence/evidence/published-charts/1-samuel-chart-right-390.png",
+      "filename": "1-samuel-chart-right-390.png",
+      "dimensions_px": {
+        "width": 390,
+        "height": 844
+      },
+      "bytes": 74516,
+      "sha256": "b4f048504b8a7509c54c5f884fba87e6b4d9294301126285e9978888884fb0a6",
+      "opened_original_with": "tools.view_image",
+      "actual_visual_inspection_completed": true,
+      "visible_state_matches_filename": true,
+      "result": "PASS_WITH_DOCUMENTED_CAPTURE_LIMITS",
+      "visible_content": "Mobile chart at its rightward position, with all six description rows and the rounded right boundary visible. Left portions of the chart title and subtitle and the chapter-range blocks are offscreen. Caption and following Prophecy and Messianic passages heading remain visible.",
+      "readability_layout": "Small descriptions are distinguishable and do not overlap. Left clipping is confined to the intentionally panned chart; surrounding prose and caption remain within the reading area.",
+      "capture_limits": "The left range labels are intentionally outside this right-edge capture. The screenshot does not itself establish the scrollLeft number or keyboard panning implementation.",
+      "discrepancies": []
+    }
+  ],
+  "non_png_sidecars_excluded": [
+    {
+      "relative_path": "published-samuel/._1-samuel-29-kjv-1440.png",
+      "reason": "Not a PNG image: macOS AppleDouble metadata sidecar; original payload not modified.",
+      "bytes": 163,
+      "leading_hex": "0005160700020000"
+    },
+    {
+      "relative_path": "published-samuel/._1-samuel-29-kjv-390.png",
+      "reason": "Not a PNG image: macOS AppleDouble metadata sidecar; original payload not modified.",
+      "bytes": 163,
+      "leading_hex": "0005160700020000"
+    },
+    {
+      "relative_path": "published-samuel/._1-samuel-30-kjv-1440.png",
+      "reason": "Not a PNG image: macOS AppleDouble metadata sidecar; original payload not modified.",
+      "bytes": 163,
+      "leading_hex": "0005160700020000"
+    },
+    {
+      "relative_path": "published-samuel/._1-samuel-30-kjv-390.png",
+      "reason": "Not a PNG image: macOS AppleDouble metadata sidecar; original payload not modified.",
+      "bytes": 163,
+      "leading_hex": "0005160700020000"
+    },
+    {
+      "relative_path": "published-samuel/._1-samuel-31-kjv-1440.png",
+      "reason": "Not a PNG image: macOS AppleDouble metadata sidecar; original payload not modified.",
+      "bytes": 163,
+      "leading_hex": "0005160700020000"
+    },
+    {
+      "relative_path": "published-samuel/._1-samuel-31-kjv-390.png",
+      "reason": "Not a PNG image: macOS AppleDouble metadata sidecar; original payload not modified.",
+      "bytes": 163,
+      "leading_hex": "0005160700020000"
+    },
+    {
+      "relative_path": "published-samuel/._1-samuel-chapter-28-1440.png",
+      "reason": "Not a PNG image: macOS AppleDouble metadata sidecar; original payload not modified.",
+      "bytes": 163,
+      "leading_hex": "0005160700020000"
+    },
+    {
+      "relative_path": "published-samuel/._1-samuel-chapter-28-390.png",
+      "reason": "Not a PNG image: macOS AppleDouble metadata sidecar; original payload not modified.",
+      "bytes": 163,
+      "leading_hex": "0005160700020000"
+    },
+    {
+      "relative_path": "published-samuel/._1-samuel-chapter-29-1440.png",
+      "reason": "Not a PNG image: macOS AppleDouble metadata sidecar; original payload not modified.",
+      "bytes": 163,
+      "leading_hex": "0005160700020000"
+    },
+    {
+      "relative_path": "published-samuel/._1-samuel-chapter-29-390.png",
+      "reason": "Not a PNG image: macOS AppleDouble metadata sidecar; original payload not modified.",
+      "bytes": 163,
+      "leading_hex": "0005160700020000"
+    },
+    {
+      "relative_path": "published-samuel/._1-samuel-chapter-30-1440.png",
+      "reason": "Not a PNG image: macOS AppleDouble metadata sidecar; original payload not modified.",
+      "bytes": 163,
+      "leading_hex": "0005160700020000"
+    },
+    {
+      "relative_path": "published-samuel/._1-samuel-chapter-30-390.png",
+      "reason": "Not a PNG image: macOS AppleDouble metadata sidecar; original payload not modified.",
+      "bytes": 163,
+      "leading_hex": "0005160700020000"
+    },
+    {
+      "relative_path": "published-samuel/._1-samuel-chapter-31-1440.png",
+      "reason": "Not a PNG image: macOS AppleDouble metadata sidecar; original payload not modified.",
+      "bytes": 163,
+      "leading_hex": "0005160700020000"
+    },
+    {
+      "relative_path": "published-samuel/._1-samuel-chapter-31-390.png",
+      "reason": "Not a PNG image: macOS AppleDouble metadata sidecar; original payload not modified.",
+      "bytes": 163,
+      "leading_hex": "0005160700020000"
+    },
+    {
+      "relative_path": "published-samuel/._1-samuel-chapter-index-1440.png",
+      "reason": "Not a PNG image: macOS AppleDouble metadata sidecar; original payload not modified.",
+      "bytes": 163,
+      "leading_hex": "0005160700020000"
+    },
+    {
+      "relative_path": "published-samuel/._1-samuel-chapter-index-390.png",
+      "reason": "Not a PNG image: macOS AppleDouble metadata sidecar; original payload not modified.",
+      "bytes": 163,
+      "leading_hex": "0005160700020000"
+    },
+    {
+      "relative_path": "published-samuel/._1-samuel-study-stop-31-1440.png",
+      "reason": "Not a PNG image: macOS AppleDouble metadata sidecar; original payload not modified.",
+      "bytes": 163,
+      "leading_hex": "0005160700020000"
+    },
+    {
+      "relative_path": "published-samuel/._1-samuel-study-stop-31-390.png",
+      "reason": "Not a PNG image: macOS AppleDouble metadata sidecar; original payload not modified.",
+      "bytes": 163,
+      "leading_hex": "0005160700020000"
+    },
+    {
+      "relative_path": "published-charts/._1-samuel-chart-initial-1440.png",
+      "reason": "Not a PNG image: macOS AppleDouble metadata sidecar; original payload not modified.",
+      "bytes": 163,
+      "leading_hex": "0005160700020000"
+    },
+    {
+      "relative_path": "published-charts/._1-samuel-chart-initial-390.png",
+      "reason": "Not a PNG image: macOS AppleDouble metadata sidecar; original payload not modified.",
+      "bytes": 163,
+      "leading_hex": "0005160700020000"
+    },
+    {
+      "relative_path": "published-charts/._1-samuel-chart-right-1440.png",
+      "reason": "Not a PNG image: macOS AppleDouble metadata sidecar; original payload not modified.",
+      "bytes": 163,
+      "leading_hex": "0005160700020000"
+    },
+    {
+      "relative_path": "published-charts/._1-samuel-chart-right-390.png",
+      "reason": "Not a PNG image: macOS AppleDouble metadata sidecar; original payload not modified.",
+      "bytes": 163,
+      "leading_hex": "0005160700020000"
+    }
+  ]
+}

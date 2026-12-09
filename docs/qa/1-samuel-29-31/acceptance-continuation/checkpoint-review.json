@@ -1,0 +1,482 @@
+{
+  "schema": 1,
+  "status": "PASS_INDEPENDENT_CONTINUATION_METADATA_AND_PRESERVATION_REVIEW",
+  "reviewer": "/root/acceptance_review",
+  "coordinator_author": "/root",
+  "recorded_utc": "2026-12-09T04:02:15.148847+00:00",
+  "reviewed_commit": "8432272ffa83080e2ae43bf6fc1f2ff7bbca88d6",
+  "reviewed_tree": "044f42e200cde29b37949b17499d811207808365",
+  "reviewed_parent": "f9ea625c76c51b108b8b6978c9229030e16f71b1",
+  "reviewed_parent_tree": "7d2baf911223e68ffcdfa6ad024218943c6ba1a2",
+  "reviewed_branch": "acceptance/1-samuel-29-31-owner-run",
+  "reviewed_checkout_clean": true,
+  "scope": "Review all additive continuation metadata and evidence; verify exact preservation of existing files, accepted editorial identities, published static-input identities and retained original post-merge receipts. No browser execution, new content review, or repeated source/static acceptance.",
+  "reviewed_state": "The coordinator committed the candidate during review. Final binding uses the actual clean checkpoint above, including four normalized final newlines and the separately preserved original PR snapshot discrepancy.",
+  "findings": [
+    {
+      "id": "CONTINUATION-REVIEW-001",
+      "severity": "minor",
+      "initial_status": "OPEN",
+      "finding": "The initial PR #16 body snapshot added two trailing LF bytes while described as exact; substantive content was identical.",
+      "initial_snapshot": {
+        "path": "docs/qa/1-samuel-29-31/acceptance-continuation/pr16-final-record-initial-snapshot.md",
+        "bytes": 27449,
+        "sha256": "cf199f9a0ce81f2be1bcc93195920c4c53f05e1ab7eef176ac93a25b055f30d5"
+      },
+      "resolution": "Coordinator preserved the initial snapshot separately, added a correction record, and wrote the exact live API body to pr16-final-record.md. Independent comparison verifies 27,447 bytes and the API SHA-256; the original equals corrected plus exactly two LF bytes.",
+      "corrected_snapshot": {
+        "path": "docs/qa/1-samuel-29-31/acceptance-continuation/pr16-final-record.md",
+        "bytes": 27447,
+        "sha256": "842a59044d46ab94e9fc3abbaeca22ecb23296634915abde18ce6c106041b550"
+      },
+      "correction_record": "docs/qa/1-samuel-29-31/acceptance-continuation/snapshot-correction.json",
+      "final_status": "RESOLVED_INDEPENDENTLY_VERIFIED"
+    }
+  ],
+  "blocking_findings": 0,
+  "remaining_findings": [],
+  "complete_existing_file_identity_verification": {
+    "base_files": 2120,
+    "whole_files_unchanged": 2118,
+    "changed_existing_paths": [
+      "docs/PROJECT-CONTEXT.md",
+      "docs/handoffs/00-coordination.md"
+    ],
+    "deleted_existing_paths": [],
+    "all_modes_preserved": true,
+    "prior_complete_suffixes": [
+      {
+        "path": "docs/PROJECT-CONTEXT.md",
+        "prior_bytes": 103621,
+        "prior_sha256": "935dbeb0dc1194a7875f03832c66751c710f13263dcdf74d8e770a0d5d92d25a",
+        "prefix_bytes": 2008,
+        "exact_suffix": true
+      },
+      {
+        "path": "docs/handoffs/00-coordination.md",
+        "prior_bytes": 262368,
+        "prior_sha256": "06b134b3c0211deb7f51bf9e3a5305a5823e51272ed91146cbe3330a0e35d4b4",
+        "prefix_bytes": 4556,
+        "exact_suffix": true
+      }
+    ],
+    "method": "Read each current base-path file; compute Git blob SHA-1 and SHA-256; compare Git blob/mode to the base and current committed trees. For the only two allowed changed documents, compare the complete original bytes as an exact suffix. Identity verification is not a source/static rerun."
+  },
+  "accepted_editorial_identity_verification": {
+    "accepted_source": "7e6b224be5df5d497fd5a66873b3c7e275f02cac",
+    "count": 9,
+    "all_nine_match_accepted_source_and_original_receipt": true,
+    "files": [
+      {
+        "path": "source/1-samuel-chapters/29.md",
+        "bytes": 19071,
+        "sha256": "c5215b45a398bb500c54639c11d65dad3929c0214456174e28650f6aeedbb28b",
+        "git_blob": "d9235affe4b6d996e13dc42bd463b610fb936d90",
+        "mode": "100644"
+      },
+      {
+        "path": "source/1-samuel-chapters/30.md",
+        "bytes": 23260,
+        "sha256": "66f55ba03161526f42f7d562ba646fe3d416d461c68fc68fe4c4826e49d1e4fb",
+        "git_blob": "b13c8ca5a3ff766f43f1fc8e3678167ca99da36d",
+        "mode": "100644"
+      },
+      {
+        "path": "source/1-samuel-chapters/31.md",
+        "bytes": 21512,
+        "sha256": "b8bd017c3796f7120170a2f3332439ce4e578c282474d11ed9357c58d2842910",
+        "git_blob": "bf51ae56d45346c29bc682b0a90483a65f227372",
+        "mode": "100644"
+      },
+      {
+        "path": "source/data/1-samuel-audit-29-31.json",
+        "bytes": 21745,
+        "sha256": "a1259f2775e2e05f4dab0a4098befc643d02ad058fb0bc7e2ff1f732fcb6f132",
+        "git_blob": "093ec4ab8407a19359d399f3fb78a12f91d432fb",
+        "mode": "100644"
+      },
+      {
+        "path": "source/data/research-1-samuel-29-31.json",
+        "bytes": 6106,
+        "sha256": "7aefcb904cb0a5867bfe82bad92e19a8c21a8aa9daaebb8b1bb22beba404f75e",
+        "git_blob": "affe1abd42cf9e32588deef4eea6c614635c1fbe",
+        "mode": "100644"
+      },
+      {
+        "path": "source/data/prophecy-1-samuel-29-31.json",
+        "bytes": 8395,
+        "sha256": "2813797b470d556a2fcd18dee73ad91046b7baa247fdecdeba34b5b714bd2eee",
+        "git_blob": "9a63f3b9aecafce9983d8357814889d2f7558f1c",
+        "mode": "100644"
+      },
+      {
+        "path": "source/data/artwork-plan-1-samuel-29-31.json",
+        "bytes": 7260,
+        "sha256": "d4b05ead9b91182b2c5ce67e3da7ee1a4285544865bbe3d2b8c095d5aa35c6df",
+        "git_blob": "0633257af4b6c1e50da015a245765a2a49b6a2ec",
+        "mode": "100644"
+      },
+      {
+        "path": "source/data/visuals-1-samuel-29-31.json",
+        "bytes": 4755,
+        "sha256": "faa570fa900d0b2f669e216e55b5a23e6cfcf04bb1e9f038abccb451489920ca",
+        "git_blob": "56cd9ec07ebc3f0a62280ad752af165424b7ddf9",
+        "mode": "100644"
+      },
+      {
+        "path": "docs/handoffs/09-1-samuel.md",
+        "bytes": 96788,
+        "sha256": "841e947618c5accb09241dd37c7e36e3058a501b1c5215b9ce0cc30687ea0870",
+        "git_blob": "478449039dcf1e4bb382031cd0e286142530c2a9",
+        "mode": "100644"
+      }
+    ],
+    "scope": "Identity only; original author/content-review scope remains unchanged."
+  },
+  "published_static_input_identity_verification": {
+    "receipt": {
+      "path": "docs/qa/1-samuel-29-31/acceptance-continuation/pr16-postmerge/reader-audit/final-published/published-static-input-binding.json",
+      "bytes": 245816,
+      "sha256": "6f667e8b31437e882bd125f43597ef6b08a5ce5833b8f398492ad0930edbb34d",
+      "git_blob": "ff717365ff3b2dc26bcd6beb7e0f88a08275e532",
+      "mode": "100644"
+    },
+    "count": 707,
+    "all_707_exact_bytes_blobs_lengths_modes_match": true,
+    "source_rendered_acceptance_repeated": false,
+    "method": "Compare every recorded original published static-input identity against current committed candidate files. No static checker was executed."
+  },
+  "original_postmerge_receipt_preservation": {
+    "count": 11,
+    "exact_retained_original_copies": true,
+    "ten_recorded_receipt_sha256_values_present_in_live_pr_body": true,
+    "complete_final_postmerge_summary_equals_embedded_pr_json": true,
+    "complete_final_static_summary_equals_embedded_pr_json": true,
+    "receipts": [
+      {
+        "path": "docs/qa/1-samuel-29-31/acceptance-continuation/pr16-postmerge/coordinator-evidence/final-main-api-commit.json",
+        "original_recorded_path": "coordinator-evidence/final-main-api-commit.json",
+        "bytes": 3000,
+        "sha256": "20b600a37dc66f02a015547e75da0abd4ceab51d1af4b6d00390e51751209557",
+        "exact_retained_original_copy": true
+      },
+      {
+        "path": "docs/qa/1-samuel-29-31/acceptance-continuation/pr16-postmerge/coordinator-evidence/final-main-publication-readback.json",
+        "original_recorded_path": "coordinator-evidence/final-main-publication-readback.json",
+        "bytes": 576925,
+        "sha256": "5eeefc28e6f6f045cc4ce272cece64c2d2e66f5ea4c3353ddafac57e25d5c572",
+        "exact_retained_original_copy": true
+      },
+      {
+        "path": "docs/qa/1-samuel-29-31/acceptance-continuation/pr16-postmerge/coordinator-evidence/final-ref-preservation.json",
+        "original_recorded_path": "coordinator-evidence/final-ref-preservation.json",
+        "bytes": 1662,
+        "sha256": "96ee38483323590176ea43f221594ff5716ebc3985d13e3b6d16f87aa2556d3c",
+        "exact_retained_original_copy": true
+      },
+      {
+        "path": "docs/qa/1-samuel-29-31/acceptance-continuation/pr16-postmerge/editorial-audit/final-main-editorial-identity-review.json",
+        "original_recorded_path": "editorial-audit/final-main-editorial-identity-review.json",
+        "bytes": 15745,
+        "sha256": "09abdbd6a5101dfbee9bd4067dc38b124848e0c61a207c3227c1be790d919f42",
+        "exact_retained_original_copy": true
+      },
+      {
+        "path": "docs/qa/1-samuel-29-31/acceptance-continuation/pr16-postmerge/reader-audit/final-published/published-static-summary.json",
+        "original_recorded_path": "reader-audit/final-published/published-static-summary.json",
+        "bytes": 3676,
+        "sha256": "6dd916b776f04d6ec7550ca74c8e9a3d94668001f29bee5289f3e308ec387a0b",
+        "exact_retained_original_copy": true
+      },
+      {
+        "path": "docs/qa/1-samuel-29-31/acceptance-continuation/pr16-postmerge/reader-audit/final-published/published-static-reader.json",
+        "original_recorded_path": "reader-audit/final-published/published-static-reader.json",
+        "bytes": 268937,
+        "sha256": "bb3526b87d9266e210892b6754b04832fc77a1f2d957a93edc5f65309cd4ec67",
+        "exact_retained_original_copy": true
+      },
+      {
+        "path": "docs/qa/1-samuel-29-31/acceptance-continuation/pr16-postmerge/reader-audit/final-published/published-static-input-binding.json",
+        "original_recorded_path": "reader-audit/final-published/published-static-input-binding.json",
+        "bytes": 245816,
+        "sha256": "6f667e8b31437e882bd125f43597ef6b08a5ce5833b8f398492ad0930edbb34d",
+        "exact_retained_original_copy": true
+      },
+      {
+        "path": "docs/qa/1-samuel-29-31/acceptance-continuation/pr16-postmerge/reader-audit/final-published/published-static-execution.json",
+        "original_recorded_path": "reader-audit/final-published/published-static-execution.json",
+        "bytes": 1451,
+        "sha256": "6a31548587fa9039e3c9c69874b5050d7d1212796edd0f0ee1a7cfdf3a561bea",
+        "exact_retained_original_copy": true
+      },
+      {
+        "path": "docs/qa/1-samuel-29-31/acceptance-continuation/pr16-postmerge/reader-audit/final-published/published-static.stdout.txt",
+        "original_recorded_path": "reader-audit/final-published/published-static.stdout.txt",
+        "bytes": 173,
+        "sha256": "715c4d7c80987370da20b9f9d2c5d0a05d2b339886994b2075063c5bb6574cf2",
+        "exact_retained_original_copy": true
+      },
+      {
+        "path": "docs/qa/1-samuel-29-31/acceptance-continuation/pr16-postmerge/reader-audit/final-published/published-static.stderr.txt",
+        "original_recorded_path": "reader-audit/final-published/published-static.stderr.txt",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "exact_retained_original_copy": true
+      },
+      {
+        "path": "docs/qa/1-samuel-29-31/acceptance-continuation/pr16-postmerge/coordinator-evidence/final-postmerge-summary.json",
+        "original_recorded_path": "coordinator-evidence/final-postmerge-summary.json",
+        "bytes": 6650,
+        "sha256": "fbace804a34edbd0a8667beeb4341316a15988fbce1c4e566ed9f47d386c06d4",
+        "exact_retained_original_copy": true
+      }
+    ]
+  },
+  "live_github_readback": {
+    "method": "Independent GitHub get_pr_info and fetch branches/main calls during this review.",
+    "pr": 16,
+    "merged": true,
+    "merge_commit_sha": "f9ea625c76c51b108b8b6978c9229030e16f71b1",
+    "integration_head": "e96bdb865ca50e3e9443f2a47a148e6651ffe945",
+    "pr_updated_at": "2026-12-09T01:29:51Z",
+    "exact_live_body_sha256": "842a59044d46ab94e9fc3abbaeca22ecb23296634915abde18ce6c106041b550",
+    "live_main": "f9ea625c76c51b108b8b6978c9229030e16f71b1",
+    "live_main_tree": "7d2baf911223e68ffcdfa6ad024218943c6ba1a2",
+    "parents": [
+      "e4abee25425276934130b8d52f35c78c995d42f2",
+      "e96bdb865ca50e3e9443f2a47a148e6651ffe945"
+    ]
+  },
+  "inventory_consistency": {
+    "recorded_initial_branches": 37,
+    "recorded_initial_advertised_refs": 56,
+    "all_recorded_branch_and_pr_heads_match_advertised_refs": true,
+    "all_recorded_prs_1_through_16_merged": true,
+    "recorded_initial_open_prs": [],
+    "worktree_inventory_distinguishes_five_existing_clean_worktrees_from_new_acceptance_worktree": true,
+    "current_remote_main_remains_pinned": true,
+    "limits": "Initial inventory snapshots were checked for internal consistency. Reviewer independently rechecked live main and PR #16 only; coordinator performs final complete ref/queue readback."
+  },
+  "metadata_and_command_review": [
+    "Both prefixes preserve original complete documents and distinguish final PR #16 publication/static acceptance from historical pending wording.",
+    "Accepted 25-28 and nine accepted 29-31 editorial files retain original actual acceptance; no source redraft or new theological/teacher claim.",
+    "README command uses a subshell with set -e, full f9ea625c76c51b108b8b6978c9229030e16f71b1 pin, exact committed raw runner URL, a new timestamped directory, and existing Google Chrome application path.",
+    "Main remains fixed for owner execution; runtime/milestone gates remain false and actual new sessions/screenshots/inspections remain zero.",
+    "Original post-merge receipts remain historical execution evidence; current identity checks are not called fresh static runs.",
+    "Separate artwork, chart, register, teacher, illustrated/PDF/release, navigation, map/Visual Bible and private-archive gates remain; stop before 2 Samuel 1.",
+    "Own runner-review receipt checked only for exact copied identity in this checkpoint review; its substantive review remains separate and parent-reviewed."
+  ],
+  "scope_and_privacy_review": {
+    "all_new_paths_within_owned_evidence_prefix": true,
+    "only_two_owned_existing_paths_changed": true,
+    "new_files": 25,
+    "no_manuscript_or_reader_asset_added_or_modified": true,
+    "no_private_teacher_material_or_credentials_found": true,
+    "method": "Inspect metadata/prose and JSON structures, verify copied originals, and scan all new text for personal /Users paths, credential tokens, private-key headers and credential assignments. None found. Generic hosted workspace/runtime paths and already-public GitHub commit identity remain provenance. This is not an exhaustive guarantee against every sensitive-data pattern."
+  },
+  "reviewed_paths": [
+    {
+      "path": "docs/PROJECT-CONTEXT.md",
+      "bytes": 105629,
+      "sha256": "cbf8b0c9ac3a049f7ebbd22da0cafdf528d1a4b455d0bfc97a0ba37b540abc08",
+      "git_blob": "a9444ac9a47ce243045620b6e0d3a42a4347204e",
+      "mode": "100644"
+    },
+    {
+      "path": "docs/handoffs/00-coordination.md",
+      "bytes": 266924,
+      "sha256": "ebb6b070ca56a496f938e92e23c79df85a367af062a69e425a1e024c57c6a7c3",
+      "git_blob": "721c7612861a743afbddaa584dc7f34f7d528592",
+      "mode": "100644"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/acceptance-continuation/README.md",
+      "bytes": 5711,
+      "sha256": "c2a593807ce7aef07ed1b702391dabb2d44da34d484dab21d71c0142308439c5",
+      "git_blob": "67ff17bbe7a79a8c9271db32d255467b260781a3",
+      "mode": "100644"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/acceptance-continuation/checkpoint-preservation.json",
+      "bytes": 959,
+      "sha256": "9dd922d1af691d0571da9330c5bd5528db07760555df8579f219851c30ff5d48",
+      "git_blob": "19be4b3341bfca7d51b5f5eba1ef66a5345c470e",
+      "mode": "100644"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/acceptance-continuation/continuation-status.json",
+      "bytes": 1572,
+      "sha256": "01e2603d61125faddde1e8b59d3f79c2b503644a77b2fe64c7b230aebcfd054d",
+      "git_blob": "e1692ffb64f3cc36170def244a1ff44542b5f785",
+      "mode": "100644"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/acceptance-continuation/current-runtime-inventory.json",
+      "bytes": 7547,
+      "sha256": "951839c9921934c53df8a3be2c661f5610885c3a662613a65e0bfc12b1cd3806",
+      "git_blob": "e8af05fd49df0bda79a004311bc314914d88446b",
+      "mode": "100644"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/acceptance-continuation/initial-advertised-refs.txt",
+      "bytes": 3914,
+      "sha256": "a4c13457ef505db226fca9dc6e0a83a8e905b7d6547ea1309f63c56252fb6b1d",
+      "git_blob": "3fedcb930c17dadd62b9012524b0d5dd188a9d9d",
+      "mode": "100644"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/acceptance-continuation/initial-live-state.json",
+      "bytes": 10823,
+      "sha256": "7cea080fb7f429a7ca4f1da6beade04b22d6a7cb568918ee6b7b0ef5eddb8451",
+      "git_blob": "7133f40d9b1dd877b6abd973528a0421097418d8",
+      "mode": "100644"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/acceptance-continuation/ownership-before-editing.json",
+      "bytes": 1519,
+      "sha256": "e4c9b1be6133d122a4fc7a99db1cc3532733e2f563f23e42adbd4400a5974ea9",
+      "git_blob": "2a536bf079b504fd018352333231622251b62695",
+      "mode": "100644"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/acceptance-continuation/pr16-final-record-initial-snapshot.md",
+      "bytes": 27449,
+      "sha256": "cf199f9a0ce81f2be1bcc93195920c4c53f05e1ab7eef176ac93a25b055f30d5",
+      "git_blob": "28d78f2a1c4e20792cd56796156d07c5a0a53e67",
+      "mode": "100644"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/acceptance-continuation/pr16-final-record.md",
+      "bytes": 27447,
+      "sha256": "842a59044d46ab94e9fc3abbaeca22ecb23296634915abde18ce6c106041b550",
+      "git_blob": "b30712322932d551e07fc3ebae594c02bfc88c41",
+      "mode": "100644"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/acceptance-continuation/pr16-metadata.json",
+      "bytes": 501,
+      "sha256": "b598656966f4bfc1e58f2937799895593990eab95bb2ad2bba12f25c85ae3ae5",
+      "git_blob": "972c256586ac312533a17fb547c425103b9776c4",
+      "mode": "100644"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/acceptance-continuation/pr16-postmerge/coordinator-evidence/final-main-api-commit.json",
+      "bytes": 3000,
+      "sha256": "20b600a37dc66f02a015547e75da0abd4ceab51d1af4b6d00390e51751209557",
+      "git_blob": "70639d00fe9fae8f338a04731ed0c931a23a8293",
+      "mode": "100644"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/acceptance-continuation/pr16-postmerge/coordinator-evidence/final-main-publication-readback.json",
+      "bytes": 576925,
+      "sha256": "5eeefc28e6f6f045cc4ce272cece64c2d2e66f5ea4c3353ddafac57e25d5c572",
+      "git_blob": "fa65cf32872f07accb3d217da18d3bcc1580fc4f",
+      "mode": "100644"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/acceptance-continuation/pr16-postmerge/coordinator-evidence/final-postmerge-summary.json",
+      "bytes": 6650,
+      "sha256": "fbace804a34edbd0a8667beeb4341316a15988fbce1c4e566ed9f47d386c06d4",
+      "git_blob": "1c42c2c19a65f8b2c19a49a896e1dda0511f26dc",
+      "mode": "100644"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/acceptance-continuation/pr16-postmerge/coordinator-evidence/final-ref-preservation.json",
+      "bytes": 1662,
+      "sha256": "96ee38483323590176ea43f221594ff5716ebc3985d13e3b6d16f87aa2556d3c",
+      "git_blob": "1c2cf7d22a200b7ba972a2b1d583b1aebfa0d9b1",
+      "mode": "100644"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/acceptance-continuation/pr16-postmerge/editorial-audit/final-main-editorial-identity-review.json",
+      "bytes": 15745,
+      "sha256": "09abdbd6a5101dfbee9bd4067dc38b124848e0c61a207c3227c1be790d919f42",
+      "git_blob": "3b88174ea846c96a5db7601b75dda491b4c7b7c7",
+      "mode": "100644"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/acceptance-continuation/pr16-postmerge/reader-audit/final-published/published-static-execution.json",
+      "bytes": 1451,
+      "sha256": "6a31548587fa9039e3c9c69874b5050d7d1212796edd0f0ee1a7cfdf3a561bea",
+      "git_blob": "912903ac2e3cee9d7643aac98d4940294be936c4",
+      "mode": "100644"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/acceptance-continuation/pr16-postmerge/reader-audit/final-published/published-static-input-binding.json",
+      "bytes": 245816,
+      "sha256": "6f667e8b31437e882bd125f43597ef6b08a5ce5833b8f398492ad0930edbb34d",
+      "git_blob": "ff717365ff3b2dc26bcd6beb7e0f88a08275e532",
+      "mode": "100644"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/acceptance-continuation/pr16-postmerge/reader-audit/final-published/published-static-reader.json",
+      "bytes": 268937,
+      "sha256": "bb3526b87d9266e210892b6754b04832fc77a1f2d957a93edc5f65309cd4ec67",
+      "git_blob": "1d7bbcef3f5769ab5b84c4cbffe4a307c59a14b6",
+      "mode": "100644"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/acceptance-continuation/pr16-postmerge/reader-audit/final-published/published-static-summary.json",
+      "bytes": 3676,
+      "sha256": "6dd916b776f04d6ec7550ca74c8e9a3d94668001f29bee5289f3e308ec387a0b",
+      "git_blob": "d60fddde42219645398d33f72204ce7c757e47fd",
+      "mode": "100644"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/acceptance-continuation/pr16-postmerge/reader-audit/final-published/published-static.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/acceptance-continuation/pr16-postmerge/reader-audit/final-published/published-static.stdout.txt",
+      "bytes": 173,
+      "sha256": "715c4d7c80987370da20b9f9d2c5d0a05d2b339886994b2075063c5bb6574cf2",
+      "git_blob": "dca49658a85c37882dd5cdbb50be875146b639ad",
+      "mode": "100644"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/acceptance-continuation/pr16-receipt-preservation.json",
+      "bytes": 4756,
+      "sha256": "0abc999758061e14ea23d9b3da5e3b7ca63e73b61db2b90ddb9a15ec806058f8",
+      "git_blob": "5693b9f7f631627fe523dd415e8fc3bb4b3b8539",
+      "mode": "100644"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/acceptance-continuation/runner-review.json",
+      "bytes": 14878,
+      "sha256": "0585d4a5cdd20ae9a414df15a673b74c255a48e616de8ad292fbc5b71cb49153",
+      "git_blob": "c036f2bff6e7f7a7ce035ffaa477e13971a432dc",
+      "mode": "100644"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/acceptance-continuation/snapshot-correction.json",
+      "bytes": 816,
+      "sha256": "cfa23e99ecf4ea9315ae5e593fe7776599d57cec0de9a0f4dc3428354b09d5e7",
+      "git_blob": "017e4b58f1905a9f75848985ce0a07b45b2b543a",
+      "mode": "100644"
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/acceptance-continuation/worktree-inventory.json",
+      "bytes": 1324,
+      "sha256": "fed4e63b8c7dd75ae42d132f6f3319480835accbf398f97b75c13075669a3f89",
+      "git_blob": "c57617722370ce52cc83d6c46c6ac3275a57270c",
+      "mode": "100644"
+    }
+  ],
+  "reviewed_path_count": 27,
+  "reviewed_paths_identity_digest": {
+    "sha256": "2eefaec01e661fa3afef32312938f4340c36ed42da488910dc76fff0fda4d205",
+    "serialization": "UTF-8 JSON of reviewed_paths; sorted object keys, comma/colon separators without spaces, ensure_ascii=false"
+  },
+  "reader_runtime_accepted": false,
+  "milestone_complete": false,
+  "limits": [
+    "No browser execution or screenshot inspection.",
+    "No source validator/static checker rerun; earlier actual acceptance is reused through exact identities only.",
+    "No manuscript substantive review, teacher review, artwork review, PDF or physical-device verification.",
+    "No commit/ref update/push/PR/merge performed by this reviewer. Parent must verify publication and preserve main for the pending owner run.",
+    "This external review receipt intentionally does not hash itself or claim its own future containing commit."
+  ]
+}

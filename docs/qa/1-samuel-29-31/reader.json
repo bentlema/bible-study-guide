@@ -1,6 +1,6 @@
 {
   "range": "1 Samuel 29\u201331",
-  "status": "SOURCE_ACCEPTED_FRESH_BROWSER_ACCEPTANCE_PENDING",
+  "status": "ACCEPTED_PUBLISHED_SOURCE_STATIC_AND_FRESH_OWNER_RUNTIME",
   "source_local_head": "2f160cc35f14ff568b09a102cf3d30c5106d7b75",
   "source_tree": "0578ec105b1f6e2a78169e35c846b77ecb3aa9a4",
   "source_author": "/root/author",
@@ -60,24 +60,18 @@
     "unique_local_resources": 308,
     "image_placements": 540,
     "svg_placements": 220,
-    "fresh_published_execution": "PENDING_PUBLICATION",
+    "fresh_published_execution": "PASS_FRESH_PUBLISHED_STATIC_ONLY_UNDER_PR16_FINAL_RECORD",
     "execution_report": "original-session/qa-evidence/candidate-static-reader.json",
-    "continuity_review": "resumption/reader-audit/retained-input-identity-review.json"
+    "continuity_review": "resumption/reader-audit/retained-input-identity-review.json",
+    "published_head": "f9ea625c76c51b108b8b6978c9229030e16f71b1",
+    "actual_postmerge_record": "https://github.com/bentlema/bible-study-guide/pull/16",
+    "preserved_final_summary": "acceptance-continuation/pr16-postmerge/reader-audit/final-published/published-static-summary.json"
   },
   "fresh_published_browser": {
-    "status": "BLOCKED",
-    "actual_browser": null,
-    "actual_browser_version": null,
-    "actual_viewports": [],
-    "sessions": 0,
-    "screenshots": 0,
-    "independent_screenshot_reviews": 0,
-    "blocker": "The local /usr/bin/chromium shell launcher has no executable target: /usr/lib/chromium points to absent /opt/codex/browsers/chromium. Read-only discovery found no usable installed browser or retained browser archive.",
-    "inventory": "resumption/reader-audit/current-browser-inventory.json",
-    "download_install_retry_or_reroute_attempted": false,
-    "prepared_owner_runner": "run-macos-offline.mjs",
-    "instructions": "MACOS-OFFLINE-VERIFICATION.md",
-    "planned_viewports": [
+    "status": "PASS_OWNER_EXECUTION_AND_INDEPENDENT_EVIDENCE_REVIEW",
+    "actual_browser": "Google Chrome",
+    "actual_browser_version": "158.0.8127.109",
+    "actual_viewports": [
       {
         "width": 1440,
         "height": 1000
@@ -87,7 +81,21 @@
         "height": 844
       }
     ],
-    "planned_viewports_are_not_execution_evidence": true
+    "execution_operator": "owner-run macOS verification",
+    "tested_head": "f9ea625c76c51b108b8b6978c9229030e16f71b1",
+    "tested_tree": "7d2baf911223e68ffcdfa6ad024218943c6ba1a2",
+    "fresh_checkouts": true,
+    "rebuilt": false,
+    "browser_network_offline": true,
+    "screenshots": 53,
+    "independent_screenshot_reviews": 53,
+    "source_rendered_texts": 267,
+    "runtime_inputs_bound": 408,
+    "blocking_findings": 0,
+    "evidence": "owner-run-acceptance/acceptance.json",
+    "original_reports_keep_their_historical_pending_labels": true,
+    "preceding_status_preserved": "owner-run-acceptance/reader-before-owner-acceptance.json",
+    "hosted_runtime_inventory_remains_unavailable": "acceptance-continuation/current-runtime-inventory.json"
   },
   "previous_25_28_acceptance": "Accepted by actual PR #15 post-merge record; original historical review-pending reports are retained and are not reopened.",
   "limits": [
@@ -96,12 +104,13 @@
     "Three painting plans, three explanatory-visual plans and six proposed register records are not accepted production work.",
     "Teacher-series, illustrated edition, PDF/release, deferred navigation, map/Visual Bible, historical deferred-source and private-archive gates remain separate."
   ],
-  "stopping_point": "No study of 2 Samuel 1 is authorized in this assignment.",
+  "stopping_point": "This acceptance task stops before 2 Samuel 1. Next ready prompt assigns 2 Samuel 1\u20134 only and stops before 2 Samuel 5; no next-book manuscript has been started.",
   "source_published_head": "7e6b224be5df5d497fd5a66873b3c7e275f02cac",
-  "reader_runtime_accepted": false,
-  "milestone_complete": false,
+  "reader_runtime_accepted": true,
+  "milestone_complete": true,
   "original_editorial_review": "original-session/reviewer-evidence/independent-review.json",
   "final_source_binding": "original-session/coordinator-evidence/source-publication-binding.json",
   "current_editorial_identity_review": "resumption/editorial-audit/editorial-continuity-review.json",
-  "current_focused_validation": "resumption/coordinator-evidence/fresh-validation/pilot-1-samuel-29-31.json"
+  "current_focused_validation": "resumption/coordinator-evidence/fresh-validation/pilot-1-samuel-29-31.json",
+  "next_assignment": "../../handoffs/Bible-Study-Guide-After-1-Samuel-29-31-Acceptance.txt"
 }

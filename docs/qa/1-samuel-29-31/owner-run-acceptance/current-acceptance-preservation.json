@@ -1,0 +1,71 @@
+{
+  "coordinator": "/root",
+  "recorded_utc": "2026-12-09T04:14:03.820470+00:00",
+  "tested_published_head": "f9ea625c76c51b108b8b6978c9229030e16f71b1",
+  "base_files": 2120,
+  "whole_file_unchanged": 2112,
+  "missing_prior_files": [],
+  "changed_prior_paths": [
+    "docs/CHAPTER-EXPANSION-PRIORITY.md",
+    "docs/PROJECT-CONTEXT.md",
+    "docs/STATUS.md",
+    "docs/WORKFLOW.md",
+    "docs/handoffs/00-coordination.md",
+    "docs/qa/1-samuel-29-31/README.md",
+    "docs/qa/1-samuel-29-31/reader.json",
+    "source/PROJECT-PLAN.md"
+  ],
+  "complete_suffixes": [
+    {
+      "path": "docs/CHAPTER-EXPANSION-PRIORITY.md",
+      "prior_bytes": 31716,
+      "prior_sha256": "3ebaac5dd75e37a540837b600fe5e4ec479c5d7f25f9842d7e24809fb3e9f840",
+      "exact_complete_suffix": true
+    },
+    {
+      "path": "docs/PROJECT-CONTEXT.md",
+      "prior_bytes": 103621,
+      "prior_sha256": "935dbeb0dc1194a7875f03832c66751c710f13263dcdf74d8e770a0d5d92d25a",
+      "exact_complete_suffix": true
+    },
+    {
+      "path": "docs/STATUS.md",
+      "prior_bytes": 105946,
+      "prior_sha256": "5fc94b71e86799d19c6b20ce50ed79059240c4e65afda0375b6b364be510e393",
+      "exact_complete_suffix": true
+    },
+    {
+      "path": "docs/WORKFLOW.md",
+      "prior_bytes": 64299,
+      "prior_sha256": "2e23bad5ef52d9bacf5962440248bab5fcfe3f929629f4af668bf2071a824383",
+      "exact_complete_suffix": true
+    },
+    {
+      "path": "docs/handoffs/00-coordination.md",
+      "prior_bytes": 262368,
+      "prior_sha256": "06b134b3c0211deb7f51bf9e3a5305a5823e51272ed91146cbe3330a0e35d4b4",
+      "exact_complete_suffix": true
+    },
+    {
+      "path": "docs/qa/1-samuel-29-31/README.md",
+      "prior_bytes": 2298,
+      "prior_sha256": "df84c0ca6f276e6aa9a9738eec50eaea4ad0160115d3b132fc00031cbf11b7b3",
+      "exact_complete_suffix": true
+    },
+    {
+      "path": "source/PROJECT-PLAN.md",
+      "prior_bytes": 48255,
+      "prior_sha256": "f48391cd24873dba4aa1b54f0ee581edf18315ba8b1ba8608ea0eda8f94d82b5",
+      "exact_complete_suffix": true
+    }
+  ],
+  "prior_reader_json_preserved": "reader-before-owner-acceptance.json",
+  "runtime_inputs": 408,
+  "runtime_input_bytes_unchanged": true,
+  "all_other_existing_files_unchanged": true,
+  "reader_rebuilt": false,
+  "method": "Read every existing base file and compare Git blob identities; compare seven complete preserved document suffixes; compare all408 actual runtime input and all707 prior static input SHA-256 identities against final current bytes. No rebuild or repeated source/static/browser acceptance.",
+  "static_inputs": 707,
+  "static_input_bytes_unchanged": true,
+  "scripture_manuscripts_book_handoff_artwork_fonts_SVGs_and_original_QA_evidence_unchanged": true
+}

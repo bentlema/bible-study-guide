@@ -1,0 +1,32 @@
+{
+  "coordinator": "/root",
+  "recorded_utc": "2026-12-09T04:09:45.603537+00:00",
+  "phase": "Import and accept newly supplied original owner-run 1 Samuel 29\u201331 evidence after independent machine/provenance and every-screenshot review.",
+  "tested_published_head": "f9ea625c76c51b108b8b6978c9229030e16f71b1",
+  "tested_published_tree": "7d2baf911223e68ffcdfa6ad024218943c6ba1a2",
+  "published_preparation_head": "0b4b90a950ffec39b65e781685bb08f81a02c203",
+  "published_preparation_tree": "044f42e200cde29b37949b17499d811207808365",
+  "same_tree_local_preparation_head": "8432272ffa83080e2ae43bf6fc1f2ff7bbca88d6",
+  "branch": "acceptance/1-samuel-29-31-owner-run",
+  "owned_paths": [
+    "docs/qa/1-samuel-29-31/owner-run-acceptance/**",
+    "docs/qa/1-samuel-29-31/acceptance-continuation/checkpoint-review.json",
+    "docs/qa/1-samuel-29-31/reader.json (current gate status; prior bytes preserved separately)",
+    "docs/qa/1-samuel-29-31/README.md (additive prefix)",
+    "docs/handoffs/00-coordination.md (additive prefix)",
+    "docs/PROJECT-CONTEXT.md (additive prefix)",
+    "docs/STATUS.md (additive prefix)",
+    "docs/WORKFLOW.md (additive prefix)",
+    "docs/CHAPTER-EXPANSION-PRIORITY.md (additive prefix)",
+    "source/PROJECT-PLAN.md (additive prefix)",
+    "docs/handoffs/Bible-Study-Guide-After-1-Samuel-29-31-Acceptance.txt (next prompt only; no manuscript)"
+  ],
+  "protected": "All nine accepted editorial files including whole Samuel handoff; every existing manuscript, KJV byte, reader/runtime input, artwork, font, SVG and original evidence. Do not begin 2 Samuel studies.",
+  "original_owner_archive_modified": false,
+  "actual_execution_operator": "owner-run macOS verification",
+  "independent_provenance_reviewer": "/root/acceptance_review",
+  "independent_visual_reviewers": {
+    "samuel_and_chart_22": "/root/runtime_inventory",
+    "general_31": "/root/general_screenshots"
+  }
+}
