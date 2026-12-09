@@ -1,4 +1,4 @@
-# Chapter studies · through 2 Samuel 4
+# Chapter studies · through 2 Samuel 8
 
 For offline reading, open [the HTML guide](../index.html), choose a book in Contents, then use the chapter-index link beneath the book title.
 
@@ -8,8 +8,8 @@ To read the Markdown sources here, choose a book, then select a chapter to open 
 
 | Review milestone | Coverage |
 |---|---|
-| Chapters collected on main | 271 studies across ten books |
-| Added in this milestone | 2 Samuel 1–4, all 110 verses |
+| Chapters collected on main | 275 studies across ten books |
+| Added in this milestone | 2 Samuel 5–8, all 95 verses |
 | Existing expanded offline edition | Genesis, Exodus and Leviticus, 117 studies |
 | Approved map reference | [Exodus map](../source/maps/painted-atlas-v1/output/exodus-map-sample.png) · [Painted Atlas style and sources](maps/STYLE-GUIDE.md) |
 
@@ -329,7 +329,7 @@ All 31 chapter studies are available, covering the complete book’s 810 verses.
 
 ## 2 Samuel
 
-Four independently reviewed chapter studies are available, covering chapters 1–4 and all 110 assigned verses. All 24 complete KJV chapters (695 verses) remain readable offline. Study navigation joins 1 Samuel 31 and 2 Samuel 1 in both directions, proceeds through study 4 and stops before study 5. Fresh acceptance of this updated reader is tracked separately from the accepted 1 Samuel milestones and illustrated-edition production.
+Eight independently reviewed chapter studies are available, covering chapters 1–8 and all 205 assigned verses. All 24 complete KJV chapters (695 verses) remain readable offline. Study navigation joins 1 Samuel 31 and 2 Samuel 1 in both directions, crosses 2 Samuel 4–5 in both directions, proceeds through study 8 and stops before study 9. The preceding 1–4 source and reader milestone remains accepted under PR #19. Fresh acceptance of the new 5–8 reader range is tracked separately from those accepted milestones and illustrated-edition production.
 
 | Chapter | Study |
 |---|---|
@@ -337,3 +337,7 @@ Four independently reviewed chapter studies are available, covering chapters 1�
 | 2 | [Anointed in Hebron, Divided at Gibeon](../source/2-samuel-chapters/02.md) |
 | 3 | [A Kingdom Growing, a Peace Betrayed](../source/2-samuel-chapters/03.md) |
 | 4 | [A Murder Offered as Good News](../source/2-samuel-chapters/04.md) |
+| 5 | [The Shepherd King Established in Zion](../source/2-samuel-chapters/05.md) |
+| 6 | [Holy Presence and Ordered Joy](../source/2-samuel-chapters/06.md) |
+| 7 | [The House the LORD Will Build](../source/2-samuel-chapters/07.md) |
+| 8 | [Victories, Dedicated Wealth, and Justice](../source/2-samuel-chapters/08.md) |

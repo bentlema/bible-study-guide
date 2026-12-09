@@ -26,7 +26,7 @@ function fixture(t,book='1 Samuel',count=31,chapters=[1,2,3,4]){
 test('the complete Samuel review registers thirty-one studies while keeping the canonical and edition counts',()=>{
   assert.deepEqual(getHTMLReviewChapters('1 Samuel',31),[1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31]);
   assert.deepEqual(getHTMLReviewChapters('Ruth',4),[1,2,3,4]);
-  assert.deepEqual(getHTMLReviewChapters('2 Samuel',24),[1,2,3,4]);
+  assert.deepEqual(getHTMLReviewChapters('2 Samuel',24),[1,2,3,4,5,6,7,8]);
   assert.equal(getHTMLReviewChapters('Numbers',36).length,36);
   assert.deepEqual(EXPANDED_BOOKS.map(({book,count})=>[book,count]),[['Genesis',50],['Exodus',40],['Leviticus',27]]);
   assert.throws(()=>getHTMLReviewChapters('1 Samuel',3),/exceeds the canonical book/);

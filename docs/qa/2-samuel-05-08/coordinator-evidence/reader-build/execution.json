@@ -1,0 +1,38 @@
+{
+  "node_version": "v24.22.3",
+  "module_root": "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/node_modules",
+  "installed_dependencies": {
+    "marked": "17.0.5",
+    "playwright": "1.62.1",
+    "sharp": "0.35.5"
+  },
+  "stages": [
+    {
+      "name": "html-review-tests",
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "--test",
+        "source/scripts/tests/html-review.test.mjs"
+      ],
+      "cwd": "/workspace/scratch/bee9e653baae/bible-study-guide",
+      "started_utc": "2026-12-09T14:25:01.322917+00:00",
+      "exit_code": 0,
+      "stdout_sha256": "a36bdda2c0cb4f9042e57d6e9a0f50b8361bd949bd40beee938f47cb52db0fa0",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "reader-build",
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "source/scripts/build.mjs"
+      ],
+      "cwd": "/workspace/scratch/bee9e653baae/bible-study-guide",
+      "started_utc": "2026-12-09T14:25:01.697868+00:00",
+      "exit_code": 0,
+      "stdout_sha256": "3c6cda97a42c45abd1d5e59e85b530ee5b58aa4c2edc556cc97fa50f9e7dd8cd",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "temporary_module_symlink_removed": true,
+  "runtime_test": false
+}
