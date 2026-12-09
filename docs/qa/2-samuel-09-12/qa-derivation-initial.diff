@@ -1,0 +1,318 @@
+--- docs/qa/2-samuel-05-08/run-macos-offline.mjs	2026-12-09 10:37:34.084724964 -0700
++++ docs/qa/2-samuel-09-12/run-macos-offline.mjs	2026-12-09 10:42:49.152913861 -0700
+@@ -22,8 +22,8 @@
+ fs.mkdirSync(runDir, {recursive:true});
+ const checkout=path.join(runDir,'published'), baseline=path.join(runDir,'baseline'), runtime=path.join(runDir,'runtime'), evidence=path.join(runDir,'evidence');
+ fs.mkdirSync(evidence);fs.mkdirSync(runtime);
+-const base='d7c1d5a0aedb266734b08cc573d65a3f47197a37';
+-const qaRel='docs/qa/2-samuel-05-08';
++const base='f1b710508874af1ccbd6a901980f2ae924f88699';
++const qaRel='docs/qa/2-samuel-09-12';
+ const hash=b=>createHash('sha256').update(b).digest('hex');
+ const fileIdentity=p=>{const b=fs.readFileSync(p);return {sha256:hash(b),bytes:b.length};};
+ const write=(name,data)=>fs.writeFileSync(path.join(evidence,name),JSON.stringify(data,null,2)+'\n');
+@@ -103,7 +103,7 @@
+  for(const rel of ['docs/PROJECT-CONTEXT.md','docs/STATUS.md','docs/WORKFLOW.md','docs/CHAPTER-EXPANSION-PRIORITY.md','source/PROJECT-PLAN.md','docs/handoffs/00-coordination.md','docs/handoffs/10-2-samuel.md']){
+   const old=gitBytes('show',base+':'+rel),now=fs.readFileSync(path.join(checkout,rel));assert(now.subarray(now.length-old.length).equals(old),'Historical suffix changed: '+rel);suffixes.push({path:rel,prior_bytes:old.length,prior_sha256:hash(old),exact_suffix:true});
+  }
+- assert(!current.has('source/2-samuel-chapters/09.md'),'2 Samuel 9 remains outside this assignment');
++ assert(!current.has('source/2-samuel-chapters/13.md'),'2 Samuel 13 remains outside this assignment');
+  assert.equal(finalByPath.get('source/data/TEXT-PCE.txt').sha256,'ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5');
+  write('published-git-preservation.json',{status:'PASS',tested_head:published,tested_tree:report.tested_tree,starting_main:base,scope:'Fresh published-vs-starting-main Git tree, exact ownership, every final file, seven suffixes and immutable Scripture. No hosted historical worktree/private archive check is claimed.',protected_files:protectedFiles,suffixes,final_files:allFiles});
+  assert.equal(git('status','--porcelain=v1'),'');
+@@ -115,7 +115,7 @@
+  const screenshots=[];
+  function scan(dir){for(const entry of fs.readdirSync(dir,{withFileTypes:true})){const p=path.join(dir,entry.name);if(entry.isDirectory())scan(p);else if(entry.isFile()&&entry.name.endsWith('.png'))screenshots.push({path:path.relative(evidence,p),...fileIdentity(p)});}}
+  scan(evidence);report.screenshots=screenshots;report.finished_utc=new Date().toISOString();write('macos-run-summary.json',report);
+- const archive=path.join(runDir,'Bible-Study-Guide-2-Samuel-05-08-offline-evidence.tar.gz');
++ const archive=path.join(runDir,'Bible-Study-Guide-2-Samuel-09-12-offline-evidence.tar.gz');
+  try{execFileSync('/usr/bin/tar',['-czf',archive,'-C',runDir,'evidence'],{env});const digest=fileIdentity(archive).sha256;fs.writeFileSync(archive+'.sha256',digest+'  '+path.basename(archive)+'\n');console.log(JSON.stringify({status:report.status,acceptance_status:report.acceptance_status,archive,sha256:digest,screenshots:screenshots.length,error:report.error},null,2));}
+  catch(error){console.error('Evidence remains in '+evidence+'; archive creation failed: '+error);process.exitCode=1;}
+ }
+
+--- docs/qa/2-samuel-05-08/verify-samuel-reader.mjs	2026-12-09 10:37:34.088791465 -0700
++++ docs/qa/2-samuel-09-12/verify-samuel-reader.mjs	2026-12-09 10:42:49.155279820 -0700
+@@ -1,5 +1,5 @@
+ #!/usr/bin/env node
+-// New 2 Samuel 5–8 derivative; all historical harnesses remain unchanged. Independent bounded-reader QA. Inputs are actual generated files; no build mutations.
++// New 2 Samuel 9–12 derivative; all historical harnesses remain unchanged. Independent bounded-reader QA. Inputs are actual generated files; no build mutations.
+ import fs from 'node:fs/promises';
+ import {execFileSync} from 'node:child_process';
+ import path from 'node:path';
+@@ -16,13 +16,13 @@
+ const {chromium} = require('playwright');
+ const hash = bytes => createHash('sha256').update(bytes).digest('hex');
+ const sha = async (location, file) => hash(await fs.readFile(path.join(location,file)));
+-const selected = Array.from({length:8}, (_,index) => index+1);
+-const newRange = [5,6,7,8];
++const selected = Array.from({length:12}, (_,index) => index+1);
++const newRange = [9,10,11,12];
+ const canonical = Array.from({length:24}, (_,index) => index+1);
+ await fs.mkdir(output,{recursive:true});
+ const report = {
+   status:'RUNNING', script_author: '/root', execution_operator: process.env.QA_EXECUTION_OPERATOR || '/root', independent_review_status: 'PENDING_SEPARATE_EVIDENCE_AND_SCREENSHOT_REVIEW',
+-  scope:'2 Samuel 5–8 study/KJV/index routes, both eight-study indexes, 4↔5 boundary and sequential navigation stopping at8; preserved1–4 source and both1 Samuel31↔2 Samuel1 clicks; all24 canonical chapters/695verses, counts, keyboard chart panning and unchanged print sizes.',
++  scope:'2 Samuel 9–12 study/KJV/index routes, both twelve-study indexes, 8↔9 boundary and sequential navigation stopping at12; preserved1–8 source and both1 Samuel31↔2 Samuel1 clicks; all24 canonical chapters/695verses, counts, keyboard chart panning and unchanged print sizes.',
+   method:`Actual local file with offline ${process.env.QA_BROWSER_PRODUCT || 'Chromium'} contexts at desktop 1440×1000 and mobile 390×844; UI clicks and exact rendered verse text comparison.`,
+   qa_script_sha256:hash(await fs.readFile(fileURLToPath(import.meta.url))),
+   playwright_version:require('playwright/package.json').version,
+@@ -84,7 +84,7 @@
+   // Earlier reviewed source and the Scripture/chart implementations remain byte-identical.
+   const preserved=['source/data/TEXT-PCE.txt','assets/kjv-data.js','source/scripts/chart-figure.mjs','assets/style.css',
+     ...Array.from({length:31},(_,index)=>`source/1-samuel-chapters/${String(index+1).padStart(2,'0')}.md`),
+-    ...Array.from({length:4},(_,index)=>`source/2-samuel-chapters/${String(index+1).padStart(2,'0')}.md`)];
++    ...Array.from({length:8},(_,index)=>`source/2-samuel-chapters/${String(index+1).padStart(2,'0')}.md`)];
+   for(const file of preserved){
+     const before=await sha(baseline,file),after=await sha(root,file);
+     assert.equal(after,before,'Preserved file changed: '+file);
+@@ -99,28 +99,28 @@
+   assert.equal(books.length,66);
+   const samuelMetadata=books.find(book=>book.name==='2 Samuel');
+   assert.equal(samuelMetadata.chapters,24);
+-  assert.equal(samuelMetadata.status,'Overview and 8 of 24 reviewed chapter studies available in HTML');
++  assert.equal(samuelMetadata.status,'Overview and 12 of 24 reviewed chapter studies available in HTML');
+   for(const book of books.filter(book=>book.name!=='2 Samuel')){
+     const prior=baselineBooks.find(entry=>entry.name===book.name);
+     assert.equal(book.chapters,prior.chapters);
+     assert.equal(book.status,prior.status,'Other book status unchanged: '+book.name);
+   }
+-  report.book_metadata={canonical_chapters:24,reviewed_studies:8,status:samuelMetadata.status,other_book_statuses_unchanged:65,result:'PASS'};
++  report.book_metadata={canonical_chapters:24,reviewed_studies:12,status:samuelMetadata.status,other_book_statuses_unchanged:65,result:'PASS'};
+   const manifest=JSON.parse(await fs.readFile(path.join(root,'manifest.json'),'utf8'));
+-  assert.equal(manifest.html_chapter_studies,275,'Manifest counts exactly 275 rendered chapter studies');
++  assert.equal(manifest.html_chapter_studies,279,'Manifest counts exactly 279 rendered chapter studies');
+   assert.equal(manifest.expanded_chapter_studies,117,'Illustrated-release registration remains 117 chapter studies');
+   const readingPlan=JSON.parse(await fs.readFile(path.join(root,'source/data/reading-plan.json'),'utf8'));
+   const samuelPlan=readingPlan.find(book=>book.book==='2 Samuel');
+   assert.ok(samuelPlan,'Reading plan contains 2 Samuel');
+   assert.equal(samuelPlan.chapters,24,'Reading plan preserves 24 canonical chapters');
+-  assert.equal(samuelPlan.html_chapter_studies,8,'Reading plan counts exactly 8 available studies');
+-  assert.equal(samuelPlan.expanded_commentary,'8 of 24 reviewed chapter studies available in HTML');
++  assert.equal(samuelPlan.html_chapter_studies,12,'Reading plan counts exactly 12 available studies');
++  assert.equal(samuelPlan.expanded_commentary,'12 of 24 reviewed chapter studies available in HTML');
+   report.study_count_metadata={html_chapter_studies:manifest.html_chapter_studies,expanded_chapter_studies:manifest.expanded_chapter_studies,samuel_reading_plan:samuelPlan,result:'PASS'};
+   const markdown=await fs.readFile(path.join(root,'docs/CHAPTER-STUDIES.md'),'utf8');
+   const markdownSection=markdown.split(/^## 2 Samuel\s*$/m)[1]?.split(/^## /m)[0];
+   assert.ok(markdownSection,'Markdown 2 Samuel index exists');
+   const markdownRows=[...markdownSection.matchAll(/^\|\s*(\d+)\s*\|\s*\[([^\]]+)\]\(\.\.\/(source\/2-samuel-chapters\/\d+\.md)\)\s*\|/gm)];
+-  assert.deepEqual(markdownRows.map(match=>Number(match[1])),selected,'Markdown index lists exactly 1–8');
++  assert.deepEqual(markdownRows.map(match=>Number(match[1])),selected,'Markdown index lists exactly 1–12');
+   for(const match of markdownRows){
+     const chapter=Number(match[1]),file=match[3],source=await fs.readFile(path.join(root,file),'utf8');
+     const title=source.match(/^# 2 Samuel \d+: (.+)$/m)?.[1];
+@@ -139,24 +139,24 @@
+     await page.waitForFunction(()=>Boolean(window.GUIDE_API));
+     assert.equal(await page.evaluate(()=>navigator.onLine),false);
+     const runtimeMetadata=await page.evaluate(()=>window.GUIDE_DATA.books.find(book=>book.name==='2 Samuel'));
+-    assert.deepEqual(runtimeMetadata,samuelMetadata,'GUIDE_DATA matches books.json including 8-of-24-study status');
++    assert.deepEqual(runtimeMetadata,samuelMetadata,'GUIDE_DATA matches books.json including 12-of-24-study status');
+     const runtimePlan=await page.evaluate(()=>window.GUIDE_DATA.plan.find(book=>book.book==='2 Samuel'));
+     assert.deepEqual(runtimePlan,samuelPlan,'GUIDE_DATA.plan matches the exact 2 Samuel reading-plan record');
+     const scopeNote=page.locator('.welcome .scope-note');
+     assert.equal(await scopeNote.count(),1,'Root reader has one visible study-count scope note');
+     assert.equal(await scopeNote.isVisible(),true,'Root study-count scope note is displayed');
+     const scopeText=await scopeNote.innerText();
+-    assert.match(scopeText,/^Read 275 chapter studies across \d+ books in this HTML guide\./,'Visible root scope reports actual 275-study count');
++    assert.match(scopeText,/^Read 279 chapter studies across \d+ books in this HTML guide\./,'Visible root scope reports actual 279-study count');
+     row.study_count_metadata={guide_data_plan_matches:true,scope_note:scopeText,result:'PASS'};
+     await page.addStyleTag({content:'html{scroll-behavior:auto!important}'});
+     const contentsLink=page.locator('#contents .toc-grid a[href="#2-samuel"]');
+     await contentsLink.click();
+     assert.equal(new URL(page.url()).hash,'#2-samuel');
+-    await page.locator('[id="2-samuel"]').getByRole('link',{name:'Browse 8 chapter studies',exact:true}).click();
++    await page.locator('[id="2-samuel"]').getByRole('link',{name:'Browse 12 chapter studies',exact:true}).click();
+     assert.equal(new URL(page.url()).hash,'#2-samuel-chapter-index');
+     const index=page.locator('[id="2-samuel-chapter-index"]');
+     assert.match(await index.innerText(),/Choose a chapter to read its study, open the KJV passages, and work through the questions/);
+-    assert.match(await index.innerText(),/8 of 24 chapter studies are available/,'Accurate partial-book count');
++    assert.match(await index.innerText(),/12 of 24 chapter studies are available/,'Accurate partial-book count');
+     const links=index.locator('.chapter-toc a');
+     assert.deepEqual(await links.evaluateAll(nodes=>nodes.map(node=>node.hash)),selected.map(chapter=>`#2-samuel-chapter-${chapter}`));
+     await index.evaluate(el=>el.scrollIntoView({block:'start'}));
+@@ -171,9 +171,9 @@
+       assert.equal(await questionHeading.count(),1);
+       assert.equal(await questionHeading.evaluate(heading=>heading.nextElementSibling.querySelectorAll(':scope > li').length),8);
+       const nav=await study.locator('.chapter-navigation a').evaluateAll(nodes=>nodes.map(node=>node.hash));
+-      assert.deepEqual(nav,[...(chapter>1?[`#2-samuel-chapter-${chapter-1}`]:['#1-samuel-chapter-31']),'#2-samuel-chapter-index',...(chapter<8?[`#2-samuel-chapter-${chapter+1}`]:[])]);
++      assert.deepEqual(nav,[...(chapter>1?[`#2-samuel-chapter-${chapter-1}`]:['#1-samuel-chapter-31']),'#2-samuel-chapter-index',...(chapter<12?[`#2-samuel-chapter-${chapter+1}`]:[])]);
+       {await study.evaluate(el=>el.scrollIntoView({block:'start'}));await capture(page,`2-samuel-chapter-${chapter}`,viewport);}
+-      if(chapter===8){await study.locator('.chapter-navigation').evaluate(el=>el.scrollIntoView({block:'center'}));await capture(page,'2-samuel-study-stop-8',viewport);}
++      if(chapter===12){await study.locator('.chapter-navigation').evaluate(el=>el.scrollIntoView({block:'center'}));await capture(page,'2-samuel-study-stop-12',viewport);}
+       await study.locator('.chapter-read-link a').click();
+       assert.equal(await page.locator('#verse-dialog-title').innerText(),`2 Samuel ${chapter}`);
+       const actual=await verseRows(page,'#verse-dialog-body'),expected=await expectedVerses(page,chapter);
+@@ -196,24 +196,24 @@
+     assert.equal(new URL(page.url()).hash,'#2-samuel-chapter-1');
+     await page.locator('[id="2-samuel-chapter-1"]').evaluate(el=>el.scrollIntoView({block:'start'}));
+     await capture(page,'boundary-2-samuel-1-arrival',viewport);
+-    // The new batch must connect to the accepted study4 in both directions.
++    // The new batch must connect to the accepted study8 in both directions.
+     await page.locator('[id="2-samuel-chapter-1"] .chapter-navigation a[href="#2-samuel-chapter-index"]').click();
+-    await links.nth(4).click();
+-    await page.locator('[id="2-samuel-chapter-5"] .chapter-navigation a[href="#2-samuel-chapter-4"]').click();
+-    assert.equal(new URL(page.url()).hash,'#2-samuel-chapter-4');
+-    await page.locator('[id="2-samuel-chapter-4"] .chapter-navigation').evaluate(el=>el.scrollIntoView({block:'center'}));
+-    await capture(page,'boundary-2-samuel-4-footer',viewport);
+-    await page.locator('[id="2-samuel-chapter-4"] .chapter-navigation a[href="#2-samuel-chapter-5"]').click();
+-    assert.equal(new URL(page.url()).hash,'#2-samuel-chapter-5');
+-    await page.locator('[id="2-samuel-chapter-5"]').evaluate(el=>el.scrollIntoView({block:'start'}));
+-    await capture(page,'boundary-2-samuel-5-arrival',viewport);
+-    row.range_boundary={reverse:'5→4',forward:'4→5',actual_clicks:true,result:'PASS'};
+-    for(const chapter of [6,7,8]){
++    await links.nth(8).click();
++    await page.locator('[id="2-samuel-chapter-9"] .chapter-navigation a[href="#2-samuel-chapter-8"]').click();
++    assert.equal(new URL(page.url()).hash,'#2-samuel-chapter-8');
++    await page.locator('[id="2-samuel-chapter-8"] .chapter-navigation').evaluate(el=>el.scrollIntoView({block:'center'}));
++    await capture(page,'boundary-2-samuel-8-footer',viewport);
++    await page.locator('[id="2-samuel-chapter-8"] .chapter-navigation a[href="#2-samuel-chapter-9"]').click();
++    assert.equal(new URL(page.url()).hash,'#2-samuel-chapter-9');
++    await page.locator('[id="2-samuel-chapter-9"]').evaluate(el=>el.scrollIntoView({block:'start'}));
++    await capture(page,'boundary-2-samuel-9-arrival',viewport);
++    row.range_boundary={reverse:'9→8',forward:'8→9',actual_clicks:true,result:'PASS'};
++    for(const chapter of [10,11,12]){
+       await page.locator(`[id="2-samuel-chapter-${chapter-1}"] .chapter-navigation a[href="#2-samuel-chapter-${chapter}"]`).click();
+       assert.equal(new URL(page.url()).hash,`#2-samuel-chapter-${chapter}`);
+     }
+-    assert.equal(await page.locator('[id="2-samuel-chapter-9"], a[href="#2-samuel-chapter-9"], [id="1-samuel-chapter-32"]').count(),0);
+-    row.checks.push('Contents and new5–8 study/KJV/index routes; both Samuel book boundaries clicked;5→4→5 clicked; next links5→6→7→8 clicked; no study9');
++    assert.equal(await page.locator('[id="2-samuel-chapter-13"], a[href="#2-samuel-chapter-13"], [id="1-samuel-chapter-32"]').count(),0);
++    row.checks.push('Contents and new9–12 study/KJV/index routes; both Samuel book boundaries clicked;9→8→9 clicked; next links9→10→11→12 clicked; no study13');
+     await page.locator('#bible-book').selectOption('2 Samuel');
+     assert.deepEqual(await page.locator('#bible-chapter option').evaluateAll(nodes=>nodes.map(node=>Number(node.value))),canonical);
+     for(const chapter of canonical){
+
+--- docs/qa/2-samuel-05-08/check-source-to-html.mjs	2026-12-09 10:37:34.032508023 -0700
++++ docs/qa/2-samuel-09-12/check-source-to-html.mjs	2026-12-09 10:42:49.155544179 -0700
+@@ -53,7 +53,7 @@
+   add(book,slug,'source/'+slug+'-chapters',chapters,Math.max(2,String(count).length),material.records);
+ }
+ const report={status:'FAIL',script_author: '/root', execution_operator: process.env.QA_EXECUTION_OPERATOR || '/root', independent_review_status: 'PENDING_SEPARATE_EVIDENCE_AND_SCREENSHOT_REVIEW',tested_head:execFileSync('git',['rev-parse','HEAD'],{cwd:root,encoding:'utf8'}).trim(),tested_tree:execFileSync('git',['rev-parse','HEAD^{tree}'],{cwd:root,encoding:'utf8'}).trim(),qa_script_sha256:sha(fs.readFileSync(fileURLToPath(import.meta.url))),method:`Marked source rendering and native ${process.env.QA_BROWSER_PRODUCT || 'Chromium'} DOM text comparison (Chromium engine); JavaScript disabled and networking offline.`,
+-  scope:'All chapter studies registered for the root working HTML reader.',expected_chapter_studies:expected.length,required_chapter_studies:275,
++  scope:'All chapter studies registered for the root working HTML reader.',expected_chapter_studies:expected.length,required_chapter_studies:279,
+   input_sha256:inputHashes,parser_versions:{marked:JSON.parse(fs.readFileSync(path.join(path.dirname(require.resolve('marked')),'../package.json'))).version,playwright:require('playwright/package.json').version},
+   limitations:['Whitespace and heading levels are normalized. Known generated chapter kicker, reading links, figure captions, related-reading blocks and navigation are excluded.',
+     'Source-note identifiers use the existing reader transform. This check does not validate Scripture interpretation, source attribution, link destinations, visual layout or running page interactions.'],chapters:[]};
+
+--- docs/qa/2-samuel-05-08/check-offline.mjs	2026-12-09 10:37:34.032508023 -0700
++++ docs/qa/2-samuel-09-12/check-offline.mjs	2026-12-09 10:42:49.156172396 -0700
+@@ -13,7 +13,7 @@
+ for (let i = 2; i < process.argv.length; i++) {
+   const arg = process.argv[i];
+   if (arg === '--help') {
+-    console.log('Usage: node docs/qa/2-samuel-05-08/check-offline.mjs --root DIRECTORY --report-dir DIRECTORY\nRequires source/node_modules/playwright and its Chromium browser (or CHROMIUM_PATH).');
++    console.log('Usage: node docs/qa/2-samuel-09-12/check-offline.mjs --root DIRECTORY --report-dir DIRECTORY\nRequires source/node_modules/playwright and its Chromium browser (or CHROMIUM_PATH).');
+     process.exit(0);
+   }
+   const key = {'--root': 'root', '--report-dir': 'reportDir'}[arg];
+@@ -37,7 +37,7 @@
+   tested_tree:execFileSync('git',['rev-parse','HEAD^{tree}'],{cwd:options.root,encoding:'utf8'}).trim(),
+   edition: EDITION,
+   qa_script_sha256: createHash('sha256').update(await fs.readFile(fileURLToPath(import.meta.url))).digest('hex'),
+-  extension: 'This separate2 Samuel5–8 checker preserves all31 existing1 Samuel routes, verifies the eight-study2 Samuel index and exercises new5–8 routes, including both book boundaries.',
++  extension: 'This separate2 Samuel9–12 checker preserves all31 existing1 Samuel routes, verifies the twelve-study2 Samuel index and exercises new9–12 routes, including both book boundaries.',
+   method: 'Fresh browser contexts; file:// documents; browser network offline; actual UI controls; desktop and mobile geometry. Screenshots require separate visual review.',
+   playwright_version: playwrightVersion,
+   html_inventory: REQUIRED_HTML,
+@@ -134,7 +134,7 @@
+       ...(index<selected.length-1?[`#${slug}-chapter-${selected[index+1]}`]:(book==='1 Samuel'&&chapter===31&&HTML_REVIEW_BOOKS.includes('2 Samuel')?['#2-samuel-chapter-1']:[])),
+     ]));
+     // Exercise every study in a short available range and the last of a full book.
+-    const chapters = book === '2 Samuel' ? selected.filter(chapter=>chapter>=5&&chapter<=8) : book === '1 Samuel' || selected.length <= 4 ? selected : [selected.at(-1)];
++    const chapters = book === '2 Samuel' ? selected.filter(chapter=>chapter>=9&&chapter<=12) : book === '1 Samuel' || selected.length <= 4 ? selected : [selected.at(-1)];
+     for (const chapter of chapters) {
+       const choice = choices.nth(selected.indexOf(chapter));
+       await choice.click();
+
+
+--- docs/qa/2-samuel-05-08/check-static-reader.mjs	2026-12-09 10:37:34.032508023 -0700
++++ docs/qa/2-samuel-09-12/check-static-reader.mjs	2026-12-09 10:42:49.156752111 -0700
+@@ -55,38 +55,38 @@
+ assert(options.report!==root&&!options.report.startsWith(root+path.sep),'Report must stay outside checkout');
+ const git=(...args)=>execFileSync('git',args,{cwd:root,encoding:'utf8'}).trim();
+ assert.equal(git('status','--porcelain=v1'),'','Check a clean committed checkout');
+-const report={status:'RUNNING',script_author:'/root',execution_operator:process.env.QA_EXECUTION_OPERATOR||'/root',independent_review_status:'PENDING_SEPARATE_REVIEW',tested_head:git('rev-parse','HEAD'),tested_tree:git('rev-parse','HEAD^{tree}'),qa_script_sha256:sha(fs.readFileSync(fileURLToPath(import.meta.url))),method:'Static Marked source rendering and lxml DOM comparison, metadata/index/resource checks; no browser launched.',scope:'Static source fidelity of all 275 studies and 2 Samuel 1–8 navigation with new5–8 routes/metadata/resources, preserving all 24 KJV chapters and the 1 Samuel31 boundary.',input_sha256:inputHashes,expected_chapter_studies:expected.length,required_chapter_studies:275,limitations:['STATIC ONLY: no browser execution, UI clicks, image decoding, font loading, layout, viewport, chart measurements, panning, print dimensions or screenshots.','Static PASS does not satisfy the required fresh candidate or actual published offline runtime gate.','No theological/content or teacher-source acceptance is implied.']};
++const report={status:'RUNNING',script_author:'/root',execution_operator:process.env.QA_EXECUTION_OPERATOR||'/root',independent_review_status:'PENDING_SEPARATE_REVIEW',tested_head:git('rev-parse','HEAD'),tested_tree:git('rev-parse','HEAD^{tree}'),qa_script_sha256:sha(fs.readFileSync(fileURLToPath(import.meta.url))),method:'Static Marked source rendering and lxml DOM comparison, metadata/index/resource checks; no browser launched.',scope:'Static source fidelity of all 279 studies and 2 Samuel 1–12 navigation with new9–12 routes/metadata/resources, preserving all 24 KJV chapters and the 1 Samuel31 boundary.',input_sha256:inputHashes,expected_chapter_studies:expected.length,required_chapter_studies:279,limitations:['STATIC ONLY: no browser execution, UI clicks, image decoding, font loading, layout, viewport, chart measurements, panning, print dimensions or screenshots.','Static PASS does not satisfy the required fresh candidate or actual published offline runtime gate.','No theological/content or teacher-source acceptance is implied.']};
+ try{
+- assert.equal(expected.length,275);
++ assert.equal(expected.length,279);
+  const identityFiles=['manifest.json','docs/CHAPTER-STUDIES.md','source/data/books.json','source/data/reading-plan.json','assets/guide-data.js','assets/app.js','assets/style.css','source/scripts/chart-figure.mjs'];
+  for(const file of identityFiles)read(file);
+  const edition=JSON.parse(read('source/data/edition-config.json'));
+- assert.deepEqual(edition.html_review_chapters['2 Samuel'],Array.from({length:8},(_,i)=>i+1));
++ assert.deepEqual(edition.html_review_chapters['2 Samuel'],Array.from({length:12},(_,i)=>i+1));
+  assert.equal(edition.expanded_books.some(book=>book.book==='2 Samuel'),false);
+  const manifest=JSON.parse(read('manifest.json'));
+- assert.equal(manifest.html_chapter_studies,275);assert.equal(manifest.expanded_chapter_studies,117);
++ assert.equal(manifest.html_chapter_studies,279);assert.equal(manifest.expanded_chapter_studies,117);
+  const books=JSON.parse(read('source/data/books.json'));
+- const samuel=books.find(book=>book.name==='2 Samuel');assert.equal(samuel.chapters,24);assert.equal(samuel.status,'Overview and 8 of 24 reviewed chapter studies available in HTML');
++ const samuel=books.find(book=>book.name==='2 Samuel');assert.equal(samuel.chapters,24);assert.equal(samuel.status,'Overview and 12 of 24 reviewed chapter studies available in HTML');
+  const plan=JSON.parse(read('source/data/reading-plan.json')).find(book=>book.book==='2 Samuel');
+- assert.equal(plan.chapters,24);assert.equal(plan.html_chapter_studies,8);assert.equal(plan.expanded_commentary,'8 of 24 reviewed chapter studies available in HTML');
++ assert.equal(plan.chapters,24);assert.equal(plan.html_chapter_studies,12);assert.equal(plan.expanded_commentary,'12 of 24 reviewed chapter studies available in HTML');
+  const guide=JSON.parse(read('assets/guide-data.js').match(/^\s*window\.GUIDE_DATA\s*=\s*([\s\S]*?)\s*;?\s*$/)[1]);
+  assert.deepEqual(guide.books.find(book=>book.name==='2 Samuel'),samuel);assert.deepEqual(guide.plan.find(book=>book.book==='2 Samuel'),plan);
+  assert.equal(Object.keys(kjv.verses['2 Samuel']).length,24);assert.equal(Object.values(kjv.verses['2 Samuel']).reduce((n,c)=>n+Object.keys(c).length,0),695);
+- report.metadata={html_studies:275,samuel_studies:8,samuel_canonical_chapters:24,samuel_canonical_verses:695,illustrated_release_studies:117,result:'PASS_STATIC_ONLY'};
++ report.metadata={html_studies:279,samuel_studies:12,samuel_canonical_chapters:24,samuel_canonical_verses:695,illustrated_release_studies:117,result:'PASS_STATIC_ONLY'};
+  const markdown=read('docs/CHAPTER-STUDIES.md'),section=markdown.split(/^## 2 Samuel\s*$/m)[1]?.split(/^## /m)[0];
+  const rows=[...section.matchAll(/^\|\s*(\d+)\s*\|\s*\[([^\]]+)\]\(\.\.\/(source\/2-samuel-chapters\/\d+\.md)\)\s*\|/gm)];
+- assert.deepEqual(rows.map(row=>Number(row[1])),Array.from({length:8},(_,i)=>i+1));
++ assert.deepEqual(rows.map(row=>Number(row[1])),Array.from({length:12},(_,i)=>i+1));
+  for(const row of rows)assert.equal(read(row[3]).match(/^# 2 Samuel \d+: (.+)$/m)[1],row[2]);
+  report.markdown_index={chapters:rows.map(row=>Number(row[1])),matching_source_titles:true,result:'PASS_STATIC_ONLY'};
+  report.protected_implementation=[];
+- for(const file of ['source/data/TEXT-PCE.txt','assets/kjv-data.js','assets/app.js','assets/style.css','source/scripts/chart-figure.mjs',...Array.from({length:31},(_,i)=>`source/1-samuel-chapters/${String(i+1).padStart(2,'0')}.md`),...Array.from({length:4},(_,i)=>`source/2-samuel-chapters/${String(i+1).padStart(2,'0')}.md`)]){
++ for(const file of ['source/data/TEXT-PCE.txt','assets/kjv-data.js','assets/app.js','assets/style.css','source/scripts/chart-figure.mjs',...Array.from({length:31},(_,i)=>`source/1-samuel-chapters/${String(i+1).padStart(2,'0')}.md`),...Array.from({length:8},(_,i)=>`source/2-samuel-chapters/${String(i+1).padStart(2,'0')}.md`)]){
+    const bytes=fs.readFileSync(path.join(root,file)),before=fs.readFileSync(path.join(options.baseline,file));assert(bytes.equals(before),'Protected input changed: '+file);report.input_sha256[file]=sha(bytes);report.protected_implementation.push({path:file,sha256:sha(bytes),unchanged:true});
+  }
+  assert.equal(report.input_sha256['source/data/TEXT-PCE.txt'],'ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5');
+  const parser=path.join(path.dirname(fileURLToPath(import.meta.url)),'static-reader-parser.py');report.parser_sha256=sha(fs.readFileSync(parser));
+  const result=spawnSync(process.env.CODEX_PRIMARY_RUNTIME_PYTHON||'python',[parser,root],{input:JSON.stringify({expected,html_documents:config.REQUIRED_HTML}),encoding:'utf8',maxBuffer:64*1024*1024});
+  assert.equal(result.status,0,result.stderr||result.stdout);Object.assign(report,JSON.parse(result.stdout));
+- assert.equal(report.actual_chapter_studies,275);assert.equal(report.matched_chapter_studies,275);assert.deepEqual(report.errors,[]);
++ assert.equal(report.actual_chapter_studies,279);assert.equal(report.matched_chapter_studies,279);assert.deepEqual(report.errors,[]);
+  report.worktree_status_after=git('status','--porcelain=v1');assert.equal(report.worktree_status_after,'');report.status='PASS_STATIC_ONLY';
+ }catch(error){report.status='FAIL';report.error=String(error.stack||error);process.exitCode=1;}
+ fs.mkdirSync(path.dirname(options.report),{recursive:true});fs.writeFileSync(options.report,JSON.stringify(report,null,2)+'\n');
+
+--- docs/qa/2-samuel-05-08/static-reader-parser.py	2026-12-09 10:37:34.088791465 -0700
++++ docs/qa/2-samuel-09-12/static-reader-parser.py	2026-12-09 10:42:49.156993164 -0700
+@@ -39,20 +39,20 @@
+  report['chapters'].append(row)
+ report['matched_chapter_studies']=sum(r['result']=='PASS_STATIC_ONLY' for r in report['chapters'])
+ check(not(set(byid)-{r['id'] for r in data['expected']}),'Unexpected study article')
+-selected=list(range(1,9));index=doc.get_element_by_id('2-samuel-chapter-index')
++selected=list(range(1,13));index=doc.get_element_by_id('2-samuel-chapter-index')
+ targets=index.xpath('.//*['+has_class('chapter-toc')+']//a/@href')
+ check(targets==[f'#2-samuel-chapter-{n}' for n in selected],'HTML chapter index selection mismatch')
+ check('Choose a chapter to read its study, open the KJV passages, and work through the questions.' in norm(index),'HTML chapter index introduction')
+-check('8 of 24 chapter studies are available' in norm(index),'Accurate partial-book index count')
++check('12 of 24 chapter studies are available' in norm(index),'Accurate partial-book index count')
+ check(bool(doc.xpath('//*[@id="contents"]//a[@href="#2-samuel"]')),'Contents link to 2 Samuel')
+-check(bool(doc.xpath('//*[@id="2-samuel"]//a[@href="#2-samuel-chapter-index" and normalize-space(.)="Browse 8 chapter studies"]')),'Book overview index link')
++check(bool(doc.xpath('//*[@id="2-samuel"]//a[@href="#2-samuel-chapter-index" and normalize-space(.)="Browse 12 chapter studies"]')),'Book overview index link')
+ scope=doc.xpath('//*['+has_class('welcome')+']//*['+has_class('scope-note')+']')
+-check(len(scope)==1 and norm(scope[0]).startswith('Read 275 chapter studies across '),'Visible root count note')
++check(len(scope)==1 and norm(scope[0]).startswith('Read 279 chapter studies across '),'Visible root count note')
+ navigation=[]
+ for chapter in selected:
+  study=doc.get_element_by_id(f'2-samuel-chapter-{chapter}')
+  links=study.xpath('.//*['+has_class('chapter-navigation')+']/a/@href')
+- expected=([f'#2-samuel-chapter-{chapter-1}'] if chapter>1 else ['#1-samuel-chapter-31'])+['#2-samuel-chapter-index']+([f'#2-samuel-chapter-{chapter+1}'] if chapter<8 else [])
++ expected=([f'#2-samuel-chapter-{chapter-1}'] if chapter>1 else ['#1-samuel-chapter-31'])+['#2-samuel-chapter-index']+([f'#2-samuel-chapter-{chapter+1}'] if chapter<12 else [])
+  check(links==expected,f'Study navigation {chapter}')
+  reading=study.xpath('.//*['+has_class('chapter-read-link')+']/a/@data-ref')
+  check(reading==[f'2 Samuel {chapter}'],f'Full chapter KJV reference {chapter}')
+@@ -60,9 +60,9 @@
+  qcount=len(headings[0].getnext().xpath('./li')) if len(headings)==1 else None
+  check(qcount==8,f'Eight questions in chapter {chapter}')
+  navigation.append({'chapter':chapter,'targets':links,'kjv_reference':reading,'questions':qcount})
+-check(not doc.xpath('//*[@id="2-samuel-chapter-9"] | //a[@href="#2-samuel-chapter-9"]'),'No study9 or study9 link')
++check(not doc.xpath('//*[@id="2-samuel-chapter-13"] | //a[@href="#2-samuel-chapter-13"]'),'No study13 or study13 link')
+ check(len(doc.xpath('//*[@id="1-samuel-chapter-31"]//nav/a[@href="#2-samuel-chapter-1"]'))==1,'1 Samuel31 forward book boundary')
+-report['navigation']={'chapters':navigation,'boundary':'1 Samuel31/2 Samuel1 and2 Samuel4/5 links present both directions','stop':8,'method':'Static target/reference inspection only; no clicks','result':'PASS_STATIC_ONLY' if not report['errors'] else 'FAIL'}
++report['navigation']={'chapters':navigation,'boundary':'1 Samuel31/2 Samuel1 and2 Samuel8/9 links present both directions','stop':12,'method':'Static target/reference inspection only; no clicks','result':'PASS_STATIC_ONLY' if not report['errors'] else 'FAIL'}
+ resources={}
+ for filename in data['html_documents']:
+  p=root/filename;d=lxml.html.document_fromstring(p.read_bytes());images=d.xpath('//img[@src]');svg=d.xpath('//img[substring(@src,string-length(@src)-3)=".svg"]');rows=[]

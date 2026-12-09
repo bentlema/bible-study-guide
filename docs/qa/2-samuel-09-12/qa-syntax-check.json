@@ -1,0 +1,61 @@
+{
+  "time_utc": "2026-12-09T17:43:03.868845+00:00",
+  "node": "v24.22.3",
+  "browser_executed": false,
+  "checks": [
+    {
+      "file": "docs/qa/2-samuel-09-12/capture-samuel-chart.mjs",
+      "sha256": "ea813191694e5c2afe3cfafeaa06cb752d91ee0fb99791d455327e1e7ec80137",
+      "command": "node --check docs/qa/2-samuel-09-12/capture-samuel-chart.mjs",
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "file": "docs/qa/2-samuel-09-12/check-offline.mjs",
+      "sha256": "e6fe33680d3aa7f241338acc022239ad7d94645729605a9750af21c9073fd3da",
+      "command": "node --check docs/qa/2-samuel-09-12/check-offline.mjs",
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "file": "docs/qa/2-samuel-09-12/check-source-to-html.mjs",
+      "sha256": "93441c272ad90323c0d05131274aacb15e19db1ec188f687831e3ba85516d882",
+      "command": "node --check docs/qa/2-samuel-09-12/check-source-to-html.mjs",
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "file": "docs/qa/2-samuel-09-12/check-static-reader.mjs",
+      "sha256": "1964530bfa0b51ded0fe8b22cf1297f1bfd1991b6217a3199973afc4e1179c9f",
+      "command": "node --check docs/qa/2-samuel-09-12/check-static-reader.mjs",
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "file": "docs/qa/2-samuel-09-12/run-macos-offline.mjs",
+      "sha256": "6319db806f5105d2ba14d37f3b29c0a28f2ca2d954b51fa0a65487c4154f5a3e",
+      "command": "node --check docs/qa/2-samuel-09-12/run-macos-offline.mjs",
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "file": "docs/qa/2-samuel-09-12/verify-samuel-reader.mjs",
+      "sha256": "a639ae8a648244203655aaff0770e7a6c201d237c462fb101a29e9a469388529",
+      "command": "node --check docs/qa/2-samuel-09-12/verify-samuel-reader.mjs",
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "file": "docs/qa/2-samuel-09-12/static-reader-parser.py",
+      "sha256": "56e4d28bd4e6709b3219068618f6fe8d3cdd59004c45d1d4a75e8e4735c323bb",
+      "method": "Python compile only; no runtime/browser",
+      "status": "PASS"
+    }
+  ]
+}
