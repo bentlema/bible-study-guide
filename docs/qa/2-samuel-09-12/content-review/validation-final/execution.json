@@ -1,0 +1,30 @@
+{
+  "reviewer": "/root/content_review",
+  "started_utc": "2026-12-09T18:04:30.004573+00:00",
+  "ended_utc": "2026-12-09T18:04:30.586693+00:00",
+  "command": [
+    "node",
+    "/workspace/scratch/63350fa544d2/author-2-samuel-09-12/source/scripts/validate-pilot.mjs",
+    "--root",
+    "/workspace/scratch/63350fa544d2/author-2-samuel-09-12",
+    "--book",
+    "2 Samuel",
+    "--chapters",
+    "9-12",
+    "--report-dir",
+    "/workspace/scratch/63350fa544d2/content-review-2-samuel-09-12/validation-final"
+  ],
+  "cwd": "/workspace/scratch/63350fa544d2/author-2-samuel-09-12",
+  "node_binary": "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+  "node_version": "v24.22.3",
+  "exit_code": 0,
+  "source_commit": "a83fc7c19a19fed52ad6b24bb5fdc0c72f3d3823",
+  "source_tree": "1854273372e0a2b5a4c79bf269a0db952b22aa3c",
+  "worktree_clean_before_and_after": true,
+  "validator_resolver_parser_unchanged_from_start": true,
+  "all_nineteen_prospective_content_validation_inputs_unchanged_during_execution": true,
+  "exact_inputs_before": "inputs-before.json",
+  "stdout": "stdout.txt",
+  "stderr": "stderr.txt",
+  "report": "pilot-2-samuel-9-12.json"
+}

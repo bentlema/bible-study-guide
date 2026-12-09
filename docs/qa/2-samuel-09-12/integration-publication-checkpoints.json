@@ -1,0 +1,92 @@
+{
+  "scope": "Exact local-to-published checkpoint mappings through the reviewed reader integration; later publication receipts are separate.",
+  "checkpoints": [
+    {
+      "local_commit": "664a55df34bc4a1a2611d82178a03a8e2c361b36",
+      "published_commit": "78c8e9a58d48e7c30b32d34b631f8ef29800bc7b",
+      "tree": "40eae62f6249d589ea1a09a06216dab2219bc4b3",
+      "parents": [
+        "a3c2300e7185e869c8be7efe199c6dc2213303db"
+      ],
+      "files": 9,
+      "message": "Prepare bounded 2 Samuel 9–12 offline and static verifier derivatives",
+      "utc": "2026-12-09T17:48:22.674Z",
+      "branch": "integration/2-samuel-09-12"
+    },
+    {
+      "local_commit": "169a44615e40a4b45009eca7ec99b867deff2cc1",
+      "published_commit": "e69e5c652bf8b493f22b94e493898107e2ebd900",
+      "tree": "ec45e9c770e23a838ff008eaa643c00e3b32d1fc",
+      "parents": [
+        "78c8e9a58d48e7c30b32d34b631f8ef29800bc7b"
+      ],
+      "files": 17,
+      "message": "Preserve independent verifier review and complete starting-ref inspection",
+      "utc": "2026-12-09T17:49:47.503Z",
+      "branch": "integration/2-samuel-09-12"
+    },
+    {
+      "local_commit": "fd3278783a499ce25eddc20ff24a38a0ac196572",
+      "published_commit": "1a1f692ab78dc0ba589f1d9beefac6943977a98a",
+      "tree": "91e479b0481165f0b6619d1a675c36f7240097b1",
+      "parents": [
+        "e69e5c652bf8b493f22b94e493898107e2ebd900"
+      ],
+      "files": 2,
+      "message": "Record exact preparation publication and ongoing reader gates",
+      "utc": "2026-12-09T17:54:54.412Z",
+      "branch": "integration/2-samuel-09-12"
+    },
+    {
+      "local_commit": "949b99eca7fd5deef3a0da3ab6b2bd45d54cc74e",
+      "published_commit": "0921f68704c08eb72060bdf4290da0c00e000490",
+      "tree": "05f924d61b12e2eb6da29e9c1e27c51bebd1f182",
+      "parents": [
+        "1a1f692ab78dc0ba589f1d9beefac6943977a98a"
+      ],
+      "files": 3,
+      "message": "Preserve independent review of the direct-paste owner command",
+      "utc": "2026-12-09T17:55:01.049Z",
+      "branch": "integration/2-samuel-09-12"
+    },
+    {
+      "local_commit": "c23a308ac1a811fc13e7583bc1fea3d934e832c9",
+      "published_commit": "99717071abdd2fa41aed0375a364f0a88406464f",
+      "tree": "bf966eef0db0b8f0882501789edffe2a375b0af7",
+      "parents": [
+        "0921f68704c08eb72060bdf4290da0c00e000490",
+        "0dfa80eaf4fb1900da8ab3cf41a5a4d357587a4d"
+      ],
+      "files": 10,
+      "message": "Merge independently reviewed 2 Samuel 9–12 source",
+      "utc": "2026-12-09T18:13:28.168Z",
+      "branch": "integration/2-samuel-09-12"
+    },
+    {
+      "local_commit": "e01df0d67dfa8c1e078e3fc536e94ac7476a2627",
+      "published_commit": "a3f81f5ed385022552389ead41acc663fb87660e",
+      "tree": "b69e2ae3b4599515cc01f058fd0858a3b26e79ba",
+      "parents": [
+        "99717071abdd2fa41aed0375a364f0a88406464f"
+      ],
+      "files": 108,
+      "message": "Preserve independently accepted 2 Samuel 9–12 source and original review evidence",
+      "utc": "2026-12-09T18:14:47.341Z",
+      "branch": "integration/2-samuel-09-12"
+    },
+    {
+      "local_commit": "46c4e5dba1c03ac47625bc9dc8cc98e97057227e",
+      "published_commit": "cd22f1597fd4cc1c583e17d8ff7cb563a629259e",
+      "tree": "16f54e40c9c377a03ccfee11f6dc1012aa207c5f",
+      "parents": [
+        "a3f81f5ed385022552389ead41acc663fb87660e"
+      ],
+      "files": 16,
+      "message": "Integrate accepted 2 Samuel 9–12 into both indexes and the 279-study offline reader",
+      "utc": "2026-12-09T18:15:39.501Z",
+      "branch": "integration/2-samuel-09-12"
+    }
+  ],
+  "reader_runtime_accepted": false,
+  "milestone_complete": false
+}

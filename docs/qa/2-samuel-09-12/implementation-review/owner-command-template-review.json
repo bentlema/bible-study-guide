@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "reviewer": "/root/implementation_review",
+  "status": "PASS_TEMPLATE_REVIEW_ONLY",
+  "reviewed_utc": "2026-12-09T17:51:53.172732+00:00",
+  "template": {
+    "snapshot": "owner-command.initial-template.txt",
+    "bytes": 1865,
+    "sha256": "2b065d17ff66de7895508f02ed6737d41a62e4176e2a437e24a47a370b205414"
+  },
+  "runner_reviewed_identity": {
+    "path": "docs/qa/2-samuel-09-12/run-macos-offline.mjs",
+    "sha256": "6319db806f5105d2ba14d37f3b29c0a28f2ca2d954b51fa0a65487c4154f5a3e"
+  },
+  "reading": "Complete template actually read. The exact here-document body was separately supplied to bash -n; template was not executed.",
+  "syntax_check": {
+    "command": [
+      "bash",
+      "-n"
+    ],
+    "input": "Here-document shell body, not merely outer wrapper",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  "blocking_findings": [],
+  "checks": [
+    "Quoted heredoc prevents surrounding Terminal-shell expansion before Bash executes; fixed final commit/hash variables will be single-quoted.",
+    "Selects only an existing executable Node24 from PATH or standard Homebrew Node24 locations; checks Git,curl,npm,shasum and existing /Applications GoogleChrome executable.",
+    "Downloads only the exact commit-specific runner into a fresh task-owned temporary directory and verifies SHA256 before execution.",
+    "Temporary cleanup touches only its task-owned downloaded runner and empty temporary directory; it never removes evidence or repository work.",
+    "Invokes the reviewed runner with exact published commit and a new Desktop output path. The runner independently refuses existing paths, freezes published checkout and installs locked dependencies outside it.",
+    "All browser work remains inside existingChrome/Node24 runner, which uses actual published checkouts without rebuilding and separate offline contexts. No Chrome downloading, security changes, denied-action retry or rerouting appears.",
+    "No manual script-file creation step is required. It prints both archive/checksum paths and opens the result directory only after runner success. Runner retains reports/logs/archive even when its own stages fail."
+  ],
+  "required_before_user_delivery": [
+    "Replace exactly one published-main placeholder with actual verified40-hex main commit and exactly one SHA256 placeholder with actual unchanged64-hex committed runner hash.",
+    "Snapshot and independently inspect final rendered command, run Bash syntax-only check again, and confirm runner identity equals committed published bytes.",
+    "Keep reader_runtime_accepted and milestone_complete false until actual fresh owner run evidence plus independent every-report/input/every-screenshot review passes."
+  ],
+  "executed_browser_actions": 0,
+  "reader_runtime_accepted": false,
+  "milestone_complete": false
+}

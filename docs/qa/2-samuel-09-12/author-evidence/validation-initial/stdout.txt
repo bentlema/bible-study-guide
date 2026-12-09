@@ -1,0 +1,148 @@
+{
+  "validation_mode": "pilot-draft",
+  "status": "FAIL",
+  "book": "2 Samuel",
+  "input_root": "/workspace/scratch/63350fa544d2/author-2-samuel-09-12",
+  "chapters": {
+    "start": 9,
+    "end": 12
+  },
+  "expected_verses": 90,
+  "reading_map_verses": 90,
+  "reviewed_verses": 90,
+  "complete_book": false,
+  "release_ready": false,
+  "reference_strings_checked": 540,
+  "kjv_sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5",
+  "files_checked": [
+    {
+      "path": "assets/kjv-data.js",
+      "bytes": 4409101,
+      "sha256": "bb35796b232a41e23c8e323092873a45889063383ce5d44ebc70a34d4b20e26d"
+    },
+    {
+      "path": "source/2-samuel-chapters/09.md",
+      "bytes": 23653,
+      "sha256": "ec6e37b26d556c6d04db0260d0cf459fd0fc428315a0291c514e434572ef449f"
+    },
+    {
+      "path": "source/2-samuel-chapters/10.md",
+      "bytes": 25988,
+      "sha256": "2f1eadda0752acf2097cfe3b62e5eaaf84019962e0fb25ccc17138080df5a370"
+    },
+    {
+      "path": "source/2-samuel-chapters/11.md",
+      "bytes": 28497,
+      "sha256": "4b52ba2f95a7a71bd2b9e4ebeb1720211929441318a47bbad83356c1bc7ddd5a"
+    },
+    {
+      "path": "source/2-samuel-chapters/12.md",
+      "bytes": 33835,
+      "sha256": "c9c1650fa4cf3f301828a2676cc6515b5be1edae0383ef822e1fc1784a75c1c3"
+    },
+    {
+      "path": "source/data/2-samuel-audit-01-04.json",
+      "bytes": 34441,
+      "sha256": "173c6e799e0f2a72ae3efef03f47ed21e7bf2a8ef976fa712268fee6f521c5ff"
+    },
+    {
+      "path": "source/data/2-samuel-audit-05-08.json",
+      "bytes": 41494,
+      "sha256": "4f95eff70925c8f878ccc16a73cbc2246eb666376942ad76633719cef53f2c61"
+    },
+    {
+      "path": "source/data/2-samuel-audit-09-12.json",
+      "bytes": 39473,
+      "sha256": "012b215c43a038c465f03c2d83af147d4a2ac706f9b196282448d71f0ec35788"
+    },
+    {
+      "path": "source/data/artwork-plan-2-samuel-09-12.json",
+      "bytes": 8616,
+      "sha256": "8d9ccbf11b1da893d6f1a5b9b92eafdbbcb7afe07aad0fcbf13aae8d33c05ca5"
+    },
+    {
+      "path": "source/data/artwork-plan.json",
+      "bytes": 239558,
+      "sha256": "8687f3670baa028c4d5020f2a1ba8153bd6ec785e0e05000d0d58a344f850267"
+    },
+    {
+      "path": "source/data/prophecy-2-samuel-09-12.json",
+      "bytes": 11557,
+      "sha256": "167ce92d1263caff112e0715e8be429c8e93dac57c736045c9c0ea9a96319299"
+    },
+    {
+      "path": "source/data/prophecy-register.json",
+      "bytes": 723860,
+      "sha256": "8957f1ad1c238a739ace157d789e3fb7c3d1f96beb53439584f3f0b8c80695c6"
+    },
+    {
+      "path": "source/data/research-2-samuel-09-12.json",
+      "bytes": 6645,
+      "sha256": "718dfc22d349ae384d3dfd8331b95707453b34b64fc8343e7f50488d9d17551d"
+    },
+    {
+      "path": "source/data/TEXT-PCE.txt",
+      "bytes": 4492936,
+      "sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5"
+    },
+    {
+      "path": "source/data/visuals-2-samuel-09-12.json",
+      "bytes": 4731,
+      "sha256": "38eeac6f28435851b0b83b76ac43dfea3faacb3b35c803b485c087cae8406f30"
+    },
+    {
+      "path": "validator:assets/app.js",
+      "bytes": 7180,
+      "sha256": "d1272a6f1bf2013af78d3c5514268b4c5cac4285f84e3f878beb4ae9e731068c"
+    }
+  ],
+  "pending": [
+    "teacher_comparison",
+    "independent_editorial_review",
+    "chapter_edition_rendering",
+    "private_asset_backup_restore",
+    "artwork_generation_review"
+  ],
+  "scope": "Structural validation of only the selected manuscript, initial audit, source records, register proposals and visual plans. An initial author audit is not independent editorial review. Source metadata cannot prove a source was read or that an attribution is accurate. Reference scanning covers fully named citations and their numeric continuations; ambiguous shorthand still needs human review. Asset metadata does not certify visual accuracy, backup copies or restoration. No edition, release or completed book is asserted.",
+  "issues": [
+    {
+      "category": "reference",
+      "path": "source/2-samuel-chapters/12.md",
+      "message": "Manuscript reference — 2 Samuel 13:28-29, 2 Samuel 18:14-15: Reference format not recognized: 2 Samuel 18:14-15"
+    }
+  ],
+  "errors": [
+    "source/2-samuel-chapters/12.md: Manuscript reference — 2 Samuel 13:28-29, 2 Samuel 18:14-15: Reference format not recognized: 2 Samuel 18:14-15"
+  ],
+  "assigned_chapters": [
+    9,
+    10,
+    11,
+    12
+  ],
+  "valid_reading_maps": [
+    9,
+    10,
+    11,
+    12
+  ],
+  "valid_audits": [
+    9,
+    10,
+    11,
+    12
+  ],
+  "draft_fragments": {
+    "audit": "source/data/2-samuel-audit-09-12.json",
+    "research": "source/data/research-2-samuel-09-12.json",
+    "prophecy": "source/data/prophecy-2-samuel-09-12.json",
+    "art": "source/data/artwork-plan-2-samuel-09-12.json",
+    "visuals": "source/data/visuals-2-samuel-09-12.json",
+    "review": "source/data/artwork-validation-2-samuel-09-12.json"
+  },
+  "artwork_status_counts": {
+    "planned": 4,
+    "generated": 0,
+    "reviewed": 0
+  }
+}

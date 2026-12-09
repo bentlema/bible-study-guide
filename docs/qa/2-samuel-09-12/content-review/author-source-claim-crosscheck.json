@@ -1,0 +1,47 @@
+{
+  "reviewer": "/root/content_review",
+  "scope": "Cross-check author reading metadata and exact bundles against independent personal reading; does not claim author extraction itself proves author reading.",
+  "bundles": [
+    {
+      "path": "reading-09.json",
+      "bytes": 22172,
+      "sha256": "bcb2e347665dc4ed90352ccb67f2e89dc6cb0e34b6c1686ab66e55a033dd309f",
+      "range_entries": 16,
+      "unique_verses": 77,
+      "source_inputs_match_frozen_candidate": true,
+      "all_text_matches_independently_read_source": true
+    },
+    {
+      "path": "reading-10.json",
+      "bytes": 26721,
+      "sha256": "523fa735f755fc9135574a26271952eeffea263d2b1cddd882d30c8b710c7b57",
+      "range_entries": 16,
+      "unique_verses": 98,
+      "source_inputs_match_frozen_candidate": true,
+      "all_text_matches_independently_read_source": true
+    },
+    {
+      "path": "reading-11.json",
+      "bytes": 30277,
+      "sha256": "0fda44e31dce1064e23871cf65ee75c6241378f88bb88554b153ecae51a1203e",
+      "range_entries": 18,
+      "unique_verses": 113,
+      "source_inputs_match_frozen_candidate": true,
+      "all_text_matches_independently_read_source": true
+    },
+    {
+      "path": "reading-12.json",
+      "bytes": 23845,
+      "sha256": "de62538da6d9fe904286d66ff334ae8fa364b34e37a6bb0f9af23f2f2a352c98",
+      "range_entries": 20,
+      "unique_verses": 81,
+      "source_inputs_match_frozen_candidate": true,
+      "all_text_matches_independently_read_source": true
+    }
+  ],
+  "range_entries": 70,
+  "distinct_ranges": 69,
+  "unique_verses": 360,
+  "equal_to_independently_read_cited_union": true,
+  "research_metadata_counts_match": true
+}

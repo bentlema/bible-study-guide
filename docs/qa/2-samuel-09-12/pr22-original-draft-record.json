@@ -1,0 +1,47 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "Action completed."
+    }
+  ],
+  "structuredContent": {
+    "url": "https://github.com/bentlema/bible-study-guide/pull/22",
+    "number": 22,
+    "state": "open",
+    "merged": false,
+    "mergeable": false,
+    "draft": true,
+    "body": "## Bounded 2 Samuel 9–12 source and reader work\n\nThis draft tracks the next four detailed KJV chapter studies and their working-reader integration. The preceding 2 Samuel 1–8 source and reader milestones remain accepted; the task stops before chapter 13.\n\nStartup main: `f1b710508874af1ccbd6a901980f2ae924f88699`, tree `908b0ceed4534ce1a0d3d586dcf11a55951f61ed`. Live startup inspection found 44 branches, 68 advertised ref records and PRs 1–21 merged, none open. Current branch contains the preserved starting inventory and separate author, content reviewer, coordinator and implementation/publication reviewer ownership.\n\nFour substantial manuscripts and range fragments are being written and independently read. Only accepted files will enter the working HTML and both indexes. Expected working count is 279 studies, with 12 of 24 for 2 Samuel; all 24 complete canonical chapters and the separate 117-study illustrated registration remain.\n\nFresh new-range reader acceptance requires actual published checkouts without rebuilding, offline local files at 1440×1000 and 390×844, exact inputs, and independent inspection of reports and every actual screenshot. Read-only discovery found no browser engine in the hosted environment. If unavailable after publication, the completion response will supply a pinned existing-Google-Chrome/Node-24 Terminal command. `reader_runtime_accepted` and `milestone_complete` remain false until that evidence passes.\n\nFinal independent source/implementation reviews, publication checkpoints, ordered parents and full tree/every-file readback will be recorded before completion. Preserve original findings, versions, historical labels/suffixes, earlier evidence/privacy mappings, artwork/fonts/SVGs and immutable Windows-1252 Scripture. No reset, pruning or force.",
+    "title": "Add reviewed 2 Samuel 9–12 and integrate the offline reader",
+    "base": "main",
+    "base_sha": "f1b710508874af1ccbd6a901980f2ae924f88699",
+    "head": "integration/2-samuel-09-12",
+    "head_sha": "cd22f1597fd4cc1c583e17d8ff7cb563a629259e",
+    "head_repo_id": 1484100710,
+    "head_repo_full_name": "bentlema/bible-study-guide",
+    "merge_commit_sha": "7404829001c79e6a65178c5da2e60570f70f5ea1",
+    "user": {
+      "login": "bentlema",
+      "name": "bentlema",
+      "email": null,
+      "avatar_url": "https://avatars.githubusercontent.com/u/4292450?v=4",
+      "id": 4292450
+    },
+    "requested_reviewers": null,
+    "requested_team_reviewers": null,
+    "diff": null,
+    "comments": null,
+    "created_at": "2026-12-09T17:47:17Z",
+    "updated_at": "2026-12-09T18:15:40Z",
+    "closed_at": null,
+    "merged_at": null,
+    "commits": 17,
+    "changed_files": 169,
+    "additions": 156117,
+    "deletions": 28,
+    "display_url": "https://github.com/bentlema/bible-study-guide/pull/22",
+    "display_title": "Add reviewed 2 Samuel 9–12 and integrate the offline reader"
+  },
+  "isError": false
+}

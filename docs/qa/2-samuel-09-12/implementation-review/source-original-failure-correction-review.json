@@ -1,0 +1,170 @@
+{
+  "schema": 1,
+  "status": "PASS_ORIGINAL_FAILURE_AND_TECHNICAL_CORRECTION_PRESERVATION",
+  "reviewer": "/root/implementation_review",
+  "checked_utc": "2026-12-09T18:11:01.482871+00:00",
+  "original_commit": "2151e0b7a0e4928f13e15b52b15e84321f5ea43f",
+  "original_report": {
+    "filename": "pilot-2-samuel-9-12.json",
+    "sha256": "c43ed02fc79b5fdea2794a77053d90c208c2ebf6a0d45baf06026ee040aa21b2",
+    "status": "FAIL",
+    "exit_code": 1,
+    "issues": [
+      {
+        "category": "reference",
+        "path": "source/2-samuel-chapters/12.md",
+        "message": "Manuscript reference \u2014 2 Samuel 13:28-29, 2 Samuel 18:14-15: Reference format not recognized: 2 Samuel 18:14-15"
+      }
+    ]
+  },
+  "original_stdout_exact_report": true,
+  "original_stderr_empty": true,
+  "original_input_snapshots": [
+    {
+      "recorded_path": "assets/kjv-data.js",
+      "snapshot_path": "inputs/assets/kjv-data.js",
+      "bytes": 4409101,
+      "sha256": "bb35796b232a41e23c8e323092873a45889063383ce5d44ebc70a34d4b20e26d",
+      "matches_failed_commit": true
+    },
+    {
+      "recorded_path": "source/2-samuel-chapters/09.md",
+      "snapshot_path": "inputs/source/2-samuel-chapters/09.md",
+      "bytes": 23653,
+      "sha256": "ec6e37b26d556c6d04db0260d0cf459fd0fc428315a0291c514e434572ef449f",
+      "matches_failed_commit": true
+    },
+    {
+      "recorded_path": "source/2-samuel-chapters/10.md",
+      "snapshot_path": "inputs/source/2-samuel-chapters/10.md",
+      "bytes": 25988,
+      "sha256": "2f1eadda0752acf2097cfe3b62e5eaaf84019962e0fb25ccc17138080df5a370",
+      "matches_failed_commit": true
+    },
+    {
+      "recorded_path": "source/2-samuel-chapters/11.md",
+      "snapshot_path": "inputs/source/2-samuel-chapters/11.md",
+      "bytes": 28497,
+      "sha256": "4b52ba2f95a7a71bd2b9e4ebeb1720211929441318a47bbad83356c1bc7ddd5a",
+      "matches_failed_commit": true
+    },
+    {
+      "recorded_path": "source/2-samuel-chapters/12.md",
+      "snapshot_path": "inputs/source/2-samuel-chapters/12.md",
+      "bytes": 33835,
+      "sha256": "c9c1650fa4cf3f301828a2676cc6515b5be1edae0383ef822e1fc1784a75c1c3",
+      "matches_failed_commit": true
+    },
+    {
+      "recorded_path": "source/data/2-samuel-audit-01-04.json",
+      "snapshot_path": "inputs/source/data/2-samuel-audit-01-04.json",
+      "bytes": 34441,
+      "sha256": "173c6e799e0f2a72ae3efef03f47ed21e7bf2a8ef976fa712268fee6f521c5ff",
+      "matches_failed_commit": true
+    },
+    {
+      "recorded_path": "source/data/2-samuel-audit-05-08.json",
+      "snapshot_path": "inputs/source/data/2-samuel-audit-05-08.json",
+      "bytes": 41494,
+      "sha256": "4f95eff70925c8f878ccc16a73cbc2246eb666376942ad76633719cef53f2c61",
+      "matches_failed_commit": true
+    },
+    {
+      "recorded_path": "source/data/2-samuel-audit-09-12.json",
+      "snapshot_path": "inputs/source/data/2-samuel-audit-09-12.json",
+      "bytes": 39473,
+      "sha256": "012b215c43a038c465f03c2d83af147d4a2ac706f9b196282448d71f0ec35788",
+      "matches_failed_commit": true
+    },
+    {
+      "recorded_path": "source/data/artwork-plan-2-samuel-09-12.json",
+      "snapshot_path": "inputs/source/data/artwork-plan-2-samuel-09-12.json",
+      "bytes": 8616,
+      "sha256": "8d9ccbf11b1da893d6f1a5b9b92eafdbbcb7afe07aad0fcbf13aae8d33c05ca5",
+      "matches_failed_commit": true
+    },
+    {
+      "recorded_path": "source/data/artwork-plan.json",
+      "snapshot_path": "inputs/source/data/artwork-plan.json",
+      "bytes": 239558,
+      "sha256": "8687f3670baa028c4d5020f2a1ba8153bd6ec785e0e05000d0d58a344f850267",
+      "matches_failed_commit": true
+    },
+    {
+      "recorded_path": "source/data/prophecy-2-samuel-09-12.json",
+      "snapshot_path": "inputs/source/data/prophecy-2-samuel-09-12.json",
+      "bytes": 11557,
+      "sha256": "167ce92d1263caff112e0715e8be429c8e93dac57c736045c9c0ea9a96319299",
+      "matches_failed_commit": true
+    },
+    {
+      "recorded_path": "source/data/prophecy-register.json",
+      "snapshot_path": "inputs/source/data/prophecy-register.json",
+      "bytes": 723860,
+      "sha256": "8957f1ad1c238a739ace157d789e3fb7c3d1f96beb53439584f3f0b8c80695c6",
+      "matches_failed_commit": true
+    },
+    {
+      "recorded_path": "source/data/research-2-samuel-09-12.json",
+      "snapshot_path": "inputs/source/data/research-2-samuel-09-12.json",
+      "bytes": 6645,
+      "sha256": "718dfc22d349ae384d3dfd8331b95707453b34b64fc8343e7f50488d9d17551d",
+      "matches_failed_commit": true
+    },
+    {
+      "recorded_path": "source/data/TEXT-PCE.txt",
+      "snapshot_path": "inputs/source/data/TEXT-PCE.txt",
+      "bytes": 4492936,
+      "sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5",
+      "matches_failed_commit": true
+    },
+    {
+      "recorded_path": "source/data/visuals-2-samuel-09-12.json",
+      "snapshot_path": "inputs/source/data/visuals-2-samuel-09-12.json",
+      "bytes": 4731,
+      "sha256": "38eeac6f28435851b0b83b76ac43dfea3faacb3b35c803b485c087cae8406f30",
+      "matches_failed_commit": true
+    },
+    {
+      "recorded_path": "validator:assets/app.js",
+      "snapshot_path": "inputs/assets/app.js",
+      "bytes": 7180,
+      "sha256": "d1272a6f1bf2013af78d3c5514268b4c5cac4285f84e3f878beb4ae9e731068c",
+      "matches_failed_commit": true
+    }
+  ],
+  "correction": {
+    "initial_status": "FAIL",
+    "initial_commit": "2151e0b",
+    "scope": "Citation punctuation only; the same three passages and interpretation are retained.",
+    "old": "in 2 Samuel 13:28-29, 2 Samuel 18:14-15, and 1 Kings 2:23-25.",
+    "new": "(2 Samuel 13:28-29; 2 Samuel 18:14-15; 1 Kings 2:23-25).",
+    "unchanged_validator": true
+  },
+  "corrected_commit": "0dfa80eaf4fb1900da8ab3cf41a5a4d357587a4d",
+  "same_three_supporting_passages": true,
+  "chapter12_only_change_since_initial_fail": "Exactly one retained old\u2192new punctuation replacement; complete current manuscript equals preserved original with that replacement.",
+  "unchanged_validator_implementation": [
+    {
+      "path": "source/scripts/validate-pilot.mjs",
+      "sha256": "7570968a9635ed95c0386bcca1116672a3a670a9329fc4019c3267b072928c62",
+      "bytes": 35160,
+      "unchanged": true
+    },
+    {
+      "path": "source/scripts/scripture.mjs",
+      "sha256": "d090114eecbec53138aaa3924ea74702c20856df59f349ff10689c2d0e6cf6b9",
+      "bytes": 1112,
+      "unchanged": true
+    },
+    {
+      "path": "assets/app.js",
+      "sha256": "d1272a6f1bf2013af78d3c5514268b4c5cac4285f84e3f878beb4ae9e731068c",
+      "bytes": 7180,
+      "unchanged": true
+    }
+  ],
+  "scope": "Read-only verification of retained original structural FAIL/logs/input snapshots and exact technical citation correction. No theological re-review or runtime execution.",
+  "final_structural_acceptance": "Separate final accepted input/report binding still pending.",
+  "reader_runtime_accepted": false
+}

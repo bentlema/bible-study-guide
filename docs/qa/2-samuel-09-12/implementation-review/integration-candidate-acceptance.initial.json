@@ -1,0 +1,164 @@
+{
+  "schema": 1,
+  "decision": "ACCEPTED_SOURCE_AND_STATIC_IMPLEMENTATION_AT_EXACT_PUBLISHED_CANDIDATE_RUNTIME_PENDING",
+  "reviewer": "/root/implementation_review",
+  "reviewed_utc": "2026-12-09T18:22:53.310881+00:00",
+  "local_reviewed_commit": "46c4e5dba1c03ac47625bc9dc8cc98e97057227e",
+  "actual_published_task_head": "cd22f1597fd4cc1c583e17d8ff7cb563a629259e",
+  "exact_tree": "16f54e40c9c377a03ccfee11f6dc1012aa207c5f",
+  "actual_ordered_parents": [
+    "a3f81f5ed385022552389ead41acc663fb87660e"
+  ],
+  "source_merge": {
+    "commit": "99717071abdd2fa41aed0375a364f0a88406464f",
+    "tree": "bf966eef0db0b8f0882501789edffe2a375b0af7",
+    "ordered_parents": [
+      "0921f68704c08eb72060bdf4290da0c00e000490",
+      "0dfa80eaf4fb1900da8ab3cf41a5a4d357587a4d"
+    ],
+    "is_ancestor_of_candidate": true
+  },
+  "actual_publication": {
+    "api_tree_untruncated": true,
+    "tree_entries": 3263,
+    "every_file_count": 3016,
+    "every_file_bytes": 419933505,
+    "all_raw_tree_blob_and_disk_mode_checks": "PASS",
+    "baseline_unchanged_files": 2847,
+    "baseline_deletions": 0,
+    "exact_same_tree_as_reviewed_local": true
+  },
+  "accepted_content": {
+    "editorial_files": 10,
+    "content_validation_union": 19,
+    "source_receipt_sha256": "92b3ea8e2ad3c495a3eca26549c581ecc99e013987d7613121c06275898ae191",
+    "all_exact_in_published_candidate": true,
+    "source_word_count": 17659,
+    "assigned_verses": 90,
+    "questions": 32
+  },
+  "static_acceptance": {
+    "executed_independently": true,
+    "matched_studies": 279,
+    "total_studies": 279,
+    "checks": [
+      "Both chapter indexes match accepted titles;12of24metadata;all24canonicalchapters695verses;117illustrated registration unchanged",
+      "All275prior study DOMs exact; only expected study8\u21929 navigation link normalized for baseline comparison",
+      "Study8\u21949;9\u219210\u219211\u219212;stop beforestudy13;both1Samuel31\u21942Samuel1 boundary directions",
+      "All66overview DOMs preserved after excluding separately checked chapter containers;sole new2Samuel Browse12label normalized",
+      "All7HTMLdocuments and308local load-resource identities exist;all220SVGfigure placements/markup unchanged",
+      "Six JavaScript+PythonQA derivative bytes remain exactly as independently code-reviewed;shared app/style/build/html-review/expansion/chart implementation unchanged",
+      "Entire32author+71content evidence files remain exact, including originalfinding/version/initialFAIL/snapshots",
+      "Allbaselinefiles/modes preserved within recordedownership;seven completehistoricalsuffixes exact;immutableWindows1252KJVexact"
+    ],
+    "input_union_paths": 730,
+    "input_union_binding": "candidate-static-input-union-46c4e5d.json",
+    "test_scope": "Observed coordinator10tests PASS at exactbound implementation/config/test bytes; no redundant independent rerun claimed.",
+    "blocking_product_findings": [],
+    "retained_nonproduct_review_observation": "candidate-review-helper-observation.json"
+  },
+  "prospective_runtime_preservation": {
+    "paths": 430,
+    "separate_verifier_and_package_paths": 7,
+    "actual_executed_new_runtime_union": null,
+    "scope": "Prospective preservation set only; future actual owner reports/screenshots must establish and independently validate their own actualruntimeunion."
+  },
+  "runtime": {
+    "concrete_blocker": "No usable installed browserengine; /usr/bin/chromium wrapper target absent, other inspected standard/runtime/cache/workspace paths contain no usableengine or retainedarchive.",
+    "launches": 0,
+    "screenshots": 0,
+    "no_denied_browser_retry_or_reroute": true,
+    "owner_runner": "Reviewed existingGoogleChrome/Node24runner; no rebuild;actualpublishedcheckouts;localfileURLs;offlinecontexts1440x1000and390x844;finalpinnedpastecommandmustbereviewedaftermerge."
+  },
+  "gates": {
+    "source_content_accepted": true,
+    "focused_structural_validation_passed": true,
+    "candidate_static_accepted": true,
+    "published_candidate_files_verified": true,
+    "reader_runtime_accepted": false,
+    "milestone_complete": false
+  },
+  "remaining_before_final_publication_checkpoint": [
+    "Read and verify additive sharedmetadata and acceptance-only nextassignment at exactfinalcandidate;protected730static/430prospective/7verifier/10editorial/19content inputs must remain exact.",
+    "Verify finalactualtask/main orderedparents, completetrees/everyfile and PRstatus.",
+    "Independently inspect rendered pinnedownerTerminalcommand with actualfinalmain/runnerhash.",
+    "Fresh9\u201312runtime/evidence/everyactualscreenshot acceptance remains pendingownerexecution;prioracceptedmilestones are not reopened."
+  ],
+  "receipts": [
+    {
+      "path": "accepted-source-publication-binding.json",
+      "bytes": 13608,
+      "sha256": "3cd313ccc6d97f2f3329112ffc49e797598894da3eca9a0d547fa155a4e8d486"
+    },
+    {
+      "path": "candidate-preservation-46c4e5d.json",
+      "bytes": 825680,
+      "sha256": "d6361275972c859e92b839f175f316e38ae833e94c8fab66d076e9ebe2cb5ed8"
+    },
+    {
+      "path": "candidate-additional-integration-review-46c4e5d.json",
+      "bytes": 15997,
+      "sha256": "c53c2c8e6224840ada73d8ba282ca30aadd54dd2aa6590244a7ae464b77d1dcf"
+    },
+    {
+      "path": "candidate-review-helper-observation.json",
+      "bytes": 1251,
+      "sha256": "45be88a91b5e91aeff42752521875e45d2e6534cfe77bd08e9604c15f11d6df9"
+    },
+    {
+      "path": "candidate-static-input-union-46c4e5d.json",
+      "bytes": 223036,
+      "sha256": "73e8b445ec800ec7e4f9ba57c5f3c95e9f474a4c5c73293fd5de296d27438242"
+    },
+    {
+      "path": "candidate-prospective-runtime-preservation-46c4e5d.json",
+      "bytes": 102244,
+      "sha256": "41b5c91db72220bba48124b1dd60a66640b44e259bb159e44318301335cbb36b"
+    },
+    {
+      "path": "candidate-static-46c4e5d/execution.json",
+      "bytes": 1061,
+      "sha256": "4ff0ba861b75a3744eedd2b73e84298a2eebada1ba98f4f6a48962c48680ffe6"
+    },
+    {
+      "path": "candidate-static-46c4e5d/stdout.txt",
+      "bytes": 188,
+      "sha256": "bc1268631ddb72029349066210d70f3eccdd92edfb2afa034a21ff2b0b9e0a5f"
+    },
+    {
+      "path": "candidate-static-46c4e5d/stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "candidate-static-46c4e5d/static-reader-report.json",
+      "bytes": 272877,
+      "sha256": "419d6bb77ff71be0513acb9479f463f62be2564e2c5f3e2e036d8c0615e6cd25"
+    },
+    {
+      "path": "integration-cd22f15-full-file-readback.json",
+      "bytes": 917635,
+      "sha256": "c7e665041daf5cc999a85d33f463eae89302364841dbca7706588321ff506492"
+    },
+    {
+      "path": "integration-cd22f15-api-commit.json",
+      "bytes": 1207,
+      "sha256": "0167fcf3892e7877ec9f0e3f99201050d2d62647bf20db505aeed6d4bbc3d8f5"
+    },
+    {
+      "path": "integration-cd22f15-api-tree.json",
+      "bytes": 902044,
+      "sha256": "f05255783794ba9e9b21c550c8a8fb9394cc560a62fdaeed686be98c66eeb90a"
+    },
+    {
+      "path": "integration-cd22f15-api-ref.json",
+      "bytes": 427,
+      "sha256": "b19ca49aa3974576bb05fbd86c1df78f38c5e91bccb7c4f178fb2ff35e434c35"
+    },
+    {
+      "path": "integration-source-merge-api-commit.json",
+      "bytes": 1448,
+      "sha256": "9033361689b3bd8650e15411f9f33d53bd99ac0b274d772ae8f8e5b4b8ad7792"
+    }
+  ]
+}

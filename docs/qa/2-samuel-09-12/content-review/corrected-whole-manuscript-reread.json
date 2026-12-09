@@ -1,0 +1,27 @@
+{
+  "reviewer": "/root/content_review",
+  "date": "2026-12-09",
+  "commit": "db7e4dfbbf13a40b13646cee3a8af7c04955501a",
+  "whole_corrected_manuscripts_personally_reread": [
+    "source/2-samuel-chapters/10.md",
+    "source/2-samuel-chapters/12.md"
+  ],
+  "inputs_record": "corrections-pre-handoff-identities.json",
+  "reread_scripture_record": "final-correction-scripture-reading.json",
+  "finding_001": "Resolved; John18:36 now retains the conditional. Original finding and first resolution are preserved unchanged. Whole corrected chapter10 and John18 context reread.",
+  "author_validator_citation_issue": {
+    "original_commit": "2151e0b7a0e4928f13e15b52b15e84321f5ea43f",
+    "original_evidence": "author-evidence-2-samuel-09-12/validation-initial",
+    "original_status": "FAIL",
+    "original_issue": "Repeated fully named references joined by comma unsupported by unchanged resolver.",
+    "correction_commit": "db7e4dfbbf13a40b13646cee3a8af7c04955501a",
+    "correction": "Same three references in parenthesized semicolon-separated list. No interpretive meaning changed.",
+    "diff_record": "author-validator-citation-correction-diff.txt",
+    "independently_verified_semantic_correction": true,
+    "fresh_final_validator_still_pending": true
+  },
+  "chapter_10_words": 4000,
+  "chapter_12_words": 5385,
+  "new_findings": [],
+  "not_final_batch_acceptance": true
+}

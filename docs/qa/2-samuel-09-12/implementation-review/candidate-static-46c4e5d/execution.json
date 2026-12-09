@@ -1,0 +1,24 @@
+{
+  "operator": "/root/implementation_review",
+  "started_utc": "2026-12-09T18:14:32.059288+00:00",
+  "finished_utc": "2026-12-09T18:14:34.537608+00:00",
+  "command": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+    "/workspace/scratch/63350fa544d2/implementation-review/candidate-integration-46c4e5d/docs/qa/2-samuel-09-12/check-static-reader.mjs",
+    "--root",
+    "/workspace/scratch/63350fa544d2/implementation-review/candidate-integration-46c4e5d",
+    "--baseline",
+    "/workspace/scratch/63350fa544d2/baseline-start",
+    "--report",
+    "/workspace/scratch/63350fa544d2/implementation-review/candidate-static-46c4e5d/static-reader-report.json"
+  ],
+  "QA_RUNTIME_ROOT": "/opt/codex/runtimes/codex-primary-runtime/dependencies/node",
+  "node": "v24.22.3",
+  "root_commit": "46c4e5dba1c03ac47625bc9dc8cc98e97057227e",
+  "baseline_commit": "f1b710508874af1ccbd6a901980f2ae924f88699",
+  "exit_code": 0,
+  "stdout": "stdout.txt",
+  "stderr": "stderr.txt",
+  "browser_launches": 0,
+  "report": "static-reader-report.json"
+}

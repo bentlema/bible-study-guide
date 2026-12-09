@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "range": "2 Samuel 9\u201312",
+  "date": "2026-12-09",
+  "coordinator": "/root",
+  "starting_main": "f1b710508874af1ccbd6a901980f2ae924f88699",
+  "starting_tree": "908b0ceed4534ce1a0d3d586dcf11a55951f61ed",
+  "accepted_source": {
+    "published_commit": "0dfa80eaf4fb1900da8ab3cf41a5a4d357587a4d",
+    "local_reviewed_commit": "a83fc7c19a19fed52ad6b24bb5fdc0c72f3d3823",
+    "tree": "1854273372e0a2b5a4c79bf269a0db952b22aa3c",
+    "acceptance": "content-review/final-content-acceptance.json",
+    "acceptance_sha256": "92b3ea8e2ad3c495a3eca26549c581ecc99e013987d7613121c06275898ae191",
+    "editorial_files": 10,
+    "content_validation_inputs": 19,
+    "all_bound_inputs_unchanged_after_build": true
+  },
+  "new_range": {
+    "studies": 4,
+    "verses": 90,
+    "complete_markdown_words": 17659,
+    "contextual_reading_map_rows": 35,
+    "study_questions": 32
+  },
+  "working_reader": {
+    "previous_studies": 275,
+    "studies": 279,
+    "samuel_studies": 12,
+    "samuel_studied_verses": 295,
+    "samuel_canonical_chapters": 24,
+    "samuel_canonical_verses": 695,
+    "last_study": 12,
+    "chapter_13_study_started": false,
+    "illustrated_release_studies": 117
+  },
+  "executed": {
+    "focused_validator": "PASS:90 expected/mapped/audited verses;539 reference strings;0 issues/errors; unchanged validator; independent content reviewer execution",
+    "build": "PASS: existing unchanged builder; see coordinator-build-test-execution.json",
+    "existing_tests": "PASS:10 tests,0 failures; see coordinator-build-test-execution.json",
+    "candidate_static": "PASS_STATIC_ONLY: coordinator and independent executions against clean local46c4e5dba1c03ac47625bc9dc8cc98e97057227e/tree16f54e40c9c377a03ccfee11f6dc1012aa207c5f. All279 source/rendered texts match. Actual publishedcd22f1597fd4cc1c583e17d8ff7cb563a629259e has the exact complete same tree; independent API/Git/every-file readback passed.",
+    "browser_runs": 0,
+    "screenshots": 0
+  },
+  "gates": {
+    "source_content_accepted": true,
+    "focused_structural_validation_passed": true,
+    "working_reader_built": true,
+    "candidate_static_accepted": true,
+    "reader_runtime_accepted": false,
+    "milestone_complete": false,
+    "reviewed_integration_checkpoint_publication_verified": true
+  },
+  "concrete_runtime_blocker": "Read-only discovery found only /usr/bin/chromium launcher with missing /usr/lib/chromium/chromium engine and no other usable installed browser or retained archive in inspected paths. No browser launch, download, denied-action retry or rerouting occurred. Fresh actual-published local-file offline desktop/mobile execution is pending owner existing Google Chrome/Node24 evidence.",
+  "previous_milestones": "Accepted1Samuel and2Samuel1\u20138 remain accepted with distinct original evidence. Historical machine pending labels and findings remain unchanged.",
+  "required_next_action": "Finish exact final metadata/publication verification, then run the supplied pinned actual-published-main command using existing Google Chrome and Node24, local files, browser networking disabled, desktop1440x1000/mobile390x844, without rebuilding. Independently inspect all original reports, exact input identities and every actual screenshot. Only then may reader_runtime_accepted and milestone_complete become true. Next assignment is acceptance only; stop before2Samuel13.",
+  "independent_implementation_acceptance": {
+    "record": "implementation-review/integration-candidate-acceptance.json",
+    "sha256": "0344da05a5783ee097a9bdb4b063f60ce76ff03a6ed0708c2b01ace73998455d",
+    "published_commit": "cd22f1597fd4cc1c583e17d8ff7cb563a629259e",
+    "tree": "16f54e40c9c377a03ccfee11f6dc1012aa207c5f",
+    "complete_tree_entries": 3263,
+    "complete_files": 3016,
+    "complete_file_bytes": 419933505,
+    "all_275_prior_study_articles_preserved_except_study_8_next_link": true,
+    "all_66_book_overview_doms_preserved": true,
+    "all_220_existing_svg_figure_placements_preserved": true,
+    "all_source_inputs_exact": 19,
+    "exact_static_paths": 730,
+    "static_binding": "implementation-review/candidate-static-input-union-46c4e5d.json",
+    "no_open_implementation_findings": true
+  },
+  "prospective_runtime_preservation": {
+    "record": "implementation-review/candidate-prospective-runtime-preservation-46c4e5d.json",
+    "paths": 430,
+    "separate_verifier_and_lock_paths": 7,
+    "scope": "Prospective preservation identities only. Rehashed inspected candidate path set; not executed or accepted new-range runtime evidence.",
+    "actual_new_runtime_input_union": null
+  },
+  "publication_note": "This version records accepted source/static implementation at the exact published integration checkpoint. Final metadata/evidence-only task head, actual main/tree/ordered parents and every-file verification are recorded in PR22 final post-merge verification and the final delivered publication receipt. Historical original pending records remain unchanged.",
+  "documentation_review": {
+    "record": "coordinator-handoff-content-review-final.json",
+    "sha256": "71194492c404c06a15f0bab8964918d3da7e372d20209d25e721c33e47b447e8",
+    "status": "ACCEPTED_WITH_NO_FINDINGS",
+    "preserved_original": "coordinator-handoff-content-review.json"
+  }
+}

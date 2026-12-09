@@ -1,0 +1,181 @@
+{
+  "operator": "/root",
+  "date": "2026-12-09",
+  "record_type": "Execution summary transcribed from observed tool results; not reconstructed raw stdout",
+  "execution_context": "Build and tests ran on the coordinator worktree after source merge c23a308ac1a811fc13e7583bc1fea3d934e832c9 with the thirteen intended integration paths uncommitted. This is not a claim of testing a clean published checkout.",
+  "node_version": "v24.22.3",
+  "build": {
+    "command": [
+      "node",
+      "source/scripts/build.mjs"
+    ],
+    "exit_code": 0,
+    "html_chapter_studies": 279,
+    "illustrated_release_studies": 117,
+    "canonical_books": 66,
+    "canonical_chapters": 1189,
+    "canonical_verses": 31102
+  },
+  "tests": {
+    "command": [
+      "node",
+      "--test",
+      "source/scripts/tests/html-review.test.mjs"
+    ],
+    "exit_code": 0,
+    "tests": 10,
+    "passed": 10,
+    "failed": 0,
+    "cancelled": 0,
+    "skipped": 0,
+    "todo": 0,
+    "duration_ms": 191.601004,
+    "assertion_change": "Only expected current 2 Samuel selected range updated from1..8 to1..12; existing behaviour tests unchanged."
+  },
+  "post_execution_identities": [
+    {
+      "path": "Exodus-Study.html",
+      "bytes": 744486,
+      "sha256": "23b1d17cace34e0a8b1dedf768ee75b75df38a05eb81d9a429996e4364829124",
+      "git_blob": "98ab2ab4328e96de58fde560e849dbaee45ad8ba"
+    },
+    {
+      "path": "Genesis-Study.html",
+      "bytes": 934015,
+      "sha256": "508f8c623ac9722dd31809f4823b8c53c3321d7c11f3050af187811dcd8e012a",
+      "git_blob": "0b26cf205e19deea7f61aaae16357d2a84409a4d"
+    },
+    {
+      "path": "Leviticus-Study.html",
+      "bytes": 669815,
+      "sha256": "3dc8d2c90f2a893d25d5595ad842e4ea17c38223a8859381e63365cc9767255b",
+      "git_blob": "1095f8e19de830c2d5013a531fd0ef310a221670"
+    },
+    {
+      "path": "README.html",
+      "bytes": 13644,
+      "sha256": "1def40069528f656b3d2809fa84ef122545c66b999cfe0c68d14d669f09e57fd",
+      "git_blob": "7276cc4d1f0b4888802fd1d5c50d672446ab74b1"
+    },
+    {
+      "path": "README.md",
+      "bytes": 12056,
+      "sha256": "c761077e803059ec07dbb6cc513e0efa5ace13dd688e4e165d7da9fdb56054de",
+      "git_blob": "5b1390e3cc65de83be31f866a0c8a045a758efe3"
+    },
+    {
+      "path": "assets/app.js",
+      "bytes": 7180,
+      "sha256": "d1272a6f1bf2013af78d3c5514268b4c5cac4285f84e3f878beb4ae9e731068c",
+      "git_blob": "adbae2eb7d8abdfea4e4ebff378ba5e64a3ed3cb"
+    },
+    {
+      "path": "assets/guide-data.js",
+      "bytes": 665277,
+      "sha256": "034108a49630318c03a72d314fb99967b87b669789a651df0b31f77f39a560a3",
+      "git_blob": "efda0278611105c546e080863a3b21514ff1a13c"
+    },
+    {
+      "path": "assets/kjv-data.js",
+      "bytes": 4409101,
+      "sha256": "bb35796b232a41e23c8e323092873a45889063383ce5d44ebc70a34d4b20e26d",
+      "git_blob": "f64f7f1f820dc53816ebc4fac3afe47feb983f76"
+    },
+    {
+      "path": "assets/style.css",
+      "bytes": 15394,
+      "sha256": "990ded62b274ed9bf78801abd2380a0e16e95c2857981c1a1f957e07a61523fe",
+      "git_blob": "0d58d403618a3b4b1507b9394e5a9386b36c574b"
+    },
+    {
+      "path": "docs/CHAPTER-STUDIES.md",
+      "bytes": 27856,
+      "sha256": "768c4dc0f223945e60c05a7f4c700f9c9935d0ea1ea9df3a93b557f045dbcfed",
+      "git_blob": "46d49368897d843ec0f1390be0a9f9a8984c2e02"
+    },
+    {
+      "path": "index.html",
+      "bytes": 6392247,
+      "sha256": "b14bf326356ddbf3a693971ec8aff6f24703fb91f1eeecee2aaf2d7bb3f1e57e",
+      "git_blob": "1ca496e7025123a0d5130a951fe1a2d724db93a9"
+    },
+    {
+      "path": "manifest.json",
+      "bytes": 1167,
+      "sha256": "29d3832fb0e4683c913f0ff6b5c8e3e79aa11009193260b38adfd2feda81ced7",
+      "git_blob": "7c2d328608c95e7a55207e445f26064a68e87318"
+    },
+    {
+      "path": "source/data/books.json",
+      "bytes": 18367,
+      "sha256": "ace2e50199a82155e6784ad8f0fdfd615c32d48e0492a7a6f9575f267461ce28",
+      "git_blob": "04abb9b33305b9d252322a28ab54004593f8048f"
+    },
+    {
+      "path": "source/data/edition-config.json",
+      "bytes": 5242,
+      "sha256": "4c470f3d2b54696fd95c530524d242e07e4da5dc55632ab904f0763bc1922ed8",
+      "git_blob": "df5af63ca4eb9369ed8d9c40995261c5bb8de684"
+    },
+    {
+      "path": "source/data/reading-plan.json",
+      "bytes": 31875,
+      "sha256": "dfecee5c1ba3c4c210568962503426746709901b05581d51a4d7dcb7c0f539a9",
+      "git_blob": "3aaee28d9228ba40f3e16e97af8a8d8f85f51f7f"
+    },
+    {
+      "path": "source/package-lock.json",
+      "bytes": 22038,
+      "sha256": "258eb16f60ed6343a6ff61dbb13d15228d48550136e5d0680c3721316779dccf",
+      "git_blob": "7baf2971d68755f2042864082763c79e1492e32f"
+    },
+    {
+      "path": "source/package.json",
+      "bytes": 958,
+      "sha256": "b9defe1ee5c67aeca2ad88b497af0fe4b8eaf6df8662774225eabdde90a8dbb2",
+      "git_blob": "a22ede1e504368123a4d41e70345efdb4e3b6aa3"
+    },
+    {
+      "path": "source/scripts/build.mjs",
+      "bytes": 36284,
+      "sha256": "ac505a827e53373a1479bc646383227272e80722d75883ce5adbaa69155a1661",
+      "git_blob": "91d3fb04edf05a5f92d865da417e4336d1ce50f7"
+    },
+    {
+      "path": "source/scripts/chart-figure.mjs",
+      "bytes": 464,
+      "sha256": "bc291a9f1ee57602bac1e712e481aa8dbead42e5db332236e125397898b539b4",
+      "git_blob": "3fe0fd9f383e8546e0158ece6249623489b8d02c"
+    },
+    {
+      "path": "source/scripts/edition-config.mjs",
+      "bytes": 7585,
+      "sha256": "6059d9ac45053305c751356bcba3740ad0d9df662c5458ad9cb847ccd5c28774",
+      "git_blob": "a128e37bcabbe8ea13be457d5a32388adf3373de"
+    },
+    {
+      "path": "source/scripts/expansion.mjs",
+      "bytes": 12111,
+      "sha256": "44e8d1bd4edfd516271f4f4c9c6e021012a739bcc8f03f18cd8fb03e236c64c1",
+      "git_blob": "77ecdbab06ca61b8509ca008c6f331de7b3f4e24"
+    },
+    {
+      "path": "source/scripts/html-review.mjs",
+      "bytes": 2342,
+      "sha256": "cf1a0ea0b5ff33ba54060ce9306bdb14746862d61ba69c0ec51e63c7df531cde",
+      "git_blob": "df641ba8b86caa811953a459d88c90926f32340d"
+    },
+    {
+      "path": "source/scripts/tests/html-review.test.mjs",
+      "bytes": 5972,
+      "sha256": "619147c118132ebaa4959dc9e526f9f866348d59a36c8a1f02d0d311112bf517",
+      "git_blob": "679e10fbad9349fbbf7d35c46d7604ac6f156c9e"
+    }
+  ],
+  "identity_capture_note": "Captured after the observed successful execution. No listed input or generated artifact was edited between execution and this capture.",
+  "temporary_dependency_link": "The build/test used installed runtime dependencies through a temporary source/node_modules symlink; it was removed before committing.",
+  "browser_executions": 0,
+  "screenshots": 0,
+  "reader_runtime_accepted": false,
+  "milestone_complete": false
+}

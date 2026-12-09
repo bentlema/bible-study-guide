@@ -1,0 +1,748 @@
+{
+  "starting_main": "f1b710508874af1ccbd6a901980f2ae924f88699",
+  "records": [
+    {
+      "sha": "f1b710508874af1ccbd6a901980f2ae924f88699",
+      "ref": "HEAD",
+      "object_type": "commit"
+    },
+    {
+      "sha": "96e8b8d445391ebecd540149e3e836db49130133",
+      "ref": "refs/heads/acceptance/1-samuel-25-28",
+      "object_type": "commit",
+      "ahead_behind_main": [
+        56,
+        0
+      ],
+      "ordered_parents": [
+        "d0818fdeddc0d3042951d94c7c951e1f6c0853f8"
+      ],
+      "subject": "Bind independent acceptance-checkpoint review and exact publication receipts",
+      "reachability": "ancestor_or_main"
+    },
+    {
+      "sha": "920a67554cb252e09343f641d4892cafbc5133a3",
+      "ref": "refs/heads/acceptance/1-samuel-25-28-owner-run",
+      "object_type": "commit",
+      "ahead_behind_main": [
+        53,
+        0
+      ],
+      "ordered_parents": [
+        "8c68a94445076ea45fad95c63023bd7dc15cd690"
+      ],
+      "subject": "Accept independently reviewed owner-run offline evidence for 1 Samuel 25\u201328",
+      "reachability": "ancestor_or_main"
+    },
+    {
+      "sha": "37751ebba003a19c4d7471ce78722174062b1a96",
+      "ref": "refs/heads/acceptance/1-samuel-29-31-owner-run",
+      "object_type": "commit",
+      "ahead_behind_main": [
+        44,
+        0
+      ],
+      "ordered_parents": [
+        "0b4b90a950ffec39b65e781685bb08f81a02c203"
+      ],
+      "subject": "Accept independently reviewed owner-run offline verification of 1 Samuel 29\u201331",
+      "reachability": "ancestor_or_main"
+    },
+    {
+      "sha": "d3effdf920949a73b845407d941260f527b3624d",
+      "ref": "refs/heads/acceptance/2-samuel-01-04-owner-run",
+      "object_type": "commit",
+      "ahead_behind_main": [
+        24,
+        0
+      ],
+      "ordered_parents": [
+        "d20aa3f20fc955f6c70e396b1237af30b95d37bf"
+      ],
+      "subject": "Record independent acceptance of 2 Samuel reader evidence and metadata",
+      "reachability": "ancestor_or_main"
+    },
+    {
+      "sha": "eaf54de69c0b5ba32b8cbc32bbfa98b0e0ea59ef",
+      "ref": "refs/heads/acceptance/2-samuel-05-08-owner-run",
+      "object_type": "commit",
+      "ahead_behind_main": [
+        1,
+        0
+      ],
+      "ordered_parents": [
+        "268237c8a8318913316c15d793b8614e36c088e0"
+      ],
+      "subject": "Preserve complete frozen continuity review snapshots",
+      "reachability": "ancestor_or_main"
+    },
+    {
+      "sha": "f0adceed3592ce7bbf604e798c92a7acdfc50b95",
+      "ref": "refs/heads/book/04-numbers",
+      "object_type": "commit",
+      "ahead_behind_main": [
+        139,
+        0
+      ],
+      "ordered_parents": [
+        "5115cb1bcac866f3822c3890220bc47dd0efee70"
+      ],
+      "subject": "Publish reviewed Numbers 33\u201336 chapter studies",
+      "reachability": "ancestor_or_main"
+    },
+    {
+      "sha": "872ece9d612addceff31261c4e722915518db824",
+      "ref": "refs/heads/book/05-deuteronomy",
+      "object_type": "commit",
+      "ahead_behind_main": [
+        139,
+        0
+      ],
+      "ordered_parents": [
+        "3ef6390e023c70dc50ae67fc18b76659e7638267"
+      ],
+      "subject": "Publish reviewed Deuteronomy 33\u201334 chapter studies",
+      "reachability": "ancestor_or_main"
+    },
+    {
+      "sha": "a187dee10c2ce01bf6b44bade97e4bec50ccd8e8",
+      "ref": "refs/heads/book/06-joshua",
+      "object_type": "commit",
+      "ahead_behind_main": [
+        142,
+        0
+      ],
+      "ordered_parents": [
+        "85b130da50b5ed03e7e9d1972bea59af6c5a749c"
+      ],
+      "subject": "Expand Joshua 21\u201324 with reviewed chapter studies",
+      "reachability": "ancestor_or_main"
+    },
+    {
+      "sha": "8e727aafd5b540a5d4505eb22ad1fb823f172515",
+      "ref": "refs/heads/book/07-judges",
+      "object_type": "commit",
+      "ahead_behind_main": [
+        126,
+        0
+      ],
+      "ordered_parents": [
+        "25592ef39311ca1717426d9cdf13a69eaae47cee"
+      ],
+      "subject": "Collect the five reviewed Judges source ranges",
+      "reachability": "ancestor_or_main"
+    },
+    {
+      "sha": "c0589303b20886b4f4c254c56c6a470e270be1a6",
+      "ref": "refs/heads/book/08-ruth",
+      "object_type": "commit",
+      "ahead_behind_main": [
+        84,
+        0
+      ],
+      "ordered_parents": [
+        "7e77aeea8b794440155fd67cbdf4843edf5e19eb"
+      ],
+      "subject": "Add the four reviewed Ruth chapter studies and book records",
+      "reachability": "ancestor_or_main"
+    },
+    {
+      "sha": "82fd4a45fa6d66ad7323b6fbf870a0f879249619",
+      "ref": "refs/heads/book/09-1-samuel",
+      "object_type": "commit",
+      "ahead_behind_main": [
+        81,
+        0
+      ],
+      "ordered_parents": [
+        "13a9636d9db255402c3c6729d8a9c9a6681bea14"
+      ],
+      "subject": "Add the four independently reviewed 1 Samuel chapter studies and book records",
+      "reachability": "ancestor_or_main"
+    },
+    {
+      "sha": "5bc1054c2de1c4265acd2ca5324942a28084fb1a",
+      "ref": "refs/heads/book/1-samuel-05-08",
+      "object_type": "commit",
+      "ahead_behind_main": [
+        78,
+        0
+      ],
+      "ordered_parents": [
+        "394a352093d525b9b129cdfc1e8ba74f4a4f1bbe"
+      ],
+      "subject": "Add independently reviewed 1 Samuel 5\u20138 studies and source records",
+      "reachability": "ancestor_or_main"
+    },
+    {
+      "sha": "8e52d7279fcd0462fb685025b72d53b39a3d46e3",
+      "ref": "refs/heads/book/1-samuel-09-12",
+      "object_type": "commit",
+      "ahead_behind_main": [
+        75,
+        0
+      ],
+      "ordered_parents": [
+        "efac74eeb6afca7f8519bb3d637674679003356f"
+      ],
+      "subject": "Add independently reviewed 1 Samuel 9\u201312 studies and source records",
+      "reachability": "ancestor_or_main"
+    },
+    {
+      "sha": "3f6cbc0295db0646d60b7b0bba47c2adf6eb9b9f",
+      "ref": "refs/heads/book/1-samuel-13-16",
+      "object_type": "commit",
+      "ahead_behind_main": [
+        72,
+        0
+      ],
+      "ordered_parents": [
+        "ce746680d44159957f7e84dd792287caaaccb053"
+      ],
+      "subject": "Add independently reviewed 1 Samuel 13\u201316 studies and source records",
+      "reachability": "ancestor_or_main"
+    },
+    {
+      "sha": "250f55314b2ba8156e9bded8075086c15f24164d",
+      "ref": "refs/heads/book/1-samuel-17-20",
+      "object_type": "commit",
+      "ahead_behind_main": [
+        69,
+        0
+      ],
+      "ordered_parents": [
+        "4e47b5cf59063f9971ca3494cfb58317b10c1f8a"
+      ],
+      "subject": "Add independently reviewed 1 Samuel 17\u201320 studies and source records",
+      "reachability": "ancestor_or_main"
+    },
+    {
+      "sha": "6925d32ea280b3225ae3509df4de735b3b261d99",
+      "ref": "refs/heads/book/1-samuel-21-24",
+      "object_type": "commit",
+      "ahead_behind_main": [
+        66,
+        0
+      ],
+      "ordered_parents": [
+        "bc4578086a203fb790bee0dc0b80a1ee783b3677"
+      ],
+      "subject": "Complete reviewed 1 Samuel 21\u201324 source studies",
+      "reachability": "ancestor_or_main"
+    },
+    {
+      "sha": "bddee02daca6aff4f8674cc79e7601e107588e7c",
+      "ref": "refs/heads/book/1-samuel-25-28",
+      "object_type": "commit",
+      "ahead_behind_main": [
+        63,
+        0
+      ],
+      "ordered_parents": [
+        "130cefd6037169a55eb02e8e9c9fa96e87862172"
+      ],
+      "subject": "Add independently reviewed 1 Samuel 25\u201328 source studies",
+      "reachability": "ancestor_or_main"
+    },
+    {
+      "sha": "7e6b224be5df5d497fd5a66873b3c7e275f02cac",
+      "ref": "refs/heads/book/1-samuel-29-31",
+      "object_type": "commit",
+      "ahead_behind_main": [
+        51,
+        0
+      ],
+      "ordered_parents": [
+        "e4abee25425276934130b8d52f35c78c995d42f2"
+      ],
+      "subject": "Complete independently reviewed KJV studies for 1 Samuel 29\u201331",
+      "reachability": "ancestor_or_main"
+    },
+    {
+      "sha": "d3694baeac505d4757862ff17d8535fa6207f4ee",
+      "ref": "refs/heads/book/2-samuel-01-04",
+      "object_type": "commit",
+      "ahead_behind_main": [
+        34,
+        0
+      ],
+      "ordered_parents": [
+        "1b571ef062892531ea0990327627171284338749"
+      ],
+      "subject": "Complete six-field 2 Samuel source handoff and preserve separate acceptance gates",
+      "reachability": "ancestor_or_main"
+    },
+    {
+      "sha": "8342058311a9c84a2572171a37e84a566e5279fc",
+      "ref": "refs/heads/book/2-samuel-05-08",
+      "object_type": "commit",
+      "ahead_behind_main": [
+        14,
+        0
+      ],
+      "ordered_parents": [
+        "a583be5133ed2b8a47aaae71059de5cfba6e0079"
+      ],
+      "subject": "Complete 2 Samuel 5\u20138 source fragments and six-field handoff",
+      "reachability": "ancestor_or_main"
+    },
+    {
+      "sha": "2234e00ec48c9dd77e051ad3bc826fce22748272",
+      "ref": "refs/heads/coordinator/pilot-readiness",
+      "object_type": "commit",
+      "ahead_behind_main": [
+        153,
+        0
+      ],
+      "ordered_parents": [
+        "b4778c0d1ba9b0c906697cc5321ade9ace6b03b9"
+      ],
+      "subject": "Validate assigned chapter pilots and isolate unfinished edition fragments",
+      "reachability": "ancestor_or_main"
+    },
+    {
+      "sha": "d91fe0713c557c0465b465bddb785ab78c256c59",
+      "ref": "refs/heads/docs/painted-atlas-v1",
+      "object_type": "commit",
+      "ahead_behind_main": [
+        130,
+        0
+      ],
+      "ordered_parents": [
+        "0183157f789c8561a362081a8da187958d96b794",
+        "939416a6136bac92840e316a81ddcf6c2f218fe5"
+      ],
+      "subject": "Resolve Painted Atlas PR against current chapter-study checkpoints",
+      "reachability": "ancestor_or_main"
+    },
+    {
+      "sha": "0bb22f3fb3f418775dd25667a6da92e4214a0011",
+      "ref": "refs/heads/integration/1-samuel-05-08",
+      "object_type": "commit",
+      "ahead_behind_main": [
+        77,
+        0
+      ],
+      "ordered_parents": [
+        "5bc1054c2de1c4265acd2ca5324942a28084fb1a"
+      ],
+      "subject": "Publish reviewed 1 Samuel 5\u20138 in the offline guide",
+      "reachability": "ancestor_or_main"
+    },
+    {
+      "sha": "46b4121c78bd6b2988507c751a4e8a67ba3ae865",
+      "ref": "refs/heads/integration/1-samuel-09-12",
+      "object_type": "commit",
+      "ahead_behind_main": [
+        74,
+        0
+      ],
+      "ordered_parents": [
+        "8e52d7279fcd0462fb685025b72d53b39a3d46e3"
+      ],
+      "subject": "Publish reviewed 1 Samuel 9\u201312 in the offline guide",
+      "reachability": "ancestor_or_main"
+    },
+    {
+      "sha": "2703ed040746afa0c29560fe75c3f587c54464de",
+      "ref": "refs/heads/integration/1-samuel-13-16",
+      "object_type": "commit",
+      "ahead_behind_main": [
+        71,
+        0
+      ],
+      "ordered_parents": [
+        "3f6cbc0295db0646d60b7b0bba47c2adf6eb9b9f"
+      ],
+      "subject": "Integrate independently reviewed 1 Samuel 13\u201316 studies and offline reader",
+      "reachability": "ancestor_or_main"
+    },
+    {
+      "sha": "9e0a92781eea42c096f28b22fdda57e7dfc31816",
+      "ref": "refs/heads/integration/1-samuel-17-20",
+      "object_type": "commit",
+      "ahead_behind_main": [
+        68,
+        0
+      ],
+      "ordered_parents": [
+        "250f55314b2ba8156e9bded8075086c15f24164d"
+      ],
+      "subject": "Publish independently reviewed 1 Samuel 17-20 studies and offline reader",
+      "reachability": "ancestor_or_main"
+    },
+    {
+      "sha": "7c681bd089d3efa014f059b570e2c629f8cfa1cf",
+      "ref": "refs/heads/integration/1-samuel-21-24",
+      "object_type": "commit",
+      "ahead_behind_main": [
+        65,
+        0
+      ],
+      "ordered_parents": [
+        "6925d32ea280b3225ae3509df4de735b3b261d99"
+      ],
+      "subject": "Publish independently reviewed 1 Samuel 21\u201324 studies and offline reader",
+      "reachability": "ancestor_or_main"
+    },
+    {
+      "sha": "20391e5993233e21574ff4df4b5cdb078c4f253f",
+      "ref": "refs/heads/integration/1-samuel-25-28",
+      "object_type": "commit",
+      "ahead_behind_main": [
+        59,
+        0
+      ],
+      "ordered_parents": [
+        "f4e188644e545cca1bc235b877ce138629acf9f4"
+      ],
+      "subject": "Record publication handoff and the remaining offline browser gate",
+      "reachability": "ancestor_or_main"
+    },
+    {
+      "sha": "e96bdb865ca50e3e9443f2a47a148e6651ffe945",
+      "ref": "refs/heads/integration/1-samuel-29-31",
+      "object_type": "commit",
+      "ahead_behind_main": [
+        47,
+        0
+      ],
+      "ordered_parents": [
+        "81e2e687e2a0ba04ae2f3fd63cdf4c0a1851ef20"
+      ],
+      "subject": "Record reviewed Samuel completion and preserve the pending fresh browser acceptance gate",
+      "reachability": "ancestor_or_main"
+    },
+    {
+      "sha": "473c82bbf37a3d0d5670ea4eca6a51418a0dc345",
+      "ref": "refs/heads/integration/1-samuel-reader",
+      "object_type": "commit",
+      "ahead_behind_main": [
+        80,
+        0
+      ],
+      "ordered_parents": [
+        "82fd4a45fa6d66ad7323b6fbf870a0f879249619"
+      ],
+      "subject": "Publish reviewed 1 Samuel 1\u20134 in the offline guide",
+      "reachability": "ancestor_or_main"
+    },
+    {
+      "sha": "2fc5e06f814ae41c993c2de2f39412d7e6f10ba2",
+      "ref": "refs/heads/integration/2-samuel-01-04",
+      "object_type": "commit",
+      "ahead_behind_main": [
+        29,
+        0
+      ],
+      "ordered_parents": [
+        "e3062c77b35f5bde6ea209528ca3f647ecc6d37b"
+      ],
+      "subject": "Record independent acceptance of final 2 Samuel publication handoff",
+      "reachability": "ancestor_or_main"
+    },
+    {
+      "sha": "336b3b1bf99d6def28af8ba0764c105378d25565",
+      "ref": "refs/heads/integration/2-samuel-05-08",
+      "object_type": "commit",
+      "ahead_behind_main": [
+        6,
+        0
+      ],
+      "ordered_parents": [
+        "8d4df36b72a2106ce3261e2363565383b7d5dddf"
+      ],
+      "subject": "Record independent reader acceptance limits and pinned-owner continuation",
+      "reachability": "ancestor_or_main"
+    },
+    {
+      "sha": "23898990e1b4afa6c13a8c9d35b6adfae86b0df4",
+      "ref": "refs/heads/integration/review-through-judges",
+      "object_type": "commit",
+      "ahead_behind_main": [
+        89,
+        0
+      ],
+      "ordered_parents": [
+        "00591f920c70f1fe9a116a9337f6fd79a685de47",
+        "f0adceed3592ce7bbf604e798c92a7acdfc50b95",
+        "872ece9d612addceff31261c4e722915518db824",
+        "a187dee10c2ce01bf6b44bade97e4bec50ccd8e8",
+        "8e727aafd5b540a5d4505eb22ad1fb823f172515"
+      ],
+      "subject": "Collect every reviewed chapter through Judges for owner review",
+      "reachability": "ancestor_or_main"
+    },
+    {
+      "sha": "7c194905e92c1c0fb4e895348d6768eb96f463b6",
+      "ref": "refs/heads/integration/ruth-reader",
+      "object_type": "commit",
+      "ahead_behind_main": [
+        83,
+        0
+      ],
+      "ordered_parents": [
+        "c0589303b20886b4f4c254c56c6a470e270be1a6"
+      ],
+      "subject": "Publish the Ruth studies in the offline guide and enlarge SVG charts by 30 percent",
+      "reachability": "ancestor_or_main"
+    },
+    {
+      "sha": "f1b710508874af1ccbd6a901980f2ae924f88699",
+      "ref": "refs/heads/main",
+      "object_type": "commit",
+      "ahead_behind_main": [
+        0,
+        0
+      ],
+      "ordered_parents": [
+        "7e8e1f7ca0a569e583c6b1322b6cbfb3c459fac0",
+        "eaf54de69c0b5ba32b8cbc32bbfa98b0e0ea59ef"
+      ],
+      "subject": "Merge PR #21: accepted 2 Samuel 5\u20138 published-reader evidence",
+      "reachability": "ancestor_or_main"
+    },
+    {
+      "sha": "fc485cb97771868731d108150aee085178c0468a",
+      "ref": "refs/heads/migration/v1.3.0",
+      "object_type": "commit",
+      "ahead_behind_main": [
+        156,
+        0
+      ],
+      "ordered_parents": [
+        "01e3671130e6a9319c84a03f9908fa929aef12a5"
+      ],
+      "subject": "Require a next-chat continuation prompt at milestone handoffs",
+      "reachability": "ancestor_or_main"
+    },
+    {
+      "sha": "cf743a9aaf255922180472240d25d71dcfed70a4",
+      "ref": "refs/heads/reader/through-judges",
+      "object_type": "commit",
+      "ahead_behind_main": [
+        86,
+        0
+      ],
+      "ordered_parents": [
+        "73758d8c532d3d24ed51872046227c2404cedb4e"
+      ],
+      "subject": "Expose all reviewed chapter studies through Judges in the offline HTML guide",
+      "reachability": "ancestor_or_main"
+    },
+    {
+      "sha": "d38cb1cd5a2a70f4a9089702cfab9b67cdf1c30c",
+      "ref": "refs/heads/tooling/numbers-html-pilot-01-04",
+      "object_type": "commit",
+      "ahead_behind_main": [
+        141,
+        0
+      ],
+      "ordered_parents": [
+        "c840acc3ffc82875e8981fc4401b95998cd29e31"
+      ],
+      "subject": "Implement reviewed isolated Numbers 1-4 offline HTML pilot tooling",
+      "reachability": "ancestor_or_main"
+    },
+    {
+      "sha": "65dd1aba10f92d595a2d646888fa03f2b0986c16",
+      "ref": "refs/heads/tooling/numbers-pilot-scripture-navigation-01-04",
+      "object_type": "commit",
+      "ahead_behind_main": [
+        139,
+        1
+      ],
+      "ordered_parents": [
+        "245a0244fffffa51588e99605d53156429cf9b88"
+      ],
+      "subject": "Refine Numbers pilot Scripture navigation as an incomplete candidate",
+      "reachability": "retained_other_branch_work"
+    },
+    {
+      "sha": "fe4e410b89faf5182616017880c99a3a4f230ba0",
+      "ref": "refs/heads/visual-bible/01-genesis",
+      "object_type": "commit",
+      "ahead_behind_main": [
+        136,
+        2
+      ],
+      "ordered_parents": [
+        "4ebc535492569c82c07ab244790f2a98513c2086"
+      ],
+      "subject": "Preserve Genesis 5:6\u201317 viewing candidate and recovery evidence",
+      "reachability": "retained_other_branch_work"
+    },
+    {
+      "sha": "6a33da2585bac5bcfc4f312f2af7f71bfa387742",
+      "ref": "refs/heads/visual-bible/02-exodus",
+      "object_type": "commit",
+      "ahead_behind_main": [
+        137,
+        2
+      ],
+      "ordered_parents": [
+        "5986e68c7fc9f049da8cfcb77c6686b7ee63c7b9"
+      ],
+      "subject": "Record Exodus visual checkpoint and exact recovery gap",
+      "reachability": "retained_other_branch_work"
+    },
+    {
+      "sha": "f030af18721321b6ae28bea66e6760925206d0ff",
+      "ref": "refs/heads/visual-bible/03-leviticus",
+      "object_type": "commit",
+      "ahead_behind_main": [
+        137,
+        1
+      ],
+      "ordered_parents": [
+        "58611adb554a9f019bb5d9939a6bee2d27821c75"
+      ],
+      "subject": "Record Leviticus Visual Bible recovery and verified reading-map inventory",
+      "reachability": "retained_other_branch_work"
+    },
+    {
+      "sha": "d52dff8d2b8946dbfdb7183ae04335e6bdf7907d",
+      "ref": "refs/heads/visual-bible/04-numbers",
+      "object_type": "commit",
+      "ahead_behind_main": [
+        136,
+        2
+      ],
+      "ordered_parents": [
+        "72db802cf46f1e38dc8274b3ea344e171fd36044"
+      ],
+      "subject": "Record Numbers Visual Bible partial artwork handoff and recovery limits",
+      "reachability": "retained_other_branch_work"
+    },
+    {
+      "sha": "3e08cd942177269bb2c4f1927bed7f5117b96166",
+      "ref": "refs/heads/visual-bible/05-deuteronomy",
+      "object_type": "commit",
+      "ahead_behind_main": [
+        136,
+        2
+      ],
+      "ordered_parents": [
+        "698a16c14489cbf70b9434430130417a0280f476"
+      ],
+      "subject": "Record verified Deuteronomy batch 01 publication and private archive restore",
+      "reachability": "retained_other_branch_work"
+    },
+    {
+      "sha": "fc485cb97771868731d108150aee085178c0468a",
+      "ref": "refs/pull/1/head",
+      "object_type": "commit"
+    },
+    {
+      "sha": "2703ed040746afa0c29560fe75c3f587c54464de",
+      "ref": "refs/pull/10/head",
+      "object_type": "commit"
+    },
+    {
+      "sha": "9e0a92781eea42c096f28b22fdda57e7dfc31816",
+      "ref": "refs/pull/11/head",
+      "object_type": "commit"
+    },
+    {
+      "sha": "7c681bd089d3efa014f059b570e2c629f8cfa1cf",
+      "ref": "refs/pull/12/head",
+      "object_type": "commit"
+    },
+    {
+      "sha": "20391e5993233e21574ff4df4b5cdb078c4f253f",
+      "ref": "refs/pull/13/head",
+      "object_type": "commit"
+    },
+    {
+      "sha": "96e8b8d445391ebecd540149e3e836db49130133",
+      "ref": "refs/pull/14/head",
+      "object_type": "commit"
+    },
+    {
+      "sha": "920a67554cb252e09343f641d4892cafbc5133a3",
+      "ref": "refs/pull/15/head",
+      "object_type": "commit"
+    },
+    {
+      "sha": "e96bdb865ca50e3e9443f2a47a148e6651ffe945",
+      "ref": "refs/pull/16/head",
+      "object_type": "commit"
+    },
+    {
+      "sha": "37751ebba003a19c4d7471ce78722174062b1a96",
+      "ref": "refs/pull/17/head",
+      "object_type": "commit"
+    },
+    {
+      "sha": "2fc5e06f814ae41c993c2de2f39412d7e6f10ba2",
+      "ref": "refs/pull/18/head",
+      "object_type": "commit"
+    },
+    {
+      "sha": "d3effdf920949a73b845407d941260f527b3624d",
+      "ref": "refs/pull/19/head",
+      "object_type": "commit"
+    },
+    {
+      "sha": "2234e00ec48c9dd77e051ad3bc826fce22748272",
+      "ref": "refs/pull/2/head",
+      "object_type": "commit"
+    },
+    {
+      "sha": "336b3b1bf99d6def28af8ba0764c105378d25565",
+      "ref": "refs/pull/20/head",
+      "object_type": "commit"
+    },
+    {
+      "sha": "eaf54de69c0b5ba32b8cbc32bbfa98b0e0ea59ef",
+      "ref": "refs/pull/21/head",
+      "object_type": "commit"
+    },
+    {
+      "sha": "d91fe0713c557c0465b465bddb785ab78c256c59",
+      "ref": "refs/pull/3/head",
+      "object_type": "commit"
+    },
+    {
+      "sha": "23898990e1b4afa6c13a8c9d35b6adfae86b0df4",
+      "ref": "refs/pull/4/head",
+      "object_type": "commit"
+    },
+    {
+      "sha": "cf743a9aaf255922180472240d25d71dcfed70a4",
+      "ref": "refs/pull/5/head",
+      "object_type": "commit"
+    },
+    {
+      "sha": "7c194905e92c1c0fb4e895348d6768eb96f463b6",
+      "ref": "refs/pull/6/head",
+      "object_type": "commit"
+    },
+    {
+      "sha": "473c82bbf37a3d0d5670ea4eca6a51418a0dc345",
+      "ref": "refs/pull/7/head",
+      "object_type": "commit"
+    },
+    {
+      "sha": "0bb22f3fb3f418775dd25667a6da92e4214a0011",
+      "ref": "refs/pull/8/head",
+      "object_type": "commit"
+    },
+    {
+      "sha": "46b4121c78bd6b2988507c751a4e8a67ba3ae865",
+      "ref": "refs/pull/9/head",
+      "object_type": "commit"
+    },
+    {
+      "sha": "56433c805834a151bf970dae9e9d2596bd91df5a",
+      "ref": "refs/tags/v1.3.0",
+      "object_type": "commit"
+    },
+    {
+      "sha": "9de1d979154857b741279bcd55511ee9fa8fd272",
+      "ref": "refs/tags/v1.3.0-rebuild-2026-12-04",
+      "object_type": "commit"
+    }
+  ],
+  "scope": "Every advertised initial ref object inspected; all 44 branch heads include actual parents, subject, and ordered main-only/branch-only reachability counts. Retained other-branch work remains untouched."
+}

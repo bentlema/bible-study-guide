@@ -1,0 +1,359 @@
+{
+  "reviewer": "/root/content_review",
+  "date": "2026-12-09",
+  "scope": "All immutable artifacts in this completed content review package except this self-referential manifest. No author initial-validation files are duplicated here; they remain a separate preserved package.",
+  "file_count": 70,
+  "total_bytes": 2035451,
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 8953,
+      "sha256": "8f5b7e032c95ed233a764b3a8b6ac2732afc9a0daff7f669747f5a61f2a18ba1"
+    },
+    {
+      "path": "actual-scripture-reading-union.json",
+      "bytes": 125882,
+      "sha256": "25a1b1bbebd86f555ede45cdcee4553b40256472acf19975eedff0245eaa6d2c"
+    },
+    {
+      "path": "assigned-scripture.json",
+      "bytes": 25586,
+      "sha256": "5e3170892dc58e7b649249ef7893ff27f3b45fca7033d8c17deb77c5ef904e96"
+    },
+    {
+      "path": "author-source-claim-crosscheck.json",
+      "bytes": 1655,
+      "sha256": "7802170306414087ab4ba145699f4249d087974404ec1f1dfec2264d7fb3f638"
+    },
+    {
+      "path": "author-validator-citation-correction-diff.txt",
+      "bytes": 2530,
+      "sha256": "e7e299e54729ef5265fb5bf715abfaf461e5d73a4ef4bcd75133812c5d23c6a5"
+    },
+    {
+      "path": "baseline-handoff.txt",
+      "bytes": 36069,
+      "sha256": "aad877b2b62519934a1cca1f39fc1bb55aeb4595593b98df6d0cd2b23a62124b"
+    },
+    {
+      "path": "chapter-09-initial-identity.json",
+      "bytes": 259,
+      "sha256": "a2e2bfc1c2703eeef01a90e1342617237ad731dc4f753e90e9698c4544591d2e"
+    },
+    {
+      "path": "chapter-09-initial-review.json",
+      "bytes": 2580,
+      "sha256": "e90df4d1b0d705732d0c9f9f7fccfbf130299531e25da281e465f56bd3c74389"
+    },
+    {
+      "path": "chapter-09-supporting-reading.json",
+      "bytes": 11242,
+      "sha256": "4c357d2a80bbf76e97658ddc6493b7ee44caadc928f84b40dbe77255147f88a9"
+    },
+    {
+      "path": "chapter-10-initial-identity.json",
+      "bytes": 259,
+      "sha256": "1a2ebf84d69a80823f0a52a947eef650fde21d9de2393562f15e1bd74e1e0de9"
+    },
+    {
+      "path": "chapter-10-initial-review.json",
+      "bytes": 1327,
+      "sha256": "441a73885c225e8a56d860b0ef3f283e8d8e242508acd3790bda810277ea4940"
+    },
+    {
+      "path": "chapter-10-supporting-reading.json",
+      "bytes": 15109,
+      "sha256": "ad290389e9aec73e3f51e2ca8a6eaba385d4582bdb9b52c1dafc656b47bac557"
+    },
+    {
+      "path": "chapter-11-context-reading.json",
+      "bytes": 4291,
+      "sha256": "a3b4dafda5f3fc1be741046ccd0d572406600ba2b703ad8416f3d0cb0a745771"
+    },
+    {
+      "path": "chapter-11-initial-identity.json",
+      "bytes": 259,
+      "sha256": "643b0689c5ce16ff5130590524d3a51c8f987fa47c915906addf7f9b50471cba"
+    },
+    {
+      "path": "chapter-11-initial-review.json",
+      "bytes": 1907,
+      "sha256": "664abb97afae15b0b16af0eab2188e536b980a9ec74d28ab01ed7de398677833"
+    },
+    {
+      "path": "chapter-11-supporting-reading.json",
+      "bytes": 9710,
+      "sha256": "9a05abee5594dbda15b3bbc2d187478a4807899a302c4a7daa149d7e75664a64"
+    },
+    {
+      "path": "chapter-12-initial-identity.json",
+      "bytes": 259,
+      "sha256": "e889d002febfea3fcf2505a987083c72d5b89dc033afeb408618d789a8989c35"
+    },
+    {
+      "path": "chapter-12-initial-review.json",
+      "bytes": 2515,
+      "sha256": "9cdd32be69d3e039c3e9c3cc462fb7cb87726c492c92df4445e7521ed424d8a8"
+    },
+    {
+      "path": "chapter-12-supporting-reading.json",
+      "bytes": 10041,
+      "sha256": "bb3dfc24a404abebabba83327518f83f2924bfa53b9ede36aca7ea2fa48a2a5d"
+    },
+    {
+      "path": "corrected-manuscripts/10.md",
+      "bytes": 25988,
+      "sha256": "2f1eadda0752acf2097cfe3b62e5eaaf84019962e0fb25ccc17138080df5a370"
+    },
+    {
+      "path": "corrected-manuscripts/12.md",
+      "bytes": 33830,
+      "sha256": "8e0d766dd85852bd493768af85c790ecb810fc1ccb99adb2bb039ad8acc1e535"
+    },
+    {
+      "path": "corrected-whole-manuscript-reread.json",
+      "bytes": 1377,
+      "sha256": "ba36b5615c2a80e27467f69d945639b8bc295423d5520958c944105fae1d04b3"
+    },
+    {
+      "path": "corrections-pre-handoff-identities.json",
+      "bytes": 704,
+      "sha256": "cf25f193ed2cd8b4972010ee74274193cfc4ccb16daf3613545b48fa15af19b8"
+    },
+    {
+      "path": "final-candidate/docs/handoffs/10-2-samuel.md",
+      "bytes": 50076,
+      "sha256": "9691b6cae14329d7c63858b4ed39bafdb523f7b03a96ac776857809829989749"
+    },
+    {
+      "path": "final-candidate/source/2-samuel-chapters/09.md",
+      "bytes": 23653,
+      "sha256": "ec6e37b26d556c6d04db0260d0cf459fd0fc428315a0291c514e434572ef449f"
+    },
+    {
+      "path": "final-candidate/source/2-samuel-chapters/10.md",
+      "bytes": 25988,
+      "sha256": "2f1eadda0752acf2097cfe3b62e5eaaf84019962e0fb25ccc17138080df5a370"
+    },
+    {
+      "path": "final-candidate/source/2-samuel-chapters/11.md",
+      "bytes": 28497,
+      "sha256": "4b52ba2f95a7a71bd2b9e4ebeb1720211929441318a47bbad83356c1bc7ddd5a"
+    },
+    {
+      "path": "final-candidate/source/2-samuel-chapters/12.md",
+      "bytes": 33830,
+      "sha256": "8e0d766dd85852bd493768af85c790ecb810fc1ccb99adb2bb039ad8acc1e535"
+    },
+    {
+      "path": "final-candidate/source/data/2-samuel-audit-09-12.json",
+      "bytes": 39473,
+      "sha256": "012b215c43a038c465f03c2d83af147d4a2ac706f9b196282448d71f0ec35788"
+    },
+    {
+      "path": "final-candidate/source/data/artwork-plan-2-samuel-09-12.json",
+      "bytes": 8616,
+      "sha256": "8d9ccbf11b1da893d6f1a5b9b92eafdbbcb7afe07aad0fcbf13aae8d33c05ca5"
+    },
+    {
+      "path": "final-candidate/source/data/prophecy-2-samuel-09-12.json",
+      "bytes": 11557,
+      "sha256": "167ce92d1263caff112e0715e8be429c8e93dac57c736045c9c0ea9a96319299"
+    },
+    {
+      "path": "final-candidate/source/data/research-2-samuel-09-12.json",
+      "bytes": 6645,
+      "sha256": "718dfc22d349ae384d3dfd8331b95707453b34b64fc8343e7f50488d9d17551d"
+    },
+    {
+      "path": "final-candidate/source/data/visuals-2-samuel-09-12.json",
+      "bytes": 4731,
+      "sha256": "38eeac6f28435851b0b83b76ac43dfea3faacb3b35c803b485c087cae8406f30"
+    },
+    {
+      "path": "final-candidate-identities.json",
+      "bytes": 3440,
+      "sha256": "f450d36cbdeb8a9aeb073ddf224239df9cc3f5fa87013f3cee88dd8f66f24387"
+    },
+    {
+      "path": "final-citation-inventory-raw.json",
+      "bytes": 612285,
+      "sha256": "8d129e76e5d2f32e120f300119330e27a44f794fac8a32b21305332827183d99"
+    },
+    {
+      "path": "final-citation-inventory-raw.txt",
+      "bytes": 95443,
+      "sha256": "07f47ccff2166c0353b02ce51fadd02a9dc053c9860849350950fc13c0ea15d7"
+    },
+    {
+      "path": "final-citation-reading-coverage.json",
+      "bytes": 452880,
+      "sha256": "854f38fbadd61d5644e4b9dcc58b2e0b7a039b6206f60aebc86335646bcadf5a"
+    },
+    {
+      "path": "final-content-acceptance.json",
+      "bytes": 10502,
+      "sha256": "92b3ea8e2ad3c495a3eca26549c581ecc99e013987d7613121c06275898ae191"
+    },
+    {
+      "path": "final-content-validation-inputs.json",
+      "bytes": 7724,
+      "sha256": "da955d32b11ff731b72aa21c441db9f1564b9e613ad0aed8a50f744280b00d22"
+    },
+    {
+      "path": "final-correction-scripture-reading.json",
+      "bytes": 8243,
+      "sha256": "76be437ac3e9ec206e2b7c785d3038e4e1936c563b30c3d457ec7e45b3a57025"
+    },
+    {
+      "path": "final-handoff-prefix.txt",
+      "bytes": 14007,
+      "sha256": "55a5bccd515c1f071ff65a236f414925fdccd608af63eabe5ad934df802a3855"
+    },
+    {
+      "path": "final-handoff-review.json",
+      "bytes": 1548,
+      "sha256": "68954541fb783454e11f3d0b9806244eac2649110a50ba9aefb15d3b0c6cc06b"
+    },
+    {
+      "path": "finalize-review.py",
+      "bytes": 11414,
+      "sha256": "3283b6f0d52d0b2a6aba55b436aa27223dd7477296ca6ea314da0feba3a70c3b"
+    },
+    {
+      "path": "finding-001-correction-diff.txt",
+      "bytes": 2311,
+      "sha256": "7087923e7eb11b28c48d5d12f56b0fd16320155780e153033bb7ea2ea69c0b3f"
+    },
+    {
+      "path": "finding-001-original.json",
+      "bytes": 1748,
+      "sha256": "a2df05442c912688597042491dac4b8e97968ff1fa19ff164ee9505829f6a720"
+    },
+    {
+      "path": "finding-001-resolution.json",
+      "bytes": 928,
+      "sha256": "56b6fcf9b832b93b9d890e00b56f91b9a3b31acf725985fba7916601a73ad46e"
+    },
+    {
+      "path": "fragments-initial-identities.json",
+      "bytes": 1603,
+      "sha256": "e4673046a2353c7d8c4501ce72876ee7184bea771b363698d2d9fedbdbd1caef"
+    },
+    {
+      "path": "fragments-initial-review.json",
+      "bytes": 2588,
+      "sha256": "5be563fb6268dd78fc5e0dc8089d29ccb36f5be88e41647fe48caab55ecdc264"
+    },
+    {
+      "path": "initial-fragments/2-samuel-audit-09-12.json",
+      "bytes": 39473,
+      "sha256": "012b215c43a038c465f03c2d83af147d4a2ac706f9b196282448d71f0ec35788"
+    },
+    {
+      "path": "initial-fragments/artwork-plan-2-samuel-09-12.json",
+      "bytes": 8616,
+      "sha256": "8d9ccbf11b1da893d6f1a5b9b92eafdbbcb7afe07aad0fcbf13aae8d33c05ca5"
+    },
+    {
+      "path": "initial-fragments/prophecy-2-samuel-09-12.json",
+      "bytes": 11557,
+      "sha256": "167ce92d1263caff112e0715e8be429c8e93dac57c736045c9c0ea9a96319299"
+    },
+    {
+      "path": "initial-fragments/research-2-samuel-09-12.json",
+      "bytes": 6645,
+      "sha256": "718dfc22d349ae384d3dfd8331b95707453b34b64fc8343e7f50488d9d17551d"
+    },
+    {
+      "path": "initial-fragments/visuals-2-samuel-09-12.json",
+      "bytes": 4731,
+      "sha256": "38eeac6f28435851b0b83b76ac43dfea3faacb3b35c803b485c087cae8406f30"
+    },
+    {
+      "path": "initial-manuscripts/09.md",
+      "bytes": 23653,
+      "sha256": "ec6e37b26d556c6d04db0260d0cf459fd0fc428315a0291c514e434572ef449f"
+    },
+    {
+      "path": "initial-manuscripts/10.md",
+      "bytes": 25990,
+      "sha256": "5e4ebe53fd5fef6362ded0c7db6d508a7118c790a94a9b2bc72d31d8dc7e0663"
+    },
+    {
+      "path": "initial-manuscripts/11.md",
+      "bytes": 28497,
+      "sha256": "4b52ba2f95a7a71bd2b9e4ebeb1720211929441318a47bbad83356c1bc7ddd5a"
+    },
+    {
+      "path": "initial-manuscripts/12.md",
+      "bytes": 33835,
+      "sha256": "c9c1650fa4cf3f301828a2676cc6515b5be1edae0383ef822e1fc1784a75c1c3"
+    },
+    {
+      "path": "inventory-references.mjs",
+      "bytes": 3392,
+      "sha256": "e2adf8c149fd8ac7deacb4dfb76ac02cded1deb768e75b0ce2db0c03e46ff204"
+    },
+    {
+      "path": "john-18-counterfactual-reading.json",
+      "bytes": 2943,
+      "sha256": "558fa021f9d166b03f5a9e44ddf3c3d40d60d00ee78b4b24323642275aad23fa"
+    },
+    {
+      "path": "preparatory-scripture-a.json",
+      "bytes": 19607,
+      "sha256": "4fef6f197ae763fccc70138179e8156b03e974655eb509340e83294ddb770d26"
+    },
+    {
+      "path": "preparatory-scripture-b.json",
+      "bytes": 20606,
+      "sha256": "85c12e585029e85a40f16c7a3374a126f677dfcd48552fd62339e387d7b3dfa5"
+    },
+    {
+      "path": "read-scripture.mjs",
+      "bytes": 2241,
+      "sha256": "3b7a7035bb21081434cbe98d037df5cb1666a923c24858418401c5d5b47ac3a6"
+    },
+    {
+      "path": "reconcile-reading.py",
+      "bytes": 4272,
+      "sha256": "87878060eddbe39ba78cd0083803d54ff4150a4da325abec264e13ad28a7170f"
+    },
+    {
+      "path": "reviewer-ownership.json",
+      "bytes": 1009,
+      "sha256": "ff8b417e4ac8864ca860da2146c4ed32eddf24efe6cea17f1443cd6b735c94bf"
+    },
+    {
+      "path": "startup-reading.json",
+      "bytes": 1544,
+      "sha256": "62123335c49001d6e7986d0842ab3263808776a212cacb0c797f968d300d9424"
+    },
+    {
+      "path": "validation-final/execution.json",
+      "bytes": 1168,
+      "sha256": "8e8550ee395845b387fa05da3470fb83ef7aeffbf477a194ddd2fb3e9dde9360"
+    },
+    {
+      "path": "validation-final/inputs-before.json",
+      "bytes": 4440,
+      "sha256": "b2e752052e1799be2cf5a2320f4d2e8d2f99c9edf8ec084fe845520dbc8bddb2"
+    },
+    {
+      "path": "validation-final/pilot-2-samuel-9-12.json",
+      "bytes": 4585,
+      "sha256": "4e2ab31c1b2a8f74498bdc962b531abe891f779121d7ca35dd22f8e1595cd617"
+    },
+    {
+      "path": "validation-final/stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "validation-final/stdout.txt",
+      "bytes": 4585,
+      "sha256": "4e2ab31c1b2a8f74498bdc962b531abe891f779121d7ca35dd22f8e1595cd617"
+    }
+  ]
+}

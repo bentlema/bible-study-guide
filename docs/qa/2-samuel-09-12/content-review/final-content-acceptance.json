@@ -1,0 +1,236 @@
+{
+  "schema_version": 1,
+  "decision": "ACCEPTED_FOR_2_SAMUEL_09_12_SOURCE_CONTENT_AND_FOCUSED_STRUCTURAL_VALIDATION",
+  "date": "2026-12-09",
+  "timezone": "America/Boise",
+  "reviewer": "/root/content_review",
+  "reviewer_role": "Independent substantive content reviewer; no manuscript authorship, implementation, coordination or publication ownership",
+  "author": "/root/book_author",
+  "coordinator": "/root",
+  "implementation_publication_evidence_reviewer": "/root/implementation_review",
+  "starting_commit": "f1b710508874af1ccbd6a901980f2ae924f88699",
+  "starting_tree": "908b0ceed4534ce1a0d3d586dcf11a55951f61ed",
+  "accepted_local_source_commit": "a83fc7c19a19fed52ad6b24bb5fdc0c72f3d3823",
+  "accepted_source_tree": "1854273372e0a2b5a4c79bf269a0db952b22aa3c",
+  "published_mapping_scope": "Coordinator and independent implementation reviewer establish the remote commit/ordered-parent/complete-tree mapping separately. This receipt accepts the exact editorial blobs and input identities below, not an uninspected publication claim.",
+  "owned_review_paths": "New artifacts in content-review-2-samuel-09-12 for deliberate coordinator import; no manuscript edits by reviewer",
+  "accepted_editorial_file_count": 10,
+  "accepted_editorial_files": [
+    {
+      "path": "source/2-samuel-chapters/09.md",
+      "bytes": 23653,
+      "sha256": "ec6e37b26d556c6d04db0260d0cf459fd0fc428315a0291c514e434572ef449f",
+      "git_blob": "0e39b445c7cbb6b4abb11d0cd03621d6ead906e8",
+      "snapshot": "final-candidate/source/2-samuel-chapters/09.md"
+    },
+    {
+      "path": "source/2-samuel-chapters/10.md",
+      "bytes": 25988,
+      "sha256": "2f1eadda0752acf2097cfe3b62e5eaaf84019962e0fb25ccc17138080df5a370",
+      "git_blob": "d9826d4d06ff82f67da2a949d7d395a27fda194c",
+      "snapshot": "final-candidate/source/2-samuel-chapters/10.md"
+    },
+    {
+      "path": "source/2-samuel-chapters/11.md",
+      "bytes": 28497,
+      "sha256": "4b52ba2f95a7a71bd2b9e4ebeb1720211929441318a47bbad83356c1bc7ddd5a",
+      "git_blob": "151c842720f13ce4d7eb402a9330da2cd6bf5548",
+      "snapshot": "final-candidate/source/2-samuel-chapters/11.md"
+    },
+    {
+      "path": "source/2-samuel-chapters/12.md",
+      "bytes": 33830,
+      "sha256": "8e0d766dd85852bd493768af85c790ecb810fc1ccb99adb2bb039ad8acc1e535",
+      "git_blob": "ea364dcc7c10b5639e17e56f21304927a2a3a9e4",
+      "snapshot": "final-candidate/source/2-samuel-chapters/12.md"
+    },
+    {
+      "path": "source/data/2-samuel-audit-09-12.json",
+      "bytes": 39473,
+      "sha256": "012b215c43a038c465f03c2d83af147d4a2ac706f9b196282448d71f0ec35788",
+      "git_blob": "169fb871a5fbdd919e642ef7083c064bc02a1b3f",
+      "snapshot": "final-candidate/source/data/2-samuel-audit-09-12.json"
+    },
+    {
+      "path": "source/data/research-2-samuel-09-12.json",
+      "bytes": 6645,
+      "sha256": "718dfc22d349ae384d3dfd8331b95707453b34b64fc8343e7f50488d9d17551d",
+      "git_blob": "0b2e7adee32189e86f3563440a6f9f83742e3c75",
+      "snapshot": "final-candidate/source/data/research-2-samuel-09-12.json"
+    },
+    {
+      "path": "source/data/prophecy-2-samuel-09-12.json",
+      "bytes": 11557,
+      "sha256": "167ce92d1263caff112e0715e8be429c8e93dac57c736045c9c0ea9a96319299",
+      "git_blob": "963b33e691b728ded9cecbdcbc239825e72eb67b",
+      "snapshot": "final-candidate/source/data/prophecy-2-samuel-09-12.json"
+    },
+    {
+      "path": "source/data/artwork-plan-2-samuel-09-12.json",
+      "bytes": 8616,
+      "sha256": "8d9ccbf11b1da893d6f1a5b9b92eafdbbcb7afe07aad0fcbf13aae8d33c05ca5",
+      "git_blob": "547ff0561c2743a1452395503774a11dfc7a0db9",
+      "snapshot": "final-candidate/source/data/artwork-plan-2-samuel-09-12.json"
+    },
+    {
+      "path": "source/data/visuals-2-samuel-09-12.json",
+      "bytes": 4731,
+      "sha256": "38eeac6f28435851b0b83b76ac43dfea3faacb3b35c803b485c087cae8406f30",
+      "git_blob": "ef0a8b79e5e2049219e63b8b4f08321498bc4440",
+      "snapshot": "final-candidate/source/data/visuals-2-samuel-09-12.json"
+    },
+    {
+      "path": "docs/handoffs/10-2-samuel.md",
+      "bytes": 50076,
+      "sha256": "9691b6cae14329d7c63858b4ed39bafdb523f7b03a96ac776857809829989749",
+      "git_blob": "8d8e3e85ee42c61721febf5caa9bab9b95784641",
+      "snapshot": "final-candidate/docs/handoffs/10-2-samuel.md"
+    }
+  ],
+  "chapters": [
+    {
+      "chapter": 9,
+      "path": "source/2-samuel-chapters/09.md",
+      "verse_count": 13,
+      "complete_markdown_whitespace_words": 3698,
+      "reading_map_rows": 7,
+      "study_questions": 8,
+      "entire_manuscript_personally_read": true,
+      "corrected_whole_manuscript_reread": false
+    },
+    {
+      "chapter": 10,
+      "path": "source/2-samuel-chapters/10.md",
+      "verse_count": 19,
+      "complete_markdown_whitespace_words": 4000,
+      "reading_map_rows": 8,
+      "study_questions": 8,
+      "entire_manuscript_personally_read": true,
+      "corrected_whole_manuscript_reread": true
+    },
+    {
+      "chapter": 11,
+      "path": "source/2-samuel-chapters/11.md",
+      "verse_count": 27,
+      "complete_markdown_whitespace_words": 4576,
+      "reading_map_rows": 9,
+      "study_questions": 8,
+      "entire_manuscript_personally_read": true,
+      "corrected_whole_manuscript_reread": false
+    },
+    {
+      "chapter": 12,
+      "path": "source/2-samuel-chapters/12.md",
+      "verse_count": 31,
+      "complete_markdown_whitespace_words": 5385,
+      "reading_map_rows": 11,
+      "study_questions": 8,
+      "entire_manuscript_personally_read": true,
+      "corrected_whole_manuscript_reread": true
+    }
+  ],
+  "totals": {
+    "chapters": 4,
+    "verses": 90,
+    "complete_markdown_whitespace_words": 17659,
+    "reading_map_rows": 35,
+    "study_questions": 32,
+    "local_register_proposals": 10,
+    "planned_paintings": 4,
+    "planned_charts": 4
+  },
+  "actual_substantive_review": {
+    "complete_manuscripts_read": true,
+    "all_five_fragments_read_in_full": true,
+    "complete_handoff_read": true,
+    "all_cited_and_declared_scripture_read": true,
+    "cited_unique_verses": 360,
+    "assigned_verses": 90,
+    "supporting_verses": 270,
+    "personally_read_unique_verses": 399,
+    "additional_context_verses": 39,
+    "missing_cited_verses": [],
+    "citation_scope_record": "final-citation-reading-coverage.json",
+    "source_claim_crosscheck": "author-source-claim-crosscheck.json",
+    "original_and_corrected_versions_preserved": true,
+    "method": "Direct reading of the complete prose, maps, questions, all fragment fields, full handoff and actual KJV text; interpretive claims were checked in their cited contexts. Mechanical extraction and structural validation are separate aids, not substitutes for reading."
+  },
+  "findings": {
+    "original_substantive_finding_count": 1,
+    "minor_findings_resolved": 1,
+    "open_substantive_findings": 0,
+    "finding_001": {
+      "id": "2SAM-09-12-CONTENT-001",
+      "original_record": "finding-001-original.json",
+      "original_resolution": "finding-001-resolution.json",
+      "later_whole_file_reread": "corrected-whole-manuscript-reread.json",
+      "status": "RESOLVED",
+      "meaning": "John18:36 conditional retained instead of an unqualified past-tense report about all servants."
+    },
+    "separate_author_initial_structural_issue": {
+      "status": "RESOLVED",
+      "original_evidence_directory": "author-evidence-2-samuel-09-12/validation-initial",
+      "correction_commit": "db7e4dfbbf13a40b13646cee3a8af7c04955501a",
+      "independent_diff_and_whole_file_review": "corrected-whole-manuscript-reread.json",
+      "final_unchanged_validator": "PASS",
+      "meaning": "Same three chapter12 references use supported semicolon separators; original FAIL and original file/input versions remain evidence."
+    }
+  },
+  "focused_validation": {
+    "execution": "validation-final/execution.json",
+    "report": "validation-final/pilot-2-samuel-9-12.json",
+    "status": "PASS",
+    "exit_code": 0,
+    "expected_verses": 90,
+    "mapped_verses": 90,
+    "audited_verses": 90,
+    "reference_strings_checked": 539,
+    "issues": [],
+    "errors": [],
+    "node_version": "v24.22.3",
+    "validator_resolver_parser_unchanged_from_start": true,
+    "reported_input_count": 16,
+    "actual_validator_input_count": 18,
+    "content_validation_union_count": 19,
+    "input_binding": "final-content-validation-inputs.json",
+    "original_pending_labels_preserved": true,
+    "interpretation": "The generic report retains independent_editorial_review pending. This separate exact-file substantive receipt satisfies that content gate for this range; all other uncompleted gates remain separate."
+  },
+  "preservation": {
+    "only_ten_owned_editorial_paths_changed_from_start": true,
+    "changed_paths": [
+      "docs/handoffs/10-2-samuel.md",
+      "source/2-samuel-chapters/09.md",
+      "source/2-samuel-chapters/10.md",
+      "source/2-samuel-chapters/11.md",
+      "source/2-samuel-chapters/12.md",
+      "source/data/2-samuel-audit-09-12.json",
+      "source/data/artwork-plan-2-samuel-09-12.json",
+      "source/data/prophecy-2-samuel-09-12.json",
+      "source/data/research-2-samuel-09-12.json",
+      "source/data/visuals-2-samuel-09-12.json"
+    ],
+    "complete_prior_handoff_is_exact_suffix": true,
+    "accepted_1_samuel_and_2_samuel_01_08_bytes_unchanged": true,
+    "immutable_kjv_sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5",
+    "canonical_register_artwork_fonts_svgs_scripts_styles_and_previous_evidence_unchanged_in_author_candidate": true
+  },
+  "gates_for_new_range_at_this_source_receipt": {
+    "source_content_accepted": true,
+    "focused_structural_validation_passed": true,
+    "reader_runtime_accepted": false,
+    "milestone_complete": false,
+    "teacher_series_comparison_completed": false,
+    "new_artwork_or_svg_accepted": false,
+    "canonical_register_integration_accepted": false,
+    "illustrated_pdf_release_completed": false,
+    "private_second_copy_restore_completed": false
+  },
+  "limitations": [
+    "Agent substantive review, not a claim of human or owner review.",
+    "No browser runtime, screenshot, working-reader implementation or publication acceptance is asserted by this role.",
+    "No preceding accepted milestone is reopened; original reports and historical pending labels remain unchanged.",
+    "Later cited Scripture supplies context only. No chapter13 or later manuscript is begun.",
+    "Illustrated-release registration remains a separate117-study gate."
+  ]
+}
