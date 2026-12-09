@@ -1,0 +1,405 @@
+{
+  "schema": 1,
+  "reviewer": "/root/implementation_review",
+  "role": "independent publication identity and preservation review; not substantive content acceptance",
+  "reviewed_utc": "2026-12-09T14:22:11.139687+00:00",
+  "status": "PASS_SOURCE_PUBLICATION_IDENTITY_AND_PRESERVATION",
+  "starting_main": "d7c1d5a0aedb266734b08cc573d65a3f47197a37",
+  "actual_branch": "refs/heads/book/2-samuel-05-08",
+  "actual_head": "8342058311a9c84a2572171a37e84a566e5279fc",
+  "actual_tree": "fb66b0e85a1c459b940b08b09b1366f676668260",
+  "ordered_parents": [
+    "a583be5133ed2b8a47aaae71059de5cfba6e0079"
+  ],
+  "local_source_candidate": "27078008a3ee49231fcadaf75aa7c88121107834",
+  "checkout": "/workspace/scratch/bee9e653baae/implementation-review/published-source",
+  "clean_before_and_after": true,
+  "source_commits_verified": [
+    {
+      "published": "b560fb99e7a4cd2c7634a7efb1e6cea3d2267804",
+      "local_commit": "da2d234261b74dae0a6c956dbd83d36704a6ee7b",
+      "tree": "75042269a684fce0263198f8c6397e56955e87a4",
+      "ordered_parents": [
+        "d7c1d5a0aedb266734b08cc573d65a3f47197a37"
+      ],
+      "api_git_local_tree_exact": true,
+      "commit_object_sha256": "e502c1e09700e84d2027e55a436195d933c0090cef205a4b38ee44f006338595",
+      "mapped_delta_files_exact": 1
+    },
+    {
+      "published": "ebcdbf6c0ccbd59cfe8026632ba57582db7d17c9",
+      "local_commit": "cce4e6fc22b72bc10d1bed15b4ef50c343f7ceec",
+      "tree": "9746976ea5e26967d725bf67d67d0cf831b696ac",
+      "ordered_parents": [
+        "b560fb99e7a4cd2c7634a7efb1e6cea3d2267804"
+      ],
+      "api_git_local_tree_exact": true,
+      "commit_object_sha256": "473d5d31175e7bd8463e3ea2e8ee6d5f8d934a5e51a81654a474d4a2217aa2b0",
+      "mapped_delta_files_exact": 1
+    },
+    {
+      "published": "79825f7f3c893215eee74a068f5cc516d0ce1f01",
+      "local_commit": "d1b0485d84715a2c2bee649211760c201f3b4207",
+      "tree": "b1519c2cc8aec02790714e77bc12ce36fa2ce62c",
+      "ordered_parents": [
+        "ebcdbf6c0ccbd59cfe8026632ba57582db7d17c9"
+      ],
+      "api_git_local_tree_exact": true,
+      "commit_object_sha256": "0f83d0f0369d15f035187beb4b7ed07a2478a7cf99dea548991a646e1cc3a9fe",
+      "mapped_delta_files_exact": 1
+    },
+    {
+      "published": "97eb2ae87afbeb385a8935659cc260927df3108b",
+      "local_commit": "82efdd6e2ed8efef9ff9752574e573d18ea5a4d3",
+      "tree": "ca422ce968056891433a97a5a97fdabe14721841",
+      "ordered_parents": [
+        "79825f7f3c893215eee74a068f5cc516d0ce1f01"
+      ],
+      "api_git_local_tree_exact": true,
+      "commit_object_sha256": "d964d3489df40aaaaea81a23e2bc36f2576ab75909a235c2c2b0ad7fa7dc5c5b",
+      "mapped_delta_files_exact": 1
+    },
+    {
+      "published": "2e1e4e338ad5724b1b17a6233e560a564797719e",
+      "local_commit": "dd86e048331b9e0ffb8fb32abb40c4b892f99059",
+      "tree": "fd73a0c37df4103d3e751989f76992f153592f74",
+      "ordered_parents": [
+        "97eb2ae87afbeb385a8935659cc260927df3108b"
+      ],
+      "api_git_local_tree_exact": true,
+      "commit_object_sha256": "f7a9c73b5be921ce9385aa90803f2d23b60f80147542a7e5c67d7bbf5decf012",
+      "mapped_delta_files_exact": 1
+    },
+    {
+      "published": "0ce95f741d08630992a5917612de2c7d75ce07b6",
+      "local_commit": "9b2788bf20dd8978307403a3b2f780bcc0dc63a1",
+      "tree": "9d0b483060cdf4aa5dde918d42fd0c9b3257616f",
+      "ordered_parents": [
+        "2e1e4e338ad5724b1b17a6233e560a564797719e"
+      ],
+      "api_git_local_tree_exact": true,
+      "commit_object_sha256": "74eb8d687b01ee46da38ea5be7e8f47ad0a0f17995c17387a9479fd0031644c5",
+      "mapped_delta_files_exact": 1
+    },
+    {
+      "published": "83d43e1cf1cb2ba7496537e2ce69f3451fad7353",
+      "local_commit": "9fcb2717ce11c66753eeb635044dbcf4111ff973",
+      "tree": "9adcbed8f721526f70dae7ee3a2603c0d3725b1d",
+      "ordered_parents": [
+        "0ce95f741d08630992a5917612de2c7d75ce07b6"
+      ],
+      "api_git_local_tree_exact": true,
+      "commit_object_sha256": "313bb0d332eb5cefd08b93ce87aa5a091d1305a01a496cd7a2d36108ccad0f18",
+      "mapped_delta_files_exact": 1
+    },
+    {
+      "published": "a583be5133ed2b8a47aaae71059de5cfba6e0079",
+      "local_commit": "e144ef54d4eb37d414e353b3df28a23f059efb31",
+      "tree": "96c3bc94028ba06aa8a0a74eef5912caeda3777f",
+      "ordered_parents": [
+        "83d43e1cf1cb2ba7496537e2ce69f3451fad7353"
+      ],
+      "api_git_local_tree_exact": true,
+      "commit_object_sha256": "d1a5198917c75c9d72fe249aaa5015e3f4feab9bf61192d6ebd2b2e40e22d9e6",
+      "mapped_delta_files_exact": 1
+    },
+    {
+      "published": "8342058311a9c84a2572171a37e84a566e5279fc",
+      "local_commit": "27078008a3ee49231fcadaf75aa7c88121107834",
+      "tree": "fb66b0e85a1c459b940b08b09b1366f676668260",
+      "ordered_parents": [
+        "a583be5133ed2b8a47aaae71059de5cfba6e0079"
+      ],
+      "api_git_local_tree_exact": true,
+      "commit_object_sha256": "cd0195d2f4b4c59f8a9e12cbad7867a1d25be164e55b246d5fe9b89a7500e333",
+      "mapped_delta_files_exact": 6
+    }
+  ],
+  "complete_tree_entries": 2702,
+  "complete_tree_api_git_exact": true,
+  "all_published_files": 2528,
+  "all_published_bytes": 359663945,
+  "all_files_raw_git_disk_bytes_and_mode_exact": true,
+  "all_git_tree_blob_hashes_recomputed": true,
+  "final_editorial_files": [
+    {
+      "path": "source/2-samuel-chapters/05.md",
+      "bytes": 22535,
+      "sha256": "fb1de11ad7ea68ebe419862faed230b7583878bcce1287cf0c7b7993c7af1055",
+      "git_blob": "ff088cd2353b724b5ef7447f5494b96876428a07",
+      "published_identity_exact": true
+    },
+    {
+      "path": "source/2-samuel-chapters/06.md",
+      "bytes": 23633,
+      "sha256": "c811d77309cf0dbfcb77d97d1dd0eb76a99941b2e106e5c7de4baea3ae8ddf8c",
+      "git_blob": "bc465237ee9219ff011afb242e13160c39a2c069",
+      "published_identity_exact": true
+    },
+    {
+      "path": "source/2-samuel-chapters/07.md",
+      "bytes": 29558,
+      "sha256": "7f78ca9e8ef6ad24fc16e7d3216900208a18bc836024697da2b6f715363196af",
+      "git_blob": "369453c041bd822803a6bc0843e9e7c99d9d46ba",
+      "published_identity_exact": true
+    },
+    {
+      "path": "source/2-samuel-chapters/08.md",
+      "bytes": 25392,
+      "sha256": "f6efd6348fdaec3e62f8c3d052c036959bee83b987af0f658e258df4ac9f7b30",
+      "git_blob": "52f43d26f7a606d007974aeb4c252f9c77821bc7",
+      "published_identity_exact": true
+    },
+    {
+      "path": "source/data/research-2-samuel-05-08.json",
+      "bytes": 6584,
+      "sha256": "d86fb202b1cb3716c7f9fce55887b48e594f8edbb293181fb7fb5ed798527a5c",
+      "git_blob": "d4f959a78882e5c3cbac8b2a3969e1b03010c154",
+      "published_identity_exact": true
+    },
+    {
+      "path": "source/data/prophecy-2-samuel-05-08.json",
+      "bytes": 16501,
+      "sha256": "4d182767b935a8cc4148d6a8b0e006fc0baced8a8aa9fb84c1fce5e181797659",
+      "git_blob": "c99c774b69ab9bb40a477a36b2c8d3b49a3c31af",
+      "published_identity_exact": true
+    },
+    {
+      "path": "source/data/artwork-plan-2-samuel-05-08.json",
+      "bytes": 10071,
+      "sha256": "f7d8aa6ace6b3416b02edcf86106663669c4595ff0f845da647051ddf13a504a",
+      "git_blob": "e8f83f5711c6f68eb14363076a88ae548e2d1033",
+      "published_identity_exact": true
+    },
+    {
+      "path": "source/data/visuals-2-samuel-05-08.json",
+      "bytes": 5209,
+      "sha256": "cf0dda695a6fc3d0c7dabbc0b7183a2c50cdd4dbc6d64fc6e84cfb33f396da32",
+      "git_blob": "5421dce02104bfe858cf7931464fdb9ef2b26967",
+      "published_identity_exact": true
+    },
+    {
+      "path": "source/data/2-samuel-audit-05-08.json",
+      "bytes": 41494,
+      "sha256": "4f95eff70925c8f878ccc16a73cbc2246eb666376942ad76633719cef53f2c61",
+      "git_blob": "e4e2e323af06d5e8776da29e9bdd31b01f593b12",
+      "published_identity_exact": true
+    },
+    {
+      "path": "docs/handoffs/10-2-samuel.md",
+      "bytes": 36069,
+      "sha256": "aad877b2b62519934a1cca1f39fc1bb55aeb4595593b98df6d0cd2b23a62124b",
+      "git_blob": "d541d8fb7d0eb0e2961de0cd0a83d61f698b9720",
+      "published_identity_exact": true
+    }
+  ],
+  "baseline_preservation": {
+    "baseline_head": "d7c1d5a0aedb266734b08cc573d65a3f47197a37",
+    "baseline_tree": "d404756c213b7434fe916d6fbe2b6aff3b429ad5",
+    "baseline_files": 2519,
+    "unchanged_files": 2518,
+    "changed_paths": [
+      "docs/handoffs/10-2-samuel.md"
+    ],
+    "added_paths": [
+      "source/2-samuel-chapters/05.md",
+      "source/2-samuel-chapters/06.md",
+      "source/2-samuel-chapters/07.md",
+      "source/2-samuel-chapters/08.md",
+      "source/data/2-samuel-audit-05-08.json",
+      "source/data/artwork-plan-2-samuel-05-08.json",
+      "source/data/prophecy-2-samuel-05-08.json",
+      "source/data/research-2-samuel-05-08.json",
+      "source/data/visuals-2-samuel-05-08.json"
+    ],
+    "deleted_paths": [],
+    "whole_prior_suffixes": [
+      {
+        "path": "docs/handoffs/10-2-samuel.md",
+        "prior_bytes": 22486,
+        "prior_sha256": "b3c092b94f1782d93a5ae6b7fdac2d9a072c09291de7304e609f8b8924abde14",
+        "exact_suffix": true
+      }
+    ]
+  },
+  "historical_book_handoff": {
+    "path": "docs/handoffs/10-2-samuel.md",
+    "bytes": 22486,
+    "sha256": "b3c092b94f1782d93a5ae6b7fdac2d9a072c09291de7304e609f8b8924abde14",
+    "whole_exact_suffix": true
+  },
+  "immutable_scripture": {
+    "path": "source/data/TEXT-PCE.txt",
+    "mode": "100644",
+    "git_blob": "6d599524ddd617893056b37e66894ac87430d06d",
+    "bytes": 4492936,
+    "sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5",
+    "raw_git_and_disk_exact": true
+  },
+  "author_validation_input_identity_binding_only": [
+    {
+      "path": "assets/kjv-data.js",
+      "bytes": 4409101,
+      "sha256": "bb35796b232a41e23c8e323092873a45889063383ce5d44ebc70a34d4b20e26d",
+      "published_identity_exact": true
+    },
+    {
+      "path": "source/2-samuel-chapters/05.md",
+      "bytes": 22535,
+      "sha256": "fb1de11ad7ea68ebe419862faed230b7583878bcce1287cf0c7b7993c7af1055",
+      "published_identity_exact": true
+    },
+    {
+      "path": "source/2-samuel-chapters/06.md",
+      "bytes": 23633,
+      "sha256": "c811d77309cf0dbfcb77d97d1dd0eb76a99941b2e106e5c7de4baea3ae8ddf8c",
+      "published_identity_exact": true
+    },
+    {
+      "path": "source/2-samuel-chapters/07.md",
+      "bytes": 29558,
+      "sha256": "7f78ca9e8ef6ad24fc16e7d3216900208a18bc836024697da2b6f715363196af",
+      "published_identity_exact": true
+    },
+    {
+      "path": "source/2-samuel-chapters/08.md",
+      "bytes": 25392,
+      "sha256": "f6efd6348fdaec3e62f8c3d052c036959bee83b987af0f658e258df4ac9f7b30",
+      "published_identity_exact": true
+    },
+    {
+      "path": "source/data/2-samuel-audit-01-04.json",
+      "bytes": 34441,
+      "sha256": "173c6e799e0f2a72ae3efef03f47ed21e7bf2a8ef976fa712268fee6f521c5ff",
+      "published_identity_exact": true
+    },
+    {
+      "path": "source/data/2-samuel-audit-05-08.json",
+      "bytes": 41494,
+      "sha256": "4f95eff70925c8f878ccc16a73cbc2246eb666376942ad76633719cef53f2c61",
+      "published_identity_exact": true
+    },
+    {
+      "path": "source/data/artwork-plan-2-samuel-05-08.json",
+      "bytes": 10071,
+      "sha256": "f7d8aa6ace6b3416b02edcf86106663669c4595ff0f845da647051ddf13a504a",
+      "published_identity_exact": true
+    },
+    {
+      "path": "source/data/artwork-plan.json",
+      "bytes": 239558,
+      "sha256": "8687f3670baa028c4d5020f2a1ba8153bd6ec785e0e05000d0d58a344f850267",
+      "published_identity_exact": true
+    },
+    {
+      "path": "source/data/prophecy-2-samuel-05-08.json",
+      "bytes": 16501,
+      "sha256": "4d182767b935a8cc4148d6a8b0e006fc0baced8a8aa9fb84c1fce5e181797659",
+      "published_identity_exact": true
+    },
+    {
+      "path": "source/data/prophecy-register.json",
+      "bytes": 723860,
+      "sha256": "8957f1ad1c238a739ace157d789e3fb7c3d1f96beb53439584f3f0b8c80695c6",
+      "published_identity_exact": true
+    },
+    {
+      "path": "source/data/research-2-samuel-05-08.json",
+      "bytes": 6584,
+      "sha256": "d86fb202b1cb3716c7f9fce55887b48e594f8edbb293181fb7fb5ed798527a5c",
+      "published_identity_exact": true
+    },
+    {
+      "path": "source/data/TEXT-PCE.txt",
+      "bytes": 4492936,
+      "sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5",
+      "published_identity_exact": true
+    },
+    {
+      "path": "source/data/visuals-2-samuel-05-08.json",
+      "bytes": 5209,
+      "sha256": "cf0dda695a6fc3d0c7dabbc0b7183a2c50cdd4dbc6d64fc6e84cfb33f396da32",
+      "published_identity_exact": true
+    },
+    {
+      "path": "validator:assets/app.js",
+      "bytes": 7180,
+      "sha256": "d1272a6f1bf2013af78d3c5514268b4c5cac4285f84e3f878beb4ae9e731068c",
+      "published_identity_exact": true
+    }
+  ],
+  "unchanged_validator_implementation_bound": [
+    {
+      "path": "source/scripts/validate-pilot.mjs",
+      "bytes": 35160,
+      "sha256": "7570968a9635ed95c0386bcca1116672a3a670a9329fc4019c3267b072928c62",
+      "unchanged_from_starting_main": true
+    },
+    {
+      "path": "source/scripts/scripture.mjs",
+      "bytes": 1112,
+      "sha256": "d090114eecbec53138aaa3924ea74702c20856df59f349ff10689c2d0e6cf6b9",
+      "unchanged_from_starting_main": true
+    },
+    {
+      "path": "assets/app.js",
+      "bytes": 7180,
+      "sha256": "d1272a6f1bf2013af78d3c5514268b4c5cac4285f84e3f878beb4ae9e731068c",
+      "unchanged_from_starting_main": true
+    }
+  ],
+  "validation_execution_by_this_review": false,
+  "substantive_content_acceptance_by_this_review": false,
+  "browser_execution_by_this_review": false,
+  "runtime_acceptance": false,
+  "new_range_milestone_acceptance": false,
+  "findings": [],
+  "inputs": [
+    {
+      "path": "/workspace/scratch/bee9e653baae/implementation-review/publication/source-ref.json",
+      "bytes": 1525,
+      "sha256": "0321b95980fa68c408c869f8547f6961b23664157d5a55a1cf3d04edbc81bf73"
+    },
+    {
+      "path": "/workspace/scratch/bee9e653baae/implementation-review/publication/source-commit.json",
+      "bytes": 3346,
+      "sha256": "387a2838818ab6abbf864819e793199f4f55cdf73cc388ff65015f6ee8cab458"
+    },
+    {
+      "path": "/workspace/scratch/bee9e653baae/implementation-review/publication/source-ancestor-api-commits.json",
+      "bytes": 28017,
+      "sha256": "6dcd9f19d2a18a6f0f54ff844789c2d006a21d08a082b3b7b2f9e27ccc9a4109"
+    },
+    {
+      "path": "/workspace/scratch/bee9e653baae/implementation-review/publication/source-tree.json",
+      "bytes": 1593382,
+      "sha256": "fbb4f6cc1fdf121267f4703565db2d25f5ebc29f6f473fe23823f365e3bd827f"
+    },
+    {
+      "path": "/workspace/scratch/bee9e653baae/implementation-review/publication/source-full-file-readback.json",
+      "bytes": 798083,
+      "sha256": "3c92dad4513db47e0cfae12930aaa892889ade55e640d3003908db8fd8f6eedd"
+    },
+    {
+      "path": "/workspace/scratch/bee9e653baae/publication/author-final-published-map.json",
+      "bytes": 7299,
+      "sha256": "122f2fb14844701581a2f5fb1fb6f803c5c2c9feae1b05d1f31b42f211e16f28"
+    },
+    {
+      "path": "/workspace/scratch/bee9e653baae/author-evidence/author-final-verification.json",
+      "bytes": 7871,
+      "sha256": "e34f3e5a034be4f3da4ae269a6c770e7170edecc3fce9acad0e7f57ff5490449"
+    },
+    {
+      "path": "/workspace/scratch/bee9e653baae/implementation-review/startup/ownership-before-review.json",
+      "bytes": 827,
+      "sha256": "c622b376fb8bf85327268a57627f9c855701ddb8a5d1b8e18f1263645be2236e"
+    }
+  ],
+  "remaining_gates": [
+    "Separate final content-review receipt must bind the ten same editorial identities.",
+    "Coordinator integration implementation and generated output require separate review.",
+    "Fresh actual published reader evidence and independent inspection remain outstanding.",
+    "Teacher-series, artwork/chart/register, illustrated/PDF/release, deferred navigation/maps/Visual Bible and private-archive gates remain separate."
+  ]
+}

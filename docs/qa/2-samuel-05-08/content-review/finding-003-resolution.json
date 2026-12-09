@@ -1,0 +1,24 @@
+{
+  "finding": "2SAM-05-08-CONTENT-003",
+  "reviewer": "/root/content_review",
+  "reviewed_utc": "2026-12-09T14:09:09.423402+00:00",
+  "status": "resolved",
+  "correction_commit": "9b2788bf20dd8978307403a3b2f780bcc0dc63a1",
+  "path": "source/2-samuel-chapters/07.md",
+  "corrected_identity": {
+    "bytes": 29552,
+    "sha256": "28d9b00f58dbeba9ca17248a8d6b13af4484ecceecbdd7b924bbc279050751cb",
+    "git_blob": "2a760a49f27258c02b8b23b7e43595c584c141e6"
+  },
+  "before_reference": "finding-003-original.json and initial-manuscripts/07.md",
+  "after_text": [
+    "He genuinely fulfills the temple-building aspect, as 1 Kings 8:15-21 explicitly recognizes.",
+    "Acts 2:29-36 must also retain its full force: Jesus is already risen, exalted at God's right hand, and declared Lord and Christ."
+  ],
+  "verification": "Actually inspected both corrected paragraphs; each narrowed locator exactly contains the specific supported claim, preserving the same meaning and no longer claiming wider chapter-reading scope.",
+  "scripture_reading_evidence": [
+    "assigned-scripture.json",
+    "preparatory-scripture-b.json",
+    "declared-crossreferences-b.json"
+  ]
+}

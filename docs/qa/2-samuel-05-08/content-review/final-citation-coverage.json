@@ -1,0 +1,66 @@
+{
+  "reviewer": "/root/content_review",
+  "source_commit": "27078008a3ee49231fcadaf75aa7c88121107834",
+  "raw_extracted_reference_strings": 277,
+  "raw_unique_verses": 642,
+  "administrative_exclusions": [
+    {
+      "reference": "2 Samuel 9",
+      "reason": "Administrative stopping-point label; no chapter9 manuscript or exposition is authored.",
+      "locators": [
+        "source/2-samuel-chapters/05.md",
+        "source/2-samuel-chapters/06.md",
+        "source/2-samuel-chapters/07.md",
+        "docs/handoffs/10-2-samuel.md",
+        "docs/handoffs/10-2-samuel.md"
+      ]
+    },
+    {
+      "reference": "2 Samuel 1\u20134",
+      "reason": "Administrative accepted-baseline label in the new handoff; not a new substantive Scripture reference.",
+      "locators": [
+        "docs/handoffs/10-2-samuel.md",
+        "docs/handoffs/10-2-samuel.md"
+      ]
+    }
+  ],
+  "substantive_or_declared_reading_reference_strings": 275,
+  "unique_cited_verses": 548,
+  "assigned_cited_verses": 95,
+  "supporting_cited_verses": 453,
+  "independently_read_total": 573,
+  "independently_read_assigned": 95,
+  "independently_read_supporting": 478,
+  "additional_preparatory_verses": [
+    "1 Chronicles 16:4",
+    "1 Chronicles 16:5",
+    "1 Chronicles 16:6",
+    "1 Chronicles 28:2",
+    "1 Chronicles 28:3",
+    "1 Chronicles 28:4",
+    "1 Chronicles 28:5",
+    "1 Chronicles 28:6",
+    "1 Chronicles 28:7",
+    "Acts 2:22",
+    "Acts 2:23",
+    "Acts 2:24",
+    "Acts 2:25",
+    "Acts 2:26",
+    "Acts 2:27",
+    "Acts 2:28",
+    "Hebrews 1:1",
+    "Hebrews 1:2",
+    "Hebrews 1:3",
+    "Hebrews 1:4",
+    "Luke 1:26",
+    "Luke 1:27",
+    "Luke 1:28",
+    "Luke 1:29",
+    "Luke 1:30"
+  ],
+  "missing_substantive_cited_verses": [],
+  "every_cited_verse_text_matches_actual_read_text": true,
+  "scope_note": "All fully named final-ten-file citations were enumerated, and each manuscript plus all fragment fields and new handoff prefix were read personally. Human interpretation of shorthand is grounded in the complete assigned and declared canonical readings; machine resolution is supplementary. Two administrative chapter labels are not claims to have newly read or authored those chapters.",
+  "source_inventory": "citation-inventory.json",
+  "actual_reading": "actual-scripture-reading.json"
+}

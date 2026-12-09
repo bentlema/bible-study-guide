@@ -1,0 +1,280 @@
+{
+  "schema": "independent-actual-content-acceptance/v1",
+  "decision": "ACCEPTED_SOURCE_CONTENT_ONLY",
+  "reviewer": "/root/content_review",
+  "author": "/root/book_author",
+  "coordinator": "/root",
+  "implementation_publication_reviewer": "/root/implementation_review",
+  "accepted_utc": "2026-12-09T14:22:35.888343+00:00",
+  "book": "2 Samuel",
+  "chapters": {
+    "start": 5,
+    "end": 8
+  },
+  "stop_before": 9,
+  "baseline_commit": "d7c1d5a0aedb266734b08cc573d65a3f47197a37",
+  "baseline_tree": "d404756c213b7434fe916d6fbe2b6aff3b429ad5",
+  "reviewed_root": "/workspace/scratch/bee9e653baae/author-2-samuel-05-08",
+  "actual_inspected_local_commit": "27078008a3ee49231fcadaf75aa7c88121107834",
+  "actual_inspected_published_commit": "8342058311a9c84a2572171a37e84a566e5279fc",
+  "source_tree": "fb66b0e85a1c459b940b08b09b1366f676668260",
+  "published_tree_exactly_matches_local": true,
+  "published_editorial_file_objects_actually_read_back": true,
+  "author_worktree_clean": true,
+  "only_ten_owned_editorial_paths_changed_from_baseline": true,
+  "final_accepted_files": [
+    {
+      "path": "source/2-samuel-chapters/05.md",
+      "bytes": 22535,
+      "sha256": "fb1de11ad7ea68ebe419862faed230b7583878bcce1287cf0c7b7993c7af1055",
+      "git_blob": "ff088cd2353b724b5ef7447f5494b96876428a07",
+      "published_git_blob": "ff088cd2353b724b5ef7447f5494b96876428a07",
+      "actual_published_object_read_back": true
+    },
+    {
+      "path": "source/2-samuel-chapters/06.md",
+      "bytes": 23633,
+      "sha256": "c811d77309cf0dbfcb77d97d1dd0eb76a99941b2e106e5c7de4baea3ae8ddf8c",
+      "git_blob": "bc465237ee9219ff011afb242e13160c39a2c069",
+      "published_git_blob": "bc465237ee9219ff011afb242e13160c39a2c069",
+      "actual_published_object_read_back": true
+    },
+    {
+      "path": "source/2-samuel-chapters/07.md",
+      "bytes": 29558,
+      "sha256": "7f78ca9e8ef6ad24fc16e7d3216900208a18bc836024697da2b6f715363196af",
+      "git_blob": "369453c041bd822803a6bc0843e9e7c99d9d46ba",
+      "published_git_blob": "369453c041bd822803a6bc0843e9e7c99d9d46ba",
+      "actual_published_object_read_back": true
+    },
+    {
+      "path": "source/2-samuel-chapters/08.md",
+      "bytes": 25392,
+      "sha256": "f6efd6348fdaec3e62f8c3d052c036959bee83b987af0f658e258df4ac9f7b30",
+      "git_blob": "52f43d26f7a606d007974aeb4c252f9c77821bc7",
+      "published_git_blob": "52f43d26f7a606d007974aeb4c252f9c77821bc7",
+      "actual_published_object_read_back": true
+    },
+    {
+      "path": "source/data/2-samuel-audit-05-08.json",
+      "bytes": 41494,
+      "sha256": "4f95eff70925c8f878ccc16a73cbc2246eb666376942ad76633719cef53f2c61",
+      "git_blob": "e4e2e323af06d5e8776da29e9bdd31b01f593b12",
+      "published_git_blob": "e4e2e323af06d5e8776da29e9bdd31b01f593b12",
+      "actual_published_object_read_back": true
+    },
+    {
+      "path": "source/data/research-2-samuel-05-08.json",
+      "bytes": 6584,
+      "sha256": "d86fb202b1cb3716c7f9fce55887b48e594f8edbb293181fb7fb5ed798527a5c",
+      "git_blob": "d4f959a78882e5c3cbac8b2a3969e1b03010c154",
+      "published_git_blob": "d4f959a78882e5c3cbac8b2a3969e1b03010c154",
+      "actual_published_object_read_back": true
+    },
+    {
+      "path": "source/data/prophecy-2-samuel-05-08.json",
+      "bytes": 16501,
+      "sha256": "4d182767b935a8cc4148d6a8b0e006fc0baced8a8aa9fb84c1fce5e181797659",
+      "git_blob": "c99c774b69ab9bb40a477a36b2c8d3b49a3c31af",
+      "published_git_blob": "c99c774b69ab9bb40a477a36b2c8d3b49a3c31af",
+      "actual_published_object_read_back": true
+    },
+    {
+      "path": "source/data/artwork-plan-2-samuel-05-08.json",
+      "bytes": 10071,
+      "sha256": "f7d8aa6ace6b3416b02edcf86106663669c4595ff0f845da647051ddf13a504a",
+      "git_blob": "e8f83f5711c6f68eb14363076a88ae548e2d1033",
+      "published_git_blob": "e8f83f5711c6f68eb14363076a88ae548e2d1033",
+      "actual_published_object_read_back": true
+    },
+    {
+      "path": "source/data/visuals-2-samuel-05-08.json",
+      "bytes": 5209,
+      "sha256": "cf0dda695a6fc3d0c7dabbc0b7183a2c50cdd4dbc6d64fc6e84cfb33f396da32",
+      "git_blob": "5421dce02104bfe858cf7931464fdb9ef2b26967",
+      "published_git_blob": "5421dce02104bfe858cf7931464fdb9ef2b26967",
+      "actual_published_object_read_back": true
+    },
+    {
+      "path": "docs/handoffs/10-2-samuel.md",
+      "bytes": 36069,
+      "sha256": "aad877b2b62519934a1cca1f39fc1bb55aeb4595593b98df6d0cd2b23a62124b",
+      "git_blob": "d541d8fb7d0eb0e2961de0cd0a83d61f698b9720",
+      "published_git_blob": "d541d8fb7d0eb0e2961de0cd0a83d61f698b9720",
+      "actual_published_object_read_back": true
+    }
+  ],
+  "actual_full_reading": {
+    "manuscripts": 4,
+    "fragments": 5,
+    "complete_handoff": true,
+    "method": "All four initial complete manuscripts were personally read. Every subsequent correction was personally read in full context and independently checked against actual-read Scripture. Final diffs prove no other manuscript changes. Every field of all five fragments and all thirteen thousand five hundred eighty-three bytes of the new handoff prefix were personally read; the whole baseline handoff had already been read and remains an exact suffix. The entire preserved baseline handoff was also reread after final byte binding in two untruncated halves.",
+    "complete_markdown_whitespace_words": 15867,
+    "study_questions": 32,
+    "reading_map_rows": 34,
+    "assigned_verses": 95,
+    "supporting_verses_actually_read": 478,
+    "total_unique_verses_actually_read": 573,
+    "unique_cited_or_declared_reading_verses": 548,
+    "supporting_cited_or_declared_verses": 453,
+    "additional_preparatory_verses": 25,
+    "citation_exclusions": "Two administrative labels only: historical accepted 2 Samuel 1\u20134 and the stop-before-2 Samuel 9 instruction. All substantive citations and declared source ranges are covered.",
+    "complete_derived_corpus_checked_against_immutable_source": true,
+    "immutable_kjv_sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5",
+    "scripture_reading_record": "actual-scripture-reading.json",
+    "citation_reconciliation": "final-citation-coverage.json",
+    "full_fragment_and_handoff_record": "fragments-and-final-handoff-review.json"
+  },
+  "chapter_statistics": [
+    {
+      "chapter": 5,
+      "title": "The Shepherd King Established in Zion",
+      "assigned_verses": 25,
+      "reading_map_and_audit_ranges": 8,
+      "complete_markdown_whitespace_words": 3519,
+      "study_questions": 8
+    },
+    {
+      "chapter": 6,
+      "title": "Holy Presence and Ordered Joy",
+      "assigned_verses": 23,
+      "reading_map_and_audit_ranges": 8,
+      "complete_markdown_whitespace_words": 3761,
+      "study_questions": 8
+    },
+    {
+      "chapter": 7,
+      "title": "The House the LORD Will Build",
+      "assigned_verses": 29,
+      "reading_map_and_audit_ranges": 10,
+      "complete_markdown_whitespace_words": 4670,
+      "study_questions": 8
+    },
+    {
+      "chapter": 8,
+      "title": "Victories, Dedicated Wealth, and Justice",
+      "assigned_verses": 18,
+      "reading_map_and_audit_ranges": 8,
+      "complete_markdown_whitespace_words": 3917,
+      "study_questions": 8
+    }
+  ],
+  "findings": [
+    {
+      "id": "2SAM-05-08-CONTENT-001",
+      "severity": "minor",
+      "subject": "Add the bounded Michal/Adriel KJV parallel to the chapter 6 childlessness discussion.",
+      "status": "resolved",
+      "original": "finding-001-original.json",
+      "verification": [
+        "finding-001-resolution.json"
+      ],
+      "correction_commits": [
+        "dd86e048331b9e0ffb8fb32abb40c4b892f99059"
+      ]
+    },
+    {
+      "id": "2SAM-05-08-CONTENT-002",
+      "severity": "minor",
+      "subject": "Replace the ambiguous previous-chapter shepherd-charge locator with 2 Samuel 5:1\u20132.",
+      "status": "resolved",
+      "original": "finding-002-original.json",
+      "verification": [
+        "finding-002-resolution.json"
+      ],
+      "correction_commits": [
+        "9b2788bf20dd8978307403a3b2f780bcc0dc63a1"
+      ]
+    },
+    {
+      "id": "2SAM-05-08-CONTENT-003",
+      "severity": "minor",
+      "subject": "Narrow Solomon, Acts and Psalm citations to the exact passages supporting the claims and actually read.",
+      "status": "resolved",
+      "original": "finding-003-original.json",
+      "supplemental_original": "finding-003-supplemental-location.json",
+      "verification": [
+        "finding-003-resolution.json",
+        "finding-003-supplemental-resolution.json"
+      ],
+      "correction_commits": [
+        "9b2788bf20dd8978307403a3b2f780bcc0dc63a1",
+        "e144ef54d4eb37d414e353b3df28a23f059efb31"
+      ]
+    }
+  ],
+  "finding_counts": {
+    "total": 3,
+    "minor": 3,
+    "major": 0,
+    "blocking_unresolved": 0,
+    "resolved": 3,
+    "supplemental_occurrences_within_003": 1
+  },
+  "correction_verification_method": "The author made all source corrections. The independent reviewer personally read every changed paragraph and relevant Scripture, retained original findings/versions, and verified final byte differences against every initial complete manuscript. Original open/pending labels are historical and remain unchanged; separate resolution and acceptance records establish the later outcome.",
+  "structural_validation": {
+    "status": "PASS",
+    "report": "validation-final/pilot-2-samuel-5-8.json",
+    "report_sha256": "02086d77ceeb869638f5f1d8be2760e45e7771b8f7ee78b460e3cf67156ff782",
+    "execution": "validation-final/execution.json",
+    "argv": [
+      "node",
+      "/workspace/scratch/bee9e653baae/author-2-samuel-05-08/source/scripts/validate-pilot.mjs",
+      "--root",
+      "/workspace/scratch/bee9e653baae/author-2-samuel-05-08",
+      "--book",
+      "2 Samuel",
+      "--chapters",
+      "5-8",
+      "--report-dir",
+      "/workspace/scratch/bee9e653baae/content-review/validation-final"
+    ],
+    "node_version": "v24.22.3",
+    "exit_code": 0,
+    "expected_mapped_audited": [
+      95,
+      95,
+      95
+    ],
+    "reference_strings_checked": 495,
+    "report_bound_input_labels": 15,
+    "all_report_inputs_rechecked_against_current_and_published_bytes": true,
+    "validation_dependency_unique_paths_including_code": 17,
+    "content_plus_validation_dependency_union_paths": 18,
+    "input_union": "final-input-union.json",
+    "unchanged_baseline_executable_code": "unchanged-validator-code.json",
+    "unchanged_generic_pending_labels_retained": true,
+    "zero_issues": true,
+    "zero_errors": true,
+    "not_a_substitute_for_actual_content_review": true,
+    "original_initial_report_and_all_snapshots_independently_verified": "author-initial-final-validation-review.json",
+    "author_final_report_byte_exact_to_independent_final_report": true
+  },
+  "handoff_preservation": {
+    "new_prefix_bytes": 13583,
+    "complete_bytes": 36069,
+    "preserved_baseline_suffix_bytes": 22486,
+    "preserved_baseline_suffix_unicode_characters": 22446,
+    "preserved_baseline_suffix_sha256": "b3c092b94f1782d93a5ae6b7fdac2d9a072c09291de7304e609f8b8924abde14",
+    "suffix_byte_exact": true,
+    "actual_reading": "All six fields, completed work table, editorial decisions, source limitations, gate separation, automatic-next-prompt instruction and final verification checkpoint were personally read after the final candidate was committed. The baseline suffix was read earlier in full; its unchanged identity is separately verified.",
+    "assessment": "Pass: quantities and ownership are accurate; candidate wording does not claim self-acceptance; new runtime and milestone gates stay false;1\u20134acceptance and original evidence remain preserved; stop before9."
+  },
+  "source_content_accepted": true,
+  "independent_actual_content_review_complete": true,
+  "reader_runtime_accepted": false,
+  "milestone_complete": false,
+  "separate_pending_gates": [
+    "working-reader integration and independent implementation/publication acceptance",
+    "fresh actual published-reader runtime evidence with independent inspection of reports, inputs and every screenshot",
+    "complete teacher-series comparison",
+    "four planned paintings and four planned charts: production, actual visual review and backup",
+    "thirteen local prophecy/register proposals: separately authorized canonical integration",
+    "illustrated/PDF/release registration, currently separate 117",
+    "deferred navigation, maps/Visual Bible and historical-source work",
+    "private archive second-copy and independent restoration gates"
+  ],
+  "preservation": "All accepted earlier manuscripts, evidence, source/artwork/fonts/SVGs and canonical data remain outside this source delta. The entire prior 22,486-byte handoff is exact. New reviewer evidence is additive outside the repository until coordinator import; no reviewer authored manuscripts or changed implementation.",
+  "continuation": "Integrate only these accepted source bytes. Keep runtime and milestone false until actual new evidence passes. Stop before 2 Samuel 9, preserve original findings and separate gates, and automatically supply the next bounded ready-to-paste prompt with actual final publication checkpoints.",
+  "frozen_utc": "2026-12-09T14:23:33.640366+00:00"
+}
