@@ -1,0 +1,37 @@
+{
+  "starting_main": "f1a723ff4bd0ed6caa1121b223064d4b63d90931",
+  "starting_tree": "5af5f3d1157a9feef759e93046a7e6695fb7d48f",
+  "recorded_utc": "2026-12-09T05:09:51.719921+00:00",
+  "owner": "/root",
+  "branch": "integration/2-samuel-01-04",
+  "exact_owned_existing_paths": [
+    "Exodus-Study.html",
+    "Genesis-Study.html",
+    "Leviticus-Study.html",
+    "README.html",
+    "README.md",
+    "assets/guide-data.js",
+    "docs/CHAPTER-EXPANSION-PRIORITY.md",
+    "docs/CHAPTER-STUDIES.md",
+    "docs/PROJECT-CONTEXT.md",
+    "docs/STATUS.md",
+    "docs/WORKFLOW.md",
+    "docs/handoffs/00-coordination.md",
+    "index.html",
+    "manifest.json",
+    "source/PROJECT-PLAN.md",
+    "source/data/books.json",
+    "source/data/edition-config.json",
+    "source/data/reading-plan.json",
+    "source/scripts/build.mjs",
+    "source/scripts/expansion.mjs",
+    "source/scripts/check_offline.mjs",
+    "source/scripts/tests/html-review.test.mjs"
+  ],
+  "exact_owned_new_paths": [
+    "docs/qa/2-samuel-01-04/",
+    "docs/handoffs/Bible-Study-Guide-After-2-Samuel-01-04-Review.txt"
+  ],
+  "shared_edit_contract": "Prior shared documentation remains exact suffixes; prior Samuel handoff stays a complete unchanged file. Shared builder may connect only 1 Samuel31 and 2 Samuel1. No other manuscript edit or asset regeneration.",
+  "recorded_before_shared_edits": true
+}
