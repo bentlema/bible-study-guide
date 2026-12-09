@@ -1,3 +1,33 @@
+# 2 Samuel 5–8 — owner evidence received; independent acceptance review active
+
+Updated December 9, 2026 (America/Boise). **Stop before 2 Samuel 9.** This additive prefix preserves the complete preceding coordinator handoff.
+
+## 1. Starting version and ownership
+
+Actual live main is `7e8e1f7ca0a569e583c6b1322b6cbfb3c459fac0`, tree `d0cd352fccddab9b3c7dd29aed8effbf837b700c`; PR #20 is merged. The starting inventory has 43 branches, 66 advertised refs and all PRs 1–20 merged, with none open. These are references, never reset targets. Coordinator `/root` owns only acceptance evidence and additive shared metadata on `acceptance/2-samuel-05-08-owner-run`. The machine/provenance/publication reviewer, Samuel/chart visual reviewer and general-document visual reviewer have separate assignments recorded before editing.
+
+## 2. Completed work
+
+The owner supplied an evidence archive of 18,431,646 bytes, SHA-256 `8c57c2544c77e62e5efb6b891427bd01acf038f8ee2a64a1ec1a831482d89e08`, with a matching checksum. Safe extraction preserved all original files. There are 88 substantive evidence files, including 63 actual PNGs. The original archive also retains 92 macOS metadata companions. Public import preserves 84 exact originals and four separately mapped privacy derivatives, with ten replacements of the exact private output-directory prefix. No original hash field or machine review-pending label is changed.
+
+## 3. Outstanding work
+
+Independent actual machine/input review and direct inspection of every screenshot are active. Both new-range gates remain false until those reviews pass. Then independently review public import, publish acceptance-only metadata through an expected-head PR without force, and verify actual final parents/tree/every file plus exact preservation of runtime/static inputs. No reader rebuild or browser rerun is planned.
+
+## 4. Editorial decisions
+
+The accepted source studies remain unchanged at `8342058311a9c84a2572171a37e84a566e5279fc`. Working studies remain 275, 2 Samuel study coverage 1–8, canonical chapters 24 / verses 695, illustrated registration 117. Preserve KJV, young-earth/no-gap, dispensational, pretribulational and premillennial commitments. Preserve original capture states and nonblocking observations; any supplemental capture requires a distinct filename and review.
+
+## 5. Source and preservation records
+
+Raw original archive/reports remain private. Public evidence and its exact original/public file map are under `docs/qa/2-samuel-05-08/owner-run-acceptance/`. Keep all accepted manuscripts, original reports/findings/screenshots/privacy derivatives, complete historical suffixes, artwork/fonts/SVGs and immutable Windows-1252 Scripture unchanged. Preserve teacher-series, painting/chart/register plans, illustrated/PDF/release, deferred navigation, maps/Visual Bible, historical-source and private archive/restore gates separately.
+
+## 6. Next action
+
+Finish bounded 5–8 acceptance review and publication. Automatically provide the next ready-to-paste prompt with actual main/tree/task/PR checkpoints and preservation requirements, and carry this instruction forward. The next manuscript batch must not begin here. **Stop before 2 Samuel 9.**
+
+---
+
 # 2 Samuel 5–8 — accepted source; working reader awaiting fresh browser acceptance
 
 Current bounded task: **2 Samuel 5–8 only. Stop before 2 Samuel 9.** Updated December 9, 2026 (America/Boise). This additive current record preserves the complete preceding document below.
