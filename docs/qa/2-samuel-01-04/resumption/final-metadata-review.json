@@ -1,0 +1,665 @@
+{
+  "schema": 1,
+  "reviewer": "/root/publication_review",
+  "reviewed_utc": "2026-12-09T12:26:42.519469+00:00",
+  "status": "PASS_FINAL_METADATA_REVIEW",
+  "scope": "Read all four new handoff/context/status prefixes and the resumption README, checked all new metadata and every imported evidence identity, preserved prior accepted source/code/static/input identities. No source, static or browser gate rerun.",
+  "reviewed_commit": "14c5fb90aa154194d7cf14c2509b0bcc8361878b",
+  "reviewed_tree": "5f2ec8c08199d174d67797fb1ab1d9322de19545",
+  "prior_candidate": "ccfa90333c9f12cf179534172b0d21c80f9a5a6e",
+  "files": [
+    {
+      "path": "docs/PROJECT-CONTEXT.md",
+      "bytes": 113066,
+      "sha256": "4f6e267af5efc2a5c70d44c0ccb1b74cc81f8a87c8676d92d506613462dd2cc5",
+      "git_blob": "005f8b065c688b09e2bfd8c18088cf8b67578b74"
+    },
+    {
+      "path": "docs/STATUS.md",
+      "bytes": 113383,
+      "sha256": "edec0fd3ff458b7e4330dda0e8dc25f1f89d7a17e980cef638aa2c69d376520e",
+      "git_blob": "60fd5dae47b44bd6ed2b5849ca894436d659ac61"
+    },
+    {
+      "path": "docs/handoffs/00-coordination.md",
+      "bytes": 284955,
+      "sha256": "a29c1143a929a8fc94246db71bf52777592a1822b7b4a6605210fa99e2e076f8",
+      "git_blob": "572c77c705623dfde95f139c37873e7d73648974"
+    },
+    {
+      "path": "docs/handoffs/10-2-samuel.md",
+      "bytes": 17161,
+      "sha256": "d480562d74bfbdf747723aa2f2a6db7296f38bf18ff021a2173834bae14e4c00",
+      "git_blob": "5ceffcc3e5310db6f7058fea83bb4e1adf74ba4b"
+    },
+    {
+      "path": "docs/qa/2-samuel-01-04/resumption/README.md",
+      "bytes": 6571,
+      "sha256": "b9915a4be96da454d276e5d95d4cf15d8f85c92ca7afebd1e5c2fca0cdf2aff1",
+      "git_blob": "02a96f9cb460094aa3a189086df8ad79bf03c72d"
+    },
+    {
+      "path": "docs/qa/2-samuel-01-04/resumption/continuity-prefixes.json",
+      "bytes": 1190,
+      "sha256": "68d8dec8e10c479a46d45886e84dcdcb6a7f5a4b116639b66c1ca9502377a1f2",
+      "git_blob": "65c63d73bdfeefb4c4f37d3dc9bf973d7d199680"
+    },
+    {
+      "path": "docs/qa/2-samuel-01-04/resumption/import-identities-initial.json",
+      "bytes": 2902,
+      "sha256": "88ab1e6c2788bb9e442bded1378c77ad93902dca3a90028b95f30a90fe3cd0e9",
+      "git_blob": "ef308f2804f608cbee375bff542b947ec6fb0d12"
+    },
+    {
+      "path": "docs/qa/2-samuel-01-04/resumption/import-identities-reviews.json",
+      "bytes": 2875,
+      "sha256": "844e9700371694fa9340ab186213c009aad48dc52f38d535d62c8a90112bf107",
+      "git_blob": "e883f68e4a1be1f128d114f77a48fd6cdc8cc249"
+    },
+    {
+      "path": "docs/qa/2-samuel-01-04/resumption/initial-live-state.json",
+      "bytes": 18144,
+      "sha256": "031e8fd36b316cbc5311b1d103eec0f49a0e1d56bb45670353172e15afc0f387",
+      "git_blob": "30287b76b1bbc95b8daab092026c5cf3b5f6096f"
+    },
+    {
+      "path": "docs/qa/2-samuel-01-04/resumption/original-static/candidate-checkout-provenance.json",
+      "bytes": 1471,
+      "sha256": "5cdb78419c33974f890ab9b48bee0ae748cadf9697fa82aeb45cadc781c58b2e",
+      "git_blob": "6d98a46c36f23b47903156021069d6f9b24ce0df"
+    },
+    {
+      "path": "docs/qa/2-samuel-01-04/resumption/original-static/candidate-static-execution.json",
+      "bytes": 1166,
+      "sha256": "18b8fdb64cc5c7f314f534ea214bac1c9328541ebe0738df06ec1f9eb99711e0",
+      "git_blob": "4919925f2091bd010278686b9f21b46d801fa0f2"
+    },
+    {
+      "path": "docs/qa/2-samuel-01-04/resumption/original-static/candidate-static-reader.json",
+      "bytes": 264588,
+      "sha256": "8804d1bc3215b770f44d0809f42bde8c07eb2234baa2438371f240dc1ffa1bbb",
+      "git_blob": "bb2d06635c7dea4e19b27b04fc56a69210d389bd"
+    },
+    {
+      "path": "docs/qa/2-samuel-01-04/resumption/original-static/candidate-static-reader.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "docs/qa/2-samuel-01-04/resumption/original-static/candidate-static-reader.stdout.txt",
+      "bytes": 159,
+      "sha256": "7b1391b5e423e7fa7f18e27bc02e53c3f170727d8a14a297650ea5d0da372d84",
+      "git_blob": "a0d525e7b4a86e11e0cc797e85f9013f3037ae8c"
+    },
+    {
+      "path": "docs/qa/2-samuel-01-04/resumption/ownership-before-editing.json",
+      "bytes": 1948,
+      "sha256": "e1394682f2b16c0221f3a90807e295401435765d2b5c90824e0d47438beaee83",
+      "git_blob": "bf1a276be9fc705ea113a9ebef24e2415e607181"
+    },
+    {
+      "path": "docs/qa/2-samuel-01-04/resumption/publication-review/candidate-full-file-readback.json",
+      "bytes": 928755,
+      "sha256": "ae764ddb720133d932fefd96266a3f63951c7b625676c4477961f0dc3010e9af",
+      "git_blob": "4ad65675640f0775cfdd6e4873c3a5675287de2a"
+    },
+    {
+      "path": "docs/qa/2-samuel-01-04/resumption/publication-review/candidate-preservation-review.json",
+      "bytes": 23955,
+      "sha256": "57a66d56aec2928da913aa1268e7a5086e245d8c893dac78167e06ffeaa0024a",
+      "git_blob": "480c36bb95722eca49b88373f61a5e04e48fd7d6"
+    },
+    {
+      "path": "docs/qa/2-samuel-01-04/resumption/publication-review/candidate-static-input-binding.json",
+      "bytes": 247533,
+      "sha256": "96f7d6f1f24c7a4fcfbdd77e969aa9af63e6a3acbac3de0093823d2bfce4db59",
+      "git_blob": "ed3270224ddedd35fc8e4f327170c808c1a9f9ad"
+    },
+    {
+      "path": "docs/qa/2-samuel-01-04/resumption/runtime-continuity/ownership-before-writing.json",
+      "bytes": 652,
+      "sha256": "be9ce81ecead633cb0e30c6eb82cefb96ff5599d4eb6fd6f93085f621970ef70",
+      "git_blob": "b1d57c9751648eb43b536e285582655cb000ad0a"
+    },
+    {
+      "path": "docs/qa/2-samuel-01-04/resumption/runtime-continuity/runtime-continuity-and-inventory.json",
+      "bytes": 9413,
+      "sha256": "619e053f27dd3d2f50f8abba31e44f45a40ac9361f3308edf44869a51bbddd89",
+      "git_blob": "08c4ed10cc3fbc556a17af478493cf093e2b86af"
+    },
+    {
+      "path": "docs/qa/2-samuel-01-04/resumption/source-continuity/correction-03.diff",
+      "bytes": 2052,
+      "sha256": "1fd15152b5fbd83b6c19d3f0b918a65087455c0ce62bb1238030a9a5412a8f77",
+      "git_blob": "1f03a4e5dc012b3272547dae71240c3cba06cdcb"
+    },
+    {
+      "path": "docs/qa/2-samuel-01-04/resumption/source-continuity/correction-04.diff",
+      "bytes": 3029,
+      "sha256": "7e9a4d1a3a2d5c818f55d7af67c62aa7640b2e936c0bd37a1c12e8b00f6324a9",
+      "git_blob": "10e11c190059cf1753270fed2006ca4e4eb79ab0"
+    },
+    {
+      "path": "docs/qa/2-samuel-01-04/resumption/source-continuity/original-evidence-comparison.json",
+      "bytes": 19217,
+      "sha256": "204c48d8dfb51d58c6b24c0b0184464fff7093ec55261fd9589f2cc4c5be45f1",
+      "git_blob": "ac7489029af27c869a49616573ac7e940148dbd2"
+    },
+    {
+      "path": "docs/qa/2-samuel-01-04/resumption/source-continuity/ownership.json",
+      "bytes": 846,
+      "sha256": "c01cb781b3a0961021ffd828b22b3d974de4a1fbb31bd1cab062cf216a0b9317",
+      "git_blob": "64d2239133c18c03f59bab97b81eaf7b67f598e5"
+    },
+    {
+      "path": "docs/qa/2-samuel-01-04/resumption/source-continuity/source-acceptance-carry-forward.json",
+      "bytes": 12614,
+      "sha256": "145978fcce5f306174114d6c465da9f1afe4f6d5f27e3884e6694a0bb86aa531",
+      "git_blob": "1f56e61eded2721d35832561b24c79b53151d767"
+    }
+  ],
+  "changed_paths": 25,
+  "checks": [
+    {
+      "id": "expected_clean_candidate",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "id": "exact_25_path_scope",
+      "status": "PASS",
+      "detail": [
+        "docs/PROJECT-CONTEXT.md",
+        "docs/STATUS.md",
+        "docs/handoffs/00-coordination.md",
+        "docs/handoffs/10-2-samuel.md",
+        "docs/qa/2-samuel-01-04/resumption/README.md",
+        "docs/qa/2-samuel-01-04/resumption/continuity-prefixes.json",
+        "docs/qa/2-samuel-01-04/resumption/import-identities-initial.json",
+        "docs/qa/2-samuel-01-04/resumption/import-identities-reviews.json",
+        "docs/qa/2-samuel-01-04/resumption/initial-live-state.json",
+        "docs/qa/2-samuel-01-04/resumption/original-static/candidate-checkout-provenance.json",
+        "docs/qa/2-samuel-01-04/resumption/original-static/candidate-static-execution.json",
+        "docs/qa/2-samuel-01-04/resumption/original-static/candidate-static-reader.json",
+        "docs/qa/2-samuel-01-04/resumption/original-static/candidate-static-reader.stderr.txt",
+        "docs/qa/2-samuel-01-04/resumption/original-static/candidate-static-reader.stdout.txt",
+        "docs/qa/2-samuel-01-04/resumption/ownership-before-editing.json",
+        "docs/qa/2-samuel-01-04/resumption/publication-review/candidate-full-file-readback.json",
+        "docs/qa/2-samuel-01-04/resumption/publication-review/candidate-preservation-review.json",
+        "docs/qa/2-samuel-01-04/resumption/publication-review/candidate-static-input-binding.json",
+        "docs/qa/2-samuel-01-04/resumption/runtime-continuity/ownership-before-writing.json",
+        "docs/qa/2-samuel-01-04/resumption/runtime-continuity/runtime-continuity-and-inventory.json",
+        "docs/qa/2-samuel-01-04/resumption/source-continuity/correction-03.diff",
+        "docs/qa/2-samuel-01-04/resumption/source-continuity/correction-04.diff",
+        "docs/qa/2-samuel-01-04/resumption/source-continuity/original-evidence-comparison.json",
+        "docs/qa/2-samuel-01-04/resumption/source-continuity/ownership.json",
+        "docs/qa/2-samuel-01-04/resumption/source-continuity/source-acceptance-carry-forward.json"
+      ]
+    },
+    {
+      "id": "four_only_existing_modifications",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "id": "no_deletions",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "id": "four_complete_prior_suffixes",
+      "status": "PASS",
+      "detail": [
+        {
+          "path": "docs/PROJECT-CONTEXT.md",
+          "prior_bytes": 110600,
+          "prior_sha256": "5c6bf16b28d5c2c61265644eac4a94f827d682f21ff6cdde4068d801d214bbab",
+          "prefix_bytes": 2466,
+          "exact_suffix": true
+        },
+        {
+          "path": "docs/STATUS.md",
+          "prior_bytes": 110917,
+          "prior_sha256": "21a08529a9ead3befe4cb8334cb46d1ca7a51d8a40954fe63aea55bc447ffb48",
+          "prefix_bytes": 2466,
+          "exact_suffix": true
+        },
+        {
+          "path": "docs/handoffs/00-coordination.md",
+          "prior_bytes": 278857,
+          "prior_sha256": "e6b3c14582b9e6b4f3727502ac8d80437f69a9f972aac3feb6cca64babfaac41",
+          "prefix_bytes": 6098,
+          "exact_suffix": true
+        },
+        {
+          "path": "docs/handoffs/10-2-samuel.md",
+          "prior_bytes": 12145,
+          "prior_sha256": "b7bc7c37f0b830bfc23891cc38180c1f8751f0014a04d37affe77323040da02b",
+          "prefix_bytes": 5016,
+          "exact_suffix": true
+        }
+      ]
+    },
+    {
+      "id": "prefix_receipt_exact",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "id": "new_document_links_resolve",
+      "status": "PASS",
+      "detail": [
+        {
+          "source": "docs/PROJECT-CONTEXT.md",
+          "target": "qa/2-samuel-01-04/resumption/README.md",
+          "valid": true
+        },
+        {
+          "source": "docs/STATUS.md",
+          "target": "qa/2-samuel-01-04/resumption/README.md",
+          "valid": true
+        },
+        {
+          "source": "docs/handoffs/00-coordination.md",
+          "target": "../qa/2-samuel-01-04/resumption/ownership-before-editing.json",
+          "valid": true
+        },
+        {
+          "source": "docs/handoffs/00-coordination.md",
+          "target": "../qa/2-samuel-01-04/resumption/README.md",
+          "valid": true
+        },
+        {
+          "source": "docs/handoffs/00-coordination.md",
+          "target": "../qa/2-samuel-01-04/README.md",
+          "valid": true
+        },
+        {
+          "source": "docs/handoffs/00-coordination.md",
+          "target": "../qa/2-samuel-01-04/resumption/README.md",
+          "valid": true
+        },
+        {
+          "source": "docs/handoffs/00-coordination.md",
+          "target": "Bible-Study-Guide-After-2-Samuel-01-04-Review.txt",
+          "valid": true
+        },
+        {
+          "source": "docs/handoffs/10-2-samuel.md",
+          "target": "../qa/2-samuel-01-04/resumption/ownership-before-editing.json",
+          "valid": true
+        },
+        {
+          "source": "docs/handoffs/10-2-samuel.md",
+          "target": "../qa/2-samuel-01-04/README.md",
+          "valid": true
+        },
+        {
+          "source": "docs/handoffs/10-2-samuel.md",
+          "target": "../qa/2-samuel-01-04/resumption/README.md",
+          "valid": true
+        },
+        {
+          "source": "docs/qa/2-samuel-01-04/resumption/README.md",
+          "target": "source-continuity/source-acceptance-carry-forward.json",
+          "valid": true
+        },
+        {
+          "source": "docs/qa/2-samuel-01-04/resumption/README.md",
+          "target": "source-continuity/original-evidence-comparison.json",
+          "valid": true
+        },
+        {
+          "source": "docs/qa/2-samuel-01-04/resumption/README.md",
+          "target": "../coordinator-evidence/focused-validation/pilot-2-samuel-1-4.json",
+          "valid": true
+        },
+        {
+          "source": "docs/qa/2-samuel-01-04/resumption/README.md",
+          "target": "runtime-continuity/runtime-continuity-and-inventory.json",
+          "valid": true
+        },
+        {
+          "source": "docs/qa/2-samuel-01-04/resumption/README.md",
+          "target": "original-static/candidate-static-reader.json",
+          "valid": true
+        },
+        {
+          "source": "docs/qa/2-samuel-01-04/resumption/README.md",
+          "target": "publication-review/candidate-static-input-binding.json",
+          "valid": true
+        },
+        {
+          "source": "docs/qa/2-samuel-01-04/resumption/README.md",
+          "target": "publication-review/candidate-preservation-review.json",
+          "valid": true
+        },
+        {
+          "source": "docs/qa/2-samuel-01-04/resumption/README.md",
+          "target": "publication-review/candidate-full-file-readback.json",
+          "valid": true
+        },
+        {
+          "source": "docs/qa/2-samuel-01-04/resumption/README.md",
+          "target": "continuity-prefixes.json",
+          "valid": true
+        },
+        {
+          "source": "docs/qa/2-samuel-01-04/resumption/README.md",
+          "target": "../run-macos-offline.mjs",
+          "valid": true
+        },
+        {
+          "source": "docs/qa/2-samuel-01-04/resumption/README.md",
+          "target": "../MACOS-OFFLINE-VERIFICATION.md",
+          "valid": true
+        },
+        {
+          "source": "docs/qa/2-samuel-01-04/resumption/README.md",
+          "target": "../../../handoffs/Bible-Study-Guide-After-2-Samuel-01-04-Review.txt",
+          "valid": true
+        },
+        {
+          "source": "docs/qa/2-samuel-01-04/resumption/README.md",
+          "target": "ownership-before-editing.json",
+          "valid": true
+        },
+        {
+          "source": "docs/qa/2-samuel-01-04/resumption/README.md",
+          "target": "initial-live-state.json",
+          "valid": true
+        },
+        {
+          "source": "docs/qa/2-samuel-01-04/resumption/README.md",
+          "target": "import-identities-initial.json",
+          "valid": true
+        },
+        {
+          "source": "docs/qa/2-samuel-01-04/resumption/README.md",
+          "target": "import-identities-reviews.json",
+          "valid": true
+        }
+      ]
+    },
+    {
+      "id": "all_16_imported_receipts_exact",
+      "status": "PASS",
+      "detail": [
+        {
+          "path": "docs/qa/2-samuel-01-04/resumption/initial-live-state.json",
+          "bytes": 18144,
+          "sha256": "031e8fd36b316cbc5311b1d103eec0f49a0e1d56bb45670353172e15afc0f387",
+          "exact": true
+        },
+        {
+          "path": "docs/qa/2-samuel-01-04/resumption/runtime-continuity/ownership-before-writing.json",
+          "bytes": 652,
+          "sha256": "be9ce81ecead633cb0e30c6eb82cefb96ff5599d4eb6fd6f93085f621970ef70",
+          "exact": true
+        },
+        {
+          "path": "docs/qa/2-samuel-01-04/resumption/runtime-continuity/runtime-continuity-and-inventory.json",
+          "bytes": 9413,
+          "sha256": "619e053f27dd3d2f50f8abba31e44f45a40ac9361f3308edf44869a51bbddd89",
+          "exact": true
+        },
+        {
+          "path": "docs/qa/2-samuel-01-04/resumption/original-static/candidate-static-reader.json",
+          "bytes": 264588,
+          "sha256": "8804d1bc3215b770f44d0809f42bde8c07eb2234baa2438371f240dc1ffa1bbb",
+          "exact": true
+        },
+        {
+          "path": "docs/qa/2-samuel-01-04/resumption/original-static/candidate-static-execution.json",
+          "bytes": 1166,
+          "sha256": "18b8fdb64cc5c7f314f534ea214bac1c9328541ebe0738df06ec1f9eb99711e0",
+          "exact": true
+        },
+        {
+          "path": "docs/qa/2-samuel-01-04/resumption/original-static/candidate-checkout-provenance.json",
+          "bytes": 1471,
+          "sha256": "5cdb78419c33974f890ab9b48bee0ae748cadf9697fa82aeb45cadc781c58b2e",
+          "exact": true
+        },
+        {
+          "path": "docs/qa/2-samuel-01-04/resumption/original-static/candidate-static-reader.stdout.txt",
+          "bytes": 159,
+          "sha256": "7b1391b5e423e7fa7f18e27bc02e53c3f170727d8a14a297650ea5d0da372d84",
+          "exact": true
+        },
+        {
+          "path": "docs/qa/2-samuel-01-04/resumption/original-static/candidate-static-reader.stderr.txt",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "exact": true
+        },
+        {
+          "path": "docs/qa/2-samuel-01-04/resumption/source-continuity/source-acceptance-carry-forward.json",
+          "bytes": 12614,
+          "sha256": "145978fcce5f306174114d6c465da9f1afe4f6d5f27e3884e6694a0bb86aa531",
+          "exact": true
+        },
+        {
+          "path": "docs/qa/2-samuel-01-04/resumption/source-continuity/original-evidence-comparison.json",
+          "bytes": 19217,
+          "sha256": "204c48d8dfb51d58c6b24c0b0184464fff7093ec55261fd9589f2cc4c5be45f1",
+          "exact": true
+        },
+        {
+          "path": "docs/qa/2-samuel-01-04/resumption/source-continuity/ownership.json",
+          "bytes": 846,
+          "sha256": "c01cb781b3a0961021ffd828b22b3d974de4a1fbb31bd1cab062cf216a0b9317",
+          "exact": true
+        },
+        {
+          "path": "docs/qa/2-samuel-01-04/resumption/source-continuity/correction-03.diff",
+          "bytes": 2052,
+          "sha256": "1fd15152b5fbd83b6c19d3f0b918a65087455c0ce62bb1238030a9a5412a8f77",
+          "exact": true
+        },
+        {
+          "path": "docs/qa/2-samuel-01-04/resumption/source-continuity/correction-04.diff",
+          "bytes": 3029,
+          "sha256": "7e9a4d1a3a2d5c818f55d7af67c62aa7640b2e936c0bd37a1c12e8b00f6324a9",
+          "exact": true
+        },
+        {
+          "path": "docs/qa/2-samuel-01-04/resumption/publication-review/candidate-preservation-review.json",
+          "bytes": 23955,
+          "sha256": "57a66d56aec2928da913aa1268e7a5086e245d8c893dac78167e06ffeaa0024a",
+          "exact": true
+        },
+        {
+          "path": "docs/qa/2-samuel-01-04/resumption/publication-review/candidate-full-file-readback.json",
+          "bytes": 928755,
+          "sha256": "ae764ddb720133d932fefd96266a3f63951c7b625676c4477961f0dc3010e9af",
+          "exact": true
+        },
+        {
+          "path": "docs/qa/2-samuel-01-04/resumption/publication-review/candidate-static-input-binding.json",
+          "bytes": 247533,
+          "sha256": "96f7d6f1f24c7a4fcfbdd77e969aa9af63e6a3acbac3de0093823d2bfce4db59",
+          "exact": true
+        }
+      ]
+    },
+    {
+      "id": "all_716_static_inputs_unchanged",
+      "status": "PASS",
+      "detail": {
+        "files": 716,
+        "mismatches": []
+      }
+    },
+    {
+      "id": "all_15_reviewed_code_inputs_unchanged",
+      "status": "PASS",
+      "detail": {
+        "files": 15,
+        "mismatches": []
+      }
+    },
+    {
+      "id": "nine_editorial_files_and_tenth_accepted_suffix",
+      "status": "PASS",
+      "detail": [
+        {
+          "path": "source/2-samuel-chapters/01.md",
+          "accepted_bytes": 22227,
+          "accepted_sha256": "8cfa753ba3315e933a4eee879d296e36edcd494e8de52f0d71b3f382955d02f1",
+          "accepted_git_blob": "04ac5be61c06b2725628b411fa923a310e462b1f",
+          "accepted_identity_verified": true,
+          "accepted_payload_exact": true,
+          "method": "whole file exact"
+        },
+        {
+          "path": "source/2-samuel-chapters/02.md",
+          "accepted_bytes": 22154,
+          "accepted_sha256": "0ff75bb510a559ba7bd0adf5669f8405ec5bb36497a55849c835f79543dd05c8",
+          "accepted_git_blob": "937d68644737c4802c18f82ed78337772e4102c3",
+          "accepted_identity_verified": true,
+          "accepted_payload_exact": true,
+          "method": "whole file exact"
+        },
+        {
+          "path": "source/2-samuel-chapters/03.md",
+          "accepted_bytes": 24830,
+          "accepted_sha256": "d2c26edfb45ca535ec48c9d782578eafe1e16de25ef0d145a5e9906333a588a3",
+          "accepted_git_blob": "1b60bd8a7790f45753ae165ec9da525797df961b",
+          "accepted_identity_verified": true,
+          "accepted_payload_exact": true,
+          "method": "whole file exact"
+        },
+        {
+          "path": "source/2-samuel-chapters/04.md",
+          "accepted_bytes": 21861,
+          "accepted_sha256": "2520d91098a5c7970b00d6988fb910a3234ef4312f05810dbce5762086d9ed05",
+          "accepted_git_blob": "7b823576073d189cd6ae4910ff282670869ec88e",
+          "accepted_identity_verified": true,
+          "accepted_payload_exact": true,
+          "method": "whole file exact"
+        },
+        {
+          "path": "source/data/2-samuel-audit-01-04.json",
+          "accepted_bytes": 34441,
+          "accepted_sha256": "173c6e799e0f2a72ae3efef03f47ed21e7bf2a8ef976fa712268fee6f521c5ff",
+          "accepted_git_blob": "054762674f9ec7db7e432cb8f448482953782cd5",
+          "accepted_identity_verified": true,
+          "accepted_payload_exact": true,
+          "method": "whole file exact"
+        },
+        {
+          "path": "source/data/research-2-samuel-01-04.json",
+          "accepted_bytes": 5689,
+          "accepted_sha256": "4a57cf22af1ffe9efa83ca7c977bdaa77487a0066d0e31766627d2a2b617228b",
+          "accepted_git_blob": "d336e3434e76c1f8a7b6a3612a3975080df25dd0",
+          "accepted_identity_verified": true,
+          "accepted_payload_exact": true,
+          "method": "whole file exact"
+        },
+        {
+          "path": "source/data/prophecy-2-samuel-01-04.json",
+          "accepted_bytes": 10487,
+          "accepted_sha256": "02a682a35bbb07d37597376f14e66fb09b47d5a00cd9919c79ba535692196268",
+          "accepted_git_blob": "5668cd0e24143146882a931c2ca759ed47b03c50",
+          "accepted_identity_verified": true,
+          "accepted_payload_exact": true,
+          "method": "whole file exact"
+        },
+        {
+          "path": "source/data/artwork-plan-2-samuel-01-04.json",
+          "accepted_bytes": 8190,
+          "accepted_sha256": "45f5f7ce2f9348e088e0645512f70a713ce067d64af2079a16a044fe42482dd3",
+          "accepted_git_blob": "953aeeeee2a303a5e239db9cb34b5d62f02253a2",
+          "accepted_identity_verified": true,
+          "accepted_payload_exact": true,
+          "method": "whole file exact"
+        },
+        {
+          "path": "source/data/visuals-2-samuel-01-04.json",
+          "accepted_bytes": 3976,
+          "accepted_sha256": "4e5bd0b2770111754274b1da6fda9f64bf7051342fcf0e47579020cccf47117a",
+          "accepted_git_blob": "9eb7ed35927e2901738d283907fbb4e673be31fd",
+          "accepted_identity_verified": true,
+          "accepted_payload_exact": true,
+          "method": "whole file exact"
+        },
+        {
+          "path": "docs/handoffs/10-2-samuel.md",
+          "accepted_bytes": 12145,
+          "accepted_sha256": "b7bc7c37f0b830bfc23891cc38180c1f8751f0014a04d37affe77323040da02b",
+          "accepted_git_blob": "fcd9d7e37438f346ffd107c3fd96a0a21552a8cd",
+          "accepted_identity_verified": true,
+          "accepted_payload_exact": true,
+          "method": "whole accepted payload is an exact suffix"
+        }
+      ]
+    },
+    {
+      "id": "metadata_source_counts_supported",
+      "status": "PASS",
+      "detail": {
+        "words": 14503,
+        "questions": 32,
+        "reading_map_rows": 29
+      }
+    },
+    {
+      "id": "unchanged_owner_runner_ownership_accepts_current_tree",
+      "status": "PASS",
+      "detail": {
+        "unauthorized_additions": [],
+        "unauthorized_modifications": [],
+        "missing": []
+      }
+    },
+    {
+      "id": "runtime_and_milestone_gates_false",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "id": "original_acceptances_not_reopened",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "id": "six_fields_in_both_current_handoffs",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "id": "no_next_batch_manuscript",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "id": "existing_acceptance_prompt_preserved",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "id": "all_new_json_parse",
+      "status": "PASS",
+      "detail": null
+    }
+  ],
+  "check_count": 19,
+  "passed": 19,
+  "findings": [],
+  "unresolved_findings": 0,
+  "reader_runtime_accepted": false,
+  "milestone_complete": false,
+  "browser_sessions": 0,
+  "screenshots_reviewed": 0,
+  "source_validator_reexecuted": false,
+  "static_checker_reexecuted": false,
+  "publication_remaining": "Actual final task/main commit/API-tree/file verification and fresh published static check, then owner Chrome execution and independent evidence acceptance.",
+  "interpretive_notes": [
+    "The 12,145-byte accepted source handoff is preserved as an exact suffix, not falsely called unchanged whole-file identity.",
+    "The initial ownership listed a possible alternate handoff filename; continuity-prefixes.json records its noncreation and use of the unchanged existing assignment.",
+    "References to final PR records designate the required post-merge record; the current six-field handoffs explicitly retain publication/readback as outstanding.",
+    "Original failed or pending historical reports are unchanged; their later accepted scopes remain distinguished."
+  ]
+}
