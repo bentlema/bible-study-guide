@@ -1,0 +1,167 @@
+{
+  "schema": 1,
+  "reviewer": "/root/implementation_review",
+  "role": "Independent implementation/publication/evidence reviewer; no implementation changes",
+  "recorded_utc": "2026-12-09T17:47:19.982141+00:00",
+  "status": "PASS_CODE_REVIEW_ONLY",
+  "reviewed_commit": "664a55df34bc4a1a2611d82178a03a8e2c361b36",
+  "reviewed_tree": "40eae62f6249d589ea1a09a06216dab2219bc4b3",
+  "scope": "Complete independent reading of seven new QA executables, both before-editing ownership records and six-field QA README at the frozen initial derivative checkpoint. Earlier accepted 5\u20138 evidence was not reopened.",
+  "file_identities": [
+    {
+      "path": "docs/qa/2-samuel-09-12/README.md",
+      "bytes": 3439,
+      "sha256": "2cfe4068c69997e116a81c795e2492cecc6ee9696e1c0ca05c07a94badfa6766"
+    },
+    {
+      "path": "docs/qa/2-samuel-09-12/capture-samuel-chart.mjs",
+      "bytes": 7641,
+      "sha256": "ea813191694e5c2afe3cfafeaa06cb752d91ee0fb99791d455327e1e7ec80137"
+    },
+    {
+      "path": "docs/qa/2-samuel-09-12/check-offline.mjs",
+      "bytes": 24909,
+      "sha256": "e6fe33680d3aa7f241338acc022239ad7d94645729605a9750af21c9073fd3da"
+    },
+    {
+      "path": "docs/qa/2-samuel-09-12/check-source-to-html.mjs",
+      "bytes": 9170,
+      "sha256": "93441c272ad90323c0d05131274aacb15e19db1ec188f687831e3ba85516d882"
+    },
+    {
+      "path": "docs/qa/2-samuel-09-12/check-static-reader.mjs",
+      "bytes": 9146,
+      "sha256": "1964530bfa0b51ded0fe8b22cf1297f1bfd1991b6217a3199973afc4e1179c9f"
+    },
+    {
+      "path": "docs/qa/2-samuel-09-12/coordinator-ownership-before-editing.json",
+      "bytes": 1455,
+      "sha256": "99ac10634982132516127d3955684834fb5506e668875199e759eca7565b122e"
+    },
+    {
+      "path": "docs/qa/2-samuel-09-12/ownership-before-editing.json",
+      "bytes": 1262,
+      "sha256": "5a5c633786cd959d6fed83e50f675fca6475d6b15859835402e465d68847caa3"
+    },
+    {
+      "path": "docs/qa/2-samuel-09-12/run-macos-offline.mjs",
+      "bytes": 14028,
+      "sha256": "6319db806f5105d2ba14d37f3b29c0a28f2ca2d954b51fa0a65487c4154f5a3e"
+    },
+    {
+      "path": "docs/qa/2-samuel-09-12/static-reader-parser.py",
+      "bytes": 6967,
+      "sha256": "56e4d28bd4e6709b3219068618f6fe8d3cdd59004c45d1d4a75e8e4735c323bb"
+    },
+    {
+      "path": "docs/qa/2-samuel-09-12/verify-samuel-reader.mjs",
+      "bytes": 21114,
+      "sha256": "a639ae8a648244203655aaff0770e7a6c201d237c462fb101a29e9a469388529"
+    }
+  ],
+  "blocking_findings": [],
+  "checks": [
+    "All six JavaScript executables and the Python parser were read completely; full prior owner-runner/source-render checker and shared html-review integration functions were also read.",
+    "Only 14 additions under the recorded new QA prefix existed at this checkpoint; every baseline path remained byte-identical, including all earlier QA/scripts/source/assets.",
+    "279 working studies, explicit 2 Samuel 1\u201312 selection, 12-of-24 metadata, all 24 chapters/695 canonical verses and illustrated registration117 are independently asserted by new static/runtime scripts.",
+    "Both Samuel book-boundary directions, study8\u21949, navigation9\u219210\u219211\u219212 and absence of study13/link13 are covered. All earlier source1\u20138 is byte-protected.",
+    "Runtime scripts use committed clean checkouts, file URLs, offline contexts and requested 1440\u00d71000/390\u00d7844 viewports; UI routes, complete KJV modal content, chapter selector, errors, local resources, five fonts, shared130% SVG dimensions/panning and ordinary print-media dimensions are exercised.",
+    "Screenshot paths are separately retained, image/font settlement occurs before capture, actual browser protocol identity is recorded, and all reports retain pending independent screenshot-review labels.",
+    "Owner-runner baseline is exact accepted main f1b710508874af1ccbd6a901980f2ae924f88699. It accepts exact published40-hex commit and fresh nonexistent evidence directory, requires macOS/Node24/existingGoogleChrome, checks published ancestry of cloned origin/main and script bytes against published checkout, installs locked dependencies outside checkout without lifecycle scripts/browser download, never rebuilds, and retains failure logs/archive.",
+    "Owner-runner unions runtime report/reader/document/print/captured-image identities and binds them to exact published Git blobs and SHA256; static checker and parser expose a separate static input/resource identity scope.",
+    "Owner-runner enforces author/coordinator exact existing/addition ownership, every baseline path/mode, all seven historical suffixes, immutable corpus digest and no chapter13.",
+    "Owner-runner stage failures stop without browser retry/rerouting. Its overall success remains MACHINE_CHECKS_PASSED_REVIEW_PENDING, not runtime acceptance."
+  ],
+  "executed_verification": {
+    "node": "v24.22.3",
+    "syntax_only": [
+      {
+        "path": "docs/qa/2-samuel-09-12/capture-samuel-chart.mjs",
+        "command": [
+          "node",
+          "--check",
+          "capture-samuel-chart.mjs"
+        ],
+        "exit_code": 0,
+        "stdout": "",
+        "stderr": ""
+      },
+      {
+        "path": "docs/qa/2-samuel-09-12/check-offline.mjs",
+        "command": [
+          "node",
+          "--check",
+          "check-offline.mjs"
+        ],
+        "exit_code": 0,
+        "stdout": "",
+        "stderr": ""
+      },
+      {
+        "path": "docs/qa/2-samuel-09-12/check-source-to-html.mjs",
+        "command": [
+          "node",
+          "--check",
+          "check-source-to-html.mjs"
+        ],
+        "exit_code": 0,
+        "stdout": "",
+        "stderr": ""
+      },
+      {
+        "path": "docs/qa/2-samuel-09-12/check-static-reader.mjs",
+        "command": [
+          "node",
+          "--check",
+          "check-static-reader.mjs"
+        ],
+        "exit_code": 0,
+        "stdout": "",
+        "stderr": ""
+      },
+      {
+        "path": "docs/qa/2-samuel-09-12/run-macos-offline.mjs",
+        "command": [
+          "node",
+          "--check",
+          "run-macos-offline.mjs"
+        ],
+        "exit_code": 0,
+        "stdout": "",
+        "stderr": ""
+      },
+      {
+        "path": "docs/qa/2-samuel-09-12/verify-samuel-reader.mjs",
+        "command": [
+          "node",
+          "--check",
+          "verify-samuel-reader.mjs"
+        ],
+        "exit_code": 0,
+        "stdout": "",
+        "stderr": ""
+      },
+      {
+        "path": "docs/qa/2-samuel-09-12/static-reader-parser.py",
+        "command": "Python compile() in memory; no bytecode or checkout writes",
+        "exit_code": 0
+      }
+    ],
+    "browser_launches": 0,
+    "screenshots_produced_or_inspected": 0
+  },
+  "remaining_gates": [
+    "Freeze and inspect final integrated candidate, actual substantive content acceptance and exact final editorial/validator inputs.",
+    "Independently run static/source checks on final candidate and compare all accepted prior source/artifacts/reader structures to baseline.",
+    "Independently inspect final pinned paste-command bytes/runner SHA and published40-hex target.",
+    "Independently fetch final task/main publication: actual ordered parents, raw commit/tree objects, full recursive API tree and every disk file/mode/blob/SHA256.",
+    "Fresh permitted runtime execution is concretely blocked by absent installed browser engine. Existing Node24/runtime dependencies do not remove this blocker; no browser launched or download attempted.",
+    "Fresh owner execution on actual published checkout and independent review of every report/input identity/every actual screenshot are still required."
+  ],
+  "reader_runtime_accepted": false,
+  "milestone_complete": false,
+  "limitations": [
+    "Code review and syntax checks do not establish runtime correctness, visual quality, content acceptance, Safari/Firefox/physical-device/PDF behavior or private archive restoration.",
+    "This receipt is bound only to the frozen initial QA identities; later executable changes require a separate correction/review receipt."
+  ]
+}
