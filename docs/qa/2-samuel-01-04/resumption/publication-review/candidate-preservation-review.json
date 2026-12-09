@@ -1,0 +1,543 @@
+{
+  "schema": 1,
+  "reviewer": "/root/publication_review",
+  "reviewed_utc": "2026-12-09T12:22:43.236797+00:00",
+  "status": "PASS_CONTINUATION_PRESERVATION",
+  "baseline": "f1a723ff4bd0ed6caa1121b223064d4b63d90931",
+  "local_candidate": "ccfa90333c9f12cf179534172b0d21c80f9a5a6e",
+  "published_same_tree_task": "529c20cd9a70b8197ab674ab292f6092f422086e",
+  "tree": "36e646f822708757d000e4778f9ec8ee95edfd85",
+  "checks": [
+    {
+      "id": "same_published_candidate_tree",
+      "status": "PASS",
+      "detail": "Local ancestry-only checkpoint and actual published task have the same complete tree."
+    },
+    {
+      "id": "clean_candidate",
+      "status": "PASS",
+      "detail": "Original candidate has no tracked or untracked changes."
+    },
+    {
+      "id": "baseline_paths_retained",
+      "status": "PASS",
+      "detail": {
+        "missing": []
+      }
+    },
+    {
+      "id": "every_candidate_file_fully_read",
+      "status": "PASS",
+      "detail": {
+        "files": 2399,
+        "bytes": 337420845,
+        "errors": []
+      }
+    },
+    {
+      "id": "protected_earlier_manuscripts",
+      "status": "PASS",
+      "detail": {
+        "files": 267,
+        "changed": [],
+        "absent": []
+      }
+    },
+    {
+      "id": "protected_artwork_fonts_svgs",
+      "status": "PASS",
+      "detail": {
+        "files": 306,
+        "changed": [],
+        "absent": []
+      }
+    },
+    {
+      "id": "protected_historical_qa",
+      "status": "PASS",
+      "detail": {
+        "files": 1157,
+        "changed": [],
+        "absent": []
+      }
+    },
+    {
+      "id": "protected_whole_1_samuel_handoff",
+      "status": "PASS",
+      "detail": {
+        "files": 1,
+        "changed": [],
+        "absent": []
+      }
+    },
+    {
+      "id": "protected_immutable_scripture",
+      "status": "PASS",
+      "detail": {
+        "files": 2,
+        "changed": [],
+        "absent": []
+      }
+    },
+    {
+      "id": "protected_chart_implementation",
+      "status": "PASS",
+      "detail": {
+        "files": 3,
+        "changed": [],
+        "absent": []
+      }
+    },
+    {
+      "id": "protected_canonical_registers",
+      "status": "PASS",
+      "detail": {
+        "files": 2,
+        "changed": [],
+        "absent": []
+      }
+    },
+    {
+      "id": "six_complete_historical_suffixes",
+      "status": "PASS",
+      "detail": [
+        {
+          "path": "docs/PROJECT-CONTEXT.md",
+          "old_bytes": 107864,
+          "old_sha256": "3bbf1bbf79e595e33b1448c728ed4e25af9bf945f15e3cb8686222eaf0a71a96",
+          "current_bytes": 110600,
+          "added_prefix_bytes": 2736,
+          "exact_old_suffix": true
+        },
+        {
+          "path": "docs/STATUS.md",
+          "old_bytes": 108181,
+          "old_sha256": "76dc002e06b0e125767ededab88402821cb1e9692baf195885d5e3f40b052078",
+          "current_bytes": 110917,
+          "added_prefix_bytes": 2736,
+          "exact_old_suffix": true
+        },
+        {
+          "path": "docs/WORKFLOW.md",
+          "old_bytes": 66534,
+          "old_sha256": "7911360945e577690baf6988bc37c744c7059a6331ddf36178a67292f6e00ea6",
+          "current_bytes": 69270,
+          "added_prefix_bytes": 2736,
+          "exact_old_suffix": true
+        },
+        {
+          "path": "docs/CHAPTER-EXPANSION-PRIORITY.md",
+          "old_bytes": 33951,
+          "old_sha256": "fbe404094eb7682ec27fcb941788c218c27beca266ea755599c52ef5911fe40f",
+          "current_bytes": 36687,
+          "added_prefix_bytes": 2736,
+          "exact_old_suffix": true
+        },
+        {
+          "path": "source/PROJECT-PLAN.md",
+          "old_bytes": 50498,
+          "old_sha256": "35ae69a9bc9b9141d47f8773504e7954bfe02725c45bcd4f029b128f4ecc6a8f",
+          "current_bytes": 53242,
+          "added_prefix_bytes": 2744,
+          "exact_old_suffix": true
+        },
+        {
+          "path": "docs/handoffs/00-coordination.md",
+          "old_bytes": 273180,
+          "old_sha256": "e4241258171bbcb2c9d57547d3ba2374392745eaf49e3fe76b00b53f93ad5308",
+          "current_bytes": 278857,
+          "added_prefix_bytes": 5677,
+          "exact_old_suffix": true
+        }
+      ]
+    },
+    {
+      "id": "immutable_kjv_expected_sha256",
+      "status": "PASS",
+      "detail": "Windows-1252 source preserved byte-for-byte."
+    },
+    {
+      "id": "new_chapter_scope",
+      "status": "PASS",
+      "detail": [
+        "source/2-samuel-chapters/01.md",
+        "source/2-samuel-chapters/02.md",
+        "source/2-samuel-chapters/03.md",
+        "source/2-samuel-chapters/04.md"
+      ]
+    },
+    {
+      "id": "stop_before_2_samuel_5",
+      "status": "PASS",
+      "detail": "No chapter-5 manuscript exists."
+    },
+    {
+      "id": "prior_static_report_reusable",
+      "status": "PASS",
+      "detail": {
+        "tested_candidate": "6d70d29b05dae7b3a3261c587d076e3a6c1dbdf3",
+        "tested_tree": "36e646f822708757d000e4778f9ec8ee95edfd85",
+        "exact_bound_files": 716,
+        "source_rendered_studies": 271,
+        "documents": 7,
+        "browser_execution": false
+      }
+    },
+    {
+      "id": "static_metadata_271_4_24_695_117",
+      "status": "PASS",
+      "detail": {
+        "html_studies": 271,
+        "samuel_studies": 4,
+        "samuel_canonical_chapters": 24,
+        "samuel_canonical_verses": 695,
+        "illustrated_release_studies": 117,
+        "result": "PASS_STATIC_ONLY"
+      }
+    },
+    {
+      "id": "static_four_study_routes",
+      "status": "PASS",
+      "detail": {
+        "chapters": [
+          {
+            "chapter": 1,
+            "targets": [
+              "#1-samuel-chapter-31",
+              "#2-samuel-chapter-index",
+              "#2-samuel-chapter-2"
+            ],
+            "kjv_reference": [
+              "2 Samuel 1"
+            ],
+            "questions": 8
+          },
+          {
+            "chapter": 2,
+            "targets": [
+              "#2-samuel-chapter-1",
+              "#2-samuel-chapter-index",
+              "#2-samuel-chapter-3"
+            ],
+            "kjv_reference": [
+              "2 Samuel 2"
+            ],
+            "questions": 8
+          },
+          {
+            "chapter": 3,
+            "targets": [
+              "#2-samuel-chapter-2",
+              "#2-samuel-chapter-index",
+              "#2-samuel-chapter-4"
+            ],
+            "kjv_reference": [
+              "2 Samuel 3"
+            ],
+            "questions": 8
+          },
+          {
+            "chapter": 4,
+            "targets": [
+              "#2-samuel-chapter-3",
+              "#2-samuel-chapter-index"
+            ],
+            "kjv_reference": [
+              "2 Samuel 4"
+            ],
+            "questions": 8
+          }
+        ],
+        "boundary": "1 Samuel31/2 Samuel1 links present both directions",
+        "stop": 4,
+        "method": "Static target/reference inspection only; no clicks",
+        "result": "PASS_STATIC_ONLY"
+      }
+    }
+  ],
+  "check_count": 18,
+  "passed": 18,
+  "files": 2399,
+  "bytes_fully_read": 337420845,
+  "baseline_files": 2228,
+  "unchanged_baseline_whole_files": 2206,
+  "modified_baseline_paths": [
+    "Exodus-Study.html",
+    "Genesis-Study.html",
+    "Leviticus-Study.html",
+    "README.html",
+    "README.md",
+    "assets/guide-data.js",
+    "docs/CHAPTER-EXPANSION-PRIORITY.md",
+    "docs/CHAPTER-STUDIES.md",
+    "docs/PROJECT-CONTEXT.md",
+    "docs/STATUS.md",
+    "docs/WORKFLOW.md",
+    "docs/handoffs/00-coordination.md",
+    "index.html",
+    "manifest.json",
+    "source/PROJECT-PLAN.md",
+    "source/data/books.json",
+    "source/data/edition-config.json",
+    "source/data/reading-plan.json",
+    "source/scripts/build.mjs",
+    "source/scripts/check_offline.mjs",
+    "source/scripts/expansion.mjs",
+    "source/scripts/tests/html-review.test.mjs"
+  ],
+  "added_paths": [
+    "docs/handoffs/10-2-samuel.md",
+    "docs/handoffs/Bible-Study-Guide-After-2-Samuel-01-04-Review.txt",
+    "docs/qa/2-samuel-01-04/MACOS-OFFLINE-VERIFICATION.md",
+    "docs/qa/2-samuel-01-04/README.md",
+    "docs/qa/2-samuel-01-04/author-evidence/author-reading-scope.json",
+    "docs/qa/2-samuel-01-04/author-evidence/candidate-preservation-and-identities.json",
+    "docs/qa/2-samuel-01-04/author-evidence/make-fragments.py",
+    "docs/qa/2-samuel-01-04/author-evidence/read-passages.mjs",
+    "docs/qa/2-samuel-01-04/author-evidence/reading-plan.json",
+    "docs/qa/2-samuel-01-04/author-evidence/resolved-passages.json",
+    "docs/qa/2-samuel-01-04/author-evidence/scripture-reading-0.txt",
+    "docs/qa/2-samuel-01-04/author-evidence/scripture-reading-1.txt",
+    "docs/qa/2-samuel-01-04/author-evidence/scripture-reading-2.txt",
+    "docs/qa/2-samuel-01-04/author-evidence/scripture-reading-3.txt",
+    "docs/qa/2-samuel-01-04/author-evidence/scripture-reading-4.txt",
+    "docs/qa/2-samuel-01-04/author-evidence/validation-final.stdout.json",
+    "docs/qa/2-samuel-01-04/author-evidence/validation-final/pilot-2-samuel-1-4.json",
+    "docs/qa/2-samuel-01-04/author-evidence/validation-initial-input-binding.json",
+    "docs/qa/2-samuel-01-04/author-evidence/validation-initial-inputs/assets/kjv-data.js",
+    "docs/qa/2-samuel-01-04/author-evidence/validation-initial-inputs/source/2-samuel-chapters/01.md",
+    "docs/qa/2-samuel-01-04/author-evidence/validation-initial-inputs/source/2-samuel-chapters/02.md",
+    "docs/qa/2-samuel-01-04/author-evidence/validation-initial-inputs/source/2-samuel-chapters/03.md",
+    "docs/qa/2-samuel-01-04/author-evidence/validation-initial-inputs/source/2-samuel-chapters/04.md",
+    "docs/qa/2-samuel-01-04/author-evidence/validation-initial-inputs/source/data/2-samuel-audit-01-04.json",
+    "docs/qa/2-samuel-01-04/author-evidence/validation-initial-inputs/source/data/TEXT-PCE.txt",
+    "docs/qa/2-samuel-01-04/author-evidence/validation-initial-inputs/source/data/artwork-plan-2-samuel-01-04.json",
+    "docs/qa/2-samuel-01-04/author-evidence/validation-initial-inputs/source/data/artwork-plan.json",
+    "docs/qa/2-samuel-01-04/author-evidence/validation-initial-inputs/source/data/prophecy-2-samuel-01-04.json",
+    "docs/qa/2-samuel-01-04/author-evidence/validation-initial-inputs/source/data/research-2-samuel-01-04.json",
+    "docs/qa/2-samuel-01-04/author-evidence/validation-initial-inputs/source/data/visuals-2-samuel-01-04.json",
+    "docs/qa/2-samuel-01-04/author-evidence/validation-initial-inputs/validator/assets/app.js",
+    "docs/qa/2-samuel-01-04/author-evidence/validation-initial/pilot-2-samuel-1-4.json",
+    "docs/qa/2-samuel-01-04/author-publication-map.json",
+    "docs/qa/2-samuel-01-04/capture-samuel-chart.mjs",
+    "docs/qa/2-samuel-01-04/check-offline.mjs",
+    "docs/qa/2-samuel-01-04/check-source-to-html.mjs",
+    "docs/qa/2-samuel-01-04/check-static-reader.mjs",
+    "docs/qa/2-samuel-01-04/content-review/assigned-reading-00.txt",
+    "docs/qa/2-samuel-01-04/content-review/assigned-reading-01.txt",
+    "docs/qa/2-samuel-01-04/content-review/assigned-resolved.json",
+    "docs/qa/2-samuel-01-04/content-review/chapter-01-initial-additional-reading-plan.json",
+    "docs/qa/2-samuel-01-04/content-review/chapter-01-initial-citation-reconciliation.json",
+    "docs/qa/2-samuel-01-04/content-review/chapter-01-initial-review.json",
+    "docs/qa/2-samuel-01-04/content-review/chapter-02-initial-review.json",
+    "docs/qa/2-samuel-01-04/content-review/chapter-04-extra-plan.json",
+    "docs/qa/2-samuel-01-04/content-review/chapter-04-extra-reading-00.txt",
+    "docs/qa/2-samuel-01-04/content-review/chapter-04-extra-resolved.json",
+    "docs/qa/2-samuel-01-04/content-review/chapters-01-02-initial-additional-reading-plan.json",
+    "docs/qa/2-samuel-01-04/content-review/chapters-01-02-initial-citation-reconciliation.json",
+    "docs/qa/2-samuel-01-04/content-review/chapters-01-03-initial-additional-reading-plan.json",
+    "docs/qa/2-samuel-01-04/content-review/chapters-01-03-initial-citation-reconciliation.json",
+    "docs/qa/2-samuel-01-04/content-review/chapters-01-04-initial-additional-reading-plan.json",
+    "docs/qa/2-samuel-01-04/content-review/chapters-01-04-initial-citation-reconciliation.json",
+    "docs/qa/2-samuel-01-04/content-review/final-candidate-additional-reading-plan.json",
+    "docs/qa/2-samuel-01-04/content-review/final-candidate-citation-reconciliation.json",
+    "docs/qa/2-samuel-01-04/content-review/final-editorial-review.json",
+    "docs/qa/2-samuel-01-04/content-review/finding-001-initial.json",
+    "docs/qa/2-samuel-01-04/content-review/finding-001-resolution.json",
+    "docs/qa/2-samuel-01-04/content-review/finding-002-initial.json",
+    "docs/qa/2-samuel-01-04/content-review/finding-002-resolution.json",
+    "docs/qa/2-samuel-01-04/content-review/finding-003-initial.json",
+    "docs/qa/2-samuel-01-04/content-review/finding-003-resolution.json",
+    "docs/qa/2-samuel-01-04/content-review/focused-validation-final/pilot-2-samuel-1-4.json",
+    "docs/qa/2-samuel-01-04/content-review/initial-01-identity.json",
+    "docs/qa/2-samuel-01-04/content-review/initial-01.md",
+    "docs/qa/2-samuel-01-04/content-review/initial-02-identity.json",
+    "docs/qa/2-samuel-01-04/content-review/initial-02.md",
+    "docs/qa/2-samuel-01-04/content-review/initial-03-identity.json",
+    "docs/qa/2-samuel-01-04/content-review/initial-03.md",
+    "docs/qa/2-samuel-01-04/content-review/initial-04-identity.json",
+    "docs/qa/2-samuel-01-04/content-review/initial-04.md",
+    "docs/qa/2-samuel-01-04/content-review/initial-all-reading-00.txt",
+    "docs/qa/2-samuel-01-04/content-review/initial-all-reading-01.txt",
+    "docs/qa/2-samuel-01-04/content-review/initial-all-reading-02.txt",
+    "docs/qa/2-samuel-01-04/content-review/initial-all-reading-03.txt",
+    "docs/qa/2-samuel-01-04/content-review/initial-all-resolved.json",
+    "docs/qa/2-samuel-01-04/content-review/initial-fragments-identities.json",
+    "docs/qa/2-samuel-01-04/content-review/initial-fragments/10-2-samuel.md",
+    "docs/qa/2-samuel-01-04/content-review/initial-fragments/2-samuel-audit-01-04.json",
+    "docs/qa/2-samuel-01-04/content-review/initial-fragments/artwork-plan-2-samuel-01-04.json",
+    "docs/qa/2-samuel-01-04/content-review/initial-fragments/prophecy-2-samuel-01-04.json",
+    "docs/qa/2-samuel-01-04/content-review/initial-fragments/research-2-samuel-01-04.json",
+    "docs/qa/2-samuel-01-04/content-review/initial-fragments/visuals-2-samuel-01-04.json",
+    "docs/qa/2-samuel-01-04/content-review/initial-reading-plan.json",
+    "docs/qa/2-samuel-01-04/content-review/instruction-reading.json",
+    "docs/qa/2-samuel-01-04/content-review/preserved-initial-input-verification.json",
+    "docs/qa/2-samuel-01-04/content-review/published-source-binding.json",
+    "docs/qa/2-samuel-01-04/content-review/published-source-full-file-manifest.json",
+    "docs/qa/2-samuel-01-04/content-review/read-passages.mjs",
+    "docs/qa/2-samuel-01-04/content-review/reconcile-citations.mjs",
+    "docs/qa/2-samuel-01-04/content-review/scripture-reading-final-attestation.json",
+    "docs/qa/2-samuel-01-04/content-review/scripture-reading-initial-attestation.json",
+    "docs/qa/2-samuel-01-04/content-review/scripture-source-reconciliation.json",
+    "docs/qa/2-samuel-01-04/coordinator-evidence/build.json",
+    "docs/qa/2-samuel-01-04/coordinator-evidence/build.stderr.txt",
+    "docs/qa/2-samuel-01-04/coordinator-evidence/build.stdout.txt",
+    "docs/qa/2-samuel-01-04/coordinator-evidence/focused-validation/pilot-2-samuel-1-4.json",
+    "docs/qa/2-samuel-01-04/coordinator-evidence/html-review-regression.json",
+    "docs/qa/2-samuel-01-04/coordinator-evidence/html-review-regression.stderr.txt",
+    "docs/qa/2-samuel-01-04/coordinator-evidence/html-review-regression.stdout.txt",
+    "docs/qa/2-samuel-01-04/coordinator-evidence/qa-preparation-api-commit.json",
+    "docs/qa/2-samuel-01-04/coordinator-evidence/qa-preparation-api-tree.json",
+    "docs/qa/2-samuel-01-04/coordinator-evidence/qa-preparation-object-readback.json",
+    "docs/qa/2-samuel-01-04/coordinator-evidence/qa-preparation-readback-summary.json",
+    "docs/qa/2-samuel-01-04/coordinator-evidence/qa-syntax-initial.json",
+    "docs/qa/2-samuel-01-04/coordinator-evidence/source-api-commit.json",
+    "docs/qa/2-samuel-01-04/coordinator-evidence/source-api-tree.json",
+    "docs/qa/2-samuel-01-04/coordinator-ownership-before-editing.json",
+    "docs/qa/2-samuel-01-04/dependency-preflight.json",
+    "docs/qa/2-samuel-01-04/initial-advertised-refs.txt",
+    "docs/qa/2-samuel-01-04/initial-api-inventory.json",
+    "docs/qa/2-samuel-01-04/initial-branch-content-inventory.json",
+    "docs/qa/2-samuel-01-04/instruction-reading-completion.json",
+    "docs/qa/2-samuel-01-04/instruction-reading-inventory.json",
+    "docs/qa/2-samuel-01-04/ownership-before-editing.json",
+    "docs/qa/2-samuel-01-04/pr17-final-record.md",
+    "docs/qa/2-samuel-01-04/preparation-publication.json",
+    "docs/qa/2-samuel-01-04/qa-preparation.json",
+    "docs/qa/2-samuel-01-04/reader.json",
+    "docs/qa/2-samuel-01-04/retained-worktree-inventory.json",
+    "docs/qa/2-samuel-01-04/run-macos-offline.mjs",
+    "docs/qa/2-samuel-01-04/runtime-instruction-reading.json",
+    "docs/qa/2-samuel-01-04/runtime-investigation.json",
+    "docs/qa/2-samuel-01-04/runtime-review/coordination-complete-reading.json",
+    "docs/qa/2-samuel-01-04/runtime-review/corrected/docs/qa/2-samuel-01-04/capture-samuel-chart.mjs",
+    "docs/qa/2-samuel-01-04/runtime-review/corrected/docs/qa/2-samuel-01-04/check-offline.mjs",
+    "docs/qa/2-samuel-01-04/runtime-review/corrected/docs/qa/2-samuel-01-04/check-source-to-html.mjs",
+    "docs/qa/2-samuel-01-04/runtime-review/corrected/docs/qa/2-samuel-01-04/check-static-reader.mjs",
+    "docs/qa/2-samuel-01-04/runtime-review/corrected/docs/qa/2-samuel-01-04/coordinator-ownership-before-editing.json",
+    "docs/qa/2-samuel-01-04/runtime-review/corrected/docs/qa/2-samuel-01-04/dependency-preflight.json",
+    "docs/qa/2-samuel-01-04/runtime-review/corrected/docs/qa/2-samuel-01-04/ownership-before-editing.json",
+    "docs/qa/2-samuel-01-04/runtime-review/corrected/docs/qa/2-samuel-01-04/run-macos-offline.mjs",
+    "docs/qa/2-samuel-01-04/runtime-review/corrected/docs/qa/2-samuel-01-04/static-reader-parser.py",
+    "docs/qa/2-samuel-01-04/runtime-review/corrected/docs/qa/2-samuel-01-04/verify-samuel-reader.mjs",
+    "docs/qa/2-samuel-01-04/runtime-review/corrected/snapshot.json",
+    "docs/qa/2-samuel-01-04/runtime-review/corrected/source/data/edition-config.json",
+    "docs/qa/2-samuel-01-04/runtime-review/corrected/source/scripts/build.mjs",
+    "docs/qa/2-samuel-01-04/runtime-review/corrected/source/scripts/check_offline.mjs",
+    "docs/qa/2-samuel-01-04/runtime-review/corrected/source/scripts/expansion.mjs",
+    "docs/qa/2-samuel-01-04/runtime-review/corrected/source/scripts/tests/html-review.test.mjs",
+    "docs/qa/2-samuel-01-04/runtime-review/final-code-review-readable.json",
+    "docs/qa/2-samuel-01-04/runtime-review/final-code-review.json",
+    "docs/qa/2-samuel-01-04/runtime-review/initial-review.json",
+    "docs/qa/2-samuel-01-04/runtime-review/initial/docs/qa/2-samuel-01-04/capture-samuel-chart.mjs",
+    "docs/qa/2-samuel-01-04/runtime-review/initial/docs/qa/2-samuel-01-04/check-offline.mjs",
+    "docs/qa/2-samuel-01-04/runtime-review/initial/docs/qa/2-samuel-01-04/check-source-to-html.mjs",
+    "docs/qa/2-samuel-01-04/runtime-review/initial/docs/qa/2-samuel-01-04/check-static-reader.mjs",
+    "docs/qa/2-samuel-01-04/runtime-review/initial/docs/qa/2-samuel-01-04/coordinator-ownership-before-editing.json",
+    "docs/qa/2-samuel-01-04/runtime-review/initial/docs/qa/2-samuel-01-04/dependency-preflight.json",
+    "docs/qa/2-samuel-01-04/runtime-review/initial/docs/qa/2-samuel-01-04/ownership-before-editing.json",
+    "docs/qa/2-samuel-01-04/runtime-review/initial/docs/qa/2-samuel-01-04/run-macos-offline.mjs",
+    "docs/qa/2-samuel-01-04/runtime-review/initial/docs/qa/2-samuel-01-04/static-reader-parser.py",
+    "docs/qa/2-samuel-01-04/runtime-review/initial/docs/qa/2-samuel-01-04/verify-samuel-reader.mjs",
+    "docs/qa/2-samuel-01-04/runtime-review/initial/snapshot.json",
+    "docs/qa/2-samuel-01-04/runtime-review/initial/source/data/edition-config.json",
+    "docs/qa/2-samuel-01-04/runtime-review/initial/source/scripts/build.mjs",
+    "docs/qa/2-samuel-01-04/runtime-review/initial/source/scripts/check_offline.mjs",
+    "docs/qa/2-samuel-01-04/runtime-review/initial/source/scripts/expansion.mjs",
+    "docs/qa/2-samuel-01-04/runtime-review/initial/source/scripts/tests/html-review.test.mjs",
+    "docs/qa/2-samuel-01-04/runtime-review/syntax-review.json",
+    "docs/qa/2-samuel-01-04/static-reader-parser.py",
+    "docs/qa/2-samuel-01-04/verify-samuel-reader.mjs",
+    "source/2-samuel-chapters/01.md",
+    "source/2-samuel-chapters/02.md",
+    "source/2-samuel-chapters/03.md",
+    "source/2-samuel-chapters/04.md",
+    "source/data/2-samuel-audit-01-04.json",
+    "source/data/artwork-plan-2-samuel-01-04.json",
+    "source/data/prophecy-2-samuel-01-04.json",
+    "source/data/research-2-samuel-01-04.json",
+    "source/data/visuals-2-samuel-01-04.json"
+  ],
+  "deleted_paths": [],
+  "worktrees": [
+    {
+      "worktree": "/workspace/scratch/915d1dc3f99e/bible-study-guide",
+      "HEAD": "ccfa90333c9f12cf179534172b0d21c80f9a5a6e",
+      "branch": "refs/heads/integration/2-samuel-01-04",
+      "available": true,
+      "status": ""
+    },
+    {
+      "worktree": "/workspace/scratch/5cd06442da51/bible-study-guide",
+      "HEAD": "ccfa90333c9f12cf179534172b0d21c80f9a5a6e",
+      "branch": "refs/heads/integration/2-samuel-01-04-resume",
+      "available": true,
+      "status": "?? docs/qa/2-samuel-01-04/resumption/\n"
+    },
+    {
+      "worktree": "/workspace/scratch/915d1dc3f99e/author",
+      "HEAD": "770ebac69f9c603a691766cfe581748b82e82345",
+      "branch": "refs/heads/book/2-samuel-01-04",
+      "available": true,
+      "status": ""
+    },
+    {
+      "worktree": "/workspace/scratch/915d1dc3f99e/baseline",
+      "HEAD": "f1a723ff4bd0ed6caa1121b223064d4b63d90931",
+      "detached": true,
+      "available": true,
+      "status": ""
+    },
+    {
+      "worktree": "/workspace/scratch/915d1dc3f99e/published-source",
+      "HEAD": "d3694baeac505d4757862ff17d8535fa6207f4ee",
+      "detached": true,
+      "available": true,
+      "status": ""
+    },
+    {
+      "worktree": "/workspace/scratch/915d1dc3f99e/review",
+      "HEAD": "f1a723ff4bd0ed6caa1121b223064d4b63d90931",
+      "branch": "refs/heads/review/2-samuel-01-04",
+      "available": true,
+      "status": ""
+    }
+  ],
+  "original_static_receipts": [
+    {
+      "filename": "candidate-static-reader.json",
+      "bytes": 264588,
+      "sha256": "8804d1bc3215b770f44d0809f42bde8c07eb2234baa2438371f240dc1ffa1bbb"
+    },
+    {
+      "filename": "candidate-static-execution.json",
+      "bytes": 1166,
+      "sha256": "18b8fdb64cc5c7f314f534ea214bac1c9328541ebe0738df06ec1f9eb99711e0"
+    },
+    {
+      "filename": "candidate-checkout-provenance.json",
+      "bytes": 1471,
+      "sha256": "5cdb78419c33974f890ab9b48bee0ae748cadf9697fa82aeb45cadc781c58b2e"
+    },
+    {
+      "filename": "candidate-static-reader.stdout.txt",
+      "bytes": 159,
+      "sha256": "7b1391b5e423e7fa7f18e27bc02e53c3f170727d8a14a297650ea5d0da372d84"
+    },
+    {
+      "filename": "candidate-static-reader.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "reader_runtime_accepted": false,
+  "milestone_complete": false,
+  "browser_sessions": 0,
+  "rebuilds": 0,
+  "scope_limits": [
+    "Not substantive manuscript review; original independent source acceptance retains its identity.",
+    "Not fresh published-main static execution or final-main readback; those remain required after merge.",
+    "No browser or screenshot inspection occurred; owner Chrome execution remains pending.",
+    "No untracked private archive or inaccessible historical worktree recovery is claimed."
+  ]
+}

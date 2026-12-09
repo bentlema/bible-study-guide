@@ -1,0 +1,233 @@
+{
+  "schema": 1,
+  "agent": "/root/runtime_author",
+  "recorded_utc": "2026-12-09T12:20:41.771244+00:00",
+  "scope": "Recovery of exact previously reviewed runtime implementation; current installed-runtime inventory. No new code, source review, browser execution, or screenshot acceptance.",
+  "starting_local_commit": "ccfa90333c9f12cf179534172b0d21c80f9a5a6e",
+  "review_receipt": {
+    "path": "docs/qa/2-samuel-01-04/runtime-review/final-code-review-readable.json",
+    "sha256": "9f4d316e43ad6b92334536f906ed1261e2ce5fa3f2fba9ce51c0f81268def7c0",
+    "bytes": 16182,
+    "status": "PASS_INDEPENDENT_CODE_REVIEW",
+    "checks": 27,
+    "blocking_findings": 0
+  },
+  "identity_checks": [
+    {
+      "path": "docs/qa/2-samuel-01-04/run-macos-offline.mjs",
+      "bytes": 14005,
+      "sha256": "739817ba0f104f1b2a5fa2b869444fd2c861ec01e03a21c9ab6dac219d1ade54",
+      "git_blob": "6f0d61806de87f5afda2e4fcf719e43792c2f5f8",
+      "actual_sha256": "739817ba0f104f1b2a5fa2b869444fd2c861ec01e03a21c9ab6dac219d1ade54",
+      "actual_bytes": 14005,
+      "actual_git_blob": "6f0d61806de87f5afda2e4fcf719e43792c2f5f8",
+      "exact": true
+    },
+    {
+      "path": "docs/qa/2-samuel-01-04/verify-samuel-reader.mjs",
+      "bytes": 19873,
+      "sha256": "0a0bb61d695ba01a4843820df8e5f7da6348ea7ea974231fe85e570b063df79e",
+      "git_blob": "8b83bc59328a62656b7765c72260d3d905aad2c0",
+      "actual_sha256": "0a0bb61d695ba01a4843820df8e5f7da6348ea7ea974231fe85e570b063df79e",
+      "actual_bytes": 19873,
+      "actual_git_blob": "8b83bc59328a62656b7765c72260d3d905aad2c0",
+      "exact": true
+    },
+    {
+      "path": "docs/qa/2-samuel-01-04/capture-samuel-chart.mjs",
+      "bytes": 7641,
+      "sha256": "ea813191694e5c2afe3cfafeaa06cb752d91ee0fb99791d455327e1e7ec80137",
+      "git_blob": "63b639936e94b66ac506f92da3a89a69cd7efbfc",
+      "actual_sha256": "ea813191694e5c2afe3cfafeaa06cb752d91ee0fb99791d455327e1e7ec80137",
+      "actual_bytes": 7641,
+      "actual_git_blob": "63b639936e94b66ac506f92da3a89a69cd7efbfc",
+      "exact": true
+    },
+    {
+      "path": "docs/qa/2-samuel-01-04/check-source-to-html.mjs",
+      "bytes": 9170,
+      "sha256": "a32a3a62d4d7709f9ac2ec8526aa28fcbd3bf7e86aa6f382d66ecdc93d69a92a",
+      "git_blob": "4297da746d8090582bcdb38cd6ed794aff0b6d7a",
+      "actual_sha256": "a32a3a62d4d7709f9ac2ec8526aa28fcbd3bf7e86aa6f382d66ecdc93d69a92a",
+      "actual_bytes": 9170,
+      "actual_git_blob": "4297da746d8090582bcdb38cd6ed794aff0b6d7a",
+      "exact": true
+    },
+    {
+      "path": "docs/qa/2-samuel-01-04/check-offline.mjs",
+      "bytes": 24795,
+      "sha256": "5cac72c08c0e00ceac550389ab857b80f66d828e29b513474a753bae98035fa0",
+      "git_blob": "a8487f5435c0d0d36e5a10d0c9136637b04df981",
+      "actual_sha256": "5cac72c08c0e00ceac550389ab857b80f66d828e29b513474a753bae98035fa0",
+      "actual_bytes": 24795,
+      "actual_git_blob": "a8487f5435c0d0d36e5a10d0c9136637b04df981",
+      "exact": true
+    },
+    {
+      "path": "docs/qa/2-samuel-01-04/check-static-reader.mjs",
+      "bytes": 9023,
+      "sha256": "a4ae0aa83499eccac45d422b3987ad99bd0aa781eb150999a63409c9543d8261",
+      "git_blob": "b86c3894fb337c1abfbb2d9029fb0b74dea63c94",
+      "actual_sha256": "a4ae0aa83499eccac45d422b3987ad99bd0aa781eb150999a63409c9543d8261",
+      "actual_bytes": 9023,
+      "actual_git_blob": "b86c3894fb337c1abfbb2d9029fb0b74dea63c94",
+      "exact": true
+    },
+    {
+      "path": "docs/qa/2-samuel-01-04/static-reader-parser.py",
+      "bytes": 6943,
+      "sha256": "30a9575d9085691230a186c8c836e2e4f4e5153db89fe5c1aac9a11dd325affd",
+      "git_blob": "1057dd84da405d6ec4a398961de67cf306c3cfed",
+      "actual_sha256": "30a9575d9085691230a186c8c836e2e4f4e5153db89fe5c1aac9a11dd325affd",
+      "actual_bytes": 6943,
+      "actual_git_blob": "1057dd84da405d6ec4a398961de67cf306c3cfed",
+      "exact": true
+    },
+    {
+      "path": "docs/qa/2-samuel-01-04/ownership-before-editing.json",
+      "bytes": 982,
+      "sha256": "89ad44f816d24b939089e3672c551609c09f49785329ce869af6ba31d26b4c62",
+      "git_blob": "4e15731997c067bc8ff9318113db32244c9cf15c",
+      "actual_sha256": "89ad44f816d24b939089e3672c551609c09f49785329ce869af6ba31d26b4c62",
+      "actual_bytes": 982,
+      "actual_git_blob": "4e15731997c067bc8ff9318113db32244c9cf15c",
+      "exact": true
+    },
+    {
+      "path": "docs/qa/2-samuel-01-04/coordinator-ownership-before-editing.json",
+      "bytes": 1363,
+      "sha256": "fa15c878f219916e30ac178c84bb00b9036719e69e83bc2c5f959af7b535ed70",
+      "git_blob": "a25e8006dcc368f13b9db93b63f49676f2d1d81d",
+      "actual_sha256": "fa15c878f219916e30ac178c84bb00b9036719e69e83bc2c5f959af7b535ed70",
+      "actual_bytes": 1363,
+      "actual_git_blob": "a25e8006dcc368f13b9db93b63f49676f2d1d81d",
+      "exact": true
+    },
+    {
+      "path": "docs/qa/2-samuel-01-04/dependency-preflight.json",
+      "bytes": 768,
+      "sha256": "c5fb39be4176067e0903cc17e255e8a94f9045faa6c28e30ae7c4ccdaa66cd28",
+      "git_blob": "5545de95aab8f4a913a0ae58921a771d7128c8ea",
+      "actual_sha256": "c5fb39be4176067e0903cc17e255e8a94f9045faa6c28e30ae7c4ccdaa66cd28",
+      "actual_bytes": 768,
+      "actual_git_blob": "5545de95aab8f4a913a0ae58921a771d7128c8ea",
+      "exact": true
+    },
+    {
+      "path": "source/scripts/build.mjs",
+      "bytes": 36284,
+      "sha256": "ac505a827e53373a1479bc646383227272e80722d75883ce5adbaa69155a1661",
+      "git_blob": "91d3fb04edf05a5f92d865da417e4336d1ce50f7",
+      "actual_sha256": "ac505a827e53373a1479bc646383227272e80722d75883ce5adbaa69155a1661",
+      "actual_bytes": 36284,
+      "actual_git_blob": "91d3fb04edf05a5f92d865da417e4336d1ce50f7",
+      "exact": true
+    },
+    {
+      "path": "source/scripts/expansion.mjs",
+      "bytes": 12111,
+      "sha256": "44e8d1bd4edfd516271f4f4c9c6e021012a739bcc8f03f18cd8fb03e236c64c1",
+      "git_blob": "77ecdbab06ca61b8509ca008c6f331de7b3f4e24",
+      "actual_sha256": "44e8d1bd4edfd516271f4f4c9c6e021012a739bcc8f03f18cd8fb03e236c64c1",
+      "actual_bytes": 12111,
+      "actual_git_blob": "77ecdbab06ca61b8509ca008c6f331de7b3f4e24",
+      "exact": true
+    },
+    {
+      "path": "source/scripts/check_offline.mjs",
+      "bytes": 21993,
+      "sha256": "f1de0e90b972144a49304288f818f4eb677b95b0dfa49f36f81ac0093b04b3a4",
+      "git_blob": "9dbf932456d7d5f8b2df5df53d8f29328387e266",
+      "actual_sha256": "f1de0e90b972144a49304288f818f4eb677b95b0dfa49f36f81ac0093b04b3a4",
+      "actual_bytes": 21993,
+      "actual_git_blob": "9dbf932456d7d5f8b2df5df53d8f29328387e266",
+      "exact": true
+    },
+    {
+      "path": "source/scripts/tests/html-review.test.mjs",
+      "bytes": 5953,
+      "sha256": "2c991c75f5f0132c90ba315ebddb67f5e2ac68e621787f57864c1fab3db4c711",
+      "git_blob": "2e7c0db428107faa2cb49a8efbd6e117ed507638",
+      "actual_sha256": "2c991c75f5f0132c90ba315ebddb67f5e2ac68e621787f57864c1fab3db4c711",
+      "actual_bytes": 5953,
+      "actual_git_blob": "2e7c0db428107faa2cb49a8efbd6e117ed507638",
+      "exact": true
+    },
+    {
+      "path": "source/data/edition-config.json",
+      "bytes": 5215,
+      "sha256": "af7ae5da45b30eda07ddb02c300381223b0865232d41bca9d65b80a004d19569",
+      "git_blob": "afc61471a5f9e929a22362cbc9968bd392282dc1",
+      "actual_sha256": "af7ae5da45b30eda07ddb02c300381223b0865232d41bca9d65b80a004d19569",
+      "actual_bytes": 5215,
+      "actual_git_blob": "afc61471a5f9e929a22362cbc9968bd392282dc1",
+      "exact": true
+    }
+  ],
+  "all_15_reviewed_files_exact": true,
+  "path_discovery": {
+    "chromium": "/usr/bin/chromium",
+    "chromium-browser": null,
+    "google-chrome": null,
+    "google-chrome-stable": null,
+    "chrome": null,
+    "firefox": null,
+    "node": "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+    "npm": "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/npm"
+  },
+  "single_version_probe": {
+    "command": [
+      "/usr/bin/chromium",
+      "--version"
+    ],
+    "exit_code": 127,
+    "stdout": "",
+    "stderr": "/usr/bin/chromium: 9: [: 5225701376: unexpected operator\n/usr/bin/chromium: 153: exec: /usr/lib/chromium/chromium: not found\n"
+  },
+  "bounded_filesystem_search": {
+    "max_depth": 5,
+    "exclusions": [
+      ".git",
+      "node_modules",
+      "proc",
+      "sys"
+    ],
+    "hits": []
+  },
+  "actions": {
+    "repository_edits": 0,
+    "browser_sessions": 0,
+    "screenshots": 0,
+    "browser_downloads": 0,
+    "browser_installs": 0,
+    "denied_action_retries": 0,
+    "alternate_browser_routes": 0
+  },
+  "concrete_blocker": "No usable installed browser engine. /usr/bin/chromium launcher exits 127 because /usr/lib/chromium/chromium is absent. Existing-Chrome owner run is required.",
+  "owner_runner": {
+    "path": "docs/qa/2-samuel-01-04/run-macos-offline.mjs",
+    "sha256": "739817ba0f104f1b2a5fa2b869444fd2c861ec01e03a21c9ab6dac219d1ade54",
+    "arguments": [
+      "actual 40-character published main SHA",
+      "new nonexistent output directory",
+      "optional existing Google Chrome executable"
+    ],
+    "node_major": 24,
+    "default_chrome": "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
+    "baseline": "f1a723ff4bd0ed6caa1121b223064d4b63d90931",
+    "rebuild": false,
+    "runtime_networking": false,
+    "viewports": [
+      [
+        1440,
+        1000
+      ],
+      [
+        390,
+        844
+      ]
+    ]
+  },
+  "reader_runtime_accepted": false,
+  "milestone_complete": false
+}

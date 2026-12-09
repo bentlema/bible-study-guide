@@ -1,3 +1,43 @@
+# 2 Samuel 1–4 — current integrated-source handoff
+
+Last updated: December 9, 2026 (America/Boise). **Source accepted and working reader built; fresh published runtime acceptance pending. Stop before chapter 5.** This additive current-status prefix preserves the complete accepted source handoff below.
+
+## 1. Starting version and ownership
+
+Original source task started at main `f1a723ff4bd0ed6caa1121b223064d4b63d90931`. The first attempt published accepted source `d3694baeac505d4757862ff17d8535fa6207f4ee`, tree `01f16e1f244f73ba6d067d70ff41402a9ae1f07c`, and reader integration `529c20cd9a70b8197ab674ab292f6092f422086e`, tree `36e646f822708757d000e4778f9ec8ee95edfd85`. Local ancestry checkpoint `ccfa90333c9f12cf179534172b0d21c80f9a5a6e` has the same reader tree. These are references, never reset targets.
+
+Original author `/root/book_author` and separate content reviewer `/root/content_review` completed their recorded work. Coordinator `/root` resumes on isolated `integration/2-samuel-01-04-resume`, with separate source-continuity, runtime-inventory and publication/preservation reviewers. This prefix and new resumption QA are coordinator-owned; manuscripts/fragments, earlier handoff bytes and all existing evidence are preserved. [Before-edit ownership](../qa/2-samuel-01-04/resumption/ownership-before-editing.json).
+
+## 2. Completed work
+
+Four substantive studies cover all **110 verses**, with **14,503 words**, **32 questions** and 29 reading-map rows. Original independent review read all four studies, five fragments, the handoff and 398 distinct KJV verses; all three minor findings were corrected and verified. The ten accepted source identities and unchanged final focused-validator report are complete in [original evidence](../qa/2-samuel-01-04/README.md). The historical outstanding-source-binding language below describes its earlier checkpoint.
+
+Both chapter indexes and the built offline reader include **271 studies**, including these four. All 24 canonical 2 Samuel chapters / 695 verses remain available. Navigation joins 1 Samuel 31 ↔ 2 Samuel 1 and stops at study 4. Existing studies and assets are preserved; the illustrated registration remains **117**. Original static checks, build/test receipts, and the 27-check independent runner/implementation review retain their actual scopes. Continuation verifies exact applicability rather than creating another source acceptance gate.
+
+Nine editorial files remain whole-file identical to accepted source. This handoff contains the exact accepted **12,145-byte** handoff as a suffix; do not describe its new whole-file identity as the original ten-file acceptance. [Current continuation evidence](../qa/2-samuel-01-04/resumption/README.md) records this distinction.
+
+## 3. Outstanding work
+
+The integration PR final record must establish actual main/tree/task/parents/full-file readback and fresh static execution from the published checkout without rebuilding. Fresh offline Chrome execution and independent review of every report/input/screenshot remain pending. The hosted Chromium launcher still lacks its binary. The exact existing-Chrome owner runner is ready and will be pinned to actual final main in the completion response. `reader_runtime_accepted: false`; `milestone_complete: false`.
+
+Four paintings and four charts remain plans; nine register entries remain proposals. Teacher-series, illustrated/PDF/release, deferred-navigation, map/Visual Bible, historical-source and private-archive/restore gates remain separate. No prior 1 Samuel acceptance is reopened.
+
+## 4. Editorial decisions
+
+No source or theological change is made in this resumption. The original decisions below remain operative: distinguish explicit narration and reported claims, direct commands and motives, historical anointing and later covenant promise, curse and prediction, and limited analogy and explicit New Testament interpretation. Preserve the declared KJV and eschatological/creation framework.
+
+## 5. Source records
+
+The immutable Windows-1252 corpus retains SHA-256 `ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5`. Original source notes and actual author/reviewer reading remain preserved. No new teacher material was consulted or attributed. The continuation evidence verifies accepted source, all original correction records and initial/final validator inputs, without relabeling identity checks as a new teacher comparison or browser pass.
+
+## 6. Next action
+
+Finish publication/readback, supply the actual pinned existing-Google-Chrome command, and complete **2 Samuel 1–4 fresh runtime acceptance only** after returned evidence is independently inspected. Preserve original discrepancies and use separate supplemental captures. Update actual six-field handoffs and automatically provide the next ready-to-paste prompt with live checkpoints and preservation requirements, carrying that instruction forward. **Stop before 2 Samuel 5.**
+
+The complete original accepted source handoff follows unchanged.
+
+---
+
 # 2 Samuel 1–4 — book-source handoff
 
 Last updated: December 8, 2026 (America/Boise). Status: completed source candidate with separate final acceptance binding and reader gates, limited to **2 Samuel 1–4; stop before 2 Samuel 5**. Author: `/root/book_author`; independent reviewer: `/root/content_review`; coordinator: `/root`.

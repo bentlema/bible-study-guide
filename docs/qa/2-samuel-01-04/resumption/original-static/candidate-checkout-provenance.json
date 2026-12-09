@@ -1,0 +1,45 @@
+{
+  "reviewer": "/root/runtime_review",
+  "recorded_utc": "2026-12-09T05:37:13.026633+00:00",
+  "source": "/workspace/scratch/915d1dc3f99e/bible-study-guide",
+  "checkout": "/workspace/scratch/915d1dc3f99e/runtime-review/candidate-6d70d29b",
+  "expected_head": "6d70d29b05dae7b3a3261c587d076e3a6c1dbdf3",
+  "expected_tree": "36e646f822708757d000e4778f9ec8ee95edfd85",
+  "status": "PASS_FRESH_DETACHED_CHECKOUT",
+  "steps": [
+    {
+      "argv": [
+        "git",
+        "clone",
+        "--no-hardlinks",
+        "--no-checkout",
+        "/workspace/scratch/915d1dc3f99e/bible-study-guide",
+        "/workspace/scratch/915d1dc3f99e/runtime-review/candidate-6d70d29b"
+      ],
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": "Cloning into '/workspace/scratch/915d1dc3f99e/runtime-review/candidate-6d70d29b'...\ndone.\n"
+    },
+    {
+      "argv": [
+        "git",
+        "-C",
+        "/workspace/scratch/915d1dc3f99e/runtime-review/candidate-6d70d29b",
+        "checkout",
+        "--detach",
+        "6d70d29b05dae7b3a3261c587d076e3a6c1dbdf3"
+      ],
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": "HEAD is now at 6d70d29 Build reviewed 2 Samuel 1\u20134 reader and preserve source review evidence\n"
+    }
+  ],
+  "observed": {
+    "head": "6d70d29b05dae7b3a3261c587d076e3a6c1dbdf3",
+    "tree": "36e646f822708757d000e4778f9ec8ee95edfd85",
+    "symbolic_ref_exit": 1,
+    "status": ""
+  },
+  "build_executed": false,
+  "browser_executed": false
+}

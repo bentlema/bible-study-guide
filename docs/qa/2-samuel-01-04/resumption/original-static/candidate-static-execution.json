@@ -1,0 +1,27 @@
+{
+  "reviewer": "/root/runtime_review",
+  "started_utc": "2026-12-09T05:37:26.727171+00:00",
+  "ended_utc": "2026-12-09T05:37:29.092530+00:00",
+  "argv": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+    "/workspace/scratch/915d1dc3f99e/runtime-review/candidate-6d70d29b/docs/qa/2-samuel-01-04/check-static-reader.mjs",
+    "--root",
+    "/workspace/scratch/915d1dc3f99e/runtime-review/candidate-6d70d29b",
+    "--baseline",
+    "/workspace/scratch/915d1dc3f99e/baseline",
+    "--report",
+    "/workspace/scratch/915d1dc3f99e/runtime-review/candidate-static-reader.json"
+  ],
+  "cwd": "/workspace/scratch/915d1dc3f99e/runtime-review/candidate-6d70d29b",
+  "environment": {
+    "QA_RUNTIME_ROOT": "/workspace/scratch/915d1dc3f99e/qa-runtime",
+    "QA_EXECUTION_OPERATOR": "/root/runtime_review",
+    "GIT_OPTIONAL_LOCKS": "0"
+  },
+  "exit_code": 0,
+  "stdout_path": "/workspace/scratch/915d1dc3f99e/runtime-review/candidate-static-reader.stdout.txt",
+  "stderr_path": "/workspace/scratch/915d1dc3f99e/runtime-review/candidate-static-reader.stderr.txt",
+  "report_exists": true,
+  "build_executed": false,
+  "browser_executed": false
+}

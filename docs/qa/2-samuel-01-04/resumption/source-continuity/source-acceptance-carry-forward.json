@@ -1,0 +1,339 @@
+{
+  "schema": 1,
+  "status": "PASS_SOURCE_ACCEPTANCE_CARRY_FORWARD",
+  "reviewer": "/root/source_continuity",
+  "verified_utc": "2026-12-09T12:22:23.029166+00:00",
+  "accepted_source": "d3694baeac505d4757862ff17d8535fa6207f4ee",
+  "accepted_tree": "01f16e1f244f73ba6d067d70ff41402a9ae1f07c",
+  "retained_integration": "ccfa90333c9f12cf179534172b0d21c80f9a5a6e",
+  "published_integration_checked": "529c20cd9a70b8197ab674ab292f6092f422086e",
+  "original_editorial_review": {
+    "path": "docs/qa/2-samuel-01-04/content-review/final-editorial-review.json",
+    "sha256": "768a93b63caf0aeb6fb630522f2f2560b254f814a77490837623f812992afc12"
+  },
+  "checks": [
+    {
+      "check": "Prior content review complete and all findings resolved",
+      "passed": true,
+      "details": {
+        "complete_manuscripts": 4,
+        "complete_range_fragments": 5,
+        "complete_final_book_handoff": true,
+        "assigned_kjv_verses": 110,
+        "supporting_kjv_verses": 288,
+        "unique_kjv_verses": 398,
+        "reading_and_reconciliation_receipt": "scripture-reading-final-attestation.json",
+        "instructions_receipt": "instruction-reading.json",
+        "accepted_1_samuel_29_31_read_for_continuity_only": true
+      }
+    },
+    {
+      "check": "Published source binding retains exact review receipt",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Published source actual tree matches accepted local author tree",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Ten accepted files remain exact in retained and published integration",
+      "passed": true,
+      "details": 10
+    },
+    {
+      "check": "Continuation retains nine whole files and accepted handoff exact suffix",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Final focused report matches bound digest and outcome",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "All thirteen final validator input versions unchanged",
+      "passed": true,
+      "details": 13
+    },
+    {
+      "check": "Validator and resolver implementation unchanged from starting main",
+      "passed": true,
+      "details": [
+        {
+          "path": "source/scripts/validate-pilot.mjs",
+          "bytes": 35160,
+          "sha256": "7570968a9635ed95c0386bcca1116672a3a670a9329fc4019c3267b072928c62",
+          "git_blob": "875d460d2803f919effd137461c8fbdabeea4268"
+        },
+        {
+          "path": "source/scripts/scripture.mjs",
+          "bytes": 1112,
+          "sha256": "d090114eecbec53138aaa3924ea74702c20856df59f349ff10689c2d0e6cf6b9",
+          "git_blob": "3b4d40cb71f3a3a05ebf796de0b67da5c027a8c8"
+        },
+        {
+          "path": "assets/app.js",
+          "bytes": 7180,
+          "sha256": "d1272a6f1bf2013af78d3c5514268b4c5cac4285f84e3f878beb4ae9e731068c",
+          "git_blob": "adbae2eb7d8abdfea4e4ebff378ba5e64a3ed3cb"
+        }
+      ]
+    },
+    {
+      "check": "Initial passing structural report preserved",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "All thirteen initial input snapshots exact",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "All original manuscript snapshots retain their actual recorded identities",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Six original fragment and handoff snapshots exact",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "All three initial findings and verified correction identities preserved",
+      "passed": true,
+      "details": [
+        {
+          "id": "2SA-REV-001",
+          "initial_open_preserved": true,
+          "original_text_in_original_input": true,
+          "resolved": true,
+          "resolution_identity_exact": true,
+          "scripture": [
+            "Deuteronomy 17:14-20"
+          ]
+        },
+        {
+          "id": "2SA-REV-002",
+          "initial_open_preserved": true,
+          "original_text_in_original_input": true,
+          "resolved": true,
+          "resolution_identity_exact": true,
+          "scripture": [
+            "2 Samuel 4:12"
+          ]
+        },
+        {
+          "id": "2SA-REV-003",
+          "initial_open_preserved": true,
+          "original_text_in_original_input": true,
+          "resolved": true,
+          "resolution_identity_exact": true,
+          "scripture": [
+            "2 Samuel 7:8-16"
+          ]
+        }
+      ]
+    },
+    {
+      "check": "All available original author/content evidence imported byte-for-byte",
+      "passed": true,
+      "details": {
+        "files": 84,
+        "missing_or_changed": []
+      }
+    },
+    {
+      "check": "Immutable KJV checksum",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "All 398 personally reread verse texts match independently decoded immutable source",
+      "passed": true,
+      "details": {
+        "assigned": 110,
+        "supporting": 288,
+        "raw_verses_parsed": 31102
+      }
+    },
+    {
+      "check": "Manuscript counts match accepted receipt",
+      "passed": true,
+      "details": [
+        {
+          "chapter": 1,
+          "words": 3542,
+          "questions": 8,
+          "reading_map_rows": 7
+        },
+        {
+          "chapter": 2,
+          "words": 3537,
+          "questions": 8,
+          "reading_map_rows": 7
+        },
+        {
+          "chapter": 3,
+          "words": 3946,
+          "questions": 8,
+          "reading_map_rows": 8
+        },
+        {
+          "chapter": 4,
+          "words": 3478,
+          "questions": 8,
+          "reading_map_rows": 7
+        }
+      ]
+    },
+    {
+      "check": "No chapter-five manuscript",
+      "passed": true,
+      "details": null
+    }
+  ],
+  "counts": {
+    "checks": 18,
+    "passed": 18,
+    "accepted_files": 10,
+    "source_words": 14503,
+    "questions": 32,
+    "assigned_verses": 110,
+    "personally_reread_verses": 398,
+    "original_evidence_files_compared": 84
+  },
+  "accepted_files": [
+    {
+      "path": "source/2-samuel-chapters/01.md",
+      "bytes": 22227,
+      "sha256": "8cfa753ba3315e933a4eee879d296e36edcd494e8de52f0d71b3f382955d02f1",
+      "git_blob": "04ac5be61c06b2725628b411fa923a310e462b1f",
+      "accepted_identity_matches": true,
+      "published_source_bytes_equal": true,
+      "published_integration_bytes_equal": true,
+      "continuation_exact_or_handoff_suffix": true
+    },
+    {
+      "path": "source/2-samuel-chapters/02.md",
+      "bytes": 22154,
+      "sha256": "0ff75bb510a559ba7bd0adf5669f8405ec5bb36497a55849c835f79543dd05c8",
+      "git_blob": "937d68644737c4802c18f82ed78337772e4102c3",
+      "accepted_identity_matches": true,
+      "published_source_bytes_equal": true,
+      "published_integration_bytes_equal": true,
+      "continuation_exact_or_handoff_suffix": true
+    },
+    {
+      "path": "source/2-samuel-chapters/03.md",
+      "bytes": 24830,
+      "sha256": "d2c26edfb45ca535ec48c9d782578eafe1e16de25ef0d145a5e9906333a588a3",
+      "git_blob": "1b60bd8a7790f45753ae165ec9da525797df961b",
+      "accepted_identity_matches": true,
+      "published_source_bytes_equal": true,
+      "published_integration_bytes_equal": true,
+      "continuation_exact_or_handoff_suffix": true
+    },
+    {
+      "path": "source/2-samuel-chapters/04.md",
+      "bytes": 21861,
+      "sha256": "2520d91098a5c7970b00d6988fb910a3234ef4312f05810dbce5762086d9ed05",
+      "git_blob": "7b823576073d189cd6ae4910ff282670869ec88e",
+      "accepted_identity_matches": true,
+      "published_source_bytes_equal": true,
+      "published_integration_bytes_equal": true,
+      "continuation_exact_or_handoff_suffix": true
+    },
+    {
+      "path": "source/data/2-samuel-audit-01-04.json",
+      "bytes": 34441,
+      "sha256": "173c6e799e0f2a72ae3efef03f47ed21e7bf2a8ef976fa712268fee6f521c5ff",
+      "git_blob": "054762674f9ec7db7e432cb8f448482953782cd5",
+      "accepted_identity_matches": true,
+      "published_source_bytes_equal": true,
+      "published_integration_bytes_equal": true,
+      "continuation_exact_or_handoff_suffix": true
+    },
+    {
+      "path": "source/data/research-2-samuel-01-04.json",
+      "bytes": 5689,
+      "sha256": "4a57cf22af1ffe9efa83ca7c977bdaa77487a0066d0e31766627d2a2b617228b",
+      "git_blob": "d336e3434e76c1f8a7b6a3612a3975080df25dd0",
+      "accepted_identity_matches": true,
+      "published_source_bytes_equal": true,
+      "published_integration_bytes_equal": true,
+      "continuation_exact_or_handoff_suffix": true
+    },
+    {
+      "path": "source/data/prophecy-2-samuel-01-04.json",
+      "bytes": 10487,
+      "sha256": "02a682a35bbb07d37597376f14e66fb09b47d5a00cd9919c79ba535692196268",
+      "git_blob": "5668cd0e24143146882a931c2ca759ed47b03c50",
+      "accepted_identity_matches": true,
+      "published_source_bytes_equal": true,
+      "published_integration_bytes_equal": true,
+      "continuation_exact_or_handoff_suffix": true
+    },
+    {
+      "path": "source/data/artwork-plan-2-samuel-01-04.json",
+      "bytes": 8190,
+      "sha256": "45f5f7ce2f9348e088e0645512f70a713ce067d64af2079a16a044fe42482dd3",
+      "git_blob": "953aeeeee2a303a5e239db9cb34b5d62f02253a2",
+      "accepted_identity_matches": true,
+      "published_source_bytes_equal": true,
+      "published_integration_bytes_equal": true,
+      "continuation_exact_or_handoff_suffix": true
+    },
+    {
+      "path": "source/data/visuals-2-samuel-01-04.json",
+      "bytes": 3976,
+      "sha256": "4e5bd0b2770111754274b1da6fda9f64bf7051342fcf0e47579020cccf47117a",
+      "git_blob": "9eb7ed35927e2901738d283907fbb4e673be31fd",
+      "accepted_identity_matches": true,
+      "published_source_bytes_equal": true,
+      "published_integration_bytes_equal": true,
+      "continuation_exact_or_handoff_suffix": true
+    },
+    {
+      "path": "docs/handoffs/10-2-samuel.md",
+      "bytes": 12145,
+      "sha256": "b7bc7c37f0b830bfc23891cc38180c1f8751f0014a04d37affe77323040da02b",
+      "git_blob": "fcd9d7e37438f346ffd107c3fd96a0a21552a8cd",
+      "accepted_identity_matches": true,
+      "published_source_bytes_equal": true,
+      "published_integration_bytes_equal": true,
+      "continuation_exact_or_handoff_suffix": true
+    }
+  ],
+  "reading_scope": {
+    "four_complete_manuscripts": true,
+    "five_fragments": true,
+    "book_handoff": true,
+    "complete_project_plan": true,
+    "complete_pilot_teacher_comparison": true,
+    "project_context": "current prefix and accepted 1 Samuel context, lines 1–60",
+    "samuel_handoff": "1 Samuel 29–31 source prefix and 25–28 acceptance, lines 1–115",
+    "prior_reviews_and_three_corrections": true,
+    "all_assigned_and_supporting_verses": true
+  },
+  "substantive_observations": [
+    "Substantial exposition retains explicit text versus human speech, reported accusation, inference, covenant promise, judicial curse, explicit New Testament interpretation and bounded analogy.",
+    "The three corrections directly address Deuteronomy 17 prohibitions, executed men as display referents in 2 Samuel 4:12, and past deliverance versus forward covenant promise in 2 Samuel 7:8–16.",
+    "No source-content defect or missing content acceptance step found. The original independent acceptance remains operative; this continuation verifies preservation and does not reopen accepted 1 Samuel or create a new content gate."
+  ],
+  "applicable_constraints": [
+    "Original Scripture synthesis may be accepted while complete teacher-series comparison remains separate. No new teacher material was consulted or attributed.",
+    "All ten historical deferred source findings and six independent-private-copy gaps remain separately unresolved.",
+    "Four paintings, four charts and nine register entries are still plans/proposals; 117 illustrated registration is separate from 271 working-reader studies.",
+    "Historical source-only no-browser statements do not waive the explicit current requirement for fresh actual published-reader browser acceptance.",
+    "Stop before 2 Samuel 5 and automatically supply a concrete continuation prompt with actual checkpoints."
+  ],
+  "limits": [
+    "No new focused-validator execution was necessary: all thirteen checked inputs and validator implementation are exact. Existing final PASS and original reports remain unchanged.",
+    "No browser, screenshot, print, new artwork, teacher-series, private archive or release acceptance is asserted.",
+    "Current book-handoff metadata may be prepended by coordinator only while preserving accepted 12145-byte payload as an exact suffix. Nine other accepted files must remain whole-file exact."
+  ],
+  "findings": []
+}
