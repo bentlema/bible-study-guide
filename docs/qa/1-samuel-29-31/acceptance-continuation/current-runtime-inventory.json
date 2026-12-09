@@ -1,0 +1,164 @@
+{
+  "schema_version": 1,
+  "operator": "/root/runtime_inventory",
+  "recorded_at_utc": "2026-12-09T03:55:41+00:00",
+  "observation_scope": "Fresh read-only inventory performed in the current hosted Linux environment; this record is assembled from those completed observations without repeating searches or launcher execution.",
+  "environment": {
+    "working_directory": "/workspace/scratch/03284f3d8b99",
+    "platform": "linux",
+    "architecture": "x64",
+    "node_version": "v24.22.3",
+    "runtime_bundle_version": "26.1207.11428",
+    "runtime_root": "/opt/codex/runtimes/codex-primary-runtime",
+    "runtime_node_modules": "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/node_modules",
+    "runtime_python": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3"
+  },
+  "executable_search": {
+    "method": "Python shutil.which for the listed executable names",
+    "results": {
+      "chromium": "/usr/bin/chromium",
+      "chromium-browser": null,
+      "google-chrome": null,
+      "google-chrome-stable": null,
+      "chrome": null,
+      "firefox": null,
+      "node": "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+      "npm": "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/npm",
+      "npx": "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/npx",
+      "playwright": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/playwright",
+      "playwright-cli": null
+    }
+  },
+  "standard_path_existence": {
+    "/opt/google/chrome/chrome": false,
+    "/usr/bin/chromium": true,
+    "/usr/bin/chromium-browser": false,
+    "/usr/bin/google-chrome": false,
+    "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome": false,
+    "/home/agent/.cache/ms-playwright": false,
+    "/root/.cache/ms-playwright": false,
+    "/ms-playwright": false,
+    "/opt/chromium": false,
+    "/opt/chrome": false
+  },
+  "launcher_observation": {
+    "command": "/usr/bin/chromium --version",
+    "executions": 1,
+    "exit_code": 127,
+    "output": "/usr/bin/chromium: 9: [: 5225701376: unexpected operator\n/usr/bin/chromium: 153: exec: /usr/lib/chromium/chromium: not found\n",
+    "realpath": "/usr/bin/chromium",
+    "glob": "/usr/lib/chromium/*",
+    "glob_results": [],
+    "interpretation": "The command resolves to an existing launcher, but its actual Chromium engine could not be executed because the engine path is missing."
+  },
+  "automation_packages": [
+    {
+      "path": "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright",
+      "version": "1.62.1"
+    },
+    {
+      "path": "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright-core",
+      "version": "1.62.1"
+    },
+    {
+      "path": "/opt/codex/cua_node/lib/node_modules/playwright",
+      "version": "1.57.0"
+    },
+    {
+      "path": "/opt/codex/cua_node/lib/node_modules/playwright-core",
+      "version": "1.57.0"
+    },
+    {
+      "path": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/playwright/__init__.py",
+      "method": "Python importlib.util.find_spec",
+      "present": true,
+      "version": null
+    }
+  ],
+  "playwright_expected_engine_paths": {
+    "method": "Loaded installed primary runtime playwright package; called engine.executablePath() and fs.existsSync(path), without launching or downloading any engine.",
+    "chromium": {
+      "path": "/home/agent/.cache/ms-playwright/chromium-1234/chrome-linux64/chrome",
+      "exists": false
+    },
+    "firefox": {
+      "path": "/home/agent/.cache/ms-playwright/firefox-1538/firefox/firefox",
+      "exists": false
+    },
+    "webkit": {
+      "path": "/home/agent/.cache/ms-playwright/webkit-2336/pw_run.sh",
+      "exists": false
+    }
+  },
+  "file_searches": [
+    {
+      "command": "rg --files /opt/codex /usr/lib/chromium /home/agent/.cache /root/.cache 2>/dev/null | rg '(^|/)(chrome|chromium|headless_shell|playwright[^/]*)($|/)|/(playwright|playwright-core|puppeteer-core)/package.json$' | head -n 100",
+      "observed_result": "Returned installed CUA Playwright and Playwright Core package files; output limited to the first 100 matches.",
+      "purpose": "Discover installed browser automation package locations."
+    },
+    {
+      "command": "rg --files --hidden /opt /usr/lib /usr/local /home /root /workspace /tmp 2>/dev/null | rg '/(chromium|chrome|headless_shell|firefox|chrome-headless-shell)$|/\\.cache/(ms-playwright|puppeteer)/|/(chromium|chrome|firefox)[^/]*/(chrome|chromium|headless_shell|firefox)$' | head -n 150",
+      "searched_roots": [
+        "/opt",
+        "/usr/lib",
+        "/usr/local",
+        "/home",
+        "/root",
+        "/workspace",
+        "/tmp"
+      ],
+      "observed_output": "",
+      "observed_pipeline_exit_code": 0,
+      "purpose": "Find browser engine files with the listed standard names and cache paths."
+    }
+  ],
+  "additional_glob_observations": {
+    "browser_cache_patterns": [
+      "/home/*/.cache/*playwright*",
+      "/root/.cache/*playwright*"
+    ],
+    "browser_cache_matches": [],
+    "archive_and_executable_patterns": [
+      "/tmp/*chrome*",
+      "/tmp/*chromium*",
+      "/workspace/*chrome*",
+      "/workspace/*chromium*",
+      "/opt/*chrome*",
+      "/opt/*chromium*",
+      "/usr/bin/*chrome*",
+      "/usr/bin/*chromium*"
+    ],
+    "archive_and_executable_matches": [
+      "/usr/bin/chromium",
+      "/usr/bin/orbit-chromium-theme"
+    ],
+    "interpretation": "These shallow filename globs found a Chromium launcher and a theme utility; they did not establish an available browser engine or archive."
+  },
+  "activity_counts": {
+    "browser_launcher_version_attempts": 1,
+    "browser_engine_sessions_started": 0,
+    "reader_pages_loaded": 0,
+    "screenshots_created": 0,
+    "downloads_attempted": 0,
+    "installations_attempted": 0,
+    "remote_browser_sessions_initialized": 0,
+    "approval_or_escalation_requests": 0,
+    "repository_modifications": 0
+  },
+  "limitations": [
+    "The inventory does not claim to search every possible filesystem location or every possible browser executable name.",
+    "The rg file searches used the exact listed roots and normal rg file-discovery behavior; no explicit symlink following or ignore-rule bypass was requested.",
+    "Search stderr was redirected to /dev/null. The broad pipeline exit status is not proof that every root or directory was readable.",
+    "The archive candidate globs were shallow and limited to the exact listed patterns.",
+    "Per-command observation timestamps were not captured. recorded_at_utc is the actual UTC time this evidence record was assembled, not a fabricated timestamp for each earlier observation.",
+    "Installed automation packages alone do not demonstrate an executable browser runtime.",
+    "No desktop or mobile browser acceptance, screenshot inspection, or fresh reader runtime verification occurred in this inventory."
+  ],
+  "conclusion": {
+    "usable_local_browser_engine_established": false,
+    "concrete_blocker": "The only Chromium launcher found cannot execute /usr/lib/chromium/chromium; Playwright-reported engines are absent, and the inspected standard roots did not reveal an alternate engine.",
+    "suggested_next_path": "Parent should review the published macOS offline runner and provide the SHA-pinned command using the owner's existing Google Chrome if no newer actual acceptance evidence exists.",
+    "reader_runtime_accepted": false,
+    "milestone_complete": false
+  }
+}

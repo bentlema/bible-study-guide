@@ -1,0 +1,84 @@
+{
+  "operator": "/root",
+  "recorded_utc": "2026-12-09T03:56:32.333543+00:00",
+  "method": "Exact byte copies of retained original post-merge receipts. Recorded identities checked against PR #16 final record; final summary JSON checked against complete embedded summary. This is preservation and identity verification, not a new static or substantive content review.",
+  "files": [
+    {
+      "original_recorded_path": "coordinator-evidence/final-main-api-commit.json",
+      "preserved_path": "docs/qa/1-samuel-29-31/acceptance-continuation/pr16-postmerge/coordinator-evidence/final-main-api-commit.json",
+      "bytes": 3000,
+      "sha256": "20b600a37dc66f02a015547e75da0abd4ceab51d1af4b6d00390e51751209557",
+      "matches_pr16_final_record": true
+    },
+    {
+      "original_recorded_path": "coordinator-evidence/final-main-publication-readback.json",
+      "preserved_path": "docs/qa/1-samuel-29-31/acceptance-continuation/pr16-postmerge/coordinator-evidence/final-main-publication-readback.json",
+      "bytes": 576925,
+      "sha256": "5eeefc28e6f6f045cc4ce272cece64c2d2e66f5ea4c3353ddafac57e25d5c572",
+      "matches_pr16_final_record": true
+    },
+    {
+      "original_recorded_path": "coordinator-evidence/final-ref-preservation.json",
+      "preserved_path": "docs/qa/1-samuel-29-31/acceptance-continuation/pr16-postmerge/coordinator-evidence/final-ref-preservation.json",
+      "bytes": 1662,
+      "sha256": "96ee38483323590176ea43f221594ff5716ebc3985d13e3b6d16f87aa2556d3c",
+      "matches_pr16_final_record": true
+    },
+    {
+      "original_recorded_path": "editorial-audit/final-main-editorial-identity-review.json",
+      "preserved_path": "docs/qa/1-samuel-29-31/acceptance-continuation/pr16-postmerge/editorial-audit/final-main-editorial-identity-review.json",
+      "bytes": 15745,
+      "sha256": "09abdbd6a5101dfbee9bd4067dc38b124848e0c61a207c3227c1be790d919f42",
+      "matches_pr16_final_record": true
+    },
+    {
+      "original_recorded_path": "reader-audit/final-published/published-static-summary.json",
+      "preserved_path": "docs/qa/1-samuel-29-31/acceptance-continuation/pr16-postmerge/reader-audit/final-published/published-static-summary.json",
+      "bytes": 3676,
+      "sha256": "6dd916b776f04d6ec7550ca74c8e9a3d94668001f29bee5289f3e308ec387a0b",
+      "matches_pr16_final_record": true
+    },
+    {
+      "original_recorded_path": "reader-audit/final-published/published-static-reader.json",
+      "preserved_path": "docs/qa/1-samuel-29-31/acceptance-continuation/pr16-postmerge/reader-audit/final-published/published-static-reader.json",
+      "bytes": 268937,
+      "sha256": "bb3526b87d9266e210892b6754b04832fc77a1f2d957a93edc5f65309cd4ec67",
+      "matches_pr16_final_record": true
+    },
+    {
+      "original_recorded_path": "reader-audit/final-published/published-static-input-binding.json",
+      "preserved_path": "docs/qa/1-samuel-29-31/acceptance-continuation/pr16-postmerge/reader-audit/final-published/published-static-input-binding.json",
+      "bytes": 245816,
+      "sha256": "6f667e8b31437e882bd125f43597ef6b08a5ce5833b8f398492ad0930edbb34d",
+      "matches_pr16_final_record": true
+    },
+    {
+      "original_recorded_path": "reader-audit/final-published/published-static-execution.json",
+      "preserved_path": "docs/qa/1-samuel-29-31/acceptance-continuation/pr16-postmerge/reader-audit/final-published/published-static-execution.json",
+      "bytes": 1451,
+      "sha256": "6a31548587fa9039e3c9c69874b5050d7d1212796edd0f0ee1a7cfdf3a561bea",
+      "matches_pr16_final_record": true
+    },
+    {
+      "original_recorded_path": "reader-audit/final-published/published-static.stdout.txt",
+      "preserved_path": "docs/qa/1-samuel-29-31/acceptance-continuation/pr16-postmerge/reader-audit/final-published/published-static.stdout.txt",
+      "bytes": 173,
+      "sha256": "715c4d7c80987370da20b9f9d2c5d0a05d2b339886994b2075063c5bb6574cf2",
+      "matches_pr16_final_record": true
+    },
+    {
+      "original_recorded_path": "reader-audit/final-published/published-static.stderr.txt",
+      "preserved_path": "docs/qa/1-samuel-29-31/acceptance-continuation/pr16-postmerge/reader-audit/final-published/published-static.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "matches_pr16_final_record": true
+    },
+    {
+      "original_recorded_path": "coordinator-evidence/final-postmerge-summary.json",
+      "preserved_path": "docs/qa/1-samuel-29-31/acceptance-continuation/pr16-postmerge/coordinator-evidence/final-postmerge-summary.json",
+      "bytes": 6650,
+      "sha256": "fbace804a34edbd0a8667beeb4341316a15988fbce1c4e566ed9f47d386c06d4",
+      "complete_json_matches_pr16_embedded_final_summary": true
+    }
+  ]
+}

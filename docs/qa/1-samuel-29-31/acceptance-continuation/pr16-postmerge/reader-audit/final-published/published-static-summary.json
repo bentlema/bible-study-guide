@@ -1,0 +1,92 @@
+{
+  "status": "PASS_FRESH_PUBLISHED_STATIC_ONLY",
+  "reviewer_and_execution_operator": "/root/reader_runtime",
+  "recorded_utc": "2026-12-09T01:27:33.118105+00:00",
+  "tested_head": "f9ea625c76c51b108b8b6978c9229030e16f71b1",
+  "tested_tree": "7d2baf911223e68ffcdfa6ad024218943c6ba1a2",
+  "published_parents": [
+    "e4abee25425276934130b8d52f35c78c995d42f2",
+    "e96bdb865ca50e3e9443f2a47a148e6651ffe945"
+  ],
+  "baseline_head": "e4abee25425276934130b8d52f35c78c995d42f2",
+  "fresh_checkout": "/workspace/scratch/75409d1ae055/published",
+  "rebuilt": false,
+  "static_checker_author": "/root/reader_qa (preceding conversation)",
+  "execution_helper": {
+    "path": "/workspace/scratch/75409d1ae055/reader-audit/run-fresh-published-static.py",
+    "bytes": 5751,
+    "sha256": "1c07ebf63de9def1eb0835f19a366e24f4f68f877d19fee795af31dfea2ece6c",
+    "independently_code_reviewed_by": "/root before execution"
+  },
+  "results": {
+    "expected_source_studies": 267,
+    "actual_rendered_studies": 267,
+    "matched_normalized_texts": 267,
+    "samuel_studies": 31,
+    "new_range_questions": 24,
+    "canonical_samuel_chapters": 31,
+    "canonical_samuel_verses": 810,
+    "illustrated_release_studies": 117,
+    "both_indexes": "PASS_STATIC_ONLY",
+    "boundary": "28/29 target links present in both directions; no runtime clicks claimed",
+    "study_stop": 31,
+    "no_2_samuel_1_study": true,
+    "metadata": "PASS_STATIC_ONLY",
+    "direct_input_hashes": 397,
+    "unique_local_resources": 308,
+    "html_documents": 7,
+    "deduplicated_inputs_bound_to_published_git": 707,
+    "all707_match_preceding_candidate_execution": true,
+    "image_placements": 540,
+    "svg_placements": 220,
+    "issues": 0
+  },
+  "preservation": "Protected source, Scripture and chart/shared-implementation identities match baseline; all707 static input identities match preceding candidate. This report is not the coordinator full-tree preservation audit.",
+  "checkout_status_after": {
+    "published": "",
+    "baseline": ""
+  },
+  "browser_runtime": {
+    "status": "PENDING_OWNER_EXECUTION_AND_INDEPENDENT_REVIEW",
+    "actual_browser": null,
+    "actual_version": null,
+    "actual_viewports": [],
+    "new_sessions": 0,
+    "new_screenshots": 0,
+    "additional_runtime_probe_download_install_retry_or_reroute": false
+  },
+  "prior_25_28_acceptance": "Remains accepted; not repeated or reopened.",
+  "limits": [
+    "Static text/DOM/metadata/link/resource identity checks do not establish runtime clicks, loaded font/image behavior, layout, 130% measured chart dimensions, horizontal panning, print geometry or screenshot acceptance.",
+    "No physical-device, Safari, Firefox or PDF verification.",
+    "Three artwork and explanatory-visual plans and six proposed register records retain separate gates.",
+    "Stop before 2 Samuel 1."
+  ],
+  "receipts": [
+    {
+      "file": "published-static-reader.json",
+      "bytes": 268937,
+      "sha256": "bb3526b87d9266e210892b6754b04832fc77a1f2d957a93edc5f65309cd4ec67"
+    },
+    {
+      "file": "published-static-input-binding.json",
+      "bytes": 245816,
+      "sha256": "6f667e8b31437e882bd125f43597ef6b08a5ce5833b8f398492ad0930edbb34d"
+    },
+    {
+      "file": "published-static-execution.json",
+      "bytes": 1451,
+      "sha256": "6a31548587fa9039e3c9c69874b5050d7d1212796edd0f0ee1a7cfdf3a561bea"
+    },
+    {
+      "file": "published-static.stdout.txt",
+      "bytes": 173,
+      "sha256": "715c4d7c80987370da20b9f9d2c5d0a05d2b339886994b2075063c5bb6574cf2"
+    },
+    {
+      "file": "published-static.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ]
+}

@@ -1,3 +1,41 @@
+# 1 Samuel 29–31 acceptance continuation — owner Chrome evidence pending
+
+Last updated: December 8, 2026 (America/Boise). Scope ends before 2 Samuel 1.
+
+## 1. Starting version and ownership
+
+Live main is `f9ea625c76c51b108b8b6978c9229030e16f71b1`, tree `7d2baf911223e68ffcdfa6ad024218943c6ba1a2`. PR #16 is merged; its integration task head is `e96bdb865ca50e3e9443f2a47a148e6651ffe945`. The initial live inspection found 37 branches, 56 advertised refs, all PRs 1–16 merged and no open PRs. All five existing registered worktrees were clean. A separate `acceptance/1-samuel-29-31-owner-run` worktree starts at that main. Coordinator `/root` owns only new continuation evidence and additive coordinator/project-context prefixes. The nine accepted editorial files, including the complete Samuel book handoff, remain untouched. [Ownership recorded before edits](../qa/1-samuel-29-31/acceptance-continuation/ownership-before-editing.json).
+
+## 2. Completed work
+
+**Source acceptance, publication, full published-file readback and fresh published static verification are complete** under [PR #16's actual final post-merge record](https://github.com/bentlema/bible-study-guide/pull/16). Earlier pending-publication wording below is historical and does not reopen those gates. The previous 25–28 milestone remains accepted under PR #15.
+
+The eleven retained original post-merge receipts were copied exactly and checked against the final record. They preserve the prior 267/267 study-text result, all 31 Samuel studies, 31 complete KJV chapters / 810 verses, 707 bound static inputs and separate 117-study illustrated registration. This is identity verification and preservation, not a new static run or substantive content review. [Preserved receipts and current status](../qa/1-samuel-29-31/acceptance-continuation/README.md).
+
+Fresh current-environment discovery by `/root/runtime_inventory` found no usable local browser engine: the Chromium launcher exits 127 because its executable target is missing. No browser download/install, denied-action retry or alternate routing occurred. Separate reviewer `/root/acceptance_review` read the complete Mac runner and all four harnesses and found no blocking code issue. Their actual reports and limitations are preserved separately. There were zero new browser sessions, screenshots and screenshot inspections.
+
+## 3. Outstanding work
+
+Run the already published Mac runner at exact main `f9ea625c76c51b108b8b6978c9229030e16f71b1` with the owner's existing Google Chrome. The [ready command](../qa/1-samuel-29-31/acceptance-continuation/README.md#run-the-already-published-runner-on-macos) creates a new folder and preserves previous evidence. Main is held fixed while this run is pending. The owner must return the evidence archive and checksum. Independently inspect provenance, tested inputs, machine reports and every actual screenshot; preserve discrepancies and use separate supplemental files.
+
+Planned viewports remain 1440×1000 and 390×844. They are not execution evidence. `reader_runtime_accepted: false`; `milestone_complete: false`. No physical-device, Safari, Firefox or PDF verification is claimed. All separate production and preservation gates remain unchanged.
+
+## 4. Editorial decisions
+
+No new editorial or doctrinal decision was made. Preserve the KJV, young-earth/no-gap, dispensational, pretribulational and premillennial framework; accepted source and original author/reviewer identities; immutable Scripture; every previous report/screenshot; existing artwork, fonts, SVGs and shared 130% chart/panning/print implementation.
+
+## 5. Source records
+
+The current evidence comprises the live Git/GitHub inventories, exact PR #16 body snapshot and metadata, eleven retained original post-merge receipts, fresh environment inventory and independent runner-code review. All are linked from the continuation README. No new teacher source was reviewed. Original source acceptance remains bound to `7e6b224be5df5d497fd5a66873b3c7e275f02cac`; no digest check is relabeled as a new content review.
+
+## 6. Next action and stopping point
+
+Complete the owner Chrome run and independent evidence review for **29–31 only**, then publish the acceptance checkpoint and verify actual published identities and files. After actual acceptance passes, automatically supply the next ready-to-paste prompt for **2 Samuel 1–4 only, stopping before 2 Samuel 5**. Do not begin those manuscripts here. **Pause before 2 Samuel 1.**
+
+All prior coordinator text follows unchanged as an exact byte suffix.
+
+---
+
 # 1 Samuel 29–31 · reviewed source and working reader · fresh runtime pending
 
 Last updated: December 8, 2026 (America/Boise). Scope ends before a 2 Samuel 1 study.

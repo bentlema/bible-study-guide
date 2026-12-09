@@ -1,0 +1,199 @@
+{
+  "status": "PASS_PUBLISHED_SOURCE_AND_STATIC_READER_RUNTIME_PENDING",
+  "observed_utc": "2026-12-09T01:28:51.046102+00:00",
+  "main": "f9ea625c76c51b108b8b6978c9229030e16f71b1",
+  "tree": "7d2baf911223e68ffcdfa6ad024218943c6ba1a2",
+  "parents": [
+    "e4abee25425276934130b8d52f35c78c995d42f2",
+    "e96bdb865ca50e3e9443f2a47a148e6651ffe945"
+  ],
+  "task_branch": "integration/1-samuel-29-31",
+  "task_head": "e96bdb865ca50e3e9443f2a47a148e6651ffe945",
+  "local_same_tree_head": "7baa490d2338589a7655b4820ce45ff273beafd2",
+  "accepted_source": "7e6b224be5df5d497fd5a66873b3c7e275f02cac",
+  "merged_pr": 16,
+  "open_prs": [],
+  "branch_count": 37,
+  "advertised_ref_count": 56,
+  "published_files_verified": 2120,
+  "published_file_bytes": 304152384,
+  "published_api_entries": 2234,
+  "published_api_tree_truncated": false,
+  "ordered_file_identity_digest_sha256": "09ced3b29899693bf4e3b22c18fdb7c269fdd51a2e1c097603d60dfdbf6d32a9",
+  "base_files": 1882,
+  "all_base_paths_preserved": true,
+  "unchanged_base_whole_files": 1862,
+  "changed_base_paths": [
+    "Exodus-Study.html",
+    "Genesis-Study.html",
+    "Leviticus-Study.html",
+    "README.html",
+    "README.md",
+    "assets/guide-data.js",
+    "docs/CHAPTER-EXPANSION-PRIORITY.md",
+    "docs/CHAPTER-STUDIES.md",
+    "docs/PROJECT-CONTEXT.md",
+    "docs/STATUS.md",
+    "docs/WORKFLOW.md",
+    "docs/handoffs/00-coordination.md",
+    "docs/handoffs/09-1-samuel.md",
+    "index.html",
+    "manifest.json",
+    "source/PROJECT-PLAN.md",
+    "source/data/books.json",
+    "source/data/edition-config.json",
+    "source/data/reading-plan.json",
+    "source/scripts/tests/html-review.test.mjs"
+  ],
+  "new_paths": 238,
+  "complete_original_suffixes": [
+    {
+      "path": "docs/handoffs/00-coordination.md",
+      "prior_bytes": 252671,
+      "prior_sha256": "38742fbd4e39507e1a7799dd55d8c22021f7ea9311fe65811782dcb07d30e3d9",
+      "exact_suffix": true
+    },
+    {
+      "path": "docs/handoffs/09-1-samuel.md",
+      "prior_bytes": 81453,
+      "prior_sha256": "8daa5099a7661ceca4f02e4dcfc6e68dc11efdc7a2e3116938359b266866530e",
+      "exact_suffix": true
+    },
+    {
+      "path": "docs/PROJECT-CONTEXT.md",
+      "prior_bytes": 100281,
+      "prior_sha256": "4e29e727aa621e1a17d9d906eaa4bb8073756c9eec406fbd71cc832fd7edcda3",
+      "exact_suffix": true
+    },
+    {
+      "path": "docs/STATUS.md",
+      "prior_bytes": 102606,
+      "prior_sha256": "15b8fba928d30062123f6b2d981df0b88dbe43f0bb6ca929a7a743a94d325c15",
+      "exact_suffix": true
+    },
+    {
+      "path": "docs/WORKFLOW.md",
+      "prior_bytes": 60959,
+      "prior_sha256": "bb532d26db60cb52ef89639122c9a41fb296a040e891ba74c4c88134141a4f85",
+      "exact_suffix": true
+    },
+    {
+      "path": "docs/CHAPTER-EXPANSION-PRIORITY.md",
+      "prior_bytes": 28376,
+      "prior_sha256": "bdfc4a5b057c390d6c7a7701d54966c5eb55766360979b4a1aef0393d88901d8",
+      "exact_suffix": true
+    },
+    {
+      "path": "source/PROJECT-PLAN.md",
+      "prior_bytes": 44915,
+      "prior_sha256": "4558e851ca52936d4f6ecfc43e7ef4a33b7589f0c471ab741e980f5a3e5b8ee7",
+      "exact_suffix": true
+    }
+  ],
+  "final_metadata_review_paths_verified": 21,
+  "exact_final_metadata_receipt_verified": true,
+  "accepted_editorial_files_verified": 9,
+  "validator_input_files_verified": 20,
+  "original_acceptance_evidence_files_verified": 132,
+  "fresh_static": {
+    "expected_source_studies": 267,
+    "actual_rendered_studies": 267,
+    "matched_normalized_texts": 267,
+    "samuel_studies": 31,
+    "new_range_questions": 24,
+    "canonical_samuel_chapters": 31,
+    "canonical_samuel_verses": 810,
+    "illustrated_release_studies": 117,
+    "both_indexes": "PASS_STATIC_ONLY",
+    "boundary": "28/29 target links present in both directions; no runtime clicks claimed",
+    "study_stop": 31,
+    "no_2_samuel_1_study": true,
+    "metadata": "PASS_STATIC_ONLY",
+    "direct_input_hashes": 397,
+    "unique_local_resources": 308,
+    "html_documents": 7,
+    "deduplicated_inputs_bound_to_published_git": 707,
+    "all707_match_preceding_candidate_execution": true,
+    "image_placements": 540,
+    "svg_placements": 220,
+    "issues": 0
+  },
+  "current_worktrees": [
+    {
+      "label": "repository",
+      "head": "e4abee25425276934130b8d52f35c78c995d42f2",
+      "clean": true
+    },
+    {
+      "label": "integration",
+      "head": "7baa490d2338589a7655b4820ce45ff273beafd2",
+      "clean": true
+    },
+    {
+      "label": "checkpoint-1",
+      "head": "81e2e687e2a0ba04ae2f3fd63cdf4c0a1851ef20",
+      "clean": true
+    },
+    {
+      "label": "published-task",
+      "head": "e96bdb865ca50e3e9443f2a47a148e6651ffe945",
+      "clean": true
+    },
+    {
+      "label": "published",
+      "head": "f9ea625c76c51b108b8b6978c9229030e16f71b1",
+      "clean": true
+    }
+  ],
+  "browser_runtime": {
+    "status": "PENDING_OWNER_EXECUTION_AND_INDEPENDENT_REVIEW",
+    "actual_browser": null,
+    "actual_version": null,
+    "actual_viewports": [],
+    "new_sessions": 0,
+    "new_screenshots": 0,
+    "additional_runtime_probe_download_install_retry_or_reroute": false
+  },
+  "reader_runtime_accepted": false,
+  "milestone_complete": false,
+  "no_2_samuel_1_manuscript": true,
+  "force_used": false,
+  "retained_historical_directories_modified_repaired_or_pruned": false,
+  "external_receipts": [
+    {
+      "path": "coordinator-evidence/final-main-api-commit.json",
+      "bytes": 3000,
+      "sha256": "20b600a37dc66f02a015547e75da0abd4ceab51d1af4b6d00390e51751209557"
+    },
+    {
+      "path": "coordinator-evidence/final-main-publication-readback.json",
+      "bytes": 576925,
+      "sha256": "5eeefc28e6f6f045cc4ce272cece64c2d2e66f5ea4c3353ddafac57e25d5c572"
+    },
+    {
+      "path": "coordinator-evidence/final-ref-preservation.json",
+      "bytes": 1662,
+      "sha256": "96ee38483323590176ea43f221594ff5716ebc3985d13e3b6d16f87aa2556d3c"
+    },
+    {
+      "path": "editorial-audit/final-main-editorial-identity-review.json",
+      "bytes": 15745,
+      "sha256": "09abdbd6a5101dfbee9bd4067dc38b124848e0c61a207c3227c1be790d919f42"
+    },
+    {
+      "path": "reader-audit/final-published/published-static-summary.json",
+      "bytes": 3676,
+      "sha256": "6dd916b776f04d6ec7550ca74c8e9a3d94668001f29bee5289f3e308ec387a0b"
+    },
+    {
+      "path": "reader-audit/final-published/published-static-reader.json",
+      "bytes": 268937,
+      "sha256": "bb3526b87d9266e210892b6754b04832fc77a1f2d957a93edc5f65309cd4ec67"
+    },
+    {
+      "path": "reader-audit/final-published/published-static-input-binding.json",
+      "bytes": 245816,
+      "sha256": "6f667e8b31437e882bd125f43597ef6b08a5ce5833b8f398492ad0930edbb34d"
+    }
+  ]
+}
