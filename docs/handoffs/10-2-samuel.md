@@ -1,3 +1,35 @@
+# 2 Samuel 9–12 — active bounded source assignment
+
+Updated December 9, 2026 (America/Boise). Author `/root/book_author` owns chapters **9–12 only; stop before 13**. Independent content review, coordination and implementation/publication review remain separate roles. Accepted chapters 1–8 are not redrafted.
+
+## 1. Starting version and ownership
+
+Actual starting main is `f1b710508874af1ccbd6a901980f2ae924f88699`, tree `908b0ceed4534ce1a0d3d586dcf11a55951f61ed`; PR #21 is merged and the preceding 5–8 source/reader milestone is accepted. These are references, never reset targets. The isolated author branch is `book/2-samuel-09-12`; its opening checkout was clean. The working baseline contains 275 studies and eight reviewed 2 Samuel chapters; illustrated registration remains separately 117.
+
+Author owns `source/2-samuel-chapters/09.md` through `12.md`, `source/data/2-samuel-audit-09-12.json`, the four `source/data/` fragments `research-2-samuel-09-12.json`, `prophecy-2-samuel-09-12.json`, `artwork-plan-2-samuel-09-12.json`, `visuals-2-samuel-09-12.json`, and this additive book handoff. All shared scripts, indexes, registers, generated readers, prior manuscripts/evidence, artwork/fonts/SVGs and immutable Scripture remain outside author edit ownership. The entire prior handoff is preserved below, byte-for-byte.
+
+## 2. Completed work
+
+Actual branch/start and clean status have been inspected, required editorial/validation and assignment context read, ownership recorded before manuscript edits, and prior handoff bytes retained. No new manuscript, independent acceptance, browser run, painting, chart, teacher comparison or release is claimed at this ownership checkpoint.
+
+## 3. Outstanding work
+
+Read all 90 assigned verses and supporting passages; draft four substantial studies, complete reading maps, eight questions per chapter, honest source notes, initial audit and range fragments. Separate reviewers must read final manuscripts/fragments/handoff and cited Scripture, preserve findings and originals, verify corrections, and bind exact final identities plus unchanged focused validation. Coordinator owns reader integration and actual publication. Fresh reader acceptance remains separate and pending until new actual evidence passes.
+
+## 4. Editorial decisions
+
+Preserve KJV, young-earth/no-gap, dispensational, pretribulational and premillennial commitments. Separate narrative and reported claims from prediction, covenant, warning, type and inference. Treat Mephibosheth's disability respectfully, distinguish covenant kindness and gospel analogy, retain David's culpability and the limits of Bathsheba's unreported perspective, and address Nathan's judgment, forgiveness/consequences, infant death and Ammonite treatment without invented evidence.
+
+## 5. Source records
+
+The primary text is immutable Windows-1252 `source/data/TEXT-PCE.txt`, SHA-256 `ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5`. Actual reading locators will be recorded as performed. No new teacher source or external historical material has been reviewed or attributed. Preserve original private/public evidence distinctions and all historical pending labels; accepted 5–8 evidence is not reopened.
+
+## 6. Next action
+
+Complete source reading and chapter 9 manuscript, then chapters 10–12 and fragments with coherent commits and separate content review. Stop before 13. At the completed checkpoint automatically supply the next ready-to-paste prompt with actual main/tree/task/PR identities, executed evidence and preservation requirements; coordinator carries that instruction forward. If reader acceptance is blocked, the immediate continuation completes that gate rather than starting the following batch.
+
+---
+
 # 2 Samuel 5–8 — completed book-source candidate
 
 Last updated: December 9, 2026 (America/Boise). Author `/root/book_author`; independent content reviewer `/root/content_review`; coordinator `/root`; independent implementation/publication reviewer `/root/implementation_review`. Scope: **four substantial source studies for chapters 5–8 only; stop before 2 Samuel 9**. Final separate acceptance and validation identities belong in their own receipts; this handoff does not certify its own review.
