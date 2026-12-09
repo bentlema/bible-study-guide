@@ -1,0 +1,33 @@
+bash <<'BSG'
+set -euo pipefail
+
+bsg_commit='__PUBLISHED_MAIN_SHA__'
+bsg_runner_sha256='__RUNNER_SHA256__'
+bsg_node=''
+for bsg_candidate in "$(command -v node || true)" /opt/homebrew/opt/node@24/bin/node /usr/local/opt/node@24/bin/node; do
+  if [ -n "$bsg_candidate" ] && [ -x "$bsg_candidate" ] && "$bsg_candidate" -e 'process.exit(Number(process.versions.node.split(".")[0]) === 24 ? 0 : 1)' 2>/dev/null; then
+    bsg_node="$bsg_candidate"
+    break
+  fi
+done
+if [ -z "$bsg_node" ]; then
+  printf '%s\n' 'Node.js 24 was not found. No test was run.' >&2
+  exit 1
+fi
+export PATH="$(dirname "$bsg_node"):$PATH"
+for bsg_tool in git curl npm shasum; do
+  command -v "$bsg_tool" >/dev/null || { printf 'Required command missing: %s\n' "$bsg_tool" >&2; exit 1; }
+done
+test -x '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome' || { printf '%s\n' 'Existing Google Chrome was not found in Applications.' >&2; exit 1; }
+
+bsg_bootstrap="$(mktemp -d "${TMPDIR:-/tmp}/bsg-2sam-09-12.XXXXXX")"
+trap 'rm -f "$bsg_bootstrap/run-macos-offline.mjs"; rmdir "$bsg_bootstrap"' EXIT
+curl --fail --show-error --location "https://raw.githubusercontent.com/bentlema/bible-study-guide/$bsg_commit/docs/qa/2-samuel-09-12/run-macos-offline.mjs" -o "$bsg_bootstrap/run-macos-offline.mjs"
+bsg_actual_sha256="$(shasum -a 256 "$bsg_bootstrap/run-macos-offline.mjs" | awk '{print $1}')"
+test "$bsg_actual_sha256" = "$bsg_runner_sha256" || { printf '%s\n' 'Runner checksum mismatch. Nothing executed.' >&2; exit 1; }
+
+bsg_output="$HOME/Desktop/BSG-2-Samuel-09-12-QA-$(date +%Y%m%d-%H%M%S)"
+"$bsg_node" "$bsg_bootstrap/run-macos-offline.mjs" "$bsg_commit" "$bsg_output"
+printf '\nUpload these two files:\n%s\n%s\n' "$bsg_output/Bible-Study-Guide-2-Samuel-09-12-offline-evidence.tar.gz" "$bsg_output/Bible-Study-Guide-2-Samuel-09-12-offline-evidence.tar.gz.sha256"
+open "$bsg_output"
+BSG

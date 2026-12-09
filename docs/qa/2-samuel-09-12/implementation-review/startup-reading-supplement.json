@@ -1,0 +1,42 @@
+{
+  "reviewer": "/root/implementation_review",
+  "recorded_utc": "2026-12-09T17:50:12.818558+00:00",
+  "supplements": "startup-reading.json",
+  "files": [
+    {
+      "path": "docs/handoffs/TEMPLATE.md",
+      "bytes": 3925,
+      "sha256": "a80d8b03348db339e9c55758d9419c879322bf19ac54b30f1dbca705f7967255",
+      "read_scope": "Entire file; chunked source/text reads completed",
+      "unchanged_from_starting_main": true
+    },
+    {
+      "path": "docs/PILOT-VALIDATION.md",
+      "bytes": 11160,
+      "sha256": "336834259a2bf3d81e888c4ea792c717d470ce5fea9fd4491adc254b1ea5cf40",
+      "read_scope": "Entire file; chunked source/text reads completed",
+      "unchanged_from_starting_main": true
+    },
+    {
+      "path": "docs/PILOT-TEACHER-COMPARISON.md",
+      "bytes": 82933,
+      "sha256": "6852363ff2a7162ad4beae6ac45ec0c325832019aeec2cfd66cfb192d5d9a1be",
+      "read_scope": "Entire file; chunked source/text reads completed",
+      "unchanged_from_starting_main": true
+    },
+    {
+      "path": "source/scripts/validate-pilot.mjs",
+      "bytes": 35160,
+      "sha256": "7570968a9635ed95c0386bcca1116672a3a670a9329fc4019c3267b072928c62",
+      "read_scope": "Entire file; chunked source/text reads completed",
+      "unchanged_from_starting_main": true
+    }
+  ],
+  "conclusions": [
+    "Focused validator must use explicit root/book/chapter range. It validates structure and exact existing canonical corpus, not substantive interpretation or actual human review.",
+    "Validator reads prior same-book audit fragments; bind actual new-range checked inputs instead of assuming previous milestone18-path union.",
+    "Teacher comparisons, initial source readings, audiovisual review, complete series, generated artwork/visual acceptance, offline rendered reader and private archive restore gates remain separate.",
+    "Historical scheduled actions and generic pending labels do not supersede current assignment/accepted5\u20138 milestone.",
+    "Public Git/temporary restores are not a second independent durable private backup. Six earlier distinct private-copy gaps are retained; no private originals accessed in this review."
+  ]
+}
