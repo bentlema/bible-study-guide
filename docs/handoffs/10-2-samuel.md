@@ -1,3 +1,80 @@
+# 2 Samuel 9–12 — completed book-source candidate
+
+Last updated: December 9, 2026 (America/Boise). Author `/root/book_author`; independent substantive content reviewer `/root/content_review`; coordinator `/root`; independent implementation/publication/evidence reviewer `/root/implementation_review`. Scope: **four substantial source studies for chapters 9–12 only; stop before 2 Samuel 13**. Separate final review and validation receipts bind accepted identities; this handoff does not certify its own review.
+
+## 1. Starting version and ownership
+
+Actual clean starting main: `f1b710508874af1ccbd6a901980f2ae924f88699`, tree `908b0ceed4534ce1a0d3d586dcf11a55951f61ed`. Acceptance PR #21 is merged. Its final record accepts the preceding 2 Samuel 5–8 source and reader, preserving the original evidence and historical pending wording. The opening reader contains 275 studies, including 2 Samuel 1–8; illustrated-release registration remains separately 117. The reference release is 1.3.0. These are references, never reset targets.
+
+Author branch `book/2-samuel-09-12` uses an isolated worktree. The clean start, exact ownership and immutable Scripture hash were recorded before manuscript editing. Owned paths are `source/2-samuel-chapters/09.md` through `12.md`; `source/data/2-samuel-audit-09-12.json`; the four `source/data/` fragments `research-2-samuel-09-12.json`, `prophecy-2-samuel-09-12.json`, `artwork-plan-2-samuel-09-12.json` and `visuals-2-samuel-09-12.json`; and this additive handoff. Its entire starting **36,069-byte** content remains an exact suffix, SHA-256 `aad877b2b62519934a1cca1f39fc1bb55aeb4595593b98df6d0cd2b23a62124b`.
+
+Accepted chapters 1–8, all earlier source/review/acceptance evidence, immutable Scripture, book overview, artwork/fonts/SVGs, shared scripts/styles, indexes, edition configuration, canonical registers and generated readers remain outside author edits. Root coordinates shared integration and publication; independent reviewers own substantive and implementation/evidence acceptance. No reset, pruning, force or overwrite of another task's paths is authorized.
+
+## 2. Completed work
+
+| Deliverable | Exact author scope | Evidence and limits |
+| --- | --- | --- |
+| Four substantial studies | All 90 assigned verses, 35 reading-map rows, **17,659 complete-Markdown whitespace words**, 32 questions | Chapters 9/10/11/12 contain 3,698/4,000/4,576/5,385 words, cover 13/19/27/31 verses, and each provides eight questions. |
+| Initial verse audit | Four chapter records name all 90 verses and classify all 35 passages | `source/data/2-samuel-audit-09-12.json`; author classification is not independent acceptance. |
+| Actual Scripture reading | 70 range entries, 69 distinct ranges, 360 unique verses: 90 assigned and 270 supporting | Research fragment and separately retained complete author reading bundles bind four source/parser inputs; derived 31,102-verse data matches the immutable corpus. |
+| Local register proposals | Ten range-local records; relevant overlaps mapped to P0728–P0730 | No canonical ID or register byte is changed. Contextual/analogical records are not mislabeled new predictions. |
+| Opening artwork | Four scene plans with exact shared style, captions, alt text and limits | No painting generation, inspection, acceptance or backup is claimed. |
+| Explanatory charts | Four future deterministic charts with Scripture anchors and limits | No SVG generation or independent visual acceptance is claimed. |
+| Independent manuscript reading | The separate reviewer personally read all four full chapters and cited Scripture | One minor conditional-speech finding in chapter 10 was corrected and independently verified. Final fragments/handoff/citation/identity acceptance remains in separate receipts. |
+| Initial unchanged focused validation | 90 expected/mapped/audited verses, 540 reference strings, 16 recorded inputs | One citation-format FAIL was preserved; the same three chapter-12 references were changed to supported separators, with original report, exact inputs and original manuscript retained. Final unchanged validation is separately required. |
+
+Coherent local checkpoints preserve pre-edit ownership `96683eb`, chapter 9 `94aa213`, chapter 10 `c56f676`, chapter 11 `9ab8227`, the conditional-speech correction `94f8cd3`, chapter 12 `c260a56`, five fragments `2151e0b` and citation-format correction `db7e4df`. Root preserves the actual remote linear chain and exact local/published tree mappings; these local identifiers are not claims that published commit metadata is identical. The final handoff checkpoint and final accepted identities are established outside this containing file.
+
+## 3. Outstanding work and separate gates
+
+Complete the independent reading of all five final fragments and this complete handoff, reconcile all cited Scripture, and bind the exact ten editorial identities. Independently verify the chapter-12 citation-format correction and run the unchanged focused validator with explicit root, book and chapters 9–12. Preserve original findings, versions, initial FAIL and all actual input identities. Structural validation never substitutes for substantive reading.
+
+Coordinator integration adds only accepted 9–12 studies to both chapter indexes and the working HTML. If the inspected baseline remains unchanged, the result is **279 working studies**, twelve reviewed 2 Samuel studies, and 295 covered study verses. Keep all earlier studies and all **24 complete canonical 2 Samuel chapters / 695 verses**. Verify 8↔9, navigation through study 12 and stop before study 13, accurate 12-of-24 metadata, both existing Samuel boundaries, offline resources/errors/layout, shared 130% SVG sizing, horizontal panning and ordinary print dimensions.
+
+Fresh runtime acceptance uses actual published checkouts without rebuilding, local files, disabled browser networking, desktop 1440×1000 and mobile 390×844, with independent reports/input review and direct review of every actual screenshot. Only permitted available runtimes may be used. If blocked, root records the concrete blocker and supplies the exact pinned existing-Google-Chrome/Node-24 owner runner as a command directly pasteable into Terminal. The new range's `reader_runtime_accepted` and `milestone_complete` remain false until that evidence passes. No browser action was attempted by this author, and earlier accepted milestones are not reopened.
+
+Full teacher-series comparison, four painting plans, four chart plans, ten local register proposals, illustrated/PDF/release registration, deferred navigation, maps/Visual Bible, historical-source work and private second-copy/restore requirements remain separate. The six existing private-copy gaps are not closed. No new private source archive, restore, image production, PDF or illustrated release is claimed by this source batch.
+
+## 4. Editorial decisions
+
+Preserve KJV, young-earth/no-gap, dispensational, pretribulational and premillennial commitments. Distinguish explicit narrative, reported allegation, human exhortation, direct prediction, covenant context, warning, fulfillment, limited comparison and further inference. Neither royal office nor a successful campaign makes every royal act righteous. Unreported motives and unresolved details remain unreported and unresolved.
+
+**Chapter 9:** Jonathan's covenant gives the historical reason for kindness. Mephibosheth's name, household, disability and dignity remain central; his self-abasing phrase is not a doctrine of disabled people's worth. Land administration and table fellowship are complementary provisions. Being treated like a son does not assert a formal adoption or succession right. No healing is narrated. Gospel grace is taught directly in the cited New Testament; the chapter supplies a limited analogy rather than an explicitly identified type or coded geography.
+
+**Chapter 10:** The princes' espionage allegation is reported, not narrator-confirmed. David cares for the messengers' shame. Joab's plan and call for courage are human action and exhortation, not a new oracle. The two engagements and the continuing Ammonite campaign remain distinct. Samuel/Chronicles differences in chariot totals, horsemen/footmen, hired-force descriptions and the commander's name are retained without an invented harmonization. Israel's national history is not a mandate for Christian personal vengeance. John 18:36 retains Jesus' conditional explanation rather than becoming an unqualified past-tense report about all servants' actions.
+
+**Chapter 11:** David's known boundary, repeated initiative and royal power are explicit. Bathsheba's roof location, seduction, consent, resistance and private motives are not invented. Coming to a royal summons does not prove free cooperation. Purification is distinguished from moral innocence; the exact chronology is not reconstructed. Uriah's solidarity, the letter's explicit death purpose, Joab's participation and other soldiers' deaths remain visible. The anticipated objection differs from the actual report. Marriage does not remove the LORD's displeasure, and David's sin is no positive type of Christ.
+
+**Chapter 12:** Nathan's illustrative story, David's fourfold verdict and direct divine predictions are distinct. Later four-death comparison is retrospective inference, not a numerical oracle. Delegated killing remains David's responsibility. Forgiveness and lasting consequences are both explicit; the child is neither assigned David's moral guilt nor presented as an atoning payment. The seventh day is not stated to be the seventh day after birth. David's words support hope while not expressly defining every infant's unseen state; worship is not a universal grief timetable. Solomon's favor does not justify earlier sin or erase the child who died. The master's-household wording, crown weight and city descriptions retain their limits. Samuel's severe Ammonite treatment and Chronicles' cut wording are not silently replaced by an asserted harmless-labor solution.
+
+The original minor review finding and the separate initial structural-format issue remain preserved with their versions and correction records. No new relevant teacher attribution, exact map, modern-event prediction or unsupported numerical prophecy is introduced.
+
+## 5. Source records and preservation
+
+Primary source: supplied immutable Windows-1252 `source/data/TEXT-PCE.txt`, SHA-256 `ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5`. Author `/root/book_author` personally read the 360-verse assigned/supporting union recorded in `source/data/research-2-samuel-09-12.json`. All four chapter reading bundles retain their complete actual verses and input identities. Later passages are supporting context, not manuscripts for the following batch.
+
+The author read the complete assigned book handoff, template, assignment, editorial and validation contract, and unique current/historical content in `source/PROJECT-PLAN.md` and `docs/CHAPTER-EXPANSION-PRIORITY.md`, retaining all separate gates. Shared required continuity reading and the actual PR #21 final acceptance record were also distributed across coordinator and independent reviewers. No earlier pending label is treated as reopening an accepted milestone.
+
+No new Robert Breaker, Chuck Missler, Henry M. Morris or CMI teaching was accessed, reviewed, quoted or credited. No lexicon, textual-critical study, modern archaeological reconstruction, medical diagnosis or private transcript supplies the claims. Actual original biblical synthesis is not a complete teacher-series comparison. The independent reviewer performs its own source reading and review; author statements here do not replace that evidence.
+
+All accepted earlier source, reports, screenshots, findings, private raw originals and separately mapped public privacy derivatives remain preserved. This entire starting handoff remains exact below, including historical outstanding statements. Root's separate implementation/publication review verifies the complete protected baseline, actual remote tree, ordered parents and every published file.
+
+## 6. Next action and stopping point
+
+Finish the exact final ten-file content/validation binding, publish the independently accepted source and integrate the working reader for **2 Samuel 9–12 only**. Independently verify actual publication and fresh reader evidence. If the runtime gate remains blocked, the immediate continuation completes this same range's published-reader acceptance before any following manuscript batch.
+
+At the completion checkpoint automatically provide a ready-to-paste next prompt with actual final main/tree/task/PR identities, the chapter index, precise executed evidence, concrete blockers and preservation requirements. Carry this instruction forward. **Stop before 2 Samuel 13. No study for chapter 13 or beyond is begun by this task.**
+
+## Verification and preservation checkpoint
+
+Exactly ten editorial paths are owned. The four manuscripts account for 90 verses once in their reading maps; all 35 audit passages and 32 questions are complete. Final independent acceptance and unchanged focused validation must bind the actual final bytes and actual current dependency union, not an older range's count. Initial validation's original FAIL and inputs remain historical evidence after correction.
+
+Reserved future SVG basenames are `2-samuel-09-covenant-search-and-provision.svg`, `2-samuel-10-two-fronts-and-two-engagements.svg`, `2-samuel-11-commands-reports-and-responsibility.svg` and `2-samuel-12-accusation-pardon-and-consequences.svg`. Future painting masters are `2-samuel-09.png` through `2-samuel-12.png`, with eventual reader JPEGs under `assets/paintings/`. These are plans only. Shared chart rendering retains the 130% screen default, panning and ordinary print dimensions. No private backup, restore, fresh browser test or full illustrated/PDF/release acceptance is implied.
+
+The complete 36,069-byte starting handoff follows unchanged.
+
+---
+
 # 2 Samuel 5–8 — completed book-source candidate
 
 Last updated: December 9, 2026 (America/Boise). Author `/root/book_author`; independent content reviewer `/root/content_review`; coordinator `/root`; independent implementation/publication reviewer `/root/implementation_review`. Scope: **four substantial source studies for chapters 5–8 only; stop before 2 Samuel 9**. Final separate acceptance and validation identities belong in their own receipts; this handoff does not certify its own review.
