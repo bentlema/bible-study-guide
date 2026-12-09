@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "status": "PREPARED_PENDING_INDEPENDENT_CODE_REVIEW_AND_RUNTIME",
+  "author": "/root/reader_qa",
+  "starting_main": "e4abee25425276934130b8d52f35c78c995d42f2",
+  "scope": "New 1 Samuel 29\u201331 range harnesses only; unchanged 25\u201328 original scripts/evidence retained.",
+  "derivation": "New range copies of eight accepted 25\u201328 harness/document paths; changes listed below. Historical successful execution is not new runtime evidence.",
+  "changes": [
+    "All 267 expected source/rendered texts, full 1 Samuel 1\u201331 selection and both indexes.",
+    "All 31 study\u2192complete KJV\u2192index routes at both viewports; 28\u219229 and 29\u219228 boundary clicks; stop31 and no32 or 2Samuel1 study.",
+    "Full-book metadata: 31 studies distinct from31 canonical chapters/810verses and117 illustrated-release studies.",
+    "Preserved earlier manuscripts expanded to1\u201328; starting baseline pinned toe4abee25425276934130b8d52f35c78c995d42f2.",
+    "Owner runner requires explicit full published SHA, verifies it is on live main, fetches exact runner bytes from same commit and performs no rebuild.",
+    "Actual operator distinguished from script author; static report uses current operator.",
+    "Explicit external output paths and clean-checkout checks added for source-to-HTML and general offline harness. Existing text reports refused rather than overwritten.",
+    "Capture settlement, whole Scripture, seven documents, actual resources/errors/layout,130% charts/panning and print-media comparisons preserved.",
+    "Runner asserts no2 Samuel1 manuscript; ownership/modes/every file and seven full historical byte suffixes verified."
+  ],
+  "prepared_viewports": [
+    {
+      "width": 1440,
+      "height": 1000
+    },
+    {
+      "width": 390,
+      "height": 844
+    }
+  ],
+  "actual_tested_browser": null,
+  "actual_tested_viewports": [],
+  "fresh_browser_sessions": 0,
+  "fresh_screenshots": 0,
+  "independent_screenshot_reviews": 0,
+  "reader_runtime_accepted": false,
+  "download_or_install_attempted": false,
+  "denied_action_retried_or_rerouted": false,
+  "syntax_record": "harness-syntax-initial.json",
+  "browser_record": "current-browser-inventory.json",
+  "next": "Independent code review; execute static checks against committed integrated candidate, then fresh published checkout without rebuilding. Owner-run existing Chrome evidence required if hosted runtime remains unavailable."
+}
