@@ -8,7 +8,7 @@ Base [2d653cde](https://github.com/bentlema/bible-study-guide/commit/2d653cde631
 
 ## 2. Completed work
 
-Added a reference and standalone engineering guidance to [AGENTS.md](../../AGENTS.md#engineering-standards) for software and automation work. No chapter, artwork, build or release changes.
+Added a reference and standalone engineering guidance to [AGENTS.md](../../AGENTS.md#engineering-standards) for software and automation work. The guidance includes consistent terminology in code, comments and documentation. No chapter, artwork, build or release changes.
 
 ## 3. Outstanding work
 
