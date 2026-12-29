@@ -1,3 +1,5 @@
+> **Engineering work · December 29, 2026** — The [engineering handoff](handoffs/engineering-standards.md) covers code and automation. The chapter checkpoint below remains in effect.
+
 # Current coordinator checkpoint — 2 Samuel 9–12 (2026-12-09)
 
 ## 1. Starting version and ownership
@@ -759,7 +761,3 @@ The new separate private bundle **BSG-JOS-01-04-VISUALS-2026-12-05** contains or
 All six Numbers findings remain deferred, including major NUM-REV-006; both Deuteronomy findings remain minor/deferred. **JOS-REVIEW-005 and JOS-REVIEW-006 remain minor/deferred** with their exact source-specific actions. The Rahab question still distinguishes the commended reception/sending of the messengers from broader moral approval; future work requires a new authorized audible route for the selected qualified Breaker entries and actual Missler Session 2 or handbook treatment at exact locators. A chronology follow-up requires actual source content stating dispatch, overlap and counting assumptions, tested against the KJV; uncertainty remains if the evidence does not decide.
 
 The next separately bounded action is [**Coordinator pilot-readiness and next-assignment review**](PILOT-TEACHER-COMPARISON.md#next-separately-bounded-assignment-coordinator-pilot-readiness-and-next-assignment-review). It will assess the three accepted visual pilots, document blockers and define an exact next implementation contract; it has **not begun** in this milestone. Newly supplied authorized missing teacher evidence takes priority for a bounded Numbers, then Deuteronomy, then Joshua follow-up. No later chapter, another book's production, offline pilot edition, complete-book integration or release began here. Partial books, canonical IDs P0674/P0687/P0688, immutable KJV, completed assets/fonts and frozen archives remain unchanged.
-
-## Engineering guidance · December 29, 2026
-
-The [engineering handoff](handoffs/engineering-standards.md) records the shared guidance for code and automation. This leaves the coordinator’s chapter checkpoint unchanged.
