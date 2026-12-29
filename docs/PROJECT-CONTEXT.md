@@ -1,3 +1,5 @@
+> **Engineering work · December 29, 2026** — The [engineering handoff](handoffs/engineering-standards.md) covers code and automation. The chapter checkpoint below remains in effect.
+
 # Current coordinator checkpoint — 2 Samuel 9–12 (2026-12-09)
 
 ## 1. Starting version and ownership
